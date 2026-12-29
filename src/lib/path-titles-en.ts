@@ -4,6 +4,7 @@ import { GERMAN_TITLES_EN } from "./path-titles-german.ts";
 import { JAPANESE_TITLES_EN } from "./path-titles-japanese.ts";
 import { KOREAN_TITLES_EN } from "./path-titles-korean.ts";
 import { SPANISH_TITLES_EN } from "./path-titles-spanish.ts";
+import { hasArabic, splitTitle, type Visit } from "./translate/units.ts";
 
 const TITLES: Record<string, Record<string, string>> = {
   // German titles in English (learners of German through English).
@@ -16,8 +17,8 @@ const TITLES: Record<string, Record<string, string>> = {
 };
 
 /**
- * The title of a path unit or stop as this learner reads it: English for someone who learns French,
- * Spanish, Armenian, Japanese or Korean through English. Every other language's titles, and a title not listed, show as written.
+ * The title of a path unit or stop as this learner reads it: English for someone who learns German,
+ * French, Spanish, Armenian, Japanese or Korean through English. A title not listed shows as written.
  */
 export function pathTitleFor(
   title: string,
@@ -26,6 +27,34 @@ export function pathTitleFor(
 ): string {
   if (learner !== "en") return title;
   return TITLES[language ?? ""]?.[title.trim()] ?? title;
+}
+
+/** Whether a title has to be translated for this learner (their language's code): its name is in Arabic. */
+export function titleNeedsTranslation(
+  title: string,
+  code: string,
+  language: string | null | undefined,
+): boolean {
+  if (code === "ar" || !hasArabic(splitTitle(title).name)) return false;
+  return code !== "en" || hasArabic(splitTitle(pathTitleFor(title, "en", language)).name);
+}
+
+/**
+ * The title in the learner's own language: its translation when there is one (`visit`), and until
+ * then what `pathTitleFor` shows. The code before the dot ("B1-U33-W1 · ") stays as it is.
+ */
+export function pathTitleIn(
+  title: string,
+  code: string,
+  language: string | null | undefined,
+  visit: Visit | null,
+): string {
+  if (code === "ar") return title;
+  const now = pathTitleFor(title, "en", language);
+  if (!visit || !titleNeedsTranslation(title, code, language)) return now;
+  const parts = splitTitle(title);
+  const own = visit(parts.name, "");
+  return own ? `${parts.code}${own}` : now;
 }
 
 /**

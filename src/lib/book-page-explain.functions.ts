@@ -7,11 +7,14 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import {
+  arabicWords,
+  inAnswerLanguage,
   pageExplainProblem,
   pageExplainRequest,
   pageTextForExplain,
 } from "@/lib/book-helper-prompt";
-import { tidyHelperAnswer } from "@/lib/study/study-text-prompt";
+import { ExplanationCode, LearnerCode } from "@/lib/translate/answer-language";
+import { answerCode, tidyHelperAnswer } from "@/lib/study/study-text-prompt";
 import { getRequestHeader } from "@tanstack/react-start/server";
 import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
@@ -20,7 +23,9 @@ const Input = z.object({
   page: z.number().int().min(1).max(5000),
   own: z.boolean().optional(),
   pageText: z.string().max(60000).optional(),
-  language: z.enum(["automatic", "ar", "en"]).default("automatic"),
+  language: ExplanationCode.default("automatic"),
+  /** The learner's own language (Settings): what "automatic" means, and theirs to be told in. */
+  learner: LearnerCode.default("ar"),
 });
 
 export type PageExplainResult = { ok: true; text: string } | { ok: false; message: string };
@@ -67,8 +72,9 @@ export const bookExplainPage = createServerFn({ method: "POST" })
       title = String(book.title ?? "");
     }
     const text = pageTextForExplain(pageText);
-    const problem = pageExplainProblem(text);
+    const problem = pageExplainProblem(text, data.learner);
     if (problem) return { ok: false, message: problem };
+    const language = answerCode(data.language, data.learner);
 
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
@@ -89,9 +95,7 @@ export const bookExplainPage = createServerFn({ method: "POST" })
         const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
           method: "POST",
           headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-          body: JSON.stringify(
-            pageExplainRequest({ language: data.language, title, page: data.page, text }),
-          ),
+          body: JSON.stringify(pageExplainRequest({ language, title, page: data.page, text })),
           signal: AbortSignal.timeout(30_000),
         });
         if (response.status === 429)
@@ -105,11 +109,14 @@ export const bookExplainPage = createServerFn({ method: "POST" })
           };
         if (!response.ok) return { ok: false, message: late(ui) };
         const json = await response.json();
-        const answer = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        const answer = inAnswerLanguage(
+          String(json?.choices?.[0]?.message?.content ?? "").trim(),
+          language,
+        );
         if (!answer) return { ok: false, message: late(ui) };
         return {
           ok: true,
-          text: tidyHelperAnswer("gist", answer, data.language === "en").slice(0, 5000),
+          text: tidyHelperAnswer("gist", answer, !arabicWords(language)).slice(0, 5000),
         };
       } catch {
         return { ok: false, message: late(ui) };

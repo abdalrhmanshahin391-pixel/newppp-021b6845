@@ -45,6 +45,8 @@ type Props = {
   preview: boolean;
   selection: BoardSelection;
   language: ExplanationLanguage;
+  /** The learner's own language itself ("hi"). */
+  learner: string;
   shown: boolean;
   onClose: () => void;
   onVoiceGuard: (on: boolean) => void;
@@ -293,6 +295,7 @@ export function StudyWhiteboard({
   preview,
   selection,
   language,
+  learner,
   shown,
   onClose,
   onVoiceGuard,
@@ -399,6 +402,7 @@ export function StudyWhiteboard({
           preview,
           selection,
           language,
+          learner,
           previous: pages
             .slice(0, cursor + 1)
             .slice(-5)
@@ -545,7 +549,8 @@ export function StudyWhiteboard({
     const rec = new Voice();
     let live = true,
       heard = false;
-    rec.lang = language === "en" ? "en-US" : "ar-JO";
+    const speaks = language === "automatic" ? learner : language;
+    rec.lang = speaks === "en" ? "en-US" : speaks === "ar" ? "ar-JO" : speaks;
     rec.interimResults = false;
     rec.continuous = false;
     rec.maxAlternatives = 1;
@@ -590,7 +595,7 @@ export function StudyWhiteboard({
       rec.abort();
       setHearing(false);
     };
-  }, [handsFree, ready, shown, busy, asking, problem, finished, language, cursor]);
+  }, [handsFree, ready, shown, busy, asking, problem, finished, language, learner, cursor]);
   const cubeMode = busy ? "thinking" : talking ? "speaking" : "idle";
   return (
     <dialog
@@ -857,7 +862,7 @@ export function StudyWhiteboard({
                     if (!draft.trim()) setAsking(false);
                   }}
                   placeholder={lt("اطرح سؤالًا متابعًا…", "Ask a follow-up question…")}
-                  dir={draft ? "auto" : "rtl"}
+                  dir={draft ? "auto" : lt("rtl", "ltr")}
                   autoComplete="off"
                 />
               </div>

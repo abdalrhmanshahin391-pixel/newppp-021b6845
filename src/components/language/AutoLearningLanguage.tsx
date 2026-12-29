@@ -5,9 +5,9 @@ import { useLearningLanguage } from "@/hooks/useLearningLanguage";
 import { learnableLanguages } from "@/lib/learner-language";
 
 /*
- * A new account is not asked which language it speaks or learns (owner's decision, Dec 20 2026).
- * «Your language» is Arabic until the learner changes it in Settings (a missing choice already
- * reads as Arabic, lib/learner-language), and the language being learned is set once, quietly, to
+ * A new account is not asked which language it learns (owner's decision, Dec 20 2026); since Dec 28
+ * it is asked once which one it speaks (FirstLanguage), and can skip it. «Your language» is Arabic
+ * until the learner chooses (a missing choice already reads as Arabic, lib/learner-language), and the language being learned is set once, quietly, to
  * the first one this learner can learn (English for an Arabic speaker). Settings → Languages and the
  * top bar still switch it. Only if saving that first choice fails is the old chooser shown, so
  * nobody is stuck on an empty page.
@@ -40,7 +40,7 @@ export function AutoLearningLanguage() {
   const { user } = useAuth();
   const uid = user?.id ?? null;
   const learning = useLearningLanguage();
-  const { value: learner } = useLearnerLanguage();
+  const { code: learner } = useLearnerLanguage();
   const state = useSyncExternalStore(
     subscribe,
     () => read(uid),

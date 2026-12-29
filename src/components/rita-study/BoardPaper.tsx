@@ -28,7 +28,7 @@ function segments(
     const letters = Array.from(command.text);
     const glyphs = letters.map(strokesFor);
     const { x: left, y: top, w: width } = layout.labels.get(command)!.box;
-    const rtl = /[\u0600-\u06ff]/.test(command.text);
+    const rtl = /[\u0590-\u06ff]/.test(command.text);
     const outline: Segment[] = command.circled
       ? [
           {

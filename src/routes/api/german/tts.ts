@@ -23,10 +23,12 @@ export const Route = createFileRoute("/api/german/tts")({
         if (claimsError || !claims?.claims?.sub) {
           return new Response("Unauthorized", { status: 401 });
         }
-        // Subscribers only (src/lib/service-access.ts).
-        const { serviceRefusal } = await import("@/lib/service-access.server");
-        const refused = await serviceRefusal(token, String(claims.claims.sub));
-        if (refused) return refused;
+        // The studio voice comes with a plan: it is paid by the clip and counts nothing. Without a
+        // plan the page says the words with the device's own voice (usePlainVoice), so nobody goes
+        // without hearing them.
+        const { isSubscriber, learnerClient } = await import("@/lib/service-access.server");
+        if (!(await isSubscriber(await learnerClient(token), String(claims.claims.sub))))
+          return Response.json({ ok: false, code: "device_voice" }, { status: 402 });
 
         let payload: { text?: string; rate?: number; lang?: string; style?: string } = {};
         try {

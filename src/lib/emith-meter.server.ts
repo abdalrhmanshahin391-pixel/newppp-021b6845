@@ -19,7 +19,7 @@
  */
 
 import { readModelUsage, type EmithUsage } from "./emith-usage.ts";
-import { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
+import { usedUpText } from "./groq-requests.ts";
 import {
   GROQ_REQUESTS_UNAVAILABLE_TEXT,
   groqSlowDownText,
@@ -44,6 +44,11 @@ export const EMITH_TOOLS = [
   "whiteboard",
   "talk_board",
   "call_board",
+  // Tools that ask a model outside Emith's own: counted only without a plan (startPlanlessMeter).
+  "phrase",
+  "speech_check",
+  "lecture",
+  "card_import",
 ] as const;
 export type EmithTool = (typeof EMITH_TOOLS)[number];
 
@@ -64,6 +69,10 @@ export const EMITH_LEGACY_AMOUNT: Record<EmithTool, number> = {
   whiteboard: 1,
   talk_board: 1,
   call_board: 5,
+  phrase: 1,
+  speech_check: 1,
+  lecture: 5,
+  card_import: 2,
 };
 
 type Fetch = typeof globalThis.fetch;
@@ -113,7 +122,7 @@ const missingFunction = (text: string, code: unknown) =>
 function refusal(error: unknown): EmithMeterRefusal | null {
   const text = errorText(error);
   if (/groq_requests_used/.test(text))
-    return { ok: false, reason: "used", message: GROQ_REQUESTS_USED_TEXT };
+    return { ok: false, reason: "used", message: usedUpText(error) };
   if (/groq_requests_slow_down/.test(text))
     return {
       ok: false,
@@ -287,4 +296,19 @@ export async function startEmithMeter(
     },
   };
   return meter;
+}
+
+/**
+ * For the tools that ask a model outside Emith's own (the meaning of a tapped word, a lecture's
+ * questions, cards from a file, a recorded sentence): a subscriber uses them as before, uncounted;
+ * without a plan each answer takes Emith requests by its length, so the site stays open to everyone
+ * and still stops when the requests are used up.
+ */
+export async function startPlanlessMeter(
+  context: EmithMeterContext & { userId: string },
+  tool: EmithTool,
+): Promise<EmithMeter | EmithMeterRefusal> {
+  const { isSubscriber } = await import("./service-access.server.ts");
+  if (await isSubscriber(context.supabase, context.userId)) return plainMeter();
+  return startEmithMeter(context, tool);
 }

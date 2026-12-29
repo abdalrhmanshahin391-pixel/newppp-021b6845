@@ -1041,6 +1041,23 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   and an add form with a live flag preview. A language that has content is
   disabled, not deleted.
 
+- **Your language** (`LearnerLanguagePicker`, `LanguageSheet`, `LanguageHello`): what lessons are
+  explained in, any of the list in `lib/translate/languages.ts`. A card shows what choosing does: the
+  learner's first word and the same word in the language, large ("Hallo → नमस्ते", `language-facts.ts`),
+  its own name, and one button. It opens on the likely language: the one chosen, the device's, or for
+  a device kept in English the main one of the country its clock is set to (worked out on the device,
+  never sent). Whatever is looked at, the card says hello in it; once chosen it turns blue for a
+  moment and the sheet closes. Under the card: eight suggestions, then the parts of the world, two
+  cards to a row on phones and three above 640px (92dvh, 600px wide). The one search field on top
+  takes a language's name in its own writing, English or Arabic, or a country, and forgives a small
+  slip. A card is the language's own name with its English name under it, in its own direction, never
+  a flag. In Settings the same card stands above six chips and "Another language". The top bar's menu
+  has a "Your language" row that opens the sheet, and a learner who never chose is offered their
+  device's language once, in one line above the path (`OwnLanguageHint`). A new account is asked once
+  on its first page (`FirstLanguage`, the same sheet with "Skip" in place of the ×). A small outlined
+  "Trial" stands on the card of every language whose translations have not passed
+  `docs/translation-quality.md` (`isTrial`). A text on its way shows as a quiet bar, never in Arabic.
+
 ### Language map (what follows the learning language)
 
 Kept per language, so switching shows the other language's own copy (nothing is deleted):
@@ -1452,6 +1469,12 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   school hand whose letters look as a learner writes them, B1 and B2 in Noto Serif JP (all OFL,
   `scripts/japanese-books/fonts`, embedded). Every kanji word has its reading over it in small hiragana at
   half the size, in every level. No italic and no word cut with a hyphen: neither exists in Japanese.
+- **Korean story shelf** (`supabase/korean-books/`, 30 books, A1 to B2, the Korean twin of the ones above):
+  18 new stories by Uzywa and 12 old tales and classics told again, with covers drawn the same way
+  (`scripts/korean-books/build_covers.py`, titles in Noto Sans KR Bold). A1 and A2 are set in Gowun Batang,
+  a soft face close to Korean school books, larger than the other shelves because a syllable packs its
+  letters into one square; B1 and B2 in Noto Serif KR (all OFL, `scripts/korean-books/fonts`, embedded). Lines
+  break only at spaces, so a word is never cut. No italic: Korean has none.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers

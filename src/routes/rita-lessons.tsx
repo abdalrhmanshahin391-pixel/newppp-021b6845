@@ -1,4 +1,5 @@
 import { LanguageGate } from "@/components/language/LanguageGate";
+import { OwnLanguageHint } from "@/components/language/OwnLanguageHint";
 import { useActiveLanguage } from "@/lib/language-scope";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
@@ -149,6 +150,7 @@ function RitaLessonsPage() {
 
   return (
     <>
+      <OwnLanguageHint />
       <LessonPathView
         lessons={lessons}
         items={items}

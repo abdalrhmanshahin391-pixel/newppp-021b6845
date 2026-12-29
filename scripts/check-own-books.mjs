@@ -5,8 +5,8 @@
 //  - whoever bought the locked book opens it without a subscription;
 //  - a subscriber who did not buy it gets «Buy the book» with its price, and no reader;
 //  - without a subscription or a purchase, the book stays behind the subscribers' note;
-//  - a French, a Spanish, an Armenian and a Japanese story book of the library open at a chapter, and a passage
-//    that crosses a line (with its accents, ’ and unbreakable spaces, or — and ¿, or Armenian or Japanese letters)
+//  - a French, a Spanish, an Armenian, a Japanese and a Korean story book of the library open at a chapter, and a
+//    passage that crosses a line (with its accents, ’ and unbreakable spaces, or — and ¿, or other letters)
 //    can be selected for Emith;
 //  - the server refuses the file to a signed-out visitor and to a subscriber who did not buy it,
 //    gives the true file to its buyer, and the old public address has no PDF.
@@ -122,6 +122,14 @@ try {
       "ここは 小さい",
       "木が あります。",
       "ここは小さい町のコンビニです。店の前に大きい木があります。",
+    ],
+    [
+      "korean",
+      3,
+      "작은 가게",
+      "오늘은 금요일이에요",
+      "고파요.",
+      "오늘은금요일이에요.수업이끝났어요.오마르는배가고파요.",
     ],
   ];
   const open = async (screen, user, book, at = "") => {

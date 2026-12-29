@@ -6,7 +6,8 @@ import { LessonStars } from "./LessonArt";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { LessonRunHandle } from "./useLessonRun";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
-import { lessonText } from "@/lib/learner-language";
+import { explainTexts, wanted } from "./seen-texts";
+import { taughtOf } from "@/lib/translate/units";
 import { LessonCardSave } from "./LessonCardSave";
 import {
   ReadText,
@@ -42,10 +43,9 @@ export function LessonFlow({
   const sound = useWordSound(view?.title, soundLanguage(view?.title));
   if (!view || !step) return null;
   const english = learner === "en";
-  const intro = lessonText(learner, view.intro_ar, view.intro_en);
-  const summary = step.summary
-    ? lessonText(learner, step.summary.summary_ar, step.summary.summary_en)
-    : "";
+  const { texts } = run;
+  const intro = texts.say(view.intro_ar, view.intro_en);
+  const summary = texts.say(step.summary?.summary_ar, step.summary?.summary_en);
   return (
     <section
       dir={t("rtl", "ltr")}
@@ -72,7 +72,11 @@ export function LessonFlow({
               <bdi dir="ltr">{view.title}</bdi>
             </p>
           )}
-          {intro && <ChatText text={intro} className="mt-3 text-[16px] leading-relaxed" />}
+          {texts.waiting(wanted(texts.code, view.intro_ar, view.intro_en)) ? (
+            <TextSkeleton />
+          ) : (
+            intro && <ChatText text={intro} className="mt-3 text-[16px] leading-relaxed" />
+          )}
           <p className="mt-2 text-[14px] text-[var(--pp-muted)]">
             {t(
               `حوالي ${view.estimated_minutes} دقيقة · ${partsLabel(view.section_count, t)}، وبعد كل شرح تمارين قصيرة`,
@@ -109,7 +113,11 @@ export function LessonFlow({
           <p className="text-[13px] font-semibold text-[var(--pp-accent-text)]">
             {t("ملخص الدرس", "Lesson summary")}
           </p>
-          <ChatText text={summary} className="mt-2 text-[17px] leading-relaxed" />
+          {texts.waiting(explainTexts(texts.code, step)) ? (
+            <TextSkeleton />
+          ) : (
+            <ChatText text={summary} className="mt-2 text-[17px] leading-relaxed" />
+          )}
           {!english && step.summary.summary_en && (
             <p className="mt-1 text-[15px] text-[var(--pp-muted)]" dir="ltr">
               {step.summary.summary_en}
@@ -148,6 +156,18 @@ export function LessonFlow({
 function exerciseShowing(step: LessonStep) {
   return (
     ["guided", "practice", "remediation", "section_result"].includes(step.phase) && !step.paused
+  );
+}
+
+/** The place of an explanation while it is put in the learner's language. */
+function TextSkeleton() {
+  const line = "block h-5 animate-pulse rounded bg-[var(--pp-grey)] motion-reduce:animate-none";
+  return (
+    <span className="mt-3 flex flex-col gap-2" role="status">
+      <span className="sr-only">Loading</span>
+      <span className={`${line} w-full`} />
+      <span className={`${line} w-4/5`} />
+    </span>
   );
 }
 
@@ -206,9 +226,11 @@ function ExplainCard({
   const [asked, setAsked] = useState(false);
   const { t, value: learner } = useLearnerLanguage();
   const english = learner === "en";
+  const { texts } = run;
   const explain = step.explain;
   const section = step.section;
   if (!explain || !section) return null;
+  const waiting = texts.waiting(explainTexts(texts.code, step));
   return (
     <article className="rita-lesson-card" aria-labelledby="lesson-explain-title">
       <p className="text-[13px] font-semibold text-[var(--pp-muted)]">
@@ -218,7 +240,7 @@ function ExplainCard({
         )}
       </p>
       <h2 id="lesson-explain-title" className="mt-1 text-[22px] font-bold leading-tight">
-        {english ? section.title_en || section.title : section.title_ar || section.title}
+        {waiting ? "\u00a0" : partTitle(texts, section)}
       </h2>
       {!english && section.title_ar && (
         <p className="text-[15px] font-semibold text-[var(--pp-muted)]">
@@ -227,11 +249,15 @@ function ExplainCard({
           </bdi>
         </p>
       )}
-      <ChatText
-        text={lessonText(learner, explain.rule_ar, explain.rule_en)}
-        className="mt-3 text-[17px] leading-relaxed"
-      />
-      {explain.table.length > 0 && (
+      {waiting ? (
+        <TextSkeleton />
+      ) : (
+        <ChatText
+          text={texts.say(explain.rule_ar, explain.rule_en)}
+          className="mt-3 text-[17px] leading-relaxed"
+        />
+      )}
+      {!waiting && explain.table.length > 0 && (
         <table className="rita-lesson-table" dir="ltr">
           <tbody>
             {explain.table.map((row) => (
@@ -240,13 +266,13 @@ function ExplainCard({
                   <ReadText text={row.left} />
                   <SoundLine text={row.left} />
                 </th>
-                <td>{row.right}</td>
+                <td>{texts.say(row.right)}</td>
               </tr>
             ))}
           </tbody>
         </table>
       )}
-      {explain.examples.length > 0 && (
+      {!waiting && explain.examples.length > 0 && (
         <ul className="mt-4 flex flex-col gap-2">
           {explain.examples.map((example) => (
             <li key={example.text} className="rita-lesson-example">
@@ -254,9 +280,9 @@ function ExplainCard({
                 <ReadText text={example.text} />
                 <SoundLine text={example.text} />
               </span>
-              {lessonText(learner, example.note_ar, example.note_en) && (
+              {texts.say(example.note_ar, example.note_en) && (
                 <ChatText
-                  text={lessonText(learner, example.note_ar, example.note_en)}
+                  text={texts.say(example.note_ar, example.note_en)}
                   className="self-start text-[14px] text-[var(--pp-muted)]"
                 />
               )}
@@ -420,6 +446,12 @@ function DoneCard({
 
 type Part = SeenLessonPart & { id: string; index: number };
 
+/** A part's name as the learner reads it. */
+const partTitle = (
+  texts: LessonRunHandle["texts"],
+  { title, title_ar, title_en }: NonNullable<LessonStep["section"]>,
+) => texts.say(title_ar, title_en || title, taughtOf(title_ar, title)) || title;
+
 /** Where a run's explained parts are kept for this tab (not a `rita_` key: never synced). */
 const SEEN_PREFIX = "uzy_lesson_seen_";
 
@@ -439,7 +471,7 @@ function readSeen(runId: string): SeenLessonPart[] {
  * the end keeps them too.
  */
 function useSeenLessonCards(run: LessonRunHandle): LessonCard[] {
-  const { value: learner } = useLearnerLanguage();
+  const { texts } = run;
   const runId = run.view?.run_id ?? "";
   const step = run.step;
   const [parts, setParts] = useState<Part[]>([]);
@@ -451,17 +483,17 @@ function useSeenLessonCards(run: LessonRunHandle): LessonCard[] {
 
   useEffect(() => {
     if (!runId || step?.phase !== "explain" || !step.explain || !step.section) return;
+    if (texts.waiting(explainTexts(texts.code, step))) return;
     const section = step.section;
     const explain = step.explain;
     const part: Part = {
       id: section.id,
       index: section.index,
-      title:
-        learner === "en" ? section.title_en || section.title : section.title_ar || section.title,
-      table: explain.table.map((row) => ({ left: row.left, right: row.right })),
+      title: partTitle(texts, section),
+      table: explain.table.map((row) => ({ left: row.left, right: texts.say(row.right) })),
       examples: explain.examples.map((example) => ({
         text: example.text,
-        note: lessonText(learner, example.note_ar, example.note_en ?? ""),
+        note: texts.say(example.note_ar, example.note_en),
       })),
     };
     setParts((old) => {
@@ -473,7 +505,7 @@ function useSeenLessonCards(run: LessonRunHandle): LessonCard[] {
       }
       return next;
     });
-  }, [learner, runId, step]);
+  }, [runId, step, texts]);
 
   return useMemo(() => talkLessonCards(parts), [parts]);
 }

@@ -1,17 +1,18 @@
 import { Fragment } from "react";
 import { boldParts, parseSheet, type SheetBlock } from "@/lib/rita-sheet";
-import { textDirection } from "./chat-text";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
+import { rtlLanguage, textDirection } from "./chat-text";
 
-/** A line with any Arabic in it reads right to left; an English or German line left to right. */
-const lineDir = (text: string) => (/[\u0600-\u06FF]/.test(text) ? "rtl" : "ltr");
+/** A line with any Arabic (or Hebrew) in it reads right to left; an English or German line left to right. */
+const lineDir = (text: string) => (/[\u0590-\u06FF]/.test(text) ? "rtl" : "ltr");
 
 /** An example reads in the language it starts with ("He watches TV. يعني: …" stays left to right). */
 const exampleDir = (text: string) => {
   const first =
-    /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e\u0600-\u06FF]/.exec(
+    /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e\u0590-\u06FF]/.exec(
       text,
     )?.[0] ?? "";
-  return /[\u0600-\u06FF]/.test(first) ? "rtl" : "ltr";
+  return /[\u0590-\u06FF]/.test(first) ? "rtl" : "ltr";
 };
 
 // Table heads take the guide's pill colours in turn: grey, green, blue.
@@ -32,10 +33,11 @@ export function RitaSheet({
   const blocks = parseSheet(sheet);
   if (blocks.length === 0) return null;
   const direction = textDirection(sheet);
+  const rtl = direction === "rtl" ? rtlLanguage(currentSpokenLanguage()) : null;
   return (
-    <div className="rita-sheet" dir={direction} lang={direction === "rtl" ? "ar" : undefined}>
+    <div className="rita-sheet" dir={direction} lang={rtl ?? undefined}>
       {blocks.map((block, index) => (
-        <SheetPart key={index} block={block} rtl={direction === "rtl"} onPhrase={onPhrase} />
+        <SheetPart key={index} block={block} arabic={rtl === "ar"} onPhrase={onPhrase} />
       ))}
     </div>
   );
@@ -67,11 +69,11 @@ function Rich({ text, onPhrase }: { text: string; onPhrase?: (phrase: string) =>
 
 function SheetPart({
   block,
-  rtl,
+  arabic,
   onPhrase,
 }: {
   block: SheetBlock;
-  rtl: boolean;
+  arabic: boolean;
   onPhrase?: (phrase: string) => void;
 }) {
   switch (block.kind) {
@@ -137,7 +139,7 @@ function SheetPart({
     case "watch":
       return (
         <aside className="rita-sheet-watch">
-          <p className="rita-sheet-watch-title">{rtl ? "انتبه" : "Watch out"}</p>
+          <p className="rita-sheet-watch-title">{arabic ? "انتبه" : "Watch out"}</p>
           <p dir={lineDir(block.text)}>
             <Rich text={block.text} onPhrase={onPhrase} />
           </p>

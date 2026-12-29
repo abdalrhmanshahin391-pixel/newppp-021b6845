@@ -9,6 +9,12 @@ import { JAPANESE_FONTS } from "../japanese-fonts.ts";
 import { koreanSoundLine, koreanText } from "../korean.ts";
 import { KOREAN_FONTS } from "../korean-fonts.ts";
 import { BRAND_NAME, UZYRA_MARK_PATHS, UZYRA_MARK_VIEWBOX } from "../brand.ts";
+import {
+  sharesJapaneseLetters,
+  writesKorean,
+  spokenLanguage,
+  type SpokenLanguage,
+} from "../translate/languages.ts";
 import { sectionId } from "./guide-blocks.ts";
 import {
   guideSlides,
@@ -45,6 +51,17 @@ export type GuideHtmlOptions = {
    */
   reveal?: boolean;
   /**
+   * For a learner whose language is neither Arabic nor English (study/seen-guide.ts): which pieces
+   * are written in it, so each reads in its own direction, and which are still on their way
+   * (`late`, while `waiting`: drawn as a quiet bar until they come). Needs `anchors`.
+   */
+  reader?: {
+    code: string;
+    own: ReadonlyMap<string, "whole" | "meaning">;
+    late: ReadonlySet<string>;
+    waiting?: boolean;
+  } | null;
+  /**
    * Japanese: Latin letters under the texts too, for the first units (see `sound`). Whether they and the
    * readings above the kanji show is the reader's choice: `data-sounds` on the page.
    */
@@ -56,13 +73,52 @@ export type GuideHtmlOptions = {
 /** Attributes naming a piece of the guide; nothing unless anchors are on and the piece has text. */
 type Namer = (block: string | null, seg: string | null, markup?: string) => string;
 
-function namer(on: boolean): Namer {
+function namer(on: boolean, reader: GuideHtmlOptions["reader"]): Namer {
   if (!on) return () => "";
   return (block, seg, markup) => {
     const parts: string[] = [];
     if (block) parts.push(` data-block="${block}"`);
-    if (seg && (markup === undefined || plainText(markup).trim())) parts.push(` data-seg="${seg}"`);
+    if (seg && (markup === undefined || plainText(markup).trim()))
+      parts.push(` data-seg="${seg}"${readerAttributes(reader, seg)}`);
     return parts.join("");
+  };
+}
+
+const languageOf = (language: SpokenLanguage) =>
+  ` lang="${language.code}" dir="${language.rtl ? "rtl" : "ltr"}"`;
+
+/** A piece in the learner's language says so; one still waiting for it is marked. */
+function readerAttributes(reader: GuideHtmlOptions["reader"], piece: string): string {
+  const language = reader ? spokenLanguage(reader.code) : null;
+  if (!reader || !language) return "";
+  if (reader.own.get(piece) === "whole") return languageOf(language);
+  return reader.waiting && reader.late.has(piece) ? " data-wait" : "";
+}
+
+/** The words of a piece as HTML: `piece` is its name, for the language it is written in. */
+type Words = (piece: string, markup: string) => string;
+
+function wordsFor(reader: GuideHtmlOptions["reader"]): Words {
+  const language = reader ? spokenLanguage(reader.code) : null;
+  if (!reader || !language) return (_, markup) => inline(markup);
+  // In a right-to-left line, the taught words and the numbers keep their own order. A Japanese or
+  // Chinese reader's own text is not drawn as Japanese to learn (its font, its readings), nor a
+  // Korean reader's as Korean.
+  const say = (markup: string) =>
+    runsHtml(
+      parseMarkup(markup),
+      language.rtl
+        ? isolateTaught
+        : sharesJapaneseLetters(language.code) || writesKorean(language.code)
+          ? written
+          : undefined,
+    );
+  return (piece, markup) => {
+    const own = reader.own.get(piece);
+    if (own === "whole") return say(markup);
+    const dash = own === "meaning" ? markup.indexOf(" — ") : -1;
+    if (dash < 0) return inline(markup);
+    return `${inline(markup.slice(0, dash))} — <span${languageOf(language)}>${say(markup.slice(dash + 3))}</span>`;
   };
 }
 
@@ -88,11 +144,19 @@ function keepTogether(escaped: string): string {
 const LATIN_RUN =
   /[-+]?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e'’+/-]*)*/g;
 
+/**
+ * The same in a learner's right-to-left page: from the first taught letter to the last one before
+ * the learner's own words, with what is between them ("Ça va, merci", "¿Cómo te llamas?").
+ */
+const TAUGHT_RUN =
+  /[-+¿¡]?(?![\u0590-\u08ff\ufb1d-\ufefc])[\p{L}\p{N}](?:[^\u0590-\u08ff\ufb1d-\ufefc]*(?![\u0590-\u08ff\ufb1d-\ufefc])[\p{L}\p{M}\p{N}])?(?:\s?[?!…]+)?/gu;
+const isolateTaught = (text: string) => isolateLatin(text, TAUGHT_RUN);
+
 /** Latin words inside an Arabic note keep their own direction, so "he / she / it" stays in order. */
-function isolateLatin(text: string): string {
+function isolateLatin(text: string, runs: RegExp = LATIN_RUN): string {
   let html = "";
   let end = 0;
-  for (const match of text.matchAll(LATIN_RUN)) {
+  for (const match of text.matchAll(runs)) {
     html +=
       escapeHtml(text.slice(end, match.index)) +
       '<bdi dir="ltr">' +
@@ -160,16 +224,14 @@ function koreanHtml(text: string): string {
   return html + keepTogether(escapeHtml(text.slice(end)));
 }
 
-function runsHtml(runs: Run[], arabic = false): string {
+const written = (text: string) => keepTogether(escapeHtml(text));
+const plain = (text: string) =>
+  japaneseText(text) ? japaneseHtml(text) : koreanText(text) ? koreanHtml(text) : written(text);
+
+function runsHtml(runs: Run[], write: (text: string) => string = plain): string {
   return runs
     .map((run) => {
-      let html = arabic
-        ? isolateLatin(run.text)
-        : japaneseText(run.text)
-          ? japaneseHtml(run.text)
-          : koreanText(run.text)
-            ? koreanHtml(run.text)
-            : keepTogether(escapeHtml(run.text));
+      let html = write(run.text);
       if (run.term) html = `<span class="term">${html}</span>`;
       if (run.strong) html = `<b>${html}</b>`;
       if (run.italic) html = `<i>${html}</i>`;
@@ -217,7 +279,12 @@ function widths(columns: string[][]): string[] {
   return shares.map((share) => `${(share * scale).toFixed(1)}%`);
 }
 
-function tableHtml(section: Extract<Section, { kind: "table" }>, s: string, name: Namer): string {
+function tableHtml(
+  section: Extract<Section, { kind: "table" }>,
+  s: string,
+  name: Namer,
+  words: Words,
+): string {
   const columns = section.columns.map((column, index) => [
     column.label,
     ...section.rows.map((row) => row[index] ?? ""),
@@ -228,7 +295,7 @@ function tableHtml(section: Extract<Section, { kind: "table" }>, s: string, name
   const head = section.columns
     .map(
       (column, c) =>
-        `<th><span class="pill ${tone(column.tone)}"${name(null, `${s}.hd.c${c + 1}`, column.label)}>${inline(column.label)}</span></th>`,
+        `<th><span class="pill ${tone(column.tone)}"${name(null, `${s}.hd.c${c + 1}`, column.label)}>${words(`${s}.hd.c${c + 1}`, column.label)}</span></th>`,
     )
     .join("");
   const body = section.rows
@@ -237,37 +304,47 @@ function tableHtml(section: Extract<Section, { kind: "table" }>, s: string, name
         `<tr${name(`${s}.r${r + 1}`, null)}>${row
           .map((value, index) =>
             section.row_headers && index === 0
-              ? `<td class="rowlab"${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}>${inline(value)}</td>`
-              : `<td${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}${index === 0 ? sound(value) : ""}>${inline(value)}</td>`,
+              ? `<td class="rowlab"${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}>${words(`${s}.r${r + 1}.c${index + 1}`, value)}</td>`
+              : `<td${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}${index === 0 ? sound(value) : ""}>${words(`${s}.r${r + 1}.c${index + 1}`, value)}</td>`,
           )
           .join("")}</tr>`,
     )
     .join("");
-  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${inline(section.heading)}</h2><table class="grid"><colgroup>${cols}</colgroup><thead><tr${name(`${s}.hd`, null)}>${head}</tr></thead><tbody>${body}</tbody></table></section>`;
+  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${words(`${s}.h`, section.heading)}</h2><table class="grid"><colgroup>${cols}</colgroup><thead><tr${name(`${s}.hd`, null)}>${head}</tr></thead><tbody>${body}</tbody></table></section>`;
 }
 
-function matrixHtml(section: Extract<Section, { kind: "matrix" }>, s: string, name: Namer): string {
+function matrixHtml(
+  section: Extract<Section, { kind: "matrix" }>,
+  s: string,
+  name: Namer,
+  words: Words,
+): string {
   const head = `<th></th>${section.columns
     .map(
       (column, c) =>
-        `<th><span class="pill tone-blue solid"${name(null, `${s}.hd.c${c + 1}`, column)}>${inline(column)}</span></th>`,
+        `<th><span class="pill tone-blue solid"${name(null, `${s}.hd.c${c + 1}`, column)}>${words(`${s}.hd.c${c + 1}`, column)}</span></th>`,
     )
     .join("")}`;
   const body = section.rows
     .map(
       (row, r) =>
-        `<tr${name(`${s}.r${r + 1}`, null)}><th class="rowhead"><span class="pill tone-green solid tall"${name(null, `${s}.r${r + 1}.l`, row.label)}>${inline(row.label)}</span></th>${row.cells
+        `<tr${name(`${s}.r${r + 1}`, null)}><th class="rowhead"><span class="pill tone-green solid tall"${name(null, `${s}.r${r + 1}.l`, row.label)}>${words(`${s}.r${r + 1}.l`, row.label)}</span></th>${row.cells
           .map(
             (value, c) =>
-              `<td${name(null, `${s}.r${r + 1}.c${c + 1}`, value)}>${inline(value)}</td>`,
+              `<td${name(null, `${s}.r${r + 1}.c${c + 1}`, value)}>${words(`${s}.r${r + 1}.c${c + 1}`, value)}</td>`,
           )
           .join("")}</tr>`,
     )
     .join("");
-  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${inline(section.heading)}</h2><table class="grid matrix"><thead><tr${name(`${s}.hd`, null)}>${head}</tr></thead><tbody>${body}</tbody></table></section>`;
+  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${words(`${s}.h`, section.heading)}</h2><table class="grid matrix"><thead><tr${name(`${s}.hd`, null)}>${head}</tr></thead><tbody>${body}</tbody></table></section>`;
 }
 
-function usageHtml(section: Extract<Section, { kind: "usage" }>, s: string, name: Namer): string {
+function usageHtml(
+  section: Extract<Section, { kind: "usage" }>,
+  s: string,
+  name: Namer,
+  words: Words,
+): string {
   const items = section.items
     .map((item, n) => {
       const id = `${s}.i${n + 1}`;
@@ -275,44 +352,49 @@ function usageHtml(section: Extract<Section, { kind: "usage" }>, s: string, name
       const label = !item.label
         ? ""
         : labelSeg
-          ? `<span${labelSeg}>${inline(item.label)}</span>: `
-          : `${inline(item.label)}: `;
-      return `<p${name(id, null)}>${label}<span class="ex"${name(null, `${id}.x`, item.example)}${sound(item.example)}>${inline(item.example)}</span></p>`;
+          ? `<span${labelSeg}>${words(`${id}.l`, item.label)}</span>: `
+          : `${words(`${id}.l`, item.label)}: `;
+      return `<p${name(id, null)}>${label}<span class="ex"${name(null, `${id}.x`, item.example)}${sound(item.example)}>${words(`${id}.x`, item.example)}</span></p>`;
     })
     .join("");
-  return `<section class="card usage block"${sectionAttr(s, name)}><h3${name(`${s}.h`, `${s}.h`, section.heading)}>${inline(section.heading)}</h3>${items}</section>`;
+  return `<section class="card usage block"${sectionAttr(s, name)}><h3${name(`${s}.h`, `${s}.h`, section.heading)}>${words(`${s}.h`, section.heading)}</h3>${items}</section>`;
 }
 
-function rulesHtml(section: Extract<Section, { kind: "rules" }>, s: string, name: Namer): string {
+function rulesHtml(
+  section: Extract<Section, { kind: "rules" }>,
+  s: string,
+  name: Namer,
+  words: Words,
+): string {
   const items = section.items
     .map((item, n) => {
       const id = `${s}.i${n + 1}`;
-      return `<li${name(id, null)}><div class="rule"${name(null, `${id}.r`, item.rule)}>${inline(item.rule)}</div>${item.examples
+      return `<li${name(id, null)}><div class="rule"${name(null, `${id}.r`, item.rule)}>${words(`${id}.r`, item.rule)}</div>${item.examples
         .map(
           (example, m) =>
-            `<div class="ex"${name(null, `${id}.e${m + 1}`, example)}${sound(example)}>${inline(example)}</div>`,
+            `<div class="ex"${name(null, `${id}.e${m + 1}`, example)}${sound(example)}>${words(`${id}.e${m + 1}`, example)}</div>`,
         )
         .join("")}</li>`;
     })
     .join("");
-  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${inline(section.heading)}</h2><ul class="rules">${items}</ul></section>`;
+  return `<section class="block"${sectionAttr(s, name)}><h2 class="sec"${name(`${s}.h`, `${s}.h`, section.heading)}>${words(`${s}.h`, section.heading)}</h2><ul class="rules">${items}</ul></section>`;
 }
 
 function sectionAttr(s: string, name: Namer): string {
   return name(s, null) ? ` data-section="${s}" id="${s}"` : "";
 }
 
-function sectionHtml(section: Section, index: number, name: Namer): string {
+function sectionHtml(section: Section, index: number, name: Namer, words: Words): string {
   const s = sectionId(index);
   switch (section.kind) {
     case "table":
-      return tableHtml(section, s, name);
+      return tableHtml(section, s, name, words);
     case "matrix":
-      return matrixHtml(section, s, name);
+      return matrixHtml(section, s, name, words);
     case "usage":
-      return usageHtml(section, s, name);
+      return usageHtml(section, s, name, words);
     case "rules":
-      return rulesHtml(section, s, name);
+      return rulesHtml(section, s, name, words);
   }
 }
 
@@ -456,13 +538,14 @@ ${SOUND_CSS}`;
 export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions = {}): string {
   const base = options.fontBase ?? "fonts/";
   latinLines = options.latin ?? false;
-  const written = JSON.stringify(content);
-  const name = namer(Boolean(options.anchors));
+  const everything = JSON.stringify(content);
+  const name = namer(Boolean(options.anchors), options.reader);
+  const words = wordsFor(options.reader);
   const footer = `${BRAND_NAME} · Grammar guide${options.draft === false ? "" : " · draft for review"}`;
   const callout = content.callout
-    ? `<aside class="card callout"${name("c", "c", content.callout)}>${inline(content.callout)}</aside>`
+    ? `<aside class="card callout"${name("c", "c", content.callout)}>${words("c", content.callout)}</aside>`
     : "";
-  const arabicRuns = runsHtml(parseMarkup(content.arabic_note), true);
+  const arabicRuns = runsHtml(parseMarkup(content.arabic_note), (text) => isolateLatin(text));
   const arabicSeg = name(null, "a", content.arabic_note);
   const arabic = content.arabic_note
     ? `<aside class="ar" dir="rtl" lang="ar"${name("a", null)}><span class="tag">AR</span>${arabicSeg ? `<span${arabicSeg}>${arabicRuns}</span>` : arabicRuns}</aside>`
@@ -472,11 +555,16 @@ export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions
     : "";
   const styles =
     css(base, escapeCssString(footer)) +
-    (armenianText(written) ? armenianCss(base) : "") +
+    (armenianText(everything) ? armenianCss(base) : "") +
     (options.screen ? SCREEN_CSS : "") +
     // After the screen's own line heights, which leave no room for readings.
-    (japaneseText(written) ? japaneseCss(base) : "") +
-    (koreanText(written) && !japaneseText(written) ? koreanCss(base) : "") +
+    (japaneseText(everything) ? japaneseCss(base) : "") +
+    // A Japanese or Chinese reader's own words stand beside the Korean ones.
+    (koreanText(everything) &&
+    (!japaneseText(everything) || sharesJapaneseLetters(options.reader?.code))
+      ? koreanCss(base)
+      : "") +
+    readerCss(options.reader) +
     (options.screen && options.reveal ? REVEAL_CSS : "");
   // Slides, like the pages of a book: printed, each starts a new page; on screen the study page
   // shows one at a time (SLIDE_CSS). The intro opens the first slide, the reminders close the last.
@@ -486,14 +574,14 @@ export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions
     .map((slide, index) => {
       const last = index === slides.length - 1;
       return `<div class="slide" data-slide="${index}">
-${index === 0 ? `<p class="intro"${name("i", "i", content.intro)}>${inline(content.intro)}</p>` : ""}
-${titled ? `<h2 class="slide-title"><span class="slide-no">${index + 1}/${slides.length}</span> ${inline(slide.title)}</h2>` : ""}
-${slide.sections.map((sectionIndex) => sectionHtml(content.sections[sectionIndex], sectionIndex, name)).join("\n")}
+${index === 0 ? `<p class="intro"${name("i", "i", content.intro)}>${words("i", content.intro)}</p>` : ""}
+${titled ? `<h2 class="slide-title"${readerAttributes(options.reader, `slide${index + 1}`)}><span class="slide-no">${index + 1}/${slides.length}</span> ${words(`slide${index + 1}`, slide.title)}</h2>` : ""}
+${slide.sections.map((sectionIndex) => sectionHtml(content.sections[sectionIndex], sectionIndex, name, words)).join("\n")}
 ${last ? `${callout}\n${arabic}` : ""}
 </div>`;
     })
     .join("\n");
-  const body = `<header class="head"><h1${name("t", "t", content.title)}>${inline(content.title)}</h1><div class="brand" role="img" aria-label="${BRAND_NAME}">${markSvg}<span aria-hidden="true">UZYW${wordmarkA}</span></div></header>
+  const body = `<header class="head"><h1${name("t", "t", content.title)}>${words("t", content.title)}</h1><div class="brand" role="img" aria-label="${BRAND_NAME}">${markSvg}<span aria-hidden="true">UZYW${wordmarkA}</span></div></header>
 ${slideHtml}`;
   return `<!doctype html>
 <html lang="en" dir="ltr"${options.sounds ? " data-sounds" : ""}><head><meta charset="utf-8">${policy}<title>${escapeHtml(content.title)}</title><style>${styles}</style></head><body>
@@ -561,6 +649,36 @@ section.block:has(table.matrix){overflow-x:auto}
 table.matrix{min-width:500px}
 }
 @media screen and (prefers-reduced-motion:reduce){.st-flash{animation:none;outline:2px solid #2b6df0}}`;
+
+/**
+ * A page in the learner's own language: no slanted, spaced or capital letters where its script has
+ * none, room for the marks above and under its letters, right-to-left lines set from the right,
+ * and a quiet bar where a translation is still on its way (it keeps the place).
+ */
+function readerCss(reader: GuideHtmlOptions["reader"]): string {
+  const language = reader ? spokenLanguage(reader.code) : null;
+  if (!language) return "";
+  const own = `[lang="${language.code}"]`;
+  const letters = /^(latin|greek|cyrillic)$/.test(language.script)
+    ? ""
+    : `
+html ${own}{font-style:normal;letter-spacing:0;text-transform:none}
+html h1${own},html h2${own},html h3${own},html .pill${own}{line-height:1.4}
+html ${own} .term,html ${own} i{font-style:normal}`;
+  const rtl = language.rtl
+    ? `
+html ${own}{font-family:Figtree,"Noto Sans Arabic",sans-serif}
+html table.grid td.rowlab[dir="rtl"]{text-align:right}
+.slide-title[dir="rtl"] .slide-no{margin:0 0 0 8px}
+.usage p:has(>[dir="rtl"]:first-child){direction:rtl}
+.usage p>.ex:not([dir]){direction:ltr;unicode-bidi:isolate}`
+    : "";
+  // The reader's own words need no line saying how they sound.
+  return `${letters}${rtl}
+html[data-sounds] ${own}[data-sound]::after{content:none}
+[data-wait]{color:transparent!important;background:#eeeef3!important;border-radius:6px;-webkit-user-select:none;user-select:none}
+[data-wait] *{color:transparent!important}`;
+}
 
 /** The board's arrival: the sheet rises, then its parts settle in order (transform and opacity). */
 const REVEAL_CSS = `

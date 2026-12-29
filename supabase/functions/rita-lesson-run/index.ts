@@ -58,26 +58,30 @@ function config() {
   return { url, anonKey, serviceKey };
 }
 
-// Subscribers only (src/lib/service-access.ts, Dec 2026): an admin, a proven paid plan
-// (quota_plan_slug) or a special offer that is still running. Fails closed.
+// Who may use the services (src/lib/service-access.ts): the database's own rule, service_access().
+// Where that function is missing, the same facts are read one by one: an admin, a proven paid plan
+// (quota_plan_slug), a plan whose services are open, or a special offer still running. Fails closed.
 async function hasServiceAccess(db: Db, userId: string): Promise<boolean> {
   // deno-lint-ignore no-explicit-any
   const sb = db as any;
   try {
+    const { data: rule, error: ruleError } = await sb.rpc("service_access", { p_user: userId });
+    if (!ruleError && typeof rule === "boolean") return rule;
     const { data: admin } = await sb.rpc("has_role", { _user_id: userId, _role: "admin" });
     if (admin) return true;
     const { data: slug } = await sb.rpc("quota_plan_slug", { p_user: userId });
     if (typeof slug === "string" && slug) {
       const { data: plan } = await sb
         .from("plans")
-        .select("price_cents,yearly_cents,once_cents")
+        .select("*")
         .eq("slug", slug)
         .maybeSingle();
-      const paid =
+      const open =
+        plan?.services_open === true ||
         (Number(plan?.price_cents) || 0) > 0 ||
         (Number(plan?.yearly_cents) || 0) > 0 ||
         (Number(plan?.once_cents) || 0) > 0;
-      if (paid) return true;
+      if (open) return true;
     }
     const { data: claim } = await sb
       .from("toolkit_claims")

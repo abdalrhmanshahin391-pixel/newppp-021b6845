@@ -257,8 +257,14 @@ function jsonFrom(text: string): any | null {
   return null;
 }
 
-async function askGateway(t: ChatTarget, system: string, user: string) {
-  const res = await fetch(t.url, {
+async function askGateway(
+  t: ChatTarget,
+  system: string,
+  user: string,
+  /** The meter's fetch when the answer is counted (a learner without a plan). */
+  ask: typeof fetch = fetch,
+) {
+  const res = await ask(t.url, {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${t.key}` },
     body: JSON.stringify({
@@ -324,7 +330,6 @@ export const lqGenerate = createServerFn({ method: "POST" })
     await assertFeature(userId, inAllInOne ? "feature_all_in_one" : "feature_lecture_qgen");
     await assertBatchFits(userId, bucket, data.count);
 
-
     const { data: sub, error: subErr } = await supabase
       .from("lq_subtopics")
       .select("id")
@@ -332,6 +337,39 @@ export const lqGenerate = createServerFn({ method: "POST" })
       .maybeSingle();
     if (subErr) throw subErr;
     if (!sub) throw new Error("That sub-subject no longer exists.");
+
+    // Without a plan the questions take Emith requests, by their length (a subscriber: as before).
+    const { startPlanlessMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startPlanlessMeter({ supabase, userId }, "lecture");
+    if (!meter.ok) throw new Error(meter.message);
+    return meter.run(
+      async (ask) => {
+        const made = await writeLecture(data, supabase, t, ask);
+        await bumpQuota(userId, bucket, made.questions);
+        return made;
+      },
+      () => true,
+    );
+  });
+
+type LectureInput = {
+  subtopicId: string;
+  lectureId?: string;
+  title: string;
+  sourceName?: string;
+  text: string;
+  count: number;
+  difficulty: "easy" | "mixed" | "hard" | "exam";
+  keyPoints: boolean;
+};
+
+/** Asks the model for the questions (and key points) and saves the lecture. */
+async function writeLecture(
+  data: LectureInput,
+  supabase: any,
+  t: ChatTarget,
+  ask: typeof fetch,
+): Promise<{ lectureId: string; questions: number; points: string[] }> {
 
     const chunks = slice(data.text, Math.min(4, Math.max(1, Math.ceil(data.text.length / 22_000))));
     const perChunk = Math.max(3, Math.ceil(data.count / chunks.length));
@@ -356,7 +394,7 @@ export const lqGenerate = createServerFn({ method: "POST" })
         `LECTURE TEXT:\n${part}`;
       let parsed: any = null;
       try {
-        parsed = await askGateway(t, system, prompt);
+        parsed = await askGateway(t, system, prompt, ask);
       } catch (e) {
         if (!collected.length) throw e;
         break;
@@ -396,6 +434,7 @@ export const lqGenerate = createServerFn({ method: "POST" })
           "You summarise a lecture into short revision bullets. Return STRICT JSON only.",
           `Give 6 to 10 key points for the lecture "${data.title}". One short sentence each. ` +
             `JSON shape: {"points":["...","..."]}\n\nLECTURE TEXT:\n${data.text.slice(0, 24_000)}`,
+          ask,
         );
         points = ((p?.points ?? []) as any[]).map((s) => String(s).trim()).filter(Boolean).slice(0, 10);
       } catch {
@@ -414,10 +453,8 @@ export const lqGenerate = createServerFn({ method: "POST" })
     });
     if (saveError) throw saveError;
 
-    await bumpQuota(userId, bucket, questions.length);
-
     return { lectureId: lectureId as string, questions: questions.length, points };
-  });
+}
 
 // ---------------- running ----------------
 

@@ -31,8 +31,11 @@ import { getPhraseAudio, playPhraseUrl, speakPhrase, stopPhraseAudio } from "@/l
 import { Link } from "@tanstack/react-router";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
+import { DEVICE_VOICE, useStudioVoice } from "@/hooks/useStudioVoice";
 import { ttsHeaders } from "@/lib/tts-auth";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
+import { languageAttributes } from "@/lib/translate/answer-language";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./sentence-coach.css";
 
@@ -92,7 +95,8 @@ export function SentenceCoach({
   say?: boolean;
   /** A line with no mark: the first answer's judgement, to show and save under the line. */
   onVerdict?: (mark: GrammarMark) => void;
-  explanation: "ar" | "en";
+  /** The language it explains in (coachExplanation). */
+  explanation: string;
   /** The language being learned ("en", "de"…), for the voice. */
   learning: string | null;
   onClose: () => void;
@@ -101,12 +105,15 @@ export function SentenceCoach({
   place?: CardPlace | null;
 }) {
   const ui = useUiLanguage();
+  // (Arabic and English explanations keep the panel's own direction.)
+  const explained =
+    explanation === "ar" || explanation === "en" ? {} : languageAttributes(explanation);
   const coachFn = useEmithServerFn(coachSentence);
   const [style, setStyle] = useState<CoachStyle>("casual");
   const [slots, setSlots] = useState<Partial<Record<CoachStyle, Slot>>>(() => {
     const kept: Partial<Record<CoachStyle, Slot>> = {};
     for (const s of COACH_STYLES) {
-      const answer = readKept(coachKey(messageId, s, learning, sentence));
+      const answer = readKept(coachKey(messageId, s, learning, sentence, explanation));
       if (answer) kept[s] = { state: "ready", answer };
     }
     return kept;
@@ -126,11 +133,12 @@ export function SentenceCoach({
           mark: say ? "say" : mark,
           explanation,
           learning: learning && LANGUAGE_CODE_PATTERN.test(learning) ? learning : null,
-          learner: lt("ar", "en") === "en" ? "en" : "ar",
+          learner: currentSpokenLanguage(),
         },
       }).then(
         (result) => {
-          if (result.ok) keep(coachKey(messageId, wanted, learning, sentence), result.answer);
+          if (result.ok)
+            keep(coachKey(messageId, wanted, learning, sentence, explanation), result.answer);
           else asked.current.delete(wanted);
           setSlots((was) => ({
             ...was,
@@ -194,6 +202,7 @@ export function SentenceCoach({
     onPlayingChange?.(false);
   }, [onPlayingChange]);
   useEffect(() => () => stop(), [stop]);
+  const studioVoice = useStudioVoice();
   const hear = useCallback(
     async (text: string) => {
       if (playing === text) {
@@ -203,9 +212,9 @@ export function SentenceCoach({
       const mine = ++token.current;
       stopPhraseAudio();
       setPlaying(null);
-      if (course) {
+      const sayOnDevice = async (tag: string) => {
         setBusy(text);
-        await speakPhrase(text, COURSE_LANGUAGES[course].speech, 0.95, () => {
+        await speakPhrase(text, tag, 0.95, () => {
           setBusy(null);
           setPlaying(text);
           onPlayingChange?.(true);
@@ -214,8 +223,11 @@ export function SentenceCoach({
         setBusy(null);
         setPlaying(null);
         onPlayingChange?.(false);
-        return;
-      }
+      };
+      if (course) return sayOnDevice(COURSE_LANGUAGES[course].speech);
+      // The studio voice comes with a plan; without one the device says it.
+      let device = !studioVoice();
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(text);
       const url = await getPhraseAudio(text, lang, "fast", async () => {
         const headers = await ttsHeaders();
@@ -226,9 +238,11 @@ export function SentenceCoach({
           headers,
           body: JSON.stringify({ text, lang, style: "fast" }),
         });
+        device = response.status === 402;
         return response.ok ? response.blob() : null;
       });
       if (mine !== token.current) return;
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(null);
       if (!url) return;
       setPlaying(text);
@@ -238,7 +252,7 @@ export function SentenceCoach({
       setPlaying(null);
       onPlayingChange?.(false);
     },
-    [course, lang, onPlayingChange, playing, stop],
+    [course, lang, onPlayingChange, playing, stop, studioVoice],
   );
 
   // The learner's Emith requests, read again after every answer (useEmithServerFn).
@@ -408,7 +422,11 @@ export function SentenceCoach({
               <p>{first.corrected}</p>
               {sayButton(first.corrected)}
             </div>
-            {first.why && <p className="sc-why">{first.why}</p>}
+            {first.why && (
+              <p className="sc-why" {...explained}>
+                {first.why}
+              </p>
+            )}
           </div>
         )}
 
@@ -473,7 +491,11 @@ export function SentenceCoach({
                 <p>{current.answer.version}</p>
                 {sayButton(current.answer.version)}
               </div>
-              {current.answer.note && <p className="sc-note">{current.answer.note}</p>}
+              {current.answer.note && (
+                <p className="sc-note" {...explained}>
+                  {current.answer.note}
+                </p>
+              )}
             </div>
           )}
         </div>

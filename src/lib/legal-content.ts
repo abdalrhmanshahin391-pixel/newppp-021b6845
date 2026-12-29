@@ -24,12 +24,14 @@ export const SUPPORT_REPLY = "within 2 business days";
 // seller issue a refund for 30 days from the payment.
 export const REFUND_DAYS = 14;
 export const LEGAL_UPDATED = "24 December 2026";
+/** The Terms alone: the free account (Dec 28 2026). */
+export const TERMS_UPDATED = "28 December 2026";
 export const PRIVACY_UPDATED = "24 December 2026";
 
 const RESELLER =
   "Our order process is conducted by our online reseller Dodo Payments. Dodo Payments is the Merchant of Record for all our orders. Dodo Payments handles billing, payment, tax and receipts, and processes refunds.";
 
-export const TERMS_EN = `Last updated: ${LEGAL_UPDATED}
+export const TERMS_EN = `Last updated: ${TERMS_UPDATED}
 
 1. About these terms
 These Terms of Service ("Terms") are a binding agreement between you and ${SELLER_NAME}, who operates ${SITE_NAME} at ${SITE_DOMAIN}. "We", "us" and "${SITE_NAME}" mean that operator. "You" means the person who creates an account or uses the service.
@@ -58,7 +60,7 @@ You must give accurate details, keep your password private and tell us at ${SUPP
 
 5. Plans, allowances and prices
 Our current plans, what each one includes and their prices are published at ${SITE_DOMAIN}/pricing. The details shown at checkout at the moment you pay are the final description of what you are buying.
-- Free account: you can create an account and look around the site at no cost and with no card. Lessons, calls, books, Emith and the study tools open only with a paid plan.
+- Free account: you can create an account at no cost and with no card. It opens the lessons, books, games and study tools, and includes a small amount of call time and a small number of Emith requests to try the service. The pricing page shows the current amounts. They are given once per person and do not renew; creating more accounts to get them again is not allowed. We may change or end what a free account includes. This does not affect a plan you have paid for.
 - Plans with voice: monthly subscriptions that include a daily allowance of call minutes with ${SITE_NAME}, a monthly allowance of Emith requests and access to the learning paths and other features listed on the pricing page.
 - ${SITE_NAME} Lite: plans without voice, paid for 3 months, 7 months or 1 year at a time. They include the lessons, books and a monthly allowance of Emith requests, but no calls, free conversation or whiteboard.
 - Books Reader plan: a monthly subscription for the book reader and book study tools.

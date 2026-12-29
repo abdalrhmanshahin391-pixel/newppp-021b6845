@@ -10,6 +10,8 @@ import {
 } from "./japanese.ts";
 import { koreanText, NOUN_END, sameKoreanSentence } from "./korean.ts";
 
+import { mapWords, type Visit } from "./translate/units.ts";
+
 export const WORDS_AUDIO_BUCKET = "rita-word-audio";
 export const MAX_STOP_WORDS = 20;
 export const MIN_STOP_WORDS = 3;
@@ -336,6 +338,71 @@ export function wordsForLearner(
   };
 }
 
+type StopCopy = { words: StopWord[]; pool: PoolSentence[] };
+
+/** A words stop as one learner reads it. */
+export type LearnerStop = {
+  /** Every meaning as it shows now: translated, else in English, else as written. */
+  words: StopWord[];
+  sentences: StopSentence[];
+  pool: PoolSentence[];
+  /** Only the learner's own language ("" where it is not there yet); null: nothing is translated. */
+  own: StopCopy | null;
+  /** The stop without its translations: English, else as written. */
+  base: StopCopy;
+};
+
+/**
+ * The stop in the learner's language. `visit` gives the translations there are so far (null when
+ * the stop has none to wait for: an Arabic reader, or an English one whose stop is all in English).
+ */
+export function stopForLearner(
+  words: StopWord[],
+  sentences: StopSentence[],
+  code: string,
+  visit: Visit | null,
+): LearnerStop {
+  const base = wordsForLearner(words, sentences, code === "ar" ? "ar" : "en");
+  const basePool = sentencePool(base.words, base.sentences);
+  if (!visit) {
+    const copy = { words: base.words, pool: basePool };
+    return { ...base, pool: basePool, own: null, base: copy };
+  }
+  const from = code === "en" ? base : { words, sentences };
+  const own = mapWords(from.words, from.sentences, (ar, _en, about) => visit(ar, "", about));
+  // The pool keeps the places it has in the base, so a step means the same sentence all along.
+  const ownPool = basePool.map((item) => ({
+    ...item,
+    meaning:
+      item.sentence !== undefined
+        ? own.sentences[item.sentence].meaning
+        : own.words[item.word!].example_ar,
+  }));
+  return {
+    words: base.words.map((word, i) => ({
+      ...word,
+      meaning: own.words[i].meaning || word.meaning,
+      example_ar: own.words[i].example_ar || word.example_ar,
+    })),
+    sentences: base.sentences.map((sentence, i) => ({
+      ...sentence,
+      meaning: own.sentences[i].meaning || sentence.meaning,
+    })),
+    pool: basePool.map((item, i) => ({ ...item, meaning: ownPool[i].meaning || item.meaning })),
+    own: { words: own.words, pool: ownPool },
+    base: { words: base.words, pool: basePool },
+  };
+}
+
+/** Whether a stop has a meaning in Arabic that has no English copy. */
+export function lacksEnglish(words: StopWord[], sentences: StopSentence[]): boolean {
+  const english = wordsForLearner(words, sentences, "en");
+  return (
+    english.words.some((word) => arabicText(word.meaning) || arabicText(word.example_ar)) ||
+    english.sentences.some((sentence) => arabicText(sentence.meaning))
+  );
+}
+
 /** Whether a meaning is written in Arabic letters (for its direction on the page). */
 export function arabicText(value: string): boolean {
   return /[\u0600-\u06ff]/.test(value);
@@ -430,6 +497,7 @@ export function wordOptions(
   right: number,
   random: () => number = Math.random,
   size = 4,
+  usable: (index: number) => boolean = () => true,
 ): number[] {
   const seenWord = new Set([wordKey(words[right].word)]);
   const seenMeaning = new Set([wordKey(words[right].meaning)]);
@@ -438,7 +506,7 @@ export function wordOptions(
     words.map((_, i) => i),
     random,
   )) {
-    if (index === right) continue;
+    if (index === right || !usable(index)) continue;
     const w = wordKey(words[index].word);
     const m = wordKey(words[index].meaning);
     if (seenWord.has(w) || seenMeaning.has(m)) continue;
@@ -506,6 +574,7 @@ export function sentenceOptions(
   right: number,
   random: () => number = Math.random,
   size = 4,
+  usable: (index: number) => boolean = () => true,
 ): number[] {
   const seenText = new Set([wordKey(pool[right].text)]);
   const seenMeaning = new Set([wordKey(pool[right].meaning)]);
@@ -514,7 +583,7 @@ export function sentenceOptions(
     pool.map((_, i) => i),
     random,
   )) {
-    if (index === right) continue;
+    if (index === right || !usable(index)) continue;
     const t = wordKey(pool[index].text);
     const m = wordKey(pool[index].meaning);
     if (seenText.has(t) || seenMeaning.has(m)) continue;
@@ -743,6 +812,91 @@ export function buildWordSteps(
       steps.push({ type: "speak", word });
   }
   return steps;
+}
+
+/** A step as it is shown, with the stop's words and sentences in the one language it is shown in. */
+export type StepView = { step: WordStep; words: StopWord[]; pool: PoolSentence[] };
+
+const meaningsOf = (copy: StopCopy) => ({
+  words: copy.words.map((word) => word.meaning),
+  pool: copy.pool.map((item) => item.meaning),
+});
+
+/** Whether a step shows a meaning that is not translated yet. */
+export function stepUntranslated(step: WordStep, { own, base }: LearnerStop): boolean {
+  if (!own) return false;
+  if ("sentence" in step) {
+    const shown = step.type === "sentence_meaning" ? step.options : [step.sentence];
+    return shown.some((i) => !own.pool[i].meaning);
+  }
+  const shown =
+    step.type === "match" ? step.words : step.type === "meaning" ? step.options : [step.word];
+  if (shown.some((i) => !own.words[i].meaning)) return true;
+  return (
+    (step.type === "learn" || step.type === "blank") &&
+    Boolean(base.words[step.word].example_ar) &&
+    !own.words[step.word].example_ar
+  );
+}
+
+/**
+ * A step the learner is about to see, with what is translated by now. The round was put together
+ * from the meanings there were then: two words can turn out to read the same in the learner's
+ * language, and one can be left without a translation. So the choices of a question are all in one
+ * language and all different (picked again if they have to be, the right one always among them), and
+ * a match leaves out a tile that would read like another.
+ */
+export function stepForLearner(
+  step: WordStep,
+  stop: LearnerStop,
+  random: () => number = Math.random,
+): StepView {
+  const { own, base, words, pool } = stop;
+  if (!own) return { step, words, pool };
+  const different = (texts: string[], list: number[]) =>
+    new Set(list.map((i) => wordKey(texts[i]))).size === list.length;
+
+  if (step.type === "reverse" || step.type === "blank") {
+    const texts = words.map((word) => word.meaning);
+    const options = different(texts, step.options)
+      ? step.options
+      : wordOptions(words, step.word, random);
+    return { step: { ...step, options }, words, pool };
+  }
+
+  for (const copy of [own, base]) {
+    const texts = meaningsOf(copy);
+    // The base can hold English beside Arabic: then only what is written like the right one.
+    const usable = (list: string[], like: number) => (i: number) =>
+      Boolean(list[i]) && (copy === own || arabicText(list[i]) === arabicText(list[like]));
+    const shown = { words: copy.words, pool: copy.pool };
+    if (step.type === "meaning" || step.type === "sentence_meaning") {
+      const asked = step.type === "meaning";
+      const list = asked ? texts.words : texts.pool;
+      const right = "word" in step ? step.word : step.sentence;
+      if (!list[right]) continue;
+      const fits = usable(list, right);
+      const options =
+        step.options.every(fits) && different(list, step.options)
+          ? step.options
+          : asked
+            ? wordOptions(copy.words, right, random, 4, fits)
+            : sentenceOptions(copy.pool, right, random, 4, fits);
+      if (options.length >= Math.min(3, step.options.length))
+        return { step: { ...step, options }, ...shown };
+    } else if (step.type === "match") {
+      const seen = new Set<string>();
+      const first = step.words.find((i) => texts.words[i]);
+      if (first === undefined) continue;
+      const group = step.words.filter((i) => {
+        const key = wordKey(texts.words[i]);
+        return usable(texts.words, first)(i) && !seen.has(key) && Boolean(seen.add(key));
+      });
+      if (group.length >= Math.min(3, step.words.length))
+        return { step: { ...step, words: group }, ...shown };
+    }
+  }
+  return { step, words, pool };
 }
 
 /** The words a step tests. */

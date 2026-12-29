@@ -83,7 +83,10 @@ test("the quick helpers clear up the one thing a beginner would wonder about", (
   });
   assert.match(request.messages[0].content, /CLEAR THE PUZZLE/);
   assert.match(request.messages[0].content, /du is for asking the other person/);
-  assert.match(request.messages[1].content, /\n! <the one thing that would still puzzle a beginner/);
+  assert.match(
+    request.messages[1].content,
+    /\n! <the one thing that would still puzzle a beginner/,
+  );
   // The biggest puzzle wins (the learner got «und» explained instead of du and ich).
   assert.match(request.messages[0].content, /beats any small linking word/);
   assert.match(request.messages[0].content, /TEACH, NEVER REPEAT/);
@@ -105,6 +108,11 @@ test("the quick helpers on Uzywa's own answer use the lesson's prompts with her 
   });
   assert.match(request.messages[1].content, /From Uzywa's own written answer/);
   assert.match(request.messages[1].content, /\| الكلمة \| المعنى \|/);
-  const lesson = textRequest({ action: "each_word", language: "automatic", quote: "x", context: "y" });
+  const lesson = textRequest({
+    action: "each_word",
+    language: "automatic",
+    quote: "x",
+    context: "y",
+  });
   assert.equal(request.messages[0].content, lesson.messages[0].content);
 });

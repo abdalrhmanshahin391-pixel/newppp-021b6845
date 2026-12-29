@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  explanationChoices,
+  spokenExplanation,
   EXPLANATION_STORAGE_KEY,
   explanationHint,
   explanationLabel,
@@ -21,9 +23,20 @@ function fakeStorage(initial: Record<string, string> = {}) {
   };
 }
 
-test("only the three offered values are accepted, anything else means automatic", () => {
+test("a call is told Arabic or English; the choices are the learner's own language and English", () => {
+  assert.equal(parseExplanationLanguage('"hi"'), "hi");
+  assert.equal(spokenExplanation("hi"), "en");
+  assert.equal(spokenExplanation("ar"), "ar");
+  assert.equal(settingsMessage("hi").data.explanationLanguage, "en");
+  assert.deepEqual(explanationChoices("ar"), ["automatic", "ar", "en"]);
+  assert.deepEqual(explanationChoices("hi"), ["automatic", "hi", "en"]);
+  assert.deepEqual(explanationChoices("en"), ["automatic", "ar", "en"]);
+  assert.equal(explanationLabel("hi", "en"), "हिन्दी");
+});
+
+test("only the languages on the list are accepted, anything else means automatic", () => {
   for (const ok of ["automatic", "ar", "en"]) assert.equal(parseExplanationLanguage(ok), ok);
-  for (const bad of ["de", "fr", "", "AR", null, undefined, 3, "{}", '["ar"]']) {
+  for (const bad of ["xx", "", "AR", null, undefined, 3, "{}", '["ar"]']) {
     assert.equal(parseExplanationLanguage(bad), "automatic", String(bad));
   }
 });

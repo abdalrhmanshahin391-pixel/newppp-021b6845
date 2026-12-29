@@ -122,6 +122,10 @@ on:
       - "scripts/japanese-books/**"
       - "supabase/japanese-books/**"
       - "drizzle/migrations/0083_books_japanese_library.sql"
+      - "scripts/build-korean-books-sql.*"
+      - "scripts/korean-books/**"
+      - "supabase/korean-books/**"
+      - "drizzle/migrations/0089_books_korean_library.sql"
       - "scripts/build-german-medical-books-sql.*"
       - "scripts/german-medical-books/**"
       - "supabase/german-medical-books/**"
@@ -195,6 +199,7 @@ jobs:
           node --test src/lib/books-armenian.test.ts
           node --test src/lib/books-japanese.test.ts
           node --test src/lib/book-japanese.test.ts
+          node --test src/lib/books-korean.test.ts
           node --test src/lib/books-german-medical.test.ts
           node --test src/lib/books-german-vocab.test.ts
           node --test src/lib/book-store.test.ts
@@ -265,7 +270,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.56.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
-            node --test src/components/rita-study/selection.browser.test.ts
+            node --test src/components/rita-study/selection.browser.test.ts src/components/rita-study/guide-patch.browser.test.ts
       - name: Every language reaches the menus after a page load, in a real browser
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \

@@ -10,8 +10,11 @@ import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { wordLessonAnswer } from "@/lib/book-word-lesson";
 import { MAX_PRACTICE_QUOTE } from "@/lib/free-talk-emith";
-import { explainsInEnglish, MAX_TALK_CONTEXT, talkExplainRequest } from "@/lib/free-talk-explain";
+import { fixedWords, inAnswerLanguage } from "@/lib/book-helper-prompt";
+import { boardCardLine, boardExplainRequest, talkAnswerCode } from "@/lib/free-talk-board-prompts";
+import { MAX_TALK_CONTEXT } from "@/lib/free-talk-explain";
 import { MAX_CONTEXT_CHARS } from "@/lib/study/study-resolve";
+import { ExplanationCode, LearnerCode } from "@/lib/translate/answer-language";
 import {
   askPracticeModel,
   cleanMcqs,
@@ -33,17 +36,12 @@ const BoardInput = z.object({
   context: z.string().max(MAX_CONTEXT_CHARS).default(""),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),
-  /** The learner's own language (Settings): meanings and questions in English for "en". */
-  learner: z.enum(["ar", "en"]).optional(),
+  /** The learner's own language (Settings): what meanings and questions are in. */
+  learner: LearnerCode.optional(),
 });
 
 type Failure = { ok: false; code: string; message: string };
 
-/** The board's own card rule, with the meaning in the learner's language. */
-function boardCardLine(learner: "ar" | "en" | undefined): string {
-  const meaning = learner === "en" ? "its meaning in English" : "its Arabic meaning";
-  return `\nFor this grammar board a rule itself can be a card, even without examples. Copy the selected rule or key term on the front and explain its use on the back. When the board pairs Arabic with the language being learned (a table with an Arabic column), the front is always the side in the language being learned and the back ${meaning}: never an Arabic phrase on the front.`;
-}
 export type BoardCardsResult = { ok: true; cards: StudyCard[] } | Failure;
 export type BoardMcqResult = { ok: true; questions: StudyMcq[] } | Failure;
 
@@ -100,7 +98,7 @@ const ExplainInput = BoardInput.pick({ quote: true, learner: true }).extend({
   list: z.boolean().default(false),
   context: z.string().max(MAX_TALK_CONTEXT).default(""),
   /** The language chosen on the wheel. */
-  language: z.enum(["automatic", "ar", "en"]).default("automatic"),
+  language: ExplanationCode.default("automatic"),
 });
 export type BoardExplainResult = { ok: true; text: string } | Failure;
 
@@ -118,7 +116,7 @@ export const boardExplain = createServerFn({ method: "POST" })
     const failed = (en: string, ar: string): Failure => ({
       ok: false,
       code: "failed",
-      message: data.learner === "en" ? en : ar,
+      message: data.learner && data.learner !== "ar" ? en : ar,
     });
     const key = await practiceKey();
     if (!key)
@@ -137,7 +135,7 @@ export const boardExplain = createServerFn({ method: "POST" })
         const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
           method: "POST",
           headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-          body: JSON.stringify(talkExplainRequest(data)),
+          body: JSON.stringify(boardExplainRequest(data)),
           signal: AbortSignal.timeout(15_000),
         });
         if (response.status === 429)
@@ -147,11 +145,12 @@ export const boardExplain = createServerFn({ method: "POST" })
           );
         if (!response.ok) return late;
         const json = await response.json();
+        const code = talkAnswerCode(data.language, data.learner);
         const text = wordLessonAnswer(
-          String(json?.choices?.[0]?.message?.content ?? "").trim(),
+          inAnswerLanguage(String(json?.choices?.[0]?.message?.content ?? "").trim(), code) ?? "",
           data.quote,
-          explainsInEnglish(data.language, data.learner),
-          { list: data.list, mixed: data.learner === "en" },
+          fixedWords(code),
+          { list: data.list, mixed: Boolean(data.learner && data.learner !== "ar") },
         );
         return text ? { ok: true, text: text.slice(0, 8000) } : late;
       } catch {

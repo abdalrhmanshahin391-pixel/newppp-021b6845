@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useServerFn } from "@tanstack/react-start";
+import { Link } from "@tanstack/react-router";
 import { Gauge, Loader2, Snail, Square, Target, Volume2, X, Zap } from "lucide-react";
 import { explainPhrase } from "@/lib/rita-phrase.functions";
 import { ttsHeaders } from "@/lib/tts-auth";
@@ -21,12 +21,16 @@ import {
 } from "@/lib/rita-phrase";
 import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
 import type { LearningItem } from "@/lib/rita-learning";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useEmithServerFn } from "@/hooks/useEmithServerFn";
+import { DEVICE_VOICE, useStudioVoice } from "@/hooks/useStudioVoice";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
+import { languageAttributes } from "@/lib/translate/answer-language";
 
 /** The failure in the learner's language (the Arabic wording comes from rita-phrase). */
 function failureText(reason: string): string {
-  if (currentLearnerLanguage() !== "en") return explainFailureText(reason);
+  if (currentSpokenLanguage() === "ar") return explainFailureText(reason);
+  if (reason === "used") return "Your Emith requests are used up.";
   if (reason === "rate_limited" || reason === "gateway_429")
     return "Too many requests right now. Wait a minute and try again.";
   return "The meaning didn't load.";
@@ -45,7 +49,7 @@ function StyleIcon({ style }: { style: PronounceStyle }) {
 }
 
 /**
- * The "tap a word" window: the phrase, its Arabic meaning, how it sounds, and
+ * The "tap a word" window: the phrase, its meaning, how it sounds, and
  * three ways to hear it. Everything is fetched once per device (see phrase-cache).
  * `onPlayingChange` lets the page mute the microphone while a clip plays.
  */
@@ -72,13 +76,16 @@ export function PhraseDialog({
   /** Called once, the moment the meaning shows (Uzywa's recorded line plays then). */
   onReady?: () => void;
 }) {
-  const explainFn = useServerFn(explainPhrase);
+  // Without a plan the meaning takes Emith requests: the counter is read again after each one.
+  const explainFn = useEmithServerFn(explainPhrase);
+  const studioVoice = useStudioVoice();
   const readyRef = useRef(onReady);
   readyRef.current = onReady;
   const text = cleanPhrase(phrase);
-  // An English learner's meanings are in English, so they are kept apart from the Arabic ones.
-  const english = currentLearnerLanguage() === "en";
-  const scope = `${english ? "en|" : ""}${learning ? `${learning}|` : ""}`;
+  // Meanings are in the learner's own language; those of each one are kept apart from the Arabic ones.
+  const learner = currentSpokenLanguage();
+  const written = languageAttributes(learner);
+  const scope = `${learner === "ar" ? "" : `${learner}|`}${learning ? `${learning}|` : ""}`;
   const cacheContext = scope ? `${scope}${context ?? ""}` : context;
   const [explanation, setExplanation] = useState<PhraseExplanation | null>(() =>
     cachedExplanation(text, cacheContext),
@@ -136,7 +143,7 @@ export function PhraseDialog({
       data: {
         text,
         context: context || undefined,
-        learner: english ? "en" : undefined,
+        learner: learner === "ar" ? undefined : learner,
         learning,
       },
     })
@@ -156,7 +163,7 @@ export function PhraseDialog({
     return () => {
       cancelled = true;
     };
-  }, [explainFn, text, context, cacheContext, english, learning, attempt]);
+  }, [explainFn, text, context, cacheContext, learner, learning, attempt]);
 
   // In a French, Spanish, Armenian, Japanese or Korean lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
@@ -205,24 +212,22 @@ export function PhraseDialog({
       setBusy(style);
       setPlaying(null);
       stopPhraseAudio();
-      if (course) {
-        const spoken = await speakPhrase(
-          text,
-          COURSE_LANGUAGES[course].speech,
-          style === "fast" ? 0.95 : 0.7,
-          () => {
-            setBusy(null);
-            setPlaying(style);
-            onPlayingChange?.(true);
-          },
-        );
+      const sayOnDevice = async (tag: string) => {
+        const spoken = await speakPhrase(text, tag, style === "fast" ? 0.95 : 0.7, () => {
+          setBusy(null);
+          setPlaying(style);
+          onPlayingChange?.(true);
+        });
         if (mine !== token.current) return;
         setBusy(null);
         setPlaying(null);
         if (!spoken) setAudioError(true);
         onPlayingChange?.(false);
-        return;
-      }
+      };
+      if (course) return sayOnDevice(COURSE_LANGUAGES[course].speech);
+      // The studio voice comes with a plan; without one the device says it.
+      let device = !studioVoice();
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       const url = await getPhraseAudio(text, lang, style, async () => {
         const headers = await ttsHeaders();
         if (!headers) return null;
@@ -232,9 +237,11 @@ export function PhraseDialog({
           headers,
           body: JSON.stringify({ text, lang, style }),
         });
+        device = response.status === 402;
         return response.ok ? response.blob() : null;
       });
       if (mine !== token.current) return; // a newer tap or closing won
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(null);
       if (!url) {
         setAudioError(true);
@@ -248,7 +255,7 @@ export function PhraseDialog({
       if (!played) setAudioError(true);
       onPlayingChange?.(false);
     },
-    [course, lang, onPlayingChange, text],
+    [course, lang, onPlayingChange, studioVoice, text],
   );
 
   if (compact)
@@ -284,18 +291,28 @@ export function PhraseDialog({
             </p>
           ) : failed ? (
             <p className="st-meaning-muted">
-              {lt("تعذّر تحميل المعنى.", "The meaning didn't load.")}{" "}
-              <button
-                type="button"
-                className="st-meaning-retry"
-                onClick={() => setAttempt((count) => count + 1)}
-              >
-                {lt("جرّب مرة ثانية", "Try again")}
-              </button>
+              {failReason === "used"
+                ? failureText(failReason)
+                : lt("تعذّر تحميل المعنى.", "The meaning didn't load.")}{" "}
+              {failReason === "used" ? (
+                <Link to="/pricing" className="st-meaning-retry">
+                  {lt("شوف الخطط", "See the plans")}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="st-meaning-retry"
+                  onClick={() => setAttempt((count) => count + 1)}
+                >
+                  {lt("جرّب مرة ثانية", "Try again")}
+                </button>
+              )}
             </p>
           ) : explanation ? (
             <>
-              <p className="st-meaning-translation">{explanation.translation_ar}</p>
+              <p className="st-meaning-translation" {...written}>
+                {explanation.translation_ar}
+              </p>
               <p className="st-meaning-muted">
                 {lt("المعنى بهالجملة", "The meaning in this sentence")}
               </p>
@@ -383,22 +400,30 @@ export function PhraseDialog({
           {!loading && failed && (
             <p className="text-[16px] text-[var(--pp-accent-text)]">
               {failureText(failReason)}{" "}
-              <button
-                type="button"
-                className="font-bold underline"
-                onClick={() => setAttempt((count) => count + 1)}
-              >
-                {lt("حاول مجددًا", "Try again")}
-              </button>
+              {failReason === "used" ? (
+                <Link to="/pricing" className="font-bold underline">
+                  {lt("شوف الخطط", "See the plans")}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="font-bold underline"
+                  onClick={() => setAttempt((count) => count + 1)}
+                >
+                  {lt("حاول مجددًا", "Try again")}
+                </button>
+              )}
             </p>
           )}
           {!loading && explanation && (
             <div className="space-y-2">
-              <p className="text-[22px] font-bold leading-8">{explanation.translation_ar}</p>
+              <p {...written} className="text-[22px] font-bold leading-8">
+                {explanation.translation_ar}
+              </p>
               {explanation.pronunciation_ar && (
                 <p className="text-[16px] text-[var(--pp-muted)]">
                   {lt("النطق:", "Sounds like:")}{" "}
-                  <span className="font-semibold text-[var(--pp-ink)]">
+                  <span {...written} className="font-semibold text-[var(--pp-ink)]">
                     {explanation.pronunciation_ar}
                   </span>
                 </p>
@@ -412,7 +437,9 @@ export function PhraseDialog({
                 </p>
               )}
               {explanation.tip_ar && (
-                <p className="text-[14px] leading-6 text-[var(--pp-muted)]">{explanation.tip_ar}</p>
+                <p {...written} className="text-[14px] leading-6 text-[var(--pp-muted)]">
+                  {explanation.tip_ar}
+                </p>
               )}
             </div>
           )}

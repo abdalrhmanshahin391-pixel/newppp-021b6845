@@ -1,7 +1,9 @@
 import { useId, type CSSProperties } from "react";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { spokenLanguage } from "@/lib/translate/languages";
 import {
-  EXPLANATION_LANGUAGES,
+  explanationChoices,
   explanationHint,
   explanationLabel,
   nextExplanationIndex,
@@ -10,11 +12,29 @@ import {
 
 type Ui = "en" | "ar";
 
+/** A long name ("Português (Portugal)") goes on two smaller lines instead of out of its button. */
+const LONG: CSSProperties = {
+  minWidth: 0,
+  fontSize: 13,
+  lineHeight: 1.2,
+  whiteSpace: "normal",
+  overflowWrap: "anywhere",
+};
+
+/** Calls are in Arabic or English, whatever language the learner reads the explanations in. */
+function hintFor(value: ExplanationLanguage, ui: Ui, live: boolean): string {
+  const language = spokenLanguage(value);
+  if (!language || value === "ar" || value === "en") return explanationHint(value, ui, live);
+  return ui === "ar"
+    ? `الشرح المكتوب بلغة ${language.native}. بالمكالمات يوزيوا بتحكي إنجليزي.`
+    : `Written explanations are in ${language.en}. In calls, Uzywa speaks English.`;
+}
+
 /**
- * "Uzywa explains in": Arabic, English, or like the learner speaks. A radio group of three, so it
- * works with the keyboard (arrows move, the choice follows focus) and reads well to a screen
- * reader. During a conversation the choice reaches Uzywa straight away; the page's own words tell
- * the learner it applies from her next answer.
+ * "Uzywa explains in": like the learner speaks, the learner's own language («لغتك»), or English. A
+ * radio group of two or three, so it works with the keyboard (arrows move, the choice follows
+ * focus) and reads well to a screen reader. During a conversation the choice reaches Uzywa straight
+ * away; the page's own words tell the learner it applies from her next answer.
  *
  * `segmented` (the free conversation): one track with a black pill that slides under the choice.
  */
@@ -32,6 +52,10 @@ export function ExplanationLanguageControl({
 }) {
   const segmented = variant === "segmented";
   const { value, setValue } = useExplanationLanguage();
+  const { code } = useLearnerLanguage();
+  const choices = explanationChoices(code);
+  // A choice from before the learner changed their language may not be one of these.
+  const at = choices.indexOf(value);
   const labelId = useId();
   const hintId = useId();
 
@@ -42,10 +66,15 @@ export function ExplanationLanguageControl({
   }
 
   function onKeyDown(event: React.KeyboardEvent<HTMLButtonElement>, index: number) {
-    const target = nextExplanationIndex(index, event.key, document.documentElement.dir === "rtl");
+    const target = nextExplanationIndex(
+      index,
+      event.key,
+      document.documentElement.dir === "rtl",
+      choices.length,
+    );
     if (target === null) return;
     event.preventDefault();
-    const next = EXPLANATION_LANGUAGES[target];
+    const next = choices[target];
     choose(next);
     const group = event.currentTarget.parentElement;
     window.requestAnimationFrame(() =>
@@ -69,20 +98,31 @@ export function ExplanationLanguageControl({
         className={segmented ? "xl-seg" : "rita-choice mt-2"}
         style={
           segmented
-            ? ({ "--xl-at": EXPLANATION_LANGUAGES.indexOf(value) } as CSSProperties)
+            ? ({
+                "--xl-at": at,
+                gridTemplateColumns: `repeat(${choices.length}, minmax(0, 1fr))`,
+              } as CSSProperties)
             : undefined
         }
       >
-        {segmented && <span className="xl-seg-pill" aria-hidden="true" />}
-        {EXPLANATION_LANGUAGES.map((option, index) => (
+        {segmented && at >= 0 && (
+          <span
+            className="xl-seg-pill"
+            aria-hidden="true"
+            style={{ width: `calc((100% - 8px) / ${choices.length})` }}
+          />
+        )}
+        {choices.map((option, index) => (
           <button
             key={option}
             type="button"
             role="radio"
             data-value={option}
             aria-checked={value === option}
-            tabIndex={value === option ? 0 : -1}
+            tabIndex={index === Math.max(0, at) ? 0 : -1}
             lang={option === "automatic" ? ui : option}
+            dir="auto"
+            style={explanationLabel(option, ui).length > 12 ? LONG : undefined}
             onClick={() => choose(option)}
             onKeyDown={(event) => onKeyDown(event, index)}
           >
@@ -99,7 +139,7 @@ export function ExplanationLanguageControl({
           segmented ? "xl-seg-hint" : "mt-2 text-[14px] leading-[1.4] text-[var(--pp-muted)]"
         }
       >
-        {explanationHint(value, ui, live)}
+        {hintFor(value, ui, live)}
       </p>
     </div>
   );
