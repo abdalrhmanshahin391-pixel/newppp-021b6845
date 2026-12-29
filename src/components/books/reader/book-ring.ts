@@ -62,7 +62,7 @@ export function bookActions(quote: string): StudyAction[] {
       (action) =>
         BOOK_TOOLS.includes(action) &&
         (action !== "meaning" ||
-          ((/[A-Za-zÀ-ÿԱ-և]/.test(quote) || hasJapanese(quote)) &&
+          ((/[A-Za-zÀ-ÿԱ-և\u3131-\u318e\uac00-\ud7a3]/.test(quote) || hasJapanese(quote)) &&
             quote.length <= MAX_PHRASE_CHARS)),
     ),
     // A long paragraph still makes cards (its important words or its sentences), and a short

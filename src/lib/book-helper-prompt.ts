@@ -99,6 +99,13 @@ ${action === "gist" ? wordLessonRules(language === "en", oneWord) : BOOK_BEGINNE
 /** What a beginner cannot see in a Japanese word, said only when the selection is Japanese. */
 const JAPANESE_WORDS = `\nThe book is in Japanese. A word written with kanji: start its <meaning> with how it is read here, in hiragana, in brackets, then the meaning. A particle (は, が, を, に, で, へ, と, も, の, か, ね, よ): say in brackets what it does, in 1 to 4 easy words.`;
 
+/** The same for Korean, whose nouns carry their particle and whose verbs hide their dictionary form. */
+const KOREAN_WORDS = `\nThe book is in Korean. A verb or an adjective: start its <meaning> with its dictionary form (ending in 다), in brackets, then what it means here, with its time (갔어요: (가다) went). A noun with a particle written onto it (은, 는, 이, 가, 을, 를, 에, 에서, 에게, 한테, 와, 과, 하고, 으로, 도, 만, 의): give the noun's meaning, then say in brackets what the particle does, in 1 to 4 easy words.`;
+
+/** What a selection in one of these languages adds to «فهّمني», or nothing. */
+const wordNotes = (text: string): string =>
+  isJapanese(text) ? JAPANESE_WORDS : /[\uac00-\ud7a3]/.test(text) ? KOREAN_WORDS : "";
+
 /** How much of the page around the selection «فهّمني» sends, only to settle which meaning is meant. */
 const NEARBY_CHARS = 300;
 
@@ -166,7 +173,7 @@ export function bookHelperRequest(input: {
         system(lesson.words.length === 1),
         {
           role: "user",
-          content: `NEARBY TEXT (only to show which meaning is right):\n${nearbyText(lesson.text, input.context, NEARBY_CHARS)}\n\nSelected text (teach only this): «${lesson.text}»\nANSWER SKELETON:\n${wordLessonSkeleton(lesson)}${isJapanese(lesson.text) ? JAPANESE_WORDS : ""}`,
+          content: `NEARBY TEXT (only to show which meaning is right):\n${nearbyText(lesson.text, input.context, NEARBY_CHARS)}\n\nSelected text (teach only this): «${lesson.text}»\nANSWER SKELETON:\n${wordLessonSkeleton(lesson)}${wordNotes(lesson.text)}`,
         },
       ],
     };
