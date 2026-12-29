@@ -1,6 +1,8 @@
 // Tells the page when a turn is too short or too "thinking" to deserve a filler sound.
 // A filler such as "مم…" right after "خلص" or "أمم…" would be the wrong human reaction.
 
+import { countWords } from "../../lib/japanese.ts";
+
 const SHORT_WORDS = new Set([
   "خلص",
   "خلاص",
@@ -46,6 +48,14 @@ const SHORT_WORDS = new Set([
   "nein",
   "äh",
   "ähm",
+  "はい",
+  "うん",
+  "いいえ",
+  "えーと",
+  "네",
+  "예",
+  "아니요",
+  "음",
 ]);
 
 function words(text: string): string[] {
@@ -62,6 +72,7 @@ function words(text: string): string[] {
 export function skipsFiller(text: string): boolean {
   const parts = words(text);
   if (parts.length === 0) return true;
-  if (parts.length >= 4) return false;
+  // Japanese has no spaces between its words.
+  if (Math.max(parts.length, countWords(text)) >= 4) return false;
   return parts.every((part) => SHORT_WORDS.has(part)) || parts.length < 2;
 }

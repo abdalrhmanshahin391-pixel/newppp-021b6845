@@ -8,6 +8,8 @@ const FILLERS = {
   de: ["Mhm…", "Okay…", "Lass mich kurz überlegen."],
   fr: ["Mmh…", "D'accord…", "Voyons voir…"],
   es: ["Mmm…", "Vale…", "A ver…"],
+  ja: ["うーん…", "そうですね…", "ええと…"],
+  ko: ["음…", "그렇군요…", "잠깐만요…"],
 } as const;
 
 function decodeBase64(value: string) {

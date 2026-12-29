@@ -84,6 +84,16 @@ export function holdsJapanese(text: string, part: string): boolean {
   return flat(text).includes(flat(part));
 }
 
+const JAPANESE_SIGN = new RegExp(`[${JAPANESE}、。？！「」『』]`);
+
+/** Two pieces of speech as one line: with a space between them, but none inside Japanese. */
+export function joinSpeech(before: string, after: string): string {
+  const [first, second] = [before.trim(), after.trim()];
+  if (!first || !second) return first || second;
+  const inside = JAPANESE_SIGN.test(first.at(-1)!) && JAPANESE_SIGN.test(second[0]);
+  return `${first}${inside ? "" : " "}${second}`;
+}
+
 /** The phrases of a sentence, the pieces a learner puts in order. */
 export function japanesePhrases(sentence: string): string[] {
   return sentence

@@ -6,6 +6,7 @@
  * A turn passes only when every sample passes: Uzywa's replies vary from run to run, so one good
  * sample is luck. Some good and some bad is reported as "flaky" and is not a fix.
  */
+import { COURSE_LANGUAGE_CODES, COURSE_LANGUAGES } from "./course-language.ts";
 import type { DialectIssue, Fact, Ledger, ReviewMessage, Winner } from "./rita-review.ts";
 
 export const MAX_REPLAY_CASES = 6;
@@ -34,8 +35,7 @@ const LANGUAGE_NAMES: Record<string, string> = {
   de: "German",
   en: "English",
   ar: "Arabic",
-  fr: "French",
-  es: "Spanish",
+  ...Object.fromEntries(COURSE_LANGUAGE_CODES.map((code) => [code, COURSE_LANGUAGES[code].name])),
 };
 
 /** The session's own language setting when it started (what the worker was given as "language"). */

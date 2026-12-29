@@ -6,6 +6,7 @@
 // A word appears whole, at the moment it is said, with a short fade (chat-reveal.css). Words are
 // never cut into pieces (that would break Arabic's joined shapes) and never drawn half way.
 
+import { japaneseText, japaneseWords, joinSpeech } from "../../lib/japanese.ts";
 import { parseParagraph, splitParagraphs, textDirection, type TextDirection } from "./chat-text.ts";
 
 /** One piece that appears at once: a word (with the space after it) or a whole foreign chip. */
@@ -21,7 +22,10 @@ export type RevealToken = {
   words: string[];
 };
 
-/** Arabic marks, the stretching line and letter variants do not make a different word. */
+/**
+ * Arabic marks, the stretching line and letter variants do not make a different word. Japanese has no
+ * spaces and the voice reports it in pieces of any length, so each of its letters counts by itself.
+ */
 export function speechWords(text: string): string[] {
   return text
     .normalize("NFKC")
@@ -30,9 +34,23 @@ export function speechWords(text: string): string[] {
     .replace(/[أإآٱ]/g, "ا")
     .replace(/ى/g, "ي")
     .replace(/ة/g, "ه")
+    .replace(/[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/g, " $& ")
     .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .split(/\s+/)
     .filter(Boolean);
+}
+
+/** A piece with no spaces in it, cut into its Japanese words; the marks after a word stay with it. */
+function cutJapanese(piece: string): string[] {
+  const out: string[] = [];
+  let from = 0;
+  for (const { end } of japaneseWords(piece)) {
+    const to = end + (/^[^\p{L}\p{N}\s「『（]*/u.exec(piece.slice(end))?.[0].length ?? 0);
+    if (to > from) out.push(piece.slice(from, to));
+    from = Math.max(from, to);
+  }
+  if (from < piece.length) out.push((out.pop() ?? "") + piece.slice(from));
+  return out;
 }
 
 /**
@@ -63,7 +81,9 @@ export function revealTokens(text: string): RevealToken[] {
         continue;
       }
       // Each word keeps the spaces after it; spaces before the first word go with that word.
-      const pieces = segment.value.match(/\s*\S+\s*|\s+/g) ?? [];
+      const pieces = (segment.value.match(/\s*\S+\s*|\s+/g) ?? []).flatMap((piece) =>
+        japaneseText(piece) ? cutJapanese(piece) : [piece],
+      );
       for (const piece of pieces) {
         tokens.push({
           paragraph: paragraphIndex,
@@ -237,5 +257,5 @@ export function spokenSoFar(
   if (data.spoken !== true || typeof data.text !== "string") return null;
   const word = data.text.trim();
   if (!word) return null;
-  return before.trim() ? `${before.trim()} ${word}` : word;
+  return joinSpeech(before, word);
 }

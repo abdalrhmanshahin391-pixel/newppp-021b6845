@@ -128,3 +128,11 @@ test("after a pause the live words grow the learner's open bubble, never a secon
   assert.deepEqual(liveCaption("Und du?", merged, "", merged.text), { joined: null, line: "Und du?" });
   assert.deepEqual(liveCaption("  ", open, "t1", open.text), { joined: null, line: null });
 });
+
+test("pieces of one Japanese line join without a space, other lines with one", () => {
+  const turn = (id: string, text: string) => ({ id, role: "you" as const, text });
+  assert.equal(groupTurns([turn("a", "昨日、"), turn("b", "友達と")])[0].text, "昨日、友達と");
+  assert.equal(groupTurns([turn("a", "어제"), turn("b", "친구하고")])[0].text, "어제 친구하고");
+  assert.equal(liveCaption("友達と", turn("a", "昨日、"), "a", "").joined, "昨日、友達と");
+  assert.equal(liveCaption("友達と", turn("a", "昨日、友達と"), "a", "").joined, null);
+});

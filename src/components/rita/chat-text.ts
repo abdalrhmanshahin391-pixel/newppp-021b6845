@@ -2,6 +2,8 @@
 // split into plain words, bold words and foreign-language words. Pure functions,
 // no React, so the rules can be tested on their own.
 
+import { joinSpeech } from "../../lib/japanese.ts";
+
 export type TextDirection = "rtl" | "ltr";
 export type ChatSegment =
   | { kind: "text"; value: string }
@@ -122,6 +124,8 @@ export type ChatTurn = { id: string; role: "you" | "rita"; text: string };
 const spokenWords = (text: string) =>
   text
     .toLowerCase()
+    // Japanese has no spaces between its words: each letter counts by itself.
+    .replace(/[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/g, " $& ")
     .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .split(/\s+/)
     .filter(Boolean);
@@ -147,7 +151,7 @@ export function liveCaption(
       live.length > 0 &&
       live.length <= turn.length &&
       live.every((word, i) => word === turn[turn.length - live.length + i]);
-    return { joined: already ? null : `${lastTurn.text.trim()} ${clean}`, line: null };
+    return { joined: already ? null : joinSpeech(lastTurn.text, clean), line: null };
   }
   return { joined: null, line: showCaption(clean, lastYouText) ? clean : null };
 }
@@ -161,7 +165,7 @@ export function groupTurns<T extends ChatTurn>(messages: T[]): T[] {
   for (const message of messages) {
     const last = out[out.length - 1];
     if (last && last.role === "you" && message.role === "you") {
-      out[out.length - 1] = { ...last, text: `${last.text.trim()} ${message.text.trim()}`.trim() };
+      out[out.length - 1] = { ...last, text: joinSpeech(last.text, message.text) };
     } else {
       out.push(message);
     }

@@ -34,3 +34,10 @@ test("a short real question is not mistaken for a command", () => {
   assert.equal(skipsFiller("شو يعني هاي"), false);
   assert.equal(skipsFiller("Was ist das?"), false);
 });
+
+test("a Japanese or Korean line is long by its words, not by its spaces", () => {
+  assert.equal(skipsFiller("昨日、友達と映画を見ました。"), false);
+  assert.equal(skipsFiller("はい"), true);
+  assert.equal(skipsFiller("네"), true);
+  assert.equal(skipsFiller("어제 친구하고 영화를 봤어요"), false);
+});
