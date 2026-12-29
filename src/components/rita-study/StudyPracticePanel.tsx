@@ -11,7 +11,8 @@ import {
 } from "lucide-react";
 import type { PracticeAction } from "@/lib/study/study-actions";
 import { learnerText as lt } from "@/lib/learner-language";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentLearnerLanguage, currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
+import { languageAttributes } from "@/lib/translate/answer-language";
 import {
   PRACTICE_NOTE,
   PRACTICE_NOTE_EN,
@@ -46,6 +47,15 @@ export type PracticeView = {
   styles?: CardStyle[];
   counts?: Partial<Record<CardStyle, number>>;
 };
+
+/**
+ * How a text in the learner's own language reads. Arabic and English are left to their letters; a
+ * line of another language may open with a German word, so it says its direction itself.
+ */
+function ownText(): { dir: "auto" | "rtl" | "ltr"; lang?: string } {
+  const code = currentSpokenLanguage();
+  return code === "ar" || code === "en" ? { dir: "auto" } : languageAttributes(code);
+}
 
 /** The practice in a dialog (the book reader). The lesson page shows the same body in its window. */
 export function StudyPracticePanel({
@@ -433,7 +443,7 @@ function Cards({
             </span>
             <span className="st-face st-face-back" aria-hidden={!revealed}>
               <small>{lt("المعنى", "Meaning")}</small>
-              <b dir="auto">{card.back}</b>
+              <b {...ownText()}>{card.back}</b>
               {card.note && (
                 <q dir="auto" className="st-face-note">
                   {card.note}
@@ -565,7 +575,7 @@ function Questions({
         </ol>
       </div>
       <fieldset className="st-practice-question">
-        <legend dir="auto">{question.question}</legend>
+        <legend {...ownText()}>{question.question}</legend>
         <div className="st-practice-options">
           {question.options.map((option, optionIndex) => {
             const state = !answered
@@ -635,7 +645,7 @@ function Questions({
           {question.why && (
             <div className="st-quiz-reason">
               <span className="st-quiz-label">{lt("ليش؟", "Why?")}</span>
-              <p dir="auto">{question.why}</p>
+              <p {...ownText()}>{question.why}</p>
             </div>
           )}
           {wrongReason && (
@@ -646,7 +656,7 @@ function Questions({
                   `Why is "${question.options[chosen]}" wrong?`,
                 )}
               </span>
-              <p dir="auto">{wrongReason}</p>
+              <p {...ownText()}>{wrongReason}</p>
             </div>
           )}
           {onExplain && (

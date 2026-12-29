@@ -19,7 +19,8 @@ import { decodePicture, readyPicture } from "@/lib/book-pictures";
 import { SETTLE_MS, base64ToBytes } from "@/lib/books-reader";
 import { hasJapanese } from "@/lib/book-japanese";
 import type { HighlightColor } from "@/lib/book-highlights";
-import type { ArabicBlock } from "@/lib/book-page-translation";
+import type { PageBlock } from "@/lib/book-page-translation";
+import { languageAttributes } from "@/lib/translate/answer-language";
 import { layerRange } from "./highlight-layer";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 
@@ -71,10 +72,12 @@ function lineBoxes(
   }));
 }
 
-/** «ترجم الصفحة»: the page in Arabic, being translated or ready. */
-export type PageArabic = { status: "loading" } | { status: "ready"; blocks: ArabicBlock[] };
+/** «ترجم الصفحة»: the page in the learner's language (`language`), being translated or ready. */
+export type PageTranslated = { language: string } & (
+  { status: "loading" } | { status: "ready"; blocks: PageBlock[] }
+);
 
-/** Font sizes tried for the Arabic page (parts of the page width), largest first, until it fits. */
+/** Font sizes tried for the translated page (parts of the page width), largest first, until it fits. */
 const ARABIC_SIZES = [3.2, 3, 2.8, 2.6, 2.45, 2.3, 2.15, 2, 1.9];
 
 /** A highlight on this page, placed in its layer text (see src/lib/book-highlights.ts). */
@@ -111,8 +114,8 @@ export const BookPageView = forwardRef<
     onMark?: (id: string) => void;
     /** The page's outer side, where note marks sit (the book's reading direction decides). */
     marksSide?: "left" | "right";
-    /** The page in Arabic, shown over the printed one (null: the printed page). */
-    arabic?: PageArabic | null;
+    /** The page translated, shown over the printed one (null: the printed page). */
+    translated?: PageTranslated | null;
   }
 >(function BookPageView(
   {
@@ -129,7 +132,7 @@ export const BookPageView = forwardRef<
     marks,
     onMark,
     marksSide = "right",
-    arabic = null,
+    translated = null,
   },
   textRef,
 ) {
@@ -373,20 +376,21 @@ export const BookPageView = forwardRef<
   }, [marksKey, shown, pieces]);
   const pins = paint.pins;
 
-  // The Arabic page: the largest size at which it fits the page; past the smallest, it scrolls.
+  // The translated page: the largest size at which it fits the page; past the smallest, it scrolls.
   // Sizes are parts of the page width, so zooming keeps the fit.
-  const arabicBody = useRef<HTMLDivElement | null>(null);
-  const arabicBlocks = arabic?.status === "ready" ? arabic.blocks : null;
+  const translatedBody = useRef<HTMLDivElement | null>(null);
+  const blocks = translated?.status === "ready" ? translated.blocks : null;
+  const written = languageAttributes(translated?.language ?? "ar");
   useIsoLayoutEffect(() => {
-    const el = arabicBody.current;
-    if (!el || !arabicBlocks) return;
+    const el = translatedBody.current;
+    if (!el || !blocks) return;
     el.classList.remove("is-scroll");
     for (const size of ARABIC_SIZES) {
       el.style.setProperty("--ar-size", String(size));
       if (el.scrollHeight <= el.clientHeight + 1) return;
     }
     el.classList.add("is-scroll");
-  }, [arabicBlocks]);
+  }, [blocks]);
 
   const problem =
     failed || (pictureFailed ? t("I couldn't open the page", "ما قدرت أفتح الصفحة") : "");
@@ -487,8 +491,8 @@ export const BookPageView = forwardRef<
             <StickyNote size={13} aria-hidden="true" />
           </button>
         ))}
-      {arabic?.status === "loading" && (
-        <div className="bkr-ar is-loading" dir="rtl" role="status">
+      {translated?.status === "loading" && (
+        <div className="bkr-ar is-loading" dir={written.dir} role="status">
           <p className="bkr-ar-wait" dir={ui === "ar" ? "rtl" : "ltr"}>
             {t("Uzywa is translating the page…", "يوزيوا عم تترجم الصفحة…")}
           </p>
@@ -499,10 +503,10 @@ export const BookPageView = forwardRef<
           </div>
         </div>
       )}
-      {arabicBlocks && (
-        <div className="bkr-ar" dir="rtl" lang="ar">
-          <div ref={arabicBody} className="bkr-ar-body">
-            {arabicBlocks.map((block, index) => {
+      {blocks && (
+        <div className="bkr-ar" {...written}>
+          <div ref={translatedBody} className="bkr-ar-body">
+            {blocks.map((block, index) => {
               const Tag =
                 block.kind === "heading" ? "h3" : block.kind === "quote" ? "blockquote" : "p";
               return (

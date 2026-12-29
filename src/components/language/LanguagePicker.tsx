@@ -20,8 +20,8 @@ const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 export function LanguagePicker({ onChosen }: { onChosen?: (code: string) => void }) {
   const ui = useUiLanguage();
   const { code, languages: all, ready, pending, error, setLanguage } = useLearningLanguage();
-  // An English speaker learns German here, never English (lib/learner-language).
-  const { value: learner } = useLearnerLanguage();
+  // Nobody is taught their own language: an English speaker learns German here (lib/learner-language).
+  const { code: learner } = useLearnerLanguage();
   const languages = learnableLanguages(learner, all);
   const [announce, setAnnounce] = useState("");
 

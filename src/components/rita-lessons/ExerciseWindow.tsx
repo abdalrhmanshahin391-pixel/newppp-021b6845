@@ -23,7 +23,18 @@ import {
   useWordSound,
   WordSounds,
 } from "./WordSound";
-import { learnerLessonText as lx, learnerText as lt } from "@/lib/learner-language";
+import { learnerText as lt } from "@/lib/learner-language";
+import {
+  exerciseOptions,
+  feedbackText,
+  feedbackTexts,
+  optionsShown,
+  questionTexts,
+  sectionTitle,
+} from "./seen-texts";
+import { taughtOf } from "@/lib/translate/units";
+import type { SeenTexts } from "./useSeenTexts";
+import { textLanguage } from "./text-language";
 
 /** How long a settled answer stays on screen before the next question, unless "Next" is pressed. */
 const HOLD_MS = 1600;
@@ -92,11 +103,14 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
     lastShown.current = step?.item ? { item: step.item, step } : null;
   }, [step]);
 
+  // The time to read it starts once the explanation is there, in the learner's language.
+  const { texts } = run;
+  const explaining = held !== null && texts.waiting(feedbackTexts(texts.code, held.feedback));
   useEffect(() => {
-    if (!held) return;
+    if (!held || explaining) return;
     const timer = window.setTimeout(() => setHeld(null), HOLD_MS);
     return () => window.clearTimeout(timer);
-  }, [held]);
+  }, [explaining, held]);
 
   if (!step || !shown) return null;
 
@@ -133,7 +147,7 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
                 {lt("نتيجة تمارين الدرس", "The lesson's practice result")}
               </Dialog.Title>
             ) : (
-              <WindowHeader step={shown} busy={run.busy} onPause={close}>
+              <WindowHeader step={shown} busy={run.busy} texts={texts} onPause={close}>
                 <SoundSwitch sound={sound} t={lt} />
               </WindowHeader>
             )}
@@ -150,6 +164,8 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
                   />
                 ) : step.phase === "section_result" ? (
                   <SectionResult step={step} run={run} />
+                ) : step.item && texts.waiting(questionTexts(texts.code, step)) ? (
+                  <QuestionSkeleton />
                 ) : step.item ? (
                   <QuestionView
                     key={`${step.item.id}-${step.tries}`}
@@ -189,6 +205,21 @@ export type AloneWindow = {
   finish: ReactNode;
 };
 
+const TAUGHT = { dir: "ltr", lang: "en" } as const;
+const SKELETON = "animate-pulse rounded-lg bg-[var(--pp-grey)] motion-reduce:animate-none";
+
+/** The question's place while it is put in the learner's language. */
+function QuestionSkeleton() {
+  return (
+    <div className="flex flex-col gap-5" role="status">
+      <span className="sr-only">{lt("عم نجهّز السؤال…", "Getting the question…")}</span>
+      <span className={`h-5 w-2/5 ${SKELETON}`} />
+      <span className={`h-12 w-full ${SKELETON}`} />
+      <span className={`h-40 w-full ${SKELETON}`} />
+    </div>
+  );
+}
+
 /** Between two parts the window waits for the next question, or offers to ask for it again. */
 function Between({ run }: { run: LessonRunHandle }) {
   if (run.failed)
@@ -216,16 +247,28 @@ function Between({ run }: { run: LessonRunHandle }) {
 function WindowHeader({
   step,
   busy,
+  texts,
   onPause,
   children,
 }: {
   step: LessonStep;
   busy: boolean;
+  texts: SeenTexts;
   onPause: () => void;
   children?: ReactNode;
 }) {
   const section = step.section;
   const progress = step.item_count ? (step.item_number - 1) / step.item_count : 1;
+  const title =
+    texts.say(
+      section?.title_ar,
+      section?.title_en || section?.title,
+      taughtOf(section?.title_ar, section?.title),
+    ) ||
+    section?.title ||
+    lt("تمرين", "Practice");
+  // On its way with the question under it: its place stays empty rather than change its words.
+  const waiting = texts.waiting(sectionTitle(texts.code, section));
   return (
     <header className="rita-ex-header">
       <div className="flex items-start gap-3">
@@ -241,9 +284,7 @@ function WindowHeader({
             {phaseLabel(step)}
           </p>
           <Dialog.Title className="mt-0.5 truncate text-[18px] font-bold leading-snug text-[var(--pp-ink)]">
-            {lx(section?.title_ar, section?.title_en || section?.title) ||
-              section?.title ||
-              lt("تمرين", "Practice")}
+            {waiting ? "\u00a0" : title}
           </Dialog.Title>
         </div>
         {children}
@@ -282,7 +323,7 @@ function WindowHeader({
 }
 
 /** The prompt with its gap drawn as a line, read left to right inside the Arabic window. */
-function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
+function Prompt({ item, filled, texts }: { item: PublicItem; filled: string; texts: SeenTexts }) {
   if (item.template === "meaning_choice") {
     return (
       <p dir="ltr" lang="en" className="rita-ex-prompt text-center">
@@ -293,15 +334,15 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
   }
   if (item.template === "syllable_tiles") {
     // The word itself is the answer, so the learner sees its meaning (and later hears it).
-    const clue = lx(item.clue_ar, item.clue_en);
+    const clue = texts.say(item.clue_ar, item.clue_en);
     return clue ? (
-      <p dir="auto" className="rita-ex-prompt rita-ex-clue">
+      <p {...textLanguage(clue, texts.code)} className="rita-ex-prompt rita-ex-clue">
         {clue}
       </p>
     ) : null;
   }
   if (item.template === "word_order") return null;
-  const [before, after] = item.prompt.split("___");
+  const [before, after] = texts.say(item.prompt).split("___");
   const whole = `${before}${filled}${after ?? ""}`;
   return (
     <p dir="ltr" lang="en" className="rita-ex-prompt">
@@ -373,6 +414,14 @@ function QuestionView({
     return () => window.removeEventListener("keydown", onKey);
   }, [item.options, locked, submit]);
 
+  // How the answers read; `item.options` is what is compared and sent.
+  const { texts } = run;
+  const labels = optionsShown(texts.seen, item.options, exerciseOptions(texts.code, item));
+  const labelOf = (option: string) => labels[item.options.indexOf(option)] ?? option;
+  const instruction =
+    texts.say(item.instruction_ar, item.instruction_en) ||
+    lt("رتّب الكلمات", "Put the words in order");
+
   const chosenValue =
     (held?.chosen?.kind === "choice" && held.chosen.value) ||
     (pending?.kind === "choice" && pending.value) ||
@@ -383,13 +432,19 @@ function QuestionView({
   return (
     <div className="flex flex-col gap-5">
       {(item.instruction_ar || item.instruction_en || item.template === "word_order") && (
-        <p className="text-[15px] font-semibold text-[var(--pp-muted)]">
-          {lx(item.instruction_ar, item.instruction_en) ||
-            lt("رتّب الكلمات", "Put the words in order")}
+        <p
+          className="text-[15px] font-semibold text-[var(--pp-muted)]"
+          {...textLanguage(instruction, texts.code)}
+        >
+          {instruction}
         </p>
       )}
       <NoSoundWhen when={asksReading(item.prompt) && !feedback?.settled}>
-        <Prompt item={item} filled={item.template === "choice_fill" ? filled : ""} />
+        <Prompt
+          item={item}
+          filled={item.template === "choice_fill" && filled ? labelOf(filled) : ""}
+          texts={texts}
+        />
 
         {item.options.length > 0 && (
           <div
@@ -426,7 +481,7 @@ function QuestionView({
                     {index + 1}
                   </span>
                   <span className="min-w-0 flex-1 text-start">
-                    <ReadText text={option} />
+                    {labels[index] === option ? <ReadText text={option} /> : labels[index]}
                     <SoundLine text={option} />
                   </span>
                   {pending?.kind === "choice" && pending.value === option && (
@@ -455,7 +510,7 @@ function QuestionView({
         />
       )}
 
-      <FeedbackLine feedback={feedback} item={item} />
+      <FeedbackLine feedback={feedback} item={item} texts={texts} labelOf={labelOf} />
 
       {run.failed && !held && (
         <div role="alert" className="rita-ex-alert">
@@ -602,34 +657,44 @@ function TileBuilder({
   );
 }
 
-function FeedbackLine({ feedback, item }: { feedback: Feedback | null; item: PublicItem }) {
+function FeedbackLine({
+  feedback,
+  item,
+  texts,
+  labelOf,
+}: {
+  feedback: Feedback | null;
+  item: PublicItem;
+  texts: SeenTexts;
+  /** An answer as the learner reads it. */
+  labelOf: (option: string) => string;
+}) {
   if (!feedback || feedback.item_id !== item.id) return <p role="status" className="sr-only" />;
   let tone: "right" | "wrong" | "info" = "info";
   let title = "";
   let answer = "";
-  let body = "";
+  const { ar, en } = feedbackText(feedback);
+  let body = texts.say(ar, en);
   switch (feedback.status) {
     case "correct":
       tone = "right";
       title = lt("صح", "Right");
-      body = lx(feedback.explain_ar, feedback.explain_en);
       break;
     case "wrong":
       tone = "wrong";
       title = lt("مش هيك، جرّب مرة ثانية", "Not quite, try again");
-      body = lx(feedback.hint_ar, feedback.hint_en);
       break;
     case "revealed":
       tone = "wrong";
       title = lt("الجواب الصحيح:", "The right answer:");
-      answer = feedback.answer;
-      body = lx(feedback.explain_ar, feedback.explain_en);
+      answer = labelOf(feedback.answer);
       break;
     case "hint":
       title = lt("تلميح", "Hint");
-      body =
-        lx(feedback.hint_ar, feedback.hint_en) ||
-        lt("فكّر بالفاعل: مين عم نحكي عنه؟", "Think about the subject: who are we talking about?");
+      body ||= lt(
+        "فكّر بالفاعل: مين عم نحكي عنه؟",
+        "Think about the subject: who are we talking about?",
+      );
       break;
     case "unclear":
       title =
@@ -649,12 +714,16 @@ function FeedbackLine({ feedback, item }: { feedback: Feedback | null; item: Pub
         {tone === "info" && <Lightbulb size={18} aria-hidden="true" />}
         <span>{title}</span>
         {answer && (
-          <bdi dir="ltr" lang="en">
-            <ReadText text={answer} />
+          <bdi {...(answer === feedback.answer ? TAUGHT : textLanguage(answer, texts.code))}>
+            {answer === feedback.answer ? <ReadText text={answer} /> : answer}
           </bdi>
         )}
       </p>
-      {body && <ChatText text={body} className="mt-1 text-[15px] leading-relaxed" />}
+      {texts.waiting(feedbackTexts(texts.code, feedback)) ? (
+        <span className={`mt-2 block h-5 w-3/4 ${SKELETON}`} />
+      ) : (
+        body && <ChatText text={body} className="mt-1 text-[15px] leading-relaxed" />
+      )}
     </div>
   );
 }

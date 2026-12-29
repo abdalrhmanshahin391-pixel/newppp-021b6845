@@ -379,6 +379,15 @@
   border-radius: 16px;
 }
 
+/* An explanation on its way in the learner's language. */
+.pqp-skel-line {
+  display: block;
+  width: min(420px, 80%);
+  height: 22px;
+  margin-top: 4px;
+  border-radius: 8px;
+}
+
 /* Notices (error, nothing published) */
 .pqp-notice {
   padding-top: 18vh;

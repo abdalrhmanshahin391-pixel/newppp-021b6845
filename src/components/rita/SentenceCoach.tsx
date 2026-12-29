@@ -33,7 +33,9 @@ import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
 import { DEVICE_VOICE, useStudioVoice } from "@/hooks/useStudioVoice";
 import { ttsHeaders } from "@/lib/tts-auth";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
+import { languageAttributes } from "@/lib/translate/answer-language";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./sentence-coach.css";
 
@@ -93,7 +95,8 @@ export function SentenceCoach({
   say?: boolean;
   /** A line with no mark: the first answer's judgement, to show and save under the line. */
   onVerdict?: (mark: GrammarMark) => void;
-  explanation: "ar" | "en";
+  /** The language it explains in (coachExplanation). */
+  explanation: string;
   /** The language being learned ("en", "de"…), for the voice. */
   learning: string | null;
   onClose: () => void;
@@ -102,12 +105,15 @@ export function SentenceCoach({
   place?: CardPlace | null;
 }) {
   const ui = useUiLanguage();
+  // (Arabic and English explanations keep the panel's own direction.)
+  const explained =
+    explanation === "ar" || explanation === "en" ? {} : languageAttributes(explanation);
   const coachFn = useEmithServerFn(coachSentence);
   const [style, setStyle] = useState<CoachStyle>("casual");
   const [slots, setSlots] = useState<Partial<Record<CoachStyle, Slot>>>(() => {
     const kept: Partial<Record<CoachStyle, Slot>> = {};
     for (const s of COACH_STYLES) {
-      const answer = readKept(coachKey(messageId, s, learning, sentence));
+      const answer = readKept(coachKey(messageId, s, learning, sentence, explanation));
       if (answer) kept[s] = { state: "ready", answer };
     }
     return kept;
@@ -127,11 +133,12 @@ export function SentenceCoach({
           mark: say ? "say" : mark,
           explanation,
           learning: learning && LANGUAGE_CODE_PATTERN.test(learning) ? learning : null,
-          learner: lt("ar", "en") === "en" ? "en" : "ar",
+          learner: currentSpokenLanguage(),
         },
       }).then(
         (result) => {
-          if (result.ok) keep(coachKey(messageId, wanted, learning, sentence), result.answer);
+          if (result.ok)
+            keep(coachKey(messageId, wanted, learning, sentence, explanation), result.answer);
           else asked.current.delete(wanted);
           setSlots((was) => ({
             ...was,
@@ -415,7 +422,11 @@ export function SentenceCoach({
               <p>{first.corrected}</p>
               {sayButton(first.corrected)}
             </div>
-            {first.why && <p className="sc-why">{first.why}</p>}
+            {first.why && (
+              <p className="sc-why" {...explained}>
+                {first.why}
+              </p>
+            )}
           </div>
         )}
 
@@ -480,7 +491,11 @@ export function SentenceCoach({
                 <p>{current.answer.version}</p>
                 {sayButton(current.answer.version)}
               </div>
-              {current.answer.note && <p className="sc-note">{current.answer.note}</p>}
+              {current.answer.note && (
+                <p className="sc-note" {...explained}>
+                  {current.answer.note}
+                </p>
+              )}
             </div>
           )}
         </div>

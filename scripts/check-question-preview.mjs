@@ -14,6 +14,7 @@ const entry = `
 import React,{useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@tanstack/react-router';
+import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import i18n from 'i18next';
 import {initReactI18next} from 'react-i18next';
 import {StudyPage} from './src/components/rita-study/StudyPage';
@@ -39,7 +40,7 @@ const r=createRootRoute({component:()=> <Outlet/>});
 const p=createRoute({getParentRoute:()=>r,path:'/preview',component:Preview});
 const router=createRouter({routeTree:r.addChildren([p])});
 localStorage.setItem('uzyra-study-sound','off');
-createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
+createRoot(document.getElementById('app')).render(<QueryClientProvider client={new QueryClient()}><RouterProvider router={router}/></QueryClientProvider>);
 `;
 const result = await build({
   stdin: { contents: entry, loader: "tsx", resolveDir: root },
@@ -80,6 +81,11 @@ const result = await build({
             return { contents: "export const PhraseDialog=()=>null;" };
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
+          // An Arabic reader's lesson needs no translation: nothing is asked for here.
+          if (path.endsWith("translate.functions"))
+            return {
+              contents: "export const translateSite=async()=>({texts:{},missing:0});",
+            };
           const names = [
             "studyGuideDownload",
             "studyBoardStep",

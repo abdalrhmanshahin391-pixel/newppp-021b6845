@@ -6,10 +6,12 @@ import {
   cleanLearnerLanguage,
   hasLearnerChoice,
   learnableLanguages,
+  learnerLanguageLabel,
   learnerText,
   learningAfterLearnerChange,
   lessonText,
   parseLearnerLanguage,
+  parseSpokenLanguage,
   readLearnerLanguage,
   writeLearnerLanguage,
   LEARNER_STORAGE_KEY,
@@ -23,7 +25,7 @@ const LANGUAGES = [
 
 test("a missing or unknown choice is Arabic, so older learners keep what they had", () => {
   assert.equal(parseLearnerLanguage(null), "ar");
-  assert.equal(parseLearnerLanguage("fr"), "ar");
+  assert.equal(parseLearnerLanguage("klingon"), "ar");
   assert.equal(parseLearnerLanguage('"en"'), "en");
   assert.equal(parseLearnerLanguage("en"), "en");
   assert.equal(hasLearnerChoice(null), false);
@@ -40,6 +42,23 @@ test("the choice is stored as JSON for the cloud sync and read back", () => {
   assert.equal(store.get(LEARNER_STORAGE_KEY), '"en"');
   assert.equal(readLearnerLanguage(storage), "en");
   assert.equal(readLearnerLanguage(null), "ar");
+});
+
+test("any language on the list can be the learner's: it starts from the English copy", () => {
+  assert.equal(parseSpokenLanguage('"hi"'), "hi");
+  assert.equal(parseLearnerLanguage('"hi"'), "en");
+  assert.equal(parseSpokenLanguage("es-mx"), "es-mx");
+  assert.equal(parseSpokenLanguage("klingon"), "ar");
+  assert.equal(hasLearnerChoice('"es-mx"'), true);
+  assert.equal(hasLearnerChoice('"klingon"'), false);
+  assert.equal(learnerLanguageLabel("es-mx", "en"), "Mexican Spanish");
+});
+
+test("nobody is taught their own language, whichever form of it they speak", () => {
+  const languages = [{ code: "es" }, { code: "de" }];
+  assert.deepEqual(learnableLanguages("es-mx", languages), [{ code: "de" }]);
+  assert.equal(learningAfterLearnerChange("es-mx", "es", languages), "de");
+  assert.equal(learningAfterLearnerChange("hi", "es", languages), null);
 });
 
 test("an English speaker cannot pick English as the language to learn", () => {
@@ -65,7 +84,8 @@ test("text is picked for the learner, and the start request only takes ar or en"
   // Outside a browser there is no stored choice: Arabic.
   assert.equal(learnerText("عربي", "English"), "عربي");
   assert.equal(cleanLearnerLanguage("en"), "en");
-  assert.equal(cleanLearnerLanguage("de"), "ar");
+  assert.equal(cleanLearnerLanguage("hi"), "en");
+  assert.equal(cleanLearnerLanguage("klingon"), "ar");
   assert.equal(cleanLearnerLanguage(undefined), "ar");
 });
 

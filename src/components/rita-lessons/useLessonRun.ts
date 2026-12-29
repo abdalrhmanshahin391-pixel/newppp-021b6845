@@ -9,6 +9,9 @@ import {
 import type { ClientEvent, Channel, RunView, SampleKey } from "@/lib/rita-lesson-run";
 import type { LearnerResponse } from "@/lib/rita-lesson-grader";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { ASK_REST_AT } from "@/lib/translate/units";
+import { explainTexts, feedbackTexts, questionTexts, sectionTitle, wanted } from "./seen-texts";
+import { EXPLANATION_MS, QUESTION_MS, useSeenTexts } from "./useSeenTexts";
 
 export type RunSource = { lessonId?: string; sample?: SampleKey; preview?: boolean };
 
@@ -72,6 +75,31 @@ export function useLessonRun(source: RunSource, enabled = true) {
     void start();
   }, [start]);
 
+  // The lesson's Arabic in the learner's own language. The answers are only shown in it: what is
+  // sent to be marked stays the lesson's own text.
+  const texts = useSeenTexts("exercises", lessonId ?? "");
+  const { ask, code, prepare } = texts;
+  const met = useRef({ run: "", items: new Set<string>() });
+  useEffect(() => {
+    if (!view) return;
+    const { step, run_id } = view;
+    void ask(feedbackTexts(code, step.feedback), EXPLANATION_MS, false);
+    void ask(
+      [
+        ...sectionTitle(code, step.section),
+        ...questionTexts(code, step),
+        ...wanted(code, view.intro_ar, view.intro_en),
+        ...explainTexts(code, step),
+      ],
+      QUESTION_MS,
+      true,
+    );
+    if (met.current.run !== run_id) met.current = { run: run_id, items: new Set() };
+    if (step.item) met.current.items.add(step.item.id);
+    prepare("first");
+    if (met.current.items.size >= ASK_REST_AT || (step.section?.index ?? 0) > 0) prepare("rest");
+  }, [ask, code, prepare, view]);
+
   const run = useCallback(
     async (pending: Pending): Promise<EventResult | null> => {
       const current = viewRef.current;
@@ -130,6 +158,7 @@ export function useLessonRun(source: RunSource, enabled = true) {
     answer,
     retry,
     restart: () => start(true),
+    texts,
   };
 }
 

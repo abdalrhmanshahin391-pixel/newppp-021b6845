@@ -1,0 +1,72 @@
+/* The lesson's sheet before its words are here: the same white page on the same grey (guide-html),
+   with quiet bars where the title, the lines and the table will be. */
+.st-sheet-wait {
+  height: 100%;
+  overflow: hidden;
+  padding: 16px 12px 40px;
+  background: #f4f4f8;
+}
+.st-sheet-wait-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 28px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow:
+    0 1px 2px rgb(18 17 23 / 0.06),
+    0 8px 24px rgb(18 17 23 / 0.08);
+}
+.st-sheet-wait-page hr {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #dcdce5;
+}
+.st-sheet-wait-page i {
+  display: block;
+  height: 14px;
+  border-radius: 6px;
+  background: #eeeef3;
+  animation: st-sheet-wait 1.6s ease-in-out infinite alternate;
+}
+.st-sheet-wait-page .is-title {
+  width: 46%;
+  height: 20px;
+}
+.st-sheet-wait-page .is-short {
+  width: 68%;
+}
+.st-sheet-wait-page .is-heading {
+  width: 34%;
+  height: 16px;
+  margin: 12px auto 0;
+}
+.st-sheet-wait-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.st-sheet-wait-table i {
+  height: 30px;
+}
+@keyframes st-sheet-wait {
+  to {
+    opacity: 0.55;
+  }
+}
+@media (max-width: 560px) {
+  .st-sheet-wait {
+    padding: 10px 8px 32px;
+  }
+  .st-sheet-wait-page {
+    padding: 18px 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-sheet-wait-page i {
+    animation: none;
+  }
+}

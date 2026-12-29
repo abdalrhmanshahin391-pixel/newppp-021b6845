@@ -13,17 +13,19 @@ import {
   readCoachAnswer,
   type CoachAnswer,
 } from "@/lib/sentence-coach";
+import { answerTokens } from "@/lib/study/study-text-prompt";
+import { LearnerCode } from "@/lib/translate/answer-language";
 
 const Input = z.object({
   sentence: z.string().trim().min(1).max(COACH_MAX_CHARS),
   style: z.enum(COACH_STYLES as [string, ...string[]]),
   first: z.boolean(),
   mark: z.enum(COACH_MARKS).nullable(),
-  explanation: z.enum(["ar", "en"]),
+  explanation: LearnerCode,
   /** The language being learned ("en", "de"…); older pages do not send it. */
   learning: z.string().regex(LANGUAGE_CODE_PATTERN).nullable().optional(),
-  /** The learner's own language (Settings): "en" learns through English; older pages: Arabic. */
-  learner: z.enum(["ar", "en"]).optional(),
+  /** The learner's own language (Settings); older pages do not send it: Arabic. */
+  learner: LearnerCode.optional(),
 });
 
 export type CoachResult = { ok: true; answer: CoachAnswer } | { ok: false; message: string };
@@ -37,7 +39,7 @@ export const coachSentence = createServerFn({ method: "POST" })
   .handler(async ({ data, context }): Promise<CoachResult> => {
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
-    const en = data.learner === "en";
+    const en = Boolean(data.learner && data.learner !== "ar");
     const late = en ? LATE_EN : LATE;
     if ((data.sentence.match(/\p{L}/gu)?.length ?? 0) < 2)
       return { ok: false, message: en ? "That sentence is too short." : "هاي الجملة قصيرة كتير." };
@@ -61,7 +63,7 @@ export const coachSentence = createServerFn({ method: "POST" })
           body: JSON.stringify({
             model: "openai/gpt-oss-120b",
             temperature: 0.3,
-            max_completion_tokens: 1500,
+            max_completion_tokens: answerTokens(data.explanation, 1500),
             response_format: { type: "json_object" },
             messages: [
               {
@@ -92,6 +94,7 @@ export const coachSentence = createServerFn({ method: "POST" })
         const answer = readCoachAnswer(
           String(json?.choices?.[0]?.message?.content ?? ""),
           data.learning ?? "en",
+          data.explanation,
         );
         return answer ? { ok: true, answer } : { ok: false, message: late };
       } catch {

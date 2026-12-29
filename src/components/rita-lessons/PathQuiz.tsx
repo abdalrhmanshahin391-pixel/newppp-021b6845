@@ -9,6 +9,8 @@ import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { lqBoard, type LqOption } from "@/lib/lecture-lab.functions";
 import { exerciseMode, stopClipCount, type PathItem } from "@/lib/rita-path-layout";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { explanationFor } from "@/lib/path-titles-en";
 import "./path-quiz.css";
 
 const FilmEditor = lazy(() => import("./FilmPractice").then((m) => ({ default: m.FilmEditor })));
@@ -444,7 +446,7 @@ function Round({ item, quiz, onClose }: { item: PathItem; quiz: Published; onClo
                     {t("Your answer", "إجابتك")}: {quiz.questions[i].options[m.choice]}
                   </p>
                   <p>✓ {quiz.questions[i].options[m.answer]}</p>
-                  <p dir="auto">{m.explanation}</p>
+                  <p dir="auto">{explanationFor(m.explanation, currentLearnerLanguage())}</p>
                 </li>
               ),
           )}
@@ -487,7 +489,7 @@ function Round({ item, quiz, onClose }: { item: PathItem; quiz: Published; onClo
                 : t("Incorrect", "إجابة غير صحيحة")}
             </strong>
             <br />
-            <span dir="auto">{mark.explanation}</span>
+            <span dir="auto">{explanationFor(mark.explanation, currentLearnerLanguage())}</span>
           </p>
           <button
             className="pq-primary"
