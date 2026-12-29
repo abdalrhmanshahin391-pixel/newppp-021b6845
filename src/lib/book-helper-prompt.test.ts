@@ -131,6 +131,15 @@ test("a highlight's words, as a learner counts them", () => {
     "を",
     "食べました",
   ]);
+  // Korean writes a space between its words; a particle stays on its noun.
+  assert.deepEqual(words("“아니요! 하나도 안 매워요!” 할머니가 말해요."), [
+    "아니요",
+    "하나도",
+    "안",
+    "매워요",
+    "할머니가",
+    "말해요",
+  ]);
   assert.deepEqual(words("3. das Aussehen المظهر"), ["das", "Aussehen"]);
   assert.deepEqual(words("المظهر ليس أهم شيء."), []);
 });
@@ -177,6 +186,16 @@ test("a long Japanese highlight stops at 。 and names its last letters", () => 
   // How a kanji word is read is asked for only when the text is Japanese.
   assert.match(gistOf(one, "en", one).messages[1].content, /in hiragana/);
   assert.doesNotMatch(gistOf(PHONE, "en", PHONE).messages[1].content, /hiragana/);
+});
+
+test("a Korean selection asks for the dictionary form and what the particle does", () => {
+  const korean = "할머니가 우유를 가지고 와요.";
+  const sent = gistOf(korean, "en", korean).messages[1].content;
+  assert.match(sent, /dictionary form \(ending in 다\)/);
+  assert.match(sent, /what the particle does/);
+  assert.doesNotMatch(sent, /hiragana/);
+  assert.doesNotMatch(gistOf(PHONE, "en", PHONE).messages[1].content, /Korean/);
+  assert.doesNotMatch(gistOf("猫がいます。", "en", "猫がいます。").messages[1].content, /Korean/);
 });
 
 test("the answer teaches each word, then all of them together", () => {

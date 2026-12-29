@@ -188,3 +188,34 @@ the words with more than one reading were settled one by one in their sentence.
   `supabase/tests/books/89d_books_japanese_library_test.sql`, and the two browser checks,
   `check-library-look.mjs` (what a learner of Japanese sees) and `check-own-books.mjs` (a Japanese book
   open in the reader).
+
+## The Korean story shelf (30 books, Dec 2026)
+
+The Korean twin of the French, Spanish, Armenian and Japanese shelves, number for number: 8 at A1, 9 at A2,
+8 at B1, 5 at B2, 9 to 13 pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten
+old tales (the sun and the moon, the tiger and the persimmon, Heungbu, the rabbit and the turtle, Simcheong,
+Janghwa and Hongnyeon, Hong Gildong) and works whose authors died long ago (Park Jiwon, Bang Jeonghwan,
+Hyeon Jingeon, Kim Yujeong, Yi Hyoseok). The author line of a retelling ends in «원작» («original by»), and
+the last page says what was shortened.
+
+**Not checked yet:** no native Korean reader has read them. They were written and read a second time here;
+the spelling was checked with the Hunspell Korean dictionary and the spacing with Kiwi.
+
+- **Texts:** `supabase/korean-books/texts/<slug>.md`, plain Korean with normal spaces. A1 and A2 tell their
+  story in the polite spoken style (해요체), B1 and B2 in the written style of novels (-다). **Titles, levels,
+  Arabic names and descriptions:** `supabase/korean-books/books.json`.
+- **PDFs:** `python3 scripts/korean-books/build_pdfs.py` (it writes the page counts back into `books.json`;
+  needs reportlab). A line ends only at a space, so a word is whole wherever it is tapped.
+- **Fonts:** `scripts/korean-books/make_fonts.py` cuts the open fonts (SIL Open Font License) to the letters
+  the books use. Run it again when a text gets a new syllable; the build stops if one is missing.
+- **Covers:** `python3 scripts/korean-books/build_covers.py` (it uses the drawing tools of the Japanese and
+  French covers).
+- **Rows:** `node scripts/build-korean-books-sql.mjs` builds
+  `supabase/migrations/20261229150000_books_korean_library.sql` (the drizzle copy, 0089, is the same file;
+  0084 to 0088 are the Korean course's). It only adds, can be run again, and leaves a book the admin already
+  has alone. Publish the site first, then run it: the covers and PDFs are files of the site.
+- **In the reader:** Korean has spaces, so a word is cut as in the European languages, with its particle or
+  ending on it. Emith is asked for the dictionary form of a verb (갔어요: 가다) and what a particle does.
+- **Checks:** `src/lib/books-korean.test.ts`, `supabase/tests/books/89e_books_korean_library_test.sql`, and
+  the two browser checks, `check-library-look.mjs` (what a learner of Korean sees) and `check-own-books.mjs`
+  (a Korean book open in the reader).

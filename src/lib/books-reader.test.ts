@@ -116,6 +116,11 @@ test("what kind of piece was selected", () => {
   assert.equal(bookSelectionKind("大きい木の下"), "phrase");
   assert.equal(bookSelectionKind("雪が止んだ。"), "sentence");
   assert.equal(bookSelectionKind("「いっしょに遊ぼう！」"), "sentence");
+  // Korean: spaces between its words, and the closing mark ” after the full stop.
+  assert.equal(bookSelectionKind("할머니가"), "word");
+  assert.equal(bookSelectionKind("아주 큰 배추"), "phrase");
+  assert.equal(bookSelectionKind("눈이 와요."), "sentence");
+  assert.equal(bookSelectionKind("“물 주세요!”"), "sentence");
   // Japanese: no spaces between words, 。 at the end of a sentence.
   assert.equal(bookSelectionKind("図書館"), "word");
   assert.equal(bookSelectionKind("今日は休みです。"), "sentence");
@@ -383,6 +388,7 @@ test("a whole paragraph can still make flashcards; the other options keep the sh
   assert.ok(!canMakeCards("مرحبا بك في الكتاب"), "an Arabic-only selection makes no cards");
   assert.ok(canMakeCards("Կատուն լսում է։ ".repeat(20)), "an Armenian paragraph does");
   assert.ok(canMakeCards("猫は聞いています。".repeat(20)), "a Japanese paragraph does");
+  assert.ok(canMakeCards("할머니가 우유를 가지고 와요. ".repeat(20)), "a Korean paragraph does");
   assert.ok(canMakeCards("猫はさけを食べます。".repeat(20)), "a Japanese paragraph does");
 });
 
