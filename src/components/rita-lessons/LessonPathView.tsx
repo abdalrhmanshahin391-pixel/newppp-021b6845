@@ -295,7 +295,7 @@ export function LessonPathView({
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
   const learnerChoice = useLearnerLanguage().value;
-  // A learner who learns French, Spanish, Armenian or Japanese through English reads the units and stops in English (admins edit the originals).
+  // A learner who learns French, Spanish, Armenian, Japanese or Korean through English reads the units and stops in English (admins edit the originals).
   const shownItems = useMemo(
     () =>
       learnerChoice === "en" && courseLanguage(language) && !isAdmin

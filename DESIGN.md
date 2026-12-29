@@ -1936,6 +1936,20 @@ kana are new, the Latin line of the section above stands under the text too (`Wo
   fetched only once a Japanese text shows. No capitals, no slant, no letter spacing.
 - **Voice:** a Japanese voice of the device or none, with one short note where there is none.
 
+### Korean in the lessons
+
+- **Latin line:** the same line and pill as Armenian (`src/lib/korean.ts`): the word as it is heard, not
+  as it is spelled (입니다 is "imnida"). On by default in A1, kept on the device (`rita_korean_sound`). A
+  syllable or letter alone has no line, since its sound is what a letters question asks.
+- **Lines:** a line breaks between words only (`word-break: keep-all`), and an ending (-고, -(으)면) never
+  after its hyphen. No capitals, no slant, no letter spacing.
+- **Letters:** "Noto Sans KR" (400 to 700), our own two files (`build-korean-fonts.py`): the syllables of
+  A1, then everyday Korean. Fetched only once a Korean text shows.
+- **Verbs:** a word card shows the verb as it is said (가요) with its dictionary form in the meaning
+  («يذهب (가다)»); a question hides that form, which would give the word away. A sentence built in another
+  order that is just as right counts as right.
+- **Voice:** a Korean voice of the device or none, with one short note where there is none.
+
 ## Lesson exercise window
 
 Lessons with exercises (content version 2, `src/lib/rita-lesson-*`) run on the lesson engine. The

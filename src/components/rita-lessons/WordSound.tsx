@@ -2,6 +2,7 @@
 //   Armenian: a line of Latin letters under the text. On by itself in the A1 stops and lessons.
 //   Japanese: the reading of each kanji above it, on by itself from A1 to B1, and in the first ten
 //   units, while kana are still new, a line of Latin letters under the text too.
+//   Korean: a line of Latin letters under the text, as for Armenian.
 // The pill «اللفظ» turns it on or off everywhere for that language, and the device remembers it.
 // Nothing of this shows in another language.
 import {
@@ -23,28 +24,34 @@ import {
   readingsReady,
   readPieces,
 } from "@/lib/japanese";
+import { koreanSoundLine, koreanText } from "@/lib/korean";
 import "./word-sound.css";
 
-export type SoundLanguage = "hy" | "ja";
+export type SoundLanguage = "hy" | "ja" | "ko";
 
 /** The language a text is written in, when it is one whose sound can be shown. */
 export function soundLanguage(text: string | null | undefined): SoundLanguage | null {
   if (!text) return null;
-  return armenianText(text) ? "hy" : japaneseText(text) ? "ja" : null;
+  return armenianText(text) ? "hy" : japaneseText(text) ? "ja" : koreanText(text) ? "ko" : null;
 }
 
 const KEY: Record<SoundLanguage, string> = {
   hy: "rita_armenian_sound",
   ja: "rita_japanese_sound",
+  ko: "rita_korean_sound",
 };
 /** The levels it opens with, by the title of a stop or lesson ("A1-U02-W1 · …"). */
-const OPENS: Record<SoundLanguage, RegExp> = { hy: /^\s*A1\b/i, ja: /^\s*(?:A1|A2|B1)\b/i };
+const OPENS: Record<SoundLanguage, RegExp> = {
+  hy: /^\s*A1\b/i,
+  ja: /^\s*(?:A1|A2|B1)\b/i,
+  ko: /^\s*A1\b/i,
+};
 /** The Japanese units with a line of Latin letters. */
 const LATIN_UNITS = /^\s*A1-U(?:0\d|10)\b/i;
 
 const listeners = new Set<() => void>();
 /** The choice when the device cannot keep it (private window): it lasts this visit. */
-const chosen: Record<SoundLanguage, string | null> = { hy: null, ja: null };
+const chosen: Record<SoundLanguage, string | null> = { hy: null, ja: null, ko: null };
 
 function saved(language: SoundLanguage): string | null {
   try {
@@ -76,7 +83,7 @@ export function useWordSound(
   title: string | null | undefined,
   language: string | null | undefined,
 ): WordSound {
-  const known = language === "hy" || language === "ja" ? language : null;
+  const known = language === "hy" || language === "ja" || language === "ko" ? language : null;
   const choice = useSyncExternalStore(
     subscribe,
     () => (known ? saved(known) : null),
@@ -88,7 +95,10 @@ export function useWordSound(
     language: known,
     on,
     latin,
-    shows: { lines: on && (known === "hy" || latin), readings: on && known === "ja" },
+    shows: {
+      lines: on && (known === "hy" || known === "ko" || latin),
+      readings: on && known === "ja",
+    },
     toggle: () => {
       if (!known) return;
       chosen[known] = on ? "off" : "on";
@@ -130,12 +140,15 @@ export function useReadings(needed: boolean): boolean {
   return !needed || ready || failed;
 }
 
-/** The site's Japanese letters: fetched once, when the first Japanese text shows. */
-let font: Promise<unknown> | null = null;
-function useJapaneseFont(needed: boolean) {
+/** The site's Japanese and Korean letters: fetched once, when the first such text shows. */
+const fonts: { ja: Promise<unknown> | null; ko: Promise<unknown> | null } = { ja: null, ko: null };
+function useLetters(language: "ja" | "ko" | null) {
   useEffect(() => {
-    if (needed) font ??= import("@/assets/japanese-fonts.css").catch(() => (font = null));
-  }, [needed]);
+    if (language === "ja")
+      fonts.ja ??= import("@/assets/japanese-fonts.css").catch(() => (fonts.ja = null));
+    if (language === "ko")
+      fonts.ko ??= import("@/assets/korean-fonts.css").catch(() => (fonts.ko = null));
+  }, [language]);
 }
 
 /**
@@ -159,7 +172,14 @@ export function ReadText({
   const japanese = japaneseText(text);
   const show = japanese && readings && !hidden;
   useReadings(show);
-  useJapaneseFont(japanese);
+  const korean = !japanese && koreanText(text);
+  useLetters(japanese ? "ja" : korean ? "ko" : null);
+  if (korean)
+    return (
+      <span className="ko-text" lang="ko">
+        {text}
+      </span>
+    );
   if (!japanese) return <>{text}</>;
   if (!show)
     return (
@@ -196,7 +216,13 @@ export function SoundLine({ text }: { text: string }) {
   const language = lines ? soundLanguage(text) : null;
   const ready = useReadings(language === "ja");
   const line =
-    language === "hy" ? soundLine(text) : language === "ja" && ready ? japaneseSoundLine(text) : "";
+    language === "hy"
+      ? soundLine(text)
+      : language === "ko"
+        ? koreanSoundLine(text)
+        : language === "ja" && ready
+          ? japaneseSoundLine(text)
+          : "";
   if (!line) return null;
   return (
     <span className="hy-sound" dir="ltr" lang={`${language}-Latn`}>

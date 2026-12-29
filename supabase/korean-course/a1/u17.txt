@@ -1,0 +1,219 @@
+@unit 17 | خطط ومواعيد | Plans and appointments
+
+@words W1 | الخطط والدعوات | Plans and invitations
+계획 | خطة | plan | 이번 주말에 무슨 계획이 있어요? | ما خططك لعطلة هذا الأسبوع؟ | What plans do you have this weekend? | 📋
+약속 | موعد، وعد | appointment, promise | 저녁에 친구하고 약속이 있어요. | عندي موعد مع صديق في المساء. | I'm meeting a friend this evening. | 🤙
+내년 | السنة القادمة | next year | 저는 내년에 한국에 갈 거예요. | سأذهب إلى كوريا السنة القادمة. | I'm going to Korea next year. | 🔜
+이번 주 | هذا الأسبوع | this week | 이번 주에는 시간이 없어요. | ليس عندي وقت هذا الأسبوع. | I have no time this week. | 📅
+모레 | بعد غد | the day after tomorrow | 모레 한국어 시험이 있어요. | عندي امتحان في الكورية بعد غد. | The day after tomorrow I have a Korean exam. | ⏭️
+초대장 | بطاقة دعوة | invitation card | 어제 예쁜 초대장을 받았어요. | وصلتني أمس بطاقة دعوة جميلة. | Yesterday I got a pretty invitation card. | ✉️
+장소 | مكان | place | 모임 장소는 시청 앞이에요. | مكان اللقاء أمام دار البلدية. | The meeting place is in front of the city hall. | 📍
+초대해요 | يدعو (초대하다) | invite (초대하다) | 저는 친구들을 집에 초대해요. | أدعو أصدقائي إلى البيت. | I invite my friends to my home. | 📩
+연락해요 | يتواصل (مع أحد) (연락하다) | get in touch (연락하다) | 저는 부모님께 자주 연락해요. | أتواصل مع والديّ كثيرًا. | I often get in touch with my parents. | 📞
+전화해요 | يتصل بالهاتف (전화하다) | phone, call (전화하다) | 저는 매일 어머니께 전화해요. | أتصل بأمي كل يوم. | I call my mother every day. | ☎️
+늦어요 | يتأخر (늦다) | be late (늦다) | 오마르 씨는 약속에 자주 늦어요. | يتأخر عمر عن مواعيده كثيرًا. | Omar is often late for appointments. | ⏰
+꼭 | بالتأكيد، لا بدّ | without fail, definitely | 내일 파티에 꼭 오세요. | تعال إلى الحفلة غدًا بالتأكيد. | Be sure to come to the party tomorrow. | ❗
+* 오늘은 {약속}이 있어서 못 가요. | لا أستطيع الذهاب اليوم لأن عندي موعدًا. | I have an appointment, so I can't go today.
+* {방학}에 제주도로 여행을 갈 거예요. | سأسافر إلى جيجو في العطلة. | In the holidays I'm going to travel to Jeju.
+* 토요일에 친구들을 집에 {초대했어요}. | دعوت أصدقائي إلى البيت يوم السبت. | On Saturday I invited friends to my home.
+* {모레} 저녁에 시간이 있어요? | هل عندك وقت مساء بعد غد؟ | Do you have time in the evening the day after tomorrow?
+* 도착해서 바로 {연락할게요}. | سأتصل بك فور وصولي. | I'll get in touch as soon as I arrive.
+* 우리 같이 {계획}을 세울까요? | هل نضع خطة معًا؟ | Shall we make a plan together?
+
+@lesson S1 | 초대하고 대답하기 | الدعوة والردّ عليها | Inviting and answering
+intro | ندعو صديقًا، ونحدّد الوقت والمكان، ونقبل الدعوة بفرح أو نعتذر بلطف. | We invite a friend, settle the time and place, and accept gladly or say no kindly.
+sum | ندعو: 우리 집에 올 수 있어요? ونقبل: 네, 꼭 갈게요. ونعتذر: 미안해요. 약속이 있어요. | We invite: 우리 집에 올 수 있어요? We accept: 네, 꼭 갈게요. We decline: 미안해요. 약속이 있어요.
+# 우리 집에 오세요 | تعال إلى بيتنا | Come to my place
+rule | نسأل أولًا عن الوقت: 토요일에 시간이 있어요? ثم ندعو: 우리 집에 오세요. | First ask about time: 토요일에 시간이 있어요? Then invite: 우리 집에 오세요.
+rule | نقبل بـ 네, 꼭 갈게요 (سآتي بالتأكيد) أو 네, 좋아요. | We accept with 네, 꼭 갈게요 (I'll come for sure) or 네, 좋아요.
+rule | نشكر على الدعوة: 초대해 줘서 고마워요. | We say thanks for the invitation: 초대해 줘서 고마워요.
+- 토요일에 시간이 있어요? | هل عندك وقت يوم السبت؟ | Do you have time on Saturday?
+- 우리 집에 오세요. | تعال إلى بيتنا. | Come to my place.
+- 네, 꼭 갈게요. | نعم، سآتي بالتأكيد. | Yes, I'll come for sure.
+- 초대해 줘서 고마워요. | شكرًا على الدعوة. | Thank you for inviting me.
+- 뭐를 가져갈까요? | ماذا أُحضر معي؟ | What shall I bring?
+> 이번 토요일에 우리 집에 오세요. | تعال إلى بيتنا يوم السبت هذا. | Come to my place this Saturday.
+> 네, 좋아요. 몇 시에 갈까요? | نعم، حسنًا. في أي ساعة آتي؟ | Yes, gladly. What time shall I come?
+? 토요일에 ___이 있어요? 같이 영화를 봐요. | 시간 / 선물 / 사진 | نسأل أولًا عن الوقت: 시간. | First we ask about time: 시간.
+? – 내일 우리 집에 오세요. – 네, 꼭 ___. | 갈게요 / 못 가요 / 왔어요 | نعد بالمجيء: 꼭 갈게요. | We promise to come: 꼭 갈게요.
+? 초대해 줘서 ___. | 고마워요 / 아파요 / 심심해요 | نشكر على الدعوة: 고마워요. | We say thank you for an invitation: 고마워요.
+? – 몇 시에 ___? – 여섯 시에 오세요. | 갈까요 / 갔어요 / 봤어요 | نسأل عن ساعة المجيء: 갈까요? | We ask what time to come: 갈까요?
+? – 파티 ___는 어디예요? – 우리 집이에요. | 장소 / 시간표 / 휴가 | الجواب مكان: 장소. | The answer is a place: 장소.
+? 토요일은 제 생일이에요. 파티에 ___ 오세요. | 꼭 / 별로 / 전혀 | نؤكّد الدعوة: 꼭. | We make the invitation stronger: 꼭.
+# 미안해요, 약속이 있어요 | آسف، عندي موعد | Sorry, I have plans
+rule | للاعتذار ثلاث خطوات: 미안해요، ثم السبب، ثم موعد آخر: 다음에 같이 가요. | To say no in three steps: 미안해요, the reason, then another time: 다음에 같이 가요.
+rule | السبب بـ -아서: 바빠서 못 가요، 약속이 있어서 못 가요. | The reason with -아서: 바빠서 못 가요, 약속이 있어서 못 가요.
+rule | لتغيير الموعد: 월요일은 어때요? = ما رأيك بيوم الإثنين؟ | To suggest another time: 월요일은 어때요? = How about Monday?
+- 미안해요. 약속이 있어요. | آسف، عندي موعد. | Sorry, I have plans.
+- 바빠서 못 가요. | لا أستطيع المجيء لأني مشغول. | I'm busy, so I can't come.
+- 다음에 같이 가요. | لنذهب معًا في مرة أخرى. | Let's go together another time.
+- 일요일은 어때요? | ما رأيك بيوم الأحد؟ | How about Sunday?
+- 괜찮아요. 다음에 봐요. | لا بأس. نلتقي في مرة أخرى. | That's all right. See you another time.
+> 미안해요. 그날은 약속이 있어서 못 가요. | آسف. عندي موعد ذلك اليوم ولا أستطيع المجيء. | Sorry. I have plans that day, so I can't come.
+> 월요일은 바빠요. 화요일은 어때요? | أنا مشغول يوم الإثنين. ما رأيك بيوم الثلاثاء؟ | I'm busy on Monday. How about Tuesday?
+? – 내일 같이 저녁을 먹을까요? – ___. 약속이 있어요. | 미안해요 / 좋아요 / 축하해요 | نعتذر: 미안해요. | We say sorry: 미안해요.
+? 일이 많아요. ___ 못 가요. | 바빠서 / 바빠고 / 바쁘서 | السبب بـ -아서: 바빠서. | A reason with -아서: 바빠서.
+? 금요일은 안 돼요. 토요일은 ___? | 어때요 / 언제예요 / 누구예요 | نقترح يومًا آخر: 토요일은 어때요? | We suggest another day: 토요일은 어때요?
+? 오늘은 못 가요. ___ 같이 가요. | 다음에 / 어제 / 벌써 | نؤجّل إلى مرة أخرى: 다음에. | We put it off to another time: 다음에.
+? 오늘은 월요일이에요. ___는 수요일이에요. | 모레 / 어제 / 그저께 | الأربعاء بعد يومين: 모레. | Wednesday is in two days: 모레.
+? 병원에 가야 해요. 그날은 ___이 있어서 못 가요. | 약속 / 달력 / 방학 | عندي موعد: 약속이 있어요. | I have an appointment: 약속이 있어요.
+
+@words W2 | الاحتفالات والهدايا | Celebrations and presents
+생일 | عيد ميلاد | birthday | 오늘은 지은 씨 생일이에요. | اليوم عيد ميلاد جيئون. | Today is Jieun's birthday. | 🎂
+선물 | هدية | present, gift | 친구한테 책을 선물로 줬어요. | أهديت صديقي كتابًا. | I gave a friend a book as a present. | 🎁
+리본 | شريط زينة | ribbon | 선물에 빨간 리본이 있어요. | على الهدية شريط أحمر. | There is a red ribbon on the present. | 🎀
+졸업식 | حفل تخرّج | graduation ceremony | 부모님이 졸업식에 오셨어요. | حضر والداي حفل التخرّج. | My parents came to the graduation. | 🎓
+박수 | تصفيق | clapping, applause | 모두 크게 박수를 쳤어요. | صفّق الجميع بحرارة. | Everyone clapped loudly. | 👏
+집들이 | حفلة البيت الجديد | housewarming party | 새집에서 집들이를 했어요. | أقمنا حفلة في بيتنا الجديد. | We had a housewarming party in our new home. | 🏠
+꽃다발 | باقة ورد | bunch of flowers | 졸업식에서 꽃다발을 받았어요. | تلقّيت باقة ورد في حفل التخرّج. | I got a bunch of flowers at my graduation. | 💐
+미역국 | حساء الأعشاب البحرية | seaweed soup | 한국 사람은 생일에 미역국을 먹어요. | يأكل الكوريون حساء الأعشاب البحرية في عيد الميلاد. | Koreans eat seaweed soup on their birthday. | 🍲
+축하해요 | يهنّئ، تهانينا (축하하다) | congratulate, congratulations (축하하다) | 리나 씨, 생일을 축하해요! | عيد ميلاد سعيد يا لينا! | Happy birthday, Lina! | 🎉
+포장해요 | يغلّف (포장하다) | wrap (포장하다) | 저는 선물을 예쁘게 포장해요. | أغلّف الهدية تغليفًا جميلًا. | I wrap the present nicely. | 🛍️
+받아요 | يتلقّى، يستلم (받다) | get, receive (받다) | 저는 생일에 선물을 많이 받아요. | أتلقّى هدايا كثيرة في عيد ميلادي. | I get many presents on my birthday. | 📦
+장미 | وردة | rose | 언니는 빨간 장미를 좋아해요. | أختي الكبرى تحب الورد الأحمر. | My older sister likes red roses. | 🌹
+* {생일} 축하합니다! 이거는 제 선물이에요. | عيد ميلاد سعيد! هذه هديتي. | Happy birthday! This is my present.
+* 어머니 {선물}을 아직 못 샀어요. | لم أشترِ هدية أمي بعد. | I haven't bought my mother's present yet.
+* {졸업식}에서 가족하고 사진을 찍었어요. | التقطت صورًا مع عائلتي في حفل التخرّج. | At the graduation I took photos with my family.
+* 우리는 {집들이}에 휴지를 가져갔어요. | أخذنا معنا مناديل إلى حفلة البيت الجديد. | We took toilet paper to the housewarming.
+* 빵집에서 {케이크}를 주문했어요. | طلبت قالب حلوى من المخبز. | I ordered a cake at the bakery.
+* 칼리드 씨, 졸업을 {축하해요}! | مبارك التخرّج يا خالد! | Congratulations on your graduation, Khalid!
+
+@lesson G1 | -(으)ㄹ 거예요, -(으)ㄹ게요 | المستقبل والوعد | The future, and promises
+intro | للمستقبل صيغتان: -(으)ㄹ 거예요 لخططنا وتوقعاتنا، و -(으)ㄹ게요 حين أعد من أكلّمه بشيء. | Two ways to speak of the future: -(으)ㄹ 거예요 for plans and guesses, -(으)ㄹ게요 when I promise something to the person I'm talking to.
+sum | 내일 부산에 갈 거예요 سأذهب غدًا (خطة). 제가 전화할게요 سأتصل بك (وعد). | 내일 부산에 갈 거예요: I'm going to Busan tomorrow (a plan). 제가 전화할게요: I'll call you (a promise).
+# 갈 거예요 | سأذهب | I'm going to go
+rule | بعد حركة -ㄹ 거예요: 가다 ← 갈 거예요. وبعد حرف ساكن -을 거예요: 먹다 ← 먹을 거예요. | After a vowel -ㄹ 거예요: 가다 → 갈 거예요. After a consonant -을 거예요: 먹다 → 먹을 거예요.
+rule | إذا انتهى الجذع بـ ㄹ لا نضيف ㄹ أخرى: 놀 거예요، 만들 거예요. | A stem ending in ㄹ takes no second one: 놀 거예요, 만들 거예요.
+rule | وللتوقّع أيضًا: 내일은 추울 거예요 = سيكون الجو باردًا غدًا. | It is also for guesses: 내일은 추울 거예요 = it will be cold tomorrow.
+- 내일 뭐 할 거예요? | ماذا ستفعل غدًا؟ | What are you going to do tomorrow?
+- 집에서 쉴 거예요. | سأرتاح في البيت. | I'm going to rest at home.
+- 친구를 만날 거예요. | سألتقي صديقًا. | I'm going to meet a friend.
+- 책을 읽을 거예요. | سأقرأ كتابًا. | I'm going to read a book.
+- 비가 올 거예요. | سينزل المطر. | It will rain.
+> 저는 방학에 한국어를 배울 거예요. | سأتعلم الكورية في العطلة. | I'm going to learn Korean in the holidays.
+> 우리는 내일 케이크를 만들 거예요. | سنصنع كعكة غدًا. | We're going to make a cake tomorrow.
+? 저는 내일 도서관에 ___ 거예요. | 갈 / 가을 / 갔을 | الجذع 가 + ㄹ: 갈 거예요. | Stem 가 + ㄹ: 갈 거예요.
+? 점심에 비빔밥을 ___ 거예요. | 먹을 / 먹 / 먹를 | بعد حرف ساكن: 먹을 거예요. | After a consonant: 먹을 거예요.
+? 주말에 친구들하고 ___ 거예요. | 놀 / 놀을 / 놀를 | الجذع 놀 ينتهي بـ ㄹ: 놀 거예요. | Stem 놀 ends in ㄹ: 놀 거예요.
+? ___ 부산에 갈 거예요. | 내일 / 어제 / 지난주에 | الفعل للمستقبل: 내일. | The verb is in the future: 내일.
+? 하늘에 구름이 많아요. 곧 비가 ___. | 올 거예요 / 왔어요 / 오을 거예요 | توقّع للمستقبل: 올 거예요. | A guess about the future: 올 거예요.
+? – 이번 휴가에 뭐 ___ 거예요? – 집에서 쉴 거예요. | 할 / 하 / 했 | السؤال عن الخطة: 뭐 할 거예요? | We ask about a plan: 뭐 할 거예요?
+# 제가 할게요 | أنا سأفعل ذلك | I'll do it
+rule | -(으)ㄹ게요 وعد مني لمن أكلّمه: 제가 할게요، 지금 갈게요. | -(으)ㄹ게요 is my promise to the person I'm talking to: 제가 할게요, 지금 갈게요.
+rule | الفاعل دائمًا «أنا» أو «نحن»: لا نقولها عن الطقس ولا عن شخص آخر. | The person is always “I” or “we”: never the weather or someone else.
+rule | نكتبها 게요 ونلفظها 께요: 할게요، 먹을게요. | We write 게요 but say 께요: 할게요, 먹을게요.
+- 제가 할게요. | أنا سأفعل ذلك. | I'll do it.
+- 내일 전화할게요. | سأتصل بك غدًا. | I'll call you tomorrow.
+- 여기에서 기다릴게요. | سأنتظرك هنا. | I'll wait here.
+- 늦지 않을게요. | لن أتأخر. | I won't be late.
+- 잘 먹을게요. | شكرًا على الطعام (قبل الأكل). | Thank you for the food (before eating).
+> 제가 케이크를 가져갈게요. | أنا سأُحضر الكعكة. | I'll bring the cake.
+> 도착해서 바로 전화할게요. | سأتصل بك فور وصولي. | I'll call you as soon as I arrive.
+? – 누가 설거지를 해요? – 제가 ___. | 할게요 / 하세요 / 했을게요 | أعرض المساعدة: 제가 할게요. | I offer to do it: 제가 할게요.
+? 내일은 날씨가 ___. | 좋을 거예요 / 좋을게요 / 좋으세요 | الطقس لا يَعِد: 좋을 거예요. | The weather makes no promises: 좋을 거예요.
+? 미안해요. 내일은 일찍 ___. | 올게요 / 왔어요 / 오을게요 | وعد: 일찍 올게요. | A promise: 일찍 올게요.
+? 민수 씨는 내일 집에 ___. | 있을 거예요 / 있을게요 / 있었어요 | عن شخص آخر نستعمل 거예요. | About someone else we use 거예요.
+? – 저는 지금 역 앞에 있어요. – 네, 지금 바로 ___. | 갈게요 / 갔어요 / 가을게요 | أعِد من ينتظرني: 갈게요. | I promise the person who is waiting: 갈게요.
+? 이 편지를 꼭 ___. 고마워요. | 읽을게요 / 읽를게요 / 읽게요 | بعد حرف ساكن: 읽을게요. | After a consonant: 읽을게요.
+
+@lesson G2 | -(으)ㄹ 수 있어요 | أستطيع | I can
+intro | نقول ما نستطيع فعله وما لا نستطيع: قدرة تعلمناها، أو ظرف يسمح ويمنع. | We say what we can and can't do: a skill we have learned, or something the situation allows or prevents.
+sum | 수영할 수 있어요 أستطيع السباحة. 내일은 갈 수 없어요 لا أستطيع الذهاب غدًا. | 수영할 수 있어요: I can swim. 내일은 갈 수 없어요: I can't go tomorrow.
+# 할 수 있어요 | أستطيع أن أفعل ذلك | I can do it
+rule | الجذع + (으)ㄹ 수 있어요: 갈 수 있어요، 먹을 수 있어요. | Stem + (으)ㄹ 수 있어요: 갈 수 있어요, 먹을 수 있어요.
+rule | نترك فراغًا قبل 수 وبعدها: 할 수 있어요. | Leave a space before 수 and after it: 할 수 있어요.
+rule | مع ㄹ لا نضيف شيئًا: 만들 수 있어요. ومع 듣다: 들을 수 있어요. | After ㄹ add nothing: 만들 수 있어요. With 듣다: 들을 수 있어요.
+- 한국어를 할 수 있어요. | أستطيع التكلم بالكورية. | I can speak Korean.
+- 한글을 읽을 수 있어요. | أستطيع قراءة الحروف الكورية. | I can read Hangul.
+- 피아노를 칠 수 있어요. | أستطيع العزف على البيانو. | I can play the piano.
+- 김밥을 만들 수 있어요. | أستطيع صنع الكيمباب. | I can make gimbap.
+- 내일 올 수 있어요? | هل تستطيع المجيء غدًا؟ | Can you come tomorrow?
+> 저는 한국 노래를 부를 수 있어요. | أستطيع غناء أغنية كورية. | I can sing a Korean song.
+> 토요일 저녁에 올 수 있어요? | هل تستطيع المجيء مساء السبت؟ | Can you come on Saturday evening?
+? 저는 한국어를 배웠어요. 한글을 ___ 수 있어요. | 읽을 / 읽 / 읽는 | بعد حرف ساكن: 읽을 수 있어요. | After a consonant: 읽을 수 있어요.
+? 저는 자전거를 ___ 수 있어요. | 탈 / 타을 / 탄 | الجذع 타 + ㄹ: 탈 수 있어요. | Stem 타 + ㄹ: 탈 수 있어요.
+? 오빠는 케이크를 ___ 수 있어요. | 만들 / 만들을 / 만드는 | الجذع 만들 ينتهي بـ ㄹ: 만들 수 있어요. | Stem 만들 ends in ㄹ: 만들 수 있어요.
+? 내일은 휴일이에요. 파티에 갈 ___ 있어요. | 수 / 적 / 것 | القدرة: -(으)ㄹ 수 있어요. | Being able to: -(으)ㄹ 수 있어요.
+? – 수영을 할 수 있어요? – 네, ___. | 할 수 있어요 / 할 수 없어요 / 못해요 | الجواب «نعم»: 할 수 있어요. | The answer is “yes”: 할 수 있어요.
+? 여기는 와이파이가 돼요. 인터넷을 ___. | 할 수 있어요 / 할 수 없어요 / 하지 마세요 | الشبكة تعمل: 할 수 있어요. | The network works: 할 수 있어요.
+# 갈 수 없어요 | لا أستطيع الذهاب | I can't go
+rule | النفي: 수 없어요: 갈 수 없어요 لا أستطيع الذهاب. | The opposite: 수 없어요: 갈 수 없어요, I can't go.
+rule | معناها قريب من 못: 갈 수 없어요 = 못 가요. | It is close to 못: 갈 수 없어요 = 못 가요.
+rule | والماضي: 갈 수 없었어요 = لم أستطع الذهاب. | The past: 갈 수 없었어요 = I couldn't go.
+- 갈 수 없어요. | لا أستطيع الذهاب. | I can't go.
+- 매워서 먹을 수 없어요. | لا أستطيع أكله لأنه حار. | It is so spicy that I can't eat it.
+- 문을 열 수 없어요. | لا أستطيع فتح الباب. | I can't open the door.
+- 잠을 잘 수 없었어요. | لم أستطع النوم. | I couldn't sleep.
+- 여기에서는 수영할 수 없어요. | لا يمكن السباحة هنا. | You can't swim here.
+> 저는 내일 모임에 갈 수 없어요. | لا أستطيع الذهاب إلى اللقاء غدًا. | I can't go to the get-together tomorrow.
+> 어제는 아파서 학교에 갈 수 없었어요. | لم أستطع الذهاب إلى المدرسة أمس لأني كنت مريضًا. | I was ill yesterday and couldn't go to school.
+? 열쇠가 없어요. 문을 열 수 ___. | 없어요 / 있어요 / 아니에요 | بلا مفتاح لا نفتح الباب: 열 수 없어요. | Without a key we can't open the door: 열 수 없어요.
+? 너무 매워요. 저는 ___ 수 없어요. | 먹을 / 먹 / 먹은 | بعد حرف ساكن: 먹을 수 없어요. | After a consonant: 먹을 수 없어요.
+? 어제는 바빠서 전화할 수 ___. | 없었어요 / 없어요 / 없을 거예요 | الحديث عن أمس: 없었어요. | We talk about yesterday: 없었어요.
+? 모레는 약속이 있어요. 집들이에 ___. | 갈 수 없어요 / 갈 수 있어요 / 갈게요 | الموعد يمنعني: 갈 수 없어요. | My appointment stops me: 갈 수 없어요.
+? 음악 소리가 너무 커요. 전화를 ___ 수 없어요. | 받을 / 받 / 받는 | بعد حرف ساكن: 받을 수 없어요. | After a consonant: 받을 수 없어요.
+? 저는 수영을 못해요. 수영을 할 수 ___. | 없어요 / 있어요 / 이에요 | 못해요 = 할 수 없어요. | 못해요 = 할 수 없어요.
+
+@lesson R1 | 읽기: 소라의 생일 파티 | نص للقراءة: حفلة عيد ميلاد سورا | Reading: Sora's birthday party
+intro | عيد ميلاد سورا بعد غد، ومينسو يخطّط لمفاجأة مع لينا وعمر. نقرأ رسائلهم. | Sora's birthday is the day after tomorrow, and Minsu is planning a surprise with Lina and Omar. We read their messages.
+sum | قرأنا كيف يوزّع الأصدقاء المهام، وتعلمنا أربعة جذور: 약، 예، 초، 대. | We read how friends share out the jobs and learned four roots: 약, 예, 초, 대.
+# 깜짝 파티 | حفلة مفاجئة | A surprise party
+rule | لاحظ من يعِد بشيء: كل جملة تنتهي بـ -ㄹ게요 مهمّة لصاحبها. | Notice who promises what: every sentence with -ㄹ게요 is a job for the speaker.
+rule | 비밀이에요 = هذا سرّ. لا أحد يخبر سورا! | 비밀이에요 = it's a secret. Nobody tells Sora!
+- 깜짝 파티 | حفلة مفاجئة | surprise party
+- 비밀이에요. | هذا سرّ. | It's a secret.
+- 걱정하지 마세요. | لا تقلق. | Don't worry.
+- 거실 | غرفة الجلوس | living room
+> 민수: “모레는 소라 씨 생일이에요. 깜짝 파티를 할까요?” | مينسو: بعد غد عيد ميلاد سورا. هل نقيم لها حفلة مفاجئة؟ | Minsu: The day after tomorrow is Sora's birthday. Shall we give a surprise party?
+> 리나: “좋아요! 저는 케이크를 만들 수 있어요. 제가 만들게요.” | لينا: فكرة جيدة! أستطيع صنع الكعكة. أنا سأصنعها. | Lina: Great! I can make a cake. I'll make it.
+> 오마르: “저는 선물을 살게요. 소라 씨는 음악을 좋아해요.” | عمر: أنا سأشتري الهدية. سورا تحب الموسيقى. | Omar: I'll buy the present. Sora likes music.
+> 민수: “고마워요. 우리 집 거실에서 여섯 시에 시작할 거예요.” | مينسو: شكرًا. سنبدأ في السادسة في غرفة الجلوس في بيتي. | Minsu: Thank you. We'll start at six in my living room.
+> 리나: “지은 씨도 올 수 있어요?” | لينا: هل تستطيع جيئون المجيء أيضًا؟ | Lina: Can Jieun come too?
+> 민수: “아니요, 지은 씨는 그날 일이 있어서 올 수 없어요. 소라 씨한테 말하지 마세요. 비밀이에요!” | مينسو: لا، جيئون مشغولة ذلك اليوم ولا تستطيع. لا تخبرا سورا. هذا سرّ! | Minsu: No, Jieun has plans that day and can't come. Don't tell Sora. It's a secret!
+? 소라 씨의 생일은 ___예요. | 모레 / 어제 / 오늘 | قال مينسو: 모레는 소라 씨 생일이에요. | Minsu says: 모레는 소라 씨 생일이에요.
+? ___ 씨가 케이크를 만들 거예요. | 리나 / 오마르 / 민수 | قالت لينا: 제가 만들게요. | Lina says: 제가 만들게요.
+? 오마르 씨는 ___을 살 거예요. | 선물 / 꽃다발 / 풍선 | قال عمر: 선물을 살게요. | Omar says: 선물을 살게요.
+? 파티는 ___ 씨 집에서 해요. | 민수 / 리나 / 소라 | الحفلة في بيت مينسو. | The party is at Minsu's home.
+? 파티는 ___ 시에 시작할 거예요. | 여섯 / 일곱 / 다섯 | يبدؤون في السادسة: 여섯 시. | They start at six: 여섯 시.
+? 지은 씨는 그날 ___ 파티에 못 가요. | 일이 있어서 / 아파서 / 여행을 가서 | جيئون مشغولة بأمر آخر ذلك اليوم: 일이 있어서. | Jieun has something else on that day: 일이 있어서.
+# 말의 뿌리: 약·예·초·대 | جذور الكلمات | Word roots
+rule | 약 هنا تعني وعدًا أو اتفاقًا، لا دواءً: 약속، 예약. | Here 약 means a promise or arrangement, not medicine: 약속, 예약.
+rule | المقطع نفسه قد يكون له معنيان، والكلمة كلها هي التي توضّح. | One syllable can have two meanings; the whole word shows which it is.
+= 약 | وعد، اتفاق: 약속، 선약 | promise: 약속, 선약
+= 예 | مسبقًا: 예약، 예습 | beforehand: 예약, 예습
+= 초 | دعوة: 초대، 초대장 | invite: 초대, 초대장
+= 대 | استقبال وانتظار: 초대، 기대 | receive, await: 초대, 기대
+- 초대장 | بطاقة دعوة | invitation card
+- 선약 | موعد سابق | earlier appointment
+- 예습 | تحضير الدرس مسبقًا | preparing a lesson
+- 기대 | توقّع، تطلّع | expectation
+> 친구가 저한테 생일 파티 초대장을 줬어요. | أعطاني صديقي بطاقة دعوة إلى حفلة عيد ميلاد. | A friend gave me an invitation to a birthday party.
+> 미안해요. 그날은 선약이 있어요. | آسف. عندي موعد سابق ذلك اليوم. | Sorry. I already have an appointment that day.
+? 파티를 할 거예요. 친구들한테 ___을 줄게요. | 초대장 / 예습 / 선약 | ندعو الناس ببطاقة: 초대장. | We invite people with a card: 초대장.
+? 미안해요. 금요일에는 ___이 있어서 못 가요. | 선약 / 초대장 / 예습 | موعد سابق يمنعني: 선약. | An earlier appointment stops me: 선약.
+? 내일 수업이 있어요. 오늘 ___을 해요. | 예습 / 예약 / 초대 | نحضّر الدرس مسبقًا: 예습. | We prepare the lesson beforehand: 예습.
+? 호텔 방을 ___하고 싶어요. | 예약 / 약속 / 예습 | نحجز الغرفة مسبقًا: 예약. | We book a room beforehand: 예약.
+? “약속, 예약”에서 같은 글자는 ___이에요. | 약 / 속 / 국 | المقطع المشترك 약 = وعد أو اتفاق. | The shared syllable is 약 = promise.
+? 민수 씨가 저를 집에 ___했어요. | 초대 / 기대 / 예습 | دعاني إلى بيته: 초대했어요. | He invited me to his home: 초대했어요.
+
+@lesson Q1 | 17과 복습 | مراجعة الوحدة 17 | Review: unit 17
+intro | مراجعة الدعوات والاحتفالات، والمستقبل، والوعد، والقدرة. | Review of invitations, celebrations, the future, promises and being able to.
+sum | راجعنا الوحدة 17. التالي: مراجعة A1 كلها، والتعريف بأنفسنا في نص كامل، ثم الاختبار. | Unit 17 reviewed. Next: a review of all of A1, introducing ourselves in a full text, and the test.
+words
+# 토요일에 뭐 할 거예요? | ماذا ستفعل السبت؟ | Plans for Saturday?
+rule | خطة أو توقّع: 갈 거예요. وعد مني: 갈게요. | A plan or a guess: 갈 거예요. My promise: 갈게요.
+rule | القدرة: 갈 수 있어요. والعجز: 갈 수 없어요. | Being able to: 갈 수 있어요. Not being able to: 갈 수 없어요.
+- 계획이 있어요? | هل عندك خطة؟ | Do you have any plans?
+- 꼭 연락할게요. | سأتواصل معك بالتأكيد. | I'll be sure to get in touch.
+- 생일 축하해요! | عيد ميلاد سعيد! | Happy birthday!
+- 초대할 수 있어요. | أستطيع أن أدعوه. | I can invite him.
+> 저는 이번 휴가에 바다에 갈 거예요. | سأذهب إلى البحر في هذه الإجازة. | I'm going to the sea this holiday.
+> 제가 꽃다발을 가져갈게요. | أنا سأُحضر باقة الورد. | I'll bring the flowers.
+? 저는 모레 친구를 ___ 거예요. | 만날 / 만나을 / 만났을 | الجذع 만나 + ㄹ: 만날 거예요. | Stem 만나 + ㄹ: 만날 거예요.
+? 짐이 무거워요? 제가 ___. | 도와줄게요 / 도와주세요 / 도와줬을게요 | أعرض المساعدة: 도와줄게요. | I offer to help: 도와줄게요.
+? 내일은 비가 ___. 우산을 가져가세요. | 올 거예요 / 올게요 / 왔어요 | توقّع عن الطقس: 올 거예요. | A guess about the weather: 올 거예요.
+? 저는 아랍어를 ___ 수 있어요. 요르단 사람이에요. | 할 / 하 / 한 | الجذع 하 + ㄹ: 할 수 있어요. | Stem 하 + ㄹ: 할 수 있어요.
+? 표가 없어요. 콘서트에 갈 수 ___. | 없어요 / 있어요 / 이에요 | بلا تذكرة لا ندخل: 갈 수 없어요. | Without a ticket we can't go: 갈 수 없어요.
+? 한국에서는 생일 아침에 ___을 먹어요. | 미역국 / 꽃다발 / 달력 | طعام عيد الميلاد في كوريا: 미역국. | The Korean birthday dish: 미역국.
+? 친구가 새집으로 이사했어요. 토요일에 ___에 가요. | 집들이 / 졸업식 / 돌잔치 | حفلة البيت الجديد: 집들이. | A party for a new home: 집들이.
+? – 내일 같이 저녁을 먹을까요? – 미안해요. ___이 있어요. | 약속 / 모레 / 케이크 | نعتذر بسبب موعد: 약속. | We say no because of an appointment: 약속.

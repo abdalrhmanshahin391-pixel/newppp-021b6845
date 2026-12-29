@@ -40,7 +40,7 @@ function browserSay(text: string, language: string, slow: boolean) {
   utterance.rate = slow ? 0.7 : 0.95;
   const voice = deviceVoice(tag);
   if (voice) utterance.voice = voice;
-  // Another language's voice cannot read Armenian or Japanese: better nothing (see canSay).
+  // Another language's voice cannot read Armenian, Japanese or Korean: better nothing (see canSay).
   else if (needsOwnVoice(language)) return;
   synth.speak(utterance);
 }

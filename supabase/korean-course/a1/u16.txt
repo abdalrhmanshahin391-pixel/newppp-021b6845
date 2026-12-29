@@ -1,0 +1,219 @@
+@unit 16 | السفر والذكريات | Travel and memories
+
+@words W1 | الفندق والأمتعة | Hotel and luggage
+호텔 | فندق | hotel | 호텔은 바다 앞에 있어요. | الفندق أمام البحر. | The hotel is in front of the sea. | 🏨
+예약 | حجز | booking | 인터넷으로 예약을 했어요. | حجزت عبر الإنترنت. | I made the booking online. | 📲
+여권 | جواز سفر | passport | 여권은 가방 안에 있어요. | جواز السفر في الحقيبة. | The passport is in the bag. | 🛂
+짐 | أمتعة | luggage | 짐이 너무 무거워요. | الأمتعة ثقيلة جدًا. | The luggage is too heavy. | 🧳
+배낭 | حقيبة ظهر | rucksack | 배낭에 물하고 지도가 있어요. | في حقيبة الظهر ماء وخريطة. | There is water and a map in the rucksack. | 🎒
+수건 | منشفة | towel | 수건 두 장 주세요. | منشفتان من فضلك. | Two towels, please. | 🧖
+프런트 | مكتب الاستقبال (في الفندق) | front desk (of a hotel) | 프런트에 전화를 했어요. | اتصلت بمكتب الاستقبال. | I phoned the front desk. | 🛎️
+와이파이 | شبكة واي فاي | Wi-Fi | 방에서 와이파이가 안 돼요. | الواي فاي لا يعمل في الغرفة. | The Wi-Fi doesn't work in the room. | 📶
+체크인 | تسجيل الوصول | check-in | 체크인은 오후 세 시부터예요. | تسجيل الوصول يبدأ من الثالثة بعد الظهر. | Check-in is from three in the afternoon. | 🔑
+온돌방 | غرفة كورية بأرضية مدفّأة | Korean room with a heated floor | 겨울에는 온돌방이 정말 따뜻해요. | الغرفة ذات الأرضية المدفّأة دافئة حقًا في الشتاء. | In winter a room with a heated floor is really warm. | 🔥
+묵어요 | يقيم، يبيت (في فندق) (묵다) | stay (at a hotel) (묵다) | 저는 바다 앞 호텔에서 묵어요. | أقيم في فندق أمام البحر. | I'm staying at a hotel by the sea. | 🌙
+도착해요 | يصل (도착하다) | arrive (도착하다) | 기차는 여섯 시에 도착해요. | يصل القطار في السادسة. | The train arrives at six. | 🏁
+* {예약} 번호를 말해 주세요. | قل لي رقم الحجز من فضلك. | Please tell me your booking number.
+* {여권}을 보여 주세요. | أرني جواز سفرك من فضلك. | Please show me your passport.
+* {짐}을 프런트에 맡기고 나갔어요. | تركنا الأمتعة عند الاستقبال وخرجنا. | We left our luggage at the front desk and went out.
+* {와이파이} 비밀번호가 뭐예요? | ما كلمة سر الواي فاي؟ | What is the Wi-Fi password?
+* {수건}이 없어요. 두 장 더 주세요. | لا توجد مناشف. أعطنا اثنتين أيضًا من فضلك. | There are no towels. Two more, please.
+* 우리는 밤늦게 호텔에 {도착했어요}. | وصلنا إلى الفندق في وقت متأخر من الليل. | We arrived at the hotel late at night.
+
+@lesson S1 | 호텔에서 | في الفندق | At the hotel
+intro | نصل إلى الفندق: نقول إن عندنا حجزًا، ونسأل عن الغرفة والفطور، ونطلب ما ينقصنا. | We arrive at the hotel: we say that we have a booking, ask about the room and breakfast, and ask for what is missing.
+sum | نقول: 예약했어요. ونسأل: 아침 식사는 몇 시예요? ونطلب: 수건 좀 주세요. | We say: 예약했어요. We ask: 아침 식사는 몇 시예요? We request: 수건 좀 주세요.
+# 예약했어요 | عندي حجز | I have a booking
+rule | عند الوصول نقول 예약했어요 ثم الاسم: 리나 이름으로 예약했어요. | On arrival we say 예약했어요 and give the name: 리나 이름으로 예약했어요.
+rule | الليالي تُعدّ بـ 박: 이 박 = ليلتان. و 이 박 삼 일 = ليلتان وثلاثة أيام. | Nights are counted with 박: 이 박 = two nights. 이 박 삼 일 = two nights and three days.
+rule | نسأل عن الغرفة: 몇 층이에요? 방에 와이파이가 돼요? | We ask about the room: 몇 층이에요? 방에 와이파이가 돼요?
+- 어제 예약했어요. | حجزت أمس. | I booked yesterday.
+- 여권을 보여 주세요. | أرني جواز سفرك من فضلك. | Please show me your passport.
+- 며칠 묵으세요? | كم يومًا ستقيم؟ | How many days are you staying?
+- 이 박 삼 일이에요. | ليلتان وثلاثة أيام. | Two nights and three days.
+- 방은 오 층이에요. | الغرفة في الطابق الخامس. | The room is on the fifth floor.
+> 저는 인터넷으로 방을 예약했어요. | حجزت الغرفة عبر الإنترنت. | I booked the room online.
+> 우리는 이 호텔에서 사흘 묵어요. | نقيم في هذا الفندق ثلاثة أيام. | We're staying at this hotel for three days.
+? 안녕하세요. 어제 인터넷으로 방을 ___. | 예약했어요 / 도착했어요 / 떠났어요 | عندنا حجز: 예약했어요. | We have a booking: 예약했어요.
+? 호텔 직원: “___을 보여 주세요.” | 여권 / 수건 / 배낭 | في الاستقبال يطلبون جواز السفر: 여권. | At the front desk they ask for the passport: 여권.
+? 금요일에 와서 일요일에 가요. 이 ___이에요. | 박 / 층 / 번 | من الجمعة إلى الأحد ليلتان: 이 박. | From Friday to Sunday is two nights: 이 박.
+? – 방이 ___ 층이에요? – 칠 층이에요. | 몇 / 뭐 / 언제 | نسأل عن رقم الطابق: 몇 층? | We ask for the floor number: 몇 층?
+? 휴대폰으로 인터넷을 하고 싶어요. 방에서 ___가 돼요? | 와이파이 / 체크인 / 프런트 | للإنترنت نحتاج إلى 와이파이. | For the internet we need 와이파이.
+? 우리는 부산 호텔에서 ___. | 묵어요 / 입어요 / 불러요 | نبيت في الفندق: 묵어요. | We stay the night at a hotel: 묵어요.
+# 수건 좀 주세요 | منشفة لو سمحت | Some towels, please
+rule | كلمة 좀 قبل 주세요 تجعل الطلب ألطف: 물 좀 주세요. | The little word 좀 before 주세요 makes a request softer: 물 좀 주세요.
+rule | إذا كان هناك عطل نقول 안 돼요: 에어컨이 안 돼요. | If something doesn't work, say 안 돼요: 에어컨이 안 돼요.
+rule | نسأل عن الوقت: 아침 식사는 몇 시부터예요? | Ask about the time: 아침 식사는 몇 시부터예요?
+- 수건 좀 주세요. | منشفة لو سمحت. | Some towels, please.
+- 에어컨이 안 돼요. | المكيّف لا يعمل. | The air conditioner doesn't work.
+- 뜨거운 물이 안 나와요. | الماء الساخن لا ينزل. | There is no hot water.
+- 짐을 맡겨도 돼요? | هل يمكنني ترك الأمتعة؟ | May I leave my luggage?
+- 체크아웃은 열한 시예요. | تسجيل المغادرة في الحادية عشرة. | Check-out is at eleven.
+> 방에 수건이 하나도 없어요. | لا توجد أي منشفة في الغرفة. | There isn't a single towel in the room.
+> 아침 식사는 일곱 시부터예요. | الفطور ابتداءً من السابعة. | Breakfast is from seven.
+? 방이 너무 더워요. 에어컨이 안 ___. | 돼요 / 가요 / 이에요 | الجهاز لا يعمل: 안 돼요. | It doesn't work: 안 돼요.
+? 샤워를 하고 싶어요. ___ 좀 주세요. | 수건 / 여권 / 짐 | بعد الاستحمام نحتاج إلى منشفة: 수건. | For a shower we need a towel: 수건.
+? 지금은 열 시, 체크인은 세 시예요. ___을 맡겨도 돼요? | 짐 / 층 / 길 | نترك الأمتعة عند الاستقبال: 짐. | We leave our luggage at the front desk: 짐.
+? – 아침 식사는 ___부터예요? – 일곱 시부터예요. | 몇 시 / 어디 / 얼마 | الجواب وقت: 몇 시부터? | The answer is a time: 몇 시부터?
+? 물이 차가워요. 뜨거운 물이 안 ___. | 나와요 / 가요 / 봐요 | الماء «يخرج»: 물이 나와요. | Water “comes out”: 물이 나와요.
+? – 짐을 맡겨도 돼요? – 네, ___. 여기에 두세요. | 돼요 / 안 돼요 / 없어요 | الجواب «نعم»: 돼요. | The answer is “yes”: 돼요.
+
+@words W2 | السفر والطبيعة | Travel and landscapes
+여행 | سفر، رحلة | trip, travel | 가족하고 여행을 갔어요. | سافرت مع عائلتي. | I went on a trip with my family. | ✈️
+바다 | بحر | sea | 여름에는 바다에서 놀아요. | نستمتع في البحر صيفًا. | In summer we have fun by the sea. | 🌊
+섬 | جزيرة | island | 제주도는 아주 큰 섬이에요. | جيجو جزيرة كبيرة جدًا. | Jeju is a very big island. | 🏝️
+경치 | منظر طبيعي | scenery, view | 산에서 경치를 봤어요. | شاهدنا المنظر من الجبل. | We looked at the view from the mountain. | 🏞️
+사막 | صحراء | desert | 요르단에는 아름다운 사막이 있어요. | في الأردن صحراء جميلة. | There is a beautiful desert in Jordan. | 🏜️
+해변 | شاطئ | beach | 아침에 해변을 걸었어요. | مشيت على الشاطئ صباحًا. | In the morning I walked along the beach. | 🏖️
+별 | نجمة | star | 산에서는 별이 잘 보여요. | تظهر النجوم بوضوح في الجبل. | In the mountains you can see the stars well. | 🌟
+가이드 | مرشد سياحي | tour guide | 우리 가이드는 아주 친절해요. | مرشدنا السياحي لطيف جدًا. | Our tour guide is very kind. | 🧭
+유명해요 | مشهور (유명하다) | be famous (유명하다) | 전주는 비빔밥이 유명해요. | تشتهر جونجو بالبيبيمباب. | Jeonju is famous for its bibimbap. | ⭐
+아름다워요 | جميل، رائع (아름답다) | be beautiful (아름답다) | 가을에는 경주가 정말 아름다워요. | غيونغجو جميلة حقًا في الخريف. | Gyeongju is really beautiful in autumn. | 🍂
+멀어요 | بعيد (멀다) | be far (멀다) | 여기에서 공항까지는 멀어요. | المطار بعيد من هنا. | The airport is far from here. | 🛤️
+떠나요 | يغادر، يرحل (떠나다) | leave, set off (떠나다) | 우리는 내일 아침에 떠나요. | نغادر صباح الغد. | We leave tomorrow morning. | 👋
+* 저는 {여행}을 정말 좋아해요. | أحب السفر حقًا. | I really like travelling.
+* 페트라는 아주 {유명해요}. | البتراء مشهورة جدًا. | Petra is very famous.
+* {가이드}하고 같이 시장을 구경했어요. | تفرّجنا على السوق مع المرشد السياحي. | We looked around the market with the tour guide.
+* 그 {섬}까지 배로 갔어요. | ذهبنا إلى تلك الجزيرة بالقارب. | We went to that island by boat.
+* 밤에 {사막}에서 별을 봤어요. | شاهدت النجوم ليلًا في الصحراء. | At night I saw the stars in the desert.
+* 호텔 방에서 {바다}가 보여요. | يظهر البحر من غرفة الفندق. | You can see the sea from the hotel room.
+
+@lesson G1 | -고 있어요 | يفعل الآن | Doing it right now
+intro | نقول ما يحدث في هذه اللحظة بـ -고 있어요، ونستعملها أيضًا لما نلبسه ولمكان سكننا. | We say what is happening at this moment with -고 있어요, and also use it for what we are wearing and where we live.
+sum | 책을 읽고 있어요 أقرأ الآن. 모자를 쓰고 있어요 ألبس قبعة. 암만에 살고 있어요 أسكن في عمّان. | 책을 읽고 있어요: I'm reading. 모자를 쓰고 있어요: I'm wearing a hat. 암만에 살고 있어요: I live in Amman.
+# 지금 뭐 하고 있어요? | ماذا تفعل الآن؟ | What are you doing now?
+rule | الجذع + 고 있어요 لما يحدث الآن: 먹고 있어요، 기다리고 있어요. | Stem + 고 있어요 for what is going on now: 먹고 있어요, 기다리고 있어요.
+rule | وفي الماضي 고 있었어요: 그때 자고 있었어요 = كنت نائمًا حينها. | In the past 고 있었어요: 그때 자고 있었어요 = I was sleeping then.
+rule | مع الكبار 고 계세요: 할머니는 요리하고 계세요. | For older people 고 계세요: 할머니는 요리하고 계세요.
+- 지금 뭐 하고 있어요? | ماذا تفعل الآن؟ | What are you doing now?
+- 밥을 먹고 있어요. | أتناول الطعام الآن. | I'm eating.
+- 버스를 기다리고 있어요. | أنتظر الحافلة. | I'm waiting for the bus.
+- 짐을 싸고 있어요. | أجهّز حقائبي. | I'm packing.
+- 자고 있었어요. | كنت نائمًا. | I was sleeping.
+> 저는 지금 친구를 기다리고 있어요. | أنتظر صديقي الآن. | I'm waiting for a friend now.
+> 동생은 방에서 음악을 듣고 있어요. | أخي الصغير يسمع الموسيقى في غرفته. | My little brother is listening to music in his room.
+? 쉿! 아기가 지금 ___ 있어요. | 자고 / 자서 / 자요 | الجذع 자 + 고 있어요. | Stem 자 + 고 있어요.
+? – 지금 뭐 하고 있어요? – 책을 ___ 있어요. | 읽고 / 읽어 / 읽으러 | الجذع 읽 + 고 있어요. | Stem 읽 + 고 있어요.
+? 어제 저녁 일곱 시에 저는 밥을 먹고 ___. | 있었어요 / 있어요 / 있을까요 | الحديث عن أمس: 먹고 있었어요. | We talk about yesterday: 먹고 있었어요.
+? 내일 여행을 가요. 지금 짐을 ___ 있어요. | 싸고 / 싸서 / 싸러 | نجهّز الحقائب الآن: 싸고 있어요. | We're packing right now: 싸고 있어요.
+? 할아버지는 지금 신문을 읽고 ___. | 계세요 / 마세요 / 이세요 | مع الجد: 읽고 계세요. | About a grandfather: 읽고 계세요.
+? 정류장에 있어요. 버스를 ___ 있어요. | 기다리고 / 내리고 / 닦고 | في الموقف ننتظر: 기다리고 있어요. | At the stop we wait: 기다리고 있어요.
+# 모자를 쓰고 있어요 | يلبس قبعة | He's wearing a hat
+rule | مع أفعال اللبس تصف -고 있어요 ما على الشخص الآن: 코트를 입고 있어요. | With verbs of wearing -고 있어요 says what someone has on: 코트를 입고 있어요.
+rule | للسكن والعمل الدائم أيضًا: 암만에 살고 있어요، 은행에서 일하고 있어요. | Also for where we live and work these days: 암만에 살고 있어요, 은행에서 일하고 있어요.
+rule | 알고 있어요 = أعرف ذلك من قبل. | 알고 있어요 = I know that already.
+- 안경을 쓰고 있어요. | يلبس نظارة. | She is wearing glasses.
+- 구두를 신고 있어요. | يلبس حذاءً رسميًا. | He is wearing dress shoes.
+- 가방을 들고 있어요. | يحمل حقيبة. | He is holding a bag.
+- 서울에 살고 있어요. | أسكن في سيول. | I live in Seoul.
+- 네, 알고 있어요. | نعم، أعرف ذلك. | Yes, I know that.
+> 하준 씨는 빨간 모자를 쓰고 있어요. | هاجون يلبس قبعة حمراء. | Hajun is wearing a red hat.
+> 우리 가족은 이르비드에 살고 있어요. | تسكن عائلتي في إربد. | My family lives in Irbid.
+? 소라 씨는 파란색 치마를 ___ 있어요. | 입고 / 신고 / 쓰고 | التنّورة مع 입다: 입고 있어요. | A skirt goes with 입다: 입고 있어요.
+? 민수 씨는 안경을 ___ 있어요. | 쓰고 / 입고 / 신고 | النظارة مع 쓰다: 쓰고 있어요. | Glasses go with 쓰다: 쓰고 있어요.
+? 언니는 운동화를 ___ 있어요. | 신고 / 쓰고 / 입고 | ما في القدم مع 신다: 신고 있어요. | What is on the feet goes with 신다: 신고 있어요.
+? 저는 지금 서울에 ___ 있어요. | 살고 / 살아 / 살서 | الجذع 살 + 고 있어요. | Stem 살 + 고 있어요.
+? 라나 씨는 병원에서 ___ 있어요. 의사예요. | 일하고 / 놀고 / 쇼핑하고 | الطبيبة تعمل في المستشفى: 일하고 있어요. | A doctor works in a hospital: 일하고 있어요.
+? – 내일 시험이 있어요. – 네, ___ 있어요. 공부했어요. | 알고 / 모르고 / 웃고 | «أعرف ذلك»: 알고 있어요. | “I know”: 알고 있어요.
+
+@lesson G2 | 가 봤어요, 간 적이 있어요 | تجارب الماضي | Past experiences
+intro | هل جرّبت الكيمتشي؟ هل زرت جيجو؟ نتحدث عن التجارب بصيغتين: -아 봤어요 و -(으)ㄴ 적이 있어요. | Have you tried kimchi? Have you ever been to Jeju? Two ways to talk about experiences: -아 봤어요 and -(으)ㄴ 적이 있어요.
+sum | 제주도에 가 봤어요 جرّبت الذهاب إلى جيجو. 제주도에 간 적이 있어요 سبق أن ذهبت إليها. | 제주도에 가 봤어요: I've been to Jeju. 제주도에 간 적이 있어요: I have been to Jeju at some time.
+# 먹어 봤어요? | هل جرّبته؟ | Have you tried it?
+rule | خذ صيغة الحاضر بلا 요 وأضف 봤어요 بعد فراغ: 먹어 봤어요، 가 봤어요. | Take the present form without 요 and add 봤어요 after a space: 먹어 봤어요, 가 봤어요.
+rule | النفي: 아직 안 가 봤어요، أو 못 가 봤어요 إن لم تسنح الفرصة. | “Not yet”: 아직 안 가 봤어요, or 못 가 봤어요 if there was no chance.
+rule | للنصيحة بالتجربة: 한번 먹어 보세요 = جرّبه. | To suggest trying: 한번 먹어 보세요 = have a try.
+- 김치를 먹어 봤어요? | هل جرّبت الكيمتشي؟ | Have you tried kimchi?
+- 네, 먹어 봤어요. | نعم، جرّبته. | Yes, I've tried it.
+- 한복을 입어 봤어요. | جرّبت لبس الهانبوك. | I've tried on a hanbok.
+- 아직 안 가 봤어요. | لم أذهب إلى هناك بعد. | I haven't been there yet.
+- 한번 와 보세요. | تعال وجرّب. | Come and see.
+> 저는 경주에 두 번 가 봤어요. | زرت غيونغجو مرتين. | I've been to Gyeongju twice.
+> 이 빵을 한번 먹어 보세요. | جرّب هذا الخبز. | Try this bread.
+? 비빔밥을 ___ 봤어요? 정말 맛있어요. | 먹어 / 먹고서 / 먹으 | 먹어요 بلا 요 ثم 봤어요. | 먹어요 without 요, then 봤어요.
+? 저는 부산에 ___ 봤어요. | 가 / 가고서 / 간 | 가요 بلا 요 ثم 봤어요. | 가요 without 요, then 봤어요.
+? – 한복을 입어 봤어요? – 아니요, ___ 안 입어 봤어요. | 아직 / 벌써 / 내일 | «ليس بعد»: 아직 안. | “Not yet”: 아직 안.
+? 이 노래가 좋아요. 한번 들어 ___. | 보세요 / 보으세요 / 봐서 | ننصح بالتجربة: 들어 보세요. | We suggest trying it: 들어 보세요.
+? 작년에 태권도를 ___ 봤어요. 재미있었어요. | 배워 / 배우 / 배운 | 배워요 بلا 요 ثم 봤어요. | 배워요 without 요, then 봤어요.
+? 저는 제주도에 가 봤어요. 한라산이 정말 ___. | 아름다웠어요 / 매웠어요 / 심심했어요 | نصف جمال الجبل: 아름다웠어요. | We describe a beautiful mountain: 아름다웠어요.
+# 간 적이 있어요 | سبق أن ذهبت | I have been there
+rule | «سبق أن» = الجذع + (으)ㄴ 적이 있어요: 간 적이 있어요، 먹은 적이 있어요. | “Have ever done” = stem + (으)ㄴ 적이 있어요: 간 적이 있어요, 먹은 적이 있어요.
+rule | «لم يسبق أن» = 적이 없어요: 본 적이 없어요. | “Have never done” = 적이 없어요: 본 적이 없어요.
+rule | انتبه: 듣다 ← 들은، و 만들다 ← 만든. | Watch out: 듣다 → 들은, 만들다 → 만든.
+- 간 적이 있어요. | سبق أن ذهبت. | I have been there.
+- 먹은 적이 있어요. | سبق أن أكلته. | I have eaten it before.
+- 본 적이 없어요. | لم أره من قبل. | I have never seen it.
+- 들은 적이 있어요. | سبق أن سمعته. | I have heard it before.
+- 한 번도 없어요. | ولا مرة. | Never, not once.
+> 저는 사막에서 잔 적이 있어요. | سبق أن نمت في الصحراء. | I have slept in the desert.
+> 누르 씨는 눈을 본 적이 없어요. | لم ترَ نور الثلج من قبل. | Nur has never seen snow.
+? 저는 일본에 ___ 적이 있어요. | 간 / 가는 / 가서 | للتجربة الماضية: 간 적. | For a past experience: 간 적.
+? 이 음식을 ___ 적이 있어요? | 먹은 / 먹는 / 먹어 | بعد حرف ساكن 은: 먹은 적. | After a consonant 은: 먹은 적.
+? 저는 기린을 한 번도 본 적이 ___. | 없어요 / 있어요 / 이에요 | ولا مرة: 본 적이 없어요. | Not once: 본 적이 없어요.
+? 이 노래를 ___ 적이 있어요. | 들은 / 듣은 / 들어 | 듣다 ← 들은. | 듣다 → 들은.
+? 저는 김밥을 ___ 적이 있어요. | 만든 / 만들은 / 만들어 | تسقط ㄹ من 만들다: 만든. | 만들다 loses its ㄹ: 만든.
+? – 페트라에 간 적이 있어요? – 네, 두 번 ___. 정말 아름다워요. | 갔어요 / 못 갔어요 / 없어요 | الجواب «نعم، مرتين»: 갔어요. | The answer is “yes, twice”: 갔어요.
+
+@lesson R1 | 읽기: 제주도에서 | نص للقراءة: من جيجو | Reading: From Jeju
+intro | نور في جزيرة جيجو مع صديقتها، وتكتب رسالة إلى معلّمها من مقهى أمام البحر. | Nur is on Jeju Island with a friend and writes a letter to her teacher from a café by the sea.
+sum | قرأنا رسالة سفر، وتعلمنا أربعة جذور: 여، 행، 공، 항. | We read a letter from a trip and learned four roots: 여, 행, 공, 항.
+# 박 선생님께 | إلى الأستاذ باك | Dear Mr Park
+rule | تبدأ الرسالة إلى شخص محترم بالاسم ثم 께 = «إلى»: 박 선생님께. | A letter to someone respected begins with the name and 께, “to”: 박 선생님께.
+rule | ميّز بين 쓰고 있어요 (الآن) و 갔어요 (أمس). | Tell 쓰고 있어요 (now) from 갔어요 (yesterday).
+- 귤 | يوسفي (فاكهة) | mandarin orange
+- 올라갔어요. | صعدنا. | We went up.
+- 돌아가요. | أعود. | I go back.
+- 처음 | لأول مرة | for the first time
+> 박 선생님께. 안녕하세요, 저는 누르예요. 지금 제주도에 있어요. | إلى الأستاذ باك. مرحبًا، أنا نور. أنا الآن في جزيرة جيجو. | Dear Mr Park, hello, this is Nur. I'm on Jeju Island now.
+> 바다 앞 카페에서 이 편지를 쓰고 있어요. 경치가 정말 아름다워요. | أكتب هذه الرسالة في مقهى أمام البحر. المنظر رائع حقًا. | I'm writing this letter in a café by the sea. The view is really beautiful.
+> 우리는 작은 호텔에서 묵고 있어요. 방은 온돌방이에요. 아주 따뜻해요. | نقيم في فندق صغير. غرفتنا كورية بأرضية مدفّأة. إنها دافئة جدًا. | We're staying at a small hotel. Our room has a heated floor. It's very warm.
+> 어제는 한라산에 갔어요. 눈이 많이 왔어요. 저는 눈을 처음 봤어요! | ذهبنا أمس إلى جبل هالاسان. تساقط ثلج كثير. رأيت الثلج لأول مرة! | Yesterday we went to Mount Hallasan. It snowed a lot. I saw snow for the first time!
+> 저는 제주도 귤을 먹어 봤어요. 정말 맛있어요. 선생님 선물도 샀어요. | جرّبت يوسفي جيجو. إنه لذيذ حقًا. واشتريت لك هدية أيضًا يا أستاذ. | I tried Jeju mandarins. They're really good. I've bought a present for you too.
+> 일요일에 서울로 돌아가요. 월요일에 학교에서 봬요. 누르 드림. | أعود إلى سيول يوم الأحد. نلتقي في المدرسة يوم الإثنين. مع احترامي، نور. | I go back to Seoul on Sunday. See you at school on Monday. Yours, Nur
+? 누르 씨는 지금 ___에 있어요. | 제주도 / 서울 / 부산 | السطر الأول: 제주도에 있어요. | The first line: 제주도에 있어요.
+? 누르 씨는 카페에서 편지를 ___ 있어요. | 쓰고 / 읽고 / 사고 | تكتب الرسالة الآن: 쓰고 있어요. | She is writing the letter now: 쓰고 있어요.
+? 호텔 방은 ___이에요. | 온돌방 / 노래방 / 책방 | الأرضية مدفّأة: 온돌방. | The floor is heated: 온돌방.
+? 누르 씨는 ___을 처음 봤어요. | 눈 / 귤 / 산 | رأت الثلج لأول مرة: 눈. | She saw snow for the first time: 눈.
+? 누르 씨는 선생님 ___을 샀어요. | 선물 / 여권 / 수건 | اشترت هدية للمعلّم: 선물. | She bought a present for her teacher: 선물.
+? 누르 씨는 ___에 서울로 돌아가요. | 일요일 / 월요일 / 토요일 | تعود يوم الأحد: 일요일. | She goes back on Sunday: 일요일.
+# 말의 뿌리: 여·행·공·항 | جذور الكلمات | Word roots
+rule | 공항 = 공 (جوّ) + 항 (ميناء): ميناء جوي، أي مطار. | 공항 = 공 (air) + 항 (port): just like “airport”.
+rule | والمقطع 행 (ذهاب) نجده في 여행 وفي 비행기 (الطائرة). | 행 (going) is in 여행 and in 비행기 (plane).
+= 여 | سفر: 여행، 여권 | travel: 여행, 여권
+= 행 | ذهاب: 여행، 비행기 | going: 여행, 비행기
+= 공 | جوّ: 공항، 항공권 | air: 공항, 항공권
+= 항 | ميناء: 공항، 항구 | port: 공항, 항구
+- 비행기 | طائرة | plane
+- 항구 | ميناء بحري | harbour
+- 항공권 | تذكرة طائرة | plane ticket
+- 여행사 | وكالة سفر | travel agency
+> 우리는 공항에서 비행기를 기다리고 있어요. | ننتظر الطائرة في المطار. | We're waiting for the plane at the airport.
+> 항구에 배가 많이 있어요. | في الميناء سفن كثيرة. | There are many ships in the harbour.
+? 암만에서 서울까지 ___로 갔어요. | 비행기 / 자전거 / 지하철 | المسافة بعيدة: بالطائرة 비행기로. | It is a long way, so by plane: 비행기로.
+? 배는 ___에 있어요. | 항구 / 공항 / 사막 | السفن في الميناء: 항구. | Ships are in the harbour: 항구.
+? 비행기를 타러 ___에 가요. | 공항 / 항구 / 우체국 | نركب الطائرة من المطار: 공항. | We take a plane at the airport: 공항.
+? 인터넷에서 ___을 샀어요. 비행기 표예요. | 항공권 / 여권 / 배낭 | تذكرة الطائرة: 항공권. | A plane ticket: 항공권.
+? ___에서 여행을 예약했어요. | 여행사 / 약국 / 도서관 | نحجز الرحلات في 여행사. | We book trips at a 여행사.
+? “여행, 여권”에서 같은 글자는 ___예요. | 여 / 행 / 권 | المقطع المشترك 여 = سفر. | The shared syllable is 여 = travel.
+
+@lesson Q1 | 16과 복습 | مراجعة الوحدة 16 | Review: unit 16
+intro | مراجعة الفندق والسفر، وما يحدث الآن بـ -고 있어요، وتجارب الماضي. | Review of hotels and travel, what is happening now with -고 있어요, and past experiences.
+sum | راجعنا الوحدة 16. التالي: المستقبل بـ -(으)ㄹ 거예요، والوعد بـ -(으)ㄹ게요، والقدرة بـ -(으)ㄹ 수 있어요. | Unit 16 reviewed. Next: the future with -(으)ㄹ 거예요, promises with -(으)ㄹ게요, and what we can do.
+words
+# 여행을 좋아해요? | هل تحب السفر؟ | Do you like travelling?
+rule | الآن: 먹고 있어요. وما على الشخص: 모자를 쓰고 있어요. | Now: 먹고 있어요. What someone has on: 모자를 쓰고 있어요.
+rule | التجربة: 가 봤어요 أو 간 적이 있어요. والعكس: 간 적이 없어요. | Experience: 가 봤어요 or 간 적이 있어요. The opposite: 간 적이 없어요.
+- 지금 뭐 하고 있어요? | ماذا تفعل الآن؟ | What are you doing now?
+- 한국에 와 봤어요? | هل سبق أن جئت إلى كوريا؟ | Have you ever been to Korea?
+- 섬에 간 적이 있어요. | سبق أن ذهبت إلى جزيرة. | I have been to an island.
+- 기념품을 사고 있어요. | أشتري تذكارات الآن. | I'm buying souvenirs.
+> 저는 바다를 본 적이 없어요. | لم أرَ البحر من قبل. | I have never seen the sea.
+> 우리는 지금 해변을 걷고 있어요. | نمشي الآن على الشاطئ. | We're walking on the beach now.
+? 지금 전화하지 마세요. 아버지가 ___ 계세요. | 주무시고 / 주무시러 / 주무셔 | نائم الآن: 주무시고 계세요. | He is asleep now: 주무시고 계세요.
+? 저는 한복을 ___ 봤어요. | 입어 / 입고서 / 입은 | 입어요 بلا 요 ثم 봤어요. | 입어요 without 요, then 봤어요.
+? 저는 페트라에 ___ 적이 있어요. | 간 / 가는 / 가 | للتجربة الماضية: 간 적. | For a past experience: 간 적.
+? 저 사람은 까만 모자를 ___ 있어요. | 쓰고 / 신고 / 입고 | القبعة مع 쓰다. | A hat goes with 쓰다.
+? 열한 시에 비행기를 타요. 아침 일찍 호텔을 ___. | 떠나요 / 묵어요 / 웃어요 | نغادر الفندق: 떠나요. | We leave the hotel: 떠나요.
+? 가방이 많아요. ___이 무거워요. | 짐 / 섬 / 길 | الحقائب أمتعة: 짐. | Bags are luggage: 짐.
+? 사람들이 바다에서 수영을 해요. 여기는 ___이에요. | 해변 / 사막 / 호텔 | نسبح في البحر عند الشاطئ: 해변. | We swim in the sea at the beach: 해변.
+? 이 도시는 아주 ___. 관광객이 많이 와요. | 유명해요 / 심심해요 / 피곤해요 | كثرة السياح لأنها مشهورة: 유명해요. | Many tourists come because it is famous: 유명해요.
