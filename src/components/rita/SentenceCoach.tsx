@@ -31,6 +31,7 @@ import { getPhraseAudio, playPhraseUrl, speakPhrase, stopPhraseAudio } from "@/l
 import { Link } from "@tanstack/react-router";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
+import { DEVICE_VOICE, useStudioVoice } from "@/hooks/useStudioVoice";
 import { ttsHeaders } from "@/lib/tts-auth";
 import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
@@ -201,6 +202,7 @@ export function SentenceCoach({
     onPlayingChange?.(false);
   }, [onPlayingChange]);
   useEffect(() => () => stop(), [stop]);
+  const studioVoice = useStudioVoice();
   const hear = useCallback(
     async (text: string) => {
       if (playing === text) {
@@ -210,9 +212,9 @@ export function SentenceCoach({
       const mine = ++token.current;
       stopPhraseAudio();
       setPlaying(null);
-      if (course) {
+      const sayOnDevice = async (tag: string) => {
         setBusy(text);
-        await speakPhrase(text, COURSE_LANGUAGES[course].speech, 0.95, () => {
+        await speakPhrase(text, tag, 0.95, () => {
           setBusy(null);
           setPlaying(text);
           onPlayingChange?.(true);
@@ -221,8 +223,11 @@ export function SentenceCoach({
         setBusy(null);
         setPlaying(null);
         onPlayingChange?.(false);
-        return;
-      }
+      };
+      if (course) return sayOnDevice(COURSE_LANGUAGES[course].speech);
+      // The studio voice comes with a plan; without one the device says it.
+      let device = !studioVoice();
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(text);
       const url = await getPhraseAudio(text, lang, "fast", async () => {
         const headers = await ttsHeaders();
@@ -233,9 +238,11 @@ export function SentenceCoach({
           headers,
           body: JSON.stringify({ text, lang, style: "fast" }),
         });
+        device = response.status === 402;
         return response.ok ? response.blob() : null;
       });
       if (mine !== token.current) return;
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(null);
       if (!url) return;
       setPlaying(text);
@@ -245,7 +252,7 @@ export function SentenceCoach({
       setPlaying(null);
       onPlayingChange?.(false);
     },
-    [course, lang, onPlayingChange, playing, stop],
+    [course, lang, onPlayingChange, playing, stop, studioVoice],
   );
 
   // The learner's Emith requests, read again after every answer (useEmithServerFn).

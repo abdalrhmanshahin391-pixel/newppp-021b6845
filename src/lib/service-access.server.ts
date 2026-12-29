@@ -1,4 +1,4 @@
-// Server side of the subscribers-only rule (see service-access.ts). Every request that uses a
+// Server side of the rule on who may use the services (see service-access.ts). Every request that uses a
 // service asks here first, before any lesson, book page, call or AI answer is given.
 import { SERVICE_LOCKED_TEXT, type ServiceAccess } from "@/lib/service-access";
 import { readServiceAccess, type AnyClient } from "@/lib/service-access.read";
@@ -51,10 +51,38 @@ export async function hasServiceAccess(userDb: Client, userId: string): Promise<
   }
 }
 
-/** Stops a request from a learner without a subscription (the page shows the plans). */
+/**
+ * Whether this learner is an admin, on a proven paid plan or on a running offer. For what only they
+ * have: tools that ask a model outside Emith's own are theirs uncounted, and take Emith requests
+ * from everyone else (startPlanlessMeter). Errors read as "no": the tool still works, counted.
+ */
+export async function isSubscriber(userDb: Client, userId: string): Promise<boolean> {
+  try {
+    const { admin, paid } = await serviceAccessFor(userDb, userId);
+    return admin || paid === true;
+  } catch (error) {
+    console.error("The plan could not be read", String((error as Error)?.message).slice(0, 200));
+    return false;
+  }
+}
+
+/** Stops a request from a learner the services are closed to (the page shows the plans). */
 export async function assertServiceAccess(context: { supabase: Client; userId: string }) {
   if (!(await hasServiceAccess(context.supabase, context.userId)))
     throw new Error(SERVICE_LOCKED_TEXT);
+}
+
+/** The learner's own client, for an API route that has only their token. */
+export async function learnerClient(token: string): Promise<Client> {
+  const [{ createClient }, { getSupabasePublicConfig }] = await Promise.all([
+    import("@supabase/supabase-js"),
+    import("@/integrations/supabase/config"),
+  ]);
+  const { url, publishableKey } = getSupabasePublicConfig();
+  return createClient(url, publishableKey, {
+    global: { headers: { Authorization: `Bearer ${token}` } },
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
 }
 
 /**
@@ -62,17 +90,10 @@ export async function assertServiceAccess(context: { supabase: Client; userId: s
  * subscription, or null to go ahead.
  */
 export async function serviceRefusal(token: string, userId: string): Promise<Response | null> {
-  const [{ createClient }, { getSupabasePublicConfig }, { SERVICE_LOCKED_CODE }] =
-    await Promise.all([
-      import("@supabase/supabase-js"),
-      import("@/integrations/supabase/config"),
-      import("@/lib/service-access"),
-    ]);
-  const { url, publishableKey } = getSupabasePublicConfig();
-  const userDb = createClient(url, publishableKey, {
-    global: { headers: { Authorization: `Bearer ${token}` } },
-    auth: { persistSession: false, autoRefreshToken: false },
-  });
+  const [userDb, { SERVICE_LOCKED_CODE }] = await Promise.all([
+    learnerClient(token),
+    import("@/lib/service-access"),
+  ]);
   if (await hasServiceAccess(userDb, userId)) return null;
   return Response.json(
     { ok: false, code: SERVICE_LOCKED_CODE, message: SERVICE_LOCKED_TEXT },

@@ -19,9 +19,10 @@ export const Route = createFileRoute("/api/german/score")({
         });
         const { data: claims, error } = await supabase.auth.getClaims(token);
         if (error || !claims?.claims?.sub) return new Response("Unauthorized", { status: 401 });
-        // Subscribers only (src/lib/service-access.ts).
-        const { serviceRefusal } = await import("@/lib/service-access.server");
-        const refused = await serviceRefusal(token, String(claims.claims.sub));
+        // Who may use the services (src/lib/service-access.ts).
+        const { learnerClient, serviceRefusal } = await import("@/lib/service-access.server");
+        const userId = String(claims.claims.sub);
+        const refused = await serviceRefusal(token, userId);
         if (refused) return refused;
 
         const key = process.env.LOVABLE_API_KEY;
@@ -50,12 +51,29 @@ export const Route = createFileRoute("/api/german/score")({
         upstream.append("file", audio, `recording.${ext.toLowerCase()}`);
         upstream.append("language", language);
 
+        // Without a plan a recording takes an Emith request (a subscriber: uncounted). Only browsers
+        // that cannot hear the learner themselves send one.
+        const { startPlanlessMeter } = await import("@/lib/emith-meter.server");
+        const meter = await startPlanlessMeter(
+          { supabase: await learnerClient(token), userId },
+          "speech_check",
+        );
+        if (!meter.ok)
+          return Response.json(
+            { ok: false, reason: meter.reason, message: meter.message },
+            { status: meter.reason === "unavailable" ? 503 : 429 },
+          );
+
         try {
-          const res = await fetch("https://ai.gateway.lovable.dev/v1/audio/transcriptions", {
-            method: "POST",
-            headers: { Authorization: `Bearer ${key}` },
-            body: upstream,
-          });
+          const res = await meter.run(
+            (ask) =>
+              ask("https://ai.gateway.lovable.dev/v1/audio/transcriptions", {
+                method: "POST",
+                headers: { Authorization: `Bearer ${key}` },
+                body: upstream,
+              }),
+            (answer) => answer.ok,
+          );
           if (!res.ok) {
             const body = await res.text().catch(() => "");
             console.error("German STT failed", res.status, body.slice(0, 300));

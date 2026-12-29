@@ -31,7 +31,23 @@ export const aioReadPages = createServerFn({ method: "POST" })
     await assertQuota(userId, "all_in_one_lectures", 1);
     const t = await target((context as any).supabase);
 
-    const res = await fetch(t.url, {
+    // Without a plan the reading takes Emith requests, by its length (a subscriber: as before).
+    const { startPlanlessMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startPlanlessMeter(context, "lecture");
+    if (!meter.ok) throw new Error(meter.message);
+    return meter.run(
+      (ask) => readPages(ask, t, data.images),
+      () => true,
+    );
+  });
+
+/** The words on the lecture's pages, read from their pictures. */
+async function readPages(
+  ask: typeof fetch,
+  t: ChatTarget,
+  images: { base64: string }[],
+): Promise<{ text: string }> {
+    const res = await ask(t.url, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${t.key}` },
       body: JSON.stringify({
@@ -47,7 +63,7 @@ export const aioReadPages = createServerFn({ method: "POST" })
             role: "user",
             content: [
               { type: "text", text: "Transcribe these lecture pages in order." },
-              ...data.images.map((i) => ({
+              ...images.map((i) => ({
                 type: "image_url",
                 image_url: { url: `data:image/jpeg;base64,${i.base64}` },
               })),
@@ -63,4 +79,4 @@ export const aioReadPages = createServerFn({ method: "POST" })
     const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
     if (text.length < 100) throw new Error("Those pages were too blurry to read. Paste the lecture text instead.");
     return { text: text.slice(0, 200_000) };
-  });
+}

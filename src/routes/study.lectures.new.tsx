@@ -413,8 +413,7 @@ function NewLectureQuizPage() {
               ))}
             </div>
             <p className="ll-hint">
-              On the free plan you can make 10 AI questions at a time — pick 10 or fewer if you see
-              a limit message.
+              Without a plan, a lecture takes from your Emith requests, by its length.
             </p>
             <p className="ll-label" id="ll-level">
               Difficulty

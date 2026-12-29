@@ -5,6 +5,7 @@ on:
       - "src/lib/service-access*"
       - "src/hooks/useServiceAccess.ts"
       - "src/components/plan/**"
+      - "src/components/rita/VoiceTimeOver.tsx"
       - "src/routes/__root.tsx"
       - "scripts/check-service-lock.mjs"
       - ".github/workflows/service-lock-check.yml"

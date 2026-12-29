@@ -364,6 +364,11 @@ try {
       // The end with sound on: silent, from the start.
       await page.locator(".uz-intro-film").evaluate((v) => (v.currentTime = v.duration - 0.6));
       await until(page, (v) => v.muted && !v.paused && v.time < 20, `${tag}: silent after the end`);
+      // The film is silent a moment before the page writes the button's words again.
+      await sound
+        .filter({ hasText: listen })
+        .waitFor({ timeout: 3000 })
+        .catch(() => undefined);
       assert.equal(await sound.innerText(), listen, `${tag}: the pill is back`);
 
       assert.ok(

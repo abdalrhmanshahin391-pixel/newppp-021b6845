@@ -17,7 +17,7 @@ export type GroqRequestStatus = {
    * expire and are used after the month's own. Missing before that file is applied.
    */
   bought?: number | null;
-  /** "YYYY-MM", Amman time. */
+  /** "YYYY-MM", Amman time; "lifetime" for requests given once per account (the free plan's). */
   period: string;
   resetsAt: string | null;
   /**
@@ -56,6 +56,27 @@ export function isAdminStatus(
 /** What the learner reads when a request is turned away because their requests are used up. */
 export const GROQ_REQUESTS_USED_TEXT =
   "خلصت طلبات Emith تبعتك. اشحن طلبات من صفحة الأسعار، أو استنى أول الشهر.";
+
+/** The same for the free plan's requests, given once: they do not come back, and a plan has more. */
+export const FREE_REQUESTS_USED_TEXT =
+  "خلصت طلبات Emith المجانية تبعتك. اختار خطة من صفحة الأسعار وكمّل. (Your free Emith requests are used up. Pick a plan on the pricing page to carry on.)";
+
+/** The period of requests that are given once per account (plans.emith_period = 'lifetime'). */
+export const ONCE = "lifetime";
+
+/** Requests given once per account: nothing comes back on the 1st. */
+export function givenOnce(status: { period?: string } | null | undefined): boolean {
+  return status?.period === ONCE;
+}
+
+/**
+ * The text for a refusal of the counter ('groq_requests_used'); its detail names the period the
+ * requests were counted in.
+ */
+export function usedUpText(error: unknown): string {
+  const detail = (error as { details?: unknown } | null)?.details;
+  return detail === ONCE ? FREE_REQUESTS_USED_TEXT : GROQ_REQUESTS_USED_TEXT;
+}
 
 /** What a board in a call took before boards were counted by their tokens (the fallback until the
  * database file 20261219140000_emith_token_metering.sql is applied). */

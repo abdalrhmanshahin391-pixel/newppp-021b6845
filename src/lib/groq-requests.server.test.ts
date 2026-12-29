@@ -7,6 +7,7 @@ import {
   groqSlowDownText,
   takeGroqRequestFor,
 } from "./groq-requests.server.ts";
+import { FREE_REQUESTS_USED_TEXT } from "./groq-requests.ts";
 
 const client = (errors: unknown[], admin = false) => {
   let calls = 0;
@@ -46,6 +47,11 @@ test("the wait reads in seconds under a minute, in minutes above", () => {
 test("the month used up, and a counter that cannot be reached", async () => {
   const used = await takeGroqRequestFor({ supabase: client([{ message: "groq_requests_used" }]) });
   assert.deepEqual(used, { ok: false, reason: "used", message: GROQ_REQUESTS_USED_TEXT });
+  // Requests given once (the free plan) say so: they do not come back on the 1st.
+  const free = await takeGroqRequestFor({
+    supabase: client([{ message: "groq_requests_used", details: "lifetime" }]),
+  });
+  assert.deepEqual(free, { ok: false, reason: "used", message: FREE_REQUESTS_USED_TEXT });
   const down = await takeGroqRequestFor({
     supabase: client([{ message: "x" }, { message: "x" }]),
     userId: "u",
