@@ -164,8 +164,9 @@ export function pageQuote(
 }
 
 const LETTER = /\p{L}/u;
-/** Letters of the languages learned here: Latin and Armenian, and Japanese kana and kanji. */
-const LEARNED = /[A-Za-zÀ-ÿԱ-և\u3005\u3041-\u30ff\u3400-\u4dbf\u4e00-\u9fff]/;
+/** Letters of the languages learned here: Latin, Armenian, Hangul, and Japanese kana and kanji. */
+const LEARNED =
+  /[A-Za-zÀ-ÿԱ-և\u3005\u3041-\u30ff\u3131-\u318e\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7a3]/;
 
 /** What kind of piece of a page the reader selected (decides which circle actions fit). */
 export function bookSelectionKind(exact: string): SelectionKind {

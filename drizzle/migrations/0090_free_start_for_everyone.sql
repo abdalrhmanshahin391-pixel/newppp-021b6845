@@ -18,7 +18,7 @@
 --
 -- Publish the site first, then run this file: the older site refuses these accounts on its server.
 -- Needs 20261218190000, 20261219210000 and 20261224100000. Safe to run more than once.
--- Same content as drizzle/migrations/0089_free_start_for_everyone.sql.
+-- Same content as drizzle/migrations/0090_free_start_for_everyone.sql.
 
 begin;
 
