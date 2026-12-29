@@ -47,7 +47,7 @@ rule | إن أخطأنا نقول: 몰라서 그랬어요. 죄송해요. | If we
 - 이렇게 해도 돼요? | هل يجوز أن أفعل هكذا؟ | Is it all right to do this?
 - 그러면 실례예요. | هذا تصرّف غير لائق. | That would be bad manners.
 - 몰라서 그랬어요. | فعلت ذلك لأنني لم أكن أعرف. | I did it because I didn't know.
-- 어른이 먼저 드세요. | يبدأ الكبار بالأكل أولًا. | Older people start eating first.
+- 어른께서 먼저 드세요. | يبدأ الكبار بالأكل أولًا. | Older people start eating first.
 - 천천히 배우면 돼요. | لا بأس، ستتعلّم مع الوقت. | You can learn it little by little.
 > 어른께 드릴 때는 두 손으로 드리세요. | حين تقدّم شيئًا لكبير فاستعمل كلتا يديك. | Use both hands when you give something to an elder.
 > 한국 예절을 잘 몰라서 실수했어요. | أخطأت لأنني لا أعرف الآداب الكورية جيدًا. | I made a mistake because I don't know Korean manners well.
@@ -71,9 +71,9 @@ rule | إن أخطأنا نقول: 몰라서 그랬어요. 죄송해요. | If we
 향신료 | توابل | spices | 요르단 음식에는 향신료가 많이 들어가요. | تدخل توابل كثيرة في الطعام الأردني. | A lot of spices go into Jordanian food. | 🌶️
 익숙해요 | معتاد على، مألوف (익숙하다) | be used to, familiar (익숙하다) | 저는 이제 한국 생활에 익숙해요. | أنا الآن معتاد على الحياة في كوريا. | I'm used to life in Korea now. | 🏠
 어색해요 | محرج، غير طبيعي (어색하다) | be awkward (어색하다) | 처음 만나면 누구나 조금 어색해요. | يشعر كل إنسان ببعض الحرج في أول لقاء. | Everyone feels a bit awkward at a first meeting. | 😅
-* 카림 씨는 {젓가락}으로 콩도 잘 집어요. | يلتقط كريم حتى الحبوب بعيدان الأكل بمهارة. | Karim can even pick up beans with chopsticks.
+* 카림 씨는 {젓가락}으로 콩도 잘 집어요. | يلتقط كريم حتى حبّات الفاصولياء بعيدان الأكل بمهارة. | Karim can even pick up beans with chopsticks.
 * 매운 음식에 {익숙해지면} 더 맛있게 먹을 수 있어요. | إذا اعتدت الطعام الحار استمتعت به أكثر. | Once you get used to spicy food, you enjoy it more.
-* 우리 둘의 {공통점}은 여행을 좋아하는 거예요. | ما يجمعنا أننا نحب السفر. | What the two of us have in common is that we like travelling.
+* 우리 둘의 {공통점}은 여행을 좋아한다는 거예요. | ما يجمعنا أننا نحب السفر. | What the two of us have in common is that we like travelling.
 * 할머니가 만들어 주신 {반찬}이 제일 맛있어요. | ألذّ الأطباق الجانبية ما تعدّه جدتي. | The side dishes my grandmother makes are the best.
 * 외국인에 대한 {편견} 때문에 속상할 때가 있어요. | أحزن أحيانًا بسبب الأحكام المسبقة على الأجانب. | Sometimes I'm upset by prejudice against foreigners.
 * 높임말만 쓰다가 반말을 하니까 {어색했어요}. | تعوّدت على كلام الاحترام فشعرت بالحرج حين تكلمت بلا رسميات. | I had only used respectful speech, so casual speech felt awkward.
@@ -112,14 +112,14 @@ rule | وتبدأ جملة جديدة وحدها: 도시는 편리하다. 반면
 ? 형은 매운 음식을 잘 ___ 반면에 저는 전혀 못 먹어요. | 먹는 / 먹을 / 먹고 | مع الفعل: -는 반면에. | With a verb: -는 반면에.
 ? 한국의 여름에는 비가 많이 온다. ___ 요르단의 여름에는 거의 안 온다. | 반면에 / 그래서 / 왜냐하면 | حالتان متقابلتان: 반면에. | Two opposite cases: 반면에.
 ? 인터넷 쇼핑은 편리한 반면에 ___. | 물건을 직접 볼 수 없어요 / 집에서 할 수 있어요 / 시간을 아낄 수 있어요 | بعد الميزة يأتي عيب. | After a plus comes a drawback.
-? 이 집은 방이 많이 ___ 반면에 마당이 없어요. | 있는 / 있은 / 있을 | مع 있다: 있는 반면에. | With 있다: 있는 반면에.
+? 이 집은 넓은 마당이 ___ 반면에 방이 두 개밖에 없어요. | 있는 / 있은 / 있을 | مع 있다: 있는 반면에. | With 있다: 있는 반면에.
 
 @lesson G2 | -(으)ㅁ·-기·-적·-화 | كيف تُبنى الكلمات | Building words
 intro | أربع نهايات صغيرة تفتح لنا مئات الكلمات: من يضحك إلى ضحكة، ومن ثقافة إلى ثقافي، ومن عالم إلى عولمة. | Four little endings that open up hundreds of words: from “to laugh” to “laughter”, from “culture” to “cultural”, from “world” to “globalisation”.
 sum | من فعل إلى اسم: 웃음، 말하기. من اسم إلى صفة: 문화적인. تحوّل: 세계화. | From verb to noun: 웃음, 말하기. From noun to adjective: 문화적인. Turning into: 세계화.
 # 만남과 말하기 | لقاء وكلام | A meeting and speaking
 rule | -기 تسمّي العمل نفسه: 말하기، 듣기، 달리기، 걷기. | -기 names the activity: 말하기, 듣기, 달리기, 걷기.
-rule | -(으)ㅁ تعطي شيئًا أو شعورًا: «만남 ← 만나다»، «웃음 ← 웃다»، «도움 ← 돕다». | -(으)ㅁ gives a thing or a feeling: «만나다 → 만남», «웃다 → 웃음», «돕다 → 도움».
+rule | -(으)ㅁ تعطي شيئًا أو شعورًا: «만나다 ← 만남»، «웃다 ← 웃음»، «돕다 ← 도움». | -(으)ㅁ gives a thing or a feeling: «만나다 → 만남», «웃다 → 웃음», «돕다 → 도움».
 rule | في الملاحظات القصيرة تنهي الجملة: 오늘 쉼، 회의 있음. | In short notes it closes the sentence: 오늘 쉼, 회의 있음.
 - 기쁨과 슬픔 | الفرح والحزن | joy and sorrow
 - 첫 만남 | اللقاء الأول | the first meeting
@@ -127,10 +127,10 @@ rule | في الملاحظات القصيرة تنهي الجملة: 오늘 쉼�
 - 오늘 수업 없음 | لا دروس اليوم | no classes today
 > 친구들의 도움으로 어려움을 이겨 냈어요. | تغلّبت على الصعوبات بمساعدة أصدقائي. | With my friends' help I got through the difficulties.
 > 저는 듣기보다 말하기가 더 어려워요. | الكلام أصعب عليّ من الاستماع. | I find speaking harder than listening.
-? 여러분의 ___에 감사드립니다. | 도움 / 돕음 / 돕기 | «도움 ← 돕다». | «돕다 → 도움».
+? 여러분의 ___에 감사드립니다. | 도움 / 돕음 / 돕기 | «돕다 ← 도움». | «돕다 → 도움».
 ? “기쁘다”에서 나온 말은 “___”이에요. | 기쁨 / 기쁘음 / 기뿜 | بعد حركة: ㅁ. | After a vowel: ㅁ.
 ? 이 시험에는 듣기와 ___가 있어요. | 말하기 / 말함 / 말해 | اسم المهارة: -기. | The name of a skill: -기.
-? 우리의 첫 ___은 10년 전이었어요. | 만남 / 만나음 / 만난 | «만남 ← 만나다». | «만나다 → 만남».
+? 우리의 첫 ___은 10년 전이었어요. | 만남 / 만나음 / 만난 | «만나다 ← 만남». | «만나다 → 만남».
 ? “오늘은 가게를 쉽니다.”를 짧게 쓰면 “오늘 ___”이에요. | 쉼 / 쉬음 / 쉴 | في الملاحظات القصيرة: -(으)ㅁ. | In short notes: -(으)ㅁ.
 ? 매일 아침 ___를 30분 하면 건강에 좋아요. | 걷기 / 걷음 / 걷는 | اسم الرياضة: -기. | The name of an activity: -기.
 # 문화적인 차이, 세계화 | فرق ثقافي، وعولمة | Cultural, globalisation
@@ -183,7 +183,7 @@ rule | 예 = أدب واحترام، 풍 = ما يميّز مكانًا: 예절 
 - 학습 | تعلّم | learning
 - 예의 | أدب، تهذيب | politeness
 - 풍습 | عادات الناس في بلد | customs of a people
-> 설날에 떡국을 먹는 것은 한국의 풍습이에요. | أكل حساء الأرز في رأس السنة من عادات الكوريين. | Eating rice cake soup at New Year is a Korean custom.
+> 설날에 떡국을 먹는 것은 한국의 풍습이에요. | أكل حساء كعك الأرز في رأس السنة القمرية من عادات الكوريين. | Eating rice cake soup at Lunar New Year is a Korean custom.
 > 매일 일찍 일어나는 습관을 만들고 싶어요. | أريد أن أتعوّد على الاستيقاظ مبكرًا كل يوم. | I want to get into the habit of getting up early every day.
 ? 그 사람은 어른에게 인사도 안 해요. ___가 없어요. | 예의 / 학교 / 휴가 | من لا يسلّم على الكبار تنقصه 예의. | Not greeting elders shows a lack of 예의.
 ? 추석에 송편을 만드는 것은 한국의 오래된 ___이에요. | 풍습 / 연습 / 학습 | عادة شعب كامل: 풍습. | A custom of a whole people: 풍습.
@@ -210,6 +210,6 @@ rule | قبل الاسم 적인، قبل الجملة 적으로: 전통적인 �
 ? 작년에 ___ 올해는 눈이 많이 왔어요. | 비해 / 대해 / 위해 | «مقارنةً بـ»: 에 비해. | “Compared with”: 에 비해.
 ? 소문___ 달리 그분은 아주 친절했어요. | 과 / 와 / 에 | بعد حرف ساكن: 과 달리. | After a consonant: 과 달리.
 ? 기차는 빠른 ___ 표가 비싸요. | 반면에 / 김에 / 채로 | ميزة وعيب: -(으)ㄴ 반면에. | A plus and a drawback: -(으)ㄴ 반면에.
-? 아이의 밝은 ___이 온 집을 따뜻하게 해요. | 웃음 / 웃기 / 웃는 | «웃음 ← 웃다». | «웃다 → 웃음».
+? 아이의 밝은 ___이 온 집을 따뜻하게 해요. | 웃음 / 웃기 / 웃는 | «웃다 ← 웃음». | «웃다 → 웃음».
 ? 결혼식에서 신랑과 신부가 ___ 옷을 입었어요. | 전통적인 / 전통적으로 / 전통화 | قبل الاسم: 적인. | Before a noun: 적인.
 ? 잘 모르면서 나쁘게 생각하는 것을 ___이라고 해요. | 편견 / 공통점 / 반찬 | حكم قبل المعرفة: 편견. | Judging before knowing: 편견.

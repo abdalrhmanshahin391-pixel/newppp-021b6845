@@ -121,7 +121,7 @@ rule | نكتب فراغًا قبل 마세요: 걱정하지 마세요. | Write a
 intro | ثلاث صيغ مهمة: ما يجب أن نفعله، وما يُسمح به، وما لا يُسمح به. | Three important patterns: what we must do, what is allowed, and what is not allowed.
 sum | 약을 먹어야 해요 يجب، 커피를 마셔도 돼요 يجوز، 커피를 마시면 안 돼요 لا يجوز. | 약을 먹어야 해요 must, 커피를 마셔도 돼요 may, 커피를 마시면 안 돼요 must not.
 # 먹어야 해요 | يجب أن أتناوله | I have to take it
-rule | خذ صيغة الحاضر واحذف 요 وأضف 야 해요: 가야 해요 ← 가요، 먹어야 해요 ← 먹어요. | Take the present form, drop 요 and add 야 해요: 가요 → 가야 해요, 먹어요 → 먹어야 해요.
+rule | خذ صيغة الحاضر واحذف 요 وأضف 야 해요: 가요 ← 가야 해요، 먹어요 ← 먹어야 해요. | Take the present form, drop 요 and add 야 해요: 가요 → 가야 해요, 먹어요 → 먹어야 해요.
 rule | أفعال 하다: 해야 해요: 공부해야 해요. | 하다 verbs: 해야 해요: 공부해야 해요.
 rule | والماضي: 가야 했어요 = كان عليّ أن أذهب. | The past: 가야 했어요 = I had to go.
 - 약을 먹어야 해요. | يجب أن أتناول الدواء. | I have to take the medicine.

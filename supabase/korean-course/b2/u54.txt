@@ -4,7 +4,7 @@
 연구 | بحث علمي | research | 이 연구는 십 년 동안 계속됐어요. | استمر هذا البحث عشر سنوات. | This research went on for ten years. | 🔬
 실험 | تجربة علمية | experiment | 우리는 식초와 달걀로 실험을 했어요. | أجرينا تجربة بالخل والبيض. | We did an experiment with vinegar and an egg. | 🧪
 가설 | فرضية | hypothesis | 가설이 틀려도 배우는 것이 있어요. | حتى إذا أخطأت الفرضية نتعلم شيئًا. | Even if the hypothesis is wrong, we learn something. | ❓
-실험실 | مختبر | laboratory | 실험실에서는 꼭 안경을 써야 해요. | في المختبر يجب أن نلبس النظارات الواقية. | You must wear glasses in the laboratory. | 🥽
+실험실 | مختبر | laboratory | 실험실에서는 꼭 보안경을 써야 해요. | في المختبر يجب أن نلبس النظارات الواقية. | You must wear safety goggles in the laboratory. | 🥽
 현미경 | مجهر | microscope | 현미경으로 물 한 방울을 봤어요. | نظرت إلى قطرة ماء بالمجهر. | I looked at a drop of water through a microscope. | 🦠
 논문 | بحث منشور، أطروحة | academic paper, thesis | 제 논문은 바다의 색에 대한 거예요. | أطروحتي عن لون البحر. | My thesis is about the colour of the sea. | 📑
 호기심 | فضول، حب الاستطلاع | curiosity | 우리 딸은 호기심이 아주 많아요. | ابنتنا عندها فضول كبير. | Our daughter is full of curiosity. | 🐱
@@ -93,7 +93,7 @@ rule | انتبه إلى الأداة: 에 مع 근거하다، و 을/를 مع �
 ? 이 결론은 십 년 동안 모은 자료___ 근거하여 나온 것이다. | 에 / 를 / 에서 | الأداة مع 근거하다: 에. | The particle with 근거하다: 에.
 ? 여행___ 통해 다른 문화를 배웠어요. | 을 / 에 / 이 | الأداة مع 통하다: 을/를. | The particle with 통하다: 을/를.
 ? 느낌이 아니라 ___에 근거하여 판단해야 합니다. | 사실 / 기분 / 소문 | الحكم يستند إلى الوقائع لا إلى الشعور. | A judgement rests on facts, not on feelings.
-? 이 소식은 인터넷을 ___ 들었어요. | 통해 / 근거해 / 인해 | الوسيلة: 을 통해. | The means: 을 통해.
+? 이 소식은 인터넷을 ___ 알게 됐어요. | 통해 / 근거해 / 인해 | الوسيلة: 을 통해. | The means: 을 통해.
 ? 과학적 사실에 ___ 이야기라서 재미있으면서도 배울 점이 많아요. | 근거한 / 통한 / 불과한 | قبل اسم: 에 근거한. | Before a noun: 에 근거한.
 ? 실패를 ___ 배우는 것도 많습니다. | 통해 / 위해 / 비해 | نتعلم من خلال الفشل: 을/를 통해. | We learn through failure: 을/를 통해.
 # (으)로 인해 | بسبب (في الكتابة) | Owing to
@@ -128,7 +128,7 @@ rule | قبل اسم: 에 불과한. وهي أكثر رسمية من -(으)ㄹ �
 > 어제 모임에 온 사람은 네 명에 불과했어요. | لم يحضر لقاء أمس إلا أربعة أشخاص. | No more than four people came to yesterday's meeting.
 ? 아직 아무도 증명하지 못했다. 그것은 가설에 ___. | 불과하다 / 근거하다 / 가득하다 | ليس إلا فرضية: 에 불과하다. | A mere hypothesis: 에 불과하다.
 ? 전체 학생 백 명 중 참가자는 세 명___ 불과했다. | 에 / 을 / 으로 | الأداة قبل 불과하다: 에. | The particle before 불과하다: 에.
-? 하루 연습 시간이 10분에 ___ 성적이 오르지 않는다. | 불과해서 / 넘쳐서 / 충분해서 | الوقت قليل جدًا: 에 불과하다. | The time is far too little: 에 불과하다.
+? 하루 연습 시간이 10분에 ___ 실력이 늘지 않는다. | 불과해서 / 넘쳐서 / 충분해서 | الوقت قليل جدًا: 에 불과하다. | The time is far too little: 에 불과하다.
 ? 이 성공은 시작에 불과하다. 앞으로 할 일이 ___. | 많다 / 없다 / 끝났다 | بداية فقط، إذن بقي الكثير. | Only a beginning, so much is still to do.
 ? 다섯 살에 ___ 아이가 피아노를 아주 잘 쳐요. | 불과한 / 불과해 / 불과하다 | قبل اسم: 에 불과한. | Before a noun: 에 불과한.
 ? 그건 ___에 불과해요. 사실은 가기 싫은 거잖아요. | 핑계 / 진심 / 사실 | لا يريد الذهاب، فكلامه مجرّد حجة: 핑계. | They don't want to go; it's a mere pretext: 핑계.
@@ -141,7 +141,7 @@ rule | ردّ لطيف على الشكر: 저야말로 감사합니다 = بل أ
 - 지금이야말로 시작할 때다. | الآن بالذات وقت البداية. | Now is the very time to begin.
 - 이것이야말로 제가 찾던 책이에요. | هذا بالذات الكتاب الذي كنت أبحث عنه. | This is the very book I was looking for.
 > 호기심이야말로 과학의 시작이다. | الفضول هو بداية العلم حقًا. | Curiosity is truly the beginning of science.
-> 봄이야말로 경주를 여행하기에 좋은 계절이에요. | الربيع بالذات فصل مناسب لزيارة كيونغجو. | Spring is the very season for a trip to Gyeongju.
+> 봄이야말로 경주를 여행하기에 가장 좋은 계절이에요. | الربيع حقًا أفضل فصل لزيارة كيونغجو. | Spring is truly the best season for a trip to Gyeongju.
 ? – 도와주셔서 감사합니다. – 아니에요. 저___ 감사합니다. | 야말로 / 이야말로 / 밖에 | بعد حركة: 저야말로. | After a vowel: 저야말로.
 ? 가족___ 제 인생에서 가장 소중합니다. | 이야말로 / 야말로 / 를 | بعد حرف ساكن: 이야말로. | After a consonant: 이야말로.
 ? 이것이야말로 제가 정말 ___ 선물이에요! | 받고 싶었던 / 받기 싫었던 / 잊어버린 | نُبرز ما أردناه حقًا. | We single out what we truly wanted.
@@ -155,13 +155,13 @@ sum | الضوء يدخل العين ولا يخرج منها. والأهم من
 # 우리는 어떻게 볼까? | كيف نرى؟ | How do we see?
 rule | اسم العالِم بالكورية 이븐 알하이삼. لاحظ 을 통해 و 에 불과하다 في النص. | His name in Korean is 이븐 알하이삼. Watch for 을 통해 and 에 불과하다 in the text.
 - 구멍 | ثقب، فتحة | hole
-- 거꾸로 | بالمقلوب | upside down
+- 가리다 | يغطّي، يحجب | to cover, to block
 - 빛이 나오다 | يخرج الضوء | light comes out
 - 번역되다 | يُترجَم | to be translated
 > 옛날에는 눈에서 빛이 나와서 물건을 본다고 믿는 학자가 많았다. | كان كثير من العلماء قديمًا يعتقدون أننا نرى الأشياء لأن ضوءًا يخرج من العين. | Long ago many scholars believed that we see things because light comes out of the eye.
 > 약 천 년 전, 바스라에서 태어난 이븐 알하이삼은 이 생각을 의심했다. 그에게 그것은 가설에 불과했다. | قبل نحو ألف سنة شكّ ابن الهيثم، المولود في البصرة، في هذه الفكرة. فهي عنده مجرّد فرضية. | A thousand years ago Ibn al-Haytham of Basra doubted this: to him, a mere hypothesis.
 > 그는 카이로에서 어두운 방을 만들고 벽에 작은 구멍을 냈다. 밖에는 등불을 여러 개 놓았다. | أعدّ في القاهرة غرفة مظلمة، وفتح في جدارها ثقبًا صغيرًا، ووضع في الخارج مصابيح عدة. | In Cairo he made a dark room with a small hole in the wall and set some lamps outside.
-> 방 안쪽 벽에 등불의 빛이 거꾸로 나타났다. 등불 하나를 가리면 빛도 하나 사라졌다. | ظهر ضوء المصابيح مقلوبًا على الجدار الداخلي. وإذا غطّى مصباحًا اختفى ضوء واحد. | On the inner wall their light appeared upside down. Cover one lamp: one light went out.
+> 방 안쪽 벽에 등불마다 빛이 하나씩 나타났다. 등불 하나를 가리면 빛도 하나 사라졌다. | ظهر على الجدار الداخلي ضوء لكل مصباح. وإذا غطّى مصباحًا اختفى ضوء واحد. | On the inner wall each lamp made its own light. Cover one lamp: one light went out.
 > 그는 실험을 통해 빛이 물건에서 나와 눈으로 들어온다는 것을 보여 주었다. | بيّن من خلال التجربة أن الضوء يأتي من الأشياء ويدخل إلى العين. | Through experiments he showed that light comes from objects and enters the eye.
 > 그의 책은 라틴어로도 번역되었다. 직접 확인하는 태도야말로 그가 남긴 가장 큰 선물이다. | تُرجم كتابه إلى اللاتينية أيضًا. والتحقّق بالنفس هو أعظم هدية تركها حقًا. | His book was translated into Latin. Checking for oneself is truly his greatest gift.
 ? 옛날 학자들은 ___에서 빛이 나온다고 믿었다. | 눈 / 벽 / 구멍 | في النص: 눈에서 빛이 나와서. | In the text: 눈에서 빛이 나와서.

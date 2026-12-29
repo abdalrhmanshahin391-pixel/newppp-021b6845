@@ -12,7 +12,7 @@
 신중해요 | حذر، متأنٍّ (신중하다) | careful, prudent (신중하다) | 민수 씨는 돈 문제에 아주 신중해요. | مينسو متأنٍّ جدًا في أمور المال. | Minsu is very careful about money matters. | 🐢
 좌우해요 | يتحكّم في، يحدّد (좌우하다) | determine, decide the course of (좌우하다) | 작은 습관이 건강을 좌우해요. | العادات الصغيرة تحدّد صحتنا. | Small habits determine our health. | 🎚️
 감수해요 | يتحمّل راضيًا (감수하다) | put up with, accept (감수하다) | 꿈을 위해서 어려움을 감수해요. | أتحمّل الصعوبات من أجل حلمي. | I accept hardship for the sake of my dream. | 🧗
-되돌려요 | يعيد إلى الوراء (되돌리다) | turn back, undo (되돌리다) | 잘못 고친 문장을 처음으로 되돌려요. | أعيد الجملة التي عدّلتها خطأً إلى أصلها. | I turn the wrongly corrected sentence back to the original. | ⏪
+되돌려요 | يعيد إلى الوراء (되돌리다) | turn back, undo (되돌리다) | 잘못 고친 문장을 원래대로 되돌려요. | أعيد الجملة التي عدّلتها خطأً إلى أصلها. | I turn the wrongly corrected sentence back to the original. | ⏪
 * 둘 중에서 {선택}을 해야 해서 힘들었어요. | كان عليّ أن أختار بين اثنين، وكان ذلك صعبًا. | It was hard because I had to choose between the two.
 * {우연히} 옛날 친구를 기차에서 만났어요. | التقيت صديقًا قديمًا في القطار بالصدفة. | I met an old friend on the train by chance.
 * 이미 {결정}을 내렸으니까 걱정하지 마세요. | لقد اتخذت القرار، فلا تقلق. | I've already made the decision, so don't worry.
@@ -69,7 +69,7 @@ rule | ونفتح بابًا جديدًا: 지금이라도 늦지 않았어요. 
 교훈 | عبرة، درس مستفاد | lesson, moral | 실패에서 큰 교훈을 얻었어요. | تعلمت من الفشل درسًا كبيرًا. | I learned a great lesson from failure. | 📜
 시행착오 | محاولة وخطأ | trial and error | 많은 시행착오 끝에 성공했어요. | نجحت بعد محاولات وأخطاء كثيرة. | I succeeded after much trial and error. | 🧪
 뒤늦게 | متأخرًا، بعد فوات الوقت | belatedly | 저는 뒤늦게 피아노를 시작했어요. | بدأت تعلّم البيانو متأخرًا. | I took up the piano late in life. | ⌛
-자책해요 | يلوم نفسه (자책하다) | blame oneself (자책하다) | 수비수가 경기에서 진 뒤에 자책해요. | يلوم المدافع نفسه بعد خسارة المباراة. | The defender blames himself after losing the match. | 😞
+자책해요 | يلوم نفسه (자책하다) | blame oneself (자책하다) | 하준 씨는 작은 실수에도 심하게 자책해요. | يلوم هاجون نفسه بشدة حتى على الأخطاء الصغيرة. | Hajun blames himself badly even for small mistakes. | 😞
 * 공부를 안 한 것을 많이 {후회했어요}. | ندمت كثيرًا لأنني لم أدرس. | I deeply regretted not having studied.
 * {시행착오}를 겪으면서 조금씩 배우고 있어요. | أتعلّم شيئًا فشيئًا من المحاولة والخطأ. | I'm learning little by little through trial and error.
 * 저는 {뒤늦게} 그 말의 뜻을 이해했어요. | فهمت معنى ذلك الكلام متأخرًا. | I understood the meaning of those words too late.

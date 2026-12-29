@@ -678,7 +678,7 @@ if (SOUND_LINES)
     await page.waitForTimeout(900);
     // On a phone the table of letters can open on the lesson's next page.
     const next = page.getByRole("button", { name: /^(Next page|الصفحة الجاية)$/ });
-    const row = JAPANESE ? /あ[^ぁ-ん]{0,12}a (?:as in|=)/ : KOREAN ? /ㅏ\s+a/ : /Ա ա/;
+    const row = JAPANESE ? /あ[^ぁ-ん]{0,12}a (?:as in|=)/ : KOREAN ? /ㅏ[^ㄱ-ㅎㅓ]{0,14}a (?:as in|=)/ : /Ա ա/;
     const table = async () => row.test(await frame.locator("body").innerText());
     if (!(await table()) && (await next.count())) {
       await next.click();

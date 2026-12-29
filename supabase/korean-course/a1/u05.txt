@@ -135,15 +135,15 @@ rule | الحرف الأخير يغيّر المعنى: 밤 (ليل)، 밥 (أر
 ? 제 ___에 책상이 있어요. | 방 / 밤 / 밥 | الغرفة: 방. | The room: 방.
 ? 이 ___은 파란색이에요. 👕 | 옷 / 꽃 / 달 | الملابس: 옷. | Clothes: 옷.
 ? 서울에 큰 ___이 있어요. 🌊 | 강 / 국 / 눈 | النهر: 강. | The river: 강.
-? 하얀색 ___이 와요. ❄️ | 눈 / 달 / 산 | الثلج: 눈. | Snow: 눈.
+? 겨울에 ___이 와요. ❄️ | 눈 / 달 / 산 | الثلج: 눈. | Snow: 눈.
 
 @lesson G1 | -아요/어요 | الفعل في الحاضر | Verbs in the present
 intro | الفعل في القاموس ينتهي بـ 다: 먹다. وفي الكلام نحذف 다 ونضيف -아요 أو -어요. والفعل نفسه لكل الأشخاص! | In the dictionary a verb ends in 다: 먹다. To speak, take off 다 and add -아요 or -어요. And it is the same for I, you, he and they!
 sum | بعد ㅏ أو ㅗ نضع -아요، وبعد غيرهما -어요، و 하다 تصير 해요. والمفعول به يأخذ 을/를 ويأتي قبل الفعل. | After ㅏ or ㅗ comes -아요, after other vowels -어요, and 하다 becomes 해요. The object takes 을/를 and stands before the verb.
 # 가다 → 가요, 먹다 → 먹어요 | من القاموس إلى الكلام | From dictionary to speech
-rule | نحذف 다 وننظر إلى آخر حركة. إذا كانت ㅏ أو ㅗ نضيف -아요: 받아요 ← 받다. | Take off 다 and look at the last vowel. With ㅏ or ㅗ add -아요: 받다 → 받아요.
-rule | مع أي حركة أخرى نضيف -어요: 먹어요 ← 먹다. و 하다 تصير 해요: 공부해요. | With any other vowel add -어요: 먹다 → 먹어요. 하다 becomes 해요: 공부해요.
-rule | حركتان متتاليتان تندمجان: 가요 ← 가다، 봐요 ← 보다، 마셔요 ← 마시다. | Two vowels in a row melt together: 가다 → 가요, 보다 → 봐요, 마시다 → 마셔요.
+rule | نحذف 다 وننظر إلى آخر حركة. إذا كانت ㅏ أو ㅗ نضيف -아요: 받다 ← 받아요. | Take off 다 and look at the last vowel. With ㅏ or ㅗ add -아요: 받다 → 받아요.
+rule | مع أي حركة أخرى نضيف -어요: 먹다 ← 먹어요. و 하다 تصير 해요: 공부해요. | With any other vowel add -어요: 먹다 → 먹어요. 하다 becomes 해요: 공부해요.
+rule | حركتان متتاليتان تندمجان: 가다 ← 가요، 보다 ← 봐요، 마시다 ← 마셔요. | Two vowels in a row melt together: 가다 → 가요, 보다 → 봐요, 마시다 → 마셔요.
 - 밥을 먹어요. | آكل الأرز. | I eat rice.
 - 텔레비전을 봐요. | أشاهد التلفاز. | I watch television.
 - 학교에 가요. | أذهب إلى المدرسة. | I go to school.

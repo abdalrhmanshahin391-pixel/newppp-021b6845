@@ -82,7 +82,7 @@ sum | 훑어보다 نظرة سريعة، 들여다보다 نظرة إلى الد�
 # 보는 방법도 여러 가지 | طرق كثيرة للنظر | Many ways of looking
 rule | 훑어보다 ينظر سريعًا من أول النص إلى آخره: 신문을 훑어보다. | 훑어보다 = run your eye over: 신문을 훑어보다.
 rule | 들여다보다 ينظر إلى داخل الشيء أو عن قرب: 우물을 들여다보다. | 들여다보다 = look into, look closely: 우물을 들여다보다.
-rule | 바라보다 ينظر طويلًا إلى البعيد، و노려보다 يحدّق بغضب. | 바라보다 = gaze at something far off; 노려보다 = glare in anger.
+rule | 바라보다 ينظر إلى الشيء مباشرة، وغالبًا من بعيد. و노려보다 يحدّق بغضب. | 바라보다 = look straight at something, often far off; 노려보다 = glare in anger.
 - 훑어보다 | يلقي نظرة سريعة على الكل | to skim, to run one's eye over
 - 들여다보다 | ينظر إلى الداخل | to look into
 - 바라보다 | يتأمّل من بعيد | to gaze at
@@ -91,8 +91,8 @@ rule | 바라보다 ينظر طويلًا إلى البعيد، و노려보다 �
 > 출근길에 제목만 대충 훑어보았다. | ألقيت نظرة سريعة على العناوين في طريقي إلى العمل. | On the way to work I just skimmed the headlines.
 > 아이가 어항 속을 가만히 들여다본다. | يحدّق الطفل بهدوء داخل حوض السمك. | The child peers quietly into the fish tank.
 ? 시간이 없어서 보고서를 대충 ___ 회의에 들어갔다. | 훑어보고 / 노려보고 / 돌아보고 | نظرة سريعة: 훑어보다. | A quick look: 훑어보다.
-? 화가 난 두 사람은 말없이 서로를 ___. | 노려보았다 / 훑어보았다 / 들여다보았다 | نظرة غضب: 노려보다. | A look of anger: 노려보다.
-? 의사가 현미경 속을 ___ 있다. | 들여다보고 / 바라보고 / 노려보고 | ينظر إلى داخل المجهر: 들여다보다. | Looking into a microscope: 들여다보다.
+? 화가 난 두 사람은 말없이 서로를 ___. | 노려보았다 / 둘러보았다 / 들여다보았다 | نظرة غضب: 노려보다. | A look of anger: 노려보다.
+? 의사가 현미경 속을 ___ 있다. | 들여다보고 / 돌아보고 / 노려보고 | ينظر إلى داخل المجهر: 들여다보다. | Looking into a microscope: 들여다보다.
 ? 뒤에서 누가 이름을 불러서 ___. | 돌아보았다 / 훑어보았다 / 들여다보았다 | التفت إلى الخلف: 돌아보다. | Turned to look behind: 돌아보다.
 ? 언덕에 앉아 먼바다를 하염없이 ___. | 바라보았다 / 들여다보았다 / 돌아보았다 | تأمّل البعيد طويلًا: 바라보다. | A long gaze into the distance: 바라보다.
 ? ‘노려보다’에는 ___ 느낌이 들어 있다. | 화난 / 그리운 / 급한 | فيها غضب. | There is anger in it.
@@ -152,7 +152,7 @@ rule | الكبير فاعلًا: 오셨습니다. والكبير متلقّيً
 # 말을 전하는 사람 | من ينقل الكلام | The one who passes it on
 rule | ننقل الخبر بـ -다고، والسؤال بـ -냐고، والاقتراح بـ -자고، والأمر بـ -(으)라고. | Report a statement with -다고, a question with -냐고, a proposal with -자고, an order with -(으)라고.
 rule | نلخّص بدل أن نكرّر: 한마디로 말하면، 요컨대. | Sum up instead of repeating: 한마디로 말하면, 요컨대.
-rule | الوسيط يليّن الكلام القاسي: “늦어!” تصير 시간이 더 필요하다고 하십니다. | A mediator softens harsh words: “늦어!” becomes 시간이 더 필요하다고 하십니다.
+rule | الوسيط يليّن الكلام القاسي: “너무 비싸!” تصير 가격이 조금 부담스럽다고 하십니다. | A mediator softens harsh words: “너무 비싸!” becomes 가격이 조금 부담스럽다고 하십니다.
 - 요컨대 | خلاصة القول | in short
 - 한마디로 말하면 | بكلمة واحدة | to put it in a word
 - 말을 전하다 | ينقل الكلام | to pass on what was said

@@ -42,7 +42,7 @@ rule | نرتّب المراحل: 먼저، 다음으로، 마지막으로. | Ord
 ? 지금부터 공원의 위치___ 대해 설명하겠습니다. | 에 / 를 / 에서 | التعبير ثابت: 에 대해. | A fixed phrase: 에 대해.
 # 좋은 질문입니다 | سؤال جيد | A good question
 rule | نشكر السائل ثم نجيب: 좋은 질문입니다. | Thank the person, then answer: 좋은 질문입니다.
-rule | نعترف بالعيب ونقترح حلًّا: 그 점은 저희도 고민하고 있습니다. | Admit a weak point and offer a way out: 그 점은 저희도 고민하고 있습니다.
+rule | نعترف بالعيب ونقول إننا نفكّر فيه: 그 점은 저희도 고민하고 있습니다. | Admit a weak point and say you are working on it: 그 점은 저희도 고민하고 있습니다.
 rule | إن لم نعرف الجواب: 확인해서 알려 드리겠습니다. | If you don't know the answer: 확인해서 알려 드리겠습니다.
 - 질문 있으십니까? | هل لديكم أسئلة؟ | Do you have any questions?
 - 그 점은 고민하고 있습니다. | نفكّر في هذه النقطة. | We are thinking about that point.
@@ -136,7 +136,7 @@ rule | كثيرًا ما تسبقها 너무. وبعدها خبر عمّا حد�
 # 늦은 탓에·춥기에 | لوم السبب، وملاحظته | Blaming, and noticing
 rule | 탓에 تلوم سببًا جلب نتيجة سيئة: 길이 좁은 탓에 사고가 난다. للنتيجة الجيدة 덕분에. | 탓에 blames a cause for a bad result: 길이 좁은 탓에 사고가 난다. For a good one: 덕분에.
 rule | -기에 كتابية: لاحظت شيئًا فتصرّفت: 날씨가 춥기에 창문을 닫았다. | -기에 is bookish: I noticed something and acted on it: 날씨가 춥기에 창문을 닫았다.
-rule | لا يأتي بعد -기에 أمر ولا اقتراح؛ معهما نقول -(으)니까. | No order or suggestion after -기에; use -(으)니까 for those.
+rule | لا يأتي عادةً بعد -기에 أمر ولا اقتراح؛ معهما نقول -(으)니까. | As a rule no order or suggestion after -기에; use -(으)니까 for those.
 - 길이 좁은 탓에 | بسبب ضيق الطريق | because the road is narrow
 - 잠을 못 잔 탓에 | بسبب قلّة النوم | through lack of sleep
 - 날씨가 춥기에 | لمّا رأيت الجوّ باردًا | as the weather was cold
@@ -146,7 +146,7 @@ rule | لا يأتي بعد -기에 أمر ولا اقتراح؛ معهما نق
 ? 녹지가 부족한 ___ 여름에 도시가 더 덥다. | 탓에 / 덕분에 / 대신에 | نلوم سببًا سيّئًا: 탓에. | Blaming a bad cause: 탓에.
 ? 이웃들이 도와준 ___ 이사를 빨리 끝냈다. | 덕분에 / 탓에 / 나머지 | نتيجة جيدة: 덕분에. | A good result: 덕분에.
 ? 문이 열려 ___ 안으로 들어가 보았다. | 있기에 / 있어도 / 있거나 | لاحظت الباب مفتوحًا فدخلت: -기에. | I noticed the open door and went in: -기에.
-? 날씨가 ___ 따뜻한 옷을 입으세요. | 추우니까 / 춥기에 / 추운 나머지 | مع الطلب نستعمل -(으)니까. | With a request use -(으)니까.
+? 날씨가 ___ 따뜻한 옷을 입으세요. | 추우니까 / 추운 탓에 / 추운 나머지 | مع الطلب نستعمل -(으)니까. | With a request use -(으)니까.
 ? 어제 늦게 ___ 탓에 아침 회의에 늦었다. | 잔 / 자 / 자서 | قبل 탓에 صيغة الوصف: 잔. | 탓에 follows the modifying form: 잔.
 ? 길에서 아이가 울고 ___ 왜 우는지 물어보았다. | 있기에 / 있는 나머지 / 있느라고 | ما لاحظته دفعني إلى السؤال: -기에. | What I noticed made me ask: -기에.
 
@@ -154,14 +154,14 @@ rule | لا يأتي بعد -기에 أمر ولا اقتراح؛ معهما نق
 intro | مقال قصير عن حيّ مات فيه خط قطار قديم، ثم اختلف السكان: موقف سيارات أم حديقة؟ | A short article about a neighbourhood with a dead railway line, and a disagreement: a car park or a park?
 sum | صارت السكّة حديقة، وزاد الزوّار والإيجار معًا. النجاح أيضًا يحتاج إلى تخطيط. | The railway became a park; visitors rose, and so did the rent. Success needs planning too.
 # 주차장이냐, 공원이냐 | موقف سيارات أم حديقة؟ | Car park or park?
-rule | ابحث في النص عن 따라서 و 이로 인해 و 탓에: كل واحدة تكشف سببًا أو نتيجة. | Look for 따라서, 이로 인해 and 탓에 in the text: each shows a cause or a result.
+rule | ابحث في النص عن 따라서 و 이로 인해 و 그러나: كل واحدة تكشف صلة الجملة بما قبلها. | Look for 따라서, 이로 인해 and 그러나 in the text: each shows how a sentence ties to the last.
 - 철길 | سكّة القطار | railway track
 - 찬성과 반대 | التأييد والمعارضة | for and against
 - 산책하다 | يتمشّى | to go for a walk
 - 고민 | همّ، مشكلة تشغل البال | worry, problem to solve
 > 우리 동네에는 오래된 철길이 있었다. 기차가 다니지 않게 된 뒤로 쓰레기만 쌓였다. | كانت في حيّنا سكّة قديمة. توقّفت القطارات فلم يبقَ فيها إلا القمامة. | We had an old railway. Once the trains stopped, only rubbish piled up there.
 > 시청은 그 자리에 주차장을 만들려고 했다. 그러나 주민의 절반 이상이 반대했다. | أرادت البلدية موقف سيارات هناك، لكن أكثر من نصف السكان عارضوا. | City hall wanted a car park there, but over half of the residents were against it.
-> “차가 쉴 곳은 많지만 사람이 쉴 곳은 없습니다.” 회의에서 한 할머니가 말했다. | قالت جدّة في الاجتماع: «أماكن راحة السيارات كثيرة، ولا مكان لراحة الناس». | “Cars have many places to rest. People have none,” a grandmother said.
+> “차가 쉴 곳은 많지만 사람이 쉴 곳은 없습니다.” 회의에서 한 할머니가 말했다. | قالت جدّة في الاجتماع: «أماكن راحة السيارات كثيرة، ولا مكان لراحة الناس». | “Cars have many places to rest. People have none,” a grandmother told the meeting.
 > 결국 철길은 긴 공원이 되었다. 아침에는 노인들이, 저녁에는 가족들이 이곳을 산책한다. | صارت السكّة حديقة طويلة: يتمشّى فيها كبار السن صباحًا والعائلات مساءً. | In the end it became a long park: the elderly walk there early, families at night.
 > 공원이 유명해지자 카페가 늘었다. 이로 인해 임대료가 올라 오래된 가게 세 곳이 떠났다. | اشتهرت الحديقة فزادت المقاهي وارتفع الإيجار، فرحلت ثلاثة محلّات قديمة. | The park grew famous and cafés came. Rents rose, and three old shops left.
 > 공원을 만드는 것으로 끝이 아니다. 따라서 이웃을 지키는 계획도 함께 세워야 한다. | لا ينتهي الأمر بإنشاء حديقة. يجب أن نخطّط لحماية الجيران أيضًا. | Making a park isn't the end. We must also plan how to keep our neighbours.

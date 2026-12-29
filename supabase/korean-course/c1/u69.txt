@@ -28,7 +28,7 @@ rule | من الأقوى إلى الأضعف: 틀림없이 (لا شك)، 십중�
 rule | 아마 مع -(으)ㄹ 것이다، و어쩌면 مع -(으)ㄹ지도 모른다. | 아마 goes with -(으)ㄹ 것이다, 어쩌면 with -(으)ㄹ지도 모른다.
 rule | الاحتمال: 가능성이 크다/높다، أو 가능성이 작다/낮다. | Likelihood: 가능성이 크다/높다, or 가능성이 작다/낮다.
 - 틀림없이 | بلا شك | without doubt
-- 십중팔구 | تسع مرات من عشر، غالبًا | nine times out of ten
+- 십중팔구 | ثماني مرات أو تسع من عشر، غالبًا جدًا | eight or nine times out of ten
 - 가능성이 크다 | الاحتمال كبير | there is a strong possibility
 - 가능성을 배제할 수 없다 | لا يمكن استبعاد الاحتمال | the possibility can't be ruled out
 - 확률이 반반이다 | الاحتمال النصف | it's fifty-fifty
@@ -112,14 +112,14 @@ rule | 아마 + -(으)ㄹ 것이다/-았을 것이다 تخمين معتدل. | �
 ? 그는 ___ 결과를 미리 알고 있었을 것이다. | 아마 / 설마 / 결코 | مع -았을 것이다 نستعمل 아마. | With -았을 것이다 use 아마.
 ? 비가 그렇게 많이 왔으니 강물이 불어났을 ___. | 법하다 / 척하다 / 뻔하다 | نتيجة معقولة: -(으)ㄹ 법하다. | A plausible result: -(으)ㄹ 법하다.
 ? “그럴 법하다”와 뜻이 비슷한 말은 “___”이다. | 충분히 그럴 수 있다 / 절대로 그럴 리 없다 / 그러면 안 된다 | معقول = يمكن أن يكون كذلك. | Plausible = it could well be so.
-? 배고플 ___ 아이는 과자를 동생에게 주었다. | 법도 한데 / 테니까 / 뿐더러 | كان متوقعًا أن يأكلها، لكنه أعطاها. | One would expect the child to eat them, but it gave them away.
+? 배고플 ___ 아이는 과자를 동생에게 주었다. | 법도 한데 / 테니까 / 뿐더러 | كان متوقعًا أن يأكلها، لكنه أعطاها. | One would expect the child to eat them, but they were given away.
 
 @lesson G2 | -(으)ㄹ세라·-기라도 하듯이·-(으)ㄴ 양 | خشيةَ أن، كأنّ، متظاهرًا | Lest; as though; as if
 intro | ثلاثة تراكيب أدبية للوصف: الخوف من أن يحدث شيء، والتشبيه بـ «كأنّ»، والتظاهر بما ليس حقيقيًا. | Three literary patterns for description: fearing that something may happen, “as though”, and acting as if something were so.
 sum | 깰세라 = خشية أن يستيقظ. 알기라도 하듯이 = كأنه يعرف. 다 아는 양 = كأنه يعرف كل شيء وهو لا يعرف. | 깰세라 = lest he wake. 알기라도 하듯이 = as though he knew. 다 아는 양 = as if he knew it all.
 # 깨질세라 | خشيةَ أن ينكسر | Lest it break
 rule | -(으)ㄹ세라 = خوفًا من أن: 깨질세라 조심조심 들었다. | -(으)ㄹ세라 = for fear that: 깨질세라 조심조심 들었다.
-rule | يأتي بعده فعل حذر أو سريع، وليس أمرًا أو طلبًا. | What follows is a careful or hurried action, not a command or a request.
+rule | يأتي بعده فعل حذر أو سريع، ولا نضع بعده عادةً أمرًا أو اقتراحًا. | What follows is a careful or hurried action, normally not a command or a suggestion.
 rule | في الكلام اليومي: -(으)ㄹ까 봐. و행여 = لعلّ (خوفًا). | In everyday speech: -(으)ㄹ까 봐. 행여 = by any chance (with fear).
 - 깨질세라 | خشية أن ينكسر | lest it break
 - 놓칠세라 | خشية أن يفوته | lest one miss it

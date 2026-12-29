@@ -37,7 +37,7 @@ rule | نعترف ثم نعترض: -(으)ㄴ 것은 사실이지만 …: 가져�
 ? 피고인은 자기 자전거인 줄 알았습니다. 즉, ___가 아니었습니다. | 고의 / 실수 / 사고 | ظنّها دراجته، فلم يتعمّد: 고의 = القصد. | He thought it was his own, so it was not on purpose: 고의 = intent.
 ? 자전거를 가져간 것은 ___이지만 훔친 것은 아닙니다. | 사실 / 거짓 / 쟁점 | نعترف بالواقعة أولًا: 사실이지만. | First we admit the fact: 사실이지만.
 ? 증인은 처음에는 밤이라고, 나중에는 낮이라고 했습니다. 앞뒤가 ___. | 맞지 않습니다 / 잘 맞습니다 / 똑같습니다 | الكلام تغيّر، فهو متناقض. | The story changed, so it does not add up.
-? 존경하는 ___, 변호를 시작하겠습니다. | 재판장님 / 피고인 / 증인 | نخاطب القاضي بـ 재판장님. | We address the judge as 재판장님.
+? 존경하는 ___, 변론을 시작하겠습니다. | 재판장님 / 피고인 / 증인 | نخاطب القاضي بـ 재판장님. | We address the judge as 재판장님.
 ? 이 사진은 피고인에게 ___ 증거입니다. 사진 속의 두 자전거는 똑같이 생겼습니다. | 유리한 / 불리한 / 무관한 | الشبه يفسّر الخطأ، فالدليل لصالحه: 유리한. | The likeness explains the mistake, so it helps him: 유리한.
 ? 이 사건의 ___은 하나입니다. 피고인이 일부러 그랬는가 하는 점입니다. | 쟁점 / 벌금 / 법정 | السؤال الذي تدور حوله القضية: 쟁점. | The question the case turns on: 쟁점.
 # 변호하고 요청하다 | ندافع ونطلب | Defending and requesting
@@ -63,7 +63,7 @@ rule | نختم بطلب واضح: 무죄를 선고해 주시기 바랍니다. |
 조항 | بند، مادة | clause | 계약서의 마지막 조항을 꼭 읽어 보세요. | اقرأ البند الأخير من العقد بالتأكيد. | Be sure to read the last clause of the contract. | 📑
 조례 | لائحة محلية تصدرها المدينة | local ordinance | 조례는 시나 도에서 만드는 규칙이에요. | اللائحة المحلية قاعدة تضعها المدينة أو المقاطعة. | An ordinance is a rule made by a city or province. | 🏙️
 벌금 | غرامة تحكم بها المحكمة | fine imposed by a court | 법원이 회사에 벌금을 선고했어요. | حكمت المحكمة على الشركة بغرامة. | The court fined the company. | 💸
-과태료 | غرامة إدارية | administrative fine | 쓰레기를 함부로 버리면 과태료를 내요. | من يرمي القمامة كيفما كان يدفع غرامة إدارية. | You pay a fine if you dump rubbish carelessly. | 🚯
+과태료 | غرامة إدارية | administrative fine | 쓰레기를 함부로 버리면 과태료를 내요. | من يرمي القمامة في غير مكانها يدفع غرامة إدارية. | You pay a fine if you dump rubbish carelessly. | 🚯
 민원 | طلب أو شكوى إلى دائرة حكومية | request or complaint to a public office | 요즘은 인터넷으로도 민원을 신청할 수 있어요. | يمكن اليوم تقديم الطلبات الرسمية عبر الإنترنت أيضًا. | These days you can also file a request online. | 🗂️
 구청 | دائرة الحيّ الإدارية | district office | 구청에서 여권을 신청했어요. | قدّمت طلب جواز السفر في دائرة الحيّ. | I applied for a passport at the district office. | 🏢
 허가 | إذن رسمي | official permission | 이 건물을 고치려면 허가가 필요해요. | يلزم إذن رسمي لترميم هذا المبنى. | You need a permit to alter this building. | ✅
@@ -114,7 +114,7 @@ rule | الإعلان القصير ينتهي باسم أو بـ -(으)ㅁ: 접�
 ? 짧은 안내문: “관계자 외 출입을 ___.” | 금함 / 금하기 / 금하는 | الإعلان القصير ينتهي بـ -(으)ㅁ. | A short notice ends in -(으)ㅁ.
 ? 접수는 18시에 ___. 그 이후에는 신청할 수 없습니다. | 마감됩니다 / 시작됩니다 / 허가됩니다 | بعدها لا تقديم، إذن يُغلق: 마감되다. | Nothing after that, so it closes: 마감되다.
 ? 공사로 불편을 드려 죄송합니다. 널리 ___ 바랍니다. | 양해해 주시기 / 기재해 주시기 / 단속해 주시기 | بعد الاعتذار نطلب التفهّم: 양해. | After an apology we ask for understanding: 양해.
-? 점심시간에는 민원을 처리할 ___ 없습니다. | 수 / 줄 / 리 | عدم الإمكان: -(으)ㄹ 수 없다. | Not possible: -(으)ㄹ 수 없다.
+? 점심시간에는 민원을 처리할 ___ 없습니다. | 수 / 줄 / 만 | عدم الإمكان: -(으)ㄹ 수 없다. | Not possible: -(으)ㄹ 수 없다.
 # 쉬운 말로 바꾸면 | لو قلناها بكلمات أسهل | In plainer words
 rule | كلمات زمن رسمية: 금일 = 오늘، 익일 = 다음 날. انتبه: 금일 ليس 금요일! | Formal words for time: 금일 = 오늘, 익일 = 다음 날. Careful: 금일 is not 금요일!
 rule | 상기 = ما كُتب أعلاه: 상기 금액. و수령하다 = 받다. | 상기 = written above: 상기 금액. 수령하다 = 받다.
@@ -144,7 +144,7 @@ rule | قبل الاسم: 에 의거한: 규정에 의거한 결정. | Before a 
 - 규칙에 따라 | حسب القواعد (في الكلام) | according to the rules (everyday)
 > 모든 신청은 규정에 의거하여 처리합니다. | نعالج كل الطلبات استنادًا إلى الأنظمة. | All applications are handled under the regulations.
 > 이것은 조례에 의거한 결정입니다. | هذا قرار مستند إلى اللائحة المحلية. | This is a decision based on the ordinance.
-? 시는 조례에 ___ 과태료를 부과했다. | 의거하여 / 비하여 / 반하여 | الغرامة تستند إلى اللائحة: 에 의거하여. | The fine rests on the ordinance: 에 의거하여.
+? 시는 조례에 ___ 과태료를 부과했다. | 의거하여 / 비하여 / 대하여 | الغرامة تستند إلى اللائحة: 에 의거하여. | The fine rests on the ordinance: 에 의거하여.
 ? 위원회는 규정에 ___ 결정을 내렸다. | 의거한 / 의거하여서는 / 의거하기 | قبل الاسم 결정: 의거한. | Before the noun 결정: 의거한.
 ? 제12조___ 의거하여 계약을 끝낼 수 있다. | 에 / 를 / 에서 | الصيغة تأخذ الأداة 에. | The pattern takes the particle 에.
 ? 친구에게 편하게 말할 때는 “규칙에 ___ 하자”가 자연스럽다. | 따라 / 의거하여 / 한하여 | في الكلام العادي: 에 따라. | In ordinary speech: 에 따라.
@@ -182,7 +182,7 @@ rule | مع الفعل -(으)ㄹ 시: 늦을 시، 신청할 시. وفي الك�
 ? 허위로 기재할 시 허가가 ___. | 취소됩니다 / 축하됩니다 / 시작됩니다 | من يكتب كذبًا يخسر الإذن. | Whoever writes falsehoods loses the permit.
 ? 계약 위반 시 ___. | 보증금을 돌려드리지 않습니다 / 날씨가 맑습니다 / 어제 이사했습니다 | بعد 시 تأتي نتيجة عامة تحددها القاعدة. | After 시 comes the consequence that the rule lays down.
 
-@lesson R1 | 읽기: 냄새값 재판 | نص للقراءة: محاكمة ثمن الرائحة | Reading: The price of a smell
+@lesson R1 | 읽기: 냄새 맡은 값 | نص للقراءة: محاكمة ثمن الرائحة | Reading: The price of a smell
 intro | حكاية قديمة نرويها بكلماتنا: هل يحق للبائع أن يطلب ثمن الرائحة؟ في بلاد كثيرة حكاية تشبهها. راقب كيف يحكم القاضي. | An old tale in our own words: may a shopkeeper ask money for a smell? Many countries know a story like it. Watch how the judge decides.
 sum | قرأنا حكاية عن حكم ذكي، وتعلّمنا أربع عبارات رباعية عن العدل. | We read a tale about a clever ruling and learned four four-syllable expressions about justice.
 # 냄새에도 값이 있을까? | هل للرائحة ثمن؟ | Does a smell have a price?
@@ -194,17 +194,17 @@ rule | -(으)니 تعطي سبب الحكم: 치렀으니 끝났다 = دُفع �
 - 값을 치르다 | يدفع الثمن | to pay the price
 > 옛날 어느 장터에 욕심 많기로 소문난 떡집 주인이 있었다. | كان في سوق قديمًا بائع كعك أرزّ معروف بطمعه. | Long ago, a market had a rice-cake seller known for his greed.
 > 어느 날 가난한 나그네가 가게 앞에 서서 한참 동안 떡 냄새를 맡았다. | ذات يوم وقف مسافر فقير أمام الدكان يشمّ رائحة الكعك طويلًا. | One day a poor wayfarer stood there a long time, smelling the rice cakes.
-> 주인이 뛰어나와 소리쳤다. “냄새를 맡았으면 냄새값을 내야지!” | خرج البائع يصيح: شممت الرائحة فادفع ثمنها! | The owner ran out, shouting, “You smelled it, so pay for the smell!”
+> 주인이 뛰어나와 소리쳤다. “냄새를 맡았으면 값을 내야지!” | خرج البائع يصيح: شممت الرائحة فادفع ثمنها! | The owner ran out, shouting, “You smelled it, so pay for it!”
 > 나그네가 돈이 없다고 하자, 주인은 그를 원님에게 끌고 갔다. | قال المسافر إنه لا يملك مالًا، فجرّه البائع إلى الحاكم. | The man said he had no money, so the owner dragged him to the magistrate.
 > 원님은 잠시 생각하더니 나그네에게 엽전 몇 닢을 빌려주었다. | فكّر الحاكم قليلًا ثم أعار المسافر بضع قطع نقدية. | The magistrate thought a little, then lent the wayfarer a few coins.
 > “이 돈을 주머니에 넣고 흔들어 보아라.” 짤랑짤랑 소리가 났다. | «ضع هذه النقود في كيسك وهزّه». فرنّت النقود. | “Put this money in your pouch and shake it.” The coins jingled.
 > 원님이 주인에게 물었다. “돈 소리를 잘 들었느냐?” “예, 들었습니다.” | سأل الحاكم البائع: هل سمعت صوت المال جيدًا؟ قال: نعم، سمعته. | He asked the owner, “Did you hear the money well?” “Yes, I did.”
-> “그럼 됐다. 냄새값을 소리로 치렀으니 이 재판은 끝났다.” | «إذن كفى. دُفع ثمن الرائحة صوتًا، وانتهت المحاكمة». | “Good. The smell has been paid for with a sound. The trial is over.”
+> “그럼 됐다. 냄새 맡은 값을 소리로 치렀으니 이 재판은 끝났다.” | «إذن كفى. دُفع ثمن الرائحة صوتًا، وانتهت المحاكمة». | “Good. The smell has been paid for with a sound. The trial is over.”
 ? 떡집 주인이 화를 낸 것은 나그네가 ___ 때문이다. | 냄새만 맡고 사지 않았기 / 떡을 훔쳤기 / 떡을 버렸기 | شمّ الرائحة ولم يشترِ. | He only smelled and bought nothing.
 ? 떡집 주인은 ___ 사람으로 알려져 있었다. | 욕심이 많은 / 인심이 좋은 / 말이 없는 | 욕심 많기로 소문난 = معروف بالطمع. | 욕심 많기로 소문난 = known for greed.
 ? 나그네는 ___ 때문에 돈을 내지 못했다. | 가진 돈이 없었기 / 떡이 맛없었기 / 주머니가 없었기 | قال إنه لا يملك مالًا. | He said he had no money.
 ? 원님이 나그네에게 돈을 빌려준 것은 ___ 위해서였다. | 소리를 내기 / 떡을 사기 / 벌금을 내기 | أراد أن يرنّ المال فقط. | He only wanted the money to jingle.
-? 결국 떡집 주인은 냄새값으로 ___를 받았다. | 돈 소리 / 엽전 세 개 / 떡 한 접시 | ثمن الرائحة صوت المال. | The price of a smell is the sound of money.
+? 결국 떡집 주인은 냄새 맡은 값으로 ___를 받았다. | 돈 소리 / 엽전 세 개 / 떡 한 접시 | ثمن الرائحة صوت المال. | The price of a smell is the sound of money.
 ? 이 이야기에서 원님의 판결은 ___. | 재치 있다 / 욕심스럽다 / 불공평하다 | حكم ذكي يردّ على الطمع. | A witty ruling that answers greed.
 # 사자성어: 옳고 그름 | عبارات رباعية: الحق والباطل | Four-syllable sayings: right and wrong
 rule | 사자성어 عبارة من أربعة مقاطع، لكل مقطع معنى، ونستعملها كاسم واحد: 시시비비를 가리다. | A 사자성어 has four syllables, each with a meaning, used like one noun: 시시비비를 가리다.
@@ -220,7 +220,7 @@ rule | مع 이다 تصف الموقف كله: 이거야말로 적반하장이�
 ? 두 사람은 끝까지 ___를 가리기로 하고 법원에 갔다. | 시시비비 / 공명정대 / 사필귀정 | نقول 시시비비를 가리다. | The set phrase is 시시비비를 가리다.
 ? 심판은 어느 편도 들지 않고 ___하게 경기를 이끌었다. | 공명정대 / 적반하장 / 시시비비 | بلا انحياز، ومع -하게: 공명정대하게. | Without taking sides, and with -하게: 공명정대하게.
 ? 내 발을 밟고 나에게 화를 내다니 ___도 유분수지. | 적반하장 / 시시비비 / 공명정대 | عبارة ثابتة لمن يخطئ ويغضب: 적반하장도 유분수지. | A set phrase for the guilty who get angry: 적반하장도 유분수지.
-? 냄새값을 달라던 떡집 주인은 결국 한 푼도 받지 못했다. ___이다. | 사필귀정 / 공명정대 / 시시비비 | انتهى الأمر إلى ما هو حق. | Things ended as they rightly should.
+? 냄새 맡은 값을 달라던 떡집 주인은 결국 한 푼도 받지 못했다. ___이다. | 사필귀정 / 공명정대 / 시시비비 | انتهى الأمر إلى ما هو حق. | Things ended as they rightly should.
 
 @lesson Q1 | 74과 복습 | مراجعة الوحدة 74 | Review: unit 74
 intro | مراجعة كلمات المحكمة ولغة الدوائر الرسمية وصيغها. | Review of the words of the courtroom and the language and patterns of public offices.

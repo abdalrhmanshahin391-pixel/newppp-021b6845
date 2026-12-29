@@ -117,7 +117,7 @@ rule | نبني على كلام غيرنا بـ 그러면 (إذن): 바빠요? �
 intro | ثلاثة أزمنة لكل فعل: ما حدث، وما يحدث، وما سيحدث. نراجعها معًا مع الأفعال الأكثر استعمالًا. | Three times for every verb: what happened, what happens and what will happen. We review them with the commonest verbs.
 sum | 갔어요 أمس، 가요 اليوم، 갈 거예요 غدًا. كلمة الزمن تدلّنا على النهاية. | 갔어요 yesterday, 가요 today, 갈 거예요 tomorrow. The time word points to the ending.
 # 갔어요, 가요, 갈 거예요 | ثلاث نهايات | Three endings
-rule | من صيغة 해요 نصل إلى الماضي: 갔어요 ← 가요، 먹었어요 ← 먹어요. | From the 해요 form to the past: 가요 → 갔어요, 먹어요 → 먹었어요.
+rule | من صيغة 해요 نصل إلى الماضي: 가요 ← 갔어요، 먹어요 ← 먹었어요. | From the 해요 form to the past: 가요 → 갔어요, 먹어요 → 먹었어요.
 rule | المستقبل: جذر ينتهي بحركة + ㄹ 거예요 (갈 거예요)، وبحرف ساكن + 을 거예요 (먹을 거예요). | Future: a stem in a vowel + ㄹ 거예요 (갈 거예요), in a consonant + 을 거예요 (먹을 거예요).
 rule | الحاضر يصلح لعادة ولأمر قريب مؤكّد: 내일 가요. | The present also serves for habits and for something near and sure: 내일 가요.
 - 어제 친구를 만났어요. | قابلت صديقًا أمس. | I met a friend yesterday.
@@ -129,12 +129,12 @@ rule | الحاضر يصلح لعادة ولأمر قريب مؤكّد: 내일 �
 > 다음 주에 제주도에 갈 거예요. | سأذهب إلى جزيرة جيجو الأسبوع القادم. | I'm going to Jeju next week.
 ? 어제 친구를 ___. | 만났어요 / 만나요 / 만날 거예요 | كلمة «أمس» تطلب الماضي. | “Yesterday” asks for the past.
 ? 다음 주에 부산에 ___. | 갈 거예요 / 갔어요 / 간 거예요 | «الأسبوع القادم»: 갈 거예요. | “Next week”: 갈 거예요.
-? 저는 지금 밥을 ___. | 먹고 있어요 / 먹었어요 / 먹을 거예요 | «الآن»: -고 있어요. | “Now”: -고 있어요.
+? – 지금 뭐 해요? – 밥을 ___. | 먹고 있어요 / 먹었어요 / 먹을 거예요 | «الآن»: -고 있어요. | “Now”: -고 있어요.
 ? 내일 책을 ___ 거예요. | 읽을 / 읽 / 읽은 | الجذر 읽 ينتهي بساكن: 읽을. | The stem 읽 ends in a consonant: 읽을.
 ? 지난주에 과일을 많이 ___. | 샀어요 / 살 거예요 / 사세요 | «الأسبوع الماضي»: 샀어요. | “Last week”: 샀어요.
 ? 작년에 한국어 공부를 ___. | 시작했어요 / 시작할 거예요 / 시작해 주세요 | «العام الماضي»: ماضٍ. | “Last year”: the past.
 # 하루 이야기 | قصة يوم | The story of a day
-rule | أفعال لها شكل خاص: 들었어요 ← 들어요، 썼어요 ← 써요، 도왔어요 ← 도와요. | Verbs with a special shape: 들어요 → 들었어요, 써요 → 썼어요, 도와요 → 도왔어요.
+rule | أفعال لها شكل خاص: 들어요 ← 들었어요، 써요 ← 썼어요، 도와요 ← 도왔어요. | Verbs with a special shape: 들어요 → 들었어요, 써요 → 썼어요, 도와요 → 도왔어요.
 rule | الصفات أيضًا لها ماضٍ: 추웠어요، 좋았어요، 재미있었어요. | Adjectives have a past too: 추웠어요, 좋았어요, 재미있었어요.
 rule | النفي في الأزمنة كلها قبل الفعل: 안 갔어요، 안 가요، 안 갈 거예요. | “Not” stands before the verb in all three: 안 갔어요, 안 가요, 안 갈 거예요.
 - 음악을 들었어요. | سمعت موسيقى. | I listened to music.

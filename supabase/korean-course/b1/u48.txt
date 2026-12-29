@@ -62,7 +62,7 @@ rule | نضيف نقطة: 한 가지 더 말씀드리면…. | Adding a point: �
 그러나 | لكن (في الكتابة غالبًا) | however | 모두 반대했어요. 그러나 사라 씨는 포기하지 않았어요. | عارض الجميع، لكن سارة لم تستسلم. | Everyone was against it. However, Sara didn't give up. | ↩️
 게다가 | وفوق ذلك | besides, on top of that | 이 집은 넓어요. 게다가 월세도 싸요. | هذا البيت واسع، وفوق ذلك إيجاره رخيص. | This flat is big. Besides, the rent is low. | ➕
 즉 | أي | that is, in other words | 저는 외아들이에요. 즉 형제가 없어요. | أنا ابن وحيد، أي ليس لي إخوة. | I'm an only son. That is, I have no brothers or sisters. | 📐
-예를 들어 | على سبيل المثال | for example | 저는 단것, 예를 들어 초콜릿을 좋아해요. | أحبّ الحلويات، الشوكولاتة مثلًا. | I like sweet things, for example chocolate. | 🍫
+예를 들어 | على سبيل المثال | for example | 저는 단것을 좋아해요. 예를 들어 초콜릿을 자주 먹어요. | أحبّ الحلويات. على سبيل المثال آكل الشوكولاتة كثيرًا. | I like sweet things. For example, I often eat chocolate. | 🍫
 한편 | ومن جهة أخرى، في الوقت نفسه | meanwhile, on the other hand | 서울은 맑았어요. 한편 부산에는 비가 왔어요. | كان الجو صحوًا في سيول، أما بوسان فأمطرت. | It was fine in Seoul. Meanwhile it rained in Busan. | 🌦️
 결국 | في النهاية | in the end | 오래 고민했지만 결국 떠나기로 했어요. | فكّرت طويلًا وقررت في النهاية أن أرحل. | I thought about it for a long time, but in the end I decided to leave. | 🏁
 또한 | كما أنّ | also, moreover | 걷기는 건강에 좋아요. 또한 돈도 안 들어요. | المشي مفيد للصحة، كما أنه لا يكلّف شيئًا. | Walking is good for you. Moreover, it costs nothing. | 🚶
@@ -70,7 +70,7 @@ rule | نضيف نقطة: 한 가지 더 말씀드리면…. | Adding a point: �
 우선 | أولًا، قبل كل شيء | first of all | 문제가 생기면 우선 이유를 찾아봐야 해요. | إذا ظهرت مشكلة فعلينا أولًا أن نبحث عن سببها. | When there's a problem, we should first look for the reason. | 🥇
 마지막으로 | أخيرًا | finally, lastly | 마지막으로 소금을 조금 넣으세요. | وأخيرًا أضف قليلًا من الملح. | Finally, add a little salt. | 🧂
 그래도 | ومع ذلك | still, even so | 비가 왔어요. 그래도 우리는 산에 갔어요. | أمطرت، ومع ذلك ذهبنا إلى الجبل. | It rained. Even so, we went to the mountain. | ☔
-그렇지 않으면 | وإلا | otherwise, or else | 지금 나가세요. 그렇지 않으면 기차를 놓쳐요. | اخرج الآن، وإلا فاتك القطار. | Leave now. Otherwise you'll miss the train. | 🚉
+그렇지 않으면 | وإلا | otherwise, or else | 지금 나가세요. 그렇지 않으면 기차를 놓칠 거예요. | اخرج الآن، وإلا فسيفوتك القطار. | Leave now. Otherwise you'll miss the train. | 🚉
 * 표가 비쌌어요. {그래도} 꼭 가고 싶었어요. | كانت التذكرة غالية، ومع ذلك أردت الذهاب بشدّة. | The ticket was expensive. Even so, I really wanted to go.
 * {우선} 질문부터 천천히 읽어 보세요. | اقرأ الأسئلة أولًا على مهل. | First of all, read the questions slowly.
 * 길을 여러 번 물어서 {결국} 찾았어요. | سألت عن الطريق مرات كثيرة ووجدته في النهاية. | I asked the way many times, and in the end I found it.
@@ -99,7 +99,7 @@ rule | ومع أنفسنا -겠- تعني النيّة: 제가 하겠습니다. 
 ? – 누가 먼저 발표하시겠어요? – 제가 ___. | 하겠습니다 / 하셨겠어요 / 하십시오 | النيّة مع أنفسنا: -겠습니다. | Our own intention: -겠습니다.
 ? 지갑을 잃어버리셨어요? 많이 ___. | 놀라셨겠어요 / 놀라십시오 / 놀랍시다 | تخمين عن الماضي: -았/었겠-. | A guess about the past: -았/었겠-.
 # 비가 오는 모양이에요 | يبدو أنها تمطر | It seems to be raining
-rule | -는 모양이다 = «يبدو أنّ»، من دليل نراه: 우산을 쓴 걸 보니 비가 오는 모양이에요. | -는 모양이다 = “it seems that”, from a sign we see: 우산을 쓴 걸 보니 비가 오는 모양이에요.
+rule | -는 모양이다 = «يبدو أنّ»، من دليل نراه أو نسمعه: 우산을 쓴 걸 보니 비가 오는 모양이에요. | -는 모양이다 = “it seems that”, from a sign we see or hear: 우산을 쓴 걸 보니 비가 오는 모양이에요.
 rule | الآن -는، من قبل -(으)ㄴ، قريبًا -(으)ㄹ: 가는، 간، 갈 모양이다. والصفة -(으)ㄴ: 바쁜 모양이다. | Now -는, before -(으)ㄴ, soon -(으)ㄹ: 가는, 간, 갈 모양이다. Adjectives -(으)ㄴ: 바쁜 모양이다.
 rule | نستعملها عن غيرنا، لا عن أنفسنا عادةً. | We use it of others, not normally of ourselves.
 - 비가 오는 모양이에요. | يبدو أنها تمطر. | It seems to be raining.

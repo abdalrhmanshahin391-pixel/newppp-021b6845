@@ -137,8 +137,8 @@ rule | وللاتجاه أيضًا «نحو»: 왼쪽으로 가요. | It also gi
 intro | نقترح على الآخر أن نفعل شيئًا معًا، ونقبل أو نعتذر، ثم ندلّ شخصًا على الطريق بأدب. | We suggest doing something together, accept or say sorry, and then politely tell someone the way.
 sum | للاقتراح: 같이 갈까요? وللإرشاد بأدب: 똑바로 가세요، 여기에서 내리세요. | To suggest: 같이 갈까요? To give directions politely: 똑바로 가세요, 여기에서 내리세요.
 # 같이 갈까요? | هل نذهب معًا؟ | Shall we go together?
-rule | للاقتراح نضيف -(으)ㄹ까요? إلى الجذع: 갈까요 ← 가다، 볼까요 ← 보다. | To suggest something add -(으)ㄹ까요? to the stem: 가다 → 갈까요, 보다 → 볼까요.
-rule | بعد حرف ساكن -을까요: 먹을까요 ← 먹다. وبعد ㄹ نضيف 까요 فقط: 놀까요 ← 놀다. | After a consonant -을까요: 먹다 → 먹을까요. After ㄹ only 까요: 놀다 → 놀까요.
+rule | للاقتراح نضيف -(으)ㄹ까요? إلى الجذع: 가다 ← 갈까요، 보다 ← 볼까요. | To suggest something add -(으)ㄹ까요? to the stem: 가다 → 갈까요, 보다 → 볼까요.
+rule | بعد حرف ساكن -을까요: 먹다 ← 먹을까요. وبعد ㄹ نضيف 까요 فقط: 놀다 ← 놀까요. | After a consonant -을까요: 먹다 → 먹을까요. After ㄹ only 까요: 놀다 → 놀까요.
 rule | نقبل بـ 좋아요. 같이 가요. ونعتذر بـ 미안해요. 오늘은 못 가요. | We accept with 좋아요. 같이 가요. We say sorry with 미안해요. 오늘은 못 가요.
 - 같이 영화를 볼까요? | هل نشاهد فيلمًا معًا؟ | Shall we watch a film together?
 - 점심을 먹을까요? | هل نتناول الغداء؟ | Shall we have lunch?
@@ -154,7 +154,7 @@ rule | نقبل بـ 좋아요. 같이 가요. ونعتذر بـ 미안해요. �
 ? – ___에서 만날까요? – 역 앞에서 만나요. | 어디 / 언제 / 뭐 | الجواب مكان: 어디에서. | The answer is a place: 어디에서.
 ? 우리 ___ 도서관에 갈까요? | 같이 / 혼자 / 전혀 | نقترح أن نكون معًا: 같이. | We suggest going together: 같이.
 # 똑바로 가세요 | اذهب إلى الأمام | Go straight on
-rule | نطلب أو نرشد بأدب بـ -(으)세요: 가세요 ← 가다، 앉으세요 ← 앉다. | We ask or guide politely with -(으)세요: 가다 → 가세요, 앉다 → 앉으세요.
+rule | نطلب أو نرشد بأدب بـ -(으)세요: 가다 ← 가세요، 앉다 ← 앉으세요. | We ask or guide politely with -(으)세요: 가다 → 가세요, 앉다 → 앉으세요.
 rule | مع 돌다 (ينعطف) تسقط ㄹ: 오른쪽으로 도세요. | With 돌다 (turn) the ㄹ drops: 오른쪽으로 도세요.
 rule | نعبر الشارع: 길을 건너세요. ونركب وننزل: 타세요، 내리세요. | Cross the street: 길을 건너세요. Get on and off: 타세요, 내리세요.
 - 똑바로 가세요. | اذهب إلى الأمام مباشرة. | Go straight on.

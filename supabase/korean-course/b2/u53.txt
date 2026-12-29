@@ -64,7 +64,7 @@ rule | الأفضل أن يبقى الكلام مكتوبًا: 문자나 메일�
 경고 | تحذير، إنذار | warning | 심판이 그 선수에게 경고를 줬어요. | وجّه الحكم إنذارًا إلى ذلك اللاعب. | The referee gave the player a warning. | 🟨
 무단 횡단 | عبور الشارع من مكان ممنوع | jaywalking | 무단 횡단은 정말 위험해요. | عبور الشارع من غير الممر خطير جدًا. | Jaywalking is really dangerous. | 🚸
 단속 | حملة ضبط المخالفات | crackdown, enforcement | 오늘 밤 고속도로에서 속도 단속이 있어요. | هناك مراقبة للسرعة على الطريق السريع هذه الليلة. | There are speed checks on the motorway tonight. | 🚓
-분쟁 | نزاع | dispute (legal) | 두 회사의 분쟁이 삼 년 만에 끝났어요. | انتهى النزاع بين الشركتين بعد ثلاث سنوات. | The dispute between the two companies ended after three years. | 🥊
+분쟁 | نزاع | dispute (legal) | 두 회사의 분쟁이 3년 만에 끝났어요. | انتهى النزاع بين الشركتين بعد ثلاث سنوات. | The dispute between the two companies ended after three years. | 🥊
 소송 | دعوى قضائية | lawsuit | 소송에는 시간과 돈이 많이 들어요. | الدعوى القضائية تكلّف وقتًا ومالًا كثيرًا. | A lawsuit takes a lot of time and money. | 🏛️
 금지해요 | يمنع (금지하다) | forbid (금지하다) | 박물관은 작품 앞에서 사진 촬영을 금지해요. | يمنع المتحف التصوير أمام الأعمال. | The museum forbids taking photos in front of the works. | 🚫
 허용해요 | يسمح بـ (허용하다) | allow (허용하다) | 이 공원은 자전거 이용을 허용해요. | تسمح هذه الحديقة باستعمال الدراجات. | This park allows the use of bicycles. | 🚲
@@ -74,7 +74,7 @@ rule | الأفضل أن يبقى الكلام مكتوبًا: 문자나 메일�
 * 도서관에서는 음식을 먹는 것을 {금지하고} 있어요. | الأكل ممنوع في المكتبة. | Eating is not allowed in the library.
 * 새로 만든 {규칙}이 너무 복잡해요. | القاعدة الجديدة معقّدة جدًا. | The newly made rule is too complicated.
 * {경고}를 두 번 받으면 경기에서 나가야 해요. | من ينال إنذارين يخرج من المباراة. | With two warnings a player has to leave the match.
-* 교통 법규를 {위반해서} 편지를 받았어요. | خالفت قانون السير فوصلتني رسالة. | I broke a traffic law and got a letter.
+* 교통 법규를 {위반해서} 벌금을 냈어요. | خالفت قانون السير فدفعت غرامة. | I broke a traffic law and paid a fine.
 * 이웃 사이의 {분쟁}은 대화로 푸는 것이 좋아요. | الأفضل أن يُحلّ النزاع بين الجيران بالحوار. | Disputes between neighbours are best settled by talking.
 * 모두에게 {공정한} 기회를 줘야 해요. | يجب أن نعطي الجميع فرصة عادلة. | Everyone must be given a fair chance.
 
@@ -111,7 +111,7 @@ rule | بعدها كثيرًا: -아야 한다، -(으)ㄹ 수밖에 없다، -�
 ? 같이 하기로 약속한 이상 끝까지 ___. | 해야 해요 / 안 해도 돼요 / 잊어버려요 | بعد 이상 واجب: -아야 하다. | After 이상 comes a duty: -아야 하다.
 ? 선수___ 이상 규칙을 지키는 것은 당연해요. | 인 / 한 / 는 | اسم + 인 이상. | Noun + 인 이상.
 ? 약속___ 이상 취소하기가 어려워요. 모두 기다리고 있어요. | 한 / 이 / 을 | 약속한 이상 = بما أننا وعدنا. | 약속한 이상 = having promised.
-? 소송을 시작한 ___ 이제 돌아갈 수 없습니다. | 이상 / 뿐 / 만큼 | «بما أنه بدأ»: 시작한 이상. | “Now that it has begun”: 시작한 이상.
+? 소송을 시작한 ___ 이제 돌아갈 수 없습니다. | 이상 / 뿐 / 척 | «بما أنه بدأ»: 시작한 이상. | “Now that it has begun”: 시작한 이상.
 ? 월급을 ___ 이상 책임을 다해야 합니다. | 받는 / 받고 / 받다 | حاضر مستمر: -는 이상. | It goes on now: -는 이상.
 
 @lesson G2 | -더라도·을/를 막론하고 | «حتى لو» و«بغضّ النظر عن» | “Even if”, “regardless of”
@@ -120,7 +120,7 @@ sum | حتى لو: 힘들더라도 포기하지 마세요. وبغضّ النظر
 # -더라도 | حتى لو | Even if
 rule | فعل أو صفة + 더라도 = حتى لو حدث هذا فالنتيجة لا تتغيّر. | Verb or adjective + 더라도 = even if so, the result stays the same.
 rule | مع الاسم (이)더라도: 외국인이더라도 신청할 수 있다. | With a noun (이)더라도: 외국인이더라도 신청할 수 있다.
-rule | هي أقوى من -아/어도، وكثيرًا ما نبدأ بـ 만약 أو 비록: 비록 작더라도. | Stronger than -아/어도, often opened by 만약 or 비록: 비록 작더라도.
+rule | الافتراض فيها أقوى من -아/어도، وكثيرًا ما تسبقها 만약 أو 아무리 أو 비록: 비록 작더라도. | It supposes more strongly than -아/어도, often after 만약, 아무리 or 비록: 비록 작더라도.
 - 힘들더라도 포기하지 마세요. | لا تستسلم حتى لو تعبت. | Don't give up even if it's hard.
 - 늦더라도 꼭 갈게요. | سآتي حتمًا ولو متأخرًا. | I'll come for sure, even if I'm late.
 - 비록 작은 돈이더라도 | حتى لو كان مبلغًا صغيرًا | even if it is a small sum

@@ -84,7 +84,7 @@ sum | قبل الاسم: 역사에 대한 책، 바다에 관한 시. مأخوذ
 # 역사에 대한 책 | كتاب عن التاريخ | A book about history
 rule | قبل اسم نقول 에 대한 أو 에 관한: 역사에 대한 책، 환경에 관한 영화. الثانية أكثر رسمية. | Before a noun: 에 대한 or 에 관한: 역사에 대한 책, 환경에 관한 영화. The second is a little more formal.
 rule | قبل فعل نعود إلى 에 대해서، 에 관해서: 역사에 대해서 이야기해요. | Before a verb we go back to 에 대해서, 에 관해서: 역사에 대해서 이야기해요.
-rule | 에 대한 تصف أيضًا شعورًا نحو شيء: 음악에 대한 사랑. | 에 대한 is also used for feelings towards something: 음악에 대한 사랑.
+rule | للشعور نحو شيء، وللجواب عن سؤال، نقول 에 대한 لا 에 관한: 음악에 대한 사랑. | For feelings towards something and answers to a question use 에 대한, not 에 관한: 음악에 대한 사랑.
 - 한국 역사에 대한 책 | كتاب عن تاريخ كوريا | a book about Korean history
 - 환경에 관한 영화 | فيلم عن البيئة | a film about the environment
 - 음악에 대한 사랑 | حبّ الموسيقى | love of music
@@ -204,7 +204,7 @@ rule | بأدب -네요، -군요. لصديق -네، -구나. ومع الفعل 
 - 어떤 내용이에요? | ما مضمونه؟ | What is it about?
 - 실화를 바탕으로 한 영화 | فيلم مأخوذ من قصة حقيقية | a film based on a true story
 - 아, 그랬구나. | آه، هكذا إذن. | Oh, so that's how it was.
-> 이 축제는 바다에 관한 전설을 바탕으로 시작됐어요. | بدأ هذا المهرجان من أسطورة عن البحر. | This festival grew out of a legend about the sea.
+> 이 축제는 바다에 관한 전설을 바탕으로 만들어졌어요. | نشأ هذا المهرجان من أسطورة عن البحر. | This festival was created from a legend about the sea.
 > 한복을 입으니까 정말 잘 어울리네요! | كم يليق بك الهانبوك! | The hanbok really suits you!
 ? 관객들은 음악이 끝나자 ___에게 큰 박수를 보냈어요. | 지휘자 / 초상화 / 물감 | نصفّق لقائد الأوركسترا: 지휘자. | We applaud the conductor: 지휘자.
 ? 저는 옛날 사람들의 생활에 ___ 책을 좋아해요. | 관한 / 관해서 / 대해서 | قبل الاسم: 에 관한. | Before a noun: 에 관한.

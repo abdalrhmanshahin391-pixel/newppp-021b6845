@@ -83,7 +83,7 @@ intro | هناك أشياء تتغيّر في حياتنا من غير أن نخ
 sum | تغيّر جاء من الظروف: 한국에 오게 됐어요. قرار منّا: 매일 공부하기로 했어요. | A change that came about: 한국에 오게 됐어요. A decision of ours: 매일 공부하기로 했어요.
 # 한국에 오게 됐어요 | انتهى بي الأمر في كوريا | I came to be in Korea
 rule | -게 되다 = تغيّر الحال بسبب الظروف لا بقرارنا وحده: 한국에 오게 됐어요. | -게 되다 = circumstances brought the change, not just our own decision: 한국에 오게 됐어요.
-rule | تلتصق -게 بجذر الفعل: «알게 되다 ← 알다»، «먹게 되다 ← 먹다». | Write -게 straight onto the verb stem: «알다 → 알게 되다», «먹다 → 먹게 되다».
+rule | تلتصق -게 بجذر الفعل: «알다 ← 알게 되다»، «먹다 ← 먹게 되다». | Write -게 straight onto the verb stem: «알다 → 알게 되다», «먹다 → 먹게 되다».
 rule | نقولها غالبًا عمّا حدث وانتهى: 알게 됐어요 = صرت أعرف. | It is mostly said of what has already happened: 알게 됐어요 = I came to know.
 - 알게 됐어요 | صرت أعرف | came to know
 - 좋아하게 됐어요 | صرت أحبّه | came to like it

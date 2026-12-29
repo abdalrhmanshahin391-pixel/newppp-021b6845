@@ -98,7 +98,7 @@ rule | قريب منه: 이루 말할 수 없이 기쁘다 = فرح لا يوص�
 ? 가족을 다시 만난 기쁨은 ___ 말할 수 없었다. | 이루 / 겨우 / 마침 | العبارة: 이루 말할 수 없다. | The phrase: 이루 말할 수 없다.
 ? ‘-기 그지없다’는 주로 ___에서 쓴다. | 글이나 격식 있는 말 / 친구와의 문자 / 아이들의 놀이 | أسلوب رسمي أو كتابي. | A formal or written style.
 # 쓰러질 지경, 견딜 수 없다 | أكاد أسقط، لا أحتمل | Ready to drop, unbearable
-rule | الفعل + -(으)ㄹ 지경이다 = وصل الحال إلى حد أن: 쓰러질 지경이다. | Verb + -(으)ㄹ 지경이다 = to have got to the point of: 쓰러질 지경이다.
+rule | الفعل (أو صفة مثل 아프다) + -(으)ㄹ 지경이다 = وصل الحال إلى حد أن: 쓰러질 지경이다. | Verb (or an adjective like 아프다) + -(으)ㄹ 지경이다 = to have got to the point of: 쓰러질 지경이다.
 rule | -아/어 견딜 수 없다 = لا أحتمل من شدة: 궁금해 견딜 수 없다. وفي الكلام: 궁금해 죽겠다. | -아/어 견딜 수 없다 = unbearably: 궁금해 견딜 수 없다. In speech: 궁금해 죽겠다.
 rule | عن غيرنا نضيف -아하다: 그는 궁금해했다. | About other people add -아하다: 그는 궁금해했다.
 - 쓰러질 지경이다 | يكاد يسقط من التعب | to be ready to drop
@@ -197,7 +197,7 @@ intro | مراجعة كلمات الجسد والمشاعر، وتعابير ا�
 sum | راجعنا الوحدة 72. التالي: التقنية والإنسان، ومقارنة المحاسن والمساوئ. | Unit 72 reviewed. Next: technology and human beings, and weighing pros and cons.
 words
 # 몸과 마음 | الجسد والقلب | Body and heart
-rule | -기 그지없다 بعد الصفة، و-(으)ㄹ 지경이다 بعد الفعل، و-아 견딜 수 없다 لما لا نحتمله. | -기 그지없다 after adjectives, -(으)ㄹ 지경이다 after verbs, -아 견딜 수 없다 for the unbearable.
+rule | -기 그지없다 بعد الصفة، و-(으)ㄹ 지경이다 لحدّ وصلنا إليه، و-아 견딜 수 없다 لما لا نحتمله. | -기 그지없다 after adjectives, -(으)ㄹ 지경이다 for a point reached, -아 견딜 수 없다 for the unbearable.
 rule | 생각이 나다 = أتذكّر، 생각이 들다 = يخطر لي. | 생각이 나다 = I remember, 생각이 들다 = it strikes me.
 - 마음을 놓다 | يطمئن | to set one's mind at rest
 - 마음을 쓰다 | يهتم، يشغل باله | to take care, be concerned

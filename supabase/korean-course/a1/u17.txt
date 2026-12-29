@@ -82,7 +82,7 @@ rule | لتغيير الموعد: 월요일은 어때요? = ما رأيك بيو
 intro | للمستقبل صيغتان: -(으)ㄹ 거예요 لخططنا وتوقعاتنا، و -(으)ㄹ게요 حين أعد من أكلّمه بشيء. | Two ways to speak of the future: -(으)ㄹ 거예요 for plans and guesses, -(으)ㄹ게요 when I promise something to the person I'm talking to.
 sum | 내일 부산에 갈 거예요 سأذهب غدًا (خطة). 제가 전화할게요 سأتصل بك (وعد). | 내일 부산에 갈 거예요: I'm going to Busan tomorrow (a plan). 제가 전화할게요: I'll call you (a promise).
 # 갈 거예요 | سأذهب | I'm going to go
-rule | بعد حركة -ㄹ 거예요: 갈 거예요 ← 가다. وبعد حرف ساكن -을 거예요: 먹을 거예요 ← 먹다. | After a vowel -ㄹ 거예요: 가다 → 갈 거예요. After a consonant -을 거예요: 먹다 → 먹을 거예요.
+rule | بعد حركة -ㄹ 거예요: 가다 ← 갈 거예요. وبعد حرف ساكن -을 거예요: 먹다 ← 먹을 거예요. | After a vowel -ㄹ 거예요: 가다 → 갈 거예요. After a consonant -을 거예요: 먹다 → 먹을 거예요.
 rule | إذا انتهى الجذع بـ ㄹ لا نضيف ㄹ أخرى: 놀 거예요، 만들 거예요. | A stem ending in ㄹ takes no second one: 놀 거예요, 만들 거예요.
 rule | وللتوقّع أيضًا: 내일은 추울 거예요 = سيكون الجو باردًا غدًا. | It is also for guesses: 내일은 추울 거예요 = it will be cold tomorrow.
 - 내일 뭐 할 거예요? | ماذا ستفعل غدًا؟ | What are you going to do tomorrow?

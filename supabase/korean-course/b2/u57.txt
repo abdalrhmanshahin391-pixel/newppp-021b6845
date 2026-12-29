@@ -2,8 +2,8 @@
 
 @words W1 | النظام المدرسي | The school system
 의무 교육 | تعليم إلزامي | compulsory education | 한국의 의무 교육은 중학교까지예요. | التعليم الإلزامي في كوريا حتى نهاية الإعدادية. | Compulsory education in Korea lasts to the end of middle school. | 🏫
-입시 | امتحانات القبول | entrance exams | 삼학년 학생들은 입시 준비로 바빠요. | طلاب السنة الثالثة مشغولون بالتحضير لامتحانات القبول. | Third-year students are busy preparing for entrance exams. | 📝
-수능 시험 | امتحان القبول الجامعي في كوريا | the Korean university entrance exam | 수능 시험은 보통 십일월에 있어요. | يكون امتحان القبول الجامعي عادة في تشرين الثاني. | The university entrance exam is usually in November. | 🗓️
+입시 | امتحانات القبول | entrance exams | 고등학교 3학년 학생들은 입시 준비로 바빠요. | طلاب السنة الثالثة الثانوية مشغولون بالتحضير لامتحانات القبول. | Third-year high school students are busy preparing for entrance exams. | 📝
+수능 시험 | امتحان القبول الجامعي في كوريا | the Korean university entrance exam | 수능 시험은 보통 11월에 있어요. | يكون امتحان القبول الجامعي عادة في تشرين الثاني. | The university entrance exam is usually in November. | 🗓️
 사교육 | دروس خصوصية خارج المدرسة | private tuition | 사교육에 돈을 많이 쓰는 가정이 있어요. | هناك أسر تنفق مالًا كثيرًا على الدروس الخصوصية. | There are families that spend a lot on private tuition. | 💸
 학원 | معهد دروس خاصة | private academy, cram school | 동생은 학교가 끝나면 수학 학원에 가요. | يذهب أخي بعد المدرسة إلى معهد للرياضيات. | After school my brother goes to a maths academy. | 📐
 담임 선생님 | مربّي الصف | homeroom teacher | 담임 선생님이 아침마다 이름을 부르세요. | ينادي مربّي الصف أسماءنا كل صباح. | Our homeroom teacher calls the register every morning. | 🧑‍🏫
@@ -70,7 +70,7 @@ rule | ونفتح الأسئلة: 질문 있으십니까? وإن لم نعرف: 
 발휘해요 | يُظهر قدرته ويستعملها (발휘하다) | show, put to use (an ability) (발휘하다) | 사라 씨는 어려울 때 능력을 발휘해요. | تُظهر سارة قدراتها وقت الشدة. | Sara shows what she can do when things are hard. | 🌟
 길러요 | ينمّي، يربّي (기르다) | develop, raise (기르다) | 저는 매일 뛰면서 체력을 길러요. | أركض كل يوم وأنمّي لياقتي. | I build up my stamina by running every day. | 🌱
 쌓아요 | يراكم (خبرة) (쌓다) | build up (experience) (쌓다) | 동생은 작은 회사에서 경험을 쌓아요. | يكتسب أخي الخبرة في شركة صغيرة. | My brother is building up experience in a small company. | 🧱
-갖춰요 | يمتلك ما يلزم (갖추다) | have, be equipped with (갖추다) | 좋은 통역사는 두 언어의 실력을 다 갖춰요. | المترجم الجيد يمتلك اللغتين معًا. | A good interpreter has a real command of both languages. | 🧰
+갖춰요 | يمتلك ما يلزم (갖추다) | have, be equipped with (갖추다) | 좋은 의사는 지식과 경험을 모두 갖춰요. | الطبيب الجيد يمتلك المعرفة والخبرة معًا. | A good doctor has both knowledge and experience. | 🧰
 * {적성}에 맞는 직업을 찾는 데 시간이 걸렸어요. | احتجت إلى وقت لأجد مهنة تناسب ميولي. | It took me time to find a job that suits me.
 * 책을 많이 읽으면 생각하는 힘을 {기를} 수 있어요. | كثرة القراءة تنمّي قدرتنا على التفكير. | Reading a lot can develop your power to think.
 * 그 선수는 큰 경기에서 실력을 {발휘했어요}. | أظهر ذلك اللاعب مهارته في مباراة كبيرة. | That player showed his skill in a big match.
@@ -93,9 +93,9 @@ rule | ومع اقتراح أن نفعل معًا: -자고: 같이 공부하자�
 > 의사는 환자에게 무리하지 말라고 했다. | قال الطبيب للمريض ألا يجهد نفسه. | The doctor told the patient not to overdo it.
 ? 담임 선생님이 저에게 디자인을 전공하___ 권하셨어요. | 라고 / 다고 / 냐고 | نصيحة منقولة: -(으)라고. | Reported advice: -(으)라고.
 ? 부모님은 항상 저에게 남과 비교하지 ___ 하셨어요. | 말라고 / 않다고 / 못하라고 | نهي منقول: -지 말라고. | A reported “don't”: -지 말라고.
-? 친구가 도서관에 같이 ___ 했어요. 그래서 우리 둘이 갔어요. | 가자고 / 가라고 / 가냐고 | ذهبنا معًا: اقتراح بـ -자고. | We went together: a suggestion with -자고.
+? 친구가 도서관에 같이 ___ 했어요. 그래서 우리 둘이 갔어요. | 가자고 / 가다고 / 가느라고 | ذهبنا معًا: اقتراح بـ -자고. | We went together: a suggestion with -자고.
 ? 형은 저___ 자격증을 따라고 조언했어요. | 에게 / 를 / 에서 | من ننصحه: 에게. | The person advised: 에게.
-? 의사 선생님이 물을 많이 ___ 하셨어요. | 마시라고 / 마신다고 / 마시느냐고 | تعليمات الطبيب لي: -(으)라고. | The doctor's instruction to me: -(으)라고.
+? 의사 선생님이 물을 많이 ___ 하셨어요. | 마시라고 / 마시다고 / 마시느라고 | تعليمات الطبيب لي: -(으)라고. | The doctor's instruction to me: -(으)라고.
 ? 어머니는 창문을 ___ 하셨어요. 방이 너무 더웠어요. | 열라고 / 열으라고 / 여라고 | الفعل المنتهي بـ ㄹ: 열라고. | A stem ending in ㄹ: 열라고.
 # -도록 하다 | احرص على أن، يجعله يفعل | Make sure to, have someone do
 rule | -도록 하세요 = وصية رسمية لطيفة: 내일은 일찍 오도록 하세요. | -도록 하세요 = a mild, formal instruction: 내일은 일찍 오도록 하세요.
@@ -151,7 +151,7 @@ rule | قريبة جدًا من -기 마련이다، لكنها أقرب إلى �
 ? 말은 쉽지만 행동은 ___ 법이다. | 어려운 / 어렵는 / 쉬운 | «لكن» تدل على العكس، وصفة ㅂ: 어려운. | “But” calls for the opposite; a ㅂ adjective: 어려운.
 
 @lesson R1 | 읽기: 시험이 없는 한 학기 | قراءة: فصل دراسي بلا امتحانات | Reading: A term without exams
-intro | في المدارس الإعدادية الكورية فترة تُسمّى «الفصل الحر»، تقلّ فيها الامتحانات ويجرّب الطلاب أشياء جديدة. هل تنفع؟ | Korean middle schools have what is called a “free semester”, with fewer exams and time to try new things. Does it do any good?
+intro | في المدارس الإعدادية الكورية فترة تُسمّى «الفصل الحر»، بلا امتحانات تحريرية عادةً، ويجرّب الطلاب فيها أشياء جديدة. هل تنفع؟ | Korean middle schools have what is called a “free semester”, usually with no written exams and with time to try new things. Does it do any good?
 sum | سمعنا رأي طالب وأم ومعلم. الفصل الحر لا يعطي جوابًا جاهزًا، لكنه يعطي وقتًا للسؤال. | We heard a pupil, a mother and a teacher. The free semester gives no ready answer, but it does give time to ask.
 # 하고 싶은 일을 찾는 시간 | وقت نبحث فيه عمّا نحب | Time to find what you like
 rule | ثلاثة أصوات وثلاثة آراء. اسأل عن كل واحد: هل هو مؤيد أم قلق؟ | Three voices, three opinions. Ask of each one: in favour, or worried?
@@ -159,7 +159,7 @@ rule | ثلاثة أصوات وثلاثة آراء. اسأل عن كل واحد:
 - 지필 시험 | امتحان تحريري | written exam
 - 체험 | تجربة عملية | hands-on experience
 - 불안하다 | يشعر بالقلق | to be uneasy
-> 한국의 중학교에는 “자유 학기”가 있다. 이 기간에는 지필 시험을 줄이고 체험 활동을 많이 한다. | في الإعداديات الكورية «فصل حر»، تقلّ فيه الامتحانات التحريرية وتكثر الأنشطة العملية. | Korean middle schools have a “free semester”: fewer written exams, more hands-on work.
+> 한국의 중학교에는 “자유 학기”가 있다. 이 기간에는 보통 지필 시험을 보지 않고 체험 활동을 많이 한다. | في الإعداديات الكورية «فصل حر»، لا امتحانات تحريرية فيه عادةً، وتكثر الأنشطة العملية. | Korean middle schools have a “free semester”: no written exams, more hands-on work.
 > 중학생 하준은 방송국과 빵집에서 하루씩 일해 봤다. “빵을 만드는 일이 제 적성에 맞아요.” | جرّب الطالب هاجون العمل يومًا في محطة تلفاز ويومًا في مخبز: «صنع الخبز يناسبني». | Hajun, a pupil, spent a day at a TV station and a day at a bakery: “Baking suits me.”
 > 어머니는 처음에 불안했다. “시험이 없으면 공부를 안 하기 마련이잖아요. 학원에 가라고 했어요.” | كانت أمه قلقة أولًا: «بلا امتحانات لا بد أن يتركوا الدراسة. فقلت له أن يذهب إلى المعهد». | His mother was uneasy: “No exams, no studying. I told him to go to an academy.”
 > 담임 선생님의 생각은 다르다. “학생이 스스로 질문하도록 하는 것도 교육입니다.” | رأي مربّي الصف مختلف: «أن نجعل الطالب يسأل بنفسه تعليم أيضًا». | His homeroom teacher disagrees: “Having pupils ask for themselves is education too.”
@@ -188,7 +188,7 @@ rule | 진 = يتقدّم: 진로، 진학، 진행. وليست 진 «حقيقي
 ? 이력서에 “수영”을 ___로 썼어요. 정말 잘하거든요. | 특기 / 체육 / 진행 | ما نبرع فيه: 특기. | What one is good at: 특기.
 ? 행사 ___을 맡은 사람은 민수 씨예요. | 진행 / 체육 / 능력 | إدارة الفعالية: 진행. | Running the event: 진행.
 ? 아버지에게서 가구를 만드는 ___을 배웠어요. | 기술 / 체육 / 진로 | حرفة اليد: 기술. | The craft: 기술.
-? “진로”의 “진”은 ___는 뜻이에요. | 앞으로 나아간다 / 진짜이다 / 가르친다 | 진 = يتقدّم. | 진 = go forward.
+? “진로”의 “진”은 ___는 뜻이에요. | 앞으로 나아간다 / 참되다 / 가르친다 | 진 = يتقدّم. | 진 = go forward.
 ? “능력”과 “재능”에 모두 있는 글자는 “___”이에요. | 능 / 력 / 재 | الجذر المشترك 능 = قدرة. | The shared root is 능, ability.
 
 @lesson Q1 | 57과 복습 | مراجعة الوحدة 57 | Review: unit 57

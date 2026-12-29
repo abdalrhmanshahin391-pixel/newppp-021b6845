@@ -111,7 +111,7 @@ rule | 이는 …기 때문이다 = وسبب ذلك أن. تعود 이는 إلى
 ? 도서관 이용자가 줄었다. 이는 전자책을 읽는 사람이 늘었기 ___이다. | 때문 / 덕분 / 대신 | العبارة: 이는 …기 때문이다. | The phrase: 이는 …기 때문이다.
 ? 서울에는 비가 많이 왔다. ___ 제주도는 맑았다. | 한편 / 즉 / 그러므로 | ننتقل إلى مكان آخر: 한편. | Moving on to another place: 한편.
 ? 어제 회의가 취소되었다. ___는 사장님이 편찮으셨기 때문이다. | 이 / 저 / 누구 | تعود إلى الجملة السابقة: 이는. | Pointing back to the sentence before: 이는.
-? 그 방은 월세가 싸다. ___ 역에서도 가깝다. | 또한 / 그래도 / 즉 | ميزة أخرى تُضاف: 또한. | Adding another good point: 또한.
+? 그 방은 월세가 싸다. ___ 역에서도 가깝다. | 또한 / 예를 들어 / 즉 | ميزة أخرى تُضاف: 또한. | Adding another good point: 또한.
 
 @lesson G2 | 입말과 글말 | لغة الكلام ولغة الكتابة | Spoken and written language
 intro | نكتب للصديق «근데 이거 진짜 좋아» ونكتب في المقال «그런데 이것은 매우 좋다». المعنى واحد والثوب مختلف. | To a friend we write “근데 이거 진짜 좋아”, in an essay “그런데 이것은 매우 좋다”. The meaning is the same; only the clothes are different.

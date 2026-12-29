@@ -101,7 +101,7 @@ rule | انتبه: «كما تعلمون» قد تخفي ما لا نعرفه! �
 # 말이 길어지는 경향이 있다 | يميل كلامه إلى الطول | Speeches tend to get longer
 rule | الفعل + -는 경향이 있다: 숨기는 경향이 있다. والصفة + -(으)ㄴ: 높은 경향이 있다. | Verb + -는 경향이 있다: 숨기는 경향이 있다. Adjective + -(으)ㄴ: 높은 경향이 있다.
 rule | معناه «غالبًا»، لا «دائمًا». فلا نضع معه 반드시 أو 항상. | It means “often”, not “always”, so don't put 반드시 or 항상 with it.
-rule | نقوّيه أو نضعفه: 경향이 강하다، 경향이 뚜렷하다. | Make it stronger: 경향이 강하다, 경향이 뚜렷하다.
+rule | نقوّيه هكذا: 경향이 강하다، 경향이 뚜렷하다. | Make it stronger: 경향이 강하다, 경향이 뚜렷하다.
 - 문제를 숨기는 경향이 있다 | يميل إلى إخفاء المشكلات | to tend to hide problems
 - 투표율이 낮은 경향이 있다 | تميل نسبة التصويت إلى الانخفاض | turnout tends to be low
 - 그런 경향이 뚜렷하다 | هذا الميل واضح | that tendency is clear
@@ -162,7 +162,7 @@ rule | -게 되다 يصف تغيّرًا لم يخطط له أحد: 나오지 �
 - 목수 | نجّار | carpenter
 - 고개를 끄덕이다 | يومئ برأسه موافقًا | to nod
 - 제자리 | المكان المعتاد لشيء | its proper place
-> 어느 섬마을에는 이장의 의자에 등받이가 없었다. | في قرية على جزيرة كان كرسي المختار بلا مسند. | In an island village, the headman's chair had no back.
+> 어느 섬마을 이장의 의자에는 등받이가 없었다. | في قرية على جزيرة كان كرسي المختار بلا مسند. | In an island village, the headman's chair had no back.
 > 새로 뽑힌 이장이 물었다. “왜 이렇게 불편한 의자를 쓰지요?” | سأل المختار الجديد: «لماذا نستعمل كرسيًا متعبًا كهذا؟» | The new headman asked: “Why do we use such an uncomfortable chair?”
 > 서기가 대답했다. “편하면 오래 앉아 계시게 되니까요.” | أجاب الكاتب: «لأنه إن كان مريحًا طال جلوسكم». | The clerk replied: “Because a comfortable one makes you stay long.”
 > 이장은 웃고 나서 목수에게 푹신한 의자를 주문했다. | ضحك المختار، ثم طلب من النجّار كرسيًا وثيرًا. | The headman laughed, then ordered a soft chair from the carpenter.
@@ -170,7 +170,7 @@ rule | -게 되다 يصف تغيّرًا لم يخطط له أحد: 나오지 �
 > 사람들은 고개를 끄덕였지만, 하나둘 회의에 나오지 않게 되었다. | كان الناس يومئون برؤوسهم، لكنهم أخذوا يغيبون واحدًا بعد آخر. | People nodded, but one by one they stopped coming.
 > 어느 날 빈 회의실에서 이장은 자기 목소리만 울리는 것을 들었다. | وذات يوم سمع المختار في القاعة الخالية صدى صوته وحده. | One day, in the empty hall, he heard only his own voice echoing.
 > 다음 날 아침, 옛 의자가 다시 제자리에 놓여 있었다. | وفي صباح اليوم التالي كان الكرسي القديم في مكانه. | The next morning the old chair was back in its place.
-? 옛 의자에 등받이가 없었던 까닭은 이장이 ___ 때문이다. | 오래 앉아 있지 못하게 하기 / 돈을 아끼게 하기 / 목수를 싫어하기 | الكرسي المتعب يقصّر الجلوس. | An uncomfortable chair keeps the sitting short.
+? 옛 의자에 등받이를 달지 않은 까닭은 이장이 ___ 위해서이다. | 오래 앉아 있지 못하게 하기 / 돈을 아끼게 하기 / 편히 쉴 수 있게 하기 | الكرسي المتعب يقصّر الجلوس. | An uncomfortable chair keeps the sitting short.
 ? 새 의자가 온 뒤로 회의는 ___. | 길어졌다 / 짧아졌다 / 없어졌다 | 회의는 길어졌고. | 회의는 길어졌고.
 ? 사람들은 불만을 말하는 대신에 ___. | 회의에 나오지 않았다 / 이장에게 소리쳤다 / 새 이장을 뽑았다 | غابوا واحدًا بعد آخر بلا كلام. | They stopped coming, one by one, without a word.
 ? 이장이 자기 잘못을 깨달은 곳은 ___이다. | 빈 회의실 / 목수의 가게 / 바닷가 | سمع صدى صوته في القاعة الخالية. | He heard his own echo in the empty hall.
@@ -188,7 +188,7 @@ rule | نقول 솔선수범하다: يكون قدوة بفعله. | We say 솔�
 ? 부장은 늘 늦으면서 직원에게 일찍 오라고 한다. 이럴 때 “___”라고 말한다. | 윗물이 맑아야 아랫물이 맑다 / 십 년이면 강산도 변한다 / 권불십년이다 | القدوة تبدأ من الرئيس. | Good example has to start with the boss.
 ? 모두 지시만 해서 일이 엉망이 되었다. ___이 많으면 배가 산으로 간다더니. | 사공 / 손님 / 주인 | المثل: 사공이 많으면 배가 산으로 간다. | The proverb: 사공이 많으면 배가 산으로 간다.
 ? 영원할 것 같던 왕의 힘도 사라졌다. 역시 ___이다. | 권불십년 / 솔선수범 / 온고지신 | السلطة لا تدوم: 권불십년. | Power doesn't last: 권불십년.
-? 반장이 먼저 쓰레기를 주우며 ___을 보였다. | 솔선수범 / 권불십년 / 격세지감 | بدأ بنفسه: 솔선수범. | He began with himself: 솔선수범.
+? 반장이 먼저 쓰레기를 주우며 ___했다. | 솔선수범 / 타협 / 위임 | بدأ بنفسه: 솔선수범하다. | He began with himself: 솔선수범하다.
 ? “사공이 많으면 배가 산으로 간다”에서 배가 산으로 가는 것은 일이 ___는 뜻이다. | 엉뚱하게 된다 / 빨리 끝난다 / 아주 잘된다 | السفينة لا تصعد الجبال: الأمر يفسد. | Boats don't climb mountains: things go wrong.
 ? 윗물이 ___ 아랫물이 맑다. | 맑아야 / 맑아도 / 맑으나 | الشرط الضروري: -아야. | The necessary condition: -아야.
 

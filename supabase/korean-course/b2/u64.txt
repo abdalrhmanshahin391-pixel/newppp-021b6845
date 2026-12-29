@@ -50,7 +50,7 @@ rule | ونختم باحترام: 의견은 다르지만 존중합니다. | And 
 > 그래도 제 생각에는 변함이 없습니다. | مع ذلك لم يتغيّر رأيي. | Even so, my view has not changed.
 > 안전만은 절대로 양보할 수 없습니다. | السلامة وحدها لا أتنازل عنها أبدًا. | Safety is the one thing I can never give up.
 ? 좋은 말씀 감사합니다. 그래도 제 생각에는 ___이 없습니다. | 변함 / 필요 / 한계 | الرأي ثابت: 변함이 없다. | The view stands: 변함이 없다.
-? 다른 것은 괜찮지만 이것___ 양보할 수 없습니다. | 만은 / 마다 / 밖에 | هذا وحده: 만은. | This one thing only: 만은.
+? 다른 것은 괜찮지만 이것___ 양보할 수 없습니다. | 만은 / 마다 / 처럼 | هذا وحده: 만은. | This one thing only: 만은.
 ? 휴식 시간이 필요하다는 점을 다시 한번 ___ 싶습니다. | 강조하고 / 취소하고 / 포기하고 | نؤكّد النقطة: 강조하다. | Stressing a point: 강조하다.
 ? 우리는 의견이 다르지만 저는 선생님의 생각을 ___. | 존중합니다 / 무시합니다 / 의심합니다 | ختام محترم: 존중하다. | A respectful close: 존중하다.
 ? 입장을 바꾸지 않은 사람은 “___”라고 말한다. | 제 생각은 그대로입니다 / 제 생각이 틀렸네요 / 말씀대로 하겠습니다 | 그대로 = كما هو، لم يتغيّر. | 그대로 = as it was, unchanged.
@@ -190,7 +190,7 @@ intro | ستة عشر سؤالًا من وحدات B2 كلها: التراكيب
 sum | انتهى المستوى B2! صرت تناقش وتقنع وتكتب بأسلوب رسمي. التالي: C1 واللغة والهوية. | Level B2 is done! You can argue, persuade and write formally. Next: C1, starting with language and identity.
 # 문형 시험 | اختبار التراكيب | Patterns test
 rule | اسأل نفسك: هل حدث الأمر فعلًا أم نفترضه؟ هل نشكر السبب أم نلومه؟ | Ask yourself: is it a fact or only supposed? Do we thank the cause or blame it?
-rule | انظر إلى نهاية الجملة: طلب أم خبر؟ مع الطلب تصلح -(으)니까 وحدها. | Look at the end of the sentence: a request or a statement? With requests, of the reasons, -(으)니까 fits.
+rule | انظر إلى نهاية الجملة: طلب أم خبر؟ مع الطلب تصلح -(으)니까 وحدها. | Look at the end of the sentence: a request or a statement? Of the reason endings, only -(으)니까 fits a request.
 - 포기할 수밖에 없었다. | لم يبقَ إلا أن أستسلم. | I had no choice but to give up.
 - 건강이 허락하는 한 | ما دامت الصحة تسمح | as long as my health allows
 - 아는 척하지 마세요. | لا تتظاهر بأنك تعرف. | Don't pretend to know.
@@ -201,7 +201,7 @@ rule | انظر إلى نهاية الجملة: طلب أم خبر؟ مع الط
 ? 약속을 ___ 이상 꼭 지켜야 합니다. | 한 / 하는데 / 하면 | بما أننا وعدنا: -(으)ㄴ 이상. | Now that we have promised: -(으)ㄴ 이상.
 ? 노력하지 ___ 한 실력은 늘지 않는다. | 않는 / 않은 / 않을 | ما لم: -지 않는 한. | Unless: -지 않는 한.
 ? 그는 마치 아무 일도 없었다는 ___ 웃었다. | 듯이 / 만큼 / 대로 | كأنّ: -는 듯이. | As if: -는 듯이.
-? 회원은 열 명에 ___. 생각보다 너무 적다. | 불과하다 / 달하다 / 차지하다 | رقم قليل: 에 불과하다. | A small number: 에 불과하다.
+? 회원은 열 명에 ___. 생각보다 너무 적다. | 불과하다 / 달한다 / 차지한다 | رقم قليل: 에 불과하다. | A small number: 에 불과하다.
 ? 조사 결과 물 소비가 줄어든 ___ 나타났다. | 것으로 / 것을 / 것이라 | لغة التقارير: 것으로 나타나다. | Report language: 것으로 나타나다.
 ? 사고 원인은 아직 모른다. ___ 조사가 더 필요하다. | 따라서 / 그러나 / 반면에 | استنتاج من الجملة الأولى: 따라서. | A conclusion from the first sentence: 따라서.
 ? 비가 많이 왔음에도 ___ 경기는 계속됐다. | 불구하고 / 따르면 / 인하여 | على الرغم من: 에도 불구하고. | In spite of: 에도 불구하고.

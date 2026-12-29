@@ -11,7 +11,7 @@
 웃겨요 | مضحك، يُضحك (웃기다) | be funny, make laugh (웃기다) | 이 만화는 정말 웃겨요. | هذه الرسوم مضحكة حقًا. | This cartoon is really funny. | 😂
 썰렁해요 | (نكتة) باردة لا تُضحك (썰렁하다) | fall flat, be a lame joke (썰렁하다) | 삼촌의 농담은 늘 썰렁해요. | نكات عمّي باردة دائمًا. | My uncle's jokes always fall flat. | 🥶
 엉뚱해요 | غريب الأفكار، غير متوقَّع (엉뚱하다) | be quirky, unexpected (엉뚱하다) | 막내의 질문은 가끔 엉뚱해요. | أسئلة أصغرنا غريبة أحيانًا. | Our youngest one's questions are sometimes quite odd. | 🤪
-놀려요 | يمازح أحدًا ويغيظه (놀리다) | tease (놀리다) | 친구들이 제 새 머리를 놀려요. | يمازحني أصدقائي بشأن قصّة شعري الجديدة. | My friends tease me about my new haircut. | 😝
+놀려요 | يمازح أحدًا ويغيظه (놀리다) | tease (놀리다) | 친구들이 제 새 머리 모양을 보고 놀려요. | يمازحني أصدقائي بشأن قصّة شعري الجديدة. | My friends tease me about my new haircut. | 😝
 능청스러워요 | يتصنّع الجدّ أو الجهل بخفّة ظل (능청스럽다) | be playfully deadpan (능청스럽다) | 그 배우의 연기는 참 능청스러워요. | تمثيل ذلك الممثل خفيف الظل وهو يتصنّع الجدّ. | That actor's performance is wonderfully deadpan. | 🎭
 * 그의 농담에 모두 배를 잡고 {웃었다}. | أمسك الجميع بطونهم ضحكًا من مزحته. | Everyone held their sides laughing at the joke.
 * 긴장된 분위기를 {유머}로 풀었다. | خفّف التوتر بالدعابة. | They eased the tension with humour.
@@ -54,7 +54,7 @@ rule | إذا آلمت المزحة أحدًا: 농담이 지나쳤어. 미안�
 ? 어제 그 영화 봤어? 난 ___ 빠지는 줄 알았어. | 배꼽 / 어깨 / 손톱 | العبارة الثابتة: 배꼽이 빠지다. | The set phrase: 배꼽이 빠지다.
 ? 아무도 웃지 않았다. 민수가 말했다. “와, 갑자기 ___.” | 추워졌네 / 배고파졌네 / 밝아졌네 | النكتة الباردة «تبرّد» الجو. | A lame joke makes the room “cold”.
 ? 유진이 울 것 같은 얼굴이 되었다. “미안해. 농담이 ___.” | 지나쳤어 / 부족했어 / 어려웠어 | تجاوزت المزحة الحد: 지나치다. | The joke went too far: 지나치다.
-? 사람이 다쳤는데 왜 웃어? 웃을 ___이 아니야. | 일 / 말 / 곳 | 웃을 일이 아니다 = ليس مضحكًا. | 웃을 일이 아니다 = no laughing matter.
+? 사람이 다쳤는데 왜 웃어? 웃을 ___이 아니야. | 일 / 줄 / 적 | 웃을 일이 아니다 = ليس مضحكًا. | 웃을 일이 아니다 = no laughing matter.
 ? 진심이 아니야. 그냥 ___으로 한 말이야. | 농담 / 진담 / 고민 | عكس الجدّ: 농담. | The opposite of being serious: 농담.
 ? 너무 웃어서 ___이 났어. | 눈물 / 짜증 / 고장 | يضحك حتى يدمع: 눈물이 나다. | Laughing till you cry: 눈물이 나다.
 
@@ -162,7 +162,7 @@ rule | انتبه: السخرية جارحة لمن هو أكبر منك، فل�
 - 그래, 너 잘났다. | نعم نعم، أنت الأفضل. | Sure, you're the greatest.
 > 두 시간이나 늦고서 일찍도 왔네. | تأخّرتَ ساعتين، فما أبكرك! | Two hours late: early, aren't you!
 > 시험이 끝났는데 빨리도 말한다. | انتهى الامتحان، والآن فقط تقولها؟ | The exam is over, and now you tell me!
-? 약속에 한 시간 늦은 친구에게: “___도 왔네.” | 일찍 / 늦게 / 멀리 | السخرية تقول العكس: 일찍도 왔네. | Irony says the opposite: 일찍도 왔네.
+? 약속에 한 시간 늦은 친구에게 반어로: “___도 왔네.” | 일찍 / 늦게 / 멀리 | السخرية تقول العكس: 일찍도 왔네. | Irony says the opposite: 일찍도 왔네.
 ? 동생이 컵을 깼다. 누나가 말했다. “참 ___!” 이 말은 칭찬이 아니다. | 잘했다 / 못했다 / 아프다 | كلام مديح ومعناه لوم. | Words of praise that mean blame.
 ? “오늘 휴강이래.” “학교에 다 왔는데 ___ 말한다!” | 빨리도 / 아마도 / 별로 | 도 بعد الظرف تسخر: 빨리도. | 도 after the adverb is ironic: 빨리도.
 ? 비가 쏟아지는데 하준이 말했다. “소풍 가기 딱 ___ 날씨네.” 물론 반어였다. | 좋은 / 나쁜 / 추운 | يقول العكس، فالجو سيئ. | He says the opposite: the weather is awful.

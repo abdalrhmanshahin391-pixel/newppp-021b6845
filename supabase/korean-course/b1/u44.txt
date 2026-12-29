@@ -99,7 +99,7 @@ rule | تلتصق بالاسم: 하나밖에، 민수 씨밖에، 조금밖에. 
 ? 이 기계를 고칠 수 있는 사람은 카림 씨밖에 ___. | 없습니다 / 있습니다 / 많습니다 | «لا أحد سوى كريم»: 밖에 없다. | “Nobody but Karim”: 밖에 없다.
 ? “한 개만 샀어요.”와 뜻이 같은 문장은 “한 개밖에 ___.”예요. | 안 샀어요 / 샀어요 / 사세요 | 만 + مثبت = 밖에 + منفي. | 만 + positive = 밖에 + negative.
 # 이름조차 몰라요 | لا أعرف حتى اسمه | I don't even know their name
-rule | 조차 + فعل منفي = «حتى أبسط شيء … لا»: 이름조차 몰라요. | 조차 + negative verb = “not even” the simplest thing: 이름조차 몰라요.
+rule | 조차 + فعل منفي (غالبًا) = «حتى أبسط شيء … لا»: 이름조차 몰라요. | 조차 + (usually) a negative verb = “not even” the simplest thing: 이름조차 몰라요.
 rule | (이)라도 = «ولو، على الأقل»: ليس الأفضل لكنه يكفي: 물이라도 드세요. | (이)라도 = “at least, if only”: not the best, but it will do: 물이라도 드세요.
 rule | بعد حرف ساكن 이라도، وبعد حركة 라도: 빵이라도، 커피라도. | After a consonant 이라도, after a vowel 라도: 빵이라도, 커피라도.
 - 인사조차 안 해요. | لا يسلّم حتى. | They don't even say hello.
@@ -114,7 +114,7 @@ rule | بعد حرف ساكن 이라도، وبعد حركة 라도: 빵이라도
 ? 오시기 어려우면 전화___ 한번 해 주세요. | 라도 / 이라도 / 조차 | «على الأقل» بعد حركة: 라도. | “At least” after a vowel: 라도.
 ? 목이 너무 아파서 물___ 마실 수 없어요. | 조차 / 이라도 / 처럼 | أبسط شيء غير ممكن: 조차. | Even the simplest thing is impossible: 조차.
 ? 제가 이렇게 큰 상을 받을 줄은 생각___ 못 했어요. | 조차 / 이라도 / 마다 | «لم يخطر ببالي حتى»: 생각조차 못 하다. | “I didn't even think”: 생각조차 못 하다.
-? “하루에 10분이라도 운동하세요.”는 “___.”라는 뜻이에요. | 10분도 좋으니까 하세요 / 10분 넘게 하지 마세요 / 10분 후에 하세요 | 이라도 = ولو كان قليلًا. | 이라도 = even if it is only a little.
+? “하루에 10분이라도 운동하세요.”는 “___.”라는 뜻이에요. | 적어도 10분은 운동하세요 / 10분 넘게 운동하지 마세요 / 10분 후에 운동하세요 | 이라도 = على الأقل، ولو كان قليلًا. | 이라도 = at least, even if it is only a little.
 
 @lesson G2 | 씩·마다·배·쯤 | الأعداد في حياتنا | Numbers in daily life
 intro | عشرة آلاف كل شهر، مرتين كل أسبوع، أغلى بثلاثة أضعاف، حوالي يومين: كلمات صغيرة بعد العدد تجعل كلامنا دقيقًا. | Ten thousand each month, every weekend, three times as expensive, about two days: small words after a number make us exact.
@@ -137,7 +137,7 @@ rule | تجتمعان: 버스가 10분마다 한 대씩 와요. | They meet in o
 ? 버스가 10분___ 한 대씩 와요. | 마다 / 씩 / 보다 | مرة كل عشر دقائق: 마다. | Once every ten minutes: 마다.
 ? 모두 같이 말하지 말고 한 사람___ 말해 주세요. | 씩 / 마다 / 이나 | واحدًا بعد الآخر: 한 사람씩. | One at a time: 한 사람씩.
 # 두 배, 이틀쯤 | ضعفان، وحوالي يومين | Twice as much, about two days
-rule | 배 = ضعف، مع الأعداد الكورية: 두 배، 세 배، 열 배: 값이 두 배로 올랐어요. | 배 = “times as much”, with native numbers: 두 배, 세 배, 열 배: 값이 두 배로 올랐어요.
+rule | 배 = ضعف، والأعداد الصغيرة معها كورية: 두 배، 세 배، 열 배: 값이 두 배로 올랐어요. | 배 = “times as much”, small numbers being native: 두 배, 세 배, 열 배: 값이 두 배로 올랐어요.
 rule | (이)나 بعد العدد تُظهر الدهشة: 세 배나 비싸요! | (이)나 after a number shows surprise: 세 배나 비싸요!
 rule | 쯤 بعد الوقت أو الكمية = «تقريبًا»: 3시쯤، 이틀쯤، 만 원쯤. | 쯤 after a time or an amount = “about”: 3시쯤, 이틀쯤, 만 원쯤.
 - 값이 두 배로 올랐어요. | تضاعف السعر. | The price has doubled.
@@ -155,7 +155,7 @@ rule | 쯤 بعد الوقت أو الكمية = «تقريبًا»: 3시쯤، �
 ? 이 방이 제 방보다 세 배___ 넓어요! 정말 놀랐어요. | 나 / 이나 / 마다 | الدهشة من العدد، بعد حركة: 나. | Surprise at a number, after a vowel: 나.
 
 @lesson R1 | 오래된 카메라 12: 수집가의 제안 | الكاميرا القديمة 12: عرض جامع التحف | The old camera 12: The collector's offer
-intro | على ظهر الصورة الرابعة رقم من ستة أرقام فقط. وتذكّرت سورا أن في قبو المكتبة دليل هاتف من عام 1984. | On the back of the fourth photo is a number of only six digits. Sora remembered that the library has a 1984 phone book in its basement.
+intro | على السفينة في الصورة الرابعة رقم من ستة أرقام فقط. وتذكّرت سورا أن في قبو المكتبة دليل هاتف من عام 1984. | On the ship in the fourth photo is a number of only six digits. Sora remembered that the library has a 1984 phone book in its basement.
 sum | رفض كريم المال لأن للكاميرا صاحبًا. وستُعلَّق الصور في مهرجان الميناء! تعلّمنا الجذور 소 و 비 و 가 و 격. | Karim turned the money down, because the camera has an owner. And the photos will hang at the harbour festival! We learned the roots 소, 비, 가 and 격.
 # 800만 원 | ثمانية ملايين وون | Eight million won
 rule | لاحظ 밖에 و 조차 في النص: القليل، وأبسط شيء غير موجود. | Notice 밖에 and 조차 in the text: so few, and not even the simplest thing.
@@ -190,7 +190,7 @@ rule | 가 = ثمن، 격 = درجة أو معيار: 가격 سعر، 합격 ن�
 > 물가가 올라서 생활이 어려워졌어요. | ارتفعت الأسعار فصارت المعيشة صعبة. | Prices have gone up, so life has become harder.
 ? 버스하고 지하철을 매일 타서 ___가 많이 들어요. | 교통비 / 수리비 / 물가 | مال المواصلات: 교통비. | Money for transport: 교통비.
 ? 채소값도 오르고 옷값도 올랐어요. ___가 많이 올랐어요. | 물가 / 교통비 / 소화 | كل الأسعار ارتفعت: 물가. | All prices have gone up: 물가.
-? 이 시험은 18세부터 볼 ___이 있어요. | 자격 / 가격 / 소비 | الحقّ في التقدّم: 자격. | The right to take part: 자격.
+? 18세가 되면 이 시험을 볼 ___이 생겨요. | 자격 / 가격 / 소비 | الحقّ في التقدّم: 자격. | The right to take part: 자격.
 ? “생활비”와 “배송비”의 “비”는 ___을 뜻해요. | 쓰는 돈 / 내리는 물 / 만드는 사람 | 비 = مال ندفعه. | 비 = money spent.
 ? 종이컵 ___를 줄이려고 텀블러를 써요. | 소비 / 자격 / 물가 | نستهلك أقلّ: 소비를 줄이다. | Using less: 소비를 줄이다.
 ? “가격”과 “물가”에 모두 있는 글자는 “___”예요. | 가 / 격 / 물 | الجذر المشترك 가 = ثمن. | The shared root is 가, price.

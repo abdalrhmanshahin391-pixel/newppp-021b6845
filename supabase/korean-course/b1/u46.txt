@@ -2,14 +2,14 @@
 
 @words W1 | المطار والمطالبات | At the airport
 항공사 | شركة طيران | airline | 항공사에 전화해서 날짜를 바꿨어요. | اتصلت بشركة الطيران وغيّرت التاريخ. | I called the airline and changed the date. | ✈️
-연착 | تأخّر الوصول | late arrival, delay | 태풍 때문에 비행기 연착이 많았어요. | تأخّرت طائرات كثيرة بسبب الإعصار. | Many planes were delayed by the typhoon. | 🕰️
+연착 | تأخّر الوصول | late arrival, delay | 이 항공사는 연착이 거의 없어요. | طائرات هذه الشركة لا تتأخّر إلا نادرًا. | This airline's planes are hardly ever late. | 🕰️
 결항 | إلغاء الرحلة | flight cancellation | 안개가 심해서 오늘은 모두 결항이에요. | الضباب كثيف وكل الرحلات ملغاة اليوم. | The fog is thick, so all flights are cancelled today. | 🌫️
-환승 | تبديل الطائرة أو القطار | transfer, change | 이 비행기는 중간에 환승을 해야 해요. | علينا أن نبدّل الطائرة في منتصف الطريق. | You have to change planes on the way with this flight. | 🔁
+환승 | تبديل الطائرة أو القطار | transfer, change | 직항이 없어서 두바이에서 환승을 해야 해요. | لا رحلة مباشرة، فعلينا أن نبدّل الطائرة في دبي. | There's no direct flight, so we have to change planes in Dubai. | 🔁
 세관 | الجمارك | customs | 세관에서 가방을 열어 보라고 했어요. | طلبوا منّي في الجمارك أن أفتح حقيبتي. | At customs they told me to open my bag. | 🧳
 입국 심사 | فحص الجوازات عند الدخول | passport control | 입국 심사를 받으려고 한 시간이나 기다렸어요. | انتظرت ساعة كاملة لفحص الجوازات. | I waited a whole hour at passport control. | 🛂
 여행자 보험 | تأمين السفر | travel insurance | 떠나기 전에 여행자 보험에 꼭 가입하세요. | اشترك في تأمين السفر قبل أن تسافر. | Be sure to take out travel insurance before you leave. | ☂️
 보상 | تعويض | compensation | 비행기가 취소돼서 보상을 받았어요. | أُلغيت الطائرة فحصلت على تعويض. | My plane was cancelled, so I got compensation. | 💰
-파손 | تلف، كسر | damage | 가방의 파손은 공항에서 바로 말해야 해요. | يجب أن نبلّغ عن تلف الحقيبة في المطار فورًا. | Damage to a bag has to be reported at the airport right away. | 💥
+파손 | تلف، كسر | damage | 가방 파손은 공항에서 바로 신고해야 해요. | يجب أن نبلّغ عن تلف الحقيبة في المطار فورًا. | Damage to a bag has to be reported at the airport right away. | 💥
 추가 요금 | رسوم إضافية | extra charge | 짐이 무거우면 추가 요금을 내야 해요. | إذا كانت الأمتعة ثقيلة فعليك دفع رسوم إضافية. | If your luggage is heavy, you have to pay an extra charge. | 🪙
 지연돼요 | يتأجّل، يتأخّر (지연되다) | be delayed (지연되다) | 안개가 짙으면 비행기 출발이 지연돼요. | يتأخّر إقلاع الطائرات إذا كان الضباب كثيفًا. | Departures are delayed when there is thick fog. | ⏳
 항의해요 | يحتجّ (항의하다) | complain, protest (항의하다) | 오래 기다린 승객들이 직원에게 항의해요. | يحتجّ الركاب الذين انتظروا طويلًا لدى الموظف. | Passengers who have waited long complain to the staff. | 😠

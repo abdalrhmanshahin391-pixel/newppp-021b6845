@@ -52,7 +52,7 @@ rule | 뒤집어 생각하면 = لو قلبنا الفكرة. و전제 = ما ن
 > 과연 돈이 많으면 더 행복할까? | هل نكون أسعد حقًا إذا كثر مالنا؟ | Are we really happier if we have more money?
 > 뒤집어 생각하면 불안은 희망의 그림자이다. | لو قلبنا الفكرة لوجدنا القلق ظلًّا للأمل. | Turn the idea round, and anxiety is the shadow of hope.
 ? 모두 그가 옳다고 말한다. 그러나 ___ 그럴까? | 과연 / 아마 / 결코 | شكّ في سؤال: 과연 …까? | Doubt in a question: 과연 …까?
-? 시간은 되돌릴 수 없다. ___ 우리는 오늘을 어떻게 살아야 할까? | 그렇다면 / 그런데도 불구하고서 / 왜냐하면 | نبني السؤال على ما سبق: 그렇다면. | The question builds on what went before: 그렇다면.
+? 시간은 되돌릴 수 없다. ___ 우리는 오늘을 어떻게 살아야 할까? | 그렇다면 / 반면에 / 왜냐하면 | نبني السؤال على ما سبق: 그렇다면. | The question builds on what went before: 그렇다면.
 ? 결론이 이상하다면 ___부터 다시 살펴보아야 한다. | 전제 / 우연 / 그림자 | نراجع الافتراض الأول: 전제. | Check the starting assumption: 전제.
 ? “늦었다”를 ___ 생각하면 “아직 할 수 있을 때 알았다”가 된다. | 뒤집어 / 묶어 / 흘려 | نقلب الفكرة: 뒤집어 생각하다. | Turn the idea over: 뒤집어 생각하다.
 ? “나는 누구인가?”는 답이 하나가 아닌, ___ 질문이다. | 끝이 없는 / 값이 비싼 / 숫자로 된 | سؤال مفتوح بلا نهاية. | An open question without end.
@@ -87,7 +87,7 @@ rule | بعد حرف ساكن 이란، وبعد حركة 란: 삶이란، 자유
 rule | تنتهي الجملة غالبًا بـ …이다، …것이다 أو بسؤال: 무엇인가? | The sentence usually ends in …이다, …것이다 or a question: 무엇인가?
 - 자유란 무엇인가? | ما الحرية؟ | What is freedom?
 - 삶이란 여행이다. | الحياة رحلة. | Life is a journey.
-- 친구란 두 번째의 나이다. | الصديق أنا ثانية. | A friend is a second self.
+- 친구란 또 하나의 나 자신이다. | الصديق أنا ثانية. | A friend is a second self.
 - 용기란 두려움을 이기는 것이다. | الشجاعة أن نغلب الخوف. | Courage is overcoming fear.
 > 고향이란 눈을 감아도 보이는 곳이다. | الوطن مكان نراه ولو أغمضنا عيوننا. | Home is a place you can see even with your eyes closed.
 > 진정한 배움이란 질문하는 법을 아는 것이다. | التعلّم الحقيقي أن نعرف كيف نسأل. | True learning is knowing how to ask.

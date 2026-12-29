@@ -24,7 +24,7 @@
 intro | نقاش التقنية يحتاج إلى ميزان. نتعلّم كيف نعرض المحاسن والمساوئ بترتيب واضح، ثم كيف نزنها ونصل إلى حكم. | A debate on technology needs a pair of scales. We learn to set out pros and cons in clear order, then to weigh them and reach a verdict.
 sum | -다는 장점이 있다، 단점으로는 …을 들 수 있다. ثم: 득과 실을 따져 보다، 종합해 보면. | -다는 장점이 있다, 단점으로는 …을 들 수 있다. Then 득과 실을 따져 보다 and 종합해 보면.
 # 장점과 단점 | المحاسن والمساوئ | Pros and cons
-rule | -다는 장점이 있다 = له ميزة أن، -다는 단점이 있다 = عيبه أن: 시간을 아낄 수 있다는 장점이 있다. | -다는 장점/단점이 있다: 시간을 아낄 수 있다는 장점이 있다.
+rule | -다는 장점이 있다 = له ميزة أن، -다는 단점이 있다 = عيبه أن: 시간을 아낄 수 있다는 장점이 있다. | -다는 장점이 있다 = has the advantage that, -다는 단점이 있다 = the drawback that: 시간을 아낄 수 있다는 장점이 있다.
 rule | …(으)로는 …을/를 들 수 있다 = يمكن أن نذكر: 단점으로는 높은 가격을 들 수 있다. | …(으)로는 …을/를 들 수 있다 = one can name: 단점으로는 높은 가격을 들 수 있다.
 rule | للربط: 우선، 또한، 다만 = غير أن. | To link: 우선, 또한, 다만 = only, however.
 - 시간을 아낄 수 있다는 장점 | ميزة توفير الوقت | the advantage of saving time
@@ -65,10 +65,10 @@ rule | الخلاصة: 종합해 보면، 결국은 쓰기 나름이다 = الأ
 로봇 팔 | ذراع آلية | robotic arm | 의사가 로봇 팔로 수술을 해요. | يجري الطبيب العملية بذراع آلية. | The surgeon operates with a robotic arm. | 🦾
 인류 | البشرية | humankind | 전기는 인류의 생활을 바꾸어 놓았어요. | غيّرت الكهرباء حياة البشرية. | Electricity changed the life of humankind. | 🌍
 격차 | فجوة، تفاوت | gap | 도시와 시골의 디지털 격차가 아직 커요. | الفجوة الرقمية بين المدينة والريف ما زالت كبيرة. | The digital gap between town and country is still wide. | ↔️
-이식해요 | يزرع (عضوًا) (이식하다) | transplant, implant (이식하다) | 이 병원에서는 한 해에 심장 열 개를 이식해요. | يزرع هذا المستشفى عشرة قلوب في السنة. | This hospital transplants ten hearts a year. | 🏥
+이식해요 | يزرع (عضوًا) (이식하다) | transplant, implant (이식하다) | 이 병원에서는 한 해에 열 명에게 심장을 이식해요. | يزرع هذا المستشفى قلوبًا لعشرة مرضى في السنة. | This hospital gives ten people a year a heart transplant. | 🏥
 향상시켜요 | يحسّن، يرفع المستوى (향상시키다) | improve, enhance (향상시키다) | 충분한 잠은 기억력을 향상시켜요. | النوم الكافي يحسّن الذاكرة. | Enough sleep improves the memory. | 📈
 대체해요 | يحلّ محلّ (대체하다) | replace (대체하다) | 기계가 단순한 일을 빠르게 대체해요. | تحلّ الآلات بسرعة محلّ الأعمال البسيطة. | Machines are quickly replacing simple work. | 🔄
-통제해요 | يتحكّم، يضبط (통제하다) | control (통제하다) | 컴퓨터가 건물의 온도를 통제해요. | يتحكّم الحاسوب بحرارة المبنى. | A computer controls the temperature of the building. | 🎛️
+통제해요 | يتحكّم، يضبط (통제하다) | control (통제하다) | 경비원이 사람들의 출입을 통제해요. | يضبط الحارس دخول الناس وخروجهم. | The guard controls who goes in and out. | 🎛️
 초월해요 | يتجاوز حدًّا (초월하다) | transcend, go beyond (초월하다) | 좋은 음악은 시간과 언어를 초월해요. | الموسيقى الجيدة تتجاوز الزمن واللغة. | Good music transcends time and language. | 🌌
 착용해요 | يرتدي (جهازًا أو واقيًا) (착용하다) | wear (equipment) (착용하다) | 공장에서는 모두 안전모를 착용해요. | يرتدي الجميع خوذة واقية في المصنع. | In the factory everyone wears a safety helmet. | ⛑️
 * 로봇이 간호사를 완전히 {대체할} 수는 없다. | لا يمكن أن يحلّ الروبوت محلّ الممرضة تمامًا. | A robot cannot completely replace a nurse.

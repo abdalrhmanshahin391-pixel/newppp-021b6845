@@ -155,7 +155,7 @@ rule | -(으)랴 سؤال قديم معناه النفي: 있으랴 = 있겠는�
 ? “무엇을 더 바라랴”를 요즘 말로 하면 “무엇을 더 ___?”이다. | 바라겠는가 / 바랐구나 / 바라더니 | -(으)랴 = -겠는가. | -(으)랴 = -겠는가.
 
 @lesson R1 | 읽기: 문에 적힌 시 | قراءة: قصيدة على الباب | Reading: The poem on the door
-intro | في محطات مترو سيول نجد قصائد على أبواب الرصيف الزجاجية. نور تقرأ واحدة كل صباح، حتى جاء يوم تأخّر فيه القطار. | On the glass platform doors of Seoul's metro one finds poems. Nur reads the same one every morning, until a day when the train is late.
+intro | في محطات مترو سيول نجد قصائد على أبواب الرصيف الزجاجية. نور تقرأ القصيدة نفسها كل صباح، حتى جاء يوم تأخّر فيه القطار. | On the glass platform doors of Seoul's metro one finds poems. Nur reads the same one every morning, until a day when the train is late.
 sum | «الانتظار باب»: استعارة فُتحت أمام عيوننا. وتعلّمنا عبارات نصف بها كتابة بارعة أو مكررة. | “Waiting is a door”: a metaphor that opened before our eyes. And we learned expressions for brilliant or monotonous writing.
 # 문에 적힌 시 | قصيدة على الباب | The poem on the door
 rule | 갈라지다 = ينشقّ نصفين: حين يُفتح الباب تنشقّ القصيدة أيضًا. | 갈라지다 = to split: when the door opens, the poem splits too.

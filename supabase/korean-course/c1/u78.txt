@@ -82,7 +82,7 @@ sum | الراوي 나 يخمّن مشاعر الآخرين، والراوي ا�
 # ‘나’와 ‘그’ | «أنا» و«هو» | “I” and “he”
 rule | الراوي بضمير 나 يخمّن ما في نفوس الآخرين: 그는 슬픈 것 같았다. | An “I” narrator can only guess at other minds: 그는 슬픈 것 같았다.
 rule | الراوي العليم يدخل كل القلوب: 그는 슬펐다. 그녀도 그것을 알았다. | An all-knowing narrator enters every heart: 그는 슬펐다. 그녀도 그것을 알았다.
-rule | 그녀 كلمة مكتوبة في الروايات، ولا تُقال في الكلام اليومي. | 그녀 belongs to written stories; nobody says it in daily talk.
+rule | 그녀 كلمة مكتوبة في الروايات، ونادرًا ما تُقال في الكلام اليومي. | 그녀 belongs to written stories; it is hardly ever said in daily talk.
 - 1인칭 시점 | رواية بضمير المتكلم | first-person point of view
 - 3인칭 시점 | رواية بضمير الغائب | third-person point of view
 - 전지적 작가 시점 | راوٍ يعرف كل شيء | an all-knowing narrator
@@ -113,7 +113,7 @@ rule | ومع العلامات نضع ‘ ’ للفكرة و “ ” للكلا
 ? “왜 말하지 않았을까.” 따옴표가 없다면 이것은 인물의 ___일 수 있다. | 속마음 / 전화번호 / 옷차림 | الفكرة تدخل السرد بلا علامات. | A thought enters the narration unmarked.
 # -더라 | رأيت ذلك بنفسي | I saw it for myself
 rule | -더라 = اكتشفت بنفسي ثم أخبرك: 그 집 냉면이 맛있더라. | -더라 = I found out for myself and now tell you: 그 집 냉면이 맛있더라.
-rule | لا نقولها عن فعل قمنا به: لا يصح 나는 갔더라. لكن مع المشاعر تصح: 나는 무섭더라. | Not for our own acts: 나는 갔더라 is wrong. With feelings it is fine: 나는 무섭더라.
+rule | لا نقولها عادةً عن فعل قمنا به: لا يصح 나는 갔더라. لكن مع المشاعر تصح: 나는 무섭더라. | As a rule not for our own acts: 나는 갔더라 is wrong. With feelings it is fine: 나는 무섭더라.
 rule | وإذا نقلت كلام غيرك فقل -대: 민수가 이사한대. | If you only heard it from others, use -대: 민수가 이사한대.
 - 맛있더라. | جرّبته فكان لذيذًا. | I tried it and it was good.
 - 사람이 많더라고요. | رأيت بنفسي أن الناس كثيرون. | There were a lot of people, I saw.
@@ -121,7 +121,7 @@ rule | وإذا نقلت كلام غيرك فقل -대: 민수가 이사한대. 
 - 아무도 없더라. | ذهبت فلم أجد أحدًا. | There was nobody there, I found.
 > 어제 가 보니 가게가 문을 닫았더라. | ذهبت أمس فوجدت المحل مغلقًا. | I went yesterday and found the shop closed.
 > 그 영화는 생각보다 슬프더라. | وجدت ذلك الفيلم أحزن مما ظننت. | I found that film sadder than I'd expected.
-? 지난주에 부산에 갔는데 바다가 정말 ___. | 아름답더라 / 아름답자 / 아름다워라 | رآه بنفسه: -더라. | Seen for oneself: -더라.
+? 지난주에 부산에 갔는데 바다가 정말 ___. | 아름답더라 / 아름답자 / 아름다울게 | رآه بنفسه: -더라. | Seen for oneself: -더라.
 ? 나는 못 봤지만, 소라가 그러는데 그 영화가 ___. | 재미있대 / 재미있더라 / 재미있을게 | سمعه من غيره: -대. | Heard from someone else: -대.
 ? “민수 봤어?” “응, 아까 도서관에서 ___.” | 공부하더라 / 공부할게 / 공부하자 | رآه بعينيه: -더라. | Seen with one's own eyes: -더라.
 ? 다음 중 자연스러운 문장은 ‘___’이다. | 민수가 노래를 잘하더라 / 내가 어제 밥을 먹더라 / 나는 학교에 가더라 | لا نقول -더라 عن فعلنا نحن. | We don't use -더라 of our own acts.

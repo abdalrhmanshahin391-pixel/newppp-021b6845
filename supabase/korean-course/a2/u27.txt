@@ -164,7 +164,7 @@ rule | لاحظ 보였어요 و 들리지 않았어요 و 가 버렸어요 في 
 > 길 끝에 오래된 집이 보였어요. 대문은 초록색이었어요. | ظهر في آخر الشارع بيت قديم، بابه أخضر. | At the end of the street they could see an old house. The gate was green.
 > 셀마는 벨을 눌렀어요. 하지만 아무 소리도 들리지 않았어요. | رنّت سلمى الجرس، لكن لم يُسمع أي صوت. | Selma rang the bell. But there was no sound at all.
 > 그때 옆집 문이 열리고 할머니 한 분이 나오셨어요. | عندها فُتح باب الجيران وخرجت امرأة عجوز. | Just then the door next to it opened and an old lady came out.
-> “은서네요? 아이고, 7년 전에 강릉으로 이사를 가 버렸어요.” | «عائلة أونسو؟ آه، انتقلوا إلى غانغنونغ قبل سبع سنوات.» | “Eunseo's family? Oh dear, they moved away to Gangneung seven years ago.”
+> “은서네 집이요? 아이고, 7년 전에 강릉으로 이사를 가 버렸어요.” | «عائلة أونسو؟ آه، انتقلوا إلى غانغنونغ قبل سبع سنوات.» | “Eunseo's family? Oh dear, they moved away to Gangneung seven years ago.”
 > “은서가 바다를 좋아했어요. 새 주소는 제가 잊어버렸어요.” | «كانت أونسو تحب البحر. أما العنوان الجديد فقد نسيته.» | “Eunseo loved the sea. But I've forgotten the new address.”
 > 셀마는 조금 슬펐어요. 그런데 지은 씨가 휴대폰을 보여 줬어요. | حزنت سلمى قليلًا، لكن جيئون أرتها هاتفها. | Selma was a little sad. But then Jieun showed her phone.
 > “강릉까지 KTX로 두 시간이에요. 표를 벌써 사 놓았어요!” | «إلى غانغنونغ ساعتان بالقطار السريع. وقد اشتريت التذاكر!» | “It's two hours to Gangneung by KTX. I've already got the tickets!”

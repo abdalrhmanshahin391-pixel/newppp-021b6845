@@ -82,7 +82,7 @@ rule | للمبالغة 정말 أو 아주، وللتقليل 조금 أو 별로
 intro | نهاية واحدة لمعنيين: السبب، ثم فعلان متتابعان بينهما رابط: ذهبت إلى السوق واشتريت منه. | One ending with two meanings: a reason, and two linked actions one after the other: I went to the market and bought something there.
 sum | 비가 와서 집에 있었어요 لأن المطر نزل. 시장에 가서 과일을 샀어요 ذهبت واشتريت. | 비가 와서 집에 있었어요: because it rained. 시장에 가서 과일을 샀어요: I went and bought.
 # 비가 와서 | لأن المطر نزل | Because it rained
-rule | خذ صيغة الحاضر واحذف 요 وأضف 서: 와서 ← 와요، 많아서 ← 많아요. | Take the present form, drop 요 and add 서: 와요 → 와서, 많아요 → 많아서.
+rule | خذ صيغة الحاضر واحذف 요 وأضف 서: 와요 ← 와서، 많아요 ← 많아서. | Take the present form, drop 요 and add 서: 와요 → 와서, 많아요 → 많아서.
 rule | السبب أولًا ثم النتيجة: 피곤해서 일찍 잤어요 = نمت باكرًا لأني كنت متعبًا. | The reason comes first, then the result: 피곤해서 일찍 잤어요 = I was tired, so I went to bed early.
 rule | لا ماضي قبل 서: نقول 아파서 لا 아팠어서. ونسأل بـ 왜: 왜 안 왔어요? | No past before 서: we say 아파서, not 아팠어서. We ask with 왜: 왜 안 왔어요?
 - 비가 와서 | لأن المطر ينزل | because it rains
@@ -95,7 +95,7 @@ rule | لا ماضي قبل 서: نقول 아파서 لا 아팠어서. ونسأ�
 ? 비가 ___ 소풍을 안 갔어요. | 와서 / 오서 / 왔어서 | 와요 بلا 요 + 서: 와서. | 와요 without 요 + 서: 와서.
 ? 배가 ___ 김밥을 먹었어요. | 고파서 / 고프서 / 고팠어서 | 고파요 بلا 요 + 서: 고파서. | 고파요 without 요 + 서: 고파서.
 ? ___ 하루 종일 잤어요. | 피곤해서 / 피곤하서 / 피곤했어서 | أفعال 하다: 해서. | 하다 words: 해서.
-? – ___ 안 왔어요? – 아파서 안 갔어요. | 왜 / 뭐 / 누구 | الجواب سبب: 왜? | The answer is a reason: 왜?
+? – ___ 안 왔어요? – 아파서 못 갔어요. | 왜 / 뭐 / 누구 | الجواب سبب: 왜? | The answer is a reason: 왜?
 ? 시간이 ___ 숙제를 못 했어요. | 없어서 / 있어서 / 많아서 | لم أكتب الواجب لضيق الوقت: 없어서. | No homework because there was no time: 없어서.
 ? 영화가 재미있어서 두 번 ___. | 봤어요 / 안 봤어요 / 잤어요 | ممتع، لذلك شاهدته مرتين: 봤어요. | It was fun, so I watched it twice: 봤어요.
 # 시장에 가서 과일을 샀어요 | ذهبت واشتريت | I went and bought
@@ -170,7 +170,7 @@ rule | 비 오는 토요일 تعني «سبتًا ممطرًا». | 비 오는 �
 > 비가 와서 공원에 못 갔어요. 우리 집에 가서 김밥을 먹었어요. | لم نستطع الذهاب إلى الحديقة بسبب المطر. ذهبنا إلى بيتي وأكلنا الكيمباب. | Because of the rain we couldn't go to the park. We went to my place and ate the gimbap.
 > 그리고 노래방에 가서 노래를 불렀어요. 소라 씨가 노래를 정말 잘해요. | ثم ذهبنا إلى غرفة الكاريوكي وغنّينا. سورا تغني جيدًا حقًا. | Then we went to a karaoke room and sang. Sora sings really well.
 > 소풍은 못 갔어요. 그런데 그날은 아주 즐거웠어요. 다음 주에 또 만나고 싶어요. | لم نذهب في النزهة، لكننا استمتعنا كثيرًا. أريد أن نلتقي مجددًا الأسبوع القادم. | We didn't get our picnic. But it was great fun. I want us to meet again next week.
-? 리나 씨는 토요일에 ___을 가고 싶었어요. | 소풍 / 낚시 / 여행 | السطر الأول: 소풍을 가고 싶었어요. | The first line: 소풍을 가고 싶었어요.
+? 리나: “토요일에 ___을 가고 싶었어요.” | 소풍 / 낚시 / 여행 | السطر الأول: 소풍을 가고 싶었어요. | The first line: 소풍을 가고 싶었어요.
 ? 리나 씨는 아침에 ___을 만들었어요. | 김밥 / 비빔밥 / 빵 | صنعت لينا الكيمباب: 김밥. | Lina made gimbap: 김밥.
 ? 세 사람은 ___에서 만났어요. | 역 / 공원 / 집 | التقين في المحطة: 역. | They met at the station: 역.
 ? ___ 공원에 못 갔어요. | 비가 와서 / 피곤해서 / 바빠서 | السبب هو المطر: 비가 와서. | The reason was the rain: 비가 와서.
@@ -214,6 +214,6 @@ rule | الرغبة -고 싶어요، والغرض من الذهاب -(으)러 �
 ? 동생은 친구를 ___ 공원에 갔어요. | 만나러 / 만나으러 / 만났러 | الغرض بعد حركة: 만나러. | The purpose, after a vowel: 만나러.
 ? – 파티가 ___? – 정말 재미있었어요. | 어땠어요 / 어때요 / 언제예요 | نسأل عن شيء مضى: 어땠어요? | We ask about something past: 어땠어요?
 ? 도서관에 ___ 숙제를 했어요. | 가서 / 갔어서 / 가요 | ذهبت وهناك كتبت: 가서. | I went and did it there: 가서.
-? 케이크에 ___이 여덟 개 있어요. | 촛불 / 모임 / 낮잠 | على الكعكة شموع: 촛불. | There are candles on the cake: 촛불.
+? 케이크 위에 ___이 여덟 개 있어요. | 촛불 / 모임 / 낮잠 | على الكعكة شموع: 촛불. | There are candles on the cake: 촛불.
 ? 민수 씨하고 저는 아주 ___. 매일 만나요. | 친해요 / 심심해요 / 피곤해요 | الصديقان المقرّبان: 친해요. | Close friends: 친해요.
 ? 어제 동물원에 가서 원숭이를 ___. | 구경했어요 / 불렀어요 / 껐어요 | نتفرّج على الحيوانات: 구경했어요. | We look at the animals: 구경했어요.

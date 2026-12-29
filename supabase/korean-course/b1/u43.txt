@@ -94,7 +94,7 @@ rule | قبل الطلب نعتذر: 바쁘신데 죄송합니다만…. | Befor
 ? (이메일) 시간이 있으실 때 답장을 ___ 감사하겠습니다. | 주시면 / 주셔서 / 주시고 | لم يحدث بعد، فنقول «لو»: -(으)시면. | It hasn't happened yet, so “if”: -(으)시면.
 ? 도서관에 어떻게 가는지 ___ 주시면 감사하겠습니다. | 알려 / 알린 / 알리고 | قبل 주다 صيغة -아/어: 알려 주다. | Before 주다 the -아/어 form: 알려 주다.
 ? 수업 중에는 휴대폰을 꺼 주시면 ___. | 감사하겠습니다 / 미안하겠습니다 / 반갑겠습니다 | نهاية الطلب المهذّب: 감사하겠습니다. | The end of the polite request: 감사하겠습니다.
-? 교수님, 추천서를 ___ 주시면 감사하겠습니다. | 써 / 쓴 / 쓰고 | «써 ← 쓰다» قبل 주다. | «쓰다 → 써» before 주다.
+? 교수님, 추천서를 ___ 주시면 감사하겠습니다. | 써 / 쓴 / 쓰고 | «쓰다 ← 써» قبل 주다. | «쓰다 → 써» before 주다.
 ? 처음 만난 분에게 쓸 수 있는 가장 정중한 말은 “___.”예요. | 도와주시면 감사하겠습니다 / 나 좀 도와줘 / 빨리 도와줘요 | مع من لا نعرفه نستعمل الصيغة المهذّبة. | With a stranger we use the polite form.
 ? (친한 친구에게) 하준아, 창문 좀 닫아 ___. | 줘 / 주시면 감사하겠습니다 / 주십시오 | مع صديق مقرّب يكفي 반말. | To a close friend 반말 is enough.
 # 잠깐 이야기할 수 있을까요? | هل يمكننا أن نتكلم قليلًا؟ | Could we talk for a moment?
@@ -130,7 +130,7 @@ rule | لا تخلطها مع (으)로써 «بواسطة»: 대화로써 해결�
 > 저는 자원봉사자로서 이 행사에 참여했어요. | شاركت في هذه الفعالية بصفتي متطوّعًا. | I took part in this event as a volunteer.
 > 친구로서 솔직하게 말할게요. | سأتكلم بصراحة بصفتي صديقك. | I'll speak frankly, as a friend.
 ? 의사___ 환자의 비밀을 꼭 지켜야 합니다. | 로서 / 으로서 / 에서 | بعد حركة: 로서. | After a vowel: 로서.
-? 저는 이 학교의 학생___ 정말 자랑스러워요. | 으로서 / 로서 / 에게 | بعد حرف ساكن: 으로서. | After a consonant: 으로서.
+? 저는 이 학교의 학생___ 규칙을 꼭 지키겠습니다. | 으로서 / 로서 / 에게 | بعد حرف ساكن: 으로서. | After a consonant: 으로서.
 ? “부모의 자격으로”와 같은 뜻의 말은 “___”예요. | 부모로서 / 부모에게서 / 부모처럼 | الدور أو الصفة: 로서. | The role: 로서.
 ? 언니___ 동생을 잘 보살피고 싶어요. | 로서 / 에게서 / 으로서 | «بصفتي أختها الكبرى»: 언니로서. | “As her older sister”: 언니로서.
 ? “대화로써 해결합시다.”에서 “대화”는 ___입니다. | 방법 / 사람 / 장소 | 로써 تدلّ على الوسيلة. | 로써 shows the means.
@@ -155,23 +155,23 @@ rule | قبل الفعل نقول 을/를 위해(서): 가족을 위해서 일�
 
 @lesson R1 | 오래된 카메라 11: 여섯 개의 숫자 | الكاميرا القديمة 11: ستة أرقام | The old camera 11: Six digits
 intro | أغرقت العاصفة متجر كريم، لكن الجيران أسرعوا إليه، وأعاد السيد مون صندوق الصور بصمت. والآن يجب تجفيف الصور. | The storm flooded Karim's shop, but the neighbours came running and Mr Mun silently brought back the box of photos. Now they must be dried.
-sum | خلف الصورة الرابعة رقم هاتف ناقص! هل يفيد دليل هاتف من عام 1984؟ تعلّمنا الجذور 단 و 체 و 원 و 공. | On the back of the fourth photo is a phone number that is too short! Will a phone book of 1984 help? We learned the roots 단, 체, 원 and 공.
-# 사진의 뒷면 | ظهر الصورة | The back of the photo
+sum | على السفينة في الصورة الرابعة رقم هاتف ناقص! هل يفيد دليل هاتف من عام 1984؟ تعلّمنا الجذور 단 و 체 و 원 و 공. | On the ship in the fourth photo is a phone number that is too short! Will a phone book of 1984 help? We learned the roots 단, 체, 원 and 공.
+# 배에 쓰인 번호 | رقم على السفينة | The number on the ship
 rule | لاحظ أفعال المساعدة: 도와주러 오다، 닦아 주다. | Notice the verbs of helping: 도와주러 오다, 닦아 주다.
 - 말리다 | يجفّف | to dry something
-- 뒷면 | الوجه الخلفي | the back side
+- 옆면 | الجانب | the side
 - 가리키다 | يشير إلى | to point at
 - 전화번호부 | دليل الهاتف | telephone book
 > 다음 날 아침, 소라는 도서관에 긴 줄을 매고 젖은 사진 다섯 장을 하나씩 걸었다. | في صباح اليوم التالي شدّت سورا حبلًا طويلًا في المكتبة وعلّقت الصور الخمس المبتلّة. | Next morning Sora tied a long string across the library and hung up the five wet photos.
 > 이웃들도 도와주러 왔다. 어떤 사람은 빵을 가져왔고, 어떤 사람은 가게 바닥을 닦아 주었다. | جاء الجيران للمساعدة أيضًا: بعضهم أحضر خبزًا، وبعضهم مسح أرض المتجر. | The neighbours came to help too. Some brought bread, some wiped the shop floor.
-> “사진 뒤에 뭐가 쓰여 있어요!” 책을 빌리러 온 여학생이 네 번째 사진을 가리켰다. | «هناك شيء مكتوب خلف الصورة!» أشارت طالبة جاءت لتستعير كتابًا إلى الصورة الرابعة. | “There's writing on the back!” A schoolgirl pointed at the fourth photo.
-> 배가 떠나는 사진이었다. 뒷면에 연필로 쓴 전화번호가 있었는데 숫자가 여섯 개뿐이었다. | كانت صورة السفينة الراحلة. على ظهرها رقم هاتف بقلم الرصاص، لكنه من ستة أرقام فقط. | It was the photo of the ship leaving. On it was a phone number in pencil, only six digits.
+> “사진 속의 배에 뭐가 쓰여 있어요!” 책을 빌리러 온 여학생이 네 번째 사진을 가리켰다. | «هناك شيء مكتوب على السفينة!» أشارت طالبة جاءت لتستعير كتابًا إلى الصورة الرابعة. | “There's writing on the ship!” A schoolgirl pointed at the fourth photo.
+> 배가 떠나는 사진이었다. 배 옆면에 작은 글씨로 전화번호가 있었는데 숫자가 여섯 개뿐이었다. | كانت صورة السفينة الراحلة. على جانبها رقم هاتف بخط صغير، لكنه من ستة أرقام فقط. | It was the ship leaving. On its side was a phone number, small, with only six digits.
 > 카림이 바로 전화를 걸어 봤지만 “없는 번호입니다.”라는 말만 들렸다. 모두 한숨을 쉬었다. | اتصل كريم فورًا، لكنه لم يسمع سوى «هذا الرقم غير موجود». فتنهّد الجميع. | Karim rang at once but only heard “This number does not exist.” Everyone sighed.
 > “옛날 번호일지도 몰라요. 잠깐만요!” 소라의 눈이 빛났다. “지하에 1984년 전화번호부가 있어요.” | «قد يكون رقمًا قديمًا. لحظة!» لمعت عينا سورا: «في القبو دليل هاتف من عام 1984». | “Maybe it's an old number!” Sora's eyes shone. “We have a 1984 phone book downstairs.”
 ? 소라는 사진을 말리려고 도서관에 ___을 맸다. | 줄 / 커튼 / 등불 | في النص: 긴 줄을 매고. | In the text: 긴 줄을 매고.
 ? 어떤 이웃은 가게 ___을 닦아 주었다. | 바닥 / 창문 / 간판 | في النص: 가게 바닥을 닦아 주었다. | In the text: 가게 바닥을 닦아 주었다.
 ? 글씨를 처음 본 사람은 ___이었다. | 여학생 / 강 아주머니의 아들 / 문 씨의 동생 | في النص: 여학생이 네 번째 사진을 가리켰다. | In the text: 여학생이 네 번째 사진을 가리켰다.
-? 전화번호는 ___ 사진 뒤에 있었다. | 네 번째 / 첫 번째 / 다섯 번째 | في النص: 네 번째 사진. | In the text: 네 번째 사진.
+? 전화번호는 ___ 사진 속의 배에 쓰여 있었다. | 네 번째 / 첫 번째 / 다섯 번째 | في النص: 네 번째 사진. | In the text: 네 번째 사진.
 ? 카림이 전화를 걸었을 때 ___. | 없는 번호라고 했다 / 윤희가 받았다 / 아무 소리도 안 났다 | في النص: “없는 번호입니다.” | In the text: “없는 번호입니다.”
 ? 소라는 ___에서 옛날 번호를 찾으려고 한다. | 전화번호부 / 신문 / 달력 | في النص: 1984년 전화번호부가 있어요. | In the text: 1984년 전화번호부가 있어요.
 # 말의 뿌리: 단·체·원·공 | جذور الكلمات | Word roots
