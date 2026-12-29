@@ -1,4 +1,4 @@
-// The French path (COURSE=spanish, armenian or japanese for another), a words stop, an exercises stop and a study page, with the
+// The French path (COURSE=spanish, armenian, japanese or korean for another), a words stop, an exercises stop and a study page, with the
 // real pages and the real course (scripts/build-<course>-course-sql.mjs), in a real browser at phone, iPad and laptop sizes, for
 // a learner who learns through Arabic and one who learns through English. No account, database or AI is
 // contacted: the course's rows are handed over the way the database gives them. Checks that each page
@@ -38,6 +38,14 @@ const COURSES = {
     name_ar: "اليابانية",
     sort: 60,
     flag: "jp",
+  },
+  korean: {
+    code: "ko",
+    name_en: "Korean",
+    name_native: "한국어",
+    name_ar: "الكورية",
+    sort: 70,
+    flag: "kr",
   },
 };
 const courseName = process.env.COURSE || "french";
@@ -135,8 +143,9 @@ const DATA = {
 };
 const ARMENIAN = courseName === "armenian";
 const JAPANESE = courseName === "japanese";
+const KOREAN = courseName === "korean";
 /** Whether this unit opens with a line of Latin letters under its texts (Japanese: units 1 to 10). */
-const SOUND_LINES = level === "a1" && (ARMENIAN || (JAPANESE && unit <= 10));
+const SOUND_LINES = level === "a1" && (ARMENIAN || KOREAN || (JAPANESE && unit <= 10));
 /** Whether this level opens with the readings above its kanji. */
 const READINGS = JAPANESE && ["a1", "a2", "b1"].includes(level);
 const KANJI = /[\u4e00-\u9fff]/;
@@ -333,8 +342,9 @@ for (const directory of [
 const css =
   compiler.build([...tokens]) +
   bundle.outputFiles.find((file) => file.path.endsWith(".css")).text +
-  // Loaded by the page itself on the site, once a Japanese text shows.
+  // Loaded by the page itself on the site, once a Japanese or Korean text shows.
   (JAPANESE ? await readFile(resolve(root, "src/assets/japanese-fonts.css"), "utf8") : "") +
+  (KOREAN ? await readFile(resolve(root, "src/assets/korean-fonts.css"), "utf8") : "") +
   "body{margin:0;background:#fff}";
 const js = bundle.outputFiles.find((file) => file.path.endsWith(".js")).text;
 
@@ -491,6 +501,33 @@ const LOOKS = {
       assert.ok(page.voiceAsked.includes(wanted), `${tag}: the recording, not ${page.voiceAsked}`);
       checks += 5;
     }
+    if (KOREAN) {
+      // As in Armenian: the line opens with A1 and stays away above it; the pill turns it round.
+      const lines = page.locator(".pwp-card .hy-sound");
+      const pill = page.locator(".hy-switch");
+      const { koreanSoundLine } = await import("../src/lib/korean.ts");
+      // A word of one syllable has no line of its own: its sound may be what a question asks.
+      const both = [first.word, first.example].filter((text) => koreanSoundLine(text)).length;
+      assert.equal(await lines.count(), SOUND_LINES ? both : 0, `${tag}: the Latin lines`);
+      await pill.click();
+      assert.equal(await lines.count(), SOUND_LINES ? 0 : both, `${tag}: turned round`);
+      await pill.click();
+      assert.equal(await written(page.locator(".pwp-word").first()), first.word, tag);
+      const face = await page
+        .locator(".pwp-word .ko-text")
+        .first()
+        .evaluate(async (element) => {
+          await document.fonts.ready;
+          return (
+            element.lang === "ko" &&
+            [...document.fonts].some(
+              (font) => font.status === "loaded" && /Noto Sans KR/.test(font.family),
+            )
+          );
+        });
+      assert.ok(face, `${tag}: the site's own Korean letters`);
+      checks += 5;
+    }
     if (JAPANESE) {
       const lines = page.locator(".pwp-card .hy-sound");
       const readings = page.locator(".pwp-card rt[data-rt]");
@@ -574,7 +611,7 @@ const LOOKS = {
       assert.ok(first > second, `${tag}: the name reads from right to left`);
       checks += 1;
     }
-    if (ARMENIAN) {
+    if (ARMENIAN || KOREAN) {
       const shows = await frame
         .locator("[data-sound]")
         .first()
@@ -641,7 +678,7 @@ if (SOUND_LINES)
     await page.waitForTimeout(900);
     // On a phone the table of letters can open on the lesson's next page.
     const next = page.getByRole("button", { name: /^(Next page|الصفحة الجاية)$/ });
-    const row = JAPANESE ? /あ[^ぁ-ん]{0,12}a (?:as in|=)/ : /Ա ա/;
+    const row = JAPANESE ? /あ[^ぁ-ん]{0,12}a (?:as in|=)/ : KOREAN ? /ㅏ\s+a/ : /Ա ա/;
     const table = async () => row.test(await frame.locator("body").innerText());
     if (!(await table()) && (await next.count())) {
       await next.click();

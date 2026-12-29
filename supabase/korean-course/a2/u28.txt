@@ -1,0 +1,216 @@
+@unit 28 | الطبيعة والرحلات | Nature and outings
+
+@words W1 | الطبيعة والحيوانات | Nature and animals
+숲 | غابة | forest | 이 숲에는 소나무가 많아요. | في هذه الغابة أشجار صنوبر كثيرة. | There are many pine trees in this forest. | 🌲
+계곡 | وادٍ فيه جدول ماء | valley with a stream | 여름에는 계곡에서 놀아요. | نلعب في الوادي عند الماء في الصيف. | In summer we play by the mountain stream. | 🏞️
+폭포 | شلّال | waterfall | 제주도에는 유명한 폭포가 있어요. | في جزيرة جيجو شلّال مشهور. | There is a famous waterfall on Jeju Island. | 💦
+정상 | قمة الجبل | summit | 정상에서 도시가 다 보여요. | تظهر المدينة كلها من القمة. | You can see the whole city from the summit. | ⛰️
+바위 | صخرة | rock | 큰 바위에 앉아서 쉬었어요. | جلست على صخرة كبيرة وارتحت. | I sat on a big rock and rested. | 🪨
+나뭇잎 | ورق الشجر | leaf, leaves | 가을에는 나뭇잎이 빨개져요. | يصير ورق الشجر أحمر في الخريف. | In autumn the leaves turn red. | 🍁
+모래 | رمل | sand | 와디 럼의 모래는 붉은색이에요. | رمل وادي رم أحمر اللون. | The sand of Wadi Rum is red. | 🏖️
+다람쥐 | سنجاب صغير | chipmunk | 다람쥐가 나무 위로 올라갔어요. | صعد السنجاب إلى الشجرة. | A chipmunk went up the tree. | 🐿️
+사슴 | غزال، أيل | deer | 숲에서 사슴을 한 마리 봤어요. | رأيت غزالًا في الغابة. | I saw a deer in the forest. | 🦌
+나비 | فراشة | butterfly | 노란 나비가 꽃에 앉았어요. | حطّت فراشة صفراء على الزهرة. | A yellow butterfly landed on the flower. | 🦋
+까치 | عقعق (طائر أبيض وأسود) | magpie | 아침에 까치가 울었어요. | صاح طائر العقعق صباحًا. | A magpie was calling in the morning. | 🐦
+거북이 | سلحفاة | turtle, tortoise | 거북이는 아주 천천히 걸어요. | تمشي السلحفاة ببطء شديد. | Tortoises walk very slowly. | 🐢
+* 우리는 두 시간 후에 {정상}에 도착했어요. | وصلنا إلى القمة بعد ساعتين. | We reached the summit two hours later.
+* {다람쥐}한테 과자를 주지 마세요. | لا تعطِ السنجاب بسكويتًا. | Don't give biscuits to the chipmunks.
+* 아이들이 바닷가에서 {모래}로 집을 만들어요. | يبني الأطفال بيتًا من الرمل على الشاطئ. | The children are building a house of sand on the beach.
+* {폭포} 소리가 멀리에서 들려요. | يُسمع صوت الشلّال من بعيد. | You can hear the waterfall from far away.
+* {숲}에 들어가니까 공기가 시원했어요. | دخلنا الغابة فوجدنا الهواء منعشًا. | When we went into the forest, the air was cool.
+* 우리 마당에 {나비}가 자주 와요. | تأتي الفراشات كثيرًا إلى ساحة بيتنا. | Butterflies often come to our yard.
+
+@lesson S1 | 등산 | صعود الجبل | Hiking
+intro | كثير من الكوريين يحبون صعود الجبال، وفي سيول جبال قريبة من المترو. نتفق على رحلة، ونسأل عن الطريق، ونفهم اللافتات. | Many Koreans love hiking, and Seoul has mountains close to the metro. We plan an outing, ask about the path and read the signs.
+sum | صرنا نقول: 정상까지 얼마나 남았어요? 거의 다 왔어요. 길을 잃었어요. | We can say: 정상까지 얼마나 남았어요? 거의 다 왔어요. 길을 잃었어요.
+# 정상까지 얼마나 남았어요? | كم بقي إلى القمة؟ | How far to the top?
+rule | نسأل عن الباقي بـ 남다: 얼마나 남았어요? والجواب: 30분 남았어요. | We ask what is left with 남다: 얼마나 남았어요? The answer: 30분 남았어요.
+rule | نصعد 올라가다 وننزل 내려가다: 천천히 올라가요. 조심해서 내려가세요. | Going up is 올라가다, going down 내려가다: 천천히 올라가요. 조심해서 내려가세요.
+rule | نشجّع بعضنا: 힘내세요! 거의 다 왔어요. | We cheer each other on: 힘내세요! 거의 다 왔어요.
+- 얼마나 남았어요? | كم بقي؟ | How far is it still?
+- 거의 다 왔어요. | وصلنا تقريبًا. | We're almost there.
+- 힘내세요! | تشجّع! | Keep going! You can do it!
+- 좀 쉬었다 가요. | لنرتح قليلًا ثم نكمل. | Let's take a little break, then go on.
+- 경치가 정말 좋아요. | المنظر جميل جدًا. | The view is really beautiful.
+> 정상까지 아직 한 시간 남았어요. | بقيت ساعة إلى القمة. | It's still an hour to the summit.
+> 물을 마시고 천천히 올라가요. | لنشرب الماء ثم نصعد ببطء. | Let's drink some water and go up slowly.
+? – 정상까지 얼마나 ___? – 20분쯤이요. | 남았어요 / 탔어요 / 입었어요 | نسأل عن الباقي: 남다. | We ask what is left: 남다.
+? 다리가 아파요. 우리 좀 ___ 가요. | 쉬었다 / 바빴다 / 멀었다 | نرتاح ثم نكمل: 쉬었다 가요. | Rest, then go on: 쉬었다 가요.
+? 힘내세요! ___ 다 왔어요. 5분만 더 가요. | 거의 / 전혀 / 아까 | وصلنا تقريبًا: 거의. | Almost there: 거의.
+? 정상에서 사진을 찍고 천천히 ___. | 내려갔어요 / 올라갔어요 / 들어갔어요 | من القمة ننزل: 내려가다. | From the top we go down: 내려가다.
+? 여기는 ___가 아주 좋아요. 사진을 찍을까요? | 경치 / 다리 / 시차 | المنظر الجميل: 경치. | A beautiful view: 경치.
+? 산은 추우니까 따뜻한 옷을 ___. | 가져가세요 / 버리세요 / 파세요 | نأخذ الملابس معنا: 가져가다. | We take clothes with us: 가져가다.
+# 들어가지 마세요 | ممنوع الدخول | Signs on the path
+rule | اللافتة تختصر: 출입 금지 = ممنوع الدخول. وفي الكلام: 들어가지 마세요. | Signs are short: 출입 금지 = no entry. In speech: 들어가지 마세요.
+rule | إذا تهنا نقول: 길을 잃었어요. ونسأل: 이 길로 가면 어디가 나와요? | If we get lost: 길을 잃었어요. And ask: 이 길로 가면 어디가 나와요?
+rule | نحذّر بـ 조심하세요: 미끄러우니까 조심하세요 (الأرض زلقة). | We warn with 조심하세요: 미끄러우니까 조심하세요 (it's slippery).
+- 출입 금지 | ممنوع الدخول | no entry
+- 길을 잃었어요. | تهتُ، ضللت الطريق. | I'm lost.
+- 미끄러우니까 조심하세요. | الأرض زلقة فانتبه. | Be careful, it's slippery.
+- 꽃을 꺾지 마세요. | لا تقطف الأزهار. | Don't pick the flowers.
+- 해가 지기 전에 내려가야 해요. | يجب أن ننزل قبل الغروب. | We have to go down before sunset.
+> 비가 와서 바위가 아주 미끄러워요. | الصخور زلقة جدًا بسبب المطر. | The rocks are very slippery because of the rain.
+> 우리는 숲에서 길을 잃었어요. | تهنا في الغابة. | We got lost in the forest.
+? “출입 금지.” 여기에 ___ 안 돼요. | 들어가면 / 나가면서 / 들어가러 | ممنوع الدخول: 들어가면 안 돼요. | No entry: 들어가면 안 돼요.
+? 길을 ___. 여기가 어디예요? | 잃었어요 / 잊었어요 / 있었어요 | ضلّ الطريق: 길을 잃다. | To get lost: 길을 잃다.
+? 눈이 와서 길이 ___. 천천히 걸으세요. | 미끄러워요 / 맛있어요 / 가벼워요 | الثلج يجعل الطريق زلقًا. | Snow makes the path slippery.
+? 꽃을 ___ 마세요. 눈으로만 보세요. | 꺾지 / 꺾고 / 꺾어 | النهي: -지 마세요. | “Don't”: -지 마세요.
+? 해가 ___ 전에 내려가야 해요. 밤에는 위험해요. | 지기 / 진 / 지는 | قبل 전에 صيغة -기. | Before 전에 the -기 form.
+? 이 길___ 가면 폭포가 나와요. | 로 / 을 / 하고 | نسلك طريقًا بـ -(으)로. | Taking a path: -(으)로.
+
+@words W2 | التخييم وحماية الطبيعة | Camping and caring for nature
+캠핑 | تخييم | camping | 주말에 가족하고 캠핑을 갔어요. | ذهبت للتخييم مع عائلتي في نهاية الأسبوع. | I went camping with my family at the weekend. | 🏕️
+텐트 | خيمة | tent | 우리는 강 옆에 텐트를 쳤어요. | نصبنا الخيمة بجانب النهر. | We put up the tent by the river. | ⛺
+침낭 | كيس نوم | sleeping bag | 이 침낭은 정말 따뜻해요. | كيس النوم هذا دافئ جدًا. | This sleeping bag is really warm. | 🛌
+손전등 | مصباح يدوي | torch, flashlight | 손전등을 켜니까 길이 보였어요. | أضأت المصباح فظهر الطريق. | When I switched on the torch, I could see the path. | 🔦
+모닥불 | نار المخيّم | campfire | 모닥불 옆에서 노래를 불렀어요. | غنّينا بجانب نار المخيّم. | We sang by the campfire. | 🔥
+등산화 | حذاء الجبال | hiking boots | 산에 갈 때 등산화를 신어요. | ألبس حذاء الجبال عندما أصعد الجبل. | I wear hiking boots when I go to the mountains. | 🥾
+물통 | مطرة، قارورة ماء | water bottle | 물통에 시원한 물을 넣었어요. | وضعت ماء باردًا في المطرة. | I put cold water in the bottle. | 🧴
+쓰레기봉투 | كيس نفايات | rubbish bag | 캠핑장에 쓰레기봉투를 꼭 가져가세요. | خذ معك كيس نفايات إلى المخيّم. | Be sure to take a rubbish bag to the campsite. | 🗑️
+분리수거 | فرز النفايات | sorting rubbish for recycling | 우리 아파트는 수요일에 분리수거를 해요. | نفرز النفايات في عمارتنا يوم الأربعاء. | In our building we sort the recycling on Wednesdays. | ♻️
+일회용품 | أدوات تُستعمل مرة واحدة | disposable products | 저는 일회용품을 안 써요. | لا أستعمل الأدوات التي تُرمى بعد مرة واحدة. | I don't use disposable products. | 🥤
+줄여요 | يقلّل (줄이다) | reduce (줄이다) | 우리 가족은 쓰레기를 줄여요. | عائلتي تقلّل النفايات. | My family is cutting down on waste. | 📉
+보호해요 | يحمي (보호하다) | protect (보호하다) | 이 단체는 바다 동물을 보호해요. | تحمي هذه الجمعية حيوانات البحر. | This group protects sea animals. | 🛡️
+* 바람이 불어서 {텐트}를 치기 어려웠어요. | كان نصب الخيمة صعبًا بسبب الريح. | It was hard to put up the tent because of the wind.
+* 플라스틱 컵 같은 {일회용품}을 쓰지 마세요. | لا تستعمل أدوات تُرمى مثل أكواب البلاستيك. | Don't use disposables such as plastic cups.
+* 자연을 {보호하는} 일은 아주 중요해요. | حماية الطبيعة أمر مهم جدًا. | Protecting nature is very important.
+* {손전등}이 없어서 휴대폰을 켰어요. | لم يكن معي مصباح فأضأت هاتفي. | I had no torch, so I switched on my phone.
+* 물을 쓰는 시간을 {줄입시다}. | لنقلّل وقت استعمال الماء. | Let's cut down the time we use water.
+* {모닥불}에 감자를 구워 먹었어요. | شوينا البطاطا على نار المخيّم وأكلناها. | We baked potatoes in the campfire and ate them.
+
+@lesson G1 | -(으)ㄹ 것 같아요·-나 봐요 | أظن أن، يبدو أن | I think, it seems
+intro | نخمّن بطريقتين: برأينا نحن، أو من دليل نراه أمامنا. الكوري يستعمل الأولى كثيرًا ليكون كلامه ألطف. | We guess in two ways: from our own feeling, or from a sign we can see. Koreans use the first one a lot to sound gentler.
+sum | ظنّي: 비가 올 것 같아요. من دليل: 밖에 비가 오나 봐요. | My feeling: 비가 올 것 같아요. From a sign: 밖에 비가 오나 봐요.
+# 비가 올 것 같아요 | أظن أنها ستمطر | I think it will rain
+rule | -(으)ㄹ 것 같아요 = أظن أنه سيحدث: 내일 눈이 올 것 같아요. | -(으)ㄹ 것 같아요 = I think it will: 내일 눈이 올 것 같아요.
+rule | عن الآن -는 것 같아요: 자는 것 같아요. وعن الماضي -(으)ㄴ 것 같아요: 간 것 같아요. | About now -는 것 같아요: 자는 것 같아요. About the past -(으)ㄴ 것 같아요: 간 것 같아요.
+rule | الصفة في الحاضر -(으)ㄴ: 큰 것 같아요، 추운 것 같아요. ونكتب 것 منفصلة. | Adjectives in the present take -(으)ㄴ: 큰 것 같아요, 추운 것 같아요. 것 stands apart.
+- 비가 올 것 같아요. | أظن أنها ستمطر. | I think it's going to rain.
+- 자는 것 같아요. | أظن أنه نائم. | I think he's asleep.
+- 벌써 간 것 같아요. | أظن أنه ذهب. | I think he has already gone.
+- 좀 비싼 것 같아요. | أظن أنه غالٍ قليلًا. | I think it's a bit expensive.
+> 이번 주말에는 날씨가 좋을 것 같아요. | أظن أن الطقس سيكون جميلًا في نهاية هذا الأسبوع. | I think the weather will be nice this weekend.
+> 이 산은 너무 높은 것 같아요. | أظن أن هذا الجبل عالٍ جدًا. | I think this mountain is too high.
+? 하늘이 까매요. 곧 비가 ___ 것 같아요. | 올 / 온 / 오고 | لم تمطر بعد (곧): 올 것 같아요. | It hasn't rained yet (곧): 올 것 같아요.
+? 전화를 안 받아요. 지금 ___ 것 같아요. | 자는 / 자고 / 자서 | عن الآن: 자는 것 같아요. | About now: 자는 것 같아요.
+? 길이 젖었어요. 어젯밤에 비가 ___ 것 같아요. | 온 / 올 / 오는 | عن الماضي: 온 것 같아요. | About the past: 온 것 같아요.
+? 이 신발은 저한테 좀 ___ 것 같아요. | 큰 / 크는 / 크고 | الصفة في الحاضر: 큰. | An adjective in the present: 큰.
+? 짐이 무거워서 내일 많이 ___ 것 같아요. | 힘들 / 힘들은 / 힘들고 | عن الغد: 힘들 것 같아요. | About tomorrow: 힘들 것 같아요.
+? 제 생각에는 이 길이 ___ 것 같아요. | 맞는 / 맞고 / 맞아서 | مع 것 같아요 نضع -는 للفعل: 맞는. | With 것 같아요 a verb takes -는: 맞는.
+# 비가 오나 봐요 | يبدو أنها تمطر | It must be raining
+rule | -나 봐요 = أستنتج من دليل أراه: 사람들이 우산을 썼어요. 비가 오나 봐요. | -나 봐요 = I conclude it from a sign I see: 사람들이 우산을 썼어요. 비가 오나 봐요.
+rule | للفعل -나 봐요 وللصفة -(으)ㄴ가 봐요: 자나 봐요، 바쁜가 봐요. وفي الماضي -았나 봐요. | Verbs take -나 봐요, adjectives -(으)ㄴ가 봐요: 자나 봐요, 바쁜가 봐요. Past: -았나 봐요.
+rule | مع الاسم 인가 봐요: 학생인가 봐요. ولا نقولها عن أنفسنا لأننا نعرف حالنا. | With a noun 인가 봐요: 학생인가 봐요. Not about ourselves: we know how we feel.
+- 비가 오나 봐요. | يبدو أنها تمطر. | It must be raining.
+- 많이 피곤한가 봐요. | يبدو أنه متعب جدًا. | He must be very tired.
+- 벌써 갔나 봐요. | يبدو أنه ذهب. | He must have left already.
+- 관광객인가 봐요. | يبدو أنه سائح. | He must be a tourist.
+> 가게 문이 닫혀 있어요. 오늘은 쉬나 봐요. | باب المحل مغلق. يبدو أنهم في عطلة اليوم. | The shop is shut. They must be closed today.
+> 줄이 아주 길어요. 유명한 식당인가 봐요. | الدور طويل جدًا. يبدو أنه مطعم مشهور. | The queue is very long. It must be a famous restaurant.
+? 리나 씨가 계속 하품을 해요. 어젯밤에 못 ___ 봐요. | 잤나 / 자서 / 자는 | استنتاج عن الماضي: 못 잤나 봐요. | A conclusion about the past: 못 잤나 봐요.
+? 불이 꺼져 있어요. 집에 아무도 ___ 봐요. | 없나 / 없어 / 없고 | مع 없다 نقول 없나 봐요. | 없다 becomes 없나 봐요.
+? 오마르 씨가 요즘 전화를 안 해요. 많이 ___ 봐요. | 바쁜가 / 바빠 / 바쁘고 | الصفة: 바쁜가 봐요. | An adjective: 바쁜가 봐요.
+? 저 사람은 지도를 보고 있어요. 관광객___ 봐요. | 인가 / 이고 / 이서 | الاسم: 관광객인가 봐요. | A noun: 관광객인가 봐요.
+? 아이가 웃으면서 먹어요. 음식이 ___. | 맛있나 봐요 / 맛없나 봐요 / 맛있어 주세요 | الابتسامة دليل على أنه لذيذ. | The smile is the sign that it's tasty.
+? 저는 아침을 안 먹었어요. 그래서 지금 배가 ___. | 고파요 / 고픈가 봐요 / 고팠나 봐요 | نعرف حال أنفسنا فلا نخمّن: 고파요. | We know how we feel, no guessing: 고파요.
+
+@lesson G2 | -자마자·-(으)려면 | ما إن… حتى، إذا أردنا أن | As soon as, if you want to
+intro | نهايتان مفيدتان في الرحلات: شيء يحدث فورًا بعد آخر، وما يجب فعله للوصول إلى هدف. | Two endings that are handy on a trip: one thing happening right after another, and what has to be done to reach a goal.
+sum | فورًا: 도착하자마자 사진을 찍었어요. الهدف: 일출을 보려면 일찍 일어나야 해요. | Right after: 도착하자마자 사진을 찍었어요. The goal: 일출을 보려면 일찍 일어나야 해요.
+# 도착하자마자 사진을 찍었어요 | ما إن وصلت حتى صوّرت | As soon as we arrived
+rule | -자마자 = فور حدوث الأول يحدث الثاني: 집에 오자마자 잤어요. | -자마자 = the second thing happens right after the first: 집에 오자마자 잤어요.
+rule | تلتصق بالجذر مباشرة بلا زمن: 먹자마자، 듣자마자. والزمن في آخر الجملة. | It goes straight onto the stem, with no tense: 먹자마자, 듣자마자. The tense comes at the end.
+rule | قد يختلف الفاعل: 제가 나가자마자 비가 왔어요. | The two subjects may differ: 제가 나가자마자 비가 왔어요.
+- 일어나자마자 | فور الاستيقاظ | as soon as I wake up
+- 도착하자마자 전화하세요. | اتصل فور وصولك. | Call as soon as you arrive.
+- 눕자마자 잠들었어요. | نمت فور أن استلقيت. | I fell asleep as soon as I lay down.
+- 수업이 끝나자마자 | فور انتهاء الدرس | as soon as class is over
+> 저는 일어나자마자 물을 한 잔 마셔요. | أشرب كأس ماء فور استيقاظي. | I drink a glass of water as soon as I wake up.
+> 텐트를 치자마자 비가 오기 시작했어요. | ما إن نصبنا الخيمة حتى بدأ المطر. | As soon as we put up the tent, it began to rain.
+? 집에 ___ 손을 씻었어요. | 오자마자 / 왔자마자 / 온자마자 | نلصقها بالجذر بلا زمن: 오자마자. | It goes onto the stem, no tense: 오자마자.
+? 우리가 산에서 내려오___ 눈이 왔어요. | 자마자 / 러 / 려면 | حدث فور الآخر: 내려오자마자. | One right after the other: 내려오자마자.
+? “수업이 끝나자마자 집에 갔어요.” 수업 후에 집에 ___ 갔어요. | 바로 / 천천히 / 다음 날 | -자마자 تعني فورًا: 바로. | -자마자 means straight away: 바로.
+? 방학이 ___ 캠핑을 갈 거예요. | 시작하자마자 / 시작했자마자 / 시작할자마자 | حتى مع المستقبل الجذر كما هو. | Even about the future, just the stem.
+? 노래를 ___ 눈물이 났어요. | 듣자마자 / 들으자마자 / 들자마자 | 듣다 لا تتغيّر قبل -자마자. | 듣다 does not change before -자마자.
+? 너무 피곤해서 침낭에 ___ 잤어요. | 들어가자마자 / 들어가려면 / 들어가지만 | نام فور دخوله: -자마자. | He slept at once: -자마자.
+# 정상에 가려면 | إذا أردت الوصول إلى القمة | If you want to get to the top
+rule | -(으)려면 = إذا أردت أن: 표를 사려면 저쪽으로 가세요. | -(으)려면 = if you want to: 표를 사려면 저쪽으로 가세요.
+rule | بعدها غالبًا ما يجب فعله: -아야 해요 أو -(으)세요 أو -(으)면 돼요. | What has to be done usually follows: -아야 해요, -(으)세요 or -(으)면 돼요.
+rule | بعد حركة أو ㄹ نضع -려면، وبعد حرف ساكن -으려면: 가려면، 만들려면، 찾으려면. | After a vowel or ㄹ -려면, after another consonant -으려면: 가려면, 만들려면, 찾으려면.
+- 정상에 가려면 | إذا أردت الوصول إلى القمة | to get to the summit
+- 살을 빼려면 운동하세요. | إذا أردت أن تنحف فمارس الرياضة. | If you want to lose weight, exercise.
+- 자연을 보호하려면 | إذا أردنا حماية الطبيعة | to protect nature
+- 늦지 않으려면 뛰어야 해요. | لكي لا نتأخّر يجب أن نركض. | We have to run if we don't want to be late.
+> 폭포를 보려면 30분 더 걸어야 해요. | لرؤية الشلّال يجب أن نمشي 30 دقيقة أخرى. | To see the waterfall you have to walk another half hour.
+> 자연을 보호하려면 쓰레기를 줄여야 해요. | لحماية الطبيعة يجب أن نقلّل النفايات. | To protect nature we must cut down on waste.
+? 해가 뜨는 것을 ___ 일찍 일어나야 해요. | 보려면 / 보으려면 / 봤려면 | بعد حركة: 보려면. | After a vowel: 보려면.
+? 좋은 자리를 찾___ 일찍 가야 해요. | 으려면 / 려면 / 자려면 | بعد حرف ساكن: 찾으려면. | After a consonant: 찾으려면.
+? 정상에 ___ 두 시간 더 올라가야 해요. | 가려면 / 가자마자 / 가면서 | هدف وما يلزم له: 가려면. | A goal and what it takes: 가려면.
+? – 남산에 가려면 어떻게 해야 돼요? – 3번 버스를 ___. | 타세요 / 탔어요 / 타려면 | بعد -(으)려면 نعطي نصيحة: 타세요. | After -(으)려면 comes advice: 타세요.
+? 환경을 보호하려면 일회용품을 ___. | 줄여야 해요 / 많이 써야 해요 / 많이 사야 해요 | حماية البيئة تحتاج إلى تقليلها. | Protecting the environment means using fewer.
+? 텐트를 ___ 바람이 안 부는 곳을 찾으세요. | 치려면 / 치자마자 / 치면서 | قبل الفعل نستعدّ لهدف: 치려면. | We prepare for a goal: 치려면.
+
+@lesson R1 | 옥탑방의 화분 10: 산속의 찻집 | أصيص على السطح (10): بيت الشاي في الجبل | The flowerpot on the rooftop (10): The tea house
+intro | انتقلت عائلة أونسو إلى غانغنونغ قرب البحر. تصل سلمى وجيئون إلى هناك، لكن المدينة كبيرة ولا عنوان معهما. | Eunseo's family moved to Gangneung, by the sea. Selma and Jieun get there, but it is a big town and they have no address.
+sum | وجدنا صورة الجدّ على الجدار! وتعلّمنا الجذور 산 و 해 و 식 و 물. | We found the grandfather's photo on the wall! And we learned the roots 산, 해, 식 and 물.
+# 벽에 걸린 사진 | الصورة على الجدار | The photo on the wall
+rule | لاحظ 도착하자마자 و 본 것 같아요 و 열었나 봐요 في النص: كلها من هذه الوحدة. | Notice 도착하자마자, 본 것 같아요 and 열었나 봐요 in the text: all from this unit.
+- 찻집 | بيت شاي | tea house
+- 생강차 | شاي الزنجبيل | ginger tea
+- 손녀 | حفيدة | granddaughter
+- 벽 | جدار | wall
+> 셀마하고 지은 씨는 강릉에 도착하자마자 시장에 갔어요. | ذهبت سلمى وجيئون إلى السوق فور وصولهما إلى غانغنونغ. | As soon as Selma and Jieun arrived in Gangneung they went to the market.
+> 생선 가게 아저씨가 말했어요. “초록색 모자요? 저 산에서 본 것 같아요.” | قال بائع السمك: قبعة خضراء؟ أظن أنني رأيتها في ذلك الجبل. | The fish seller said, “A green hat? I think I've seen it up on that mountain.”
+> 두 사람은 산에 올라갔어요. 숲은 조용하고 까치 소리만 들렸어요. | صعدتا الجبل. كانت الغابة هادئة لا يُسمع فيها إلا العقعق. | The two of them went up. The forest was quiet, with only a magpie calling.
+> 그런데 정상에 가기 전에 갑자기 비가 왔어요. | لكن المطر نزل فجأة قبل الوصول إلى القمة. | But before they got to the summit, it suddenly rained.
+> “저기 작은 찻집이 보여요. 불이 켜져 있어요. 문을 열었나 봐요!” | هناك بيت شاي صغير، والضوء مشتعل. يبدو أنه مفتوح! | “I can see a little tea house. The light is on. It must be open!”
+> 찻집 주인은 따뜻한 생강차를 두 잔 주셨어요. | قدّمت لهما صاحبة بيت الشاي كأسين من شاي الزنجبيل. | The owner of the tea house gave them two cups of hot ginger tea.
+> 차를 마시다가 셀마는 벽을 봤어요. 꽃밭에서 초록색 모자가 웃고 있었어요! | وهي تشرب نظرت سلمى إلى الجدار: القبعة الخضراء تبتسم بين الأزهار! | Drinking her tea, Selma saw the wall. A green hat was smiling among flowers!
+> 주인이 웃었어요. “최 할아버지예요. 손녀한테 문자를 보내 볼까요?” | ابتسمت صاحبة المكان: هذا الجدّ تشوي. هل نرسل رسالة إلى حفيدته؟ | The owner smiled. “That's Grandfather Choi. Shall we text his granddaughter?”
+? 두 사람은 강릉에서 먼저 ___에 갔어요. | 시장 / 병원 / 학교 | ذهبتا إلى السوق فور الوصول. | They went to the market as soon as they arrived.
+? 생선 가게 아저씨는 ___를 본 것 같아요. | 초록색 모자 / 하얀 셔츠 / 까만 구두 | رأى القبعة الخضراء في الجبل. | He had seen the green hat on the mountain.
+? 산에서 갑자기 ___. | 비가 왔어요 / 눈이 왔어요 / 해가 졌어요 | نزل المطر. | It rained.
+? 찻집에서 따뜻한 ___를 마셨어요. | 생강차 / 커피 / 우유 | شاي الزنجبيل. | Ginger tea.
+? 할아버지의 사진은 ___에 있었어요. | 벽 / 가방 / 편지 | الصورة على الجدار. | The photo is on the wall.
+? 주인은 할아버지의 ___한테 문자를 보낼 거예요. | 손녀 / 아들 / 의사 | الحفيدة هي أونسو. | The granddaughter is Eunseo.
+# 말의 뿌리: 산·해·식·물 | جذور: 산 و 해 و 식 و 물 | Word roots: 산·해·식·물
+rule | 식물 (نبات) من مقطعين: 식 (زرع) + 물 (شيء). و 동물 (حيوان): شيء يتحرّك. | 식물 (plant) has two syllables: 식 (planting) + 물 (thing). 동물 (animal) is a thing that moves.
+rule | انتبه: 물 وحدها (ماء) كلمة كورية أصلية، وليست الجذر 물 (شيء). | Careful: 물 on its own (water) is a native Korean word, not the root 물 (thing).
+= 산 | جبل: 등산، 화산 | mountain: 등산, 화산
+= 해 | بحر: 해변، 동해 | sea: 해변, 동해
+= 식 | زرع، نبات: 식물، 식목일 | planting, plants: 식물, 식목일
+= 물 | شيء: 동물، 건물 | thing: 동물, 건물
+- 화산 | بركان | volcano
+- 해산물 | مأكولات بحرية | seafood
+- 식물 | نبات | plant
+- 식목일 | يوم الشجرة (5 نيسان) | Arbor Day (5 April)
+> 식목일에 학생들이 나무를 심었어요. | زرع الطلاب الأشجار في يوم الشجرة. | The students planted trees on Arbor Day.
+> 한라산은 제주도에 있는 화산이에요. | هالاسان بركان في جزيرة جيجو. | Hallasan is a volcano on Jeju Island.
+? 부산에서는 신선한 ___을 먹을 수 있어요. | 해산물 / 화산 / 식목일 | طعام من البحر: 해산물. | Food from the sea: 해산물.
+? 이 ___은 물을 일주일에 한 번만 주면 돼요. | 식물 / 건물 / 동물원 | النبات يحتاج إلى الماء: 식물. | A plant needs water: 식물.
+? 4월 5일은 나무를 심는 날, ___이에요. | 식목일 / 등산 / 해변 | يوم زراعة الأشجار: 식목일. | The day for planting trees: 식목일.
+? 서울에는 아주 높은 ___도 있어요. 100층이 넘어요. | 건물 / 동물 / 식물 | الطوابق في المباني: 건물. | Floors belong to buildings: 건물.
+? “해변, 동해, 해산물”의 “해”는 ___하고 관계가 있어요. | 바다 / 산 / 나무 | 해 = بحر. | 해 = sea.
+? 주말마다 산에 가요. 제 취미는 ___이에요. | 등산 / 식물 / 건물 | صعود الجبال: 등산. | Going up mountains: 등산.
+
+@lesson Q1 | 28과 복습 | مراجعة الوحدة 28 | Review: unit 28
+intro | مراجعة الطبيعة والتخييم، والتخمين بـ -(으)ㄹ 것 같아요 و -나 봐요، و -자마자 و -(으)려면. | Review of nature and camping, guessing with -(으)ㄹ 것 같아요 and -나 봐요, and -자마자 and -(으)려면.
+sum | راجعنا الوحدة 28. التالي: الهاتف والإنترنت، والفرق بين 켜다 و 켜지다. | Unit 28 reviewed. Next: phones and the internet, and the difference between 켜다 and 켜지다.
+words
+# 산으로, 바다로 | إلى الجبل، إلى البحر | To the mountains, to the sea
+rule | ظنّي: -(으)ㄹ 것 같아요. من دليل: -나 봐요. | My feeling: -(으)ㄹ 것 같아요. From a sign: -나 봐요.
+rule | فورًا: -자마자. لهدف: -(으)려면. | Right after: -자마자. For a goal: -(으)려면.
+- 거의 다 왔어요. | وصلنا تقريبًا. | We're almost there.
+- 눈이 올 것 같아요. | أظن أن الثلج سينزل. | I think it's going to snow.
+- 손님이 왔나 봐요. | يبدو أن ضيفًا جاء. | A guest must have come.
+- 거기에 가려면 | إذا أردت الذهاب إلى هناك | if you want to go there
+> 캠핑장에 도착하자마자 텐트를 쳤어요. | نصبنا الخيمة فور وصولنا إلى المخيّم. | We put up the tent as soon as we got to the campsite.
+> 내일은 바람이 많이 불 것 같아요. | أظن أن الريح ستكون قوية غدًا. | I think it will be very windy tomorrow.
+? 밤에 텐트 밖은 어두워요. ___을 가져가세요. | 손전등 / 침낭 / 나뭇잎 | في الظلام نحتاج إلى ضوء: 손전등. | In the dark we need a light: 손전등.
+? 하늘을 보세요. 곧 눈이 ___ 것 같아요. | 올 / 온 / 와서 | لم ينزل بعد (곧): 올. | It hasn't come yet (곧): 올.
+? 사람들이 다 우산을 썼어요. 밖에 비가 ___ 봐요. | 오나 / 와서 / 오고 | استنتاج من دليل: 오나 봐요. | A conclusion from a sign: 오나 봐요.
+? 산에서 ___ 식당에 갔어요. 배가 너무 고팠어요. | 내려오자마자 / 내려왔자마자 / 내려온자마자 | الجذر بلا زمن: 내려오자마자. | The stem without tense: 내려오자마자.
+? 사진을 잘 찍___ 천천히 연습하세요. | 으려면 / 려면 / 자마자 | هدف، وبعد حرف ساكن: 찍으려면. | A goal, after a consonant: 찍으려면.
+? 쓰레기를 여기에 버리지 마세요. ___에 넣으세요. | 쓰레기봉투 / 물통 / 등산화 | النفايات في كيسها: 쓰레기봉투. | Rubbish goes in its bag: 쓰레기봉투.
+? – 정상까지 얼마나 남았어요? – 거의 다 ___. | 왔어요 / 봤어요 / 샀어요 | وصلنا تقريبًا: 거의 다 왔어요. | Almost there: 거의 다 왔어요.
+? ___가 나무 위에서 도토리를 먹어요. | 다람쥐 / 거북이 / 나비 | السنجاب يأكل البلوط على الشجرة. | The chipmunk eats acorns in the tree.

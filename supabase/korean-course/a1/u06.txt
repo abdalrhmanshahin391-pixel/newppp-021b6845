@@ -1,0 +1,235 @@
+@unit 6 | الوقت والمواعيد | Time and appointments
+
+@words W1 | أيام الأسبوع وأوقات اليوم | Days and parts of the day
+월요일 | يوم الاثنين | Monday | 월요일에 학교에 가요. | أذهب إلى المدرسة يوم الاثنين. | I go to school on Monday. | 📅
+화요일 | يوم الثلاثاء | Tuesday | 화요일은 수업이 없어요. | لا يوجد درس يوم الثلاثاء. | There is no class on Tuesday. | 🔥
+수요일 | يوم الأربعاء | Wednesday | 수요일에 할머니가 와요. | جدتي تأتي يوم الأربعاء. | My grandmother is coming on Wednesday. | 💧
+목요일 | يوم الخميس | Thursday | 오늘은 목요일이에요. | اليوم الخميس. | Today is Thursday. | 🌳
+금요일 | يوم الجمعة | Friday | 금요일 저녁에 친구를 만나요. | ألتقي صديقي مساء الجمعة. | I meet my friend on Friday evening. | 🎉
+토요일 | يوم السبت | Saturday | 토요일에도 일해요. | أعمل يوم السبت أيضًا. | I work on Saturday too. | 🛒
+일요일 | يوم الأحد | Sunday | 일요일은 집에 있어요. | أبقى في البيت يوم الأحد. | On Sunday I'm at home. | 🛋️
+오전 | قبل الظهر، صباحًا | morning, a.m. | 수업은 오전 열 시예요. | الدرس في العاشرة صباحًا. | Class is at ten a.m. | 🌤️
+오후 | بعد الظهر، مساءً | afternoon, p.m. | 우리 오후 네 시에 만나요. | نلتقي في الرابعة عصرًا. | Let's meet at four p.m. | 🌇
+아침 | صباح، فطور | morning, breakfast | 매일 아침 신문을 읽어요. | أقرأ الجريدة كل صباح. | I read the newspaper every morning. | 🌅
+저녁 | مساء، عشاء | evening, dinner | 아버지는 저녁에 집에 와요. | أبي يعود إلى البيت مساءً. | My father comes home in the evening. | 🌆
+지금 | الآن | now | 지금 몇 시예요? | كم الساعة الآن؟ | What time is it now? | ⌚
+* 오늘은 {금요일}이에요. 내일은 토요일이에요. | اليوم الجمعة. غدًا السبت. | Today is Friday. Tomorrow is Saturday.
+* 저는 {월요일}부터 금요일까지 일해요. | أعمل من الاثنين إلى الجمعة. | I work from Monday to Friday.
+* {일요일}에 우리 가족을 만나요. | ألتقي عائلتي يوم الأحد. | I meet my family on Sunday.
+* 수업은 {오후} 두 시에 시작해요. | يبدأ الدرس في الثانية بعد الظهر. | Class starts at two p.m.
+* 저는 {아침}에 우유하고 빵을 먹어요. | آكل الخبز مع الحليب صباحًا. | In the morning I have milk and bread.
+* 민수 씨는 {지금} 회사에 있어요. | مينسو في الشركة الآن. | Minsu is at the office now.
+
+@lesson S1 | 지금 몇 시예요? | كم الساعة الآن؟ | What time is it now?
+intro | نقرأ الساعة بالكورية: للساعات أعداد 하나، 둘، وللدقائق أرقام 일، 이. ثم نتعلّم أيام الأسبوع. | We tell the time in Korean: the hours use 하나, 둘, but the minutes use 일, 이. Then we learn the days of the week.
+sum | الساعة: 세 시 십 분. والنصف: 세 시 반. واليوم: 무슨 요일이에요? 월요일이에요. | The clock: 세 시 십 분. Half past: 세 시 반. The day: 무슨 요일이에요? 월요일이에요.
+# 세 시예요 | الساعة الثالثة | It's three o'clock
+rule | الساعة: عدد قصير من 하나، 둘 ثم 시: 한 시، 두 시، 세 시، 네 시، 다섯 시. | The hour: a short number of the 하나, 둘 set and 시: 한 시, 두 시, 세 시, 네 시, 다섯 시.
+rule | الدقائق: رقم من 일، 이 ثم 분: 십 분 (10 دقائق)، 이십 분 (20). | The minutes: a number of the 일, 이 set and 분: 십 분 (10 minutes), 이십 분 (20).
+rule | النصف 반: 두 시 반 = الثانية والنصف. | Half past is 반: 두 시 반 = half past two.
+- 지금 몇 시예요? | كم الساعة الآن؟ | What time is it now?
+- 열 시예요. | الساعة العاشرة. | It's ten o'clock.
+- 한 시 십오 분이에요. | الواحدة والربع. | It's a quarter past one.
+- 네 시 반이에요. | الرابعة والنصف. | It's half past four.
+- 열두 시예요. | الساعة الثانية عشرة. | It's twelve o'clock.
+> 지금은 오후 다섯 시예요. | الساعة الآن الخامسة مساءً. | It is five p.m. now.
+> 지금 여섯 시 이십 분이에요. | الساعة الآن السادسة وعشرون دقيقة. | It is twenty past six now.
+? – 지금 ___ 시예요? – 일곱 시예요. | 몇 / 무슨 / 누구 | نسأل عن الرقم: 몇 시예요? | We ask for a number: 몇 시예요?
+? 지금 ___ 시예요. 🕒 | 세 / 셋 / 삼 | قبل 시 يقصر العدد: 세 시. | Before 시 the number is short: 세 시.
+? 지금 ___ 시예요. 🕙 | 열 / 십 / 셋 | الساعات من 하나، 둘: 열 시. | Hours use the 하나, 둘 set: 열 시.
+? 지금 열두 시 ___이에요. 🕧 | 반 / 분 / 시 | النصف: 반. | Half past: 반.
+? 지금 다섯 시 십 ___이에요. | 분 / 시 / 명 | الدقائق مع 분. | Minutes take 분.
+? 지금 두 시 ___ 분이에요. | 이십 / 스물 / 스무 | الدقائق من 일، 이: 이십 분. | Minutes use the 일, 이 set: 이십 분.
+# 무슨 요일이에요? | أيّ يوم اليوم؟ | What day is it?
+rule | أسماء الأيام كلها تنتهي بـ 요일: 월요일، 화요일. | Every day of the week ends in 요일: 월요일, 화요일.
+rule | نسأل: 오늘은 무슨 요일이에요? والجواب: 월요일이에요. | Ask: 오늘은 무슨 요일이에요? Answer: 월요일이에요.
+rule | أسبوع العمل في كوريا من الاثنين إلى الجمعة، والعطلة 토요일 و 일요일. | In Korea people work from Monday to Friday; the weekend is 토요일 and 일요일.
+- 무슨 요일이에요? | أيّ يوم هو؟ | What day is it?
+- 오늘은 수요일이에요. | اليوم الأربعاء. | Today is Wednesday.
+- 내일은 목요일이에요. | غدًا الخميس. | Tomorrow is Thursday.
+- 주말이에요. | إنها عطلة نهاية الأسبوع. | It's the weekend.
+- 오전 아홉 시 | التاسعة صباحًا | nine a.m.
+> 우리 수업은 화요일 오후예요. | درسنا يوم الثلاثاء بعد الظهر. | Our class is on Tuesday afternoon.
+> 내일은 무슨 요일이에요? | أيّ يوم غدًا؟ | What day is tomorrow?
+? – 오늘은 무슨 ___이에요? – 월요일이에요. | 요일 / 색 / 층 | الجواب يوم، فالسؤال: 무슨 요일이에요? | The answer is a day, so we ask: 무슨 요일이에요?
+? 월요일, 화요일, ___ | 수요일 / 일요일 / 금요일 | بعد الثلاثاء الأربعاء: 수요일. | After Tuesday comes Wednesday: 수요일.
+? 금요일, 토요일, ___ | 일요일 / 목요일 / 월요일 | بعد السبت الأحد: 일요일. | After Saturday comes Sunday: 일요일.
+? 오늘은 목요일이에요. 내일은 ___이에요. | 금요일 / 수요일 / 월요일 | غد الخميس هو الجمعة: 금요일. | The day after Thursday is Friday: 금요일.
+? 토요일하고 일요일은 ___이에요. | 주말 / 오전 / 지금 | السبت والأحد عطلة: 주말. | Saturday and Sunday are the weekend: 주말.
+? 지금은 아침이에요. ___ 여덟 시예요. | 오전 / 오후 / 저녁 | الصباح: 오전. | The morning: 오전.
+
+@words W2 | أفعال للمواعيد | Verbs for appointments
+시작해요 | يبدأ (시작하다) | start (시작하다) | 영화가 일곱 시에 시작해요. | يبدأ الفيلم في السابعة. | The film starts at seven. | ▶️
+끝나요 | ينتهي (끝나다) | end, finish (끝나다) | 수업은 열두 시에 끝나요. | ينتهي الدرس في الثانية عشرة. | Class ends at twelve. | 🏁
+기다려요 | ينتظر (기다리다) | wait (기다리다) | 저는 여기에서 친구를 기다려요. | أنتظر صديقي هنا. | I'm waiting for my friend here. | ⏳
+쉬어요 | يرتاح (쉬다) | rest (쉬다) | 우리는 일요일에 집에서 쉬어요. | نرتاح في البيت يوم الأحد. | We rest at home on Sunday. | 😌
+앉아요 | يجلس (앉다) | sit (앉다) | 할아버지가 의자에 앉아요. | يجلس جدّي على الكرسي. | My grandfather sits down on the chair. | 🪑
+열어요 | يفتح (열다) | open (열다) | 아침에 창문을 열어요. | أفتح النافذة صباحًا. | I open the window in the morning. | 🔓
+닫아요 | يغلق (닫다) | close (닫다) | 저녁에는 창문을 닫아요. | أغلق النافذة مساءً. | In the evening I close the window. | 🔒
+말해요 | يتكلّم، يقول (말하다) | speak, say (말하다) | 선생님은 천천히 말해요. | المعلّم يتكلّم ببطء. | The teacher speaks slowly. | 💬
+알아요 | يعرف (알다) | know (알다) | 저는 그 사람을 알아요. | أعرف ذلك الشخص. | I know that person. | 💡
+몰라요 | لا يعرف (모르다) | not know (모르다) | 저는 전화번호를 몰라요. | لا أعرف رقم الهاتف. | I don't know the phone number. | 🤷
+바빠요 | مشغول (바쁘다) | busy (바쁘다) | 저는 월요일에 아주 바빠요. | أنا مشغول جدًا يوم الاثنين. | I'm very busy on Monday. | 🏃
+살아요 | يسكن، يعيش (살다) | live (살다) | 우리 가족은 암만에 살아요. | عائلتي تسكن في عمّان. | My family lives in Amman. | 🏘️
+* 가게는 오전 열 시에 문을 {열어요}. | يفتح المتجر في العاشرة صباحًا. | The shop opens at ten a.m.
+* 민수 씨는 버스를 {기다려요}. | مينسو ينتظر الحافلة. | Minsu is waiting for the bus.
+* 일이 여섯 시에 {끝나요}. | ينتهي العمل في السادسة. | Work finishes at six.
+* 저는 그 노래를 {몰라요}. | لا أعرف تلك الأغنية. | I don't know that song.
+* 사라 씨는 부산에 {살아요}. | سارة تسكن في بوسان. | Sara lives in Busan.
+* 한국어 수업이 오늘 {시작해요}. | يبدأ درس الكورية اليوم. | The Korean class starts today.
+
+@lesson S2 | 한글: 연음 | وصل الأصوات | Linking sounds
+intro | لماذا نسمع 음악 كأنها 으막؟ لأن الحرف الأخير ينتقل إلى المقطع التالي إذا بدأ بـ ㅇ. هذا يشبه وصل الكلمات في العربية. | Why does 음악 sound like 으막? Because a final consonant moves over to the next syllable when that begins with a silent ㅇ.
+sum | الحرف الأخير ينتقل مكان ㅇ الصامتة: 옷이 تُقرأ 오시. والحرفان معًا: 앉아요 تُقرأ 안자요. | A final letter moves into the place of the silent ㅇ: 옷이 is read 오시. With two letters: 앉아요 is read 안자요.
+# 음악 → 으막 | الحرف ينتقل | The letter moves over
+rule | إذا بدأ المقطع التالي بـ ㅇ صامتة، انتقل إليها الحرف الأخير: 음악 تُقرأ 으막. | If the next syllable starts with a silent ㅇ, the final letter moves there: 음악 is read 으막.
+rule | يحدث هذا كثيرًا مع الأدوات: 옷이 تُقرأ 오시، 책을 تُقرأ 채글. | It happens all the time with particles: 옷이 is read 오시, 책을 is read 채글.
+rule | الكتابة لا تتغيّر أبدًا، والحرف الأخير ㅇ لا ينتقل: 영어. | The spelling never changes, and a final ㅇ does not move: 영어.
+= 옷이 | تُقرأ 오시 | read 오시
+= 책을 | تُقرأ 채글 | read 채글
+= 집에 | تُقرأ 지베 | read 지베
+- 음악 | موسيقى | music
+- 단어 | كلمة، مفردة | word
+- 발음 | نطق | pronunciation
+> 저는 매일 새 단어를 공부해요. | أدرس كلمات جديدة كل يوم. | I study new words every day.
+> 이 옷이 정말 예뻐요. | هذا الثوب جميل جدًا. | These clothes are really pretty.
+? “음악”은 “___”처럼 읽어요. | 으막 / 음막 / 으악 | ㅁ تنتقل إلى المقطع التالي: 으막. | ㅁ moves to the next syllable: 으막.
+? “책을”은 “___”처럼 읽어요. | 채글 / 책글 / 채을 | ㄱ تنتقل: 채글. | ㄱ moves over: 채글.
+? “옷이”는 “___”처럼 읽어요. | 오시 / 옷시 / 오이 | ㅅ تنتقل: 오시. | ㅅ moves over: 오시.
+? “집에”는 “___”처럼 읽어요. | 지베 / 집베 / 지에 | ㅂ تنتقل: 지베. | ㅂ moves over: 지베.
+? “밥을”은 “___”처럼 읽어요. | 바블 / 밥블 / 바을 | ㅂ تنتقل: 바블. | ㅂ moves over: 바블.
+? “단어”는 “___”처럼 읽어요. | 다너 / 단너 / 다어 | ㄴ تنتقل: 다너. | ㄴ moves over: 다너.
+# 앉아요, 읽어요, 없어요 | حرفان في الآخر | Two final letters
+rule | قد يكون في الأسفل حرفان. قبل حركة ينتقل الثاني وحده: 앉아요 تُقرأ 안자요. | There can be two letters at the bottom. Before a vowel only the second moves: 앉아요 is read 안자요.
+rule | وحده أو قبل حرف ساكن يُنطق واحد فقط: 값 تُقرأ 갑. | Alone or before a consonant only one is heard: 값 is read 갑.
+rule | احفظ الأكثر استعمالًا: 읽어요 تُقرأ 일거요، و 없어요 تُقرأ 업써요. | Learn the most common ones: 읽어요 is read 일거요 and 없어요 is read 업써요.
+= 앉아요 | تُقرأ 안자요 | read 안자요
+= 읽어요 | تُقرأ 일거요 | read 일거요
+= 없어요 | تُقرأ 업써요 | read 업써요
+- 값 | سعر، ثمن | price
+- 닭 | دجاجة | chicken, hen
+- 여덟 | ثمانية | eight
+> 학생들이 의자에 앉아요. | يجلس الطلاب على الكراسي. | The students sit down on the chairs.
+> 우리 할머니 집에 닭이 여덟 마리 있어요. | عند جدتي ثماني دجاجات. | My grandmother has eight hens at her house.
+? “앉아요”는 “___”처럼 읽어요. | 안자요 / 앉자요 / 안아요 | ㅈ وحدها تنتقل: 안자요. | Only ㅈ moves: 안자요.
+? “읽어요”는 “___”처럼 읽어요. | 일거요 / 이러요 / 익어요 | ㄱ وحدها تنتقل: 일거요. | Only ㄱ moves: 일거요.
+? “없어요”는 “___”처럼 읽어요. | 업써요 / 업어요 / 어서요 | تبقى ㅂ وتنتقل ㅅ مشدودة: 업써요. | ㅂ stays and ㅅ moves, tense: 업써요.
+? “값”은 “___”처럼 읽어요. | 갑 / 갓 / 각 | نسمع ㅂ وحدها: 갑. | We hear only ㅂ: 갑.
+? “여덟”은 “___”처럼 읽어요. | 여덜 / 여덥 / 여더 | نسمع ㄹ وحدها: 여덜. | We hear only ㄹ: 여덜.
+? “닭”은 “___”처럼 읽어요. | 닥 / 달 / 담 | نسمع ㄱ وحدها: 닥. | We hear only ㄱ: 닥.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | اقرأ الكلمة موصولة، لا مقطعًا مقطعًا: 한국어 تُقرأ 한구거. | Read the word linked, not block by block: 한국어 is read 한구거.
+rule | الحروف اللاتينية هنا تكتب الصوت الذي نسمعه، لا الكتابة. | The Latin letters here write the sound that we hear, not the spelling.
+- 음악 | موسيقى (eumak) | music (eumak)
+- 한국어 | اللغة الكورية (hangugeo) | Korean (hangugeo)
+- 앉아요 | يجلس (anjayo) | sits (anjayo)
+- 읽어요 | يقرأ (ilgeoyo) | reads (ilgeoyo)
+- 없어요 | لا يوجد (eopseoyo) | there is not (eopseoyo)
+- 일요일 | يوم الأحد (iryoil) | Sunday (iryoil)
+> 저는 일요일에 음악을 들어요. | أسمع الموسيقى يوم الأحد. | I listen to music on Sunday.
+> 이 단어는 발음이 어려워요. | نطق هذه الكلمة صعب. | This word is hard to pronounce.
+? 저는 매일 ___을 들어요. 🎵 | 음악 / 의자 / 닭 | نسمع الموسيقى: 음악. | We listen to music: 음악.
+? 여기 의자에 ___. 🪑 | 앉아요 / 읽어요 / 없어요 | على الكرسي نجلس: 앉아요. | On a chair we sit: 앉아요.
+? 누나는 책을 ___. 📖 | 읽어요 / 앉아요 / 없어요 | الكتاب نقرؤه: 읽어요. | A book is read: 읽어요.
+? 우산이 ___. 집에 있어요. | 없어요 / 읽어요 / 앉아요 | المظلة ليست هنا: 없어요. | The umbrella isn't here: 없어요.
+? “바다, 나무, 사과”는 한국어 ___예요. | 단어 / 음악 / 요일 | هذه كلمات: 단어. | These are words: 단어.
+? “한국어”는 “___”처럼 읽어요. | 한구거 / 한궁어 / 한국거 | ㄱ تنتقل: 한구거. | ㄱ moves over: 한구거.
+
+@lesson G1 | 세 시에 만나요 | متى؟ من… إلى… | When? From … to …
+intro | نقول متى يحدث الشيء بالأداة 에، ونقول من متى إلى متى بـ 부터 و 까지. بهذا نحدّد أي موعد. | We say when something happens with the particle 에, and from when to when with 부터 and 까지. That is all you need for an appointment.
+sum | الوقت مع 에: 세 시에، 월요일에. ولكن 오늘 و 내일 و 지금 بلا 에. ومن…إلى: 부터 … 까지. | Time takes 에: 세 시에, 월요일에. But 오늘, 내일 and 지금 take no 에. From … to: 부터 … 까지.
+# 세 시에, 월요일에 | الوقت مع 에 | Time with 에
+rule | نكتب 에 في آخر الساعة أو اليوم: 세 시에 만나요 (نلتقي في الثالثة). | Write 에 onto the hour or the day: 세 시에 만나요 (we meet at three).
+rule | هذه الكلمات لا تأخذ 에: 오늘، 내일، 지금، 매일. | These words never take 에: 오늘, 내일, 지금, 매일.
+rule | الأكبر قبل الأصغر: 토요일 오후 두 시에. | The bigger unit comes first: 토요일 오후 두 시에.
+- 몇 시에 만나요? | في أيّ ساعة نلتقي؟ | What time shall we meet?
+- 세 시 반에 만나요. | نلتقي في الثالثة والنصف. | Let's meet at half past three.
+- 토요일에 와요. | يأتي يوم السبت. | He is coming on Saturday.
+- 내일 쉬어요. | أرتاح غدًا. | I rest tomorrow.
+= 세 시 십 분 | عدد 세 للساعة، ورقم 십 للدقائق | 세 for the hour, 십 for the minutes
+> 우리는 다섯 시에 만나요. | نلتقي في الخامسة. | We meet at five.
+> 저는 금요일에 부산에 가요. | أذهب إلى بوسان يوم الجمعة. | I'm going to Busan on Friday.
+? 우리는 세 시___ 만나요. | 에 / 를 / 가 | الوقت يأخذ 에. | Time takes 에.
+? 저는 월요일___ 한국어를 배워요. | 에 / 을 / 이 | اليوم يأخذ 에. | A day takes 에.
+? 저는 ___ 친구를 만나요. | 오늘 / 오늘에 / 오늘을 | 오늘 بلا 에. | 오늘 takes no 에.
+? 수업은 ___ 시에 끝나요. | 두 / 둘 / 이 | قبل 시 يقصر العدد: 두 시. | Before 시 the number is short: 두 시.
+? 영화는 일곱 시 ___ 분에 시작해요. | 삼십 / 서른 / 세 | الدقائق من 일، 이: 삼십 분. | Minutes use the 일, 이 set: 삼십 분.
+? – ___에 만나요? – 네 시에 만나요. | 몇 시 / 누구 / 무슨 색 | الجواب ساعة: 몇 시에? | The answer is an hour: 몇 시에?
+# 아홉 시부터 여섯 시까지 | من التاسعة إلى السادسة | From nine to six
+rule | 부터 = من (بداية الوقت)، و 까지 = إلى (نهايته). ونكتبهما في آخر الكلمة. | 부터 = from (the start), 까지 = until (the end). Both are written onto the word.
+rule | مثال: 아홉 시부터 여섯 시까지 일해요. (أعمل من التاسعة إلى السادسة.) | Example: 아홉 시부터 여섯 시까지 일해요. (I work from nine to six.)
+rule | نستعمل كلًّا منهما وحده أيضًا: 두 시까지 기다려요. | Each can also stand alone: 두 시까지 기다려요.
+- 월요일부터 금요일까지 | من الاثنين إلى الجمعة | from Monday to Friday
+- 아침부터 저녁까지 | من الصباح إلى المساء | from morning to evening
+- 몇 시까지 해요? | إلى أيّ ساعة يستمرّ؟ | Until what time is it?
+- 오늘부터 시작해요. | يبدأ من اليوم. | It starts today.
+> 저는 아홉 시부터 열두 시까지 공부해요. | أدرس من التاسعة إلى الثانية عشرة. | I study from nine to twelve.
+> 카페는 밤 열 시까지 해요. | المقهى يعمل حتى العاشرة ليلًا. | The café is open until ten at night.
+? 저는 아홉 시___ 여섯 시까지 일해요. | 부터 / 까지 / 를 | بداية الوقت: 부터. | The start: 부터.
+? 월요일부터 금요일___ 학교에 가요. | 까지 / 부터 / 를 | نهاية الوقت: 까지. | The end: 까지.
+? 수업은 열 시에 시작해요. 열한 시에 ___. | 끝나요 / 시작해요 / 앉아요 | بعد البداية تأتي النهاية: 끝나요. | After the start comes the end: 끝나요.
+? – 몇 시에 ___? – 여덟 시에 시작해요. | 시작해요 / 살아요 / 몰라요 | نسأل بالفعل نفسه: 시작해요? | We ask with the same verb: 시작해요?
+? 버스가 두 시에 와요. 두 시___ 기다려요. | 까지 / 부터 / 를 | ننتظر حتى الثانية: 까지. | We wait until two: 까지.
+? 아침 아홉 시예요. 가게가 문을 ___. | 열어요 / 읽어요 / 앉아요 | المتجر يفتح بابه: 문을 열어요. | The shop opens its door: 문을 열어요.
+
+@lesson R1 | 읽기: 언제 만나요? | نص للقراءة: متى نلتقي؟ | Reading: When shall we meet?
+intro | يوجين ولينا تريدان مشاهدة فيلم معًا، لكن كلتيهما مشغولة. نقرأ رسائلهما ونبحث عن الموعد. | Yujin and Lina want to see a film together, but both are busy. We read their messages and look for a time.
+sum | وجدنا الموعد: السبت في الثانية. وصرنا نقترح وقتًا: 토요일은 어때요? | We found the time: Saturday at two. And we can suggest a time: 토요일은 어때요?
+# 같이 영화를 봐요 | نشاهد فيلمًا معًا | Let's see a film
+rule | اكتب لنفسك: من مشغول؟ ومتى؟ ثم ابحث عن الوقت المشترك. | Note down who is busy and when, then look for the time that suits both.
+rule | 그럼 = إذن. تأتي في أول الجملة: 그럼 두 시에 만나요. | 그럼 means “then, in that case” and opens the sentence: 그럼 두 시에 만나요.
+- 이번 주 | هذا الأسبوع | this week
+- 같이 | معًا | together
+- 그럼 | إذن | then, in that case
+- 영화 | فيلم | film
+> 유진: “리나 씨, 이번 주에 같이 영화를 봐요!” | يوجين: لينا، لنشاهد فيلمًا معًا هذا الأسبوع! | Yujin: Lina, let's see a film together this week!
+> 리나: “좋아요! 그런데 저는 월요일부터 수요일까지 바빠요.” | لينا: موافقة! لكني مشغولة من الاثنين إلى الأربعاء. | Lina: Great! But I'm busy from Monday to Wednesday.
+> 유진: “저는 금요일에 밤까지 일해요. 토요일은 어때요?” | يوجين: أنا أعمل يوم الجمعة حتى الليل. ما رأيك بالسبت؟ | Yujin: On Friday I work until night. How about Saturday?
+> 리나: “토요일 오전에 한국어 수업이 있어요. 열두 시에 끝나요.” | لينا: عندي درس كورية صباح السبت. ينتهي في الثانية عشرة. | Lina: I have a Korean class on Saturday morning. It ends at twelve.
+> 유진: “영화는 오후 두 시 반에 시작해요. 그럼 두 시에 만나요!” | يوجين: يبدأ الفيلم في الثانية والنصف. إذن نلتقي في الثانية! | Yujin: The film starts at half past two. Then let's meet at two!
+> 리나: “네, 좋아요. 토요일에 만나요!” | لينا: نعم، ممتاز. نلتقي يوم السبت! | Lina: Yes, good. See you on Saturday!
+? 리나 씨는 월요일부터 ___까지 바빠요. | 수요일 / 금요일 / 토요일 | لينا مشغولة حتى الأربعاء. | Lina is busy until Wednesday.
+? 유진 씨는 ___에 밤까지 일해요. | 금요일 / 토요일 / 화요일 | يوجين تعمل ليلة الجمعة. | Yujin works until night on Friday.
+? 리나 씨는 토요일 오전에 ___이 있어요. | 수업 / 회사 / 영화 | عند لينا درس صباح السبت. | Lina has a class on Saturday morning.
+? 한국어 수업은 ___ 시에 끝나요. | 열두 / 두 / 열 | ينتهي الدرس في الثانية عشرة. | The class ends at twelve.
+? 영화는 두 시 ___에 시작해요. | 반 / 십 분 / 오 분 | يبدأ الفيلم في الثانية والنصف: 반. | The film starts at half past two: 반.
+? 두 사람은 토요일 ___ 시에 만나요. | 두 / 세 / 열두 | الموعد في الثانية. | They meet at two.
+# 토요일은 어때요? | ما رأيك بالسبت؟ | How about Saturday?
+rule | نقترح يومًا أو ساعة بـ 어때요?: 일요일은 어때요? 세 시는 어때요? | Suggest a day or an hour with 어때요?: 일요일은 어때요? 세 시는 어때요?
+rule | نوافق بـ 좋아요، ونعتذر بـ 미안해요 ثم نذكر السبب. | Agree with 좋아요; to say no, 미안해요 and then the reason.
+rule | نسأل أولًا: 내일 시간 있어요? (هل عندك وقت غدًا؟) | First ask: 내일 시간 있어요? (do you have time tomorrow?)
+- 내일 시간 있어요? | هل عندك وقت غدًا؟ | Do you have time tomorrow?
+- 일요일은 어때요? | ما رأيك بيوم الأحد؟ | How about Sunday?
+- 좋아요. | موافق، جيّد. | Good, fine.
+- 미안해요. 내일은 바빠요. | آسف. أنا مشغول غدًا. | Sorry. I'm busy tomorrow.
+- 조금 늦어요. | سأتأخّر قليلًا. | I'll be a little late.
+> 금요일 저녁에 시간 있어요? | هل عندك وقت مساء الجمعة؟ | Do you have time on Friday evening?
+> 그럼 네 시 반은 어때요? | إذن ما رأيك بالرابعة والنصف؟ | Then how about half past four?
+? – 토요일은 ___? – 좋아요. 토요일에 만나요. | 어때요 / 누구예요 / 뭐예요 | نقترح يومًا: 어때요? | We suggest a day: 어때요?
+? – 내일 ___ 있어요? – 네, 있어요. 만나요! | 시간 / 요일 / 단어 | نسأل عن الوقت: 시간 있어요? | We ask about time: 시간 있어요?
+? 미안해요. 저는 내일 아주 ___. | 바빠요 / 알아요 / 열어요 | سبب الاعتذار: 바빠요. | The reason for saying no: 바빠요.
+? – 세 시는 어때요? – ___. 세 시에 만나요. | 좋아요 / 몰라요 / 없어요 | نوافق: 좋아요. | We agree: 좋아요.
+? 오늘은 바빠요. ___ 내일은 어때요? | 그럼 / 누구 / 정말 | إذن: 그럼. | Then: 그럼.
+? 버스가 안 와요. 저는 조금 ___. | 늦어요 / 앉아요 / 닫아요 | الحافلة لا تأتي، فنتأخّر: 늦어요. | The bus isn't coming, so we're late: 늦어요.
+
+@lesson Q1 | 6과 복습 | مراجعة الوحدة 6 | Review: unit 6
+intro | مراجعة الساعة والأيام والأفعال الجديدة و 에 و 부터 و 까지 ووصل الأصوات. | Review of the clock, the days, the new verbs, 에, 부터, 까지 and linked sounds.
+sum | راجعنا الوحدة 6. التالي: نطلب في المقهى والمطعم، ونعدّ: كأس، صحن، زجاجة. | Unit 6 reviewed. Next: ordering in a café and a restaurant, and counting cups, dishes and bottles.
+words
+# 몇 시에 만나요? | في أيّ ساعة نلتقي؟ | What time shall we meet?
+rule | الساعات: 한 시، 두 시. الدقائق: 십 분، 이십 분. النصف: 반. | Hours: 한 시, 두 시. Minutes: 십 분, 이십 분. Half past: 반.
+rule | متى؟ 에. من؟ 부터. إلى متى؟ 까지. و 오늘 و 내일 بلا 에. | When? 에. From? 부터. Until? 까지. 오늘 and 내일 take no 에.
+- 지금 몇 시예요? | كم الساعة الآن؟ | What time is it now?
+- 무슨 요일이에요? | أيّ يوم هو؟ | What day is it?
+- 몇 시에 끝나요? | متى ينتهي؟ | What time does it end?
+- 토요일은 어때요? | ما رأيك بيوم السبت؟ | How about Saturday?
+> 수업은 오전 열 시에 시작해요. | يبدأ الدرس في العاشرة صباحًا. | Class starts at ten a.m.
+> 저는 월요일부터 목요일까지 바빠요. | أنا مشغول من الاثنين إلى الخميس. | I'm busy from Monday to Thursday.
+? 지금 ___ 시예요. 🕔 | 다섯 / 오 / 십 | الساعات من 하나، 둘: 다섯 시. | Hours use the 하나, 둘 set: 다섯 시.
+? 지금 한 시 ___ 분이에요. | 십 / 열 / 하나 | الدقائق من 일، 이: 십 분. | Minutes use the 일, 이 set: 십 분.
+? 우리는 토요일___ 만나요. | 에 / 을 / 이 | اليوم يأخذ 에. | A day takes 에.
+? 저는 아침부터 저녁___ 일해요. | 까지 / 부터 / 을 | نهاية الوقت: 까지. | The end: 까지.
+? 친구가 안 와요. 저는 친구를 ___. | 기다려요 / 닫아요 / 시작해요 | ننتظر الصديق: 기다려요. | We wait for the friend: 기다려요.
+? – 이 단어를 알아요? – 아니요, ___. | 몰라요 / 알아요 / 앉아요 | لا أعرف: 몰라요. | I don't know: 몰라요.
+? 수요일, 목요일, ___ | 금요일 / 월요일 / 화요일 | بعد الخميس الجمعة: 금요일. | After Thursday comes Friday: 금요일.
+? “읽어요”는 “___”처럼 읽어요. | 일거요 / 이러요 / 익어요 | ㄱ تنتقل: 일거요. | ㄱ moves over: 일거요.

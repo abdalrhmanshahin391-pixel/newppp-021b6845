@@ -1,0 +1,239 @@
+@unit 10 | الهوايات | Hobbies
+
+@words W1 | الهوايات والرياضة | Hobbies and sport
+취미 | هواية | hobby | 제 취미는 요리예요. | هوايتي الطبخ. | My hobby is cooking. | 🎯
+운동 | رياضة، تمرين | sport, exercise | 저는 매일 운동을 해요. | أمارس الرياضة كل يوم. | I exercise every day. | 🏋️
+축구 | كرة القدم | football | 토요일에 친구하고 축구를 해요. | ألعب كرة القدم مع صديقي يوم السبت. | On Saturday I play football with a friend. | ⚽
+농구 | كرة السلة | basketball | 민수 씨는 농구를 잘해요. | مينسو يجيد كرة السلة. | Minsu is good at basketball. | 🏀
+수영 | سباحة | swimming | 아침에 수영을 해요. | أسبح في الصباح. | I swim in the morning. | 🏊
+테니스 | تنس | tennis | 언니는 테니스를 좋아해요. | أختي الكبرى تحب التنس. | My older sister likes tennis. | 🎾
+게임 | لعبة (على الحاسوب أو الهاتف) | game (computer, phone) | 동생은 밤에 게임을 해요. | يلعب أخي الصغير ألعاب الحاسوب ليلًا. | My little brother plays games at night. | 🎮
+산책 | نزهة على الأقدام | a walk | 저녁에 산책을 해요. | أتمشّى في المساء. | I take a walk in the evening. | 🚶
+달리기 | ركض، جري | running | 저는 아침마다 달리기를 해요. | أركض كل صباح. | I go running every morning. | 🏃
+사진 | صورة | photo | 이 사진은 정말 예뻐요. | هذه الصورة جميلة حقًا. | This photo is really pretty. | 📷
+춤 | رقص | dance | 유진 씨는 춤을 잘 춰요. | يوجين ترقص جيدًا. | Yujin dances well. | 💃
+쳐요 | يلعب (التنس)، يعزف (البيانو) (치다) | play (tennis, the piano) (치다) | 하준 씨는 테니스를 잘 쳐요. | هاجون يلعب التنس جيدًا. | Hajun plays tennis well. | 🏸
+* 리나 씨, {취미}가 뭐예요? | ما هوايتك يا لينا؟ | Lina, what is your hobby?
+* 우리는 일요일에 {농구}를 해요. | نلعب كرة السلة يوم الأحد. | We play basketball on Sunday.
+* 아버지는 아침마다 {산책}을 해요. | يتمشّى أبي كل صباح. | My father takes a walk every morning.
+* 오마르 씨는 {사진}을 많이 찍어요. | يلتقط عمر صورًا كثيرة. | Omar takes a lot of photos.
+* 누나는 방에서 {그림}을 그려요. | ترسم أختي الكبرى في غرفتها. | My older sister draws in her room.
+* 저는 {운동}을 정말 좋아해요. | أحب الرياضة حقًا. | I really like sport.
+
+@lesson S1 | 제 취미 | هوايتي | My hobby
+intro | نسأل الآخرين عن هواياتهم ونتحدث عن هواياتنا: ماذا نفعل، ومتى، ومع من. | We ask people about their hobbies and talk about our own: what we do, when, and with whom.
+sum | نسأل: 취미가 뭐예요? ونجيب: 제 취미는 수영이에요. ونقول: 시간이 있어요. 그럼 축구를 해요. | We ask: 취미가 뭐예요? We answer: 제 취미는 수영이에요. And we say: 시간이 있어요. 그럼 축구를 해요.
+# 취미가 뭐예요? | ما هوايتك؟ | What is your hobby?
+rule | نسأل: 취미가 뭐예요? ونجيب باسم الهواية مع 이에요 أو 예요: 제 취미는 축구예요. | Ask: 취미가 뭐예요? Answer with the hobby and 이에요 or 예요: 제 취미는 축구예요.
+rule | مع كثير من الرياضات نستعمل 해요: 축구를 해요، 수영을 해요. | With many sports we use 해요: 축구를 해요, 수영을 해요.
+rule | مع المضرب والبيانو نقول 쳐요: 테니스를 쳐요. | With a racket or a piano we say 쳐요: 테니스를 쳐요.
+- 취미가 뭐예요? | ما هوايتك؟ | What is your hobby?
+- 제 취미는 수영이에요. | هوايتي السباحة. | My hobby is swimming.
+- 축구를 해요. | ألعب كرة القدم. | I play football.
+- 테니스를 쳐요. | ألعب التنس. | I play tennis.
+- 그림을 그려요. | أرسم. | I draw.
+- 사진을 찍어요. | ألتقط الصور. | I take photos.
+> 제 취미는 농구예요. | هوايتي كرة السلة. | My hobby is basketball.
+> 저는 친구하고 테니스를 쳐요. | ألعب التنس مع صديقي. | I play tennis with a friend.
+? – ___가 뭐예요? – 수영이에요. | 취미 / 나무 / 친구 | الجواب «السباحة»، فالسؤال عن الهواية: 취미. | The answer is “swimming”, so we ask about the hobby: 취미.
+? 저는 테니스를 ___. | 쳐요 / 마셔요 / 읽어요 | مع المضرب: 쳐요. | With a racket: 쳐요.
+? 소라 씨는 ___을 그려요. | 그림 / 운동 / 수영 | نرسم لوحة: 그림을 그려요. | We draw a picture: 그림을 그려요.
+? 오마르 씨는 ___을 찍어요. | 사진 / 산책 / 춤 | نلتقط صورة: 사진을 찍어요. | We take a photo: 사진을 찍어요.
+? 유진 씨는 ___을 잘 춰요. | 춤 / 그림 / 운동 | 춤을 춰요 = يرقص. | 춤을 춰요 = dance.
+? 제 취미는 수영___. | 이에요 / 예요 / 가요 | 수영 ينتهي بحرف ساكن: 이에요. | 수영 ends in a consonant: 이에요.
+# 언제 해요? | متى تمارسها؟ | When do you do it?
+rule | نسأل عن الوقت بـ 언제: 언제 운동을 해요? وعن الشخص بـ 누구하고: 누구하고 해요? | Ask about time with 언제: 언제 운동을 해요? And about people with 누구하고: 누구하고 해요?
+rule | 잘해요 تعني يجيد: 농구를 잘해요. و 잘 못해요 تعني لا يجيد: 농구를 잘 못해요. | 잘해요 means be good at: 농구를 잘해요. 잘 못해요 means not be good at: 농구를 잘 못해요.
+rule | نقول 토요일마다 أي كل سبت، فالأداة 마다 تعني «كل». | We say 토요일마다, every Saturday: 마다 means “every”.
+- 언제 운동을 해요? | متى تمارس الرياضة؟ | When do you exercise?
+- 토요일마다 해요. | كل يوم سبت. | Every Saturday.
+- 누구하고 해요? | مع من؟ | With whom do you do it?
+- 혼자 해요. | وحدي. | I do it alone.
+- 농구를 잘해요. | يجيد كرة السلة. | He is good at basketball.
+- 아직 잘 못해요. | لا أجيدها بعد. | I'm not good at it yet.
+> 저는 일요일마다 축구를 해요. | ألعب كرة القدم كل يوم أحد. | I play football every Sunday.
+> 지은 씨는 수영을 잘해요. | جيئون تجيد السباحة. | Jieun is good at swimming.
+? – ___ 수영을 해요? – 아침에 해요. | 언제 / 누구 / 얼마 | الجواب وقت: 언제. | The answer is a time: 언제.
+? – 누구___ 농구를 해요? – 형하고 해요. | 하고 / 부터 / 까지 | مع من: 누구하고. | With whom: 누구하고.
+? 월요일, 화요일, 수요일… 저는 날___ 운동을 해요. | 마다 / 부터 / 하고 | 날마다 = كل يوم. | 날마다 = every day.
+? 민수 씨는 축구 선수예요. 축구를 ___. | 잘해요 / 잘 못해요 / 몰라요 | اللاعب المحترف يجيد اللعب: 잘해요. | A professional player is good at it: 잘해요.
+? 친구가 없어요. ___ 산책을 해요. | 혼자 / 누구 / 언제 | بلا أصدقاء: 혼자 (وحدي). | Without friends: 혼자 (alone).
+? – 테니스를 잘 쳐요? – 아니요, 아직 잘 ___. | 못해요 / 해요 / 쳐요 | الجواب «لا»: 잘 못해요. | The answer is “no”: 잘 못해요.
+
+@words W2 | الموسيقى والسينما | Music and films
+음악 | موسيقى | music | 저는 밤에 음악을 들어요. | أستمع إلى الموسيقى ليلًا. | I listen to music at night. | 🎵
+노래 | أغنية | song | 이 노래는 정말 좋아요. | هذه الأغنية رائعة حقًا. | This song is really good. | 🎤
+영화 | فيلم | film | 금요일에 영화를 봐요. | أشاهد فيلمًا يوم الجمعة. | On Friday I watch a film. | 🎬
+영화관 | دار السينما | cinema | 영화관은 은행 옆에 있어요. | السينما بجانب المصرف. | The cinema is next to the bank. | 🍿
+가수 | مغنٍّ | singer | 그 가수는 노래를 잘해요. | ذلك المغني يغني جيدًا. | That singer sings well. | 👩‍🎤
+배우 | ممثّل | actor | 이분은 영화 배우예요. | هذا ممثّل سينمائي. | This is a film actor. | 🎭
+피아노 | بيانو | piano | 소라 씨는 피아노를 쳐요. | سورا تعزف على البيانو. | Sora plays the piano. | 🎹
+기타 | غيتار | guitar | 제 방에 기타가 있어요. | في غرفتي غيتار. | There is a guitar in my room. | 🎸
+드라마 | مسلسل | TV series | 어머니는 한국 드라마를 좋아해요. | أمي تحب المسلسلات الكورية. | My mother likes Korean series. | 📺
+만화 | قصص مصوّرة | comics | 동생이 만화를 읽어요. | يقرأ أخي الصغير القصص المصوّرة. | My little brother reads comics. | 🦸
+불러요 | يغنّي (부르다) | sing (부르다) | 칼리드 씨는 노래를 잘 불러요. | خالد يغني جيدًا. | Khalid sings well. | 🎶
+재미있어요 | ممتع (재미있다) | be fun, be interesting (재미있다) | 이 영화는 아주 재미있어요. | هذا الفيلم ممتع جدًا. | This film is a lot of fun. | 😄
+* 저는 한국 {음악}을 자주 들어요. | أستمع إلى الموسيقى الكورية كثيرًا. | I often listen to Korean music.
+* 저녁에 언니하고 {드라마}를 봐요. | أشاهد مسلسلًا مع أختي في المساء. | In the evening I watch a series with my sister.
+* 하준 씨는 {기타}를 잘 쳐요. | هاجون يجيد العزف على الغيتار. | Hajun plays the guitar well.
+* 우리는 {영화관}에서 만나요. | نلتقي في السينما. | We meet at the cinema.
+* 이 {만화}는 아주 재미있어요. | هذه القصص المصوّرة ممتعة جدًا. | This comic is a lot of fun.
+* 그 {배우}는 한국 사람이에요. | ذلك الممثّل كوري. | That actor is Korean.
+
+@lesson G1 | -는 것을 좋아해요 | أحبّ أن أفعل | I like doing
+intro | نقول ما نحبّ: مرة مع اسم، ومرة مع فعل. ونرى الفرق بين 좋아해요 و 좋아요. | We say what we like: first with a noun, then with a verb. And we see how 좋아해요 and 좋아요 differ.
+sum | 음악을 좋아해요 أو 음악이 좋아요. ومع الفعل: 책을 읽는 것을 좋아해요. | 음악을 좋아해요 or 음악이 좋아요. With a verb: 책을 읽는 것을 좋아해요.
+# 음악을 좋아해요, 음악이 좋아요 | أحب الموسيقى | I like music
+rule | 좋아해요 فعل بمعنى «يحبّ»، وما نحبّه مفعول به: 음악을 좋아해요، 영화를 좋아해요. | 좋아해요 is a verb, “like”, and the thing we like takes 을 or 를: 음악을 좋아해요, 영화를 좋아해요.
+rule | 좋아요 صفة بمعنى «جيّد، يعجبني»، ومعها 이 أو 가: 음악이 좋아요، 영화가 좋아요. | 좋아요 is an adjective, “be good, please me”, and takes 이 or 가: 음악이 좋아요, 영화가 좋아요.
+rule | الضد: 싫어해요 مع 을 أو 를، و 싫어요 مع 이 أو 가. | The opposite: 싫어해요 with 을 or 를, 싫어요 with 이 or 가.
+- 음악을 좋아해요. | أحب الموسيقى. | I like music.
+- 이 노래가 좋아요. | تعجبني هذه الأغنية. | I like this song. This song is good.
+- 뭐를 좋아해요? | ماذا تحب؟ | What do you like?
+- 운동을 싫어해요. | لا أحب الرياضة. | I dislike sport.
+- 비가 싫어요. | لا يعجبني المطر. | I don't like the rain.
+> 저는 한국 영화를 좋아해요. | أحب الأفلام الكورية. | I like Korean films.
+> 저는 이 사진이 좋아요. | تعجبني هذه الصورة. | I like this photo.
+? 저는 음악___ 좋아해요. | 을 / 이 / 에 | مع 좋아해요 مفعول به: 음악을. | 좋아해요 takes an object: 음악을.
+? 저는 이 노래___ 좋아요. | 가 / 를 / 에 | مع 좋아요: 노래가. | With 좋아요: 노래가.
+? 저는 드라마___ 좋아해요. | 를 / 을 / 이 | بعد حركة: 드라마를. | After a vowel: 드라마를.
+? 저는 그림을 ___. | 좋아해요 / 좋아요 / 예뻐요 | بعد 을 يأتي الفعل: 좋아해요. | After 을 comes the verb: 좋아해요.
+? 이 사진이 정말 ___. | 좋아요 / 좋아해요 / 싫어해요 | بعد 이 تأتي الصفة: 좋아요. | After 이 comes the adjective: 좋아요.
+? 저는 운동을 안 해요. 운동을 ___. | 싫어해요 / 좋아해요 / 싫어요 | لا يحبها، ومع 을: 싫어해요. | He dislikes it, and 을 needs 싫어해요.
+# 읽는 것을 좋아해요 | أحبّ أن أقرأ | I like reading
+rule | نحوّل الفعل إلى اسم: الجذع + 는 것، ثم 을 좋아해요: 책을 읽는 것을 좋아해요. | Turn a verb into a noun: stem + 는 것, then 을 좋아해요: 책을 읽는 것을 좋아해요.
+rule | الجذع هو صيغة القاموس بلا 다: 읽는 ← 읽다، 보는 ← 보다، 듣는 ← 듣다. | The stem is the dictionary form without 다: 읽다 → 읽는, 보다 → 보는, 듣다 → 듣는.
+rule | إذا انتهى الجذع بـ ㄹ سقط الحرف: 노는 ← 놀다، 만드는 ← 만들다. | A stem ending in ㄹ drops it: 놀다 → 노는, 만들다 → 만드는.
+- 영화를 보는 것 | مشاهدة الأفلام | watching films
+- 음악을 듣는 것 | سماع الموسيقى | listening to music
+- 책을 읽는 것 | قراءة الكتب | reading books
+- 사진을 찍는 것 | التقاط الصور | taking photos
+- 케이크를 만드는 것 | صنع الكعك | making cakes
+= 읽다 → 읽는 것 | الجذع + 는 것 | stem + 는 것
+> 저는 음악을 듣는 것을 좋아해요. | أحب سماع الموسيقى. | I like listening to music.
+> 누나는 그림을 그리는 것을 좋아해요. | أختي الكبرى تحب الرسم. | My older sister likes drawing.
+? 저는 영화를 ___ 것을 좋아해요. | 보는 / 봐요 / 보다 | الجذع 보 + 는: 보는 것. | Stem 보 + 는: 보는 것.
+? 음악을 ___ 것을 좋아해요. | 듣는 / 들어요 / 듣다 | الجذع 듣 + 는: 듣는 것. | Stem 듣 + 는: 듣는 것.
+? 사라 씨는 책을 읽는 ___ 좋아해요. | 것을 / 것에 / 것이 | «القراءة» مفعول به: 것을. | “Reading” is the object: 것을.
+? 저는 케이크를 ___ 것을 좋아해요. | 만드는 / 만들는 / 만들어요 | تسقط ㄹ قبل 는: 만드는. | ㄹ drops before 는: 만드는.
+? 동생은 만화를 ___ 것을 좋아해요. | 읽는 / 읽다 / 읽어요 | الجذع 읽 + 는: 읽는 것. | Stem 읽 + 는: 읽는 것.
+? 민수 씨는 사진을 찍는 것을 ___. | 좋아해요 / 좋아요 / 재미있어요 | بعد 것을 يأتي الفعل: 좋아해요. | After 것을 comes the verb: 좋아해요.
+
+@lesson G2 | 안 가요, 못 가요 | النفي وكم مرة | Saying no, and how often
+intro | للنفي كلمتان قصيرتان قبل الفعل: 안 لا أفعل، و 못 لا أستطيع. ثم نقول كم مرة نفعل الشيء. | Two short words go before the verb to say no: 안, I don't, and 못, I can't. Then we say how often we do things.
+sum | 안 가요 = لا أذهب، و 못 가요 = لا أستطيع الذهاب. ومن الأكثر إلى الأقل: 항상، 자주، 가끔، 전혀. | 안 가요 = I don't go, 못 가요 = I can't go. From most to least: 항상, 자주, 가끔, 전혀.
+# 안 가요 | لا أذهب | I don't go
+rule | نضع 안 قبل الفعل أو الصفة مع فراغ: 안 가요، 안 추워요. | Put 안 before the verb or adjective, with a space: 안 가요, 안 추워요.
+rule | مع الأفعال المركّبة من اسم و 하다 تأتي 안 قبل 해요: 운동을 안 해요. | With noun + 하다 verbs 안 stands before 해요: 운동을 안 해요.
+rule | لا نقول 안 있어요 بل 없어요، ومع الاسم نقول 아니에요. | We never say 안 있어요 but 없어요, and with a noun 아니에요.
+- 안 가요. | لا أذهب. | I don't go.
+- 텔레비전을 안 봐요. | لا أشاهد التلفاز. | I don't watch TV.
+- 오늘은 운동을 안 해요. | لا أتمرّن اليوم. | I'm not exercising today.
+- 이 영화는 재미없어요. | هذا الفيلم ممل. | This film is boring.
+- 고기를 안 먹어요. | لا آكل اللحم. | I don't eat meat.
+> 저는 아침을 안 먹어요. | لا أتناول الفطور. | I don't eat breakfast.
+> 동생은 오늘 공부를 안 해요. | أخي الصغير لا يدرس اليوم. | My little brother isn't studying today.
+? 저는 커피를 ___ 마셔요. 물을 마셔요. | 안 / 아니 / 없 | قبل الفعل: 안 마셔요. | Before the verb: 안 마셔요.
+? 저는 운동을 싫어해요. 운동을 ___. | 안 해요 / 없어요 / 아니에요 | مع 해요 نقول 안 해요. | With 해요 we say 안 해요.
+? – 오늘 학교에 가요? – 아니요, 안 ___. | 가요 / 있어요 / 이에요 | السؤال عن الذهاب: 안 가요. | The question is about going: 안 가요.
+? 저는 기타가 ___. | 없어요 / 안 있어요 / 안 없어요 | عكس 있어요 هو 없어요. | The opposite of 있어요 is 없어요.
+? 저는 가수가 ___. 학생이에요. | 아니에요 / 안 이에요 / 없어요 | مع الاسم: 가수가 아니에요. | With a noun: 가수가 아니에요.
+? 토요일에는 공부를 안 해요. ___. | 쉬어요 / 공부해요 / 안 쉬어요 | لا يدرس، إذن يرتاح: 쉬어요. | He doesn't study, so he rests: 쉬어요.
+# 못 가요 | لا أستطيع الذهاب | I can't go
+rule | 못 قبل الفعل تعني أننا نريد لكن لا نستطيع: 오늘 못 가요. | 못 before a verb means that we would like to but can't: 오늘 못 가요.
+rule | 안 اختيار، و 못 عجز أو مانع: 안 먹어요 لا آكل، و 못 먹어요 لا أستطيع أن آكل. | 안 is a choice, 못 something stops us: 안 먹어요 I don't eat it, 못 먹어요 I can't eat it.
+rule | 못해요 كلمة واحدة بمعنى «لا يجيد»: 수영을 못해요. | 못해요 in one word means “be no good at”: 수영을 못해요.
+- 오늘은 못 가요. | لا أستطيع الذهاب اليوم. | I can't go today.
+- 매운 음식을 못 먹어요. | لا أستطيع أكل الطعام الحار. | I can't eat spicy food.
+- 수영을 못해요. | لا أعرف السباحة. | I can't swim.
+- 시간이 없어요. | ليس عندي وقت. | I have no time.
+- 잠을 못 자요. | لا أستطيع النوم. | I can't sleep.
+> 저는 내일 영화관에 못 가요. | لا أستطيع الذهاب إلى السينما غدًا. | I can't go to the cinema tomorrow.
+> 민수 씨는 피아노를 못 쳐요. | مينسو لا يعرف العزف على البيانو. | Minsu can't play the piano.
+? 시간이 없어요. 오늘 ___ 만나요. | 못 / 없 / 아니 | مانع يمنعنا: 못 만나요. | Something stops us: 못 만나요.
+? 저는 수영을 ___. 물이 무서워요. | 못해요 / 잘해요 / 좋아해요 | لا يعرف السباحة: 못해요. | He can't swim: 못해요.
+? 옆집 음악이 커요. 잠을 못 ___. | 자요 / 봐요 / 들어요 | بسبب الموسيقى لا ينام: 못 자요. | Because of the music he can't sleep: 못 자요.
+? – 같이 축구를 해요! – 미안해요. 다리가 아파요. ___. | 못 해요 / 해요 / 잘해요 | الألم يمنعه من اللعب: 못 해요. | The pain stops him from playing: 못 해요.
+? 돈이 없어요. 기타를 못 ___. | 사요 / 있어요 / 이에요 | بلا مال لا نشتري: 못 사요. | Without money we can't buy: 못 사요.
+? 배가 많이 아파요. 오늘은 매운 음식을 ___ 먹어요. | 못 / 자주 / 잘 | الطعام الحار يؤلمه: 못 먹어요. | Spicy food hurts him: 못 먹어요.
+# 자주, 가끔, 전혀 | كم مرة؟ | How often?
+rule | الترتيب من الأكثر: 항상 دائمًا، 자주 كثيرًا، 가끔 أحيانًا، 전혀 أبدًا. | From most to least: 항상 always, 자주 often, 가끔 sometimes, 전혀 never.
+rule | تأتي هذه الكلمات قبل الفعل: 영화를 자주 봐요. | These words come before the verb: 영화를 자주 봐요.
+rule | 전혀 تحتاج إلى نفي بعدها: 전혀 안 봐요. | 전혀 needs a “no” after it: 전혀 안 봐요.
+- 항상 | دائمًا | always
+- 자주 | كثيرًا، مرات كثيرة | often
+- 가끔 | أحيانًا | sometimes
+- 전혀 안 해요. | لا أفعل ذلك أبدًا. | I never do it.
+- 일주일에 두 번 | مرتان في الأسبوع | twice a week
+> 저는 가끔 만화를 읽어요. | أقرأ القصص المصوّرة أحيانًا. | I sometimes read comics.
+> 아버지는 영화를 전혀 안 봐요. | أبي لا يشاهد الأفلام أبدًا. | My father never watches films.
+? 저는 게임을 ___ 안 해요. | 전혀 / 언제 / 누구 | مع النفي التام: 전혀 안 해요. | With “not at all”: 전혀 안 해요.
+? 월요일, 수요일, 금요일, 토요일… 영화관에 ___ 가요. | 자주 / 전혀 / 안 | أربع مرات في الأسبوع: 자주. | Four times a week: 자주.
+? 일 년에 한두 번… 저는 ___ 등산을 해요. | 가끔 / 항상 / 전혀 | مرة أو مرتان في السنة: 가끔. | Once or twice a year: 가끔.
+? 저는 커피를 전혀 ___. | 안 마셔요 / 마셔요 / 좋아해요 | بعد 전혀 يأتي النفي: 안 마셔요. | After 전혀 comes a “no”: 안 마셔요.
+? 일주일에 두 ___ 수영을 해요. | 번 / 개 / 명 | نعدّ المرات بـ 번: 두 번. | Times are counted with 번: 두 번.
+? 민수 씨는 매일 일곱 시에 와요. ___ 일찍 와요. | 항상 / 전혀 / 가끔 | كل يوم: 항상. | Every day: 항상.
+
+@lesson R1 | 읽기: 우리 반의 취미 | نص للقراءة: هوايات صفّنا | Reading: Our class and its hobbies
+intro | لينا تكتب عن زملائها في دورة الكورية: لكل واحد هواية مختلفة. | Lina writes about the people in her Korean class: everyone has a different hobby.
+sum | قرأنا عن هوايات الصف، وتعلمنا أربعة جذور: 음، 악، 영، 화. | We read about the hobbies of the class and learned four roots: 음, 악, 영, 화.
+# 우리 반 친구들 | زملاء الصف | My classmates
+rule | لاحظ كيف تصف لينا كل زميل: الهواية أولًا، ثم كم مرة أو كيف. | See how Lina describes everyone: first the hobby, then how often or how well.
+rule | 우리 반 تعني «صفّنا»، و 친구들 جمع 친구. | 우리 반 means “our class”, and 친구들 is the plural of 친구.
+- 반 | صف (مجموعة الطلاب) | class (group of students)
+- 다 | كلّهم، كلّه | all, everyone
+- 매일 | كل يوم | every day
+- 목소리 | صوت (الإنسان) | voice
+> 우리 반 친구들은 취미가 다 달라요. | هوايات زملاء صفّي كلها مختلفة. | The people in my class all have different hobbies.
+> 오마르 씨는 축구를 좋아해요. 토요일마다 공원에서 공을 차요. | عمر يحب كرة القدم. يلعبها كل سبت في الحديقة العامة. | Omar likes football. He plays it in the park every Saturday.
+> 사라 씨는 매일 음악을 들어요. 목소리도 예뻐요. 노래를 잘 불러요. | سارة تسمع الموسيقى كل يوم. وصوتها جميل أيضًا. تغني جيدًا. | Sara listens to music every day. Her voice is lovely too. She sings well.
+> 칼리드 씨는 사진을 찍는 것을 좋아해요. 가끔 우리 사진도 찍어요. | خالد يحب التصوير. يصوّرنا نحن أيضًا أحيانًا. | Khalid likes taking photos. Sometimes he takes our photo too.
+> 저는 운동을 전혀 안 해요. 집에서 한국 드라마를 봐요. | أنا لا أمارس الرياضة أبدًا. أشاهد المسلسلات الكورية في البيت. | I never do any sport. I watch Korean series at home.
+> 우리는 금요일에 같이 영화를 봐요. 정말 재미있어요. | نشاهد فيلمًا معًا يوم الجمعة. الأمر ممتع حقًا. | On Friday we watch a film together. It is really fun.
+? 오마르 씨는 ___마다 축구를 해요. | 토요일 / 일요일 / 금요일 | في النص: 토요일마다. | In the text: 토요일마다.
+? 노래를 잘 부르는 사람은 ___ 씨예요. | 사라 / 오마르 / 칼리드 | سارة صوتها جميل وتغني جيدًا. | Sara has a lovely voice and sings well.
+? 칼리드 씨의 취미는 ___이에요. | 사진 / 수영 / 산책 | خالد يحب التقاط الصور. | Khalid likes taking photos.
+? 리나 씨는 운동을 ___ 안 해요. | 전혀 / 자주 / 매일 | قالت لينا: 전혀 안 해요. | Lina says: 전혀 안 해요.
+? 리나 씨는 집에서 ___를 봐요. | 드라마 / 축구 / 만화 | تشاهد المسلسلات الكورية: 드라마. | She watches Korean series: 드라마.
+? 금요일에는 같이 ___를 봐요. | 영화 / 드라마 / 농구 | يوم الجمعة يشاهدون فيلمًا معًا. | On Friday they watch a film together.
+# 말의 뿌리: 음·악·영·화 | جذور الكلمات | Word roots
+rule | كثير من الكلمات الكورية من مقاطع ثابتة المعنى، تشبه الجذور في العربية. | Many Korean words are built from syllables with a fixed meaning, a little like roots in Arabic.
+rule | إذا عرفت 음 (صوت) و 악 (موسيقى) فهمت 음악 بسهولة. | If you know 음 (sound) and 악 (music), 음악 is easy to understand.
+= 음 | صوت: 음악، 발음 | sound: 음악, 발음
+= 악 | موسيقى: 음악، 악기 | music: 음악, 악기
+= 영 | صورة تُعرض: 영화، 영상 | projected image: 영화, 영상
+= 화 | رسم: 만화، 화가 | picture: 만화, 화가
+- 발음 | نطق | pronunciation
+- 악기 | آلة موسيقية | musical instrument
+- 영상 | مقطع فيديو | video
+- 화가 | رسّام | painter
+> 피아노는 큰 악기예요. | البيانو آلة موسيقية كبيرة. | The piano is a big instrument.
+> 리나 씨는 한국어 발음이 좋아요. | نطق لينا بالكورية جيد. | Lina's Korean pronunciation is good.
+? 기타하고 피아노는 ___예요. | 악기 / 만화 / 영화 | الغيتار والبيانو آلتان موسيقيتان: 악기. | The guitar and the piano are instruments: 악기.
+? 이분은 그림을 그려요. ___예요. | 화가 / 가수 / 배우 | من يرسم اللوحات: 화가. | Someone who paints pictures: 화가.
+? 한국어 ___이 어려워요. 다시 한 번 말해 주세요. | 발음 / 악기 / 사진 | نطلب إعادة الكلام لصعوبة النطق: 발음. | We ask to hear it again because of the pronunciation: 발음.
+? 휴대폰으로 짧은 ___을 봐요. | 영상 / 음악 / 발음 | نشاهد مقطعًا قصيرًا على الهاتف: 영상. | We watch a short video on the phone: 영상.
+? “음악, 발음”의 “음”은 ___예요. | 소리 / 나라 / 머리 | 음 = صوت، أي 소리. | 음 = sound, that is 소리.
+? “만화, 화가”의 “화”는 ___이에요. | 그림 / 사람 / 이름 | 화 هنا = رسم، أي 그림. | Here 화 = picture, that is 그림.
+
+@lesson Q1 | 10과 복습 | مراجعة الوحدة 10 | Review: unit 10
+intro | مراجعة الهوايات والموسيقى والسينما، والتعبير عمّا نحبّ، والنفي بـ 안 و 못. | Review of hobbies, music and films, saying what we like, and saying no with 안 and 못.
+sum | راجعنا الوحدة 10. التالي: المدينة والطريق، والأدوات 에 و 에서 و 로، واقتراح شيء معًا. | Unit 10 reviewed. Next: the town and finding the way, the particles 에, 에서 and 로, and suggesting things.
+words
+# 뭐를 좋아해요? | ماذا تحب؟ | What do you like?
+rule | مع الاسم: 음악을 좋아해요. ومع الفعل: 음악을 듣는 것을 좋아해요. | With a noun: 음악을 좋아해요. With a verb: 음악을 듣는 것을 좋아해요.
+rule | 안 = لا أفعل، و 못 = لا أستطيع، و 전혀 يأتي معها النفي. | 안 = I don't, 못 = I can't, and 전혀 always goes with a “no”.
+- 춤을 추는 것을 좋아해요. | أحب الرقص. | I like dancing.
+- 노래를 잘 못 불러요. | لا أجيد الغناء. | I don't sing well.
+- 자주 산책을 해요. | أتمشّى كثيرًا. | I often take a walk.
+- 게임을 전혀 안 해요. | لا ألعب ألعاب الحاسوب أبدًا. | I never play computer games.
+> 저는 피아노를 치는 것을 좋아해요. | أحب العزف على البيانو. | I like playing the piano.
+> 오늘은 농구를 못 해요. | لا أستطيع لعب كرة السلة اليوم. | I can't play basketball today.
+? 저는 한국 음악___ 좋아해요. | 을 / 이 / 에 | مع 좋아해요: 음악을. | With 좋아해요: 음악을.
+? 저는 이 그림___ 좋아요. | 이 / 을 / 에 | مع 좋아요: 그림이. | With 좋아요: 그림이.
+? 유진 씨는 춤을 ___ 것을 좋아해요. | 추는 / 춰요 / 추다 | الجذع 추 + 는: 추는 것. | Stem 추 + 는: 추는 것.
+? 저는 드라마를 ___ 안 봐요. | 전혀 / 언제 / 누구 | النفي التام: 전혀 안 봐요. | Not at all: 전혀 안 봐요.
+? 팔이 아파요. 오늘은 테니스를 ___ 쳐요. | 못 / 잘 / 자주 | الألم يمنعه: 못 쳐요. | The pain stops him: 못 쳐요.
+? 소라 씨는 피아노를 잘 ___. | 쳐요 / 불러요 / 그려요 | البيانو مع 쳐요. | The piano goes with 쳐요.
+? 그 ___는 노래를 잘 불러요. | 가수 / 화가 / 영화 | من يغني: 가수. | Someone who sings: 가수.
+? – 취미가 뭐예요? – 사진을 ___ 것을 좋아해요. | 찍는 / 듣는 / 마시는 | نلتقط الصور: 사진을 찍는 것. | We take photos: 사진을 찍는 것.

@@ -1,0 +1,237 @@
+@unit 8 | التسوّق | Shopping
+
+@words W1 | المتاجر والدفع | Shops and paying
+가게 | متجر، دكّان | shop | 이 가게는 오전 열 시에 문을 열어요. | يفتح هذا المتجر في العاشرة صباحًا. | This shop opens at ten a.m. | 🏪
+시장 | سوق | market | 할머니는 아침에 시장에 가요. | تذهب جدتي إلى السوق صباحًا. | My grandmother goes to the market in the morning. | 🧺
+백화점 | متجر كبير متعدد الأقسام | department store | 그 백화점은 정말 커요. | ذلك المتجر الكبير ضخم حقًا. | That department store is really big. | 🏬
+편의점 | متجر صغير مفتوح ليلًا ونهارًا | convenience store | 우리 집 앞에 편의점이 있어요. | أمام بيتنا متجر صغير. | There is a convenience store in front of our house. | 🌙
+서점 | مكتبة لبيع الكتب | bookshop | 저는 서점에서 책을 사요. | أشتري الكتب من المكتبة. | I buy books at the bookshop. | 📚
+빵집 | مخبز | bakery | 이 빵집은 케이크가 맛있어요. | الكعك في هذا المخبز لذيذ. | The cakes at this bakery are delicious. | 🥐
+돈 | مال، نقود | money | 지갑에 돈이 없어요. | لا نقود في المحفظة. | There is no money in my wallet. | 💰
+카드 | بطاقة | card | 저는 카드로 계산해요. | أدفع بالبطاقة. | I pay by card. | 💳
+점원 | بائع، بائعة في متجر | shop assistant | 이 가게 점원은 아주 친절해요. | بائع هذا المتجر لطيف جدًا. | The assistant in this shop is very kind. | 🙋
+영수증 | إيصال، فاتورة | receipt | 영수증은 여기 있어요. | الإيصال هنا. | Here is your receipt. | 🧾
+비싸요 | غالٍ (비싸다) | expensive (비싸다) | 이 시계는 너무 비싸요. | هذه الساعة غالية جدًا. | This watch is too expensive. | 💎
+싸요 | رخيص (싸다) | cheap (싸다) | 시장은 과일이 싸요. | الفاكهة رخيصة في السوق. | Fruit is cheap at the market. | 🏷️
+* 저는 매일 아침 {빵집}에 가요. | أذهب إلى المخبز كل صباح. | I go to the bakery every morning.
+* {편의점}은 밤에도 문을 열어요. | المتجر الصغير يفتح ليلًا أيضًا. | The convenience store is open at night too.
+* {영수증} 좀 주세요. | الإيصال من فضلك. | The receipt, please.
+* 저 가방은 예뻐요. 그런데 {비싸요}. | تلك الحقيبة جميلة، لكنها غالية. | That bag is pretty. But it's expensive.
+* 저는 {돈}이 없어요. 카드가 있어요. | ليس معي نقود. معي بطاقة. | I have no money. I have a card.
+* 우리는 토요일에 {시장}에서 만나요. | نلتقي في السوق يوم السبت. | We're meeting at the market on Saturday.
+
+@lesson S1 | 가게에서 | في المتجر | In a shop
+intro | ندخل متجرًا كوريًا: البائع يسألنا عمّا نريد، ونسأله عن لون آخر، ثم ندفع نقدًا أو بالبطاقة. | We go into a Korean shop: the assistant asks what we are looking for, we ask for another colour, then pay by card or in cash.
+sum | نسأل: 우산 있어요? وإن كنا نتفرّج فقط: 그냥 구경해요. وعند الدفع: 카드 돼요? | We ask 우산 있어요? If we're just looking: 그냥 구경해요. And to pay: 카드 돼요?
+# 뭐 찾으세요? | عمّ تبحث؟ | What are you looking for?
+rule | البائع يسأل: 뭐 찾으세요? ونجيب باسم الشيء ثم 있어요?: 우산 있어요? | The assistant asks 뭐 찾으세요? Answer with the thing and 있어요?: 우산 있어요?
+rule | إن كنت تتفرّج فقط فقل: 그냥 구경해요. | If you are only looking around, say: 그냥 구경해요.
+rule | لا يعجبك اللون؟ 다른 색 있어요? (هل يوجد لون آخر؟) | You don't like the colour? 다른 색 있어요? (do you have another colour?)
+- 뭐 찾으세요? | عمّ تبحث؟ | What are you looking for?
+- 우산 있어요? | هل عندكم مظلات؟ | Do you have umbrellas?
+- 그냥 구경해요. | أتفرّج فقط. | I'm just looking.
+- 다른 색 있어요? | هل يوجد لون آخر؟ | Do you have another colour?
+- 이거 주세요. | سآخذ هذا. | I'll take this one.
+> 저기요, 이 가방 다른 색 있어요? | عفوًا، هل توجد هذه الحقيبة بلون آخر؟ | Excuse me, do you have this bag in another colour?
+> 저는 그냥 구경해요. 감사합니다. | أتفرّج فقط. شكرًا. | I'm just looking. Thank you.
+? – 뭐 ___? – 우산 있어요? | 찾으세요 / 계세요 / 지내세요 | سؤال البائع: 뭐 찾으세요? | The assistant's question: 뭐 찾으세요?
+? – 뭐 찾으세요? – 그냥 ___. | 구경해요 / 비싸요 / 추워요 | نتفرّج فقط: 구경해요. | We're just looking: 구경해요.
+? – 가방 있어요? – 네, 여기 ___. | 있어요 / 없어요 / 왔어요 | الجواب نعم، إذن: 있어요. | The answer is yes, so: 있어요.
+? 저는 빨간색을 안 좋아해요. ___ 색 있어요? | 다른 / 몇 / 누구 | لون آخر: 다른 색. | Another colour: 다른 색.
+? 책을 사요. ___에 가요. | 서점 / 빵집 / 식당 | الكتب في المكتبة: 서점. | Books are at the bookshop: 서점.
+? 케이크를 사요. ___에 가요. | 빵집 / 서점 / 학교 | الكعك في المخبز: 빵집. | Cakes are at the bakery: 빵집.
+# 카드 돼요? | هل تقبلون البطاقة؟ | Do you take cards?
+rule | نسأل قبل الدفع: 카드 돼요? والجواب: 네, 돼요 أو 아니요, 안 돼요. | Before paying ask: 카드 돼요? The answer: 네, 돼요 or 아니요, 안 돼요.
+rule | طريقة الدفع مع (으)로: 카드로 (بالبطاقة)، 현금으로 (نقدًا). | The way you pay takes (으)로: 카드로 (by card), 현금으로 (in cash).
+rule | البائع يسأل أيضًا عن الكيس: 봉투 필요하세요? (هل تحتاج كيسًا؟) | You are also asked about a bag: 봉투 필요하세요? (do you need a bag?)
+- 카드 돼요? | هل تقبلون البطاقة؟ | Do you take cards?
+- 네, 돼요. | نعم، نقبلها. | Yes, we do.
+- 현금으로 계산해요. | أدفع نقدًا. | I pay in cash.
+- 영수증 드릴까요? | هل تريد الإيصال؟ | Would you like the receipt?
+- 봉투 필요하세요? | هل تحتاج كيسًا؟ | Do you need a bag?
+> 저는 편의점에서 카드로 계산해요. | أدفع بالبطاقة في المتجر الصغير. | I pay by card at the convenience store.
+> 봉투하고 영수증 좀 주세요. | الكيس والإيصال من فضلك. | A bag and the receipt, please.
+? – 카드 ___? – 네, 돼요. | 돼요 / 가요 / 봐요 | نسأل عن الدفع بالبطاقة: 카드 돼요? | We ask about paying by card: 카드 돼요?
+? 저는 카드가 없어요. ___으로 계산해요. | 현금 / 영수증 / 시장 | بلا بطاقة ندفع نقدًا: 현금. | With no card we pay in cash: 현금.
+? – ___ 드릴까요? – 네, 영수증 주세요. | 영수증 / 메뉴 / 현금 | السؤال عن الإيصال: 영수증. | The question is about the receipt: 영수증.
+? – 봉투 필요하세요? – 아니요, ___. | 괜찮아요 / 필요해요 / 주세요 | لا نحتاجه: 괜찮아요. | We don't need one: 괜찮아요.
+? 저는 카드___ 계산해요. | 로 / 으로 / 가 | آخر 카드 حركة: 로. | 카드 ends in a vowel: 로.
+? 이 시계는 오백만 원이에요. 정말 ___. | 비싸요 / 싸요 / 작아요 | خمسة ملايين وون: غالٍ، 비싸요. | Five million won is expensive: 비싸요.
+
+@words W2 | في السوق | At the market
+과일 | فاكهة | fruit | 저는 매일 과일을 먹어요. | آكل الفاكهة كل يوم. | I eat fruit every day. | 🍓
+채소 | خضار | vegetables | 이 가게는 채소가 아주 좋아요. | الخضار في هذا المتجر جيدة جدًا. | The vegetables in this shop are very good. | 🥬
+사과 | تفاح | apple | 사과 세 개 주세요. | ثلاث تفاحات من فضلك. | Three apples, please. | 🍎
+바나나 | موز | banana | 우리 아이는 바나나를 좋아해요. | طفلنا يحبّ الموز. | Our child likes bananas. | 🍌
+포도 | عنب | grapes | 이 포도는 정말 맛있어요. | هذا العنب لذيذ جدًا. | These grapes are really delicious. | 🍇
+수박 | بطيخ | watermelon | 수박 하나에 얼마예요? | بكم البطيخة الواحدة؟ | How much is one watermelon? | 🍉
+토마토 | طماطم، بندورة | tomato | 비빔밥에 토마토가 없어요. | لا توجد طماطم في البيبيمباب. | There are no tomatoes in bibimbap. | 🍅
+감자 | بطاطا | potato | 감자가 한 상자 있어요. | يوجد صندوق بطاطا. | There is a box of potatoes. | 🥔
+봉지 | كيس صغير | bag, packet | 포도 한 봉지에 오천 원이에요. | كيس العنب بخمسة آلاف وون. | A bag of grapes is five thousand won. | 🛍️
+상자 | صندوق، علبة | box | 이 상자에 사과가 스무 개 있어요. | في هذا الصندوق عشرون تفاحة. | There are twenty apples in this box. | 📦
+사요 | يشتري (사다) | buy (사다) | 어머니는 시장에서 채소를 사요. | تشتري أمي الخضار من السوق. | My mother buys vegetables at the market. | 🛒
+많이 | كثيرًا | a lot, much | 저는 과일을 많이 먹어요. | آكل الفاكهة كثيرًا. | I eat a lot of fruit. | ➕
+* {토마토} 한 봉지하고 감자 주세요. | كيس طماطم وبطاطا من فضلك. | A bag of tomatoes and some potatoes, please.
+* 이 {수박}은 너무 비싸요. | هذه البطيخة غالية جدًا. | This watermelon is too expensive.
+* 칼리드 씨는 서점에서 사전을 {사요}. | خالد يشتري قاموسًا من المكتبة. | Khalid is buying a dictionary at the bookshop.
+* 시장에 사람이 {많이} 와요. | يأتي كثير من الناس إلى السوق. | A lot of people come to the market.
+* 바나나 한 {상자}에 얼마예요? | بكم صندوق الموز؟ | How much is a box of bananas?
+* 저는 아침에 {사과}를 하나 먹어요. | آكل تفاحة صباحًا. | I eat an apple in the morning.
+
+@lesson S2 | 한글: 외래어와 이름 | كلمات أجنبية وأسماء | Loanwords and names
+intro | في الكورية كلمات إنجليزية كثيرة مكتوبة بـ 한글. إذا عرفت الطريقة قرأتها فورًا، وكتبت اسمك أيضًا. | Korean has many English words written in 한글. Once you know the trick you can read them at once, and write your own name too.
+sum | صوت f يصير ㅍ، وصوت v يصير ㅂ، والحرف الزائد يأخذ ㅡ: 버스. وأسماؤنا: 무함마드، 파티마. | The sound f becomes ㅍ, v becomes ㅂ, and a lone consonant takes ㅡ: 버스. Our names: 무함마드, 파티마.
+# 버스, 커피, 피자 | كلمات من الإنجليزية | Words from English
+rule | لا يوجد f ولا v في الكورية: f تصير ㅍ (커피)، و v تصير ㅂ (텔레비전). | Korean has no f and no v: f becomes ㅍ (커피) and v becomes ㅂ (텔레비전).
+rule | الحرف الساكن وحده لا يكفي، فنضيف ㅡ: bus = 버스. | A consonant can't stand alone, so we add ㅡ: bus = 버스.
+rule | صوت z يصير ㅈ: pizza = 피자. | The sound z becomes ㅈ: pizza = 피자.
+= ㅍ | مكان f: coffee = 커피 | for f: coffee = 커피
+= ㅂ | مكان v: television = 텔레비전 | for v: television = 텔레비전
+- 피자 | بيتزا | pizza
+- 컴퓨터 | حاسوب | computer
+- 아이스크림 | مثلّجات، آيس كريم | ice cream
+- 택시 | سيارة أجرة، تاكسي | taxi
+> 우리 회사는 컴퓨터가 많아요. | في شركتنا حواسيب كثيرة. | Our company has a lot of computers.
+> 저는 초콜릿 아이스크림을 좋아해요. | أحبّ مثلّجات الشوكولاتة. | I like chocolate ice cream.
+? ___자 🍕 | 피 / 비 / 치 | البيتزا: 피자. | Pizza: 피자.
+? 버___ 🚌 | 스 / 슈 / 소 | الحافلة: 버스، مع ㅡ في الآخر. | Bus: 버스, with ㅡ at the end.
+? 컴퓨___ 💻 | 터 / 더 / 토 | الحاسوب: 컴퓨터. | The computer: 컴퓨터.
+? 텔레___전 📺 | 비 / 피 / 미 | صوت v يصير ㅂ: 텔레비전. | The sound v becomes ㅂ: 텔레비전.
+? 아이스크___ 🍦 | 림 / 린 / 링 | المثلّجات: 아이스크림. | Ice cream: 아이스크림.
+? ___시 🚕 | 택 / 댁 / 탁 | التاكسي: 택시. | Taxi: 택시.
+# 제 이름은 한글로 뭐예요? | اسمي بالكورية | My name in 한글
+rule | قسّم اسمك إلى مقاطع واكتب كل مقطع كما تسمعه: فاطمة = 파티마، نور = 누르. | Cut your name into syllables and write each as you hear it: Fatima = 파티마, Nur = 누르.
+rule | ح و هـ تصيران ㅎ، و ق تصير غالبًا ㅋ، أما ع فتسقط ونكتب الحركة وحدها: 오마르. | Both Arabic h sounds become ㅎ, q is usually ㅋ, and the ayn drops out, leaving its vowel: 오마르.
+rule | الدال في آخر الاسم تصير 드: خالد = 칼리드. | A d at the end of a name becomes 드: Khalid = 칼리드.
+= 무함마드 | محمد | Muhammad
+= 아흐메드 | أحمد | Ahmed
+= 파티마 | فاطمة | Fatima
+- 프랑스 | فرنسا | France
+- 캐나다 | كندا | Canada
+- 스페인 | إسبانيا | Spain
+> 제 형 이름은 무함마드예요. | اسم أخي الأكبر محمد. | My older brother's name is Muhammad.
+> 파티마 씨는 프랑스에서 왔어요. | فاطمة من فرنسا. | Fatima is from France.
+? 제 이름은 무함마___예요. | 드 / 도 / 디 | الدال في آخر الاسم: 드. | The d at the end: 드.
+? ___티마 씨, 안녕하세요. | 파 / 바 / 하 | الفاء تصير ㅍ: 파티마. | The f becomes ㅍ: 파티마.
+? 우리 언니 이름은 누___예요. | 르 / 라 / 리 | الراء في آخر نور: 르. | The r at the end of Nur: 르.
+? 아___메드 씨는 엔지니어예요. | 흐 / 으 / 크 | الحاء تصير ㅎ: 아흐메드. | The h of Ahmed becomes ㅎ: 아흐메드.
+? ___랑스에서 왔어요. | 프 / 브 / 흐 | فرنسا: 프랑스، لأن f تصير ㅍ. | France: 프랑스, because f becomes ㅍ.
+? 저는 캐나___ 사람이에요. | 다 / 타 / 라 | كندا: 캐나다. | Canada: 캐나다.
+# 거리의 글자 | لافتات الشارع | Signs in the street
+rule | هذه الكلمات تراها كل يوم في شوارع سيول، فاحفظ شكلها. | You will see these words in the streets of Seoul every day, so learn their shape.
+rule | الباب: 입구 للدخول و 출구 للخروج. | Doors: 입구 is the way in, 출구 the way out.
+- 입구 | مدخل (ipgu) | entrance (ipgu)
+- 출구 | مخرج (chulgu) | exit (chulgu)
+- 화장실 | مرحاض، حمّام (hwajangsil) | toilet (hwajangsil)
+- 약국 | صيدلية (yakguk) | pharmacy (yakguk)
+- 은행 | مصرف، بنك (eunhaeng) | bank (eunhaeng)
+- 지하철 | مترو (jihacheol) | underground (jihacheol)
+> 화장실은 저기 출구 옆에 있어요. | المرحاض هناك بجانب المخرج. | The toilet is over there, next to the exit.
+> 은행은 네 시까지 문을 열어요. | المصرف مفتوح حتى الرابعة. | The bank is open until four.
+? 머리가 아파요. ___에 가요. 💊 | 약국 / 은행 / 출구 | الدواء في الصيدلية: 약국. | Medicine is at the pharmacy: 약국.
+? 돈이 없어요. ___에 가요. 🏦 | 은행 / 약국 / 화장실 | المال في المصرف: 은행. | Money is at the bank: 은행.
+? 손을 씻어요. ___에 가요. 🚻 | 화장실 / 은행 / 입구 | نغسل أيدينا في 화장실. | We wash our hands in the 화장실.
+? 저는 집에 가요. ___을 타요. 🚇 | 지하철 / 약국 / 화장실 | نركب المترو: 지하철. | We take the underground: 지하철.
+? 여기로 들어가요. 여기는 ___예요. | 입구 / 출구 / 가구 | للدخول: 입구. | To go in: 입구.
+? 여기로 나가요. 여기는 ___예요. | 출구 / 입구 / 가구 | للخروج: 출구. | To go out: 출구.
+
+@lesson G1 | 얼마예요? | السعر | How much is it?
+intro | الأسعار في كوريا بالآلاف، لأن الوون عملة صغيرة. نتعلّم 백 و 천 و 만 ثم نسأل عن سعر أي شيء. | Prices in Korea run to thousands, because one won is worth very little. We learn 백, 천 and 만, then ask the price of anything.
+sum | نسأل: 이거 얼마예요? ونقول السعر بـ 백 و 천 و 만 ثم 원. ولكل كيس: 한 봉지에 오천 원. | We ask 이거 얼마예요? and give prices with 백, 천, 만 and 원. Per bag: 한 봉지에 오천 원.
+# 오천 원이에요 | مئات وآلاف | Hundreds and thousands
+rule | 백 = 100، 천 = 1,000، 만 = 10,000. ثم اسم العملة: 원. | 백 = 100, 천 = 1,000, 만 = 10,000. Then the currency: 원.
+rule | الأسعار من 일، 이، 삼: 삼천 원، 오천 원. ونقول 천 원 بلا 일. | Prices use the 일, 이, 삼 set: 삼천 원, 오천 원. A thousand is just 천 원, without 일.
+rule | انتبه: عشرة آلاف لها كلمة خاصة 만، لا «عشر 천»: 만 원، 이만 원. | Careful: ten thousand has its own word, 만, not “ten 천”: 만 원, 이만 원.
+- 얼마예요? | بكم؟ | How much is it?
+- 천 원이에요. | بألف وون. | It's 1,000 won.
+- 삼천오백 원이에요. | بثلاثة آلاف وخمسمئة وون. | It's 3,500 won.
+- 만 이천 원이에요. | باثني عشر ألف وون. | It's 12,000 won.
+- 이만 원이에요. | بعشرين ألف وون. | It's 20,000 won.
+> 이 책은 만 오천 원이에요. | هذا الكتاب بخمسة عشر ألف وون. | This book is 15,000 won.
+> 커피 한 잔에 사천 원이에요. | فنجان القهوة بأربعة آلاف وون. | A cup of coffee is 4,000 won.
+? – 이거 ___예요? – 오천 원이에요. | 얼마 / 누구 / 어디 | نسأل عن السعر: 얼마예요? | We ask the price: 얼마예요?
+? 천 원, 이천 원, ___ 원 | 삼천 / 세천 / 셋천 | الآلاف من 일، 이، 삼: 삼천. | Thousands use the 일, 이, 삼 set: 삼천.
+? 팔천 원, 구천 원, ___ 원 | 만 / 십천 / 백천 | بعد 9,000 كلمة خاصة: 만. | After 9,000 there is a special word: 만.
+? 백, 천, ___ | 만 / 십 / 구 | 100 ثم 1,000 ثم 10,000: 만. | 100, 1,000, then 10,000: 만.
+? 이 빵은 이천 ___이에요. | 원 / 시 / 명 | العملة الكورية: 원. | The Korean currency: 원.
+? 커피는 사천 원, 빵은 이천 원이에요. 모두 ___ 원이에요. | 육천 / 팔천 / 오천 | 4,000 + 2,000 = 6,000: 육천. | 4,000 + 2,000 = 6,000: 육천.
+# 이 사과 얼마예요? | نسأل ونساوم | Asking about a price
+rule | نشير إلى الشيء بـ 이، 그، 저 قبل اسمه: 이 사과 얼마예요? | Point with 이, 그, 저 before the noun: 이 사과 얼마예요?
+rule | «لكل واحد» نقولها بـ 에: 한 개에 천 원، 한 봉지에 오천 원. | “Each, per” is 에: 한 개에 천 원, 한 봉지에 오천 원.
+rule | في السوق يمكن أن تطلب بلطف: 좀 싸게 주세요 (بسعر أرخص). | At a market you may ask kindly: 좀 싸게 주세요 (a bit cheaper, please).
+- 이 사과 얼마예요? | بكم هذا التفاح؟ | How much are these apples?
+- 한 개에 천 원이에요. | الواحدة بألف وون. | They are 1,000 won each.
+- 너무 비싸요. | هذا غالٍ جدًا. | It's too expensive.
+- 좀 싸게 주세요. | بسعر أرخص قليلًا من فضلك. | A bit cheaper, please.
+- 감자 있어요? | هل عندكم بطاطا؟ | Do you have potatoes?
+> 저 노란색 가방 얼마예요? | بكم تلك الحقيبة الصفراء؟ | How much is that yellow bag?
+> 바나나 두 봉지에 육천 원이에요. | كيسا الموز بستة آلاف وون. | Two bags of bananas are 6,000 won.
+? ___ 포도 얼마예요? | 이 / 이거 / 이게 | قبل الاسم: 이 포도. | Before a noun: 이 포도.
+? 감자 한 ___에 사천 원이에요. | 봉지 / 명 / 잔 | البطاطا في كيس: 봉지. | Potatoes come in a bag: 봉지.
+? – 수박 있어요? – 죄송합니다, 수박은 ___. | 없어요 / 있어요 / 많아요 | البائع يعتذر، إذن لا يوجد: 없어요. | The seller says sorry, so there is none: 없어요.
+? 너무 비싸요. 좀 ___ 주세요. | 싸게 / 비싸게 / 맵게 | نطلب سعرًا أرخص: 싸게. | We ask for a lower price: 싸게.
+? 가방이 멀리 있어요. “___ 가방 얼마예요?” | 저 / 이 / 저거 | بعيد عنا وقبل اسم: 저 가방. | Far from us and before a noun: 저 가방.
+? 토마토 한 개___ 천 원이에요. | 에 / 를 / 부터 | «لكل واحدة»: 한 개에. | “Each”: 한 개에.
+
+@lesson R1 | 읽기: 시장에서 | نص للقراءة: في السوق | Reading: At the market
+intro | نور تشتري الفاكهة من سوق قديم في سيول، والبائعة لطيفة. كم تدفع نور في النهاية؟ | Nur is buying fruit at an old market in Seoul, and the seller is kind. How much does Nur pay in the end?
+sum | تابعنا نور في السوق، وصرنا نسأل عن المجموع ونطلب واحدة فقط: 하나만 주세요. | We followed Nur at the market and can now ask for the total, or for just one: 하나만 주세요.
+# 과일 가게 | دكّان الفاكهة | The fruit stall
+rule | اكتب سعر كل شيء وأنت تقرأ، ثم اجمع. | Note down each price as you read, then add them up.
+rule | في النهاية تعطي البائعة نور هدية صغيرة: 귤 (يوسفي). | At the end the seller gives Nur a small present: 귤 (a tangerine).
+- 귤 | يوسفي، مندلينا | tangerine
+- 모두 얼마예요? | كم المجموع؟ | How much is it altogether?
+- 하나 드세요. | تفضّل، كُل واحدة. | Have one.
+- 하나에 | الواحدة بـ | for one, each
+> 주인: “어서 오세요! 오늘 수박이 아주 맛있어요.” | البائعة: أهلًا! البطيخ لذيذ جدًا اليوم. | Seller: Welcome! The watermelon is delicious today.
+> 누르: “수박은 하나에 얼마예요?” | نور: بكم البطيخة؟ | Nur: How much is one watermelon?
+> 주인: “만 팔천 원이에요.” | البائعة: بثمانية عشر ألف وون. | Seller: It's 18,000 won.
+> 누르: “조금 비싸요. 이 사과는 얼마예요?” | نور: غالية قليلًا. وبكم هذا التفاح؟ | Nur: That's a bit expensive. How much are these apples?
+> 주인: “한 봉지에 오천 원이에요. 여섯 개 있어요.” | البائعة: الكيس بخمسة آلاف. فيه ست حبّات. | Seller: 5,000 won a bag. There are six in it.
+> 누르: “그럼 두 봉지 주세요. 바나나도 주세요.” | نور: إذن كيسين من فضلك. والموز أيضًا. | Nur: Then two bags, please. And some bananas.
+> 주인: “바나나는 삼천 원이에요. 귤도 하나 드세요!” | البائعة: الموز بثلاثة آلاف. وتفضّلي يوسفية أيضًا! | Seller: The bananas are 3,000 won. And have a tangerine!
+> 누르: “와, 감사합니다! 카드 돼요?” | نور: شكرًا جزيلًا! هل تقبلين البطاقة؟ | Nur: Oh, thank you! Do you take cards?
+? 수박은 하나에 ___ 원이에요. | 만 팔천 / 오천 / 삼천 | البطيخة بـ 18,000 وون. | A watermelon is 18,000 won.
+? 누르 씨는 ___을 안 사요. 조금 비싸요. | 수박 / 사과 / 바나나 | البطيخ غالٍ على نور. | The watermelon is too expensive for Nur.
+? 사과 한 봉지에 사과가 ___ 개 있어요. | 여섯 / 다섯 / 두 | في الكيس ست تفاحات. | There are six apples in a bag.
+? 누르 씨는 사과를 ___ 봉지 사요. | 두 / 한 / 세 | تشتري نور كيسين. | Nur buys two bags.
+? 사과하고 바나나는 모두 ___ 원이에요. | 만 삼천 / 팔천 / 만 팔천 | 5,000 + 5,000 + 3,000 = 13,000. | 5,000 + 5,000 + 3,000 = 13,000.
+? 누르 씨는 귤을 ___ 받아요. | 하나 / 많이 / 두 개 | البائعة تعطيها واحدة. | The seller gives her one.
+# 하나만 주세요 | واحدة فقط من فضلك | Just one, please
+rule | نسأل عن المجموع: 모두 얼마예요? | To ask for the total: 모두 얼마예요?
+rule | 만 بعد العدد أو الاسم تعني «فقط»: 하나만، 물만. ولا علاقة لها بـ 만 = 10,000. | 만 after a number or noun means “only”: 하나만, 물만. It is not the 만 that means 10,000.
+rule | ننادي صاحب المتجر بأدب: 사장님. وعند الخروج نقول: 많이 파세요 (بالتوفيق في البيع). | Call the shop owner 사장님, politely. On leaving you can say 많이 파세요 (good luck with your sales).
+- 하나만 주세요. | واحدة فقط من فضلك. | Just one, please.
+- 하나 더 주세요. | واحدة أخرى من فضلك. | One more, please.
+- 잘 먹겠습니다. | شكرًا على الطعام (قبل الأكل). | Thank you for the food (before eating).
+- 많이 파세요. | بالتوفيق في البيع. | Good luck with your sales.
+> 사장님, 토마토는 한 봉지만 주세요. | كيس طماطم واحد فقط من فضلك. | Just one bag of tomatoes, please.
+> 감자하고 채소 모두 얼마예요? | كم سعر البطاطا والخضار معًا؟ | How much are the potatoes and vegetables altogether?
+? – ___ 얼마예요? – 사과하고 포도, 만 원이에요. | 모두 / 누구 / 많이 | نسأل عن المجموع: 모두. | We ask for the total: 모두.
+? – 두 개 드릴까요? – 아니요, 하나___ 주세요. | 만 / 도 / 에 | واحدة فقط: 하나만. | Only one: 하나만.
+? 이 빵은 정말 맛있어요. 하나 ___ 주세요. | 더 / 몇 / 안 | نريد واحدة أخرى: 하나 더. | We want another one: 하나 더.
+? 가게에서 나가요. “많이 ___!” | 파세요 / 주무세요 / 계세요 | نتمنّى للبائع بيعًا جيدًا: 많이 파세요. | We wish the seller good sales: 많이 파세요.
+? 귤을 받아요. 지금 먹어요. “___!” | 잘 먹겠습니다 / 안녕히 주무세요 / 어서 오세요 | قبل الأكل نقول: 잘 먹겠습니다. | Before eating we say: 잘 먹겠습니다.
+? ___, 이 채소 얼마예요? | 사장님 / 손님 / 영수증 | ننادي صاحب المتجر: 사장님. | We call the shop owner: 사장님.
+
+@lesson Q1 | 8과 복습 | مراجعة الوحدة 8 | Review: unit 8
+intro | مراجعة المتاجر والأسعار والفاكهة والدفع والكلمات الأجنبية ولافتات الشارع. | Review of shops, prices, fruit, paying, loanwords and street signs.
+sum | راجعنا الوحدة 8، وصرنا نقرأ 한글 كله. التالي: البيت والأثاث، وأين يوجد كل شيء. | Unit 8 reviewed, and we can now read all of 한글. Next: house and furniture, and where each thing is.
+words
+# 이거 얼마예요? | بكم هذا؟ | How much is this?
+rule | الأسعار من 일، 이، 삼 مع 백 و 천 و 만: 만 오천 원. | Prices use the 일, 이, 삼 set with 백, 천, 만: 만 오천 원.
+rule | لكل كيس 한 봉지에، وفقط 하나만، وبالبطاقة 카드로. | Per bag 한 봉지에, only one 하나만, by card 카드로.
+- 다른 색 있어요? | هل يوجد لون آخر؟ | Do you have another colour?
+- 카드 돼요? | هل تقبلون البطاقة؟ | Do you take cards?
+- 너무 비싸요. | هذا غالٍ جدًا. | It's too expensive.
+- 모두 얼마예요? | كم المجموع؟ | How much is it altogether?
+> 이 우산은 구천 원이에요. | هذه المظلة بتسعة آلاف وون. | This umbrella is 9,000 won.
+> 저는 시장에서 과일을 많이 사요. | أشتري فاكهة كثيرة من السوق. | I buy a lot of fruit at the market.
+? – 이 수박 ___예요? – 만 오천 원이에요. | 얼마 / 누구 / 몇 | نسأل عن السعر: 얼마예요? | We ask the price: 얼마예요?
+? 구천 원, ___ 원, 만 천 원 | 만 / 십천 / 백 | عشرة آلاف: 만. | Ten thousand: 만.
+? ___ 사과 한 봉지 주세요. | 이 / 이거 / 이게 | قبل الاسم: 이 사과. | Before a noun: 이 사과.
+? 이 가방은 백만 원이에요. 너무 ___. | 비싸요 / 싸요 / 많이 | مليون وون: غالٍ، 비싸요. | A million won is expensive: 비싸요.
+? 저는 현금___ 계산해요. | 으로 / 로 / 를 | آخر 현금 حرف ساكن: 으로. | 현금 ends in a consonant: 으로.
+? 책을 사요. ___에 가요. | 서점 / 빵집 / 식당 | الكتب في المكتبة: 서점. | Books are at the bookshop: 서점.
+? 머리가 아파요. ___에 가요. 💊 | 약국 / 은행 / 서점 | الدواء في الصيدلية: 약국. | Medicine is at the pharmacy: 약국.
+? 텔레___전 📺 | 비 / 피 / 미 | صوت v يصير ㅂ: 텔레비전. | The sound v becomes ㅂ: 텔레비전.

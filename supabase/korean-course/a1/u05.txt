@@ -1,0 +1,241 @@
+@unit 5 | عملي ويومي | My job and my day
+
+@words W1 | مهن وأماكن عمل | Jobs and workplaces
+의사 | طبيب، طبيبة | doctor | 우리 어머니는 의사예요. | أمي طبيبة. | My mother is a doctor. | 🩺
+간호사 | ممرّض، ممرّضة | nurse | 지은 씨는 간호사예요. | جيئون ممرّضة. | Jieun is a nurse. | 💉
+회사원 | موظّف في شركة | office worker | 저는 회사원이에요. | أنا موظّف في شركة. | I'm an office worker. | 👔
+요리사 | طبّاخ، طاهٍ | cook, chef | 하준 씨는 요리사예요. | هاجون طبّاخ. | Hajun is a cook. | 👨‍🍳
+경찰관 | شرطي، شرطية | police officer | 우리 삼촌은 경찰관이에요. | عمّي شرطي. | My uncle is a police officer. | 👮
+농부 | مزارع، فلّاح | farmer | 우리 할아버지는 농부예요. | جدّي مزارع. | My grandfather is a farmer. | 🧑‍🌾
+변호사 | محامٍ، محامية | lawyer | 유진 씨는 변호사예요. | يوجين محامية. | Yujin is a lawyer. | ⚖️
+엔지니어 | مهندس، مهندسة | engineer | 오마르 씨는 엔지니어예요. | عمر مهندس. | Omar is an engineer. | 👷
+주부 | ربّة منزل | homemaker | 우리 언니는 주부예요. | أختي الكبرى ربّة منزل. | My older sister is a homemaker. | 🏡
+대학생 | طالب جامعي، طالبة جامعية | university student | 제 동생은 대학생이에요. | أخي الأصغر طالب جامعي. | My younger brother is a university student. | 🎓
+회사 | شركة | company | 저는 아침에 회사에 가요. | أذهب إلى الشركة صباحًا. | I go to the office in the morning. | 🏢
+학교 | مدرسة | school | 우리 학교는 정말 커요. | مدرستنا كبيرة جدًا. | Our school is really big. | 🏫
+* 우리 아버지는 {의사}가 아니에요. | أبي ليس طبيبًا. | My father is not a doctor.
+* 누르 씨는 {대학생}이에요. 한국어를 배워요. | نور طالبة جامعية. تتعلّم الكورية. | Nur is a university student. She is learning Korean.
+* 제 친구는 {학교}에서 일해요. | صديقي يعمل في مدرسة. | My friend works at a school.
+* 우리 {회사}는 서울에 있어요. | شركتنا في سيول. | Our company is in Seoul.
+* 유진 씨 할머니는 {주부}예요. | جدة يوجين ربّة منزل. | Yujin's grandmother is a homemaker.
+* 칼리드 씨는 {변호사}예요. 정말 바빠요. | خالد محامٍ. هو مشغول جدًا. | Khalid is a lawyer. He is really busy.
+
+@lesson S1 | 무슨 일을 하세요? | ما عملك؟ | What do you do?
+intro | نتعرّف إلى شخص جديد فنسأل عن عمله ومكان عمله، ثم نقول كيف نجد عملنا: متعب؟ ممتع؟ | We meet someone new and ask what they do and where they work, then say how we find our own job: hard or fun?
+sum | السؤال: 무슨 일을 하세요? والجواب: 저는 회사원이에요. ونسأل عن العمل: 일이 어때요? | The question: 무슨 일을 하세요? The answer: 저는 회사원이에요. How is it? 일이 어때요?
+# 저는 회사원이에요 | أنا موظّف | I'm an office worker
+rule | نسأل بأدب: 무슨 일을 하세요? (ماذا تعمل؟) ونجيب بالمهنة مع 이에요 أو 예요. | Ask politely: 무슨 일을 하세요? Answer with your job and 이에요 or 예요.
+rule | عن مكان العمل: 어디에서 일하세요? والجواب: 학교에서 일해요. | About the workplace: 어디에서 일하세요? Answer: 학교에서 일해요.
+rule | السؤال المؤدّب عن المهنة: 의사세요? وبعد حرف ساكن: 학생이세요? | A polite question about a job: 의사세요? After a consonant: 학생이세요?
+- 무슨 일을 하세요? | ما عملك؟ | What do you do?
+- 저는 요리사예요. | أنا طبّاخ. | I'm a cook.
+- 어디에서 일하세요? | أين تعمل؟ | Where do you work?
+- 병원에서 일해요. | أعمل في مستشفى. | I work in a hospital.
+- 학생이세요? | هل أنت طالب؟ (باحترام) | Are you a student? (polite)
+> 우리 누나는 병원에서 일해요. | أختي الكبرى تعمل في مستشفى. | My older sister works in a hospital.
+> 민수 씨는 무슨 일을 하세요? | ما عملك يا مينسو؟ | What do you do, Minsu?
+? – 무슨 ___을 하세요? – 저는 의사예요. | 일 / 색 / 살 | نسأل عن العمل: 무슨 일을 하세요? | We ask about work: 무슨 일을 하세요?
+? – 무슨 일을 ___? – 저는 요리사예요. | 하세요 / 가세요 / 주세요 | «ماذا تعمل»: 일을 하세요? | “What do you do”: 일을 하세요?
+? 저는 ___예요. 병원에서 일해요. 🩺 | 의사 / 가수 / 주부 | في المستشفى طبيب: 의사. | In a hospital there is a doctor: 의사.
+? 저는 ___이에요. 회사에서 일해요. 🏢 | 회사원 / 대학생 / 경찰관 | من يعمل في شركة: 회사원. | Someone who works for a company: 회사원.
+? – 어디에서 일하세요? – 학교___ 일해요. | 에서 / 예요 / 를 | مكان العمل مع 에서. | The workplace takes 에서.
+? – 회사원___? – 네, 회사원이에요. | 이세요 / 세요 / 에서 | بعد حرف ساكن: 이세요? | After a consonant: 이세요?
+# 일이 어때요? | كيف العمل؟ | How is the job?
+rule | نسأل عن رأي شخص: 일이 어때요? أي كيف العمل؟ | To ask what someone thinks: 일이 어때요? How is your job?
+rule | الجواب صفة في آخر الجملة: 재미있어요 (ممتع)، 힘들어요 (متعب). | The answer is an adjective at the end: 재미있어요 (fun), 힘들어요 (hard).
+rule | نقوّي الصفة بـ 정말 أو 아주 قبلها: 정말 바빠요. | Make it stronger with 정말 or 아주 before it: 정말 바빠요.
+- 일이 어때요? | كيف العمل؟ | How is your job?
+- 재미있어요. | ممتع. | It's fun.
+- 조금 힘들어요. | متعب قليلًا. | It's a bit hard.
+- 일이 많아요. | العمل كثير. | There is a lot of work.
+- 정말 바빠요. | أنا مشغول جدًا. | I'm really busy.
+> 요즘 회사 일이 많아요. | عمل الشركة كثير هذه الأيام. | There is a lot of work at the office these days.
+> 제 일은 아주 재미있어요. | عملي ممتع جدًا. | My job is a lot of fun.
+? – 일이 ___? – 재미있어요. | 어때요 / 누구예요 / 몇 명이에요 | نسأل عن الرأي: 어때요? | We ask for an opinion: 어때요?
+? 일이 정말 많아요. 요즘 너무 ___. | 바빠요 / 예뻐요 / 귀여워요 | العمل كثير، إذن مشغول: 바빠요. | A lot of work, so busy: 바빠요.
+? 저는 제 일을 ___. 정말 재미있어요. | 좋아해요 / 죄송해요 / 반가워요 | أحبّ عملي: 좋아해요. | I like my job: 좋아해요.
+? 아침, 저녁, 밤에 일해요. 정말 ___. | 힘들어요 / 귀여워요 / 싸요 | العمل طول اليوم متعب: 힘들어요. | Working all day is hard: 힘들어요.
+? – 바빠요? – 아니요, 오늘은 일이 ___. | 없어요 / 많아요 / 바빠요 | لست مشغولًا، فلا عمل: 없어요. | Not busy, so no work: 없어요.
+? 제 일은 ___ 재미있어요. | 정말 / 누구 / 무슨 | نقوّي الصفة: 정말. | We make it stronger: 정말.
+
+@words W2 | أفعال كل يوم | Everyday verbs
+가요 | يذهب (가다) | go (가다) | 저는 매일 학교에 가요. | أذهب إلى المدرسة كل يوم. | I go to school every day. | 🚶
+와요 | يأتي (오다) | come (오다) | 친구가 우리 집에 와요. | صديقي يأتي إلى بيتنا. | My friend is coming to our house. | 🚪
+먹어요 | يأكل (먹다) | eat (먹다) | 우리는 아침에 빵을 먹어요. | نأكل الخبز صباحًا. | We eat bread in the morning. | 🍽️
+마셔요 | يشرب (마시다) | drink (마시다) | 아버지는 매일 커피를 마셔요. | أبي يشرب القهوة كل يوم. | My father drinks coffee every day. | 🥤
+자요 | ينام (자다) | sleep (자다) | 아이가 방에서 자요. | الطفل ينام في الغرفة. | The child is sleeping in the room. | 😴
+공부해요 | يدرس (공부하다) | study (공부하다) | 저는 저녁에 한국어를 공부해요. | أدرس الكورية مساءً. | I study Korean in the evening. | 📝
+일해요 | يعمل (일하다) | work (일하다) | 오빠는 은행에서 일해요. | أخي الأكبر يعمل في مصرف. | My older brother works at a bank. | 💼
+봐요 | يشاهد، يرى (보다) | watch, see (보다) | 할머니는 텔레비전을 봐요. | جدتي تشاهد التلفاز. | My grandmother is watching television. | 👀
+읽어요 | يقرأ (읽다) | read (읽다) | 누르 씨는 책을 읽어요. | نور تقرأ كتابًا. | Nur is reading a book. | 📖
+만나요 | يلتقي (만나다) | meet (만나다) | 저는 오늘 친구를 만나요. | ألتقي صديقي اليوم. | I'm meeting a friend today. | 🤝
+배워요 | يتعلّم (배우다) | learn (배우다) | 우리는 학교에서 영어를 배워요. | نتعلّم الإنجليزية في المدرسة. | We learn English at school. | 🧠
+가르쳐요 | يعلّم، يدرّس (가르치다) | teach (가르치다) | 박 선생님은 한국어를 가르쳐요. | الأستاذ باك يعلّم الكورية. | Mr Park teaches Korean. | 🧑‍🏫
+* 저는 아침에 우유를 {마셔요}. | أشرب الحليب صباحًا. | I drink milk in the morning.
+* 우리 동생은 지금 {자요}. | أخي الأصغر نائم الآن. | My little brother is asleep now.
+* 사라 씨는 매일 책을 {읽어요}. | سارة تقرأ كل يوم. | Sara reads every day.
+* 칼리드 씨는 서울에서 {일해요}. | خالد يعمل في سيول. | Khalid works in Seoul.
+* 내일 우리 집에 할아버지가 {와요}. | غدًا يأتي جدّي إلى بيتنا. | My grandfather is coming to our house tomorrow.
+* 지은 씨, 지금 뭐 {공부해요}? | ماذا تدرسين الآن يا جيئون؟ | What are you studying now, Jieun?
+
+@lesson S2 | 한글: 받침 | الحرف في آخر المقطع | The final consonant
+intro | قد ينتهي المقطع بحرف ساكن يُكتب في الأسفل، واسمه 받침. كل الحروف تُكتب هناك، لكن سبعة أصوات فقط تُنطق. | A syllable can end in a consonant written at the bottom, called 받침. Many letters can stand there, but only seven sounds are heard.
+sum | الحرف في أسفل المربّع هو 받침. أصواته سبعة: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. لذلك 옷 و 꽃 ينتهيان بصوت ㄷ. | The letter at the bottom is the 받침. Only seven sounds: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. So 옷 and 꽃 both end in the sound ㄷ.
+# 받침 ㄱ ㄴ ㄷ ㄹ | أربعة أصوات في الآخر | Four final sounds
+rule | نكتب الحرف الأخير تحت: ㄷ + ㅏ + ㄹ = 달 (قمر). | The last letter goes underneath: ㄷ + ㅏ + ㄹ = 달 (moon).
+rule | في الآخر نقطع الصوت فلا يخرج هواء: 책 تنتهي بـ k مكتومة. | At the end the sound is cut off, with no puff of air: 책 ends in a stopped k.
+= ㄱ | k مكتومة: 책 | a stopped k: 책
+= ㄴ | n: 산 | n: 산
+= ㄷ | t مكتومة: 숟 من 숟가락 (ملعقة) | a stopped t: 숟 in 숟가락 (spoon)
+= ㄹ | l: 달 | l: 달
+- 국 | حساء | soup
+- 눈 | عين، ثلج | eye, snow
+- 산 | جبل | mountain
+- 달 | قمر | moon
+> 저 산은 정말 예뻐요. | ذلك الجبل جميل جدًا. | That mountain is really pretty.
+> 할머니는 아침에 국을 먹어요. | جدتي تأكل الحساء صباحًا. | My grandmother has soup in the morning.
+? 저거는 ___이에요. 🌙 | 달 / 단 / 닥 | القمر: 달، بالحرف ㄹ. | The moon: 달, with ㄹ.
+? 저거는 ___이에요. ⛰️ | 산 / 살 / 삭 | الجبل: 산، بالحرف ㄴ. | The mountain: 산, with ㄴ.
+? ___을 읽어요. 📕 | 책 / 챈 / 챌 | الكتاب: 책، بالحرف ㄱ. | The book: 책, with ㄱ.
+? 하준 씨는 한___ 사람이에요. | 국 / 군 / 굴 | كوريا: 한국. | Korea: 한국.
+? 연___이 없어요. ✏️ | 필 / 핀 / 픽 | قلم الرصاص: 연필. | The pencil: 연필.
+? 받침 ㄴ은 “___”에 있어요. | 산 / 달 / 국 | 산 ينتهي بـ ㄴ. | 산 ends in ㄴ.
+# 받침 ㅁ ㅂ ㅇ, ㅅ ㅍ ㅋ | حروف كثيرة وأصوات قليلة | Many letters, few sounds
+rule | ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ في الآخر كلها تُنطق ㄷ: 옷، 꽃. | At the end ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ are all said like ㄷ: 옷, 꽃.
+rule | ㅍ تُنطق ㅂ: 앞. و ㅋ و ㄲ تُنطقان ㄱ: 부엌، 밖. | ㅍ is said like ㅂ: 앞. ㅋ and ㄲ are said like ㄱ: 부엌, 밖.
+= ㅁ, ㅂ | m و p مكتومة: 밤، 밥 | m and a stopped p: 밤, 밥
+= ㅇ | ng: 강 | ng: 강
+= ㅅ, ㅈ, ㅊ, ㅌ | t مكتومة: 옷، 꽃 | a stopped t: 옷, 꽃
+= ㅍ | p مكتومة: 앞 | a stopped p: 앞
+- 옷 | ملابس | clothes
+- 꽃 | زهرة | flower
+- 앞 | أمام | front
+- 부엌 | مطبخ | kitchen
+> 이 꽃은 빨간색이에요. | هذه الزهرة حمراء. | This flower is red.
+> 저는 저녁에 밥을 먹어요. | آكل الأرز مساءً. | I eat rice in the evening.
+? ___을 먹어요. 🍚 | 밥 / 밤 / 방 | الأرز: 밥، بالحرف ㅂ. | Rice: 밥, with ㅂ.
+? 우리 ___은 작아요. 🏠 | 집 / 짐 / 징 | البيت: 집، بالحرف ㅂ. | The house: 집, with ㅂ.
+? “꽃”의 끝소리는 ___ 소리예요. | ㄷ / ㄱ / ㅂ | ㅊ في الآخر تُنطق ㄷ. | Final ㅊ is said like ㄷ.
+? “앞”의 끝소리는 ___ 소리예요. | ㅂ / ㄱ / ㄷ | ㅍ في الآخر تُنطق ㅂ. | Final ㅍ is said like ㅂ.
+? “부엌”의 끝소리는 ___ 소리예요. | ㄱ / ㅂ / ㄷ | ㅋ في الآخر تُنطق ㄱ. | Final ㅋ is said like ㄱ.
+? ___문이 커요. 🪟 | 창 / 찬 / 참 | النافذة: 창문، بالحرف ㅇ. | The window: 창문, with ㅇ.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | اقرأ الحرف والحركة ثم أغلق الصوت بسرعة: 지 ثم 집. | Read consonant and vowel, then close the sound fast: 지, then 집.
+rule | الحرف الأخير يغيّر المعنى: 밤 (ليل)، 밥 (أرز)، 방 (غرفة). | The last letter changes the meaning: 밤 (night), 밥 (rice), 방 (room).
+- 집 | بيت (jip) | house (jip)
+- 밥 | أرز مطبوخ (bap) | cooked rice (bap)
+- 밤 | ليل (bam) | night (bam)
+- 방 | غرفة (bang) | room (bang)
+- 옷 | ملابس (ot) | clothes (ot)
+- 강 | نهر (gang) | river (gang)
+> 서울에 큰 강이 있어요. | في سيول نهر كبير. | There is a big river in Seoul.
+> 제 방에 옷이 많아요. | في غرفتي ملابس كثيرة. | There are a lot of clothes in my room.
+? 지금은 ___이에요. 아이가 자요. 🌃 | 밤 / 밥 / 방 | الليل: 밤. | Night: 밤.
+? 저는 ___을 먹어요. 🍚 | 밥 / 밤 / 방 | الأرز: 밥. | Rice: 밥.
+? 제 ___에 책상이 있어요. | 방 / 밤 / 밥 | الغرفة: 방. | The room: 방.
+? 이 ___은 파란색이에요. 👕 | 옷 / 꽃 / 달 | الملابس: 옷. | Clothes: 옷.
+? 서울에 큰 ___이 있어요. 🌊 | 강 / 국 / 눈 | النهر: 강. | The river: 강.
+? 하얀색 ___이 와요. ❄️ | 눈 / 달 / 산 | الثلج: 눈. | Snow: 눈.
+
+@lesson G1 | -아요/어요 | الفعل في الحاضر | Verbs in the present
+intro | الفعل في القاموس ينتهي بـ 다: 먹다. وفي الكلام نحذف 다 ونضيف -아요 أو -어요. والفعل نفسه لكل الأشخاص! | In the dictionary a verb ends in 다: 먹다. To speak, take off 다 and add -아요 or -어요. And it is the same for I, you, he and they!
+sum | بعد ㅏ أو ㅗ نضع -아요، وبعد غيرهما -어요، و 하다 تصير 해요. والمفعول به يأخذ 을/를 ويأتي قبل الفعل. | After ㅏ or ㅗ comes -아요, after other vowels -어요, and 하다 becomes 해요. The object takes 을/를 and stands before the verb.
+# 가다 → 가요, 먹다 → 먹어요 | من القاموس إلى الكلام | From dictionary to speech
+rule | نحذف 다 وننظر إلى آخر حركة. إذا كانت ㅏ أو ㅗ نضيف -아요: 받아요 ← 받다. | Take off 다 and look at the last vowel. With ㅏ or ㅗ add -아요: 받다 → 받아요.
+rule | مع أي حركة أخرى نضيف -어요: 먹어요 ← 먹다. و 하다 تصير 해요: 공부해요. | With any other vowel add -어요: 먹다 → 먹어요. 하다 becomes 해요: 공부해요.
+rule | حركتان متتاليتان تندمجان: 가요 ← 가다، 봐요 ← 보다، 마셔요 ← 마시다. | Two vowels in a row melt together: 가다 → 가요, 보다 → 봐요, 마시다 → 마셔요.
+- 밥을 먹어요. | آكل الأرز. | I eat rice.
+- 텔레비전을 봐요. | أشاهد التلفاز. | I watch television.
+- 학교에 가요. | أذهب إلى المدرسة. | I go to school.
+- 매일 공부해요. | أدرس كل يوم. | I study every day.
+= 오다 – 와요 | ㅗ + ㅏ = ㅘ | ㅗ + ㅏ = ㅘ
+= 배우다 – 배워요 | ㅜ + ㅓ = ㅝ | ㅜ + ㅓ = ㅝ
+= 가르치다 – 가르쳐요 | ㅣ + ㅓ = ㅕ | ㅣ + ㅓ = ㅕ
+= 쓰다 – 써요 | يكتب: تسقط ㅡ | write: ㅡ drops out
+> 저는 매일 영어를 공부해요. | أدرس الإنجليزية كل يوم. | I study English every day.
+> 우리 언니는 지금 자요. | أختي الكبرى نائمة الآن. | My older sister is asleep now.
+? 저는 빵을 먹___. | 어요 / 아요 / 해요 | الحركة ㅓ، إذن -어요. | The vowel is ㅓ, so -어요.
+? 누르 씨는 한국어를 공부___. | 해요 / 어요 / 아요 | 하다 تصير 해요. | 하다 becomes 해요.
+? 저는 책을 읽___. | 어요 / 아요 / 해요 | الحركة ㅣ، إذن -어요. | The vowel is ㅣ, so -어요.
+? 선물을 받___. 🎁 | 아요 / 어요 / 해요 | الحركة ㅏ، إذن -아요. | The vowel is ㅏ, so -아요.
+? 저녁에 텔레비전을 ___. | 봐요 / 버요 / 뷔요 | 보다: تندمج ㅗ مع ㅏ فتصير 봐요. | 보다: ㅗ and ㅏ melt into 봐요.
+? 저는 우유를 마___. | 셔요 / 샤요 / 쇼요 | 마시다: تندمج ㅣ مع ㅓ فتصير 셔요. | 마시다: ㅣ and ㅓ melt into 셔요.
+# 책을 읽어요 | المفعول به 을/를 | The object: 을/를
+rule | الشيء الذي يقع عليه الفعل يأخذ 을 بعد حرف ساكن و 를 بعد حركة: 책을، 커피를. | The thing the action falls on takes 을 after a consonant and 를 after a vowel: 책을, 커피를.
+rule | الترتيب: من؟ ثم ماذا؟ ثم الفعل في الآخر: 저는 책을 읽어요. | The order is who, what, and the verb last: 저는 책을 읽어요.
+rule | ماذا تفعل؟ 뭐 해요? وفي الكلام لا نقول 를 بعد 뭐 غالبًا. | What are you doing? 뭐 해요? In speech we mostly leave 를 out after 뭐.
+- 뭐 해요? | ماذا تفعل؟ | What are you doing?
+- 커피를 마셔요. | أشرب القهوة. | I'm drinking coffee.
+- 친구를 만나요. | ألتقي صديقي. | I'm meeting a friend.
+- 한국어를 배워요. | أتعلّم الكورية. | I'm learning Korean.
+= 을 | بعد حرف ساكن: 빵을، 책을 | after a consonant: 빵을, 책을
+= 를 | بعد حركة: 우유를، 친구를 | after a vowel: 우유를, 친구를
+> 저는 저녁에 친구를 만나요. | ألتقي صديقي مساءً. | I meet my friend in the evening.
+> 아버지는 학교에서 영어를 가르쳐요. | أبي يدرّس الإنجليزية في المدرسة. | My father teaches English at a school.
+? 저는 아침에 빵___ 먹어요. | 을 / 를 / 가 | آخر 빵 حرف ساكن: 을. | 빵 ends in a consonant: 을.
+? 우리는 커피___ 마셔요. | 를 / 을 / 이 | آخر 커피 حركة: 를. | 커피 ends in a vowel: 를.
+? 저는 한국어를 ___. | 배워요 / 가요 / 자요 | نتعلّم لغة: 배워요. | We learn a language: 배워요.
+? 유진 씨는 ___을 읽어요. | 책 / 물 / 빵 | نقرأ كتابًا: 책. | We read a book: 책.
+? – 지금 뭐 ___? – 책을 읽어요. | 해요 / 먹어요 / 마셔요 | نسأل عن الفعل: 뭐 해요? | We ask what someone is doing: 뭐 해요?
+? 선생님___ 만나요. 🤝 | 을 / 를 / 가 | آخر 선생님 حرف ساكن: 을. | 선생님 ends in a consonant: 을.
+
+@lesson R1 | 읽기: 우리 건물 사람들 | نص للقراءة: سكّان بنايتنا | Reading: The people in our building
+intro | هاجون يسكن في بناية صغيرة في سيول. في كل طابق شخص وعمل مختلف. | Hajun lives in a small building in Seoul. On every floor there is another person with another job.
+sum | قرأنا عن خمسة جيران، وصرنا نقول أين نسكن: 서울에 살아요. | We read about five neighbours and can say where we live: 서울에 살아요.
+# 일 층, 이 층, 삼 층 | طابق بعد طابق | Floor by floor
+rule | الطابق: رقم من 일، 이، 삼 ثم 층: 삼 층 (الطابق الثالث). | A floor is a number of the 일, 이, 삼 set and 층: 삼 층 (the third floor).
+rule | في كوريا الطابق الأرضي هو الأول: 일 층. | In Korea the ground floor counts as the first: 일 층.
+- 건물 | بناية | building
+- 살아요 | يسكن | live
+- 매일 | كل يوم | every day
+- 노래를 연습해요. | يتدرّب على الغناء. | He practises singing.
+> 우리 건물에 다섯 명이 살아요. 저는 하준이에요. | يسكن في بنايتنا خمسة أشخاص. أنا هاجون. | Five people live in our building. I'm Hajun.
+> 일 층에 요리사가 살아요. 아침에 시장에 가요. | في الطابق الأول يسكن طبّاخ. يذهب صباحًا إلى السوق. | A cook lives on the first floor. He goes to the market in the morning.
+> 이 층에 지은 씨가 살아요. 간호사예요. 밤에 일해요. | في الثاني تسكن جيئون. هي ممرّضة. تعمل ليلًا. | Jieun lives on the second. She is a nurse. She works at night.
+> 삼 층에 가수가 살아요. 매일 노래를 연습해요. | في الثالث يسكن مغنٍّ. يتدرّب على الغناء كل يوم. | A singer lives on the third. He practises singing every day.
+> 사 층에 오마르 씨가 살아요. 대학생이에요. 한국어를 배워요. | في الرابع يسكن عمر. هو طالب جامعي. يتعلّم الكورية. | Omar lives on the fourth. He is a university student. He is learning Korean.
+> 저는 오 층에 살아요. 저녁에 책을 읽어요. 그런데 삼 층 노래가 커요! | أنا أسكن في الخامس. أقرأ مساءً. لكن غناء الطابق الثالث عالٍ! | I live on the fifth. I read in the evening. But the singing from the third floor is loud!
+? 일 층에 ___가 살아요. | 요리사 / 간호사 / 가수 | في الطابق الأول طبّاخ. | The cook lives on the first floor.
+? 지은 씨는 ___에 일해요. | 밤 / 아침 / 저녁 | جيئون تعمل ليلًا. | Jieun works at night.
+? 가수는 매일 노래를 ___. | 연습해요 / 읽어요 / 마셔요 | المغنّي يتدرّب: 연습해요. | The singer practises: 연습해요.
+? 오마르 씨는 ___ 층에 살아요. | 사 / 이 / 삼 | عمر في الطابق الرابع. | Omar is on the fourth floor.
+? 오마르 씨는 ___를 배워요. | 한국어 / 영어 / 노래 | عمر يتعلّم الكورية. | Omar is learning Korean.
+? 하준 씨는 저녁에 ___을 읽어요. | 책 / 물 / 밥 | هاجون يقرأ مساءً. | Hajun reads in the evening.
+# 어디에 살아요? | أين تسكن؟ | Where do you live?
+rule | نسأل عن السكن: 어디에 살아요? والجواب: 서울에 살아요. | Ask where someone lives: 어디에 살아요? Answer: 서울에 살아요.
+rule | نسأل عن الطابق: 몇 층에 살아요? والجواب: 삼 층에 살아요. | Ask for the floor: 몇 층에 살아요? Answer: 삼 층에 살아요.
+rule | للأدب مع الكبار: 어디에 사세요? | To be polite with older people: 어디에 사세요?
+- 어디에 살아요? | أين تسكن؟ | Where do you live?
+- 암만에 살아요. | أسكن في عمّان. | I live in Amman.
+- 몇 층에 살아요? | في أيّ طابق تسكن؟ | Which floor do you live on?
+- 이 층에 살아요. | أسكن في الطابق الثاني. | I live on the second floor.
+> 우리 가족은 이르비드에 살아요. | عائلتي تسكن في إربد. | My family lives in Irbid.
+> 제 친구는 삼 층에 살아요. | صديقي يسكن في الطابق الثالث. | My friend lives on the third floor.
+? – ___에 살아요? – 부산에 살아요. | 어디 / 누구 / 뭐 | نسأل عن المكان: 어디에 살아요? | We ask for the place: 어디에 살아요?
+? – ___ 층에 살아요? – 사 층에 살아요. | 몇 / 누구 / 어디 | نسأل عن الرقم بـ 몇. | We ask for a number with 몇.
+? 저는 서울에 ___. | 살아요 / 배워요 / 마셔요 | السكن: 살아요. | To live somewhere: 살아요.
+? 제 방은 ___ 층에 있어요. | 삼 / 셋 / 세 | مع 층: 일، 이، 삼. | With 층 use 일, 이, 삼.
+? 저는 ___ 한국어를 공부해요. | 매일 / 어디 / 누구 | كل يوم: 매일. | Every day: 매일.
+? 우리 ___에 다섯 명이 살아요. 🏢 | 건물 / 노래 / 연필 | البناية: 건물. | The building: 건물.
+
+@lesson Q1 | 5과 복습 | مراجعة الوحدة 5 | Review: unit 5
+intro | مراجعة المهن والأفعال اليومية والنهاية -아요/어요 والمفعول به والحرف الأخير 받침. | Review of jobs, everyday verbs, the ending -아요/어요, the object and the final consonant 받침.
+sum | راجعنا الوحدة 5. التالي: الأيام والساعة والمواعيد، وكيف نصل الأصوات عند القراءة. | Unit 5 reviewed. Next: the days, the clock and appointments, and how sounds link up in reading.
+words
+# 매일 한국어를 공부해요 | أدرس الكورية كل يوم | I study Korean every day
+rule | بعد ㅏ أو ㅗ: -아요. وبعد غيرهما: -어요. و 하다 تصير 해요. | After ㅏ or ㅗ: -아요. After the others: -어요. 하다 becomes 해요.
+rule | المفعول به قبل الفعل مع 을/를: 밥을 먹어요، 우유를 마셔요. | The object comes before the verb with 을/를: 밥을 먹어요, 우유를 마셔요.
+- 무슨 일을 하세요? | ما عملك؟ | What do you do?
+- 일이 어때요? | كيف العمل؟ | How is your job?
+- 지금 뭐 해요? | ماذا تفعل الآن؟ | What are you doing now?
+- 어디에 살아요? | أين تسكن؟ | Where do you live?
+> 저는 매일 아침 커피를 마셔요. | أشرب القهوة كل صباح. | I drink coffee every morning.
+> 사라 씨는 학교에서 아랍어를 가르쳐요. | سارة تدرّس العربية في مدرسة. | Sara teaches Arabic at a school.
+? – ___ 일을 하세요? – 저는 간호사예요. | 무슨 / 누구 / 어디 | نسأل عن العمل: 무슨 일을 하세요? | We ask about work: 무슨 일을 하세요?
+? 저는 물___ 마셔요. | 을 / 를 / 가 | آخر 물 حرف ساكن: 을. | 물 ends in a consonant: 을.
+? 오빠는 영어___ 배워요. | 를 / 을 / 이 | آخر 영어 حركة: 를. | 영어 ends in a vowel: 를.
+? 아이가 밥을 먹___. | 어요 / 아요 / 해요 | الحركة ㅓ، إذن -어요. | The vowel is ㅓ, so -어요.
+? 하준 씨는 회사에서 일___. | 해요 / 어요 / 아요 | 일하다 تصير 일해요. | 일하다 becomes 일해요.
+? 박 선생님은 학교에서 한국어를 ___. | 가르쳐요 / 자요 / 와요 | المعلّم يعلّم: 가르쳐요. | A teacher teaches: 가르쳐요.
+? 지금은 ___이에요. 아이가 자요. 🌙 | 밤 / 밥 / 방 | الليل: 밤. | Night: 밤.
+? “옷”의 끝소리는 ___ 소리예요. | ㄷ / ㄱ / ㅂ | ㅅ في الآخر تُنطق ㄷ. | Final ㅅ is said like ㄷ.

@@ -1,0 +1,218 @@
+@unit 20 | الأعياد والأقارب | Feasts and relatives
+
+@words W1 | الأقارب ومناسبات الحياة | Relatives and life events
+친척 | قريب، أقارب | relative | 부산에 친척이 많이 살아요. | يسكن كثير من أقاربي في بوسان. | Many of my relatives live in Busan. | 🫂
+삼촌 | عمّ أو خال | uncle | 삼촌은 고등학교 선생님이에요. | عمّي مدرّس في مدرسة ثانوية. | My uncle is a high-school teacher. | 👨
+이모 | خالة | aunt (mother's sister) | 이모가 맛있는 케이크를 만들었어요. | صنعت خالتي كعكة لذيذة. | My aunt made a delicious cake. | 👩‍🦱
+고모 | عمّة | aunt (father's sister) | 고모는 제주도에서 살아요. | عمّتي تسكن في جزيرة جيجو. | My aunt lives on Jeju Island. | 👩‍🦰
+사촌 | ابن أو بنت العمّ أو الخال | cousin | 사촌하고 나이가 같아요. | أنا وابنة عمّي في العمر نفسه. | My cousin and I are the same age. | 👭
+조카 | ابن أو بنت الأخ أو الأخت | niece, nephew | 제 조카는 다섯 살이에요. | ابن أختي عمره خمس سنوات. | My nephew is five years old. | 👶
+어른 | شخص كبير، بالغ | adult, one's elder | 한국에서는 어른이 먼저 식사해요. | في كوريا يبدأ الكبار بالأكل أولًا. | In Korea the elders start eating first. | 🧓
+결혼식 | حفل زفاف | wedding | 토요일에 사촌 언니의 결혼식이 있어요. | زفاف ابنة خالتي يوم السبت. | My cousin's wedding is on Saturday. | 💒
+돌잔치 | حفلة عيد الميلاد الأول | a baby's first birthday party | 조카의 돌잔치에 선물을 가져갔어요. | أخذت هدية إلى حفلة ابن أخي الأولى. | I took a present to my nephew's first birthday party. | 🎂
+생신 | عيد ميلاد (باحترام) | birthday (respectful) | 내일은 할아버지 생신이에요. | غدًا عيد ميلاد جدي. | Tomorrow is my grandfather's birthday. | 🎁
+태어나요 | يُولد (태어나다) | be born (태어나다) | 다음 달에 아기가 태어나요. | يُولد الطفل الشهر القادم. | The baby will be born next month. | 🍼
+모여요 | يجتمع (모이다) | gather, get together (모이다) | 명절에는 가족이 모두 모여요. | تجتمع العائلة كلها في العيد. | The whole family gets together on feast days. | 🏠
+* 어머니의 여동생은 저의 {이모}예요. | أخت أمي هي خالتي. | My mother's sister is my aunt.
+* 아버지의 누나는 저의 {고모}예요. | أخت أبي هي عمّتي. | My father's sister is my aunt.
+* 언니가 아기를 낳아서 {조카}가 생겼어요. | أنجبت أختي فصار لي ابن أخت. | My sister had a baby, so I have a nephew now.
+* {결혼식}에 손님이 이백 명 왔어요. | جاء مئتا ضيف إلى الزفاف. | Two hundred guests came to the wedding.
+* 할머니 {생신}에 친척들이 다 왔어요. | جاء كل الأقارب في عيد ميلاد جدتي. | All the relatives came for my grandmother's birthday.
+* 저는 이르비드에서 {태어났어요}. | وُلدتُ في إربد. | I was born in Irbid.
+
+@lesson S1 | 새해 복 많이 받으세요 | سنة جديدة سعيدة | Happy New Year
+intro | تحيات الأعياد الكورية، وكيف نشرح أعيادنا لصديق كوري. | Greetings for Korean feast days, and how to explain our own feasts to a Korean friend.
+sum | في رأس السنة: 새해 복 많이 받으세요. وفي 추석: 추석 잘 보내세요. ولعيدنا: 행복한 이드 보내세요. | At New Year: 새해 복 많이 받으세요. At 추석: 추석 잘 보내세요. For our feast: 행복한 이드 보내세요.
+# 설날 인사 | تهنئة رأس السنة | New Year greetings
+rule | تهنئة رأس السنة: 새해 복 많이 받으세요 (حرفيًا: لتنل بركة كثيرة). ونردّ بالجملة نفسها. | The New Year greeting: 새해 복 많이 받으세요 (literally “receive much good fortune”). We answer with the same words.
+rule | الصغار يقدّمون للكبار تحية 세배 فيعطونهم مالًا اسمه 세뱃돈. | Children give their elders a formal New Year greeting, 세배, and get some money, 세뱃돈.
+rule | للأمنيات -(으)세요: 건강하세요، 행복하세요. | For wishes use -(으)세요: 건강하세요, 행복하세요.
+- 새해 복 많이 받으세요. | سنة جديدة سعيدة. | Happy New Year.
+- 올해도 건강하세요. | دمت بصحة هذا العام أيضًا. | Stay healthy this year too.
+- 가족하고 뭐 할 거예요? | ماذا ستفعل مع عائلتك؟ | What will you do with your family?
+- 떡국을 먹을 거예요. | سنأكل حساء كعك الأرز. | We're going to eat rice cake soup.
+- 할아버지 댁에 갈 거예요. | سنذهب إلى بيت جدي. | We're going to my grandfather's.
+> 선생님, 새해 복 많이 받으세요. | سنة جديدة سعيدة يا أستاذ. | Happy New Year, teacher.
+> 설날 아침에 떡국을 먹어요. | نأكل حساء كعك الأرز صباح رأس السنة. | On New Year's morning we eat rice cake soup.
+? 새해 ___ 많이 받으세요. | 복 / 돈 / 물 | التهنئة الثابتة: 새해 복. | The set greeting: 새해 복.
+? – 새해 복 많이 받으세요. – 네, ___. | 새해 복 많이 받으세요 / 안녕히 주무세요 / 어서 오세요 | نردّ بالجملة نفسها. | We answer with the same words.
+? 할머니, 올해도 ___. | 건강하세요 / 건강했어요 / 건강이에요 | أمنية: 건강하세요. | A wish: 건강하세요.
+? 설날 아침에 ___을 먹어요. | 떡국 / 김밥 / 라면 | طعام رأس السنة: 떡국. | The New Year dish: 떡국.
+? 아이들이 어른께 ___를 해요. | 세배 / 생신 / 숙제 | تحية رأس السنة للكبار: 세배. | The New Year greeting to elders: 세배.
+? 세배를 하고 ___을 받았어요. | 세뱃돈 / 떡국 / 결혼식 | المال بعد التحية: 세뱃돈. | The money after the greeting: 세뱃돈.
+# 우리 명절을 소개해요 | نعرّف بأعيادنا | Introducing our feasts
+rule | قبل 추석 نقول: 추석 잘 보내세요 (اقضِ عيدًا طيبًا). | Before 추석 we say 추석 잘 보내세요 (have a good 추석).
+rule | العيد بالكورية 이드. نهنّئ بـ: 이드를 축하해요. | Eid is 이드 in Korean. We congratulate with 이드를 축하해요.
+rule | نشرح بجمل بسيطة: 이드는 우리 명절이에요. 가족이 모두 모여요. | To explain keep it simple: 이드는 우리 명절이에요. 가족이 모두 모여요.
+- 추석 잘 보내세요. | عيد 추석 سعيد. | Have a good 추석.
+- 이드를 축하해요. | عيد مبارك. | Happy Eid.
+- 이드는 우리 명절이에요. | العيد مناسبتنا الكبيرة. | Eid is our feast.
+- 새 옷을 입고 친척을 만나요. | نلبس ثيابًا جديدة ونزور الأقارب. | We wear new clothes and see our relatives.
+- 아이들은 용돈을 받아요. | يأخذ الأطفال العيدية. | The children get pocket money.
+> 이드에는 가족이 모두 모여요. | تجتمع العائلة كلها في العيد. | At Eid the whole family gets together.
+> 어머니가 마아물을 많이 만드세요. | تصنع أمي كثيرًا من المعمول. | My mother makes a lot of maamoul.
+? 추석 잘 ___. 다음 주에 만나요. | 보내세요 / 마세요 / 계세요 | نتمنى عيدًا طيبًا: 잘 보내세요. | We wish a good feast: 잘 보내세요.
+? 이드는 우리 ___이에요. 가족이 모두 모여요. | 명절 / 생신 / 숙제 | العيد مناسبة كبيرة: 명절. | A big feast day: 명절.
+? – 이드에 뭐 해요? – ___. | 친척을 만나요 / 이르비드예요 / 다섯 명이에요 | السؤال عن الأفعال. | The question asks what people do.
+? 이드 아침에 새 옷을 ___ 할머니 댁에 가요. | 입고 / 입을 / 입는 | فعلان متتاليان: -고. | One action, then the next: -고.
+? 아이들은 어른들께 ___을 받아요. | 용돈 / 공항 / 골목 | مال للأطفال: 용돈. | Money for children: 용돈.
+? 친구의 명절이에요. “명절을 ___!” | 축하해요 / 미안해요 / 그리워요 | نهنّئ: 축하해요. | We congratulate: 축하해요.
+
+@words W2 | الأعياد والتقاليد | Feasts and traditions
+명절 | عيد تقليدي | traditional feast day | 추석은 한국의 큰 명절이에요. | تشوسوك من أعياد كوريا الكبيرة. | Chuseok is one of Korea's big feasts. | 🎊
+설날 | رأس السنة القمرية | Lunar New Year's Day | 설날에 할머니 댁에 갔어요. | ذهبت إلى بيت جدتي في رأس السنة القمرية. | On Lunar New Year's Day I went to my grandmother's. | 🧧
+추석 | تشوسوك، عيد الحصاد في الخريف | Chuseok, the autumn harvest feast | 추석에는 고속도로에 차가 많아요. | تكثر السيارات على الطريق السريع في تشوسوك. | At Chuseok there are many cars on the motorway. | 🌾
+세배 | انحناءة تحية للكبار في رأس السنة | New Year bow to one's elders | 아침에 할아버지께 세배를 드렸어요. | قدّمت لجدي تحية رأس السنة صباحًا. | In the morning I gave my grandfather the New Year greeting. | 🙇
+세뱃돈 | مال يُعطى للصغار في رأس السنة | New Year's money for children | 조카가 세뱃돈을 받고 좋아했어요. | فرح ابن أخي بمال رأس السنة. | My nephew was happy with his New Year's money. | 💵
+떡국 | حساء كعك الأرز | rice cake soup | 따뜻한 떡국이 정말 맛있어요. | حساء كعك الأرز الساخن لذيذ حقًا. | Warm rice cake soup is really tasty. | 🍲
+송편 | كعك أرز محشو لعيد تشوسوك | stuffed rice cakes for Chuseok | 이모하고 송편을 예쁘게 만들었어요. | صنعت مع خالتي كعك الأرز بشكل جميل. | My aunt and I made pretty rice cakes. | 🥟
+보름달 | بدر، قمر مكتمل | full moon | 오늘 밤에 보름달이 아주 밝아요. | البدر مضيء جدًا الليلة. | The full moon is very bright tonight. | 🌕
+용돈 | مصروف، عيدية للأطفال | pocket money | 어머니가 매주 용돈을 주세요. | تعطيني أمي مصروفًا كل أسبوع. | My mother gives me pocket money every week. | 🪙
+윷놀이 | لعبة كورية تقليدية بأربع عصي | yut, a Korean game with four sticks | 가족하고 윷놀이를 하고 많이 웃었어요. | لعبت يوت مع عائلتي وضحكنا كثيرًا. | I played yut with my family and we laughed a lot. | 🎲
+전통 | تقليد، تراث | tradition | 이 음식은 우리 마을의 전통이에요. | هذا الطعام من تراث قريتنا. | This dish is a tradition of our village. | 🏮
+라마단 | شهر رمضان | Ramadan | 라마단에는 저녁에 가족이 모여요. | تجتمع العائلة مساءً في رمضان. | In Ramadan the family gathers in the evening. | 🌙
+* {추석}에는 가족들이 송편을 먹어요. | تأكل العائلات كعك الأرز في تشوسوك. | At Chuseok families eat songpyeon.
+* 아이들이 {세뱃돈}으로 장난감을 샀어요. | اشترى الأطفال ألعابًا بمال رأس السنة. | The children bought toys with their New Year's money.
+* 이드 아침에 삼촌이 {용돈}을 주셨어요. | أعطاني عمّي العيدية صباح العيد. | On the morning of Eid my uncle gave me some money.
+* 이번 {명절}에는 고향에 못 가요. | لا أستطيع الذهاب إلى بلدتي في هذا العيد. | I can't go home for the feast this time.
+* {라마단}이 끝나고 이드가 시작돼요. | ينتهي رمضان ويبدأ العيد. | Ramadan ends and Eid begins.
+* 결혼식에서 {전통} 옷을 입었어요. | لبست ثيابًا تقليدية في الزفاف. | I wore traditional clothes at the wedding.
+
+@lesson G1 | 높임말 | صيغة الاحترام | Respectful speech
+intro | عندما نتكلم عن شخص أكبر منا يتغيّر الفعل نفسه: نضيف -(으)시- أو نستعمل فعلًا خاصًا. | When we speak about someone older the verb itself changes: we add -(으)시- or use a special verb.
+sum | 할머니가 가요 تصبح 할머니께서 가세요. ولا نستعمل هذه الصيغ عن أنفسنا أبدًا. | 할머니가 가요 becomes 할머니께서 가세요. Never use these forms about yourself.
+# -(으)시- | نحترم صاحب الفعل | Respect for the one who acts
+rule | الحاضر -(으)세요: 가세요، 읽으세요. والماضي -(으)셨어요: 가셨어요، 읽으셨어요. | Present -(으)세요: 가세요, 읽으세요. Past -(으)셨어요: 가셨어요, 읽으셨어요.
+rule | المستقبل -(으)실 거예요: 오실 거예요. | Future -(으)실 거예요: 오실 거예요.
+rule | بدل 이/가 نقول 께서، وبدل 에게 نقول 께: 할머니께서، 선생님께. | Instead of 이/가 say 께서, instead of 에게 say 께: 할머니께서, 선생님께.
+- 아버지께서 신문을 읽으세요. | أبي يقرأ الجريدة. | My father is reading the paper.
+- 어머니는 요리를 좋아하세요. | أمي تحب الطبخ. | My mother likes cooking.
+- 선생님께서 오셨어요. | جاء المعلّم. | The teacher has come.
+- 할머니도 오실 거예요. | ستأتي جدتي أيضًا. | My grandmother will come too.
+- 뭐 하세요? | ماذا تفعل حضرتك؟ | What are you doing?
+> 할아버지께서 매일 산책하세요. | جدي يتمشّى كل يوم. | My grandfather goes for a walk every day.
+> 어제 선생님께 편지를 썼어요. | كتبت رسالة إلى المعلّم أمس. | I wrote a letter to my teacher yesterday.
+? 할머니께서 지금 책을 ___. | 읽으세요 / 읽어요 / 읽어 | عن الجدة باحترام: 읽으세요. | About one's grandmother, with respect: 읽으세요.
+? 어제 삼촌께서 서울에 ___. | 오셨어요 / 오세요 / 오실 거예요 | أمس: 오셨어요. | Yesterday: 오셨어요.
+? 할아버지___ 신문을 읽으세요. | 께서 / 께 / 에게 | فاعل محترم: 께서. | A respected subject: 께서.
+? 저는 선생님___ 전화했어요. | 께 / 께서 / 에서 | إلى المعلّم: 께. | To the teacher: 께.
+? 저는 내일 친척들을 ___. | 만나요 / 만나세요 / 만나셨어요 | عن نفسي بلا 시: 만나요. | About myself without 시: 만나요.
+? 내일 고모께서 우리 집에 ___. | 오실 거예요 / 오셨어요 / 올 거예요 | مستقبل باحترام: 오실 거예요. | Future with respect: 오실 거예요.
+# 드세요, 주무세요, 계세요 | أفعال خاصة بالاحترام | Special respectful verbs
+rule | يأكل ويشرب: 드세요، ينام: 주무세요، موجود في مكان: 계세요. | Eat and drink: 드세요, sleep: 주무세요, be somewhere: 계세요.
+rule | «يعطي» شخصًا أكبر = 드리다: 할머니께 선물을 드렸어요. | “Give” to an elder = 드리다: 할머니께 선물을 드렸어요.
+rule | أسماء محترمة: 성함 (اسم)، 연세 (عمر)، 댁 (بيت)، 생신 (عيد ميلاد). | Respectful nouns: 성함 (name), 연세 (age), 댁 (home), 생신 (birthday).
+- 많이 드세요. | تفضّل كُل، بالهناء. | Enjoy your meal.
+- 할머니께서 주무세요. | جدتي نائمة. | My grandmother is asleep.
+- 선생님께서 교실에 계세요. | المعلّم في الصف. | The teacher is in the classroom.
+- 성함이 어떻게 되세요? | ما اسم حضرتك؟ | May I have your name?
+- 연세가 어떻게 되세요? | كم عمر حضرتك؟ | May I ask your age?
+> 어머니께 꽃을 드렸어요. | أهديت أمي زهورًا. | I gave my mother flowers.
+> 할아버지께서 방에서 주무세요. | جدي نائم في الغرفة. | My grandfather is sleeping in his room.
+? 할머니께서 방에서 ___. 조용히 하세요. | 주무세요 / 자요 / 드세요 | نوم الجدة: 주무세요. | A grandmother's sleep: 주무세요.
+? 할아버지, 차 한 잔 ___. | 드세요 / 먹으세요 / 드려요 | الشرب باحترام: 드세요. | Drinking, with respect: 드세요.
+? 생신에 할머니께 선물을 ___. | 드렸어요 / 줬어요 / 주셨어요 | نعطي من هو أكبر: 드리다. | Giving to an elder: 드리다.
+? – 박 선생님 ___? – 네, 교실에 계세요. | 계세요 / 있어요 / 드세요 | وجود شخص محترم: 계세요. | Where a respected person is: 계세요.
+? 실례지만 ___이 어떻게 되세요? – 김소라예요. | 성함 / 댁 / 생신 | السؤال عن الاسم باحترام. | Asking for a name with respect.
+? 할머니, ___가 어떻게 되세요? – 여든 살이야. | 연세 / 성함 / 나라 | عمر الكبار: 연세. | An elder's age: 연세.
+
+@lesson G2 | 반말 | الكلام مع الأصدقاء | Casual speech
+intro | مع صديق في عمرنا أو مع الأصغر نترك 요، ولهذا الأسلوب كلمات خاصة به. | With a friend of our age or someone younger we drop 요, and this style has a few words of its own.
+sum | احذف 요: 가، 먹어، 뭐 해? وللنداء 아 أو 야: 지은아، 민수야. لا تستعمله مع الكبار أو مع من لا تعرفه. | Drop 요: 가, 먹어, 뭐 해? To call a friend 아 or 야: 지은아, 민수야. Never with elders or strangers.
+# 뭐 해? | ماذا تفعل؟ | What are you doing?
+rule | نحذف 요: 가 ← 가요، 먹었어 ← 먹었어요، 갈 거야 ← 갈 거예요. | Drop 요: 가요 → 가, 먹었어요 → 먹었어, 갈 거예요 → 갈 거야.
+rule | 예요/이에요 تصير 야/이야: 친구야، 학생이야. | 예요/이에요 turn into 야/이야: 친구야, 학생이야.
+rule | نعم = 응، لا = 아니، أنا = 나، أنت = 너. | Yes = 응, no = 아니, I = 나, you = 너.
+- 지금 뭐 해? | ماذا تفعل الآن؟ | What are you doing now?
+- 응, 알았어. | نعم، حسنًا. | Yeah, okay.
+- 아니, 괜찮아. | لا، لا بأس. | No, it's fine.
+- 나는 집에 있어. | أنا في البيت. | I'm at home.
+- 이거 누구 거야? | لمن هذا؟ | Whose is this?
+> 나는 내일 영화 볼 거야. | سأشاهد فيلمًا غدًا. | I'm going to see a film tomorrow.
+> 어제 왜 안 왔어? | لماذا لم تأتِ أمس؟ | Why didn't you come yesterday?
+? 친한 친구예요. “지금 뭐 ___?” | 해 / 하세요 / 합니까 | مع الصديق المقرّب نحذف 요. | With a close friend we drop 요.
+? 친한 친구예요. “– 밥 먹었어? – ___, 먹었어.” | 응 / 네 / 아니 | «نعم» بين الأصدقاء: 응. | “Yes” among friends: 응.
+? 친구한테 말해요. “여기는 우리 학교___.” | 야 / 이야 / 예요 | بعد حركة: 학교야. | After a vowel: 학교야.
+? 친구한테 말해요. “내 동생은 아직 학생___.” | 이야 / 야 / 이에요 | بعد حرف ساكن: 학생이야. | After a consonant: 학생이야.
+? 친구한테 말해요. “___는 커피 마실 거야.” | 나 / 저 / 제 | «أنا» بين الأصدقاء: 나. | “I” among friends: 나.
+? 할머니께 말해요. “할머니, 안녕히 ___?” | 주무셨어요 / 잤어 / 자 | مع الكبار لا نحذف 요. | With elders we never drop 요.
+# 민수야, 같이 가자 | هيا نذهب يا مينسو | Minsu, let's go together
+rule | للنداء: بعد حرف ساكن 아 (지은아)، وبعد حركة 야 (민수야). | To call a friend: after a consonant 아 (지은아), after a vowel 야 (민수야).
+rule | «هيا بنا» = -자: 가자، 먹자. و«لا تفعل» = -지 마: 가지 마. | “Let's” = -자: 가자, 먹자. “Don't” = -지 마: 가지 마.
+rule | «لي، خاصتي» تصير 내 بدل 제: 내 책، 내 친구. | “My” becomes 내 instead of 제: 내 책, 내 친구.
+- 같이 가자. | هيا نذهب معًا. | Let's go together.
+- 이거 먹어 봐. | ذُق هذا. | Try this.
+- 걱정하지 마. | لا تقلق. | Don't worry.
+- 내일 봐! | أراك غدًا! | See you tomorrow!
+- 고마워. | شكرًا (لصديق). | Thanks (to a friend).
+> 유진아, 우리 같이 점심 먹자. | يوجين، هيا نتغدّى معًا. | Yujin, let's have lunch together.
+> 소라야, 너무 걱정하지 마. | لا تقلقي كثيرًا يا سورا. | Sora, don't worry too much.
+? 지은___, 뭐 해? | 아 / 야 / 이야 | الاسم ينتهي بساكن: 지은아. | The name ends in a consonant: 지은아.
+? 민수___, 같이 가자. | 야 / 아 / 씨 | بين الأصدقاء وبعد حركة: 민수야. | Among friends, after a vowel: 민수야.
+? 배고파? 우리 김밥 ___. | 먹자 / 먹을까요 / 먹읍시다 | مع الصديق «هيا»: -자. | “Let's” with a friend: -자.
+? 하준아, 울지 ___. 괜찮아. | 마 / 마세요 / 안 해 | النهي بين الأصدقاء: -지 마. | “Don't” among friends: -지 마.
+? 이거 ___ 책이야. 너 읽어도 돼. | 내 / 제 / 저 | «كتابي» مع صديق: 내 책. | “My book” to a friend: 내 책.
+? 친한 친구가 생일 선물을 줬어요. “와, 정말 ___!” | 고마워 / 고맙습니다 / 미안해 | نشكر صديقًا: 고마워. | Thanking a friend: 고마워.
+
+@lesson R1 | 옥탑방의 화분 2: 추석 초대 | أصيص على السطح (2): دعوة تشوسوك | The flowerpot on the rooftop (2): A Chuseok invitation
+intro | وجدت سلمى عند بابها أصيصًا فيه ورقة: «سأعود بالتأكيد». وها هي صاحبة البيت تدعوها في العيد. | By her door Selma found a flowerpot with a note: “I promise I'll come back.” Now the landlady invites her for the feast.
+sum | لا أحد في البيت يعرف كاتب الورقة، لكن هناك رقم هاتف قديم. تعلّمنا الجذور 부 و 모 و 형 و 제. | Nobody in the house knows who wrote the note, but there is an old phone number. We learned the roots 부, 모, 형 and 제.
+# 추석 초대 | دعوة العيد | The invitation
+rule | لاحظ أفعال الاحترام عن صاحبة البيت: 말씀하셨어요، 만드셨어요. | Notice the respectful verbs about the landlady: 말씀하셨어요, 만드셨어요.
+- 주인아주머니 | صاحبة البيت | the landlady
+- 아무도 몰랐어요. | لم يعرف أحد. | Nobody knew.
+- 어딘가에 | في مكان ما | somewhere
+- 고개를 저었어요. | هزّت رأسها نفيًا. | She shook her head.
+> 추석 아침에 주인아주머니께서 셀마를 부르셨어요. “셀마 씨, 같이 식사해요!” | صباح تشوسوك نادت صاحبة البيت سلمى: «تعالي كُلي معنا يا سلمى!» | On Chuseok morning the landlady called Selma: “Selma, come and eat with us!”
+> 상에는 송편과 과일이 많았어요. 아주머니께서 송편을 직접 만드셨어요. | كان على المائدة كعك أرز وفاكهة كثيرة. صنعت السيدة الكعك بنفسها. | The table was full of rice cakes and fruit. The landlady had made the cakes herself.
+> 셀마는 쪽지를 보여 드렸어요. “이거 누가 썼어요?” | أرتهم سلمى الورقة وسألت: «من كتب هذه؟» | Selma showed them the note. “Who wrote this?”
+> 하지만 아무도 몰랐어요. 아주머니도 고개를 저으셨어요. | لكن لم يعرف أحد، وهزّت السيدة رأسها أيضًا. | But nobody knew. The landlady shook her head too.
+> “전에 할아버지 한 분이 사셨어요. 그런데 갑자기 떠나셨어요.” | «كان يسكن هنا رجل مسنّ، لكنه رحل فجأة.» | “An old man lived there before. But he left suddenly.”
+> 그리고 아주머니께서 말씀하셨어요. “옛날 전화번호가 어딘가에 있을 거예요.” | ثم قالت السيدة: «لا بدّ أن رقم هاتفه القديم في مكان ما.» | Then the landlady said: “His old phone number must be somewhere.”
+? ___께서 셀마를 부르셨어요. | 주인아주머니 / 할아버지 / 선생님 | صاحبة البيت دعت سلمى. | The landlady called Selma.
+? 아주머니께서 직접 ___을 만드셨어요. | 송편 / 떡국 / 김밥 | صنعت كعك الأرز. | She made the rice cakes.
+? 셀마는 가족들에게 ___를 보여 줬어요. | 쪽지 / 화분 / 휴대폰 | أرتهم الورقة. | She showed them the note.
+? 쪽지를 쓴 사람을 ___ 몰랐어요. | 아무도 / 셀마만 / 아주머니만 | لم يعرفه أحد: 아무도. | Nobody knew: 아무도.
+? 전에 옥탑방에 ___ 한 분이 사셨어요. | 할아버지 / 이모 / 선생님 | كان يسكن هناك رجل مسنّ. | An old man lived there.
+? 아주머니 집에 할아버지의 옛날 ___가 있을 거예요. | 전화번호 / 사진 / 편지 | رقم الهاتف القديم. | The old phone number.
+# 말의 뿌리: 부·모·형·제 | جذور الكلمات | Word roots
+rule | كلمة 부모 = أب + أم، و 형제 = أخ كبير + أخ صغير. | 부모 = father + mother, and 형제 = older brother + younger brother.
+rule | نضيف 님 احترامًا: 부모님 (الوالدان). | 님 adds respect: 부모님 (one's parents).
+= 부 | أب: 부모، 부자 (أب وابن) | father: 부모, 부자 (father and son)
+= 모 | أم: 모녀 (أم وابنة)، 모국어 | mother: 모녀 (mother and daughter), 모국어
+= 형 | أخ أكبر: 형제، 형부 | older brother: 형제, 형부
+= 제 | أخ أصغر: 형제، 제자 (تلميذ) | younger brother: 형제, 제자 (pupil)
+- 부모님 | الوالدان (باحترام) | one's parents (respectful)
+- 형제 | إخوة | brothers, siblings
+- 모국어 | اللغة الأم | mother tongue
+- 형부 | زوج الأخت الكبرى (تقوله الأخت) | older sister's husband (said by a woman)
+> 저는 형제가 세 명 있어요. | عندي ثلاثة إخوة. | I have three siblings.
+> 제 모국어는 아랍어예요. | لغتي الأم العربية. | My mother tongue is Arabic.
+? 저는 요르단 사람이에요. ___는 아랍어예요. | 모국어 / 외국어 / 형제 | لغته الأم: 모국어. | His mother tongue: 모국어.
+? 아버지와 어머니를 ___이라고 해요. | 부모님 / 선생님 / 손님 | الأب والأم معًا: 부모님. | Father and mother together: 부모님.
+? 저는 형이 한 명, 남동생이 두 명 있어요. ___가 많아요. | 형제 / 부모 / 모녀 | الإخوة: 형제. | Brothers: 형제.
+? 사라의 언니가 결혼했어요. 언니의 남편은 사라의 ___예요. | 형부 / 이모 / 조카 | زوج الأخت الكبرى: 형부. | An older sister's husband: 형부.
+? “부모, 부자”의 “부”는 ___의 뜻이에요. | 아버지 / 어머니 / 동생 | 부 = أب. | 부 = father.
+? “모녀, 모국어”의 “모”는 ___의 뜻이에요. | 어머니 / 할머니 / 언니 | 모 = أم. | 모 = mother.
+
+@lesson Q1 | 20과 복습 | مراجعة الوحدة 20 | Review: unit 20
+intro | نراجع الأقارب والأعياد، والكلام باحترام، والكلام مع الأصدقاء. | We review relatives and feasts, respectful speech and casual speech.
+sum | راجعنا الوحدة 20. التالي: البحث عن سكن، و«إذا» بـ -(으)면، والسبب بـ -(으)니까. | Unit 20 reviewed. Next: looking for a place to live, “if” with -(으)면 and reasons with -(으)니까.
+words
+# 높임말과 반말 | احترام أم بساطة؟ | Respectful or casual?
+rule | عن الكبار: 께서، -(으)세요، 드시다، 주무시다، 계시다. | About elders: 께서, -(으)세요, 드시다, 주무시다, 계시다.
+rule | مع الأصدقاء: بلا 요، 나 و 너، -자، -지 마. | With friends: no 요, 나 and 너, -자, -지 마.
+- 할머니께서 계세요. | جدتي موجودة. | My grandmother is here.
+- 부모님께 드릴 선물 | هدية سأقدّمها لوالديّ | a present for my parents
+- 우리 같이 놀자. | هيا نلعب معًا. | Let's play together.
+- 새해 복 많이 받아! | سنة سعيدة! (لصديق) | Happy New Year! (to a friend)
+> 할아버지께서 벌써 떡국을 드셨어요. | جدي أكل حساء كعك الأرز قبل قليل. | My grandfather has already had his rice cake soup.
+> 민수야, 명절에 우리 집에 와. | مينسو، تعال إلى بيتنا في العيد. | Minsu, come to our house for the feast.
+? 할머니께서 벌써 ___. 불을 꺼 주세요. | 주무세요 / 자 / 드세요 | نوم الجدة: 주무세요. | A grandmother's sleep: 주무세요.
+? 저는 어제 일찍 ___. | 잤어요 / 주무셨어요 / 주무세요 | عن نفسي بلا احترام: 잤어요. | About myself, no respect form: 잤어요.
+? 부모님___ 선물을 드렸어요. | 께 / 께서 / 을 | إلى الوالدين: 께. | To one's parents: 께.
+? 지은___, 내일 뭐 할 거야? | 아 / 야 / 께 | بعد ساكن: 지은아. | After a consonant: 지은아.
+? 아버지의 여동생은 저의 ___예요. | 고모 / 이모 / 조카 | أخت الأب: 고모. | One's father's sister: 고모.
+? 추석 밤에 ___을 보고 소원을 말해요. | 보름달 / 세뱃돈 / 결혼식 | البدر في تشوسوك: 보름달. | The full moon at Chuseok: 보름달.
+? 친한 친구예요. “심심해. 우리 영화 ___.” | 보자 / 봅시다 / 보세요 | «هيا» مع الصديق: 보자. | “Let's” with a friend: 보자.
+? 내일은 할아버지 ___이에요. 여든 살이 되세요. | 생신 / 돌잔치 / 세배 | عيد ميلاد شخص كبير: 생신. | An elder's birthday: 생신.

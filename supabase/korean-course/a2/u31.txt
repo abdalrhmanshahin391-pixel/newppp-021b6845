@@ -1,0 +1,217 @@
+@unit 31 | العلاقات والمشاعر | Relationships and feelings
+
+@words W1 | المشاعر | Feelings
+외로워요 | يشعر بالوحدة (외롭다) | be lonely (외롭다) | 혼자 사니까 가끔 외로워요. | أعيش وحدي فأشعر بالوحدة أحيانًا. | I live alone, so I'm sometimes lonely. | 🌙
+부러워요 | أغبطه، أتمنى مثله (부럽다) | be envious (부럽다) | 노래를 잘하는 친구가 부러워요. | أغبط صديقي الذي يغنّي جيدًا. | I envy my friend who sings well. | 🤩
+창피해요 | يشعر بالإحراج (창피하다) | be embarrassed (창피하다) | 사람들 앞에서 넘어져서 창피해요. | وقعت أمام الناس وأشعر بالإحراج. | I fell over in front of people and I'm embarrassed. | 🙈
+긴장해요 | يتوتّر (긴장하다) | get nervous (긴장하다) | 저는 시험 전에 항상 긴장해요. | أتوتّر دائمًا قبل الامتحان. | I always get nervous before an exam. | 😬
+실망해요 | يخيب أمله (실망하다) | be disappointed (실망하다) | 약속을 안 지키면 친구가 실망해요. | يخيب أمل الصديق إذا أخلفت الموعد. | If you break a promise, your friend is disappointed. | 😞
+신나요 | متحمّس ومسرور (신나다) | be excited, have fun (신나다) | 내일 바다에 가니까 정말 신나요. | أنا متحمّس لأننا سنذهب إلى البحر غدًا. | I'm really excited because we're going to the sea tomorrow. | 🥳
+속상해요 | منزعج وحزين (속상하다) | be upset (속상하다) | 좋아하는 컵이 깨져서 속상해요. | انكسر كوبي المفضّل فأنا منزعج. | My favourite cup got broken and I'm upset. | 💔
+무서워요 | خائف، مخيف (무섭다) | be scared, be scary (무섭다) | 밤에 혼자 걸으면 무서워요. | أخاف إذا مشيت وحدي ليلًا. | I'm scared when I walk alone at night. | 😨
+자랑스러워요 | يفتخر به (자랑스럽다) | be proud of (자랑스럽다) | 상을 받은 동생이 자랑스러워요. | أفتخر بأخي الصغير الذي نال جائزة. | I'm proud of my little brother, who won a prize. | 🏅
+걱정해요 | يقلق على (걱정하다) | worry (걱정하다) | 언니는 언제나 저를 걱정해요. | أختي الكبرى تقلق عليّ دائمًا. | My older sister always worries about me. | 😟
+미소 | ابتسامة خفيفة | smile | 지은 씨는 밝은 미소로 인사했어요. | حيّتنا جيئون بابتسامة مشرقة. | Jieun greeted us with a bright smile. | 😊
+웃음 | ضحك، ابتسامة | laughter, smile | 교실에서 큰 웃음이 터졌어요. | انفجر الصف بالضحك. | The class burst out laughing. | 😄
+* 발표할 때 너무 {긴장해서} 말을 못 했어요. | توتّرت كثيرًا في العرض فلم أستطع الكلام. | I was so nervous in my talk that I couldn't speak.
+* 가족이 {그리울} 때 영상 통화를 해요. | عندما أشتاق إلى عائلتي أجري مكالمة فيديو. | When I miss my family, I make a video call.
+* 너무 {걱정하지} 마세요. 다 잘될 거예요. | لا تقلق كثيرًا. سيكون كل شيء بخير. | Don't worry too much. Everything will be fine.
+* 처음 서울에 왔을 때 아주 {외로웠어요}. | شعرت بوحدة شديدة عندما جئت إلى سيول أول مرة. | I was very lonely when I first came to Seoul.
+* 아기의 {웃음}은 모두를 행복하게 해요. | ضحكة الطفل تُسعد الجميع. | A baby's laugh makes everyone happy.
+* 할머니는 사진을 보고 조용한 {미소}를 지으셨어요. | نظرت جدتي إلى الصورة وابتسمت بهدوء. | My grandmother looked at the photo and smiled quietly.
+
+@lesson S1 | 마음을 말해요 | نقول ما في القلب | Saying how you feel
+intro | صديقنا حزين: نسأله عمّا حدث ونواسيه. ثم نتعلّم كيف نعتذر بعد خلاف ونتصالح. | A friend looks sad: we ask what happened and comfort them. Then we learn to say sorry after an argument and make up.
+sum | صرنا نقول: 무슨 일 있어요? 많이 속상했겠어요. 제가 잘못했어요. | We can say: 무슨 일 있어요? 많이 속상했겠어요. 제가 잘못했어요.
+# 무슨 일 있어요? | ما الأمر؟ | What's the matter?
+rule | نسأل بلطف: 무슨 일 있어요? 얼굴이 안 좋아 보여요 (لا تبدو بخير). | Ask kindly: 무슨 일 있어요? 얼굴이 안 좋아 보여요 (you don't look well).
+rule | نتعاطف بـ -겠어요: 힘들겠어요 (لا بدّ أن الأمر صعب)، 속상했겠어요 (لا بدّ أنك حزنت). | Show sympathy with -겠어요: 힘들겠어요 (that must be hard), 속상했겠어요 (you must have been upset).
+rule | نشجّع: 힘내세요. 다 잘될 거예요. | Encourage: 힘내세요. 다 잘될 거예요.
+- 무슨 일 있어요? | ما الأمر؟ | What's the matter?
+- 좀 속상해요. | أنا منزعج وحزين قليلًا. | I'm a bit upset.
+- 많이 힘들겠어요. | لا بدّ أن الأمر صعب عليك. | That must be really hard.
+- 다 잘될 거예요. | سيكون كل شيء بخير. | It'll all turn out well.
+- 말해 줘서 고마워요. | شكرًا لأنك أخبرتني. | Thank you for telling me.
+> 오늘 얼굴이 안 좋아 보여요. | لا تبدو بخير اليوم. | You don't look well today.
+> 시험에 떨어져서 많이 속상했겠어요. | لا بدّ أنك حزنت كثيرًا لرسوبك في الامتحان. | You must have been very upset to fail the exam.
+? – 무슨 ___ 있어요? – 지갑을 잃어버렸어요. | 일 / 옷 / 맛 | نسأل عمّا حدث: 무슨 일 있어요? | Asking what happened: 무슨 일 있어요?
+? – 어제 한숨도 못 잤어요. – 많이 ___. | 피곤하겠어요 / 맛있겠어요 / 재미있겠어요 | نتعاطف مع من لم ينم: 피곤하겠어요. | Sympathy for someone who didn't sleep.
+? 얼굴이 안 좋아 ___. 어디 아파요? | 보여요 / 봐요 / 들려요 | يبدو: -아/어 보이다. | To look, to seem: -아/어 보이다.
+? 너무 걱정하지 마세요. 다 ___ 거예요. | 잘될 / 나쁠 / 늦을 | نشجّع: 다 잘될 거예요. | We encourage: 다 잘될 거예요.
+? 친구가 약속을 잊어버려서 좀 ___. | 속상해요 / 고마워요 / 신나요 | شعور بالانزعاج: 속상하다. | Feeling hurt: 속상하다.
+? 어제 제 이야기를 들어 ___ 고마워요. | 줘서 / 주고 / 주면 | نشكر على فعل: -아/어 줘서 고마워요. | Thanking for something done: -아/어 줘서 고마워요.
+# 제가 잘못했어요 | أنا المخطئ | It was my fault
+rule | نعتذر ونذكر السبب بـ -아/어서: 늦어서 미안해요. 연락 못 해서 미안해요. | We say sorry and why with -아/어서: 늦어서 미안해요. 연락 못 해서 미안해요.
+rule | نعترف بالخطأ: 제가 잘못했어요. 제 말이 심했어요 (كان كلامي قاسيًا). | Admit it: 제가 잘못했어요. 제 말이 심했어요 (I went too far).
+rule | نقبل الاعتذار: 괜찮아요. 저도 미안해요. وننهي الخلاف: 우리 화해해요. | Accept it: 괜찮아요. 저도 미안해요. And end the quarrel: 우리 화해해요.
+- 제가 잘못했어요. | أنا المخطئ. | It was my fault.
+- 제 말이 심했어요. | كان كلامي قاسيًا. | I went too far.
+- 아직 화났어요? | هل ما زلت غاضبًا؟ | Are you still angry?
+- 화 풀어요. | لا تغضب، انسَ الأمر. | Don't be angry any more.
+- 우리 화해해요. | هيا نتصالح. | Let's make up.
+> 어제 전화를 못 받아서 미안해요. | آسف لأنني لم أردّ على اتصالك أمس. | I'm sorry I couldn't answer your call yesterday.
+> 다시는 약속에 늦지 않을게요. | لن أتأخّر عن موعد مرة أخرى. | I won't be late again.
+? ___ 미안해요. 버스가 안 왔어요. | 늦어서 / 늦으면 / 늦지만 | سبب الاعتذار: -아/어서. | The reason for saying sorry: -아/어서.
+? 어제는 제가 ___. 정말 미안해요. | 잘못했어요 / 잘했어요 / 잘됐어요 | الاعتراف بالخطأ: 잘못하다. | Admitting a mistake: 잘못하다.
+? – 아직 화났어요? – 아니요, 이제 ___. | 괜찮아요 / 화나요 / 싫어요 | «لا» تعني أن الغضب ذهب: 괜찮아요. | “No” means the anger is gone: 괜찮아요.
+? 우리 그만 싸우고 ___. | 화해해요 / 이사해요 / 긴장해요 | ننهي الخلاف: 화해하다. | Ending the quarrel: 화해하다.
+? 제 ___이 심했어요. 그렇게 말해서 미안해요. | 말 / 밥 / 길 | الكلام كان قاسيًا: 말이 심하다. | The words were too harsh: 말이 심하다.
+? 미안해요. 다시는 거짓말을 하지 ___. | 않을게요 / 않았어요 / 못해요 | وعد: -지 않을게요. | A promise: -지 않을게요.
+
+@words W2 | الصداقة والخلاف | Friendship and quarrels
+우정 | صداقة | friendship | 우리의 우정은 십 년이 됐어요. | صار عمر صداقتنا عشر سنوات. | Our friendship is ten years old. | 🤝
+사이 | علاقة (بين شخصين) | relationship (between people) | 저는 언니와 사이가 아주 좋아요. | علاقتي بأختي الكبرى جيدة جدًا. | I get on very well with my older sister. | 👭
+비밀 | سرّ | secret | 이건 우리 둘만의 비밀이에요. | هذا سرّ بيننا نحن الاثنين. | This is a secret between the two of us. | 🤫
+말다툼 | مشادّة كلامية | argument, row | 어제 동생하고 말다툼을 했어요. | حدثت بيني وبين أخي الصغير مشادّة أمس. | I had an argument with my little brother yesterday. | 🗯️
+싸워요 | يتشاجر (싸우다) | fight, quarrel (싸우다) | 형제는 장난감 때문에 자주 싸워요. | يتشاجر الأخوان كثيرًا بسبب الألعاب. | The brothers often fight over toys. | 😠
+사과해요 | يعتذر (사과하다) | apologise (사과하다) | 잘못한 사람이 먼저 사과해요. | يعتذر المخطئ أولًا. | The one who was wrong apologises first. | 🙇
+화해해요 | يتصالح (화해하다) | make up, make peace (화해하다) | 우리는 싸워도 금방 화해해요. | نتشاجر لكننا نتصالح بسرعة. | Even if we quarrel, we soon make up. | 🕊️
+용서해요 | يسامح (용서하다) | forgive (용서하다) | 누나는 언제나 저를 용서해요. | أختي الكبرى تسامحني دائمًا. | My older sister always forgives me. | 💗
+오해해요 | يسيء الفهم (오해하다) | misunderstand (오해하다) | 친구가 제 말을 가끔 오해해요. | يسيء صديقي فهم كلامي أحيانًا. | My friend sometimes misunderstands me. | ❓
+위로해요 | يواسي (위로하다) | comfort (위로하다) | 지은 씨는 슬픈 친구를 위로해요. | تواسي جيئون صديقتها الحزينة. | Jieun is comforting a sad friend. | 🫂
+믿어요 | يثق بـ، يصدّق (믿다) | believe, trust (믿다) | 저는 제 친구를 믿어요. | أثق بصديقي. | I trust my friend. | 💯
+헤어져요 | يفترق (헤어지다) | part, split up (헤어지다) | 우리는 역 앞에서 항상 헤어져요. | نفترق دائمًا أمام المحطة. | We always say goodbye in front of the station. | 👋
+* 제 {비밀}을 아무한테도 말하지 마세요. | لا تخبر أحدًا بسرّي. | Don't tell anyone my secret.
+* 동생하고 {싸운} 후에 말을 안 했어요. | لم أكلّم أخي الصغير بعد أن تشاجرنا. | After I fought with my brother, we didn't speak.
+* 먼저 {사과하는} 것은 쉽지 않아요. | ليس سهلًا أن تعتذر أولًا. | It isn't easy to apologise first.
+* 두 사람은 작년에 {헤어졌어요}. | افترق الاثنان العام الماضي. | The two of them split up last year.
+* 제가 {오해했어요}. 정말 미안해요. | أسأت الفهم. آسف جدًا. | I misunderstood. I'm really sorry.
+* 친구의 따뜻한 말이 저를 {위로했어요}. | واساني كلام صديقي الدافئ. | My friend's warm words comforted me.
+
+@lesson G1 | 웃기다·울리다·-게 하다 | يُضحك، يُبكي، يجعله يفعل | Make laugh, make cry, make someone do
+intro | في العربية: ضحك ← أضحك، بكى ← أبكى. في الكورية أيضًا نغيّر الفعل بمقطع صغير، أو نستعمل -게 하다 مع أي فعل. | English says “make someone laugh”. Korean changes the verb with a small syllable, or uses -게 하다 with any verb.
+sum | يُضحكني: 저를 웃겨요. يجعلني أنتظر: 저를 기다리게 해요. | He makes me laugh: 저를 웃겨요. He makes me wait: 저를 기다리게 해요.
+# 아이를 웃기고 울려요 | يُضحك الطفل ويُبكيه | Making a child laugh and cry
+rule | شخص يجعل غيره يفعل: 아이가 웃어요 ← 아빠가 아이를 웃겨요. | One person makes another do it: 아이가 웃어요 → 아빠가 아이를 웃겨요.
+rule | المقاطع 이، 히، 리، 기، 우: 먹이다 (يُطعم)، 입히다 (يُلبس)، 울리다، 웃기다، 깨우다 (يوقظ). | The syllables 이, 히, 리, 기, 우: 먹이다 (feed), 입히다 (dress), 울리다, 웃기다, 깨우다 (wake).
+rule | احفظها كلمات كاملة. ومنها 재우다 (يُنوّم) من 자다، و 알리다 (يُخبر) من 알다. | Learn them as whole words. Also 재우다 (put to sleep) from 자다, 알리다 (let know) from 알다.
+- 친구를 웃겨요. | يُضحك صديقه. | He makes his friend laugh.
+- 동생을 울려요. | يُبكي أخاه الصغير. | He makes his little brother cry.
+- 아기한테 밥을 먹여요. | يُطعم الطفل. | She feeds the baby.
+- 아이한테 옷을 입혀요. | يُلبس الطفل ثيابه. | She dresses the child.
+- 아기를 재워요. | يُنوّم الطفل. | He puts the baby to sleep.
+> 오마르 씨는 재미있는 이야기로 우리를 웃겨요. | يُضحكنا عمر بقصصه الطريفة. | Omar makes us laugh with his funny stories.
+> 아침마다 어머니가 저를 깨워 주세요. | توقظني أمي كل صباح. | My mother wakes me up every morning.
+? 민수 씨는 재미있어요. 언제나 우리를 ___. | 웃겨요 / 웃어요 / 울어요 | هو يجعلنا نضحك، مع 를: 웃기다. | He makes us laugh, with 를: 웃기다.
+? 할머니가 아기한테 밥을 ___. | 먹여요 / 먹어요 / 먹혀요 | الجدة تُطعم الطفل: 먹이다. | Grandmother feeds the baby: 먹이다.
+? 밤이 늦었어요. 아버지가 아이를 ___. | 재워요 / 자요 / 재미있어요 | الأب يُنوّم الطفل: 재우다. | Father puts the child to sleep: 재우다.
+? 추우니까 아이한테 따뜻한 옷을 ___. | 입히세요 / 입으세요 / 입어요 | نُلبس الطفل: 입히다. | We dress the child: 입히다.
+? 내일 여섯 시에 저를 ___ 주세요. | 깨워 / 깨 / 깨져 | أطلب أن توقظني: 깨우다. | I ask to be woken: 깨우다.
+? 누가 동생을 ___? 동생이 방에서 울어요. | 울렸어요 / 울었어요 / 웃었어요 | شخص جعله يبكي: 울리다. | Somebody made him cry: 울리다.
+# 기다리게 해서 미안해요 | آسف لأنني جعلتك تنتظر | Sorry to keep you waiting
+rule | -게 하다 مع أي فعل = يجعله يفعل: 친구를 기다리게 했어요. | -게 하다 with any verb = make someone do: 친구를 기다리게 했어요.
+rule | ومع الصفات: 행복하게 하다 (يُسعد)، 슬프게 하다 (يُحزن)، 화나게 하다 (يُغضب). | With adjectives too: 행복하게 하다 (make happy), 슬프게 하다 (make sad), 화나게 하다 (make angry).
+rule | ومعناها أيضًا يسمح أو يمنع: 게임을 하게 해요 (يسمح)، 게임을 못 하게 해요 (يمنع). | It can also mean let or not let: 게임을 하게 해요 (lets), 게임을 못 하게 해요 (doesn't let).
+- 저를 행복하게 해요. | يُسعدني. | It makes me happy.
+- 저를 화나게 해요. | يُغضبني. | It makes me angry.
+- 아이를 쉬게 하세요. | اجعل الطفل يرتاح. | Let the child rest.
+- 밖에 못 나가게 해요. | يمنعه من الخروج. | He doesn't let him go out.
+> 오래 기다리게 해서 정말 미안해요. | آسف جدًا لأنني جعلتك تنتظر طويلًا. | I'm so sorry to have kept you waiting.
+> 이 노래는 저를 슬프게 해요. | هذه الأغنية تُحزنني. | This song makes me sad.
+? 늦었어요. 기다리___ 해서 미안해요. | 게 / 고 / 지 | يجعله يفعل: -게 하다. | To make someone do: -게 하다.
+? 친구의 편지는 저를 ___ 해요. | 행복하게 / 행복한 / 행복해서 | مع الصفة أيضًا -게 하다. | With an adjective too: -게 하다.
+? 의사 선생님은 환자를 푹 ___ 했어요. | 쉬게 / 쉬고 / 쉬는 | الطبيب جعل المريض يرتاح: 쉬게 하다. | The doctor made the patient rest: 쉬게 하다.
+? 위험해요. 아이들이 강에서 수영을 ___ 하게 하세요. | 못 / 잘 / 더 | نمنعهم من الخطر: 못 하게 하다. | We keep them from danger: 못 하게 하다.
+? 거짓말은 사람을 화나게 ___. | 해요 / 가요 / 있어요 | التركيب كامل: 화나게 하다. | The whole pattern: 화나게 하다.
+? 선생님은 우리가 매일 한국어로 ___ 하세요. | 말하게 / 말하러 / 말하는데 | المعلّم يجعلنا نتكلم: 말하게 하다. | The teacher makes us speak: 말하게 하다.
+
+@lesson G2 | -(으)ㄴ/는데도·게다가 | مع أن، وفوق ذلك | Even though, on top of that
+intro | -는데도 لنتيجة لا نتوقّعها، و 게다가 لنضيف سببًا ثانيًا في الاتجاه نفسه. | -는데도 is for a result we don't expect, 게다가 adds one more point in the same direction.
+sum | مع أن: 약을 먹었는데도 아파요. وفوق ذلك: 비가 와요. 게다가 바람도 불어요. | Even though: 약을 먹었는데도 아파요. On top of that: 비가 와요. 게다가 바람도 불어요.
+# 약을 먹었는데도 아파요 | مع أنني تناولت الدواء | Even though I took medicine
+rule | -는데도 = مع أن، والنتيجة عكس ما ننتظر: 비가 오는데도 산책을 해요. | -는데도 = even though, the result is not what we expect: 비가 오는데도 산책을 해요.
+rule | للصفة -(으)ㄴ데도: 비싼데도 샀어요. وللماضي -았/었는데도: 잤는데도 피곤해요. | Adjectives take -(으)ㄴ데도: 비싼데도 샀어요. The past -았/었는데도: 잤는데도 피곤해요.
+rule | لا يأتي بعدها أمر أو اقتراح، بل ما حدث أو يحدث فعلًا. | No command or suggestion follows, only what really happens or happened.
+- 비가 오는데도 나갔어요. | خرج مع أن المطر ينزل. | He went out even though it was raining.
+- 많이 잤는데도 피곤해요. | متعب مع أنني نمت كثيرًا. | I'm tired even though I slept a lot.
+- 비싼데도 잘 팔려요. | يُباع كثيرًا مع أنه غالٍ. | It sells well even though it's expensive.
+- 친구인데도 몰랐어요. | لم أعرف مع أنه صديقي. | I didn't know, even though he's my friend.
+> 세 번 사과했는데도 친구가 화를 안 풀어요. | اعتذرت ثلاث مرات ومع ذلك ما زال صديقي غاضبًا. | I apologised three times, and still my friend is angry.
+> 라나 씨는 바쁜데도 매일 저를 도와줘요. | لانا تساعدني كل يوم مع أنها مشغولة. | Lana helps me every day even though she's busy.
+? 밥을 두 그릇 ___ 배가 고파요. | 먹었는데도 / 먹어서 / 먹으니까 | نتيجة غير متوقّعة: -았/었는데도. | An unexpected result: -았/었는데도.
+? 밖이 ___ 아이들이 공원에서 놀아요. | 추운데도 / 춥는데도 / 추워는데도 | الصفة 춥다 ← 추운데도. | The adjective 춥다 → 추운데도.
+? 열심히 공부했는데도 시험을 ___. | 못 봤어요 / 잘 봤어요 / 봅시다 | النتيجة عكس المنتظر: 시험을 못 보다. | The opposite of what we expect: 시험을 못 보다.
+? 지금 눈이 많이 ___ 산에 올라가요. | 오는데도 / 온데도 / 와는데도 | الفعل في الحاضر: -는데도. | A verb in the present: -는데도.
+? 이 집은 비싼데도 사람이 언제나 ___. | 많아요 / 없어요 / 많으세요 | غالٍ، ومع ذلك مزدحم. | It's expensive, and still it's full.
+? 휴일___ 오빠는 회사에 갔어요. | 인데도 / 는데도 / 이는데도 | مع الاسم: 인데도. | With a noun: 인데도.
+# 게다가 비도 와요 | وفوق ذلك تمطر | And it's raining, too
+rule | 게다가 = وفوق ذلك. نضيف معلومة في الاتجاه نفسه: 싸요. 게다가 맛있어요. | 게다가 = on top of that. We add a point in the same direction: 싸요. 게다가 맛있어요.
+rule | تأتي معه كثيرًا 도 أو 까지: 길이 막혀요. 게다가 비까지 와요. | 도 or 까지 often comes with it: 길이 막혀요. 게다가 비까지 와요.
+rule | للعكس نستعمل 그런데 أو 하지만 أو 그런데도 (ومع ذلك) وليس 게다가. | For a contrast use 그런데, 하지만 or 그런데도 (and still), not 게다가.
+- 게다가 친절해요. | وفوق ذلك هو لطيف. | On top of that, he's kind.
+- 게다가 비까지 와요. | وفوق ذلك تمطر. | And on top of that it's raining.
+- 그런데도 웃었어요. | ومع ذلك ابتسم. | And still he smiled.
+- 싸고 게다가 맛있어요. | رخيص وفوق ذلك لذيذ. | It's cheap and tasty as well.
+> 늦게 일어났어요. 게다가 버스도 놓쳤어요. | استيقظت متأخرًا، وفوق ذلك فاتني الباص. | I got up late. On top of that I missed the bus.
+> 이 방은 넓고 게다가 월세도 싸요. | هذه الغرفة واسعة، وفوق ذلك إيجارها رخيص. | This room is big, and the rent is low as well.
+? 유진 씨는 똑똑해요. ___ 마음도 따뜻해요. | 게다가 / 하지만 / 그러면 | صفة حسنة تُضاف إلى أخرى: 게다가. | One good quality added to another: 게다가.
+? 오늘은 정말 춥네요. 게다가 바람도 ___. | 불어요 / 안 불어요 / 따뜻해요 | نضيف في الاتجاه نفسه: ريح أيضًا. | We add in the same direction: wind too.
+? 많이 싸웠어요. ___ 우리는 지금도 좋은 친구예요. | 그런데도 / 게다가 / 그래서 | نتيجة عكسية: 그런데도. | A result against expectation: 그런데도.
+? 지갑을 잃어버렸어요. 게다가 휴대폰___ 고장 났어요. | 까지 / 에서 / 한테 | نزيد مصيبة ثانية: 까지. | One more piece of bad luck: 까지.
+? 이 식당은 비싸고 ___ 맛도 없어요. | 게다가 / 그런데도 / 그러니까 | عيب فوق عيب: 게다가. | One bad point on top of another: 게다가.
+? 머리가 아파요. 게다가 ___. | 열도 나요 / 기분이 좋아요 / 하나도 안 아파요 | نضيف عرضًا آخر من المرض. | We add another symptom.
+
+@lesson R1 | 옥탑방의 화분 13: 3월의 꽃 | أصيص على السطح (13): زهرة آذار | The flowerpot on the rooftop (13): The March flower
+intro | عاد الأصيص إلى الجدّ تشوي، وانتظر الجميع معًا حتى آذار. هذه آخر حلقة من قصتنا. | The pot is back with Grandfather Choi, and everyone has waited together for March. This is the last episode of our story.
+sum | انتهت قصة الأصيص، وبدأت قصة أصيص جديد. وتعلّمنا الجذور 심 و 감 و 정 و 애. | The story of the flowerpot is over, and a new pot's story begins. We learned the roots 심, 감, 정 and 애.
+# 꽃이 피었어요 | تفتّحت الزهرة | The flower has opened
+rule | لاحظ 웃기고 울렸어요 و 피어 있었어요 و 기다려 줘서 في النص. | Notice 웃기고 울렸어요, 피어 있었어요 and 기다려 줘서 in the text.
+- 가지 | غصن | branch
+- 모여요 | يجتمع | come together, gather
+- 마쳐요 | يُنهي | finish
+- 남아 있어요 | باقٍ | be left, remain
+> 3월의 첫 일요일에 모두 강릉에 모였어요. | في أول يوم أحد من آذار اجتمع الجميع في غانغنونغ. | On the first Sunday of March everyone came together in Gangneung.
+> 화분에 노란 꽃이 피어 있었어요. 할아버지는 아무 말도 못 하셨어요. | كانت زهرة صفراء متفتّحة في الأصيص. لم يستطع الجدّ أن ينطق بكلمة. | A yellow flower was open in the pot. Grandfather couldn't say a word.
+> “할아버지, 꽃이 먼저 웃었어요!” 은서의 말이 모두를 웃기고 울렸어요. | «جدّي، الزهرة ضحكت قبلك!» أضحك كلام أونسو الجميع وأبكاهم. | “Grandpa, the flower smiled first!” Eunseo made everyone laugh and cry.
+> 할아버지는 작은 가지를 잘라서 새 화분에 심으셨어요. | قصّ الجدّ غصنًا صغيرًا وزرعه في أصيص جديد. | Grandfather cut a small branch and planted it in a new pot.
+> “이건 셀마 씨 거예요. 꽃을 기다려 줘서 고마워요.” | هذا لكِ يا سلمى. شكرًا لأنك انتظرتِ الزهرة. | “This one is yours, Selma. Thank you for waiting for the flower.”
+> 일 년 후에 셀마는 공부를 마치고 옥탑방을 떠났어요. | بعد سنة أنهت سلمى دراستها وغادرت غرفة السطح. | A year later Selma finished her studies and left the room on the roof.
+> 문 앞에는 화분 하나와 메모가 남아 있었어요. | وبقي أمام الباب أصيص وورقة. | By the door a pot and a note were left.
+> “일주일에 한 번 물을 주세요. 3월에 꽃이 피어요. 셀마가.” | «اسقِه مرة في الأسبوع. يزهر في آذار. سلمى». | “Water it once a week. It flowers in March. Selma.”
+? 꽃은 무슨 색이었어요? – ___이요. | 노란색 / 초록색 / 까만색 | الزهرة صفراء كما في رسمة أونسو. | The flower is yellow, as in Eunseo's drawing.
+? 은서의 말을 듣고 모두 ___. | 웃고 울었어요 / 화를 냈어요 / 집에 갔어요 | ضحكوا وبكوا. | They laughed and cried.
+? 할아버지는 작은 ___를 잘라서 심으셨어요. | 가지 / 종이 / 고기 | قصّ غصنًا صغيرًا. | He cut a small branch.
+? 새 화분은 ___ 거예요. | 셀마 씨 / 하준 씨 / 선생님 | أهدى الأصيص إلى سلمى. | He gave the pot to Selma.
+? 셀마는 ___ 후에 옥탑방을 떠났어요. | 일 년 / 일주일 / 한 달 | غادرت بعد سنة. | She left a year later.
+? 셀마는 다음에 살 사람을 위해서 ___를 남겼어요. | 메모 / 편지봉투 / 열쇠고리 | تركت ورقة عند الأصيص. | She left a note by the pot.
+# 말의 뿌리: 심·감·정·애 | جذور: 심 و 감 و 정 و 애 | Word roots: 심·감·정·애
+rule | كلمات القلب مركّبة: 감 (إحساس) + 정 (عاطفة) = 감정 (شعور). 우정 = عاطفة الأصدقاء. | Words of the heart are built up: 감 (feel) + 정 (affection) = 감정 (emotion). 우정 is friends' affection.
+rule | انتبه: 감 في الخريف فاكهة (كاكا) كلمة كورية أصلية لا علاقة لها بالجذر. | Careful: 감, the autumn fruit (persimmon), is a native Korean word and not this root.
+= 심 | قلب، اهتمام: 관심، 안심 | heart, mind: 관심, 안심
+= 감 | إحساس: 감정، 감동 | feeling: 감정, 감동
+= 정 | عاطفة: 우정، 애정 | affection: 우정, 애정
+= 애 | حبّ: 애정، 연애 | love: 애정, 연애
+- 관심 | اهتمام | interest
+- 안심해요 | يطمئن | feel relieved
+- 감동해요 | يتأثّر | be moved, be touched
+- 표정 | تعبير الوجه | expression (on a face)
+> 저는 한국 역사에 관심이 많아요. | أهتم كثيرًا بتاريخ كوريا. | I'm very interested in Korean history.
+> 어머니는 제 목소리를 듣고 안심하셨어요. | اطمأنّت أمي عندما سمعت صوتي. | My mother was relieved to hear my voice.
+? 저는 한국 음악에 ___이 많아요. | 관심 / 표정 / 우정 | الاهتمام بشيء: 관심이 많다. | To be interested: 관심이 많다.
+? 편지를 읽고 ___해서 눈물이 났어요. | 감동 / 관심 / 연애 | تأثّر القلب: 감동하다. | The heart was touched: 감동하다.
+? 아이가 집에 잘 도착했어요. 이제 ___하세요. | 안심 / 감동 / 표정 | اطمئن الآن: 안심하다. | You can relax now: 안심하다.
+? 무슨 일 있어요? ___이 안 좋아요. | 표정 / 우정 / 애정 | الوجه يقول شيئًا: 표정. | The face tells us: 표정.
+? “우정, 애정, 감정”의 “정”은 ___하고 관계가 있어요. | 마음 / 시간 / 음식 | 정 = عاطفة القلب. | 정 = affection, the heart.
+? 친구 사이의 따뜻한 마음은 ___이에요. | 우정 / 관심 / 표정 | عاطفة الأصدقاء: 우정. | Affection between friends: 우정.
+
+@lesson Q1 | 31과 복습 | مراجعة الوحدة 31 | Review: unit 31
+intro | مراجعة المشاعر والصداقة، و 웃기다 و -게 하다، و -는데도 و 게다가. | Review of feelings and friendship, 웃기다 and -게 하다, and -는데도 and 게다가.
+sum | راجعنا الوحدة 31. التالي: آخر وحدة في A2: الأفعال الشاذّة ونقل الكلام، ثم الاختبار. | Unit 31 reviewed. Next, the last unit of A2: irregular verbs, reported speech and the test.
+words
+# 마음이 통해요 | القلوب تتفاهم | Hearts that understand each other
+rule | يجعله يفعل: 웃기다، 울리다، 먹이다، أو -게 하다 مع أي فعل. | To make someone do: 웃기다, 울리다, 먹이다, or -게 하다 with any verb.
+rule | مع أن: -(으)ㄴ/는데도. وفوق ذلك: 게다가. | Even though: -(으)ㄴ/는데도. On top of that: 게다가.
+- 무슨 일 있어요? | ما الأمر؟ | What's the matter?
+- 제가 잘못했어요. | أنا المخطئ. | It was my fault.
+- 저를 웃겨요. | يُضحكني. | He makes me laugh.
+- 기다리게 했어요. | جعله ينتظر. | He kept someone waiting.
+> 친구를 오래 기다리게 해서 미안했어요. | شعرت بالأسف لأنني جعلت صديقي ينتظر طويلًا. | I was sorry that I kept my friend waiting so long.
+> 바쁜데도 도와줘서 고마워요. | شكرًا لأنك ساعدتني مع أنك مشغول. | Thank you for helping me even though you're busy.
+? 고향 음식이 ___. 먹은 지 일 년이 됐어요. | 그리워요 / 무서워요 / 창피해요 | نشتاق إلى طعام البلد: 그립다. | We miss the food from home: 그립다.
+? 이 영화는 정말 재미있어요. 사람들을 많이 ___. | 웃겨요 / 웃어요 / 웃음 | الفيلم يُضحك الناس: 웃기다. | The film makes people laugh: 웃기다.
+? 싸운 후에 제가 먼저 “미안해요.” 하고 ___. | 사과했어요 / 자랑했어요 / 실망했어요 | من يقول «آسف» يعتذر: 사과하다. | Saying sorry: 사과하다.
+? 세 시간이나 ___ 아직 다 못 했어요. | 일했는데도 / 일해서 / 일하면 | نتيجة غير متوقّعة: -는데도. | An unexpected result: -는데도.
+? 이 가방은 가벼워요. ___ 색도 예뻐요. | 게다가 / 하지만 / 그런데도 | ميزة تُضاف: 게다가. | One more good point: 게다가.
+? 그 말은 저를 아주 슬프___ 했어요. | 게 / 고 / 서 | -게 하다: يُحزنني. | -게 하다: it made me sad.
+? 발표가 처음이에요. 그래서 너무 ___. | 긴장돼요 / 외로워요 / 부러워요 | قبل أول عرض نتوتّر: 긴장되다. | Before a first talk we are nervous: 긴장되다.
+? 아무한테도 말하지 마세요. 이건 ___이에요. | 비밀 / 웃음 / 우정 | ما لا نقوله لأحد: 비밀. | What we tell no one: 비밀.

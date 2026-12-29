@@ -322,7 +322,8 @@ export function makeCourse({
 
   const ARABIC_LETTER = /[\u0600-\u06ff]/;
   // A letter of a language written from left to right: Latin, Armenian with its marks, Japanese or Korean.
-  const LTR = "A-Za-zÀ-ÿœŒ\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\u3131-\\u318e\\uac00-\\ud7a3";
+  const LTR =
+    "A-Za-zÀ-ÿœŒ\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\u3131-\\u318e\\uac00-\\ud7a3";
   // Japanese with the signs written around it, which would change sides inside an Arabic line.
   const JAPANESE_RUN =
     /[「『（〜…]*[0-9]*[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][[\]0-9\u3001-\u3011\u301c\u3041-\u30ff\u4e00-\u9fff…！（）？：]*/g;
@@ -378,7 +379,9 @@ export function makeCourse({
   function exampleFor(rule, examples, used) {
     const wordsOf = (value) =>
       new Set(
-        value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+/g) ?? [],
+        value
+          .toLowerCase()
+          .match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+/g) ?? [],
       );
     const words = wordsOf(rule);
     const said = { has: (word) => (holds ? holds(rule, word) : words.has(word)) };

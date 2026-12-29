@@ -1,0 +1,238 @@
+@unit 3 | العائلة | The family
+
+@words W1 | أفراد العائلة | Family members
+가족 | عائلة | family | 여기는 우리 가족이에요. | هذه عائلتنا. | This is our family. | 👪
+어머니 | أم | mother | 우리 어머니는 선생님이에요. | أمي معلّمة. | My mother is a teacher. | 👩
+아버지 | أب | father | 아버지는 요르단에서 왔어요. | أبي من الأردن. | My father is from Jordan. | 👨
+언니 | الأخت الكبرى (تقولها الأخت) | older sister (said by a woman) | 라나 씨는 제 언니예요. | لانا أختي الكبرى. | Lana is my older sister. | 👱‍♀️
+오빠 | الأخ الأكبر (تقولها الأخت) | older brother (said by a woman) | 우리 오빠는 대학생이에요. | أخي الأكبر طالب جامعي. | My older brother is a university student. | 👦
+누나 | الأخت الكبرى (يقولها الأخ) | older sister (said by a man) | 누나는 지금 한국에 있어요. | أختي الكبرى في كوريا الآن. | My older sister is in Korea now. | 👩‍🎓
+형 | الأخ الأكبر (يقولها الأخ) | older brother (said by a man) | 이분은 우리 형이에요. | هذا أخي الأكبر. | This is my older brother. | 🧔
+동생 | الأخ الأصغر أو الأخت الصغرى | younger brother or sister | 제 동생은 학생이에요. | أخي الأصغر طالب. | My younger brother is a student. | 🧒
+할머니 | جدة | grandmother | 우리 할머니는 암만에 있어요. | جدتي في عمّان. | My grandmother is in Amman. | 👵
+할아버지 | جدّ | grandfather | 할아버지, 안녕히 주무세요. | تصبح على خير يا جدّي. | Good night, Grandfather. | 👴
+아들 | ابن | son | 아들은 학교에 가요. | ابني يذهب إلى المدرسة. | My son goes to school. | 👶
+딸 | ابنة | daughter | 지은 씨는 박 선생님 딸이에요. | جيئون ابنة الأستاذ باك. | Jieun is Mr Park's daughter. | 👧
+* 우리 {어머니}는 한국어를 조금 해요. | أمي تتكلّم الكورية قليلًا. | My mother speaks a little Korean.
+* 민수 씨 {누나}는 서울에 있어요. | أخت مينسو الكبرى في سيول. | Minsu's older sister is in Seoul.
+* 제 {동생}은 영어를 잘 해요. | أخي الأصغر يتكلّم الإنجليزية جيدًا. | My younger brother speaks English well.
+* 우리 {가족}은 모두 요르단에 있어요. | عائلتي كلها في الأردن. | My whole family is in Jordan.
+* {할머니}, 안녕하세요. 저는 지은이에요. | مرحبًا يا جدتي. أنا جيئون. | Hello, Grandmother. I'm Jieun.
+* 사라 씨 {아버지}는 의사가 아니에요. | والد سارة ليس طبيبًا. | Sara's father is not a doctor.
+
+@lesson S1 | 우리 가족 | عائلتي | My family
+intro | نعرض صورة العائلة ونقول من هذا ومن هذه، ثم كم عددنا. انتبه: كلمة «أخ» في الكورية تتغيّر حسب من يتكلّم. | We show a family photo and say who is who, then how many we are. Careful: the Korean word for “brother” changes with the person speaking.
+sum | نقول 우리 가족 لا «عائلتي». الأخت تقول 언니 و 오빠، والأخ يقول 누나 و 형، والأصغر دائمًا 동생. | We say 우리 가족, “our family”. A woman says 언니 and 오빠, a man 누나 and 형, and a younger one is always 동생.
+# 이분은 누구예요? | من هذا؟ | Who is this?
+rule | الأخت تقول 언니 (أختي الكبرى) و 오빠 (أخي الأكبر). | A woman says 언니 (my older sister) and 오빠 (my older brother).
+rule | الأخ يقول 누나 (أختي الكبرى) و 형 (أخي الأكبر). | A man says 누나 (my older sister) and 형 (my older brother).
+rule | الأصغر منّا 동생، ولدًا كان أو بنتًا: 남동생 أخ أصغر، 여동생 أخت صغرى. | Anyone younger is 동생: 남동생 is a younger brother, 여동생 a younger sister.
+- 이분은 누구예요? | من هذا؟ (باحترام) | Who is this? (respectful)
+- 우리 할머니예요. | هذه جدتي. | This is my grandmother.
+- 제 여동생이에요. | هذه أختي الصغرى. | This is my younger sister.
+- 제 남동생이에요. | هذا أخي الأصغر. | This is my younger brother.
+- 우리 부모님이에요. | هذان والداي. | These are my parents.
+> 이분은 우리 할아버지예요. | هذا جدّي. | This is my grandfather.
+> 제 여동생 이름은 라나예요. | اسم أختي الصغرى لانا. | My younger sister's name is Lana.
+? 민수는 남자예요. 민수: “우리 ___는 의사예요.” | 누나 / 언니 / 오빠 | الرجل يقول عن أخته الكبرى: 누나. | A man calls his older sister 누나.
+? 지은은 여자예요. 지은: “우리 ___는 의사예요.” | 오빠 / 누나 / 형 | المرأة تقول عن أخيها الأكبر: 오빠. | A woman calls her older brother 오빠.
+? 아버지의 어머니는 우리 ___예요. | 할머니 / 할아버지 / 언니 | أم الأب هي الجدة: 할머니. | Father's mother is the grandmother: 할머니.
+? – 이분은 ___예요? – 우리 아버지예요. | 누구 / 뭐 / 어디 | نسأل عن الشخص بـ 누구 = مَن. | We ask about a person with 누구 = who.
+? 아버지, 어머니, 언니, 저… 모두 우리 ___이에요. | 가족 / 이름 / 고향 | هؤلاء عائلة: 가족. | These people are a family: 가족.
+? 이 아이는 제 ___이에요. 저는 누나예요. | 동생 / 형 / 딸 | أنا الأخت الكبرى، إذن هو 동생. | I'm the older sister, so he is 동생.
+# 가족이 몇 명이에요? | كم فردًا أنتم؟ | How many are you?
+rule | نعدّ الناس بكلمة 명 بعد العدد: 네 명 (أربعة أشخاص). | We count people with 명 after the number: 네 명 (four people).
+rule | السؤال عن العدد بـ 몇: 몇 명이에요? | We ask about a number with 몇: 몇 명이에요?
+rule | «عندي أخ واحد»: 형이 한 명 있어요. نأخذها جاهزة الآن. | “I have one older brother”: 형이 한 명 있어요. Take it as ready-made for now.
+- 가족이 몇 명이에요? | كم عدد أفراد عائلتك؟ | How many people are in your family?
+- 다섯 명이에요. | نحن خمسة. | We are five.
+- 언니가 한 명 있어요. | عندي أخت كبرى واحدة. | I have one older sister.
+- 동생이 두 명 있어요. | عندي أخوان أصغر مني. | I have two younger brothers.
+- 저는 외동이에요. | أنا وحيد أهلي. | I'm an only child.
+> 우리 가족은 모두 네 명이에요. | نحن أربعة في العائلة. | There are four of us in my family.
+> 저는 형이 한 명 있어요. | عندي أخ أكبر واحد. | I have one older brother.
+? – 가족이 ___ 명이에요? – 다섯 명이에요. | 몇 / 누구 / 어디 | نسأل عن العدد بـ 몇. | We ask about a number with 몇.
+? 우리 가족은 모두 네 ___이에요. | 명 / 이름 / 살 | نعدّ الناس بـ 명. | People are counted with 명.
+? 아버지, 어머니, 저. 우리는 ___ 명이에요. | 세 / 두 / 다섯 | أب وأم وأنا: ثلاثة، 세 명. | Father, mother and me: three, 세 명.
+? 동생이 한 명 ___. | 있어요 / 가세요 / 누구예요 | «عندي»: 있어요. | “I have”: 있어요.
+? 저는 형도 동생도 없어요. 저는 ___이에요. | 외동 / 부모님 / 가족 | بلا إخوة: 외동. | With no brothers or sisters: 외동.
+? ___, 저는 언니가 두 명 있어요. | 네 / 몇 / 누구 | نجيب بنعم: 네. | We answer yes: 네.
+
+@words W2 | الأعداد والوصف | Numbers and describing
+하나 | واحد، واحدة (للعدّ) | one (counting) | 여기요, 커피 하나 주세요. | من فضلك، قهوة واحدة. | Excuse me, one coffee please. | 🍎
+둘 | اثنان (للعدّ) | two (counting) | 저는 동생이 둘이에요. | عندي أخوان أصغر مني. | I have two younger brothers. | 👯
+셋 | ثلاثة (للعدّ) | three (counting) | 우리 할머니는 아들이 셋이에요. | لجدتي ثلاثة أبناء. | My grandmother has three sons. | ☘️
+넷 | أربعة (للعدّ) | four (counting) | 우리 가족은 넷이에요. | نحن أربعة في العائلة. | We are four in the family. | 🐾
+다섯 | خمسة (للعدّ) | five (counting) | 제 아들은 다섯 살이에요. | ابني عمره خمس سنوات. | My son is five years old. | 🖐️
+여섯 | ستة (للعدّ) | six (counting) | 딸은 여섯 살이에요. | ابنتي عمرها ست سنوات. | My daughter is six years old. | 🐜
+일곱 | سبعة (للعدّ) | seven (counting) | 우리 반 학생은 일곱 명이에요. | طلاب صفّنا سبعة. | There are seven students in our class. | 🌈
+여덟 | ثمانية (للعدّ) | eight (counting) | 제 남동생은 여덟 살이에요. | أخي الأصغر عمره ثماني سنوات. | My younger brother is eight years old. | 🐙
+아홉 | تسعة (للعدّ) | nine (counting) | 라나 씨 딸은 아홉 살이에요. | ابنة لانا عمرها تسع سنوات. | Lana's daughter is nine years old. | 🎈
+열 | عشرة (للعدّ) | ten (counting) | 우리는 모두 열 명이에요. | نحن عشرة أشخاص. | We are ten people in all. | 👐
+살 | سنة من العمر | year of age | 제 동생은 열두 살이에요. | أخي الأصغر عمره اثنتا عشرة سنة. | My younger brother is twelve years old. | 🎂
+키가 커요 | طويل القامة (키가 크다) | tall (키가 크다) | 우리 형은 키가 커요. | أخي الأكبر طويل القامة. | My older brother is tall. | 🦒
+* 저는 언니가 {하나} 있어요. | عندي أخت كبرى واحدة. | I have one older sister.
+* 우리 가족은 모두 {다섯} 명이에요. | نحن خمسة في العائلة. | There are five of us in the family.
+* 제 여동생은 {일곱} 살이에요. | أختي الصغرى عمرها سبع سنوات. | My younger sister is seven years old.
+* 민수 씨 동생은 몇 {살}이에요? | كم عمر أخي مينسو الأصغر؟ | How old is Minsu's younger brother?
+* 우리 아버지는 {키가} 커요. | أبي طويل القامة. | My father is tall.
+* 하나, 둘, {셋}, 넷, 다섯! | واحد، اثنان، ثلاثة، أربعة، خمسة! | One, two, three, four, five!
+
+@lesson S2 | 한글: ㅋㅌㅍㅊ, ㄲㄸㅃㅆㅉ | حروف بنفَس وحروف مشدودة | Puffed and tense letters
+intro | لبعض الحروف الكورية ثلاثة أشكال: عادي، ومع نفَس قوي، ومشدود. نتعلّم الشكلين الجديدين ونقارن بينها. | Some Korean consonants come in three kinds: plain, with a strong puff of air, and tense. We learn the two new kinds and compare them.
+sum | مع النفَس: ㅋ ㅌ ㅍ ㅊ. والمشدودة: ㄲ ㄸ ㅃ ㅆ ㅉ. قارن: 자요 (ينام)، 차요 (بارد)، 짜요 (مالح). | With a puff: ㅋ ㅌ ㅍ ㅊ. Tense: ㄲ ㄸ ㅃ ㅆ ㅉ. Compare 자요 (sleeps), 차요 (cold) and 짜요 (salty).
+# ㅋ ㅌ ㅍ ㅊ | حروف مع نفَس قوي | With a puff of air
+rule | خط زائد في الحرف يعني نفَسًا قويًا: ㄱ تصير ㅋ، و ㄷ تصير ㅌ. | One more stroke in the letter means a strong puff of air: ㄱ becomes ㅋ, ㄷ becomes ㅌ.
+rule | ضع يدك أمام فمك وقل 코: يجب أن تحسّ بالهواء. | Hold your hand before your mouth and say 코: you should feel the air.
+= ㅋ | k قوية مع نفَس = ك: 카 | a strong k, as in “key”: 카
+= ㅌ | t قوية مع نفَس = ت: 타 | a strong t, as in “tea”: 타
+= ㅍ | p مع نفَس، كما في pen: 파 | a strong p, as in “pen”: 파
+= ㅊ | ch مع نفَس = تش: 차 | ch, as in “chair”: 차
+- 코 | أنف | nose
+- 포도 | عنب | grapes
+- 기차 | قطار | train
+- 토마토 | طماطم، بندورة | tomato
+> 이거는 제 치마예요. | هذه تنّورتي. | This is my skirt.
+> 저거는 부산 기차예요. | ذلك قطار بوسان. | That is the Busan train.
+? ___피 ☕ | 커 / 거 / 버 | القهوة: 커피، بحرف ㅋ. | Coffee: 커피, with ㅋ.
+? ___도 🍇 | 포 / 보 / 고 | العنب: 포도. | Grapes: 포도.
+? 기___ 🚆 | 차 / 타 / 바 | القطار: 기차. | The train: 기차.
+? ___마토 🍅 | 토 / 도 / 포 | الطماطم: 토마토. | The tomato: 토마토.
+? ___마 👗 | 치 / 지 / 디 | التنّورة: 치마. | The skirt: 치마.
+? ㅋ 소리는 “___”에 있어요. | 코 / 구두 / 고기 | تبدأ 코 بالحرف ㅋ. | 코 starts with ㅋ.
+# ㄲ ㄸ ㅃ ㅆ ㅉ | الحروف المشدودة | The tense letters
+rule | نكتب الحرف مرتين ونشدّ الحلق، بلا هواء: 까، 따، 빠. | Write the letter twice and tighten your throat, with no air at all: 까, 따, 빠.
+rule | لا تشبه الشدّة العربية: الصوت قصير وقوي في أول المقطع. | It is not a long double sound: it is short and hard, at the start of the syllable.
+= ㄲ | kk مشدودة بلا نفَس: 까 | tense kk, no air: 까
+= ㄸ | tt مشدودة، تشبه ط قليلًا: 따 | tense tt, no air: 따
+= ㅃ | pp مشدودة: 빠 | tense pp, no air: 빠
+= ㅆ | ss قوية، تشبه ص قليلًا: 싸 | strong ss: 싸
+= ㅉ | jj مشدودة: 짜 | tense jj: 짜
+- 토끼 | أرنب | rabbit
+- 꼬리 | ذيل | tail
+- 아빠 | بابا | dad
+> 저거는 토끼 꼬리예요. | ذلك ذيل أرنب. | That is a rabbit's tail.
+> 우리 아빠는 키가 커요. | أبي طويل القامة. | My dad is tall.
+? 토___ 🐇 | 끼 / 기 / 키 | الأرنب: 토끼. | The rabbit: 토끼.
+? 지은: “우리 오___예요.” | 빠 / 바 / 파 | الأخ الأكبر: 오빠. | The older brother: 오빠.
+? 고양이 ___리 🐈 | 꼬 / 고 / 코 | ذيل القطة: 꼬리. | The cat's tail: 꼬리.
+? 제 ___이에요. 👧 | 딸 / 달 / 탈 | الابنة: 딸، بحرف ㄸ. | The daughter: 딸, with ㄸ.
+? 아___ 👨 | 빠 / 바 / 파 | بابا: 아빠. | Dad: 아빠.
+? ㅃ 소리는 “___”에 있어요. | 오빠 / 포도 / 바다 | في 오빠 حرف ㅃ. | 오빠 has ㅃ.
+# 가, 카, 까 | نقرأ ونقارن | Reading side by side
+rule | ثلاثة أصوات: 가 عادية، 카 مع نفَس، 까 مشدودة. وتغيير الصوت يغيّر المعنى. | Three sounds: 가 plain, 카 with air, 까 tense. Change the sound and you change the meaning.
+rule | قارن: 사요 (يشتري) و 싸요 (رخيص). | Compare: 사요 (buys) and 싸요 (cheap).
+- 자요 | ينام (jayo) | sleeps (jayo)
+- 차요 | بارد عند اللمس (chayo) | cold to the touch (chayo)
+- 짜요 | مالح (jjayo) | salty (jjayo)
+- 사요 | يشتري (sayo) | buys (sayo)
+- 싸요 | رخيص (ssayo) | cheap (ssayo)
+> 우리 아이가 지금 자요. | طفلنا ينام الآن. | Our child is sleeping now.
+> 이 포도는 정말 싸요. | هذا العنب رخيص حقًا. | These grapes are really cheap.
+? 밤이에요. 아이가 ___. 😴 | 자요 / 짜요 / 차요 | ينام: 자요. | Sleeps: 자요.
+? 여기 소금이 많아요. 정말 ___. 🧂 | 짜요 / 자요 / 사요 | مالح: 짜요. | Salty: 짜요.
+? 이거는 얼음이에요. 정말 ___. 🧊 | 차요 / 자요 / 짜요 | بارد: 차요. | Cold: 차요.
+? 시장에서 토마토를 ___. 🛒 | 사요 / 싸요 / 자요 | يشتري: 사요. | Buys: 사요.
+? 이 가방은 천 원이에요. 정말 ___. | 싸요 / 사요 / 자요 | رخيص: 싸요. | Cheap: 싸요.
+? 가, 카, ___ | 까 / 나 / 하 | العادي ثم النفَس ثم المشدود: 까. | Plain, puffed, then tense: 까.
+
+@lesson G1 | 동생이 있어요 | عندي، ليس عندي | I have, I don't have
+intro | «عندي» في الكورية هي 있어요 (يوجد)، و«ليس عندي» 없어요. ثم نقول عمرنا ونفرّق بين 제 و 우리. | “I have” in Korean is 있어요 (there is), and “I don't have” is 없어요. Then we say our age and tell 제 from 우리.
+sum | الشيء الموجود يأخذ 이/가: 동생이 있어요. والعمر عدد ثم 살: 스무 살. ومع العائلة والبيت نقول 우리. | The thing you have takes 이/가: 동생이 있어요. Age is a number and 살: 스무 살. With family and home we say 우리.
+# 동생이 있어요 | يوجد، لا يوجد | There is, there is not
+rule | الذي عندنا يأخذ 이 بعد حرف ساكن و 가 بعد حركة: 동생이، 언니가. | What we have takes 이 after a consonant and 가 after a vowel: 동생이, 언니가.
+rule | 있어요 = يوجد، عندي. وعكسها 없어요 = لا يوجد، ليس عندي. | 있어요 = there is, I have. Its opposite 없어요 = there is not, I don't have.
+rule | الشخص الذي عنده يأخذ 은/는 في أول الجملة: 저는 동생이 있어요. | The person who has it takes 은/는 and comes first: 저는 동생이 있어요.
+- 언니가 있어요? | هل عندكِ أخت كبرى؟ | Do you have an older sister?
+- 네, 있어요. | نعم، عندي. | Yes, I do.
+- 아니요, 없어요. | لا، ليس عندي. | No, I don't.
+- 질문이 있어요. | عندي سؤال. | I have a question.
+- 시간이 없어요. | ليس عندي وقت. | I have no time.
+> 저는 여동생이 두 명 있어요. | عندي أختان أصغر مني. | I have two younger sisters.
+> 민수 씨는 형이 없어요. | ليس لمينسو أخ أكبر. | Minsu has no older brother.
+? 저는 동생___ 있어요. | 이 / 가 / 를 | آخر 동생 حرف ساكن: 이. | 동생 ends in a consonant: 이.
+? 저는 언니___ 없어요. | 가 / 이 / 을 | آخر 언니 حركة: 가. | 언니 ends in a vowel: 가.
+? – 오빠가 있어요? – 아니요, ___. | 없어요 / 있어요 / 누구예요 | «ليس عندي»: 없어요. | “I don't have one”: 없어요.
+? – 형이 있어요? – ___, 두 명 있어요. | 네 / 아니요 / 몇 | عنده أخوان، فالجواب نعم: 네. | He has two, so the answer is yes: 네.
+? 저는 딸___ 있어요. 아들은 없어요. | 이 / 가 / 를 | آخر 딸 حرف ساكن: 이. | 딸 ends in a consonant: 이.
+? 선생님, 질문이 ___. | 있어요 / 이에요 / 왔어요 | عندي سؤال: 질문이 있어요. | I have a question: 질문이 있어요.
+# 몇 살이에요? | كم عمرك؟ | How old are you?
+rule | العمر: عدد من 하나، 둘… ثم 살. وقبل 살 يقصر العدد: 한 살، 두 살، 세 살، 네 살. | Age: a number of the 하나, 둘 set and 살. Before 살 it gets shorter: 한 살, 두 살, 세 살, 네 살.
+rule | عشرون 스물، لكن 스무 살. | Twenty is 스물, but “twenty years old” is 스무 살.
+rule | عن العائلة والبيت نقول 우리: 우리 어머니، 우리 집. وعن أشيائي 제: 제 이름. | For family and home say 우리: 우리 어머니, 우리 집. For my own things 제: 제 이름.
+- 몇 살이에요? | كم عمرك؟ (لمن في سنّنا أو أصغر) | How old are you? (to our age or younger)
+- 스무 살이에요. | عمري عشرون سنة. | I'm twenty.
+- 우리 집이에요. | هذا بيتنا. | This is our house.
+- 제 이름이에요. | هذا اسمي. | This is my name.
+= 하나 – 한 살 | واحد: سنة واحدة | one: one year old
+= 셋 – 세 살 | ثلاثة: ثلاث سنوات | three: three years old
+> 제 동생은 네 살이에요. | أخي الأصغر عمره أربع سنوات. | My younger brother is four.
+> 우리 언니는 스무 살이에요. | أختي الكبرى عمرها عشرون سنة. | My older sister is twenty.
+? – 동생은 ___ 살이에요? – 열 살이에요. | 몇 / 누구 / 뭐 | نسأل عن العمر: 몇 살이에요? | We ask about age: 몇 살이에요?
+? 제 아들은 ___ 살이에요. 👶 | 세 / 셋 / 삼 | قبل 살 تقصر 셋: 세 살. | Before 살, 셋 gets shorter: 세 살.
+? 저는 대학생이에요. ___ 살이에요. | 스무 / 스물 / 이십 | عشرون سنة: 스무 살. | Twenty years old: 스무 살.
+? ___ 어머니는 선생님이에요. | 우리 / 저는 / 누구는 | عن العائلة: 우리 어머니. | About family: 우리 어머니.
+? 제 딸은 ___ 살이에요. | 네 / 넷 / 사 | قبل 살 تقصر 넷: 네 살. | Before 살, 넷 gets shorter: 네 살.
+? 안녕하세요. ___ 이름은 카림이에요. | 제 / 저 / 몇 | «اسمي»: 제 이름. | “My name”: 제 이름.
+
+@lesson R1 | 읽기: 지은 씨 가족 | نص للقراءة: عائلة جيئون | Reading: Jieun's family
+intro | جيئون تُري لينا صورة عائلتها. اقرأ من في الصورة ومن ليس فيها. | Jieun shows Lina a photo of her family. Read who is in the photo and who is not.
+sum | فهمنا نصًا عن عائلة كورية، وصرنا نصف الناس: 키가 커요، 귀여워요. | We understood a text about a Korean family and can describe people: 키가 커요, 귀여워요.
+# 가족사진 | صورة العائلة | The family photo
+rule | المتكلّمة امرأة، لذلك تقول 오빠 عن أخيها الأكبر. | The speaker is a woman, so she calls her older brother 오빠.
+rule | في السطر الأخير نعدّ الحيوان بكلمة 마리: 한 마리. | In the last line an animal is counted with 마리: 한 마리.
+- 가족사진 | صورة العائلة | family photo
+- 고양이 | قطة | cat
+- 한 마리 | واحد (للحيوان) | one (animal)
+- 우리 집 | بيتنا | our house
+> 이거는 우리 가족사진이에요. 우리는 모두 다섯 명이에요. | هذه صورة عائلتنا. نحن خمسة. | This is our family photo. There are five of us.
+> 할머니, 아버지, 어머니, 오빠, 그리고 저예요. | جدتي وأبي وأمي وأخي الأكبر وأنا. | Grandmother, Father, Mother, my older brother and me.
+> 우리 어머니는 선생님이에요. 정말 친절해요. | أمي معلّمة. هي لطيفة جدًا. | My mother is a teacher. She is really kind.
+> 오빠는 스무 살이에요. 키가 커요. | أخي عمره عشرون سنة. هو طويل القامة. | My brother is twenty. He is tall.
+> 저는 언니도 동생도 없어요. | ليس لي أخت كبرى، ولا إخوة أصغر مني. | I have no older sister, and no younger ones either.
+> 우리 집에 고양이도 한 마리 있어요. 이름은 나비예요. | في بيتنا قطة أيضًا. اسمها نابي. | We have a cat at home too. Her name is Nabi.
+? 지은 씨 가족은 모두 ___ 명이에요. | 다섯 / 네 / 여섯 | في السطر الأول: خمسة. | First line: five.
+? 지은 씨 ___는 선생님이에요. | 어머니 / 할머니 / 아버지 | المعلّمة هي الأم. | The teacher is her mother.
+? 오빠는 ___ 살이에요. | 스무 / 열 / 다섯 | عمر الأخ عشرون سنة: 스무 살. | The brother is twenty: 스무 살.
+? 오빠는 키가 ___. | 커요 / 싸요 / 없어요 | الأخ طويل القامة: 키가 커요. | The brother is tall: 키가 커요.
+? 지은 씨는 ___가 없어요. | 언니 / 오빠 / 할머니 | ليس لها أخت كبرى. | She has no older sister.
+? “나비”는 ___ 이름이에요. | 고양이 / 할머니 / 동생 | نابي اسم القطة. | Nabi is the cat's name.
+# 어떤 사람이에요? | كيف هو؟ | What is she like?
+rule | نسأل عن صفات شخص: 어떤 사람이에요? | To ask what someone is like: 어떤 사람이에요?
+rule | الصفة في الكورية فعل يقف في آخر الجملة: 동생은 귀여워요. | A Korean adjective is a verb and stands at the end: 동생은 귀여워요.
+rule | لا مذكّر ولا مؤنّث: 친절해요 للرجل وللمرأة. | There is no gender: 친절해요 is said of a man or a woman.
+- 친절해요. | لطيف، يعامل الناس بلطف. | He is kind.
+- 귀여워요. | ظريف، لطيف الشكل. | He is cute.
+- 예뻐요. | جميلة. | She is pretty.
+- 키가 작아요. | قصير القامة. | He is short.
+- 재미있어요. | ممتع، مرح. | He is fun.
+> 우리 선생님은 정말 친절해요. | معلّمنا لطيف جدًا. | Our teacher is really kind.
+> 민수 씨 고양이는 귀여워요. | قطة مينسو ظريفة. | Minsu's cat is cute.
+? 형은 키가 커요. 저는 키가 ___. | 작아요 / 친절해요 / 있어요 | عكس 커요 هو 작아요. | The opposite of 커요 is 작아요.
+? – 할머니는 ___ 사람이에요? – 친절해요. | 어떤 / 몇 / 어디 | نسأل عن الصفات بـ 어떤. | We ask what someone is like with 어떤.
+? 고양이는 작아요. 그리고 ___. 🐱 | 귀여워요 / 왔어요 / 뭐예요 | القطة الصغيرة ظريفة: 귀여워요. | The little cat is cute: 귀여워요.
+? 우리 형은 ___가 커요. | 키 / 살 / 명 | طويل القامة: 키가 커요. | Tall: 키가 커요.
+? 고양이가 두 ___ 있어요. | 마리 / 명 / 살 | نعدّ الحيوان بـ 마리. | Animals are counted with 마리.
+? 학생이 여덟 ___ 있어요. | 명 / 마리 / 살 | نعدّ الناس بـ 명. | People are counted with 명.
+
+@lesson Q1 | 3과 복습 | مراجعة الوحدة 3 | Review: unit 3
+intro | مراجعة العائلة والأعداد من 하나 إلى 열 والعمر و 있어요 والحروف المشدودة. | Review of the family, the numbers from 하나 to 열, ages, 있어요 and the tense letters.
+sum | راجعنا الوحدة 3. التالي: الأشياء من حولنا والألوان، وكيف نقول هذا وذاك وذلك. | Unit 3 reviewed. Next: the things around us and colours, and how to say this and that.
+words
+# 우리 가족은 다섯 명이에요 | عائلتي بالكورية | My family in Korean
+rule | عندي وليس عندي: 동생이 있어요، 언니가 없어요. | I have and I don't have: 동생이 있어요, 언니가 없어요.
+rule | قبل 살 و 명 و 마리 يقصر العدد: 한، 두، 세، 네. | Before 살, 명 and 마리 the number gets shorter: 한, 두, 세, 네.
+- 몇 명이에요? | كم شخصًا؟ | How many people?
+- 동생이 있어요? | هل عندك إخوة أصغر منك؟ | Do you have a younger brother or sister?
+- 저는 스무 살이에요. | عمري عشرون سنة. | I'm twenty years old.
+- 이분은 누구예요? | من هذا؟ | Who is this?
+> 우리 할머니는 정말 친절해요. | جدتي لطيفة جدًا. | My grandmother is really kind.
+> 저는 남동생이 세 명 있어요. | عندي ثلاثة إخوة أصغر مني. | I have three younger brothers.
+? 저는 오빠___ 한 명 있어요. | 가 / 이 / 을 | آخر 오빠 حركة: 가. | 오빠 ends in a vowel: 가.
+? 남동생___ 없어요. | 이 / 가 / 를 | آخر 남동생 حرف ساكن: 이. | 남동생 ends in a consonant: 이.
+? 제 여동생은 ___ 살이에요. | 네 / 넷 / 사 | قبل 살 يقصر العدد: 네 살. | The number is short before 살: 네 살.
+? 아버지의 아버지는 우리 ___예요. | 할아버지 / 할머니 / 오빠 | أبو الأب هو الجدّ: 할아버지. | Father's father is the grandfather: 할아버지.
+? 칼리드는 남자예요. 칼리드: “우리 ___은 의사예요.” | 형 / 오빠 / 언니 | الرجل يقول عن أخيه الأكبر: 형. | A man calls his older brother 형.
+? 다섯, 여섯, 일곱, ___ | 여덟 / 하나 / 셋 | بعد سبعة ثمانية: 여덟. | After seven comes eight: 여덟.
+? 기___ 🚆 | 차 / 타 / 바 | القطار: 기차. | The train: 기차.
+? 토___ 🐇 | 끼 / 기 / 키 | الأرنب: 토끼. | The rabbit: 토끼.

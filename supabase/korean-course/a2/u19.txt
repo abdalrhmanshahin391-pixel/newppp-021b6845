@@ -1,0 +1,217 @@
+@unit 19 | الطفولة والذكريات | Childhood and memories
+
+@words W1 | المدرسة والطفولة | School and childhood
+유치원 | روضة أطفال | kindergarten | 동생은 아직 유치원에 다녀요. | أخي الصغير ما زال في الروضة. | My little brother still goes to kindergarten. | 🧒
+초등학교 | مدرسة ابتدائية | primary school | 우리 집 옆에 초등학교가 있어요. | بجانب بيتنا مدرسة ابتدائية. | There is a primary school next to our house. | 🏫
+중학교 | مدرسة إعدادية | middle school | 언니는 중학교에서 수학을 가르쳐요. | أختي الكبيرة تدرّس الرياضيات في مدرسة إعدادية. | My older sister teaches maths at a middle school. | 📐
+고등학교 | مدرسة ثانوية | high school | 민수 씨를 고등학교에서 처음 만났어요. | قابلت مينسو أول مرة في المدرسة الثانوية. | I first met Minsu at high school. | 🎒
+방학 | عطلة مدرسية | school holidays | 이번 방학에 할머니 댁에 가요. | أذهب إلى بيت جدتي في هذه العطلة. | I'm going to my grandmother's these holidays. | 🏖️
+숙제 | واجب منزلي | homework | 오늘은 숙제가 너무 많아요. | الواجب كثير جدًا اليوم. | There is too much homework today. | 📚
+소풍 | نزهة، رحلة مدرسية | outing, picnic | 봄에 학교에서 소풍을 가요. | نذهب في نزهة مدرسية في الربيع. | We go on a school outing in spring. | 🧺
+운동장 | ملعب المدرسة، ساحتها | school sports ground | 아이들이 운동장에서 축구를 해요. | يلعب الأطفال كرة القدم في ساحة المدرسة. | The children play football on the school ground. | ⚽
+떠들어요 | يُحدث ضجّة بالكلام (떠들다) | make noise, chatter (떠들다) | 학생들이 교실에서 떠들어요. | الطلاب يُحدثون ضجّة في الصف. | The pupils are being noisy in class. | 📢
+혼나요 | يتلقّى توبيخًا (혼나다) | get told off (혼나다) | 동생은 떠들어서 자주 혼나요. | يتلقّى أخي توبيخًا كثيرًا لأنه يُحدث ضجّة. | My brother often gets told off for being noisy. | 😣
+졸업해요 | يتخرّج (졸업하다) | graduate (졸업하다) | 형은 내년에 대학교를 졸업해요. | أخي الكبير يتخرّج في الجامعة العام القادم. | My older brother graduates from university next year. | 🎓
+자라요 | يكبر، ينشأ (자라다) | grow, grow up (자라다) | 아이들은 정말 빨리 자라요. | الأطفال يكبرون بسرعة حقًا. | Children grow up really fast. | 🌱
+* 저는 여섯 살 때 {유치원}에 다녔어요. | ذهبت إلى الروضة وعمري ست سنوات. | I went to kindergarten when I was six.
+* 여름 {방학}에는 매일 바다에서 수영했어요. | كنت أسبح في البحر كل يوم في عطلة الصيف. | In the summer holidays I swam in the sea every day.
+* 친구하고 {떠들어서} 선생님께 혼났어요. | وبّخني المعلّم لأنني كنت أثرثر مع صديقي. | The teacher told me off because I was chatting with my friend.
+* 저는 이르비드에서 태어나서 암만에서 {자랐어요}. | وُلدت في إربد وكبرت في عمّان. | I was born in Irbid and grew up in Amman.
+* 작년에 고등학교를 {졸업하고} 한국에 왔어요. | تخرّجت في الثانوية العام الماضي وجئت إلى كوريا. | I finished high school last year and came to Korea.
+* {숙제}를 다 하고 밖에서 놀았어요. | أنهيت واجبي كله ثم لعبت في الخارج. | I finished all my homework and played outside.
+
+@lesson S1 | 어렸을 때 | في طفولتي | When I was little
+intro | نتحدّث عن طفولتنا: أين كبرنا، وماذا كنا نحب، وماذا أردنا أن نصبح. | We talk about our childhood: where we grew up, what we liked and what we wanted to be.
+sum | نبدأ الحكاية بـ 어렸을 때، ونسأل: 어렸을 때 뭐가 되고 싶었어요? ونجيب: 의사가 되고 싶었어요. | We open the story with 어렸을 때, ask 어렸을 때 뭐가 되고 싶었어요? and answer 의사가 되고 싶었어요.
+# 어디에서 자랐어요? | أين كبرت؟ | Where did you grow up?
+rule | عبارة ثابتة: 어렸을 때 تعني «عندما كنت صغيرًا»، ونضعها أول الجملة. | A set phrase: 어렸을 때 means “when I was little” and stands first in the sentence.
+rule | للولادة والنشأة مع المكان 에서: 암만에서 태어났어요. 거기에서 자랐어요. | For being born and growing up the place takes 에서: 암만에서 태어났어요. 거기에서 자랐어요.
+rule | لنذكر العمر: العدد + 살 때: 일곱 살 때 (في السابعة). | To give the age: number + 살 때: 일곱 살 때 (at seven).
+- 어렸을 때 | في طفولتي | when I was little
+- 어디에서 자랐어요? | أين كبرت؟ | Where did you grow up?
+- 작은 마을에서 자랐어요. | كبرت في قرية صغيرة. | I grew up in a small village.
+- 일곱 살 때 이사했어요. | انتقلنا وعمري سبع سنوات. | We moved when I was seven.
+- 형하고 자주 싸웠어요. | كنت أتشاجر كثيرًا مع أخي الكبير. | I often fought with my older brother.
+> 어렸을 때 할머니 집에서 살았어요. | عشت في بيت جدتي في طفولتي. | I lived at my grandmother's when I was little.
+> 저는 바다 근처에서 자랐어요. | كبرت قرب البحر. | I grew up near the sea.
+? 저는 암만에서 ___. 지금은 서울에 살아요. | 자랐어요 / 자라요 / 자랄 거예요 | الطفولة مضت: 자랐어요. | Childhood is over: 자랐어요.
+? 저는 부산에서 ___. 1998년이었어요. | 태어났어요 / 졸업할 거예요 / 떠들어요 | سنة الميلاد مع 태어났어요. | A year of birth goes with 태어났어요.
+? 여덟 살 ___ 처음 바다를 봤어요. | 때 / 시 / 번 | العمر + 때: في الثامنة. | Age + 때: at eight.
+? 어렸을 때 작은 마을___ 살았어요. | 에서 / 을 / 으로 | مكان الحياة: 에서. | The place where we live: 에서.
+? ___ 때 매일 놀이터에서 놀았어요. | 어렸을 / 어려요 / 어리고 | العبارة الثابتة: 어렸을 때. | The set phrase: 어렸을 때.
+? – 어디에서 자랐어요? – ___. | 전주에서 자랐어요 / 세 살이에요 / 매일 놀았어요 | السؤال عن المكان. | The question is about the place.
+# 뭐가 되고 싶었어요? | ماذا أردت أن تصبح؟ | What did you want to be?
+rule | «يصبح» = 되다، وقبلها 이/가: 의사가 되고 싶었어요. | “Become” = 되다, with 이/가 before it: 의사가 되고 싶었어요.
+rule | الماضي من 싶어요 هو 싶었어요: 가수가 되고 싶었어요. | The past of 싶어요 is 싶었어요: 가수가 되고 싶었어요.
+rule | نقارن الماضي بالحاضر: 그때는… 지금은…: 그때는 작았어요. 지금은 커요. | Compare then and now: 그때는… 지금은…: 그때는 작았어요. 지금은 커요.
+- 뭐가 되고 싶었어요? | ماذا أردت أن تصبح؟ | What did you want to be?
+- 요리사가 되고 싶었어요. | أردت أن أصبح طبّاخًا. | I wanted to be a cook.
+- 그때는 키가 작았어요. | كنت قصيرًا آنذاك. | I was short then.
+- 지금은 간호사가 됐어요. | أصبحت الآن ممرّضًا. | Now I've become a nurse.
+- 조용한 아이였어요. | كنت طفلًا هادئًا. | I was a quiet child.
+> 어렸을 때 의사가 되고 싶었어요. | أردت في طفولتي أن أصبح طبيبًا. | When I was little I wanted to be a doctor.
+> 저는 조용한 아이였어요. | كنت طفلة هادئة. | I was a quiet child.
+? 어렸을 때 가수___ 되고 싶었어요. | 가 / 를 / 에 | قبل 되다 نضع 이/가. | Before 되다 comes 이/가.
+? 어렸을 때 선생님___ 되고 싶었어요. | 이 / 가 / 을 | بعد حرف ساكن: 이 되다. | After a consonant: 이 되다.
+? 그때는 의사가 되고 ___. 지금은 요리사예요. | 싶었어요 / 싶어요 / 싶을 거예요 | «آنذاك»: 싶었어요. | “Then”: 싶었어요.
+? 그때는 머리가 짧았어요. 지금은 ___. | 길어요 / 길었어요 / 짧았어요 | «الآن» حاضر وعكس القصير: 길어요. | “Now” is present and the opposite of short: 길어요.
+? 저는 떠드는 아이가 아니었어요. ___ 아이였어요. | 조용한 / 시끄러운 / 떠드는 | عكس الضجّة: 조용한. | The opposite of noisy: 조용한.
+? 동생이 드디어 경찰이 ___. 정말 기뻐요. | 됐어요 / 했어요 / 싶었어요 | أصبح شرطيًا: 됐어요. | He became a police officer: 됐어요.
+
+@words W2 | ألعاب وحيّ وذكريات | Toys, neighbourhood and memories
+장난감 | لعبة (شيء يُلعب به) | toy | 아기가 장난감을 던졌어요. | رمى الطفل اللعبة. | The baby threw the toy. | 🧸
+인형 | دمية | doll, soft toy | 이 인형은 언니의 선물이에요. | هذه الدمية هدية من أختي. | This doll is a present from my sister. | 🪆
+놀이터 | ساحة ألعاب للأطفال | playground | 아이들이 놀이터에서 놀고 있어요. | الأطفال يلعبون في ساحة الألعاب. | Children are playing in the playground. | 🛝
+그네 | أرجوحة | swing | 동생이 그네를 타고 있어요. | أختي الصغيرة على الأرجوحة. | My little sister is on the swing. | 🎠
+골목 | زقاق | alley | 이 골목은 좁고 조용해요. | هذا الزقاق ضيّق وهادئ. | This alley is narrow and quiet. | 🏘️
+숨바꼭질 | لعبة الغمّيضة | hide-and-seek | 우리는 공원에서 숨바꼭질을 했어요. | لعبنا الغمّيضة في الحديقة. | We played hide-and-seek in the park. | 🙈
+만화책 | كتاب قصص مصوّرة | comic book | 동생은 만화책만 읽어요. | أخي لا يقرأ إلا القصص المصوّرة. | My brother reads nothing but comics. | 📖
+옛날 | قديمًا، زمن مضى | old days, long ago | 옛날에는 이 길이 좁았어요. | كان هذا الطريق ضيّقًا قديمًا. | In the old days this road was narrow. | ⏳
+추억 | ذكرى جميلة | (fond) memory | 이 학교에는 추억이 많아요. | لي ذكريات كثيرة في هذه المدرسة. | I have many memories of this school. | 📷
+기억나요 | يتذكّره، يخطر بباله (기억나다) | come back to one, be remembered (기억나다) | 그 친구의 이름이 기억나요. | أتذكّر اسم ذلك الصديق. | I remember that friend's name. | 💭
+그리워요 | يشتاق إليه (그립다) | miss, long for (그립다) | 할머니의 음식이 그리워요. | أشتاق إلى طعام جدتي. | I miss my grandmother's food. | 🥹
+변해요 | يتغيّر (변하다) | change (변하다) | 도시는 매년 조금씩 변해요. | تتغيّر المدينة قليلًا كل سنة. | The city changes a little every year. | 🔄
+* {놀이터}에서 친구들하고 그네를 탔어요. | ركبت الأرجوحة مع أصدقائي في ساحة الألعاب. | I went on the swings with my friends in the playground.
+* 저는 {장난감}보다 책을 더 좋아했어요. | كنت أحبّ الكتب أكثر من الألعاب. | I liked books more than toys.
+* 옛날 전화번호가 아직도 {기억나요}. | ما زلت أتذكّر رقم الهاتف القديم. | I still remember the old phone number.
+* 이 사진에는 가족의 {추억}이 있어요. | في هذه الصورة ذكريات العائلة. | This photo holds family memories.
+* 고향 친구들이 정말 {그리워요}. | أشتاق حقًا إلى أصدقاء بلدتي. | I really miss my friends from home.
+* 우리 동네가 많이 {변했어요}. | تغيّر حيّنا كثيرًا. | Our neighbourhood has changed a lot.
+
+@lesson G1 | 먹은 빵·먹는 빵·먹을 빵 | الفعل صفةً للاسم | A verb before a noun
+intro | في العربية نقول «الخبز الذي أكلته». في الكورية يأتي الفعل قبل الاسم بنهاية خاصة، بلا كلمة «الذي». | We say “the bread that I ate”. Korean puts the verb before the noun with a special ending and needs no “that”.
+sum | ثلاث نهايات: 먹은 빵 (أكلته)، 먹는 빵 (آكله)، 먹을 빵 (سآكله). | Three endings: 먹은 빵 (that I ate), 먹는 빵 (that I eat), 먹을 빵 (that I'll eat).
+# 먹는 빵, 먹은 빵 | الذي آكله، الذي أكلته | That I eat, that I ate
+rule | للحاضر جذر الفعل + 는: 읽는 책 (الكتاب الذي أقرؤه). | Now: verb stem + 는: 읽는 책 (the book that I'm reading).
+rule | للماضي -(으)ㄴ: بعد حركة ㄴ، 본 영화؛ وبعد ساكن 은، 읽은 책. | Past: -(으)ㄴ: after a vowel ㄴ, 본 영화; after a consonant 은, 읽은 책.
+rule | قبل 는 تسقط ㄹ من الجذر: 살다 تعطي 사는 곳 (حيث أسكن). | A stem loses its ㄹ before 는: 살다 gives 사는 곳 (where I live).
+- 지금 읽는 책 | الكتاب الذي أقرؤه الآن | the book I'm reading now
+- 어제 읽은 책 | الكتاب الذي قرأته أمس | the book I read yesterday
+- 제가 사는 동네 | الحيّ الذي أسكن فيه | the neighbourhood I live in
+- 친구가 준 인형 | الدمية التي أعطاني إياها صديقي | the doll my friend gave me
+- 자주 가는 식당 | المطعم الذي أذهب إليه كثيرًا | the restaurant I often go to
+> 이것은 어머니가 만든 인형이에요. | هذه دمية صنعتها أمي. | This is a doll that my mother made.
+> 제가 사는 동네는 조용해요. | الحيّ الذي أسكن فيه هادئ. | The neighbourhood I live in is quiet.
+? 어제 ___ 영화가 재미있었어요. | 본 / 보는 / 볼 | أمس: 본 영화. | Yesterday: 본 영화.
+? 제가 요즘 ___ 책이에요. 아직 다 안 읽었어요. | 읽는 / 읽어서 / 읽고 | ما زلت أقرؤه: 읽는. | I'm still reading it: 읽는.
+? 제가 지금 ___ 집은 작아요. | 사는 / 살는 / 살은 | تسقط ㄹ قبل 는: 사는. | ㄹ drops before 는: 사는.
+? 작년에 친구가 ___ 선물이에요. | 준 / 주는 / 줄 | العام الماضي: 준. | Last year: 준.
+? 여기는 제가 매일 ___ 카페예요. | 가는 / 가고 / 가요 | عادة يومية قبل اسم: 가는. | A daily habit before a noun: 가는.
+? 아까 점심에 ___ 비빔밥이 맛있었어요. | 먹은 / 먹는 / 먹을 | الغداء انتهى: 먹은. | Lunch is over: 먹은.
+# 먹을 빵 | الذي سآكله | That I'll eat
+rule | للمستقبل -(으)ㄹ: بعد حركة ㄹ، 볼 영화؛ وبعد ساكن 을، 먹을 빵. | Future: -(으)ㄹ: after a vowel ㄹ, 볼 영화; after a consonant 을, 먹을 빵.
+rule | وتعني أيضًا «عليّ أن» أو «يصلح لـ»: 할 일 (عمل يجب إنجازه)، 마실 것 (شيء للشرب). | It also means “to do, for doing”: 할 일 (work to do), 마실 것 (something to drink).
+rule | في هذه الجملة الصغيرة يأخذ الفاعل 이/가، لا 은/는: 제가 살 집. | In this little clause the subject takes 이/가, not 은/는: 제가 살 집.
+- 할 일 | عمل عليّ إنجازه | things to do
+- 마실 것 | شيء للشرب | something to drink
+- 내일 만날 친구 | الصديق الذي سأقابله غدًا | the friend I'll meet tomorrow
+- 앉을 자리 | مكان للجلوس | a place to sit
+- 입을 옷 | ملابس ألبسها | clothes to wear
+> 오늘은 할 일이 많아요. | عندي أعمال كثيرة اليوم. | I have a lot to do today.
+> 냉장고에 마실 것이 없어요. | لا شيء للشرب في الثلاجة. | There is nothing to drink in the fridge.
+? 내일 ___ 친구는 초등학교 친구예요. | 만날 / 만난 / 만났는 | غدًا: 만날. | Tomorrow: 만날.
+? 오늘은 바빠요. ___ 일이 많아요. | 할 / 한 / 하고 | عمل لم يُنجَز بعد: 할 일. | Work still to be done: 할 일.
+? 지하철에 ___ 자리가 없어요. 서 있어요. | 앉을 / 앉은 / 앉아 | مكان للجلوس: 앉을 자리. | A place to sit: 앉을 자리.
+? 다음 달에 우리가 ___ 집이에요. 지금은 비어 있어요. | 살 / 산 / 살은 | سنسكن فيه لاحقًا: 살 집. | We'll live there later: 살 집.
+? 목이 말라요. ___ 것이 있어요? | 마실 / 마신 / 마셔 | شيء للشرب: 마실 것. | Something to drink: 마실 것.
+? 제___ 내일 읽을 책이에요. | 가 / 는 / 를 | فاعل الجملة الصغيرة: 제가. | The subject of the little clause: 제가.
+
+@lesson G2 | -(으)ㄹ 때 | عندما | When…
+intro | كلمة 때 تعني «وقت». نضع قبلها فعلًا لنقول «عندما». | 때 means “time”. With a verb before it we say “when”.
+sum | يحدث معه: 갈 때. حدث وانتهى: 갔을 때. ومع الاسم 때 وحدها: 방학 때. | At the same time: 갈 때. Finished: 갔을 때. After a noun just 때: 방학 때.
+# 비가 올 때 | عندما تمطر | When it rains
+rule | جذر ينتهي بحركة + ㄹ 때 (갈 때)، وبحرف ساكن + 을 때 (먹을 때). | A stem in a vowel + ㄹ 때 (갈 때), in a consonant + 을 때 (먹을 때).
+rule | مع بعض الأسماء 때 مباشرة: 방학 때، 점심 때، 열 살 때. | After some nouns 때 comes straight away: 방학 때, 점심 때, 열 살 때.
+rule | يصلح للصفات أيضًا: 아플 때، 심심할 때. | It works with adjectives too: 아플 때, 심심할 때.
+- 비가 올 때 | عندما تمطر | when it rains
+- 밥을 먹을 때 | عندما نأكل | when we eat
+- 심심할 때 | عندما أشعر بالملل | when I'm bored
+- 방학 때 | في العطلة | during the holidays
+- 시간이 있을 때 | عندما يكون عندي وقت | when I have time
+> 저는 심심할 때 만화책을 읽어요. | أقرأ القصص المصوّرة عندما أشعر بالملل. | When I'm bored I read comics.
+> 학교에 갈 때 버스를 타요. | أركب الحافلة عندما أذهب إلى المدرسة. | I take the bus when I go to school.
+? 비가 ___ 때 집에서 책을 읽어요. | 올 / 오는 / 와서 | قبل 때 تأتي -(으)ㄹ: 올 때. | Before 때 comes -(으)ㄹ: 올 때.
+? 밥을 ___ 때 물을 많이 마셔요. | 먹을 / 먹 / 먹는 | جذر بساكن: 먹을 때. | A stem in a consonant: 먹을 때.
+? ___ 때 병원에 가요. | 아플 / 아프은 / 아파서 | الجذر 아프: 아플 때. | The stem 아프: 아플 때.
+? 방학 ___ 뭐 할 거예요? | 때 / 살 / 시 | مع الاسم 때 وحدها. | After a noun just 때.
+? 심심할 때 ___. | 친구한테 전화해요 / 아주 바빠요 / 할 일이 많아요 | نتصل بصديق عند الملل. | When bored we ring a friend.
+? 길을 ___ 때 차를 조심하세요. | 건널 / 건너는 / 건너서 | صيغة -ㄹ 때: 건널 때. | The form -ㄹ 때: 건널 때.
+# 갔을 때 | عندما ذهبت | When I went
+rule | إذا انتهى الفعل الأول قبل الثاني: -았을/었을 때: 집에 갔을 때 아무도 없었어요. | When the first action was over: -았을/었을 때: 집에 갔을 때 아무도 없었어요.
+rule | قارن: 갈 때 (في الطريق)، 갔을 때 (بعد الوصول). | Compare: 갈 때 (on the way), 갔을 때 (once there).
+rule | الاسم مع 이다: 학생이었을 때، 아이였을 때. | A noun with 이다: 학생이었을 때, 아이였을 때.
+- 처음 만났을 때 | عندما التقينا أول مرة | when we first met
+- 한국에 왔을 때 | عندما جئت إلى كوريا | when I came to Korea
+- 학생이었을 때 | عندما كنت طالبًا | when I was a student
+- 문을 열었을 때 | عندما فتحت الباب | when I opened the door
+> 처음 한국에 왔을 때 겨울이었어요. | كان الشتاء عندما جئت إلى كوريا أول مرة. | It was winter when I first came to Korea.
+> 학생이었을 때 매일 도서관에 갔어요. | كنت أذهب إلى المكتبة كل يوم وأنا طالب. | When I was a student I went to the library every day.
+? 처음 서울에 ___ 때 말을 하나도 몰랐어요. | 왔을 / 오는 / 와서 | بعد الوصول: 왔을 때. | Once there: 왔을 때.
+? 중학생___ 때 키가 작았어요. | 이었을 / 였을 / 은 | الاسم ينتهي بساكن: 이었을 때. | The noun ends in a consonant: 이었을 때.
+? 문을 ___ 때 큰 소리가 났어요. | 열었을 / 여는 / 열어서 | فتح الباب ثم الصوت: 열었을 때. | The door opened, then came the noise: 열었을 때.
+? 집에 도착했을 때 동생은 ___. | 자고 있었어요 / 잘 거예요 / 자요 | الجملة كلها في الماضي. | The whole sentence is in the past.
+? 아이였을 때 이 놀이터에서 ___. | 놀았어요 / 놀 거예요 / 놀아요 | الطفولة ماضٍ: 놀았어요. | Childhood is past: 놀았어요.
+? 어렸을 ___ 사진이에요. 제가 세 살이에요. | 때 / 데 / 시 | عبارة 어렸을 때. | The phrase 어렸을 때.
+
+@lesson R1 | 옥탑방의 화분 1: 문 앞의 화분 | أصيص على السطح (1): أصيص عند الباب | The flowerpot on the rooftop (1): The pot by the door
+intro | تبدأ قصتنا: سلمى، 24 عامًا، من عمّان، تدرس الكورية في سيول وتسكن غرفة صغيرة على سطح بيت. | Our story begins: Selma, 24, from Amman, studies Korean in Seoul and moves into a small room on the roof of a house.
+sum | مَن كتب الورقة؟ ولماذا لم يعد؟ تعلّمنا الجذور 학 و 교 و 선 و 동. | Who wrote the note, and why has the writer not come back? We learned the roots 학, 교, 선 and 동.
+# 문 앞의 화분 | أصيص عند الباب | The pot by the door
+rule | لاحظ الأفعال قبل الأسماء: 살 집، 마른 흙، 누가 쓴 편지. | Notice the verbs and adjectives before nouns: 살 집, 마른 흙, 누가 쓴 편지.
+- 옥탑방 | غرفة على السطح | rooftop room
+- 화분 | أصيص، وعاء زرع | flowerpot
+- 마른 흙 | تراب جاف | dry earth
+- 쪽지 | ورقة صغيرة مكتوبة | note
+> 셀마는 스물네 살이에요. 암만에서 자랐어요. 지금은 서울에서 한국어를 공부해요. | سلمى عمرها أربع وعشرون سنة. كبرت في عمّان، وتدرس الآن الكورية في سيول. | Selma is twenty-four. She grew up in Amman. Now she studies Korean in Seoul.
+> 오늘 셀마는 작은 옥탑방으로 이사했어요. 방은 좁지만 하늘이 아주 가까워요. | انتقلت سلمى اليوم إلى غرفة صغيرة على السطح. الغرفة ضيّقة، لكن السماء قريبة جدًا. | Today Selma moved into a small rooftop room. The room is narrow, but the sky is very near.
+> 문 옆에 오래된 화분이 하나 있었어요. 꽃은 없고 마른 흙만 있었어요. | كان بجانب الباب أصيص قديم. لا زهرة فيه، بل تراب جاف فقط. | By the door stood an old flowerpot. There was no flower in it, only dry earth.
+> 셀마가 화분을 들었을 때 작은 쪽지가 떨어졌어요. | عندما رفعت سلمى الأصيص سقطت ورقة صغيرة. | When Selma lifted the pot, a small note fell out.
+> “일주일에 한 번 물을 주세요. 꼭 돌아올게요.” | «اسقِه مرة في الأسبوع من فضلك. سأعود بالتأكيد.» | “Please water it once a week. I promise I'll come back.”
+> 누가 쓴 쪽지일까요? 셀마는 화분에 물을 주고 오랫동안 바라봤어요. | من كتب الورقة يا ترى؟ سقت سلمى الأصيص ونظرت إليه طويلًا. | Who wrote the note? Selma watered the pot and looked at it for a long time.
+? 셀마는 ___에서 자랐어요. | 암만 / 서울 / 부산 | كبرت في عمّان. | She grew up in Amman.
+? 셀마의 새 방은 ___. | 좁아요 / 넓어요 / 비싸요 | الغرفة ضيّقة: 좁아요. | The room is narrow: 좁아요.
+? 화분에는 ___만 있었어요. | 마른 흙 / 예쁜 꽃 / 작은 나무 | تراب جاف فقط. | Only dry earth.
+? 셀마가 화분을 ___ 때 쪽지가 떨어졌어요. | 들었을 / 샀을 / 버렸을 | رفعت الأصيص فسقطت الورقة. | She lifted the pot and the note fell.
+? 쪽지: “일주일에 ___ 물을 주세요.” | 한 번 / 매일 / 세 번 | مرة في الأسبوع: 한 번. | Once a week: 한 번.
+? 쪽지를 쓴 사람은 꼭 ___. | 돌아오고 싶었어요 / 이사하고 싶었어요 / 꽃을 사고 싶었어요 | كتب: 꼭 돌아올게요. | The note says: 꼭 돌아올게요.
+# 말의 뿌리: 학·교·선·동 | جذور الكلمات | Word roots
+rule | كثير من الكلمات الكورية مركّب من مقاطع لها معنى ثابت، كالجذر في العربية. | Many Korean words are built from syllables with a fixed meaning, a little like word roots.
+rule | مقطع واحد يفتح كلمات كثيرة: 학 = تعلّم: 학교، 학생، 방학. | One syllable opens many words: 학 = learning: 학교, 학생, 방학.
+= 학 | تعلّم: 학교، 방학 | learning: 학교, 방학
+= 교 | تعليم: 교실، 교과서 | teaching: 교실, 교과서
+= 선 | قبل، سابق: 선생님، 선배 | before, earlier: 선생님, 선배
+= 동 | طفل: 아동، 동화 | child: 아동, 동화
+- 교과서 | كتاب مدرسي | textbook
+- 선배 | زميل أقدم في الدراسة أو العمل | someone senior at school or work
+- 동화 | قصة أطفال | children's story
+- 학년 | سنة دراسية، صف | school year, grade
+> 할머니가 저에게 동화를 읽어 주셨어요. | كانت جدتي تقرأ لي قصص الأطفال. | My grandmother read children's stories to me.
+> 제 동생은 지금 3학년이에요. | أخي الصغير الآن في الصف الثالث. | My little brother is in the third grade now.
+? 수업 시간에 ___를 안 가져왔어요. 책을 같이 봤어요. | 교과서 / 선배 / 동화 | الكتاب المدرسي: 교과서. | The textbook: 교과서.
+? 아이가 잘 때 어머니가 ___를 읽어 줘요. | 동화 / 학년 / 교실 | قصة للطفل: 동화. | A story for a child: 동화.
+? 우리 회사 ___예요. 저보다 먼저 일을 시작했어요. | 선배 / 교과서 / 방학 | بدأ العمل قبلي: 선배. | He started before me: 선배.
+? – 몇 ___이에요? – 2학년이에요. | 학년 / 학교 / 동화 | الجواب بـ 학년. | The answer has 학년.
+? “학교, 방학, 학생”에서 “학”의 뜻은 “___”예요. | 배우다 / 가다 / 먹다 | 학 = تعلّم. | 학 = learning.
+? “교실, 교과서”의 “교”는 “___”의 뜻이에요. | 가르치다 / 만들다 / 쉬다 | 교 = تعليم. | 교 = teaching.
+
+@lesson Q1 | 19과 복습 | مراجعة الوحدة 19 | Review: unit 19
+intro | نراجع كلمات الطفولة، والفعل قبل الاسم، و -(으)ㄹ 때. | We review childhood words, the verb before a noun and -(으)ㄹ 때.
+sum | راجعنا الوحدة 19. التالي: الأعياد والأقارب، وكيف نتكلم باحترام مع الكبار وببساطة مع الأصدقاء. | Unit 19 reviewed. Next: feasts and relatives, how to speak with respect to elders and casually with friends.
+words
+# 추억 이야기 | حديث الذكريات | Talking about memories
+rule | قبل الاسم: 간 곳 (ذهبت)، 가는 곳 (أذهب)، 갈 곳 (سأذهب). | Before a noun: 간 곳 (I went), 가는 곳 (I go), 갈 곳 (I'll go).
+rule | مع الوقت: 갈 때 في أثناء الذهاب، 갔을 때 بعد الوصول. | With time: 갈 때 on the way, 갔을 때 once there.
+- 어렸을 때 다닌 학교 | المدرسة التي درست فيها صغيرًا | the school I went to as a child
+- 처음 만난 날 | يوم التقينا أول مرة | the day we first met
+- 추억이 많은 곳 | مكان كثير الذكريات | a place full of memories
+- 아직도 기억나요. | ما زلت أتذكّر. | I still remember.
+> 여기는 어렸을 때 자주 온 놀이터예요. | هذه ساحة الألعاب التي كنت آتي إليها كثيرًا في طفولتي. | This is the playground I often came to as a child.
+> 시간이 있을 때 사진을 봐요. | أنظر إلى الصور عندما يكون عندي وقت. | I look at photos when I have time.
+? 어제 ___ 책을 도서관에 돌려줬어요. | 읽은 / 읽는 / 읽을 | قراءة انتهت أمس: 읽은. | The reading ended yesterday: 읽은.
+? 지금 ___ 노래가 뭐예요? 아주 좋아요. | 듣는 / 듣은 / 듣고 | «الآن» وقبل اسم: 듣는. | “Now” and before a noun: 듣는.
+? 다음 주에 여행 가요. 비행기에서 ___ 책을 샀어요. | 읽을 / 읽은 / 읽는 | سيقرؤه لاحقًا: 읽을. | He'll read it later: 읽을.
+? 피곤___ 때 따뜻한 물을 마셔요. | 할 / 하는 / 해서 | صفة + -ㄹ 때: 피곤할 때. | Adjective + -ㄹ 때: 피곤할 때.
+? 집에 ___ 때 문이 열려 있었어요. | 도착했을 / 도착하는 / 도착해서 | بعد الوصول: 도착했을 때. | On arrival: 도착했을 때.
+? 저는 어렸을 때 경찰___ 되고 싶었어요. | 이 / 가 / 을 | قبل 되다 وبعد ساكن: 이. | Before 되다 and after a consonant: 이.
+? 옛날 친구들이 정말 ___. 다시 만나고 싶어요. | 그리워요 / 혼나요 / 떠들어요 | نشتاق إليهم: 그리워요. | We miss them: 그리워요.
+? 아이들이 ___을 해요. 한 아이가 친구들을 찾아요. | 숨바꼭질 / 만화책 / 소풍 | لعبة الاختباء والبحث: 숨바꼭질. | The game of hiding and seeking: 숨바꼭질.

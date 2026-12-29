@@ -1,0 +1,215 @@
+@unit 23 | الشغل والمكتب | Work and the office
+
+@words W1 | المكتب والهاتف | Office and phone
+사무실 | مكتب (غرفة عمل) | office | 우리 사무실은 7층에 있어요. | مكتبنا في الطابق السابع. | Our office is on the seventh floor. | 🏢
+회의 | اجتماع | meeting | 월요일마다 회의가 있어요. | عندنا اجتماع كل يوم اثنين. | We have a meeting every Monday. | 🗓️
+팀장님 | رئيس الفريق | team leader | 팀장님은 지금 바쁘세요. | رئيس الفريق مشغول الآن. | The team leader is busy now. | 🧑‍💼
+명함 | بطاقة عمل | business card | 처음 만났을 때 명함을 드렸어요. | قدّمت بطاقتي عند أول لقاء. | I gave my card when we first met. | 📇
+자료 | وثائق ومعلومات للعمل | material, documents | 회의 자료를 이메일로 보냈어요. | أرسلت أوراق الاجتماع بالبريد الإلكتروني. | I sent the meeting documents by email. | 📊
+출장 | سفرة عمل | business trip | 다음 주에 부산으로 출장을 가요. | أسافر إلى بوسان في رحلة عمل الأسبوع القادم. | Next week I'm going to Busan on business. | 🧳
+휴가 | إجازة من العمل | leave, holiday from work | 8월에 휴가를 받을 거예요. | سآخذ إجازة في آب. | I'm taking leave in August. | 🏝️
+메모 | ملاحظة مكتوبة | written note, message | 책상 위에 메모가 있어요. | على المكتب ملاحظة. | There is a note on the desk. | 📝
+통화해요 | يتحدّث بالهاتف (통화하다) | talk on the phone (통화하다) | 저는 매일 어머니하고 통화해요. | أتحدّث مع أمي بالهاتف كل يوم. | I talk to my mother on the phone every day. | 📞
+끊어요 | يُنهي المكالمة (끊다) | hang up (끊다) | 전화를 먼저 끊어요. | أُنهي المكالمة أولًا. | I hang up first. | 📵
+복사해요 | ينسخ، يصوّر الورق (복사하다) | copy (복사하다) | 회의 전에 자료를 복사해요. | أصوّر الأوراق قبل الاجتماع. | I copy the documents before the meeting. | 🖨️
+전해요 | يوصل رسالة أو سلامًا (전하다) | pass on (전하다) | 제가 팀장님께 메모를 전해요. | أنا أوصل الملاحظة إلى رئيس الفريق. | I pass the note on to the team leader. | 📨
+* 김 {팀장님}은 지금 자리에 안 계세요. | رئيس الفريق كيم ليس في مكتبه الآن. | Team leader Kim is not at his desk now.
+* {회의}가 길어서 점심을 못 먹었어요. | طال الاجتماع فلم أتغدَّ. | The meeting was long, so I had no lunch.
+* 아버지는 {출장}을 가셔서 집에 안 계세요. | أبي في رحلة عمل وليس في البيت. | My father is away on business and not at home.
+* 전화를 {끊지} 말고 잠깐 기다리세요. | لا تُنهِ المكالمة وانتظر لحظة. | Please hold the line for a moment.
+* 이 {자료}를 열 장 복사해 주세요. | صوّر لي هذه الأوراق عشر نسخ من فضلك. | Please make ten copies of this document.
+* 지은 씨한테 제 말을 꼭 {전해} 주세요. | أوصل كلامي إلى جيئون من فضلك. | Please be sure to pass my words on to Jieun.
+
+@lesson S1 | 전화로 | على الهاتف | On the phone
+intro | نجيب على الهاتف في العمل، ونسأل عن شخص، ونترك رسالة بأدب. | We answer the phone at work, ask for someone and leave a message politely.
+sum | نبدأ بـ 여보세요، ونسأل: 박 선생님 계세요? ونختم: 메모를 남기고 싶어요 أو 다시 전화할게요. | We open with 여보세요, ask 박 선생님 계세요? and close with 다시 전화할게요 or 메모를 남기고 싶어요.
+# 여보세요? | ألو؟ | Hello?
+rule | في الهاتف نقول 여보세요، ثم نعرّف بأنفسنا: 저는 리나인데요. | On the phone we say 여보세요, then who we are: 저는 리나인데요.
+rule | نسأل عن شخص بـ 계세요?: 김 팀장님 계세요? | Ask for someone with 계세요?: 김 팀장님 계세요?
+rule | نسأل المتّصل بأدب: 실례지만 누구세요? | Ask politely who is calling: 실례지만 누구세요?
+- 여보세요? | ألو؟ | Hello?
+- 김 팀장님 계세요? | هل رئيس الفريق كيم موجود؟ | Is Team Leader Kim there?
+- 실례지만 누구세요? | عفوًا، من المتكلّم؟ | Excuse me, who is calling?
+- 잠시만 기다리세요. | لحظة من فضلك. | One moment, please.
+- 전화 바꿨습니다. | معك فلان (بعد تسليم السماعة). | Speaking (after being handed the phone).
+> 여보세요, 저는 오마르인데요. | ألو، أنا عمر. | Hello, this is Omar.
+> 네, 잠시만 기다리세요. | نعم، لحظة من فضلك. | Yes, one moment, please.
+? ___? 거기 우체국이에요? | 여보세요 / 여기요 / 어서 오세요 | نبدأ المكالمة بـ 여보세요. | A call opens with 여보세요.
+? 여보세요, 김 팀장님 ___? – 네, 잠시만 기다리세요. | 계세요 / 드세요 / 주무세요 | نسأل عن وجوده: 계세요? | We ask if he is there: 계세요?
+? 실례지만 ___? – 저는 칼리드인데요. | 누구세요 / 뭐예요 / 어디예요 | الجواب اسم: 누구세요? | The answer is a name: 누구세요?
+? 전화를 바꿔 드릴게요. 잠시만 ___. | 기다리세요 / 끊으세요 / 가세요 | نطلب الانتظار: 기다리세요. | We ask the caller to wait: 기다리세요.
+? – 여보세요, 병원이에요? – 아니요, ___. | 전화 잘못 거셨어요 / 어서 오세요 / 네, 맞아요 | رقم خطأ: 잘못 거셨어요. | A wrong number: 잘못 거셨어요.
+? – 김 팀장님 좀 바꿔 주세요. – 네, ___ 바꿨습니다. 김민수입니다. | 전화 / 메모 / 명함 | من تسلّم السماعة يقول: 전화 바꿨습니다. | The person who takes over says 전화 바꿨습니다.
+# 메모를 남기고 싶어요 | أريد أن أترك رسالة | I'd like to leave a message
+rule | إذا لم يكن الشخص موجودًا: 지금 자리에 안 계세요. | When the person is away: 지금 자리에 안 계세요.
+rule | نترك رسالة بـ -다고 전해 주세요؛ نحفظها الآن جملةً جاهزة: 전화했다고 전해 주세요. | To leave a message, learn this as a ready-made sentence: 전화했다고 전해 주세요.
+rule | أو نعد باتصال جديد: 이따가 다시 전화할게요. | Or promise to ring again: 이따가 다시 전화할게요.
+- 지금 자리에 안 계세요. | ليس في مكتبه الآن. | He's not at his desk now.
+- 메모를 남기고 싶어요. | أريد أن أترك رسالة. | I'd like to leave a message.
+- 전화했다고 전해 주세요. | قل له إنني اتصلت من فضلك. | Please say that I rang.
+- 이따가 다시 전화할게요. | سأتصل مرة أخرى بعد قليل. | I'll ring again later.
+- 전화번호가 어떻게 되세요? | ما رقم هاتفك من فضلك؟ | May I have your phone number?
+> 죄송하지만 지금 회의 중이세요. | آسف، هو في اجتماع الآن. | I'm sorry, he is in a meeting now.
+> 그러면 이따가 다시 전화할게요. | إذن سأتصل مرة أخرى بعد قليل. | Then I'll ring again later.
+? 팀장님은 지금 ___에 안 계세요. 밖에 나가셨어요. | 자리 / 메모 / 통화 | ليس في مكانه: 자리에 안 계세요. | Not at his desk: 자리에 안 계세요.
+? 지금 회의 ___이세요. 한 시간 후에 끝나요. | 중 / 전 / 후 | «في اجتماع الآن»: 회의 중. | “In a meeting now”: 회의 중.
+? – 지금 안 계세요. – 그러면 이따가 다시 ___. | 전화할게요 / 전화했어요 / 전화하셨어요 | وعد باتصال: 전화할게요. | A promise to ring: 전화할게요.
+? 팀장님께 제가 전화했다고 ___ 주세요. | 전해 / 끊어 / 복사해 | نطلب إيصال الرسالة: 전해 주세요. | We ask to pass it on: 전해 주세요.
+? 메모를 ___ 싶어요. 꼭 전해 주세요. | 남기고 / 남겨서 / 남길 | الأمنية: -고 싶어요. | A wish: -고 싶어요.
+? ___가 어떻게 되세요? – 010-1234-5678이에요. | 전화번호 / 성함 / 연세 | الجواب رقم هاتف. | The answer is a phone number.
+
+@words W2 | البحث عن عمل والمسار المهني | Looking for a job, career
+아르바이트 | عمل جزئي | part-time job | 저는 카페에서 아르바이트를 해요. | أعمل بدوام جزئي في مقهى. | I work part-time in a café. | ☕
+시급 | أجرة الساعة | hourly pay | 이 가게는 시급이 높아요. | أجرة الساعة في هذا المحل مرتفعة. | This shop pays well by the hour. | ⏱️
+월급 | راتب شهري | monthly salary | 월급은 매달 25일에 받아요. | أستلم الراتب في الخامس والعشرين من كل شهر. | I get my salary on the 25th of every month. | 💴
+이력서 | سيرة ذاتية | CV, résumé | 이력서에 사진을 붙였어요. | ألصقت صورة على السيرة الذاتية. | I stuck a photo on my CV. | 📄
+경력 | خبرة مهنية | work experience, career record | 유진 씨는 5년 경력이 있어요. | لدى يوجين خبرة خمس سنوات. | Yujin has five years' work experience. | 📈
+자격증 | شهادة مهنية، رخصة | certificate, qualification | 작년에 요리 자격증을 땄어요. | حصلت على شهادة في الطبخ العام الماضي. | I got a cooking certificate last year. | 📜
+신입 사원 | موظف جديد | new employee | 우리 팀에 신입 사원이 왔어요. | جاء موظف جديد إلى فريقنا. | A new employee has joined our team. | 🌱
+지원해요 | يتقدّم لوظيفة (지원하다) | apply (지원하다) | 저는 무역 회사에 지원해요. | أتقدّم لوظيفة في شركة تجارية. | I'm applying to a trading company. | 📮
+취직해요 | يحصل على وظيفة (취직하다) | get a job (취직하다) | 졸업하고 바로 취직해요. | أبدأ وظيفة فور التخرّج. | I start a job straight after graduating. | 💼
+뽑아요 | يختار للعمل، يوظّف (뽑다) | select, hire (뽑다) | 이 회사는 봄에 새 직원을 뽑아요. | توظّف هذه الشركة موظفين جددًا في الربيع. | This company hires new staff in spring. | 🙋
+승진해요 | يترقّى (승진하다) | be promoted (승진하다) | 언니가 다음 달에 승진해요. | تترقّى أختي الشهر القادم. | My sister is being promoted next month. | ⬆️
+그만둬요 | يترك العمل (그만두다) | quit (그만두다) | 이번 주에 아르바이트를 그만둬요. | أترك العمل الجزئي هذا الأسبوع. | I'm quitting my part-time job this week. | 🚪
+* 세 회사에 {이력서}를 보냈어요. | أرسلت سيرتي الذاتية إلى ثلاث شركات. | I sent my CV to three companies.
+* 형이 드디어 은행에 {취직했어요}. | حصل أخي أخيرًا على وظيفة في بنك. | My brother has finally got a job at a bank.
+* 이번에는 직원을 두 명만 {뽑았어요}. | وظّفوا هذه المرة موظفَين اثنين فقط. | This time they hired only two people.
+* 첫 {월급}으로 부모님께 선물을 드렸어요. | أهديت والديّ هدية من أول راتب. | With my first salary I gave my parents a present.
+* 일이 너무 힘들어서 회사를 {그만뒀어요}. | تركت الشركة لأن العمل متعب جدًا. | The work was too hard, so I quit the company.
+* 주말에 편의점에서 {아르바이트}를 하고 있어요. | أعمل جزئيًا في متجر صغير في نهاية الأسبوع. | I work part-time at a convenience store at weekends.
+
+@lesson G1 | -는데 | التمهيد والمقابلة | Setting the scene, contrast
+intro | نهاية تكثر جدًا في الكلام: نذكر الخلفية أولًا بـ -는데، ثم نسأل أو نطلب أو نقول العكس. | One of the commonest endings in speech: first the background with -는데, then a question, a request or the opposite side.
+sum | الفعل: 가는데. الصفة: 비싼데. الاسم: 학생인데. والماضي: 갔는데. | Verb: 가는데. Adjective: 비싼데. Noun: 학생인데. Past: 갔는데.
+# 시장에 가는데 같이 갈까요? | تمهيد ثم سؤال | Background, then a question
+rule | الأفعال و 있다/없다 مع -는데: 가는데، 있는데. والماضي: 갔는데. | Verbs and 있다/없다 take -는데: 가는데, 있는데. The past: 갔는데.
+rule | الصفات مع -(으)ㄴ데: 비싼데، 좋은데. والاسم مع 인데: 학생인데. | Adjectives take -(으)ㄴ데: 비싼데, 좋은데. Nouns take 인데: 학생인데.
+rule | نذكر الحال أولًا ثم الطلب أو السؤال: 길을 모르는데 좀 도와주세요. | First the situation, then the request or question: 길을 모르는데 좀 도와주세요.
+- 질문이 있는데요. | عندي سؤال (ثم ننتظر). | I have a question… (then wait).
+- 비가 오는데 우산 있어요? | إنها تمطر، هل عندك مظلة؟ | It's raining, do you have an umbrella?
+- 배가 고픈데 뭐 먹을까요? | أنا جائع، ماذا نأكل؟ | I'm hungry. What shall we eat?
+- 주말인데 뭐 할 거예요? | إنها عطلة، ماذا ستفعل؟ | It's the weekend. What will you do?
+- 전화했는데 안 받았어요. | اتصلتُ لكنه لم يردّ. | I rang, but nobody answered.
+> 날씨가 좋은데 산책할까요? | الجو جميل، هل نتمشّى؟ | The weather is nice. Shall we go for a walk?
+> 길을 잘 모르는데 좀 도와주세요. | لا أعرف الطريق جيدًا، ساعدني من فضلك. | I don't know the way well. Please help me.
+? 비가 ___ 우산이 없어요. | 오는데 / 온데 / 오은데 | الفعل مع -는데: 오는데. | A verb takes -는데: 오는데.
+? 날씨가 ___ 공원에 갈까요? | 좋은데 / 좋는데 / 좋인데 | الصفة مع -은데: 좋은데. | An adjective takes -은데: 좋은데.
+? 저는 외국인___ 한국어를 조금 해요. | 인데 / 는데 / 은데 | الاسم مع 인데. | A noun takes 인데.
+? 어제 전화___ 안 받으셨어요. | 했는데 / 하는데 / 한데 | «أمس»: 했는데. | “Yesterday”: 했는데.
+? 표가 두 장 ___ 같이 갈까요? | 있는데 / 있은데 / 있인데 | 있다 مع -는데. | 있다 takes -는데.
+? 배가 고픈데 ___? | 밥 먹으러 갈까요 / 배가 불러요 / 언제 먹었어요 | الجوع تمهيد لاقتراح الأكل. | Hunger sets the scene for a suggestion to eat.
+# 비싼데 맛없어요 | غالٍ لكنه غير لذيذ | Dear but not tasty
+rule | تجمع -는데 أيضًا أمرين متعاكسين، مثل 하지만: 비싼데 맛없어요. | -는데 also joins two things that pull apart, like 하지만: 비싼데 맛없어요.
+rule | للمقارنة بين شخصين نضع 은/는: 형은 큰데 저는 작아요. | To compare two people use 은/는: 형은 큰데 저는 작아요.
+rule | في آخر الجملة تخفّف -는데요 الكلام: 지금 안 계시는데요. | At the end of a sentence -는데요 softens what we say: 지금 안 계시는데요.
+- 비싼데 맛없어요. | غالٍ لكنه غير لذيذ. | It's dear but not tasty.
+- 공부했는데 떨어졌어요. | درست لكنني رسبت. | I studied but failed.
+- 형은 큰데 저는 작아요. | أخي طويل وأنا قصير. | My brother is tall, but I'm short.
+- 지금 안 계시는데요. | ليس موجودًا الآن (بلطف). | I'm afraid he isn't here now.
+> 열심히 공부했는데 시험이 어려웠어요. | درست بجدّ لكن الامتحان كان صعبًا. | I studied hard, but the exam was difficult.
+> 언니는 회사원인데 저는 학생이에요. | أختي موظفة وأنا طالب. | My sister works in an office, but I'm a student.
+? 이 식당은 비싼데 ___. | 맛없어요 / 음식값이 높아요 / 싸지 않아요 | نتوقّع طعامًا لذيذًا، والعكس حدث. | We expect good food, but it's the opposite.
+? 월급은 ___ 일이 재미있어요. | 적은데 / 적는데 / 적인데 | الصفة مع -은데: 적은데. | An adjective takes -은데: 적은데.
+? 약을 ___ 아직도 머리가 아파요. | 먹었는데 / 먹은데 / 먹으면 | حدث وانتهى: 먹었는데. | It is done: 먹었는데.
+? 형은 키가 큰데 저는 ___. | 작아요 / 커요 / 높아요 | مقابلة: عكس الطويل. | A contrast: the opposite of tall.
+? 어제는 ___ 오늘은 따뜻해요. | 추웠는데 / 추운데 / 추워서 | أمس بالماضي: 추웠는데. | Yesterday is past: 추웠는데.
+? – 김 팀장님 계세요? – 지금 자리에 안 계시___. | 는데요 / 은데요 / 인데요 | 계시다 فعل: -는데요. | 계시다 is a verb: -는데요.
+
+@lesson G2 | -기 때문에 | بسبب، لأن | Because of
+intro | سبب واضح ورسمي قليلًا: -기 때문에. نستعمله كثيرًا في الكتابة والعمل. | A clear, slightly formal reason: -기 때문에. We use it a lot in writing and at work.
+sum | مع الفعل: 바쁘기 때문에. مع الاسم: 비 때문에. ومع «يكون»: 학생이기 때문에. | With a verb: 바쁘기 때문에. With a noun: 비 때문에. With “to be”: 학생이기 때문에.
+# 바쁘기 때문에 못 가요 | لا أذهب لأنني مشغول | I can't go because I'm busy
+rule | جذر الفعل أو الصفة + 기 때문에: 바쁘기 때문에، 자기 때문에. | Verb or adjective stem + 기 때문에: 바쁘기 때문에, 자기 때문에.
+rule | الماضي قبلها: 늦게 일어났기 때문에 (لأنني استيقظت متأخرًا). | The past goes before it: 늦게 일어났기 때문에 (because I got up late).
+rule | لا يأتي بعدها طلب ولا اقتراح؛ هناك نستعمل -(으)니까: 바쁘니까 내일 오세요. | No request or suggestion may follow; there we use -(으)니까: 바쁘니까 내일 오세요.
+- 바쁘기 때문에 | لأنني مشغول | because I'm busy
+- 회의가 있기 때문에 | لأن عندي اجتماعًا | because there is a meeting
+- 길을 몰랐기 때문에 | لأنني لم أعرف الطريق | because I didn't know the way
+- 경험이 없기 때문에 | لأنني بلا خبرة | because I have no experience
+> 회의가 있기 때문에 일찍 출근했어요. | ذهبت إلى العمل مبكرًا لأن عندي اجتماعًا. | I went to work early because there was a meeting.
+> 외국에서 살기 때문에 부모님을 자주 못 만나요. | لا أرى والديّ كثيرًا لأنني أعيش في الخارج. | I live abroad, so I can't see my parents often.
+? 내일 시험이 ___ 때문에 오늘 공부해요. | 있기 / 있는 / 있어서 | جذر + 기 때문에. | Stem + 기 때문에.
+? 어제 늦게 ___ 때문에 피곤해요. | 잤기 / 자는 / 잤는 | الماضي قبل 기: 잤기 때문에. | The past before 기: 잤기 때문에.
+? 비가 ___ 우산을 가져가세요. | 오니까 / 오기 때문에 / 왔기 때문에 | بعد -기 때문에 لا يأتي طلب. | No request may follow -기 때문에.
+? 이 회사는 월급이 ___ 때문에 인기가 많아요. | 많기 / 많은 / 많아서 | جذر الصفة + 기 때문에. | Adjective stem + 기 때문에.
+? 경력이 없기 때문에 ___. | 취직하기 어려워요 / 빨리 지원하세요 / 같이 갈까요 | نتيجة، لا طلب ولا اقتراح. | A result, not a request or suggestion.
+? 길을 ___ 때문에 늦었어요. | 몰랐기 / 모르는 / 몰라서 | سبب في الماضي: 몰랐기 때문에. | A reason in the past: 몰랐기 때문에.
+# 비 때문에, 학생이기 때문에 | بسبب المطر، لأنني طالب | Because of the rain
+rule | الاسم + 때문에 بلا أداة = «بسبب»: 비 때문에، 일 때문에. | Noun + 때문에 with no particle = “because of”: 비 때문에, 일 때문에.
+rule | قارن: 아이 때문에 (بسبب الطفل)، 아이이기 때문에 (لأنه طفل). | Compare: 아이 때문에 (because of the child), 아이이기 때문에 (because he is a child).
+rule | في آخر الجملة: -기 때문이에요: 바쁘기 때문이에요. | At the end of the sentence: -기 때문이에요: 바쁘기 때문이에요.
+- 비 때문에 | بسبب المطر | because of the rain
+- 일 때문에 | بسبب العمل | because of work
+- 학생이기 때문에 | لأنني طالب | because I'm a student
+- 외국인이기 때문에 | لأنني أجنبي | because I'm a foreigner
+> 눈 때문에 비행기가 늦게 출발했어요. | تأخّر إقلاع الطائرة بسبب الثلج. | The plane left late because of the snow.
+> 저는 학생이기 때문에 표가 싸요. | التذكرة رخيصة لي لأنني طالب. | My ticket is cheap because I'm a student.
+? ___ 때문에 소풍을 못 갔어요. | 비 / 비가 / 비를 | الاسم بلا أداة قبل 때문에. | No particle on the noun before 때문에.
+? 저는 ___ 때문에 할인을 받아요. | 학생이기 / 학생 / 학생은 | «لأنني طالب»: 학생이기 때문에. | “Because I am a student”: 학생이기 때문에.
+? – 왜 한국어를 배워요? – 한국 회사에서 일하고 싶기 ___. | 때문이에요 / 때문에요 / 때이에요 | في آخر الجملة: -기 때문이에요. | At the end: -기 때문이에요.
+? 옆집의 큰 음악 소리 ___ 못 잤어요. | 때문에 / 처음에 / 덕분이에요 | بسبب الصوت: 때문에. | Because of the noise: 때문에.
+? 오늘은 ___ 때문에 은행이 쉬어요. | 휴일이기 / 휴일은 / 휴일을 | الاسم + 이기 때문에. | Noun + 이기 때문에.
+? 감기 때문에 ___. | 회사에 못 갔어요 / 아주 건강해요 / 힘이 나요 | نتيجة الزكام. | The result of a cold.
+
+@lesson R1 | 옥탑방의 화분 5: 빵집의 전화 | أصيص على السطح (5): هاتف المخبز | The flowerpot on the rooftop (5): The bakery phone
+intro | خرجت من الأصيص ورقة خضراء. وتبحث سلمى الآن عن رقم الرجل المسنّ لتخبره. | A green leaf has come up in the pot. Now Selma is looking for the old man's number to tell him.
+sum | الرقم صار لمخبز، لكن هاجون يتذكّر شيئًا. تعلّمنا الجذور 회 و 사 و 전 و 업. | The number now belongs to a bakery, but Hajun remembers something. We learned the roots 회, 사, 전 and 업.
+# 빵집의 전화 | هاتف المخبز | The bakery phone
+rule | لاحظ -는데 في التمهيد للسؤال: 할아버지를 찾고 있는데…. | Notice -는데 setting up the question: 할아버지를 찾고 있는데….
+- 수첩 | دفتر صغير | notebook
+- 빵집 | مخبز | bakery
+- 번호를 샀어요. | اشترى الرقم. | He bought the number.
+- 가끔 | أحيانًا | sometimes
+> 주인아주머니께서 옛날 수첩을 찾으셨어요. 거기에 할아버지의 전화번호가 있었어요. | وجدت صاحبة البيت دفترًا قديمًا فيه رقم الرجل المسنّ. | The landlady found an old notebook. The old man's number was in it.
+> 셀마는 바로 전화했어요. “여보세요, 옥탑방 할아버지를 찾고 있는데요….” | اتصلت سلمى فورًا: «ألو، أبحث عن الرجل المسنّ الذي كان يسكن غرفة السطح…» | Selma rang at once. “Hello, I'm looking for the old man from the rooftop room…”
+> “네? 여기는 빵집인데요. 저는 빵을 만드는 하준이에요.” | «عفوًا؟ هنا مخبز. أنا هاجون، الخبّاز.» | “Sorry? This is a bakery. I'm Hajun, the baker.”
+> 하준 씨는 2년 전에 가게를 열었는데, 그때 이 번호를 샀어요. | فتح هاجون محلّه قبل سنتين، واشترى هذا الرقم حينها. | Hajun opened his shop two years ago, and he bought this number then.
+> 셀마는 실망했어요. 그런데 하준 씨가 말했어요. “잠깐만요! 가끔 한 여자아이가 전화해요.” | خاب أمل سلمى، لكن هاجون قال: «لحظة! أحيانًا تتصل بنت صغيرة.» | Selma was disappointed. But Hajun said, “Wait! Sometimes a girl rings here.”
+> “그 아이는 항상 ‘할아버지 화분은 잘 있어요?’ 하고 물어봐요.” | «وتسأل دائمًا: هل أصيص جدي بخير؟» | “She always asks, ‘Is Grandpa's flowerpot all right?’”
+? 전화번호는 아주머니의 옛날 ___에 있었어요. | 수첩 / 명함 / 휴대폰 | وجدت الرقم في دفتر قديم. | She found it in an old notebook.
+? 셀마가 전화한 곳은 ___이었어요. | 빵집 / 병원 / 부동산 | أجاب مخبز. | A bakery answered.
+? 하준 씨는 ___ 사람이에요. | 빵을 만드는 / 옥탑방에 사는 / 전화를 고치는 | هاجون خبّاز. | Hajun is a baker.
+? 하준 씨는 ___ 전에 이 번호를 샀어요. | 2년 / 2주 / 12년 | قبل سنتين. | Two years ago.
+? 가끔 빵집에 ___가 전화해요. | 여자아이 / 할아버지 / 선생님 | بنت صغيرة تتصل. | A girl rings.
+? 그 아이: “할아버지 ___은 잘 있어요?” | 화분 / 빵 / 수첩 | تسأل عن الأصيص. | She asks about the flowerpot.
+# 말의 뿌리: 회·사·전·업 | جذور الكلمات | Word roots
+rule | كلمة 회사 (شركة) = 회 (اجتماع ناس) + 사 (مؤسسة). | 회사 (company) = 회 (people meeting) + 사 (firm).
+rule | نجد 사 في آخر أسماء شركات كثيرة: 여행사، 신문사. | 사 ends the names of many kinds of firm: 여행사, 신문사.
+= 회 | اجتماع: 회의، 회사 | gathering: 회의, 회사
+= 사 | شركة: 여행사، 신문사 | firm: 여행사, 신문사
+= 전 | كهرباء: 전화، 전기 | electricity: 전화, 전기
+= 업 | عمل، مهنة: 직업، 사업 | business, trade: 직업, 사업
+- 여행사 | وكالة سفر | travel agency
+- 신문사 | مؤسسة صحفية | newspaper company
+- 전기 | كهرباء | electricity
+- 사업 | عمل تجاري خاص | business
+> 사촌 형은 작은 사업을 시작했어요. | بدأ ابن عمّي عملًا تجاريًا صغيرًا. | My cousin has started a small business.
+> 여행사에서 비행기 표를 샀어요. | اشتريت تذكرة الطائرة من وكالة السفر. | I bought the plane ticket at a travel agency.
+? 제주도 여행을 가고 싶어서 ___에 전화했어요. | 여행사 / 신문사 / 전기 | للسفر: 여행사. | For travel: 여행사.
+? 갑자기 ___가 나가서 방이 어두워요. | 전기 / 회사 / 전화 | انقطعت الكهرباء فأظلمت الغرفة. | The power went off, so the room is dark.
+? 삼촌은 기자예요. ___에서 일해요. | 신문사 / 여행사 / 세탁소 | الصحفي في مؤسسة صحفية. | A reporter works for a newspaper.
+? 형은 회사를 그만두고 ___을 시작했어요. 가게를 열었어요. | 사업 / 수업 / 회의 | عمل خاص: 사업. | One's own business: 사업.
+? “전화, 전기”의 “전”은 ___의 뜻이에요. | 전기 / 앞 / 사람 | 전 هنا = كهرباء. | 전 here = electricity.
+? – ___이 뭐예요? – 저는 간호사예요. | 직업 / 사업 / 졸업 | السؤال عن المهنة: 직업. | The question is about one's job: 직업.
+
+@lesson Q1 | 23과 복습 | مراجعة الوحدة 23 | Review: unit 23
+intro | نراجع كلمات المكتب والهاتف والبحث عن عمل، و -는데 و -기 때문에. | We review the office, the phone, looking for a job, -는데 and -기 때문에.
+sum | راجعنا الوحدة 23. التالي: المسرح والمتاحف والأفلام، وترتيب الأحداث: بعد أن، وفي أثناء. | Unit 23 reviewed. Next: theatre, museums and films, and ordering events: after and while.
+words
+# 회사 생활 | الحياة في الشركة | Life at a company
+rule | الفعل -는데، الصفة -(으)ㄴ데، الاسم 인데، الماضي -았는데/었는데. | Verb -는데, adjective -(으)ㄴ데, noun 인데, past -았는데/었는데.
+rule | السبب قبل الطلب -(으)니까، وفي الخبر -기 때문에. | Before a request the reason takes -(으)니까; in a statement -기 때문에 is fine.
+- 회의가 있는데 늦었어요. | عندي اجتماع وقد تأخّرت. | I have a meeting and I'm late.
+- 일이 많기 때문에 | لأن العمل كثير | because there's a lot of work
+- 이력서를 쓰고 있어요. | أكتب سيرتي الذاتية. | I'm writing my CV.
+- 전화를 끊었어요. | أنهى المكالمة. | He hung up.
+> 전화를 여러 번 했는데 안 받아요. | اتصلت مرات كثيرة لكنه لا يردّ. | I've rung many times, but nobody answers.
+> 출장 때문에 파티에 못 가요. | لا أستطيع الذهاب إلى الحفلة بسبب رحلة عمل. | I can't go to the party because of a business trip.
+? 지금 회의에 ___ 이따가 전화할게요. | 가는데 / 간데 / 가은데 | الفعل مع -는데. | A verb takes -는데.
+? 이 일은 ___ 월급이 적어요. | 힘든데 / 힘들는데 / 힘들은데 | الصفة 힘들다 تفقد ㄹ: 힘든데. | The adjective 힘들다 loses its ㄹ: 힘든데.
+? 바쁘___ 내일 다시 오세요. | 니까 / 기 때문에 / 아서 | قبل الطلب: -(으)니까. | Before a request: -(으)니까.
+? 저는 외국인___ 한국 문화를 잘 몰라요. | 이기 때문에 / 때문에 / 기 때문에 | «لأنني أجنبي»: 이기 때문에. | “Because I am a foreigner”: 이기 때문에.
+? 일하고 싶은 회사에 ___를 보냈어요. | 이력서 / 월급 / 휴가 | نرسل سيرة ذاتية: 이력서. | We send a CV: 이력서.
+? – 김 팀장님 계세요? – 지금 안 계세요. ___를 남기세요. | 메모 / 자료 / 명함 | نترك رسالة: 메모를 남기다. | We leave a message: 메모를 남기다.
+? 언니가 은행에 ___. 다음 달부터 일해요. | 취직했어요 / 그만뒀어요 / 끊었어요 | حصلت على وظيفة: 취직하다. | She has got a job: 취직하다.
+? 8월에 ___를 받아서 바다에 갈 거예요. | 휴가 / 회의 / 출장 | الإجازة للراحة: 휴가. | Time off work: 휴가.

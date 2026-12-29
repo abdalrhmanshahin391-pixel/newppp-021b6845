@@ -1,0 +1,218 @@
+@unit 34 | الدراسة والتعلّم | Studying and learning
+
+@words W1 | الجامعة | University
+전공 | تخصّص جامعي | major, field of study | 제 전공은 의학이에요. | تخصّصي هو الطب. | My major is medicine. | 🩺
+강의 | محاضرة | lecture | 오늘 강의는 두 시간이에요. | محاضرة اليوم ساعتان. | Today's lecture is two hours long. | 🏫
+교수님 | أستاذ جامعي | professor | 우리 교수님은 질문을 좋아하세요. | أستاذنا يحبّ الأسئلة. | Our professor likes questions. | 🧑‍🏫
+학기 | فصل دراسي | semester | 한국에서는 새 학기가 3월에 시작돼요. | يبدأ الفصل الدراسي الجديد في كوريا في آذار. | In Korea the new semester starts in March. | 🗓️
+학점 | ساعة معتمدة، درجة المادة | credit, course grade | 졸업하려면 학점이 더 필요해요. | أحتاج إلى ساعات معتمدة أكثر لأتخرّج. | I need more credits to graduate. | 🧮
+등록금 | رسوم الجامعة | tuition fees | 등록금이 작년보다 올랐어요. | ارتفعت رسوم الجامعة عن السنة الماضية. | Tuition has gone up since last year. | 💸
+장학금 | منحة دراسية | scholarship | 누르는 열심히 공부해서 장학금을 받았어요. | اجتهدت نور فحصلت على منحة. | Nur studied hard and got a scholarship. | 🏅
+기숙사 | سكن الطلاب | dormitory | 기숙사에서 강의실까지 걸어서 가요. | أمشي من سكن الطلاب إلى القاعة. | I walk from the dormitory to the classroom. | 🛏️
+수강 신청 | تسجيل المواد | course registration | 수강 신청은 내일 아침에 시작돼요. | يبدأ تسجيل المواد صباح الغد. | Course registration starts tomorrow morning. | 🖱️
+과제 | واجب جامعي، مهمة | assignment | 이번 주에는 과제가 세 개예요. | عندي ثلاثة واجبات هذا الأسبوع. | I have three assignments this week. | 📝
+동아리 | نادٍ طلابي | student club | 저는 사진 동아리에서 활동해요. | أنا عضو نشيط في نادي التصوير. | I'm active in the photography club. | 📷
+입학해요 | يلتحق بمدرسة أو جامعة (입학하다) | enter a school or university (입학하다) | 동생은 내년에 대학교에 입학해요. | يلتحق أخي الصغير بالجامعة السنة القادمة. | My younger brother starts university next year. | 🎒
+* 저는 대학교에서 컴퓨터를 {전공하고} 있어요. | أتخصّص في الحاسوب في الجامعة. | I'm majoring in computing at university.
+* 다음 {학기}에는 역사 강의를 들을 거예요. | سآخذ محاضرات في التاريخ الفصل القادم. | Next semester I'm going to take a history course.
+* {장학금}을 받으면 부모님이 기뻐하실 거예요. | إذا حصلتُ على منحة فسيفرح والداي. | If I get a scholarship, my parents will be delighted.
+* 어제 {교수님}께 이메일로 질문을 보냈어요. | أرسلت أمس سؤالًا إلى الأستاذ بالبريد الإلكتروني. | Yesterday I emailed a question to the professor.
+* 누르는 졸업할 때까지 {기숙사}에서 살았어요. | سكنت نور في سكن الطلاب حتى تخرّجت. | Nur lived in the dormitory until she graduated.
+* 밤늦게까지 친구들과 {과제}를 했어요. | عملت على الواجب مع أصدقائي حتى وقت متأخر. | I worked on the assignment with friends until late at night.
+
+@lesson S1 | 공부 이야기 | نتحدّث عن الدراسة | Talking about studies
+intro | في أول لقاء مع طالب كوري يأتي سؤالان دائمًا: ما تخصّصك؟ وفي أي سنة أنت؟ نتعلّم السؤال والجواب، ثم نشكو قليلًا من الامتحانات ونأخذ نصيحة. | Two questions always come when you meet a Korean student: what's your major, and what year are you in? We learn to ask and answer, then complain a little about exams and get some advice.
+sum | التخصّص: 무엇을 전공하세요? السنة: 몇 학년이에요? الامتحان مع 보다: 시험을 봤어요. | The major: 무엇을 전공하세요? The year: 몇 학년이에요? An exam goes with 보다: 시험을 봤어요.
+# 무엇을 전공하세요? | ما تخصّصك؟ | What's your major?
+rule | نسأل: 무엇을 전공하세요? ونجيب باسم العلم مع 을/를: 의학을 전공해요. | Ask 무엇을 전공하세요? and answer with the subject and 을/를: 의학을 전공해요.
+rule | السنة الدراسية هي 학년: 저는 대학교 2학년이에요. | Your year of study is 학년: 저는 대학교 2학년이에요.
+rule | المحاضرة «نسمعها» بالكورية: 강의를 들어요. | In Korean you “listen to” a course: 강의를 들어요.
+- 의학을 전공해요. | أدرس الطب. | I'm majoring in medicine.
+- 몇 학년이에요? | في أي سنة أنت؟ | What year are you in?
+- 어떤 강의를 들어요? | أي محاضرات تأخذ؟ | Which courses are you taking?
+- 한 학기 남았어요. | بقي فصل واحد. | There's one semester left.
+- 작년에 졸업했어요. | تخرّجت السنة الماضية. | I graduated last year.
+> 저는 대학교에서 의학을 전공해요. | أدرس الطب في الجامعة. | I'm majoring in medicine at university.
+> 이번 학기에는 강의를 여섯 개 들어요. | آخذ ست مواد هذا الفصل. | I'm taking six courses this semester.
+? – 무엇을 ___? – 역사를 전공해요. | 전공하세요 / 졸업하세요 / 입학하세요 | الجواب 전공해요، فالسؤال: 무엇을 전공하세요? | The answer is 전공해요, so the question is 무엇을 전공하세요?
+? 저는 대학교 3___이에요. 내년에 4학년이 돼요. | 학년 / 과목 / 학점 | السنة الدراسية: 학년. | A year of study is 학년.
+? 하준 씨는 이번 학기에 강의를 다섯 개 ___. | 들어요 / 말해요 / 써요 | المحاضرات مع 듣다: 강의를 들어요. | Courses go with 듣다: 강의를 들어요.
+? 저는 의학___ 전공해요. | 을 / 를 / 이 | 의학 ينتهي بحرف ساكن: 을. | 의학 ends in a consonant: 을.
+? 이제 졸업까지 한 학기 ___. | 남았어요 / 떠났어요 / 도착했어요 | ما بقي من الوقت: 남다. | Time that is left: 남다.
+? – 몇 ___이에요? – 2학년이에요. | 학년 / 시간 / 층 | الجواب 2학년، فنسأل: 몇 학년이에요? | The answer is 2학년, so we ask 몇 학년이에요?
+# 시험은 잘 봤어요? | كيف كان الامتحان؟ | How did the exam go?
+rule | الامتحان «نراه» بالكورية: 시험을 봐요. وإذا كان جيدًا: 시험을 잘 봤어요. | In Korean you “see” an exam: 시험을 봐요. If it went well: 시험을 잘 봤어요.
+rule | نذكر الطريقة بـ -아서/어서: 카드를 만들어서 외워요. | Tell how you do it with -아서/어서: 카드를 만들어서 외워요.
+rule | وننصح بـ -는 게 좋아요: 매일 조금씩 공부하는 게 좋아요. | Give advice with -는 게 좋아요: 매일 조금씩 공부하는 게 좋아요.
+- 시험 잘 봤어요? | هل كان امتحانك جيدًا؟ | Did your exam go well?
+- 문제가 너무 어려웠어요. | كانت الأسئلة صعبة جدًا. | The questions were too hard.
+- 소리 내서 읽어 보세요. | جرّب القراءة بصوت مسموع. | Try reading aloud.
+- 도서관에 자리가 없어요. | لا مكان في المكتبة. | There are no seats in the library.
+- 같이 공부할까요? | هل ندرس معًا؟ | Shall we study together?
+> 매일 조금씩 공부하는 게 좋아요. | من الأفضل أن تدرس قليلًا كل يوم. | It's best to study a little every day.
+> 저는 카드를 만들어서 단어를 외워요. | أحفظ الكلمات بأن أصنع بطاقات. | I make cards to learn words.
+? 어제 한국어 시험을 ___. 문제가 쉬웠어요. | 봤어요 / 들었어요 / 말했어요 | الامتحان مع 보다: 시험을 봤어요. | Exams go with 보다: 시험을 봤어요.
+? – 단어를 어떻게 외워요? – 카드를 ___ 외워요. | 만들어서 / 만들지만 / 만들려고 | الطريقة بـ -아서/어서: 만들어서. | The way you do it takes -아서/어서: 만들어서.
+? – 시험이 걱정이에요. – 매일 조금씩 공부하는 게 ___. | 좋아요 / 있어요 / 나빠요 | النصيحة: -는 게 좋아요. | Advice: -는 게 좋아요.
+? 내일 도서관에서 같이 ___? | 공부할까요 / 공부했어요 / 공부해 봤어요 | اقتراح لغدٍ: -(으)ㄹ까요. | A suggestion for tomorrow: -(으)ㄹ까요.
+? 긴 문장은 소리 ___ 읽어 보세요. | 내서 / 들어서 / 만나서 | العبارة: 소리 내서 읽다 = يقرأ بصوت مسموع. | The phrase is 소리 내서 읽다, to read aloud.
+? 도서관에 학생이 너무 많아서 앉을 ___가 없어요. | 자리 / 과제 / 학기 | مكان الجلوس: 자리. | A place to sit is 자리.
+
+@words W2 | طرق التعلّم والامتحانات | Ways of learning, and exams
+벼락치기 | الدراسة في آخر لحظة | cramming | 벼락치기로 공부하면 금방 잊어버려요. | من يدرس في آخر لحظة ينسى بسرعة. | If you cram, you forget it quickly. | ⚡
+기말고사 | الامتحان النهائي للفصل | final exam of the semester | 다음 주에 기말고사가 있어요. | عندنا الامتحان النهائي الأسبوع القادم. | We have our final exam next week. | ⏰
+성적 | علامات، نتيجة دراسية | grades, marks | 이번 학기에는 성적이 좋아요. | علاماتي جيدة هذا الفصل. | My grades are good this semester. | 📊
+정답 | الجواب الصحيح | correct answer | 정답은 책 뒤에 있어요. | الأجوبة الصحيحة في آخر الكتاب. | The correct answers are at the back of the book. | ✅
+오답 | جواب خاطئ | wrong answer | 저는 오답을 빨간색으로 표시해요. | أضع علامة حمراء على الأجوبة الخاطئة. | I mark wrong answers in red. | ❌
+문제집 | كتاب تمارين | workbook, exercise book | 서점에서 얇은 문제집을 한 권 샀어요. | اشتريت كتاب تمارين رفيعًا من المكتبة. | I bought a thin workbook at the bookshop. | 📙
+밑줄 | خط تحت الكلام | underline | 중요한 문장에 밑줄을 그어요. | أضع خطًا تحت الجمل المهمة. | I underline the important sentences. | 🖍️
+필기해요 | يدوّن ملاحظات (필기하다) | take notes (필기하다) | 지은 씨는 강의를 들으면서 필기해요. | تدوّن جيئون الملاحظات وهي تسمع المحاضرة. | Jieun takes notes while she listens to the lecture. | ✍️
+요약해요 | يلخّص (요약하다) | summarise (요약하다) | 책을 읽고 중요한 내용을 요약해요. | أقرأ الكتاب وألخّص الأفكار المهمة. | I read the book and summarise the main points. | 📄
+집중해요 | يركّز (집중하다) | concentrate (집중하다) | 저는 아침에 공부에 더 잘 집중해요. | أركّز في الدراسة أكثر في الصباح. | I concentrate on my studies better in the morning. | 🎯
+예습해요 | يحضّر الدرس قبل الحصة (예습하다) | prepare a lesson in advance (예습하다) | 수업 전에 새 단어를 예습해요. | أحضّر الكلمات الجديدة قبل الدرس. | I go over the new words before class. | 📖
+합격해요 | ينجح في امتحان (합격하다) | pass an exam (합격하다) | 열심히 준비한 사람이 시험에 합격해요. | ينجح في الامتحان من يستعدّ بجدّ. | People who prepare hard pass the exam. | 🎉
+* 시험에 {합격하면} 제가 맛있는 저녁을 살게요. | إذا نجحت في الامتحان فالعشاء عليّ. | If I pass the exam, I'll buy you a nice dinner.
+* {벼락치기}는 건강에도 좋지 않아요. | الدراسة في آخر لحظة تضرّ الصحة أيضًا. | Cramming isn't good for your health either.
+* 저는 책에 {밑줄}을 그으면서 읽어요. | أقرأ وأنا أضع خطوطًا في الكتاب. | I underline things in the book as I read.
+* 시끄러운 곳에서는 {집중하기} 어려워요. | يصعب التركيز في مكان صاخب. | It's hard to concentrate in a noisy place.
+* 하준 씨의 {성적}이 점점 좋아지고 있어요. | علامات هاجون تتحسّن شيئًا فشيئًا. | Hajun's grades are getting better and better.
+* 작은 {실수} 때문에 한 문제를 틀렸어요. | أخطأت في سؤال واحد بسبب سهو صغير. | I got one question wrong because of a small slip.
+
+@lesson G1 | -게 되다·-기로 하다 | صار الأمر كذا، قرّرنا كذا | It came about, we decided
+intro | هناك أشياء تتغيّر في حياتنا من غير أن نخطّط لها، وأشياء نقرّرها نحن. للكورية نهاية لكل منهما: -게 되다 للأولى و -기로 하다 للثانية. | Some things in life change without our planning them, and others we decide ourselves. Korean has an ending for each: -게 되다 for the first and -기로 하다 for the second.
+sum | تغيّر جاء من الظروف: 한국에 오게 됐어요. قرار منّا: 매일 공부하기로 했어요. | A change that came about: 한국에 오게 됐어요. A decision of ours: 매일 공부하기로 했어요.
+# 한국에 오게 됐어요 | انتهى بي الأمر في كوريا | I came to be in Korea
+rule | -게 되다 = تغيّر الحال بسبب الظروف لا بقرارنا وحده: 한국에 오게 됐어요. | -게 되다 = circumstances brought the change, not just our own decision: 한국에 오게 됐어요.
+rule | تلتصق -게 بجذر الفعل: «알게 되다 ← 알다»، «먹게 되다 ← 먹다». | Write -게 straight onto the verb stem: «알다 → 알게 되다», «먹다 → 먹게 되다».
+rule | نقولها غالبًا عمّا حدث وانتهى: 알게 됐어요 = صرت أعرف. | It is mostly said of what has already happened: 알게 됐어요 = I came to know.
+- 알게 됐어요 | صرت أعرف | came to know
+- 좋아하게 됐어요 | صرت أحبّه | came to like it
+- 일찍 일어나게 됐어요 | صرت أستيقظ باكرًا | ended up getting up early
+- 매운 음식을 잘 먹게 됐어요 | صرت آكل الطعام الحارّ بسهولة | came to eat spicy food easily
+- 서울에서 살게 됐어요 | صرت أسكن في سيول | ended up living in Seoul
+> 동아리에서 지은 씨를 알게 됐어요. | تعرّفت إلى جيئون في النادي. | I got to know Jieun in the club.
+> 저는 한국 음식을 좋아하게 됐어요. | صرت أحبّ الطعام الكوري. | I've come to like Korean food.
+? 처음에는 김치를 못 먹었어요. 하지만 지금은 잘 ___. | 먹게 됐어요 / 먹기 전이에요 / 먹지 못해요 | تغيّر الحال: -게 됐어요. | The situation changed: -게 됐어요.
+? 장학금을 받아서 한국에 ___ 됐어요. | 오게 / 와서 / 오고 | قبل 되다 نستعمل -게: 오게. | Before 되다 use -게: 오게.
+? 동아리에서 하준 씨를 ___ 됐어요. | 알게 / 알기 / 알아 | الجذر 알 مع -게: 알게. | The stem 알 with -게: 알게.
+? 저는 혼자 살면서 요리를 잘하___ 됐어요. | 게 / 기 / 고 | النهاية قبل 되다 هي -게. | The ending before 되다 is -게.
+? 안경을 바꾼 후에 글자가 잘 ___ 됐어요. | 보이게 / 보여서 / 보이고 | صارت الحروف واضحة: 보이게 되다. | The letters became clear: 보이게 되다.
+? 회사 일 때문에 갑자기 부산으로 ___. | 이사하게 됐어요 / 이사하지 마세요 / 이사할 줄 알아요 | العمل فرض التغيير: -게 됐어요. | Work brought the change: -게 됐어요.
+# 매일 공부하기로 했어요 | قرّرت أن أدرس كل يوم | I decided to study daily
+rule | -기로 하다 = قرّرنا أو اتفقنا: 매일 단어를 외우기로 했어요. | -기로 하다 = we decided or agreed: 매일 단어를 외우기로 했어요.
+rule | القرار سبق الكلام، لذلك نقول عادةً 했어요: 내일 만나기로 했어요. | The decision comes before we speak, so we usually say 했어요: 내일 만나기로 했어요.
+rule | قرار ألّا نفعل: -지 않기로 하다: 늦게 자지 않기로 했어요. | A decision not to do it: -지 않기로 하다: 늦게 자지 않기로 했어요.
+- 10시에 만나기로 했어요. | اتفقنا أن نلتقي في العاشرة. | We agreed to meet at ten.
+- 유학을 가기로 했어요. | قرّرت أن أدرس في الخارج. | I decided to study abroad.
+- 일찍 자기로 했어요. | قرّرت أن أنام باكرًا. | I decided to go to bed early.
+- 어떻게 하기로 했어요? | ماذا قرّرتم؟ | What did you decide to do?
+- 포기하지 않기로 했어요. | قرّرت ألّا أستسلم. | I decided not to give up.
+> 우리는 토요일마다 도서관에서 만나기로 했어요. | اتفقنا أن نلتقي في المكتبة كل سبت. | We agreed to meet in the library every Saturday.
+> 저는 이제 밤늦게 공부하지 않기로 했어요. | قرّرت ألّا أدرس في وقت متأخر بعد الآن. | I've decided not to study late at night any more.
+? 우리는 토요일에 같이 공부하___ 했어요. | 기로 / 려면 / 면서 | القرار: -기로 하다. | A decision: -기로 하다.
+? 요즘 너무 피곤해서 오늘부터 일찍 ___. | 자기로 했어요 / 자고 말았어요 / 잔 적이 있어요 | قرار يبدأ من اليوم: -기로 했어요. | A decision starting today: -기로 했어요.
+? 건강을 위해서 밤에 라면을 먹지 ___ 했어요. | 않기로 / 않아서 / 않으면 | قرار ألّا نفعل: -지 않기로. | A decision not to: -지 않기로.
+? – 방학에 뭐 하기로 ___? – 제주도에 가기로 했어요. | 했어요 / 봤어요 / 줬어요 | العبارة كاملة: -기로 하다. | The full pattern is -기로 하다.
+? 유진 씨와 내일 2시에 ___ 했어요. | 만나기로 / 만나니까 / 만나려면 | اتفقنا على موعد: 만나기로 했어요. | We agreed on a time: 만나기로 했어요.
+? 둘이 같이 정했어요. 이제 한국어로만 ___. | 말하기로 했어요 / 말할 뻔했어요 / 말해 버렸어요 | 정하다 = يقرّر، فنقول -기로 했어요. | 정하다 = to decide, so -기로 했어요.
+
+@lesson G2 | -(으)ㄹ수록·-(으)ㄹ 때마다 | كلّما | The more, and every time
+intro | «كلّما» العربية لها معنيان: كلّما زاد هذا زاد ذاك، وكلّما حدث هذا حدث ذاك. الكورية تفرّق بينهما بنهايتين. | “The more you study, the easier it gets” and “every time I study, I get hungry”: Korean has one ending for each idea.
+sum | الزيادة: 공부할수록 재미있어요. التكرار: 시험을 볼 때마다 떨려요. | More and more: 공부할수록 재미있어요. Again and again: 시험을 볼 때마다 떨려요.
+# 하면 할수록 재미있어요 | كلّما زاد زادت المتعة | The more, the more fun
+rule | -(으)ㄹ수록 = كلّما زاد هذا زاد ذاك: 배울수록 재미있어요. | -(으)ㄹ수록 = the more this, the more that: 배울수록 재미있어요.
+rule | بعد حركة نضيف ㄹ수록 وبعد حرف ساكن 을수록: 볼수록، 많을수록. | After a vowel add ㄹ수록, after a consonant 을수록: 볼수록, 많을수록.
+rule | نقوّي المعنى بتكرار الفعل مع -(으)면: 하면 할수록 쉬워져요. | Make it stronger by saying the verb twice, first with -(으)면: 하면 할수록 쉬워져요.
+- 빠를수록 좋아요. | كلّما كان أسرع كان أفضل. | The sooner, the better.
+- 많을수록 좋아요. | كلّما كثُر كان أفضل. | The more, the better.
+- 시간이 갈수록 | مع مرور الوقت | as time goes by
+- 생각할수록 화가 나요. | كلّما فكّرت في الأمر غضبت أكثر. | The more I think about it, the angrier I get.
+- 들을수록 좋은 노래 | أغنية تحلو كلّما سمعتها | a song that gets better each time
+> 한국어는 공부하면 할수록 재미있어요. | كلّما درستُ الكورية زادت متعتها. | The more I study Korean, the more fun it is.
+> 날씨가 추울수록 따뜻한 차가 맛있어요. | كلّما برد الجوّ صار الشاي الدافئ ألذّ. | The colder it is, the better hot tea tastes.
+? 이 노래는 들___ 좋아요. | 을수록 / 으러 / 을까요 | كلّما سمعتها أحببتها أكثر: 들을수록. | The more I hear it, the better: 들을수록.
+? 연습을 많이 하면 ___ 발음이 좋아져요. | 할수록 / 하도록 / 하려고 | الفعل مرتين: 하면 할수록. | The verb twice: 하면 할수록.
+? 시험 날이 가까워___ 마음이 더 급해져요. | 질수록 / 져도 / 지려고 | يزيد القلق كلّما اقترب اليوم: -(으)ㄹ수록. | The nearer the day, the more hurried I feel: -(으)ㄹ수록.
+? 날씨가 추___ 뜨거운 국이 맛있어요. | 울수록 / 을수록 / 수록 | 춥다 يتغيّر: 추울수록. | 춥다 changes its stem: 추울수록.
+? 책은 많이 읽을수록 ___. | 아는 것이 많아져요 / 읽지 마세요 / 아무것도 몰라요 | الجزء الثاني يقول ما الذي يزيد. | The second half says what grows with it.
+? “빠를수록 좋아요.” 그러면 ___ 하는 게 좋아요. | 지금 바로 / 다음 달에 / 나중에 | كلّما كان أسرع كان أفضل، إذن الآن. | The sooner the better, so right now.
+# 시험을 볼 때마다 | في كل امتحان | Every time I take an exam
+rule | -(으)ㄹ 때마다 = في كل مرة يحدث هذا: 시험을 볼 때마다 떨려요. | -(으)ㄹ 때마다 = every time this happens: 시험을 볼 때마다 떨려요.
+rule | مع الاسم نقول 때마다 أيضًا: 방학 때마다 고향에 가요. | With a noun, too: 방학 때마다 고향에 가요.
+rule | الفعل قبل 때마다 يأخذ -(으)ㄹ دائمًا، حتى عن الماضي: 만날 때마다 웃었어요. | The verb before 때마다 always takes -(으)ㄹ, even for the past: 만날 때마다 웃었어요.
+- 비가 올 때마다 | كلّما نزل المطر | every time it rains
+- 만날 때마다 | في كل لقاء | every time we meet
+- 방학 때마다 | في كل عطلة | every school holiday
+- 이 노래를 들을 때마다 | كلّما سمعت هذه الأغنية | every time I hear this song
+- 모르는 단어가 나올 때마다 | كلّما ظهرت كلمة لا أعرفها | whenever a new word comes up
+> 저는 시험을 볼 때마다 배가 아파요. | يؤلمني بطني في كل امتحان. | I get a stomach ache every time I take an exam.
+> 모르는 단어가 나올 때마다 사전을 찾아요. | أبحث في المعجم كلّما ظهرت كلمة لا أعرفها. | I look in the dictionary whenever a new word comes up.
+? 이 사진을 볼 때___ 고향이 생각나요. | 마다 / 까지 / 보다 | في كل مرة: 때마다. | Every time: 때마다.
+? 박 선생님은 ___ 때마다 먼저 인사하세요. | 만날 / 만나는 / 만난 | قبل 때마다 تأتي -(으)ㄹ: 만날. | Before 때마다 use -(으)ㄹ: 만날.
+? 저는 문제를 ___ 때마다 이유를 공책에 적어요. | 틀릴 / 틀리고 / 틀려서 | الفعل قبل 때마다: 틀릴. | The verb before 때마다: 틀릴.
+? 오마르 씨는 방학 ___ 요르단에 가요. | 때마다 / 할수록 / 하려고 | اسم + 때마다: في كل عطلة. | Noun + 때마다: every holiday.
+? 유진 씨는 저를 볼 때마다 ___. | 한국어로 인사해요 / 한 번만 만났어요 / 아직 못 봤어요 | شيء يتكرّر في كل مرة. | Something that is repeated each time.
+? 단어를 외우면 ___ 아는 말이 많아져요. | 외울수록 / 외우자마자 / 외우기 전에 | الكمية تزيد شيئًا فشيئًا: -(으)면 -(으)ㄹ수록. | The number grows and grows: -(으)면 -(으)ㄹ수록.
+
+@lesson R1 | 오래된 카메라 2: 다섯 장의 사진 | الكاميرا القديمة 2: خمس صور | The old camera 2: Five photos
+intro | في الحلقة الأولى تركت امرأة لا يعرفها كريم كاميرا قديمة عند باب دكّانه في بارامهانغ، وفيها فيلم لم يُحمَّض. فمن يساعده الآن؟ | In episode 1 a woman Karim doesn't know left an old camera at the door of his shop in Baramhang, with an undeveloped film inside. Who can help him now?
+sum | خرجت من الفيلم خمس صور من البلدة نفسها، وفي الأخيرة شاب يضحك ولا أحد يعرفه. أول محطة: المنارة. | Five photos came out of the film, all taken in the town, and in the last a young man nobody knows is laughing. First stop: the lighthouse.
+# 도서관의 작은 방 | غرفة صغيرة في المكتبة | The little room in the library
+rule | نقرأ بأسلوب الكتابة: 갔다، 있었다 بدل 갔어요، 있었어요. وابحث في النص عن -(으)ㄹ수록 و -기로 하다. | The story is in the written style: 갔다, 있었다 for 갔어요, 있었어요. Look for -(으)ㄹ수록 and -기로 하다.
+- 현상 | تحميض الفيلم | developing a film
+- 지하 | قبو، تحت الأرض | basement, underground
+- 등대 | منارة | lighthouse
+- 이발소 | محل حلاقة للرجال | barber's shop
+> 카림은 필름을 들고 마을 도서관에 갔다. 도서관을 운영하는 소라가 사진 현상을 할 줄 알았기 때문이다. | أخذ كريم الفيلم إلى مكتبة البلدة، لأن سورا التي تديرها تعرف تحميض الصور. | Karim took the film to the town library: Sora, who ran it, could develop photos.
+> “오래된 필름일수록 조심해야 해요.” 소라는 이렇게 말하고 지하의 작은 방으로 내려갔다. | «كلّما كان الفيلم أقدم وجب الحذر أكثر». قالت سورا ونزلت إلى غرفة في القبو. | “The older the film, the more careful we must be,” said Sora, and went downstairs.
+> 필름에는 사진이 다섯 장 있었다. 모두 바람항에서 찍은 사진이었다. | كان في الفيلم خمس صور، كلها التُقطت في بارامهانغ. | There were five photos on the film. All of them had been taken in Baramhang.
+> 첫 번째는 등대, 두 번째는 이발소, 세 번째는 시장이었다. 네 번째 사진에는 배가 떠나는 항구가 있었다. | الأولى للمنارة، والثانية لمحل حلاقة، والثالثة للسوق. وفي الرابعة ميناء تغادره سفينة. | The lighthouse, a barber's shop, the market. In the fourth, a ship leaving harbour.
+> 다섯 번째 사진에서는 한 젊은 남자가 문 앞에서 웃고 있었다. 소라도 그 사람을 알지 못했다. | وفي الخامسة شاب يضحك أمام باب. حتى سورا لم تعرفه. | In the fifth a young man was laughing in front of a door. Even Sora didn't know him.
+> 두 사람은 사진을 찍은 사람을 함께 찾기로 했다. “그럼 등대부터 가 볼까요?” 소라가 물었다. | قرّر الاثنان أن يبحثا معًا عن صاحب الصور. سألت سورا: «هل نبدأ بالمنارة إذن؟». | They decided to find the photographer. “Shall we start at the lighthouse?” asked Sora.
+? 카림은 필름을 들고 ___에 갔다. | 도서관 / 병원 / 경찰서 | في النص: 마을 도서관에 갔다. | In the text: 마을 도서관에 갔다.
+? 소라는 오래된 필름일수록 ___고 말했다. | 조심해야 한다 / 버려야 한다 / 비싸게 팔아야 한다 | في النص: 오래된 필름일수록 조심해야 해요. | In the text: 오래된 필름일수록 조심해야 해요.
+? 필름에는 사진이 모두 ___ 있었다. | 다섯 장 / 세 장 / 열 장 | في النص: 사진이 다섯 장 있었다. | In the text: 사진이 다섯 장 있었다.
+? 두 번째 사진에는 ___가 있었다. | 이발소 / 등대 / 학교 | في النص: 두 번째는 이발소. | In the text: 두 번째는 이발소.
+? 다섯 번째 사진의 남자는 ___. | 웃고 있었다 / 자고 있었다 / 울고 있었다 | في النص: 문 앞에서 웃고 있었다. | In the text: 문 앞에서 웃고 있었다.
+? 두 사람은 사진을 찍은 사람을 ___ 했다. | 찾기로 / 잊기로 / 피하기로 | في النص: 함께 찾기로 했다. | In the text: 함께 찾기로 했다.
+# 말의 뿌리: 시·험·업·과 | جذور الكلمات | Word roots
+rule | كثير من كلمات الدراسة مركّب من مقطعين، ولكل مقطع معنى: 시 + 험 = 시험. | Many study words are built from two syllables, each with a meaning: 시 + 험 = 시험.
+rule | إذا عرفت الجذر خمّنت الكلمة: 업 في 수업 وفي 졸업. | Know the root and you can guess the word: 업 is in 수업 and in 졸업.
+= 시 | اختبار: 시험، 입시 | test: 시험, 입시
+= 험 | تجربة: 경험، 실험 | trying out: 경험, 실험
+= 업 | دراسة: 수업، 졸업 | study: 수업, 졸업
+= 과 | مادة، فرع من العلم: 과목، 학과 | subject: 과목, 학과
+- 입시 | امتحان القبول في الجامعة | university entrance exam
+- 실험 | تجربة علمية | experiment
+- 학업 | الدراسة، التحصيل | one's studies
+- 과목 | مادة دراسية | school subject
+> 제가 가장 좋아하는 과목은 역사예요. | المادة التي أحبّها أكثر من غيرها هي التاريخ. | My favourite subject is history.
+> 학생들이 교실에서 재미있는 실험을 했어요. | أجرى الطلاب تجربة ممتعة في الصف. | The students did a fun experiment in class.
+? 한국의 고등학생들은 대학 ___ 때문에 바빠요. | 입시 / 정답 / 밑줄 | امتحان القبول: 입시. | The entrance exam: 입시.
+? 과학 시간에 물과 불로 ___을 했어요. | 실험 / 졸업 / 입학 | تجربة علمية: 실험. | A scientific experiment: 실험.
+? – 좋아하는 ___이 뭐예요? – 수학이에요. | 과목 / 학업 / 실험 | الرياضيات مادة: 과목. | Maths is a subject: 과목.
+? “경험”과 “실험”에 모두 있는 글자는 “___”이에요. | 험 / 실 / 경 | الجذر المشترك 험 = تجربة. | The shared root is 험, trying out.
+? “수업”과 “졸업”의 “업”은 ___와 관계가 있어요. | 공부 / 날씨 / 요리 | 업 هنا = دراسة. | 업 here means study.
+? 일과 ___을 같이 하는 것은 힘들어요. | 학업 / 과목 / 정답 | العمل والدراسة معًا: 일과 학업. | Work and studies together: 일과 학업.
+
+@lesson Q1 | 34과 복습 | مراجعة الوحدة 34 | Review: unit 34
+intro | مراجعة كلمات الجامعة والامتحانات، و -게 되다 و -기로 하다، و -(으)ㄹ수록 و -(으)ㄹ 때마다. | Review of university and exam words, -게 되다 and -기로 하다, -(으)ㄹ수록 and -(으)ㄹ 때마다.
+sum | راجعنا الوحدة 34. التالي: الأحلام والأماني، ونقول «أتمنى لو» و«أرجو أن». | Unit 34 reviewed. Next: dreams and wishes, with “I wish” and “I hope”.
+words
+# 공부할수록 재미있어요 | كلّما درست استمتعت | The more I study
+rule | -게 되다 لتغيّر جاء من الظروف، و -기로 하다 لقرارنا. | -게 되다 for a change that came about, -기로 하다 for our decision.
+rule | -(으)ㄹ수록 للزيادة، و -(으)ㄹ 때마다 للتكرار. | -(으)ㄹ수록 for more and more, -(으)ㄹ 때마다 for every time.
+- 전공이 뭐예요? | ما تخصّصك؟ | What's your major?
+- 한국어를 배우게 됐어요. | صرت أتعلّم الكورية. | I ended up learning Korean.
+- 같이 공부하기로 했어요. | قرّرنا أن ندرس معًا. | We decided to study together.
+- 쉬울수록 좋아요. | كلّما كان أسهل كان أفضل. | The easier, the better.
+> 우리는 매일 한국어로 이야기하기로 했어요. | قرّرنا أن نتكلم بالكورية كل يوم. | We decided to talk in Korean every day.
+> 저는 강의를 들을 때마다 필기를 해요. | أدوّن الملاحظات في كل محاضرة. | I take notes at every lecture.
+? 등록금이 비싸서 걱정했는데 ___을 받게 됐어요. | 장학금 / 과목 / 동아리 | ما يساعد على دفع الرسوم: 장학금. | What helps with the fees: 장학금.
+? 한국 친구를 만나서 태권도를 ___ 됐어요. | 배우게 / 배우기 / 배워서 | قبل 되다 تأتي -게. | Before 되다 comes -게.
+? 이번 방학에는 고향에 가지 ___ 했어요. | 않기로 / 않아서 / 않는데 | قرار ألّا نفعل: -지 않기로. | A decision not to: -지 않기로.
+? 이 책은 읽___ 어려워요. | 을수록 / 수록 / ㄹ수록 | بعد حرف ساكن: 을수록. | After a consonant: 을수록.
+? 할머니는 저를 볼 ___ 용돈을 주세요. | 때마다 / 뿐마다 / 만큼마다 | في كل مرة: -(으)ㄹ 때마다. | Every time: -(으)ㄹ 때마다.
+? 시험 전날 밤에 한꺼번에 공부하는 것을 ___라고 해요. | 벼락치기 / 동아리 / 기숙사 | الدراسة في آخر لحظة: 벼락치기. | Cramming is 벼락치기.
+? 강의를 들으면서 중요한 말을 ___. | 필기해요 / 입학해요 / 졸업해요 | نكتب ما نسمعه: 필기하다. | Writing down what you hear: 필기하다.
+? 여기는 너무 시끄러워서 공부에 ___ 수 없어요. | 집중할 / 합격할 / 입학할 | لا نستطيع التركيز: 집중하다. | We can't concentrate: 집중하다.

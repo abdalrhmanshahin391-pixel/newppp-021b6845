@@ -1,0 +1,218 @@
+@unit 40 | الأشياء والتقنية | Objects and technology
+
+@words W1 | الأجهزة وتعليمات الاستعمال | Devices and instructions
+사용 설명서 | دليل الاستعمال | instruction manual | 사용 설명서는 상자 안에 있어요. | دليل الاستعمال داخل العلبة. | The manual is inside the box. | 📘
+부품 | قطعة (من جهاز) | part, component | 작은 부품이 하나 없어졌어요. | ضاعت قطعة صغيرة. | One small part has gone missing. | ⚙️
+기능 | وظيفة (في جهاز) | function, feature | 이 시계에는 편리한 기능이 많아요. | في هذه الساعة وظائف مفيدة كثيرة. | This watch has many handy features. | ⌚
+콘센트 | مقبس كهرباء | wall socket | 침대 옆에 콘센트가 없어서 불편해요. | لا يوجد مقبس بجانب السرير، وهذا متعب. | It's a nuisance that there's no socket by the bed. | 🔌
+건전지 | بطارية صغيرة | battery (small, disposable) | 시계가 멈춰서 건전지를 새로 넣었어요. | توقفت الساعة فوضعت بطارية جديدة. | The clock had stopped, so I put in a new battery. | 🔋
+버튼 | زرّ | button | 빨간 버튼을 3초 동안 누르세요. | اضغط على الزرّ الأحمر ثلاث ثوانٍ. | Press the red button for three seconds. | 🔴
+리모컨 | جهاز تحكّم عن بعد | remote control | 에어컨 리모컨이 어디 있는지 몰라요. | لا أعرف أين جهاز التحكم بالمكيّف. | I don't know where the remote for the air conditioner is. | 🎛️
+보증서 | شهادة ضمان | guarantee certificate | 보증서가 있으면 무료로 고칠 수 있어요. | مع شهادة الضمان يكون التصليح مجانيًا. | With the guarantee you can have it repaired free of charge. | 📜
+작동해요 | يعمل، يشتغل (جهاز) (작동하다) | work, run (작동하다) | 이 라디오는 오래됐지만 아직 잘 작동해요. | هذا الراديو قديم لكنه ما زال يعمل جيدًا. | This radio is old but still works well. | 📻
+연결해요 | يوصل، يربط (연결하다) | connect (연결하다) | 이 선으로 컴퓨터와 텔레비전을 연결해요. | نوصل الحاسوب بالتلفاز بهذا السلك. | This cable connects the computer to the TV. | 🔗
+조립해요 | يركّب القطع (조립하다) | assemble (조립하다) | 우리 형은 책상도 혼자 조립해요. | يركّب أخي حتى المكاتب وحده. | My brother even puts desks together by himself. | 🔧
+점검해요 | يفحص جهازًا للتأكد من سلامته (점검하다) | inspect, check over (점검하다) | 직원이 매달 승강기를 점검해요. | يفحص الموظف المصعد كل شهر. | A technician inspects the lift every month. | 🔍
+* {사용 설명서}를 읽어도 무슨 말인지 모르겠어요. | لا أفهم المقصود حتى بعد قراءة الدليل. | Even after reading the manual, I don't understand it.
+* 새 침대를 두 시간 만에 {조립했어요}. | ركّبت السرير الجديد في ساعتين. | I put the new bed together in two hours.
+* 비가 온 뒤로 초인종이 {작동하지} 않아요. | الجرس لا يعمل منذ نزول المطر. | The doorbell hasn't worked since the rain.
+* 이 가게에는 옛날 카메라 {부품}도 있어요. | في هذا الدكّان قطع حتى للكاميرات القديمة. | This shop even has parts for old cameras.
+* 휴대 전화를 스피커에 {연결해서} 음악을 들었어요. | وصلت الهاتف بالسمّاعة واستمعت إلى الموسيقى. | I connected my phone to the speaker and listened to music.
+* 여행 가기 전에 자동차를 {점검하는} 게 좋아요. | من الأفضل فحص السيارة قبل السفر. | It's best to have the car checked before a trip.
+
+@lesson S1 | 고장을 설명해요 | نشرح العطل | Explaining a fault
+intro | توقفت الغسالة واتصلت بمركز الخدمة. نصف العطل بوضوح: ماذا حدث، ومنذ متى، وماذا جرّبنا، ثم نتبع التعليمات خطوة خطوة. | The washing machine has stopped and you ring the service centre. We describe the fault clearly: what happened, since when, what we have tried, and then follow the steps.
+sum | العطل: 갑자기 멈췄어요. جرّبت: 버튼을 눌러도 안 켜져요. الخطوات: 먼저… 그다음에…. | The fault: 갑자기 멈췄어요. What I tried: 버튼을 눌러도 안 켜져요. The steps: 먼저… 그다음에….
+# 갑자기 멈췄어요 | توقف فجأة | It suddenly stopped
+rule | التعطّل 고장 나다، ونقول غالبًا 고장 났어요: 세탁기가 고장 났어요. | To break down is 고장 나다, usually 고장 났어요: 세탁기가 고장 났어요.
+rule | -아도/어도 = حتى لو: 버튼을 눌러도 안 켜져요. | -아도/어도 = even if: 버튼을 눌러도 안 켜져요.
+rule | الصوت والرائحة مع 나다: 이상한 소리가 나요. | Sounds and smells go with 나다: 이상한 소리가 나요.
+- 세탁기가 고장 났어요. | تعطّلت الغسالة. | The washing machine has broken down.
+- 전원이 안 켜져요. | لا يشتغل. | It won't switch on.
+- 이상한 소리가 나요. | يُصدر صوتًا غريبًا. | It makes a strange noise.
+- 화면이 깨졌어요. | انكسرت الشاشة. | The screen is broken.
+- 어젯밤부터 그래요. | هكذا منذ ليلة أمس. | It's been like that since last night.
+> 어제 세탁기가 갑자기 멈췄어요. | توقفت الغسالة فجأة أمس. | The washing machine suddenly stopped yesterday.
+> 버튼을 여러 번 눌러도 켜지지 않아요. | لا يشتغل حتى لو ضغطت على الزرّ مرات كثيرة. | It won't come on even if I press the button again and again.
+? 여보세요? 냉장고가 ___. 어제부터 시원하지 않아요. | 고장 났어요 / 조립했어요 / 점검했어요 | الجهاز لا يعمل: 고장 나다. | The device has broken down: 고장 나다.
+? 버튼을 ___ 켜지지 않아요. | 눌러도 / 누르러 / 눌러서야 | حتى لو: -아도/어도. | Even if: -아도/어도.
+? 청소기에서 이상한 소리가 ___. | 나요 / 봐요 / 써요 | الصوت مع 나다: 소리가 나다. | Sound goes with 나다: 소리가 나다.
+? – 언제부터 안 켜져요? – ___부터요. | 어제 아침 / 세 시간 / 이틀 동안 | نذكر نقطة البداية: 어제 아침부터. | We name the starting point: 어제 아침부터.
+? 휴대 전화를 떨어뜨려서 화면이 ___. | 깨졌어요 / 깼어요 / 깨웠어요 | الشاشة انكسرت من نفسها: 깨지다. | The screen got broken: 깨지다.
+? 세탁기가 갑자기 멈___. 빨래가 아직 안에 있어요. | 췄어요 / 쳤어요 / 줬어요 | «멈췄어요 ← 멈추다». | «멈추다 → 멈췄어요».
+# 먼저 전원을 끄세요 | أطفئه أولًا | First switch it off
+rule | نرتّب الخطوات: 먼저… 그다음에… 마지막으로…. | Put the steps in order: 먼저… 그다음에… 마지막으로….
+rule | يسألنا الموظف ماذا جرّبنا: 건전지를 바꿔 보셨어요? | The assistant asks what we have tried: 건전지를 바꿔 보셨어요?
+rule | إن لم ينفع: 그래도 안 되면 가게로 가져오세요. | If that doesn't help: 그래도 안 되면 가게로 가져오세요.
+- 플러그를 뽑으세요. | انزع القابس. | Pull out the plug.
+- 5분쯤 기다리세요. | انتظر نحو خمس دقائق. | Wait for about five minutes.
+- 다시 켜 보세요. | جرّب تشغيله مرة أخرى. | Try switching it on again.
+- 길게 누르세요. | اضغط مدة طويلة. | Press and hold.
+- 그래도 안 되면 | إن لم ينفع هذا أيضًا | if it still doesn't work
+> 먼저 전원을 끄고 플러그를 뽑으세요. | أطفئه أولًا ثم انزع القابس. | First switch it off, then pull out the plug.
+> 그래도 안 되면 서비스 센터로 전화하세요. | إن لم ينفع ذلك فاتصل بمركز الخدمة. | If it still doesn't work, call the service centre.
+? ___ 전원을 끄고, 그다음에 플러그를 뽑으세요. | 먼저 / 드디어 / 마지막으로 | الخطوة الأولى: 먼저. | The first step: 먼저.
+? – 건전지를 바꿔 ___? – 네, 그런데 안 돼요. | 보셨어요 / 주셨어요 / 놓으세요 | هل جرّبت: -아/어 보셨어요? | Have you tried: -아/어 보셨어요?
+? 그래도 안 ___ 가게로 가져오세요. | 되면 / 돼면 / 돼서 | الجذر 되 مع -(으)면: 되면. | The stem 되 with -(으)면: 되면.
+? 이 버튼을 5초 동안 길게 ___. | 누르세요 / 뽑으세요 / 기다리세요 | الزرّ نضغطه: 누르다. | A button is pressed: 누르다.
+? 플러그를 뽑고 5분 후에 다시 ___ 보세요. | 켜 / 꺼 / 깨 | نشغّله مرة أخرى لنرى: 켜 보세요. | We switch it on again to see: 켜 보세요.
+? – 고치는 데 얼마나 ___? – 3일쯤요. | 걸려요 / 살아요 / 나가요 | الوقت اللازم: 걸리다. | Time needed: 걸리다.
+
+@words W2 | الاختراع والمستقبل | Inventions and the future
+발명품 | اختراع (شيء مُخترَع) | invention | 세종 대왕 때 물시계 같은 발명품이 나왔어요. | ظهرت في عهد الملك سيجونغ اختراعات مثل الساعة المائية. | Inventions such as a water clock appeared in King Sejong's time. | 💡
+특허 | براءة اختراع | patent | 라나 씨는 새로운 우산으로 특허를 받았어요. | حصلت لانا على براءة اختراع لمظلة جديدة. | Lana got a patent for a new kind of umbrella. | ☂️
+성능 | أداء (جهاز) | performance | 이 노트북은 싸지만 성능이 좋아요. | هذا الحاسوب رخيص لكن أداءه جيد. | This laptop is cheap but performs well. | 💻
+시제품 | نموذج أولي | prototype | 학생들이 로봇 시제품을 만들었어요. | صنع الطلاب نموذجًا أوليًا لروبوت. | The students built a prototype robot. | 🧪
+인공 지능 | ذكاء اصطناعي | artificial intelligence | 인공 지능이 사진 속의 글자를 읽어 줘요. | يقرأ لنا الذكاء الاصطناعي الحروف في الصورة. | Artificial intelligence reads the writing in a photo for us. | 🧠
+로봇 | روبوت، إنسان آلي | robot | 이 식당에서는 로봇이 음식을 가져와요. | في هذا المطعم يُحضر روبوت الطعام. | In this restaurant a robot brings the food. | 🤖
+원리 | مبدأ، كيف يعمل الشيء | principle, how something works | 아이에게 비행기의 원리를 설명해 줬어요. | شرحت للطفل كيف تعمل الطائرة. | I explained to the child how a plane works. | ✈️
+수작업 | عمل يدوي | work done by hand | 이 가방은 전부 수작업으로 만들어요. | تُصنع هذه الحقيبة كلها يدويًا. | This bag is made entirely by hand. | 🧵
+개발해요 | يطوّر (منتجًا) (개발하다) | develop (개발하다) | 이 회사는 가벼운 휠체어를 개발해요. | تطوّر هذه الشركة كرسيًا متحركًا خفيفًا. | This company develops lightweight wheelchairs. | 🦽
+개선해요 | يحسّن (개선하다) | improve (개선하다) | 손님의 의견을 듣고 제품을 개선해요. | نسمع رأي الزبائن ونحسّن المنتج. | We listen to customers and improve our products. | 📈
+절약해요 | يوفّر، يقتصد (절약하다) | save, economise (절약하다) | 이 냉장고는 전기를 많이 절약해요. | توفّر هذه الثلاجة كثيرًا من الكهرباء. | This fridge saves a lot of electricity. | 🌱
+자동으로 | تلقائيًا | automatically | 밤이 되면 불이 자동으로 켜져요. | يُضاء النور تلقائيًا حين يحلّ الليل. | When night falls, the light comes on automatically. | 🌙
+* 아무도 없으면 불이 {자동으로} 꺼져요. | ينطفئ النور تلقائيًا إن لم يكن أحد هنا. | The light goes off automatically when nobody is there.
+* 새 약을 {개발하는} 데 10년이 걸렸어요. | استغرق تطوير الدواء الجديد عشر سنوات. | It took ten years to develop the new medicine.
+* 제품을 여러 번 {개선해서} 지금은 아주 편해요. | حسّنّا المنتج مرات كثيرة، فصار الآن مريحًا جدًا. | We improved the product many times, and now it's very handy.
+* 물을 {절약하려고} 샤워를 짧게 해요. | أستحمّ بسرعة لأوفّر الماء. | I take short showers to save water.
+* 기계의 {원리}를 알면 혼자 고칠 수 있어요. | إذا عرفت كيف تعمل الآلة أصلحتها وحدك. | If you know how the machine works, you can fix it yourself.
+* {수작업}은 오래 걸리지만 하나하나가 달라요. | العمل اليدوي يأخذ وقتًا، لكن كل قطعة مختلفة. | Handwork takes a long time, but every piece is different.
+
+@lesson G1 | -는 데·-기에 | لأجل، مناسب لـ | For doing, good for
+intro | «لأي شيء تُستعمل هذه الأداة؟» و«كم يلزم من الوقت لإصلاحها؟» جوابهما بالكورية بـ -는 데. ومع «جيد» و«مناسب» نقول أيضًا -기에. | “What is this tool for?” and “How long does it take to mend?” are answered in Korean with -는 데. With words such as “good” or “suitable” we also use -기에.
+sum | الاستعمال والوقت: 자르는 데 쓴다، 고치는 데 두 시간이 걸린다. المناسبة: 들고 다니기에 좋다. | Use and time: 자르는 데 쓴다, 고치는 데 두 시간이 걸린다. Suitability: 들고 다니기에 좋다.
+# 종이를 자르는 데 써요 | يُستعمل لقصّ الورق | It's for cutting paper
+rule | الفعل + 는 데 + 쓰다، 걸리다، 도움이 되다: 자르는 데 써요. | Verb + 는 데 + 쓰다, 걸리다, 도움이 되다: 자르는 데 써요.
+rule | 데 هنا اسم معناه «أمر كذا»، لذلك نترك قبله فراغًا: 고치는 데. | 데 is a noun here, “the matter of”, so leave a space before it: 고치는 데.
+rule | لا نخلطه مع -는데 «لكن، والحال أن» الملتصقة: 비가 오는데 우산이 없어요. | Don't mix it up with -는데 (“but, and”), written together: 비가 오는데 우산이 없어요.
+- 고치는 데 이틀 걸려요. | يحتاج التصليح إلى يومين. | It takes two days to repair.
+- 병을 여는 데 써요. | يُستعمل لفتح الزجاجات. | It's used for opening bottles.
+- 외우는 데 도움이 돼요. | يساعد على الحفظ. | It helps you memorise.
+- 이거는 뭐 하는 데 써요? | لأي شيء يُستعمل هذا؟ | What is this used for?
+- 돈을 버는 데 관심이 없어요. | لا يهمّني كسب المال. | I'm not interested in making money.
+> 이 작은 도구는 시계를 고치는 데 써요. | تُستعمل هذه الأداة الصغيرة لتصليح الساعات. | This small tool is used for repairing clocks.
+> 책장을 조립하는 데 세 시간이 걸렸어요. | استغرق تركيب خزانة الكتب ثلاث ساعات. | It took three hours to put the bookcase together.
+? 이 가위는 천을 자르___ 써요. | 는 데 / 는 때 / 는 중 | الاستعمال: -는 데 쓰다. | The use: -는 데 쓰다.
+? 휴대 전화를 고치는 데 한 시간이 ___. | 걸려요 / 도와요 / 나와요 | الوقت اللازم: -는 데 걸리다. | Time needed: -는 데 걸리다.
+? 이 앱은 단어를 ___ 데 도움이 돼요. | 외우는 / 외우고 / 외워 | قبل 데 تأتي -는: 외우는 데. | Before 데 comes -는: 외우는 데.
+? – 이거는 뭐 하는 데 써요? – 달걀을 ___. | 자르는 데 써요 / 자르면 안 돼요 / 자른 적이 있어요 | نجيب عن الاستعمال: -는 데 써요. | We answer about use: -는 데 써요.
+? 띄어쓰기가 맞는 문장은 “기계를 ___ 돈이 많이 들었어요.”예요. | 고치는 데 / 고치는데 / 고치 는데 | 데 اسم، فقبله فراغ. | 데 is a noun, so put a space before it.
+? 서울에서 부산까지 가는 데 KTX로 세 시간쯤 ___. | 걸려요 / 멀어요 / 빨라요 | المدة مع 걸리다. | Duration goes with 걸리다.
+# 들고 다니기에 좋아요 | مناسب للحمل | It's good for carrying about
+rule | الجذر + 기에 + صفة = مناسب لـ أو غير مناسب: 들고 다니기에 좋아요. | Stem + 기에 + adjective = good (or bad) for doing: 들고 다니기에 좋아요.
+rule | مع كلمات مثل 좋다، 편하다، 적당하다، 불편하다، 이르다: 자기에 일러요. | With words like 좋다, 편하다, 적당하다, 불편하다, 이르다: 자기에 일러요.
+rule | نضيف 는 للمقارنة: 혼자 살기에는 넓어요 = واسع على من يسكن وحده. | Add 는 to compare: 혼자 살기에는 넓어요 = big for someone living alone.
+- 산책하기에 좋은 날씨 | طقس مناسب للمشي | good weather for a walk
+- 신기에 편해요. | مريح عند اللبس (حذاء). | They're comfortable to wear.
+- 앉아서 일하기에 불편해요. | غير مريح للعمل جالسًا. | It's awkward for sitting and working.
+- 아이가 읽기에는 어려워요. | صعب على طفل أن يقرأه. | It's hard for a child to read.
+- 지금 가기에는 늦었어요. | تأخّر الوقت على الذهاب الآن. | It's too late to go now.
+> 이 노트북은 가벼워서 들고 다니기에 좋아요. | هذا الحاسوب خفيف فهو مناسب للحمل. | This laptop is light, so it's good for carrying about.
+> 이 집은 혼자 살기에는 너무 넓어요. | هذا البيت واسع جدًا على شخص يسكن وحده. | This house is far too big for one person.
+? 오늘은 시원해서 산책하___ 좋은 날씨예요. | 기에 / 지에 / 고에 | مناسب لـ: -기에 좋다. | Good for: -기에 좋다.
+? 이 의자는 오래 ___ 불편해요. | 앉기에 / 앉아에 / 앉는에 | الجذر + 기에: 앉기에. | Stem + 기에: 앉기에.
+? 아직 9시예요. 자기에는 너무 ___. | 일러요 / 늦었어요 / 멀어요 | التاسعة وقت مبكر للنوم. | Nine o'clock is early for bed.
+? 이 구두는 예쁘지만 오래 걷기에는 ___. | 불편해요 / 맛있어요 / 똑똑해요 | «جميل لكن»، إذن غير مريح. | “Pretty but”, so uncomfortable.
+? 이 방은 세 명이 쓰기에___ 좀 좁아요. | 는 / 를 / 가 | نضيف 는 للمقارنة: -기에는. | Add 는 to compare: -기에는.
+? 글자가 너무 작아서 할머니가 ___ 힘들어요. | 읽기에 / 읽으려고 / 읽어서 | صعب عليها أن تقرأ: 읽기에. | Hard for her to read: 읽기에.
+
+@lesson G2 | -(으)려면 -아야·-아야만 | لكي… يجب، ولا يحصل إلا إذا | In order to, only if
+intro | الهدف ثم الشرط: «لكي يعمل الجهاز يجب أن تضغط هنا». ثم شرط أقوى: «لا يفتح إلا إذا أدخلت الرقم». | The aim and then what it takes: “to start it, you must press here”. And then a stricter condition: “it opens only if you enter the number”.
+sum | الهدف والواجب: 켜려면 이 버튼을 눌러야 해요. الشرط الوحيد: 번호를 눌러야만 열려요. | Aim and need: 켜려면 이 버튼을 눌러야 해요. The only condition: 번호를 눌러야만 열려요.
+# 켜려면 눌러야 해요 | لتشغيله يجب أن تضغط | To start it, press
+rule | -(으)려면 -아야 해요 = لكي تفعل هذا يجب أن: 켜려면 버튼을 눌러야 해요. | -(으)려면 -아야 해요 = to do this you have to: 켜려면 버튼을 눌러야 해요.
+rule | بعد حركة أو ㄹ نضيف 려면، وبعد حرف ساكن 으려면: 만들려면، 찾으려면. | After a vowel or ㄹ add 려면, after a consonant 으려면: 만들려면, 찾으려면.
+rule | وقد تأتي بعدها نصيحة أو أمر: 빨리 가려면 지하철을 타세요. | Advice or an instruction may follow too: 빨리 가려면 지하철을 타세요.
+- 소리를 끄려면 | لإطفاء الصوت | to turn off the sound
+- 공항에 가려면 | للذهاب إلى المطار | to get to the airport
+- 전기를 절약하려면 | لتوفير الكهرباء | to save electricity
+- 어떻게 해야 해요? | ماذا يجب أن أفعل؟ | What do I have to do?
+- 비밀번호를 바꾸려면 | لتغيير كلمة السر | to change the password
+> 이 기계를 켜려면 초록색 버튼을 눌러야 해요. | لتشغيل هذه الآلة يجب الضغط على الزرّ الأخضر. | To start this machine you have to press the green button.
+> 책을 빌리려면 도서관 카드가 있어야 해요. | لاستعارة كتاب يجب أن تكون عندك بطاقة المكتبة. | To borrow a book you need a library card.
+? 소리를 크게 ___ 오른쪽 버튼을 눌러야 해요. | 하려면 / 해서 / 하지만 | الهدف: -(으)려면. | The aim: -(으)려면.
+? 김밥을 만들___ 김과 밥이 있어야 해요. | 려면 / 으려면 / 으면은 | بعد ㄹ نضيف 려면: 만들려면. | After ㄹ add 려면: 만들려면.
+? 이 문을 열려면 카드가 ___ 해요. | 있어야 / 있으니까 / 있어서 | ما يلزم: -아야/어야 해요. | What is needed: -아야/어야 해요.
+? 시험에 합격하려면 ___. | 열심히 공부해야 해요 / 어제 합격했어요 / 시험이 끝났어요 | بعد الهدف نقول ما يجب. | After the aim we say what must be done.
+? 돈을 ___ 커피를 집에서 마셔야겠어요. | 절약하려면 / 절약하지만 / 절약했는데 | الهدف هو التوفير: -(으)려면. | The aim is saving: -(으)려면.
+? 버스 번호를 ___ 이 앱을 쓰세요. | 찾으려면 / 찾려면 / 찾아려면 | بعد حرف ساكن: 으려면. | After a consonant: 으려면.
+# 번호를 눌러야만 열려요 | لا يُفتح إلا بالرقم | It opens only with the code
+rule | -아야만/어야만 = لا يحصل إلا إذا: 비밀번호를 눌러야만 열려요. | -아야만/어야만 = only if: 비밀번호를 눌러야만 열려요.
+rule | وبلا 만 المعنى نفسه لكن أخفّ: 가 봐야 알아요 = لا نعرف حتى نذهب. | Without 만 it is the same but milder: 가 봐야 알아요 = we won't know until we go.
+rule | مع الاسم: 어른이어야 해요 = يجب أن يكون بالغًا. وبعد حركة 여야: 학교여야. | With a noun: 어른이어야 해요 = must be an adult. After a vowel 여야: 학교여야.
+- 충전해야만 쓸 수 있어요. | لا يُستعمل إلا بعد الشحن. | You can use it only when it's charged.
+- 먹어 봐야 알아요. | لا تعرف حتى تذوق. | You won't know until you taste it.
+- 직접 가야만 해요. | لا بدّ أن تذهب بنفسك. | You have to go in person.
+- 예약해야만 들어가요. | لا دخول إلا بالحجز. | You get in only with a booking.
+- 학생이어야만 할인돼요. | الخصم للطلاب فقط. | The discount is only for students.
+> 비밀번호를 눌러야만 이 문이 열려요. | لا يُفتح هذا الباب إلا بكلمة السر. | This door opens only if you enter the code.
+> 부품이 도착해야만 카메라를 고칠 수 있어요. | لا يمكن تصليح الكاميرا إلا حين تصل القطعة. | The camera can be repaired only when the part arrives.
+? 표가 ___ 들어갈 수 있어요. 표가 없으면 못 들어가요. | 있어야만 / 있지만 / 있어도 | شرط وحيد: -아야만/어야만. | The only condition: -아야만/어야만.
+? 전원을 끄고 플러그를 ___ 안전해요. | 뽑아야만 / 뽑어야만 / 뽑야만 | 뽑아요 بلا 요 + 야만. | 뽑아요 without 요 + 야만.
+? 이 카드는 이 학교 학생___ 만들 수 있어요. | 이어야만 / 여야만 / 어야만 | اسم بعد حرف ساكن: 이어야만. | A noun after a consonant: 이어야만.
+? “예약해야만 들어가요.” 예약하지 않으면 ___. | 못 들어가요 / 들어가요 / 할인돼요 | لا دخول بلا حجز. | No booking, no entry.
+? 이 옷은 입어 ___ 크기를 알 수 있어요. | 봐야 / 보지만 / 보거나 | لا نعرف حتى نجرّب: -아야/어야 알다. | We won't know until we try: -아야/어야 알다.
+? 건전지를 바꿔도 안 돼요. 새 부품을 ___ 작동할 것 같아요. | 넣어야만 / 넣으러 / 넣다가 | الشرط الوحيد ليعمل: -어야만. | The only thing that will make it work: -어야만.
+
+@lesson R1 | 오래된 카메라 8: 반쪽짜리 쪽지 | الكاميرا القديمة 8: نصف ورقة | The old camera 8: Half a note
+intro | صار لصاحبة الصور اسم: يونهي. اختفت من البلدة فجأة ولا تعرف بائعة السمك أين هي. يعود كريم إلى الكاميرا نفسها. | The photographer has a name: Yunhui. She vanished from the town, and the fish seller doesn't know where she is. Karim goes back to the camera itself.
+sum | داخل غطاء مقياس الضوء ورقة عليها نصف جملة: «الصورة الخامسة…». من يعرف بقيتها؟ ربما معلّم قديم. | Behind the cover of the light meter was a paper with half a sentence: “The fifth photo is…” Who knows the rest? Perhaps an old teacher.
+# 노출계 뒤의 비밀 | سرّ خلف مقياس الضوء | Behind the light meter
+rule | ابحث في النص عن -(으)려면 و -는 데 و -아야만. | Look in the text for -(으)려면, -는 데 and -아야만.
+- 노출계 | مقياس الضوء (في كاميرا) | light meter
+- 바늘 | إبرة، مؤشّر | needle, pointer
+- 뚜껑 | غطاء | cover, lid
+- 쪽지 | ورقة صغيرة عليها كلام | note, slip of paper
+> 카림은 가게 문을 닫고 카메라를 책상 위에 놓았다. 카메라를 알려면 속을 봐야만 했다. | أغلق كريم الدكّان ووضع الكاميرا على الطاولة. لكي يعرفها لا بدّ أن يرى داخلها. | Karim closed the shop and set the camera on his desk. To know it he had to see inside.
+> 창문 쪽으로 돌리자 노출계의 바늘이 움직였다. 40년이 넘은 기계인데 아직 작동했다. | أدارها نحو النافذة فتحرّك مؤشّر الضوء. عمرها أكثر من أربعين سنة وما زالت تعمل! | Turned to the window, the needle moved. Over forty years old, and it still worked!
+> 노출계는 빛의 양을 재는 데 쓰는 부품이다. 그런데 뚜껑이 조금 떠 있었다. | مقياس الضوء قطعة تُستعمل لقياس كمية الضوء. لكن غطاءه كان مرفوعًا قليلًا. | The meter is a part used for measuring light. But its cover stood up a little.
+> 뚜껑을 여는 데 30분이 걸렸다. 그 안에 접은 종이가 한 장 있었다. | استغرق فتح الغطاء نصف ساعة. وفي داخله ورقة مطوية. | It took him half an hour to open the cover. Inside was a folded piece of paper.
+> 종이는 반으로 찢어져 있었다. 남은 글은 짧았다. “다섯 번째 사진은….” | كانت الورقة ممزّقة نصفين، وما بقي من الكتابة قصير: «الصورة الخامسة…». | The paper had been torn in half. What was left was short: “The fifth photo is…”
+> 소라가 글씨를 보고 말했다. “예쁜 글씨네요. 이 마을에서 배웠다면 선생님이 기억하실 거예요.” | نظرت سورا إلى الخط: «خط جميل. إن كانت تعلّمت في هذه البلدة فسيتذكّرها معلّمها». | “Lovely handwriting,” said Sora. “If she went to school here, her teacher will remember.”
+? 카림은 카메라를 ___ 쪽으로 돌렸다. | 창문 / 바다 / 거울 | في النص: 창문 쪽으로 돌리자. | In the text: 창문 쪽으로 돌리자.
+? 카메라의 노출계는 ___. | 아직 작동했다 / 고장 나 있었다 / 없어졌다 | في النص: 아직 작동했다. | In the text: 아직 작동했다.
+? 노출계는 ___ 데 쓴다. | 빛의 양을 재는 / 소리를 듣는 / 시간을 보는 | في النص: 빛의 양을 재는 데 쓰는 부품. | In the text: 빛의 양을 재는 데 쓰는 부품.
+? 뚜껑을 여는 데 ___이 걸렸다. | 30분 / 두 시간 / 하룻밤 | في النص: 30분이 걸렸다. | In the text: 30분이 걸렸다.
+? 종이에는 “___ 사진은….”이라고 쓰여 있었다. | 다섯 번째 / 첫 번째 / 세 번째 | في النص: 다섯 번째 사진은…. | In the text: 다섯 번째 사진은….
+? 소라는 ___이 글씨를 기억할 거라고 생각한다. | 선생님 / 문 씨의 형 / 생선 가게 주인 | في النص: 선생님이 기억하실 거예요. | In the text: 선생님이 기억하실 거예요.
+# 말의 뿌리: 기·제·발·명 | جذور الكلمات | Word roots
+rule | 기 = آلة، ونجدها في آخر أسماء أجهزة كثيرة: 세탁기، 비행기. | 기 = machine. It ends the names of many devices: 세탁기, 비행기.
+rule | 발 = يُظهر، يُطلق: 발명 اختراع ما لم يكن، و 발견 اكتشاف ما كان موجودًا. | 발 = bring out: 발명 is inventing something new, 발견 finding what was already there.
+= 기 | آلة: 세탁기، 비행기 | machine: 세탁기, 비행기
+= 제 | يصنع: 제품، 수제 | make: 제품, 수제
+= 발 | يُظهر، ينطلق: 발명، 출발 | bring out, set off: 발명, 출발
+= 명 | واضح، منير: 설명، 조명 | clear, bright: 설명, 조명
+- 제품 | منتج | product
+- 발견 | اكتشاف | discovery
+- 자판기 | آلة بيع | vending machine
+- 수제 | مصنوع يدويًا | handmade
+> 우리 가게는 수제 쿠키를 팔아요. | يبيع دكّاننا كعكًا مصنوعًا يدويًا. | Our shop sells handmade biscuits.
+> 지하철역 자판기에서 물을 한 병 샀어요. | اشتريت زجاجة ماء من آلة البيع في محطة المترو. | I bought a bottle of water from the vending machine at the station.
+? 동전을 넣으면 음료수가 나오는 기계는 ___예요. | 자판기 / 세탁기 / 비행기 | آلة البيع: 자판기. | A vending machine: 자판기.
+? 이 비누는 기계로 만들지 않은 ___ 비누예요. | 수제 / 자동 / 발견 | مصنوع باليد: 수제. | Made by hand: 수제.
+? 과학자가 바다에서 새로운 물고기를 ___했어요. | 발견 / 발명 / 출발 | كانت موجودة واكتشفناها: 발견. | It already existed and was found: 발견.
+? 이 회사는 해마다 새로운 ___을 만들어요. | 제품 / 발견 / 출발 | منتج جديد: 제품. | A new product: 제품.
+? “설명”과 “조명”의 “명”은 ___는 뜻과 관계가 있어요. | 밝다 / 무겁다 / 느리다 | 명 = منير، واضح. | 명 = bright, clear.
+? “발명”, “발견”, “출발”에 모두 있는 글자는 “___”이에요. | 발 / 명 / 출 | الجذر المشترك: 발. | The shared root is 발.
+
+@lesson Q1 | 40과 복습 | مراجعة الوحدة 40 | Review: unit 40
+intro | مراجعة الأجهزة والأعطال والاختراعات، و -는 데 و -기에 و -(으)려면 و -아야만. | Review of devices, faults and inventions, with -는 데, -기에, -(으)려면 and -아야만.
+sum | راجعنا الوحدة 40. التالي: عالم العمل والمقابلة، والأسلوب الرسمي -습니다. | Unit 40 reviewed. Next: the world of work and interviews, with the formal style -습니다.
+words
+# 고치려면 부품이 있어야 해요 | للتصليح تلزم القطعة | To fix it we need the part
+rule | الاستعمال والوقت: -는 데 쓰다، -는 데 걸리다. المناسبة: -기에 좋다. | Use and time: -는 데 쓰다, -는 데 걸리다. Suitability: -기에 좋다.
+rule | الهدف: -(으)려면 -아야 하다. الشرط الوحيد: -아야만. | The aim: -(으)려면 -아야 하다. The only condition: -아야만.
+- 갑자기 멈췄어요. | توقف فجأة. | It suddenly stopped.
+- 뭐 하는 데 써요? | لأي شيء يُستعمل؟ | What is it used for?
+- 여행하기에 좋은 계절 | فصل مناسب للسفر | a good season for travelling
+- 그래도 안 되면 | إن لم ينفع هذا أيضًا | if it still doesn't work
+> 이 앱은 길을 찾는 데 아주 편리해요. | هذا التطبيق مفيد جدًا لمعرفة الطريق. | This app is very handy for finding your way.
+> 특허를 받으려면 서류를 많이 준비해야 해요. | للحصول على براءة اختراع يجب تجهيز أوراق كثيرة. | To get a patent you have to prepare a lot of paperwork.
+? 이 칼은 빵을 자르는 ___ 써요. | 데 / 수 / 적 | الاستعمال: -는 데 쓰다. | The use: -는 데 쓰다.
+? 가을은 등산하___ 좋은 계절이에요. | 기에 / 지에 / 면에 | مناسب لـ: -기에 좋다. | Good for: -기에 좋다.
+? 비행기를 ___ 여권이 있어야 해요. | 타려면 / 타지만 / 타니까 | الهدف: -(으)려면. | The aim: -(으)려면.
+? 직접 ___ 그 맛을 알 수 있어요. | 먹어 봐야만 / 먹어 보러 / 먹어 보지만 | الشرط الوحيد: -아야만. | The only condition: -아야만.
+? 텔레비전이 안 켜져요. ___의 건전지를 바꿔 보세요. | 리모컨 / 콘센트 / 보증서 | البطارية في جهاز التحكم. | The battery is in the remote.
+? 손을 대지 않아도 문이 ___ 열려요. | 자동으로 / 수작업으로 / 억지로 | من نفسه: 자동으로. | By itself: 자동으로.
+? 어떻게 쓰는지 모르면 ___를 읽어 보세요. | 사용 설명서 / 보증서 / 건전지 | طريقة الاستعمال في الدليل. | The manual explains how to use it.
+? 불을 끄고 다니면 전기를 ___ 수 있어요. | 절약할 / 조립할 / 개발할 | نوفّر الكهرباء: 절약하다. | We save electricity: 절약하다.

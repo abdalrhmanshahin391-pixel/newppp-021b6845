@@ -1,0 +1,240 @@
+@unit 2 | البلاد والأرقام | Countries and numbers
+
+@words W1 | بلاد ولغات | Countries and languages
+한국 | كوريا الجنوبية | South Korea | 여기는 한국이에요. | هنا كوريا. | This is Korea. | 🏯
+요르단 | الأردن | Jordan | 저는 요르단에서 왔어요. | أنا من الأردن. | I'm from Jordan. | 🏜️
+이집트 | مصر | Egypt | 카림 씨는 이집트에서 왔어요. | كريم من مصر. | Karim is from Egypt. | 🐫
+일본 | اليابان | Japan | 제 친구는 일본에서 왔어요. | صديقي من اليابان. | My friend is from Japan. | 🗾
+중국 | الصين | China | 중국은 큰 나라예요. | الصين بلد كبير. | China is a big country. | 🐼
+미국 | الولايات المتحدة، أمريكا | the United States | 선생님은 미국에서 왔어요. | المعلّم من أمريكا. | The teacher is from the United States. | 🗽
+사람 | شخص، إنسان | person | 민수 씨는 한국 사람이에요. | مينسو كوري. | Minsu is Korean. | 🧑
+외국인 | أجنبي، أجنبية | foreigner | 저는 외국인이에요. | أنا أجنبي. | I'm a foreigner. | 🧳
+한국어 | اللغة الكورية | the Korean language | 저는 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean. | 📘
+아랍어 | اللغة العربية | the Arabic language | 우리는 아랍어를 해요. | نحن نتكلّم العربية. | We speak Arabic. | 📗
+영어 | اللغة الإنجليزية | the English language | 누르 씨는 영어를 해요. | نور تتكلّم الإنجليزية. | Nur speaks English. | 📙
+고향 | مسقط الرأس، بلدة الأهل | home town | 제 고향은 암만이에요. | مسقط رأسي عمّان. | My home town is Amman. | 🏡
+* 저는 {요르단} 사람이에요. | أنا أردني. | I'm Jordanian.
+* 지은 씨 {고향}은 부산이에요. | مسقط رأس جيئون بوسان. | Jieun's home town is Busan.
+* 우리 선생님은 {한국} 사람이에요. | معلّمنا كوري. | Our teacher is Korean.
+* 사라 씨, {영어}를 해요? | هل تتكلّمين الإنجليزية يا سارة؟ | Do you speak English, Sara?
+* 저는 {외국인}이에요. 천천히 말해 주세요. | أنا أجنبي. تكلّم ببطء من فضلك. | I'm a foreigner. Please speak slowly.
+* 제 친구는 {이집트}에서 왔어요. | صديقي من مصر. | My friend is from Egypt.
+
+@lesson S1 | 어디에서 왔어요? | من أين أنت؟ | Where are you from?
+intro | نسأل عن البلد ونجيب، ونذكر الجنسية واللغة. نأخذ الجمل جاهزة الآن، ونشرح قواعدها فيما بعد. | We ask where someone is from and answer, and say our nationality and language. For now the sentences are ready-made; the grammar comes later.
+sum | السؤال: 어디에서 왔어요? والجواب: 요르단에서 왔어요. والجنسية اسم البلد ثم 사람: 요르단 사람. | The question: 어디에서 왔어요? The answer: 요르단에서 왔어요. Nationality is the country and 사람: 요르단 사람.
+# 요르단에서 왔어요 | أنا من الأردن | I'm from Jordan
+rule | نسأل عن بلد شخص: 어디에서 왔어요? ومعناها: من أين أتيت؟ | To ask where someone is from: 어디에서 왔어요? It means “where did you come from?”
+rule | في الجواب نضع اسم البلد مكان 어디: 요르단에서 왔어요. | In the answer the country takes the place of 어디: 요르단에서 왔어요.
+rule | كلمة 에서 هنا بمعنى «من»، وتلتصق بآخر اسم البلد: 한국에서. | 에서 means “from” here and is written onto the end of the country: 한국에서.
+- 어디에서 왔어요? | من أين أنت؟ | Where are you from?
+- 요르단에서 왔어요. | أنا من الأردن. | I'm from Jordan.
+- 이집트에서 왔어요. | أنا من مصر. | I'm from Egypt.
+- 고향이 어디예요? | أين مسقط رأسك؟ | Where is your home town?
+- 암만이에요. | هي عمّان. | It's Amman.
+> 저는 요르단에서 왔어요. | أنا من الأردن. | I'm from Jordan.
+> 지은 씨는 한국에서 왔어요. | جيئون من كوريا. | Jieun is from Korea.
+? – ___에서 왔어요? – 요르단에서 왔어요. | 어디 / 뭐 / 네 | نسأل عن المكان بـ 어디 = أين. | We ask about a place with 어디 = where.
+? – 어디에서 왔어요? – 한국에서 ___. | 왔어요 / 주세요 / 반가워요 | نجيب بالفعل نفسه: 왔어요. | We answer with the same verb: 왔어요.
+? – 어디에서 왔어요? – 이집트___ 왔어요. | 에서 / 예요 / 씨 | «من مصر»: 이집트에서. | “From Egypt”: 이집트에서.
+? 저는 일본에서 왔어요. 리나 씨___? | 는요 / 은요 / 이요 | آخر 씨 حركة: 리나 씨는요? | 씨 ends in a vowel: 리나 씨는요?
+? 저는 중국 사람이에요. ___에서 왔어요. | 중국 / 미국 / 한국 | صيني، إذن من الصين: 중국. | Chinese, so from China: 중국.
+? – 고향이 ___예요? – 부산이에요. | 어디 / 저 / 네 | الجواب مدينة، فالسؤال: 어디예요? | The answer is a town, so we ask: 어디예요?
+# 한국 사람이에요 | الجنسية واللغة | Nationality and language
+rule | الجنسية = اسم البلد ثم 사람 بينهما فراغ: 한국 사람 (كوري). | Nationality is the country and 사람, with a space: 한국 사람 (a Korean).
+rule | اللغة غالبًا اسم البلد مع 어: 한국어، 일본어. لكن الإنجليزية 영어 والعربية 아랍어. | A language is often the country with 어: 한국어, 일본어. But English is 영어 and Arabic 아랍어.
+rule | لنقول إننا نتكلّم لغة: 한국어를 조금 해요. | To say that you speak a language: 한국어를 조금 해요.
+- 어느 나라 사람이에요? | ما جنسيتك؟ | What nationality are you?
+- 요르단 사람이에요. | أنا أردني. | I'm Jordanian.
+- 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean.
+- 아랍어를 해요? | هل تتكلّم العربية؟ | Do you speak Arabic?
+- 네, 잘 해요. | نعم، أتكلّمها جيدًا. | Yes, I speak it well.
+> 오마르 씨는 요르단 사람이에요. | عمر أردني. | Omar is Jordanian.
+> 저는 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean.
+? – ___ 나라 사람이에요? – 한국 사람이에요. | 어느 / 이름 / 저는 | نسأل عن الجنسية: 어느 나라 사람이에요? | We ask about nationality: 어느 나라 사람이에요?
+? 저는 이집트에서 왔어요. 이집트 ___이에요. | 사람 / 이름 / 내일 | الجنسية = البلد ثم 사람. | Nationality = the country and 사람.
+? 하준 씨는 한국 사람이에요. ___를 해요. | 한국어 / 나라 / 전화번호 | نتكلّم لغة: 한국어. | We speak a language: 한국어.
+? 미국 사람은 ___를 해요. | 영어 / 한국어 / 일본어 | لغة أمريكا الإنجليزية: 영어. | In the United States people speak English: 영어.
+? 요르단 사람은 ___를 해요. | 아랍어 / 중국어 / 일본어 | لغة الأردن العربية: 아랍어. | In Jordan people speak Arabic: 아랍어.
+? 저는 한국어를 ___ 해요. | 조금 / 어디 / 나라 | قليلًا: 조금. | A little: 조금.
+
+@words W2 | من 0 إلى 10 | From 0 to 10
+영 | صفر | zero | 일 빼기 일은 영이에요. | واحد ناقص واحد يساوي صفرًا. | One minus one is zero. | ⭕
+일 | واحد (1) | one (1) | 삼 빼기 이는 일이에요. | ثلاثة ناقص اثنين يساوي واحدًا. | Three minus two is one. | ☝️
+이 | اثنان (2) | two (2) | 일 더하기 일은 이예요. | واحد زائد واحد يساوي اثنين. | One plus one is two. | ✌️
+삼 | ثلاثة (3) | three (3) | 이 더하기 일은 삼이에요. | اثنان زائد واحد يساوي ثلاثة. | Two plus one is three. | 🍀
+사 | أربعة (4) | four (4) | 제 번호는 사예요. | رقمي أربعة. | My number is four. | 🚗
+오 | خمسة (5) | five (5) | 이 더하기 삼은 오예요. | اثنان زائد ثلاثة يساوي خمسة. | Two plus three is five. | ✋
+육 | ستة (6) | six (6) | 우리 교실 번호는 육이에요. | رقم صفّنا ستة. | Our classroom number is six. | 🎲
+칠 | سبعة (7) | seven (7) | 오 더하기 이는 칠이에요. | خمسة زائد اثنين يساوي سبعة. | Five plus two is seven. | 🌈
+팔 | ثمانية (8) | eight (8) | 버스 번호는 팔이에요. | رقم الحافلة ثمانية. | The bus number is eight. | 🐙
+구 | تسعة (9) | nine (9) | 팔 더하기 일은 구예요. | ثمانية زائد واحد يساوي تسعة. | Eight plus one is nine. | 🧮
+십 | عشرة (10) | ten (10) | 오 더하기 오는 십이에요. | خمسة زائد خمسة يساوي عشرة. | Five plus five is ten. | 🙌
+전화번호 | رقم هاتف | phone number | 사라 씨, 전화번호가 뭐예요? | ما رقم هاتفك يا سارة؟ | What is your phone number, Sara? | 📱
+* 삼 더하기 사는 {칠}이에요. | ثلاثة زائد أربعة يساوي سبعة. | Three plus four is seven.
+* 구 더하기 일은 {십}이에요. | تسعة زائد واحد يساوي عشرة. | Nine plus one is ten.
+* 제 방 번호는 {구}예요. | رقم غرفتي تسعة. | My room number is nine.
+* 민수 씨 {전화번호}가 뭐예요? | ما رقم هاتف مينسو؟ | What is Minsu's phone number?
+* 저는 {일} 번이에요. | أنا رقم واحد. | I'm number one.
+* 육 빼기 이는 {사}예요. | ستة ناقص اثنين يساوي أربعة. | Six minus two is four.
+
+@lesson S2 | 한글: ㅂㅅㅇㅈㅎ, ㅑㅕㅛㅠ | حروف جديدة | New letters
+intro | خمسة حروف جديدة وأربع حركات تبدأ بصوت الياء. بعدها نقرأ كلمات كثيرة من الحياة اليومية. | Five new consonants, and four vowels that start with a y sound. After that we can read many everyday words.
+sum | عرفنا ㅂ ㅅ ㅇ ㅈ ㅎ والحركات ㅑ ㅕ ㅛ ㅠ. الخط القصير الزائد في الحركة يعني صوت الياء. | We know ㅂ ㅅ ㅇ ㅈ ㅎ and the vowels ㅑ ㅕ ㅛ ㅠ. The extra short stroke in a vowel means a y sound.
+# ㅂ ㅅ ㅇ ㅈ ㅎ | خمسة حروف | Five consonants
+rule | ㅂ قريب من ب، وفي أول الكلمة أقرب إلى p خفيفة: 바다. | ㅂ is close to b, and nearer to a soft p at the start of a word: 바다.
+rule | ㅅ مثل س، لكن قبل ㅣ نسمعه كالشين: 시. | ㅅ is an s, but before ㅣ it sounds like sh: 시.
+rule | ㅇ صامت في أول المقطع: 아. وفي آخره صوت ng: 강. | ㅇ is silent at the start of a syllable: 아. At the end it is ng: 강.
+= ㅂ | b أو p خفيفة = ب: 바 | b, or a soft p: 바
+= ㅅ | s = س: 사 | s as in “see”: 사
+= ㅇ | صامت في الأول، ng في الآخر: 아، 앙 | silent first, ng as in “song” last: 아, 앙
+= ㅈ | j = كالجيم الشامية تقريبًا: 자 | j, a little softer than in “jam”: 자
+= ㅎ | h = هـ: 하 | h as in “hat”: 하
+- 바다 | بحر | sea
+- 모자 | قبعة | hat
+- 호수 | بحيرة | lake
+> 여기는 바다예요. | هنا البحر. | This is the sea.
+> 이거는 제 모자예요. | هذه قبعتي. | This is my hat.
+? ___다 🌊 | 바 / 사 / 하 | البحر: 바다. | The sea: 바다.
+? 모___ 🧢 | 자 / 바 / 아 | القبعة: 모자. | The hat: 모자.
+? 호___ 🏞️ | 수 / 부 / 주 | البحيرة: 호수. | The lake: 호수.
+? 민수 씨는 한국 ___람이에요. | 사 / 자 / 하 | الشخص: 사람، بحرف ㅅ. | Person: 사람, with ㅅ.
+? 하준 씨는 ___국에서 왔어요. | 한 / 반 / 산 | كوريا: 한국، بحرف ㅎ. | Korea: 한국, with ㅎ.
+? ㅎ 소리는 “___”에 있어요. | 호수 / 바다 / 모자 | تبدأ 호수 بالحرف ㅎ. | 호수 starts with ㅎ.
+# ㅑ ㅕ ㅛ ㅠ | حركات مع صوت الياء | Vowels with a y sound
+rule | خط قصير زائد يضيف صوت الياء قبل الحركة: ㅏ تصير ㅑ. | One more short stroke puts a y before the vowel: ㅏ becomes ㅑ.
+rule | هكذا أيضًا: ㅓ تصير ㅕ، ㅗ تصير ㅛ، ㅜ تصير ㅠ. | In the same way ㅓ becomes ㅕ, ㅗ becomes ㅛ and ㅜ becomes ㅠ.
+= ㅑ | ya = يا: 야 | ya as in “yard”: 야
+= ㅕ | yeo = ي ثم ㅓ: 여 | yeo, like the “yo” in “young”: 여
+= ㅛ | yo = ي ثم o: 요 | yo as in “yoga”: 요
+= ㅠ | yu = يو كما في «يونس»: 유 | yu like the word “you”: 유
+- 우유 | حليب | milk
+- 야구 | بيسبول | baseball
+- 여기 | هنا | here
+- 요리 | طبخ | cooking
+> 저는 우유를 마셔요. | أشرب الحليب. | I drink milk.
+> 우리 고향은 여기예요. | بلدتنا هنا. | Our home town is here.
+? 우___ 🥛 | 유 / 여 / 야 | الحليب: 우유. | Milk: 우유.
+? ___구 ⚾ | 야 / 여 / 유 | البيسبول: 야구. | Baseball: 야구.
+? ___리 🍳 | 요 / 야 / 여 | الطبخ: 요리. | Cooking: 요리.
+? ___기 앉으세요. | 여 / 야 / 유 | هنا: 여기. | Here: 여기.
+? 저는 ___르단에서 왔어요. | 요 / 유 / 여 | الأردن: 요르단. | Jordan: 요르단.
+? ㅛ 소리는 “___”에 있어요. | 요리 / 우유 / 여기 | ㅛ في المقطع 요 من 요리. | ㅛ is in the block 요 of 요리.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | اقرأ كل مربّع وحده ثم صِل المقاطع: 아 ثم 버 ثم 지، 아버지. | Read each block on its own, then join them: 아, 버, 지, 아버지.
+rule | تنبّه إلى الفرق: 버스 (حافلة) و 주스 (عصير). | Watch the difference: 버스 (bus) and 주스 (juice).
+- 비 | مطر (bi) | rain (bi)
+- 소 | بقرة (so) | cow (so)
+- 버스 | حافلة (beoseu) | bus (beoseu)
+- 주스 | عصير (juseu) | juice (juseu)
+- 아버지 | أب (abeoji) | father (abeoji)
+- 여자 | امرأة (yeoja) | woman (yeoja)
+> 저거는 우리 버스예요. | تلك حافلتنا. | That is our bus.
+> 이거는 제 주스예요. | هذا عصيري. | This is my juice.
+? 이거는 ___예요. 🧃 | 주스 / 버스 / 호수 | العصير: 주스. | Juice: 주스.
+? 저거는 ___예요. 🚌 | 버스 / 주스 / 바다 | الحافلة: 버스. | The bus: 버스.
+? 아___지 👨 | 버 / 머 / 저 | الأب: 아버지. | The father: 아버지.
+? 지금 ___가 와요. ☔ | 비 / 소 / 모자 | المطر: 비. | Rain: 비.
+? 저거는 ___예요. 🐄 | 소 / 비 / 모자 | البقرة: 소. | The cow: 소.
+? “여자”의 첫 글자는 ___예요. | 여 / 야 / 자 | تبدأ 여자 بالمقطع 여. | 여자 starts with the block 여.
+
+@lesson G1 | 저는 리나예요 | من هو؟ ومن ليس هو؟ | Who I am, who I am not
+intro | في الجملة الكورية نبدأ بمن نتكلّم عنه، ثم نقول ما هو. نتعلّم أداة الموضوع 은/는 وكيف ننفي: لست طالبًا. | A Korean sentence starts with the person or thing we talk about, then says what it is. We learn the topic particle 은/는 and how to say “I am not”.
+sum | الموضوع مع 은/는، والنهاية 이에요/예요، والنفي 이/가 아니에요. الحرف الأخير من الاسم هو الذي يختار. | The topic takes 은/는, the ending is 이에요/예요, the negative is 이/가 아니에요. The last letter of the noun decides.
+# 저는, 제 이름은 | الأداة 은/는 | The particle 은/는
+rule | نكتب 은/는 في آخر الاسم الذي نتكلّم عنه، كأننا نقول «أما …»: 저는، 민수 씨는. | We write 은/는 onto the end of what we talk about, like “as for …”: 저는, 민수 씨는.
+rule | بعد حركة 는: 저는، 친구는. وبعد حرف ساكن 은: 선생님은، 이름은. | After a vowel 는: 저는, 친구는. After a consonant 은: 선생님은, 이름은.
+rule | الفعل 이에요/예요 يأتي في آخر الجملة ويلتصق بالاسم: 한국 사람이에요. | 이에요/예요 comes at the very end, written onto the noun: 한국 사람이에요.
+- 저는 외국인이에요. | أنا أجنبي. | I'm a foreigner.
+- 친구는 한국 사람이에요. | صديقي كوري. | My friend is Korean.
+- 선생님은 한국 분이에요. | المعلّم كوري (باحترام). | The teacher is Korean (respectful).
+- 제 고향은 이르비드예요. | مسقط رأسي إربد. | My home town is Irbid.
+= 는 | بعد حركة: 저는 | after a vowel: 저는
+= 은 | بعد حرف ساكن: 이름은 | after a consonant: 이름은
+> 제 친구는 일본 사람이에요. | صديقي ياباني. | My friend is Japanese.
+> 우리 선생님은 부산에서 왔어요. | معلّمنا من بوسان. | Our teacher is from Busan.
+? 제 이름___ 사라예요. | 은 / 는 / 를 | آخر 이름 حرف ساكن: 은. | 이름 ends in a consonant: 은.
+? 민수 씨___ 한국 사람이에요. | 는 / 은 / 을 | آخر 씨 حركة: 는. | 씨 ends in a vowel: 는.
+? 우리 선생님___ 미국에서 왔어요. | 은 / 는 / 를 | آخر 선생님 حرف ساكن: 은. | 선생님 ends in a consonant: 은.
+? 제 고향은 암만___. | 이에요 / 예요 / 에서 | آخر 암만 حرف ساكن: 이에요. | 암만 ends in a consonant: 이에요.
+? 제 친구___ 외국인이에요. | 는 / 은 / 을 | آخر 친구 حركة: 는. | 친구 ends in a vowel: 는.
+? 여기는 우리 학교___. | 예요 / 이에요 / 는 | آخر 학교 حركة: 예요. | 학교 ends in a vowel: 예요.
+# 학생이 아니에요 | النفي: ليس | Saying “not”
+rule | «ليس» = 이/가 아니에요. نكتب 이/가 في آخر الاسم المنفي: 학생이 아니에요. | “Is not” is 이/가 아니에요. Write 이/가 onto the noun you deny: 학생이 아니에요.
+rule | بعد حرف ساكن 이: 학생이. وبعد حركة 가: 의사가 아니에요. | After a consonant 이: 학생이. After a vowel 가: 의사가 아니에요.
+rule | انتبه: 아니요 = لا (جواب)، و 아니에요 = ليس (فعل في آخر الجملة). | Careful: 아니요 is the answer “no”; 아니에요 is the verb “is not” at the end.
+- 저는 학생이 아니에요. | لستُ طالبًا. | I'm not a student.
+- 의사가 아니에요. | ليس طبيبًا. | He is not a doctor.
+- 한국 사람이 아니에요. | ليس كوريًا. | He is not Korean.
+- 아니요, 제 친구가 아니에요. | لا، ليس صديقي. | No, he is not my friend.
+= 이 아니에요 | بعد حرف ساكن: 사람이 아니에요 | after a consonant: 사람이 아니에요
+= 가 아니에요 | بعد حركة: 친구가 아니에요 | after a vowel: 친구가 아니에요
+> 저는 중국 사람이 아니에요. | لستُ صينيًا. | I'm not Chinese.
+> 이거는 제 전화번호가 아니에요. | هذا ليس رقم هاتفي. | This is not my phone number.
+? 저는 한국 사람___ 아니에요. 요르단 사람이에요. | 이 / 가 / 는 | بعد حرف ساكن: 이 아니에요. | After a consonant: 이 아니에요.
+? 사라 씨는 의사___ 아니에요. 학생이에요. | 가 / 이 / 를 | بعد حركة: 가 아니에요. | After a vowel: 가 아니에요.
+? – 학생이에요? – ___, 학생이 아니에요. | 아니요 / 네 / 아니에요 | الجواب «لا»: 아니요. | The answer “no”: 아니요.
+? 저는 선생님이 ___. 학생이에요. | 아니에요 / 아니요 / 이에요 | «ليس» في آخر الجملة: 아니에요. | “Is not” at the end: 아니에요.
+? 오마르 씨는 이집트 사람이 아니에요. 요르단 ___이에요. | 사람 / 고향 / 이름 | الجنسية: 요르단 사람. | Nationality: 요르단 사람.
+? 이거는 나무___ 아니에요. | 가 / 이 / 을 | آخر 나무 حركة: 가. | 나무 ends in a vowel: 가.
+
+@lesson R1 | 읽기: 우리 반 친구들 | نص للقراءة: زملاء الصف | Reading: My classmates
+intro | تكتب لينا عن صفّها في سيول: من هم زملاؤها ومن أين جاؤوا؟ | Lina writes about her class in Seoul: who are her classmates and where are they from?
+sum | قرأنا عن صفّ لينا، وصرنا نسأل عن رقم الهاتف ونقوله رقمًا رقمًا. | We read about Lina's class, and can now ask for a phone number and say one digit by digit.
+# 우리 반 | صفّنا | Our class
+rule | ابحث في كل سطر عن اسم الشخص ثم عن بلده. | In every line look for the person's name, then for the country.
+rule | في الكورية نقول غالبًا «صفّنا» لا «صفّي»: 우리 반. | In Korean we usually say “our class”, not “my class”: 우리 반.
+- 우리 반 | صفّنا | our class
+- 저도 | وأنا أيضًا | me too
+- 그리고 | و (بين جملتين) | and (between two sentences)
+- 모두 | الجميع، كلّنا | all, everyone
+> 안녕하세요. 저는 리나예요. 요르단 사람이에요. | مرحبًا. أنا لينا. أنا أردنية. | Hello. I'm Lina. I'm Jordanian.
+> 오마르 씨도 요르단에서 왔어요. 고향은 이르비드예요. | عمر أيضًا من الأردن. مسقط رأسه إربد. | Omar is from Jordan too. His home town is Irbid.
+> 유키 씨는 중국 사람이 아니에요. 일본 사람이에요. | يوكي ليست صينية. هي يابانية. | Yuki is not Chinese. She is Japanese.
+> 카림 씨는 이집트에서 왔어요. 아랍어하고 영어를 해요. | كريم من مصر. يتكلّم العربية والإنجليزية. | Karim is from Egypt. He speaks Arabic and English.
+> 우리 선생님은 박 선생님이에요. 한국 분이에요. | معلّمنا الأستاذ باك. هو كوري. | Our teacher is Mr Park. He is Korean.
+> 그리고 우리는 모두 한국어를 조금 해요. | ونحن جميعًا نتكلّم الكورية قليلًا. | And we all speak a little Korean.
+? 리나 씨는 ___ 사람이에요. | 요르단 / 이집트 / 일본 | السطر الأول: لينا أردنية. | First line: Lina is Jordanian.
+? 오마르 씨 고향은 ___예요. | 이르비드 / 페트라 / 부산 | مسقط رأس عمر إربد. | Omar's home town is Irbid.
+? 유키 씨는 ___ 사람이 아니에요. | 중국 / 일본 / 외국 | يوكي ليست صينية. | Yuki is not Chinese.
+? 카림 씨는 ___에서 왔어요. | 이집트 / 요르단 / 미국 | كريم من مصر. | Karim is from Egypt.
+? 박 선생님은 ___ 분이에요. | 한국 / 미국 / 중국 | المعلّم كوري. | The teacher is Korean.
+? 우리 반 학생은 모두 한국어를 ___ 해요. | 조금 / 안녕 / 어느 | الجميع يتكلّم الكورية قليلًا. | They all speak a little Korean.
+# 전화번호가 뭐예요? | ما رقم هاتفك؟ | What is your phone number?
+rule | نقول رقم الهاتف رقمًا رقمًا، والصفر فيه 공: 공일공. | We say a phone number digit by digit, and zero is 공 there: 공일공.
+rule | نسأل: 전화번호가 뭐예요? ونجيب: 제 번호는 … | Ask: 전화번호가 뭐예요? Answer: 제 번호는 …
+rule | بعد آخر رقم نضيف 이에요 أو 예요: 칠이에요، 구예요. | After the last digit add 이에요 or 예요: 칠이에요, 구예요.
+- 전화번호가 뭐예요? | ما رقم هاتفك؟ | What is your phone number?
+- 공일공 | 010 (بداية رقم الجوّال) | 010 (start of mobile numbers)
+- 몇 번이에요? | أيّ رقم؟ | Which number is it?
+- 네, 맞아요. | نعم، صحيح. | Yes, that's right.
+> 사라 씨 전화번호가 뭐예요? | ما رقم هاتف سارة؟ | What is Sara's phone number?
+> 제 방 번호는 오예요. | رقم غرفتي خمسة. | My room number is five.
+? – 전화번호가 ___예요? – 공일공, 이삼사오, 육칠팔구예요. | 뭐 / 네 / 저 | نسأل عن الرقم بـ 뭐. | We ask for the number with 뭐.
+? 제 번호는 ___일공, 이삼사오, 육칠팔구예요. | 공 / 십 / 구 | الصفر في رقم الهاتف: 공. | Zero in a phone number: 공.
+? 일, 이, 삼, ___, 오 | 사 / 육 / 구 | بعد ثلاثة أربعة: 사. | After three comes four: 사.
+? 육, 칠, ___, 구, 십 | 팔 / 이 / 영 | بعد سبعة ثمانية: 팔. | After seven comes eight: 팔.
+? 제 번호는 칠___. | 이에요 / 예요 / 가 | آخر 칠 حرف ساكن: 이에요. | 칠 ends in a consonant: 이에요.
+? 사 더하기 오는 ___예요. | 구 / 이 / 사 | 4 + 5 = 9: 구. | 4 + 5 = 9: 구.
+
+@lesson Q1 | 2과 복습 | مراجعة الوحدة 2 | Review: unit 2
+intro | مراجعة البلاد واللغات والأرقام من صفر إلى عشرة والحروف الجديدة والأداة 은/는. | Review of countries, languages, the numbers from zero to ten, the new letters and the particle 은/는.
+sum | راجعنا الوحدة 2. التالي: العائلة والعمر، وأعداد أخرى، وكيف نقول «عندي». | Unit 2 reviewed. Next: the family and ages, a second set of numbers, and how to say “I have”.
+words
+# 저는 요르단 사람이에요 | من أنا؟ | Who am I?
+rule | الموضوع: 는 بعد حركة، و 은 بعد حرف ساكن: 저는، 이름은. | The topic: 는 after a vowel, 은 after a consonant: 저는, 이름은.
+rule | النفي: 이 아니에요 بعد حرف ساكن، و 가 아니에요 بعد حركة. | The negative: 이 아니에요 after a consonant, 가 아니에요 after a vowel.
+- 어디에서 왔어요? | من أين أنت؟ | Where are you from?
+- 어느 나라 사람이에요? | ما جنسيتك؟ | What nationality are you?
+- 영어를 조금 해요. | أتكلّم الإنجليزية قليلًا. | I speak a little English.
+- 저는 학생이 아니에요. | لستُ طالبًا. | I'm not a student.
+> 우리 고향은 암만이에요. | مسقط رأسنا عمّان. | Our home town is Amman.
+> 저는 일본 사람이 아니에요. | لستُ يابانيًا. | I'm not Japanese.
+? 제 친구___ 이집트에서 왔어요. | 는 / 은 / 을 | آخر 친구 حركة: 는. | 친구 ends in a vowel: 는.
+? 우리 선생님___ 한국 분이에요. | 은 / 는 / 를 | آخر 선생님 حرف ساكن: 은. | 선생님 ends in a consonant: 은.
+? 저는 외국인이에요. 한국 사람이 ___. | 아니에요 / 아니요 / 왔어요 | «ليس»: 아니에요. | “Is not”: 아니에요.
+? – 어디에서 왔어요? – 저는 미국___ 왔어요. | 에서 / 이에요 / 씨 | «من أمريكا»: 미국에서. | “From America”: 미국에서.
+? 이 더하기 육은 ___이에요. | 팔 / 칠 / 십 | 2 + 6 = 8: 팔. | 2 + 6 = 8: 팔.
+? 십 빼기 일은 ___예요. | 구 / 사 / 오 | 10 − 1 = 9: 구. | 10 − 1 = 9: 구.
+? ___자 👩 | 여 / 야 / 요 | المرأة: 여자. | The woman: 여자.
+? ___다 🌊 | 바 / 자 / 하 | البحر: 바다. | The sea: 바다.

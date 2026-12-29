@@ -1,0 +1,217 @@
+@unit 26 | الطبخ والوصفات | Cooking and recipes
+
+@words W1 | في المطبخ: أفعال وأدوات | In the kitchen: verbs and tools
+썰어요 | يقطّع بالسكين (썰다) | slice, cut up (썰다) | 형이 오이를 얇게 썰어요. | أخي الكبير يقطّع الخيار شرائح رقيقة. | My older brother slices the cucumber thinly. | 🔪
+볶아요 | يقلي بزيت قليل مع التحريك (볶다) | stir-fry (볶다) | 저는 채소를 먼저 볶아요. | أقلي الخضار أولًا. | I stir-fry the vegetables first. | 🍳
+끓여요 | يغلي الماء أو الحساء (끓이다) | boil, make (soup) (끓이다) | 언니가 국을 끓여요. | أختي الكبرى تغلي الحساء. | My older sister is making soup. | ♨️
+튀겨요 | يقلي بزيت كثير (튀기다) | deep-fry (튀기다) | 오빠가 감자를 튀겨요. | أخي الكبير يقلي البطاطا. | My older brother deep-fries potatoes. | 🍟
+구워요 | يشوي، يخبز (굽다) | grill, bake (굽다) | 우리는 마당에서 생선을 구워요. | نشوي السمك في ساحة البيت. | We grill fish in the yard. | 🐟
+섞어요 | يخلط (섞다) | mix (섞다) | 우유하고 밀가루를 잘 섞어요. | نخلط الحليب والطحين جيدًا. | We mix the milk and flour well. | 🥣
+삶아요 | يسلق (삶다) | boil (eggs, noodles) (삶다) | 아침마다 달걀을 두 개 삶아요. | أسلق بيضتين كل صباح. | I boil two eggs every morning. | 🥚
+냄비 | قِدر، طنجرة | pot | 큰 냄비에 물을 넣으세요. | ضع الماء في قدر كبير. | Put water in a big pot. | 🍲
+프라이팬 | مقلاة | frying pan | 이 프라이팬은 아주 가벼워요. | هذه المقلاة خفيفة جدًا. | This frying pan is very light. | 🥘
+도마 | لوح التقطيع | chopping board | 도마 위에 고기가 있어요. | اللحم على لوح التقطيع. | The meat is on the chopping board. | 🥩
+국자 | مغرفة | ladle | 국자로 국을 떠 주세요. | اغرف الحساء بالمغرفة من فضلك. | Please serve the soup with the ladle. | 🥄
+요리법 | وصفة، طريقة الطبخ | recipe | 할머니의 요리법은 아주 쉬워요. | وصفة جدتي سهلة جدًا. | My grandmother's recipe is very easy. | 📖
+* 양파를 작게 {썰어} 주세요. | قطّع البصل قطعًا صغيرة من فضلك. | Please cut the onion into small pieces.
+* 고기를 센 불에 {볶았어요}. | قليت اللحم على نار قوية. | I stir-fried the meat over a high heat.
+* 물이 {끓으면} 라면을 넣으세요. | عندما يغلي الماء ضع النودلز. | When the water boils, put in the noodles.
+* 이 빵은 제가 직접 {구웠어요}. | هذا الخبز خبزته بنفسي. | I baked this bread myself.
+* {냄비}가 뜨거우니까 조심하세요. | القدر ساخن فانتبه. | The pot is hot, so be careful.
+* 인터넷에서 불고기 {요리법}을 찾았어요. | وجدت وصفة البولغوغي على الإنترنت. | I found a recipe for bulgogi on the internet.
+
+@lesson S1 | 요리법을 읽어요 | نقرأ وصفة | Reading a recipe
+intro | نقرأ وصفة خطوة بعد خطوة، ونفهم المقادير والأوقات، ثم نتذوّق ونقول رأينا في الطعم. | We read a recipe step by step, understand amounts and times, then taste the food and say what we think.
+sum | صرنا نقول: 먼저 양파를 써세요. 간장 두 큰술을 넣으세요. 조금 싱거워요. | We can say: 먼저 양파를 써세요. 간장 두 큰술을 넣으세요. 조금 싱거워요.
+# 먼저 물을 끓이세요 | اغلِ الماء أولًا | First, boil the water
+rule | نرتّب الخطوات: 먼저 (أولًا)، 그다음에 (بعد ذلك)، 마지막으로 (أخيرًا). | We put the steps in order: 먼저 (first), 그다음에 (after that), 마지막으로 (finally).
+rule | تعطي الوصفة تعليماتها بـ -(으)세요: 넣으세요، 섞으세요. وتسقط ㄹ: 썰다 ← 써세요. | A recipe gives its instructions with -(으)세요: 넣으세요, 섞으세요. ㄹ drops out: 썰다 → 써세요.
+rule | المدة مع 동안: 십 분 동안 끓이세요. والمقدار بالملعقة: 한 큰술، 한 작은술. | How long: 동안, as in 십 분 동안 끓이세요. Spoonfuls: 한 큰술 (big), 한 작은술 (small).
+- 먼저 손을 씻으세요. | اغسل يديك أولًا. | First, wash your hands.
+- 그다음에 소금을 넣으세요. | بعد ذلك أضف الملح. | After that, add salt.
+- 마지막으로 치즈를 올리세요. | أخيرًا ضع الجبن فوقه. | Finally, put cheese on top.
+- 간장 두 큰술 | ملعقتان كبيرتان من صلصة الصويا | two tablespoons of soy sauce
+- 약한 불에 끓이세요. | اغلِه على نار هادئة. | Boil it over a low heat.
+> 먼저 큰 냄비에 물을 끓이세요. | اغلِ الماء أولًا في قدر كبير. | First, boil water in a big pot.
+> 약한 불에 십 분 동안 볶으세요. | اقلِها على نار هادئة عشر دقائق. | Stir-fry it over a low heat for ten minutes.
+? ___ 재료를 씻고, 그다음에 써세요. | 먼저 / 마지막으로 / 동안 | قبل «그다음에» تأتي الخطوة الأولى: 먼저. | Before 그다음에 comes the first step: 먼저.
+? 양파를 볶으세요. 고기를 넣으세요. ___ 깨를 뿌리세요. 끝! | 마지막으로 / 먼저 / 동안 | الخطوة الأخيرة قبل «끝»: 마지막으로. | The last step before 끝: 마지막으로.
+? 달걀을 십 분 ___ 삶으세요. | 동안 / 까지 / 먼저 | المدة: 십 분 동안. | Length of time: 십 분 동안.
+? 설탕을 한 ___ 넣으세요. | 큰술 / 켤레 / 마리 | نقيس السكر بالملعقة: 큰술. | Sugar is measured in spoonfuls: 큰술.
+? 도마 위에서 당근을 ___. | 써세요 / 썰으세요 / 썰세요 | تسقط ㄹ من 썰다 قبل -세요: 써세요. | 썰다 loses its ㄹ before -세요: 써세요.
+? 불이 너무 세요. ___ 불에 끓이세요. | 약한 / 뜨거운 / 큰 | عكس 센 불 هو 약한 불. | The opposite of 센 불 is 약한 불.
+# 맛이 어때요? | كيف الطعم؟ | How does it taste?
+rule | نسأل عن الطعم: 맛이 어때요? ونجيب: 맛있어요، 조금 짜요، 너무 매워요. | Ask about the taste: 맛이 어때요? Answer: 맛있어요, 조금 짜요, 너무 매워요.
+rule | إذا نقص الملح نقول 싱거워요، وإذا زاد نقول 짜요. | Too little salt is 싱거워요, too much is 짜요.
+rule | نطلب التذوّق: 한번 먹어 보세요. ونقول: 간이 딱 맞아요 (الملح مناسب تمامًا). | We ask someone to taste: 한번 먹어 보세요. And say 간이 딱 맞아요: just salty enough.
+- 한번 먹어 보세요. | جرّب، تذوّق. | Try some.
+- 간이 딱 맞아요. | الملح مناسب تمامًا. | It's seasoned just right.
+- 소금을 더 넣을까요? | هل أضيف المزيد من الملح؟ | Shall I add more salt?
+- 맵지만 맛있어요. | حارّ لكنه لذيذ. | It's spicy but tasty.
+- 냄새가 좋아요. | رائحته طيبة. | It smells good.
+> 국이 조금 싱거우니까 소금을 넣으세요. | الحساء ينقصه ملح، فأضف الملح. | The soup is a little bland, so add some salt.
+> 이 떡볶이는 저한테 너무 매워요. | هذا التوكبوكي حارّ جدًا عليّ. | This tteokbokki is too spicy for me.
+? 국이 ___. 소금을 더 넣으세요. | 싱거워요 / 짜요 / 매워요 | ينقصه الملح: 싱거워요. | It needs salt: 싱거워요.
+? 소금을 너무 많이 넣었어요. 그래서 ___. | 짜요 / 싱거워요 / 달아요 | ملح كثير: 짜요. | A lot of salt: 짜요.
+? – 맛이 ___? – 아주 맛있어요. | 어때요 / 누구예요 / 언제예요 | نسأل عن الرأي بـ 어때요. | We ask for an opinion with 어때요.
+? 제가 만든 잡채예요. 한번 먹어 ___. | 보세요 / 있어요 / 싶어요 | ندعو إلى التجربة: 먹어 보세요. | Inviting someone to try: 먹어 보세요.
+? 고추를 많이 넣어서 너무 ___. | 매워요 / 싱거워요 / 추워요 | الفلفل الحار يجعله 매워요. | Chilli makes it 매워요.
+? 짜지도 않고 싱겁지도 않아요. 간이 딱 ___. | 맞아요 / 커요 / 들어요 | الملح مناسب: 간이 맞아요. | Seasoned just right: 간이 맞아요.
+
+@words W2 | المكوّنات والنكهات | Ingredients and flavours
+재료 | مكوّنات، مواد | ingredients | 시장에서 재료를 다 샀어요. | اشتريت كل المكوّنات من السوق. | I bought all the ingredients at the market. | 🧺
+양파 | بصل | onion | 양파를 썰면 눈물이 나요. | عندما أقطّع البصل تدمع عيناي. | Cutting onions makes me cry. | 🧅
+마늘 | ثوم | garlic | 한국 음식에는 마늘이 많이 들어가요. | في الأكل الكوري ثوم كثير. | There is a lot of garlic in Korean food. | 🧄
+간장 | صلصة الصويا | soy sauce | 만두를 간장에 찍어 먹어요. | نغمس الماندو في صلصة الصويا. | We dip dumplings in soy sauce. | 🍶
+고추장 | معجون الفلفل الأحمر الحار | red chilli paste | 비빔밥에 고추장을 넣었어요. | أضفت معجون الفلفل إلى البيبيمباب. | I put chilli paste in my bibimbap. | 🌶️
+참기름 | زيت السمسم | sesame oil | 마지막에 참기름을 조금 넣으세요. | أضف قليلًا من زيت السمسم في النهاية. | Add a little sesame oil at the end. | 🫗
+후추 | فلفل أسود | black pepper | 후추는 넣지 마세요. | لا تضع فلفلًا أسود. | Please don't put pepper in. | 🧂
+할랄 | حلال | halal | 이 가게에서 할랄 고기를 팔아요. | يبيعون لحمًا حلالًا في هذا المحل. | They sell halal meat in this shop. | 🍖
+짜요 | مالح (짜다) | be salty (짜다) | 이 국은 너무 짜요. | هذا الحساء مالح جدًا. | This soup is too salty. | 🌊
+싱거워요 | قليل الملح، بلا طعم (싱겁다) | be bland (싱겁다) | 병원 밥은 조금 싱거워요. | طعام المستشفى قليل الملح. | Hospital food is a little bland. | 😐
+고소해요 | طعمه كالسمسم أو المكسّرات (고소하다) | taste nutty (고소하다) | 이 과자는 정말 고소해요. | طعم هذا البسكويت كالمكسّرات فعلًا. | These biscuits have a really nutty taste. | 🥜
+달콤해요 | حلو لذيذ (달콤하다) | be sweet and nice (달콤하다) | 이 배는 물이 많고 달콤해요. | هذه الكمثرى حلوة وكثيرة العصير. | This pear is juicy and sweet. | 🍐
+* 이 요리에 무슨 {재료}가 필요해요? | ما المكوّنات اللازمة لهذا الطبق؟ | What ingredients does this dish need?
+* {마늘} 냄새가 부엌에서 나요. | رائحة الثوم تأتي من المطبخ. | There is a smell of garlic from the kitchen.
+* 저는 {할랄} 음식만 먹어요. | لا آكل إلا الطعام الحلال. | I only eat halal food.
+* 어제 만든 찌개는 조금 {짰어요}. | كانت اليخنة التي طبختها أمس مالحة قليلًا. | The stew I made yesterday was a bit salty.
+* {참기름}을 넣으면 냄새가 더 좋아져요. | إذا أضفت زيت السمسم صارت الرائحة أطيب. | It smells even better if you add sesame oil.
+* 저는 {달콤한} 디저트를 제일 좋아해요. | أكثر ما أحب الحلويات. | I like sweet desserts best.
+
+@lesson G1 | -(으)면서·-다가 | وهو يفعل، وفي منتصف الفعل | While doing, in the middle of doing
+intro | فعلان لشخص واحد: إما أن يحدثا معًا في الوقت نفسه، أو يقطع الثاني الأول قبل أن ينتهي. | Two actions by the same person: either both go on at the same time, or the second one breaks into the first before it is finished.
+sum | معًا: 음악을 들으면서 요리해요. وقطع في المنتصف: 요리하다가 전화를 받았어요. | Together: 음악을 들으면서 요리해요. Broken off: 요리하다가 전화를 받았어요.
+# 들으면서 요리해요 | أطبخ وأنا أستمع | Cooking while listening
+rule | -(으)면서 = فعلان في الوقت نفسه: 노래하면서 요리해요 (أطبخ وأنا أغنّي). | -(으)면서 = two actions at the same time: 노래하면서 요리해요 (I sing while cooking).
+rule | بعد حركة أو ㄹ نضع -면서، وبعد حرف ساكن -으면서: 보면서، 만들면서، 먹으면서. | After a vowel or ㄹ write -면서, after another consonant -으면서: 보면서, 만들면서, 먹으면서.
+rule | الفاعل واحد في الفعلين. و 듣다 تصير 들으면서، و 걷다 تصير 걸으면서. | Both actions have the same subject. 듣다 becomes 들으면서 and 걷다 becomes 걸으면서.
+- 웃으면서 말해요 | يتكلم وهو يبتسم | speak with a smile
+- 걸으면서 전화해요 | يتكلم في الهاتف وهو يمشي | talk on the phone while walking
+- 일하면서 공부해요 | يعمل ويدرس معًا | work and study at the same time
+- 차를 마시면서 쉬어요 | يرتاح وهو يشرب الشاي | rest over a cup of tea
+> 저는 요리법을 읽으면서 음식을 만들어요. | أحضّر الطعام وأنا أقرأ الوصفة. | I make the food while reading the recipe.
+> 누나는 음악을 들으면서 양파를 썰어요. | أختي الكبرى تقطّع البصل وهي تستمع إلى الموسيقى. | My older sister cuts onions while listening to music.
+? 저는 라디오를 ___ 요리해요. | 들으면서 / 듣면서 / 듣으면서 | 듣다 ← 들으면서. | 듣다 → 들으면서.
+? 텔레비전을 ___ 저녁을 먹었어요. | 보면서 / 보으면서 / 봤으면서 | بعد حركة -면서، والزمن يظهر في آخر الجملة فقط. | After a vowel -면서; the tense shows only at the end.
+? 양파를 썰___ 울었어요. | 면서 / 으면서 / 고면서 | بعد ㄹ نضع -면서: 썰면서. | After ㄹ write -면서: 썰면서.
+? 저는 빵을 먹으면서 ___. | 신문을 읽어요 / 동생이 자요 / 비가 와요 | الفاعل نفسه في الفعلين: أنا. | The same person does both: I do.
+? “웃으면서 인사했어요.” 웃고 인사를 ___ 했어요. | 같은 시간에 / 다른 날에 / 한 시간 후에 | -(으)면서 تعني في الوقت نفسه. | -(으)면서 means at the same time.
+? 위험하니까 ___ 전화하지 마세요. | 운전하면서 / 운전하러 / 운전하기 | خطر أن نفعل الاثنين معًا: 운전하면서. | Doing both together is dangerous: 운전하면서.
+# 요리하다가 전화를 받았어요 | في منتصف الطبخ | In the middle of cooking
+rule | -다가 = يتوقف الفعل الأول قبل أن ينتهي ويبدأ غيره: 책을 읽다가 잤어요. | -다가 = the first action stops before it is finished and another begins: 책을 읽다가 잤어요.
+rule | نلصقها بالجذر بلا أي تغيير: 가다가، 먹다가، 만들다가، 듣다가. | Write it straight onto the stem, with no change: 가다가, 먹다가, 만들다가, 듣다가.
+rule | قارن: 보면서 먹어요 (الاثنان معًا)، 보다가 나갔어요 (تركت المشاهدة وخرجت). | Compare: 보면서 먹어요 (both together), 보다가 나갔어요 (I stopped watching and left).
+- 자다가 일어났어요. | استيقظت من النوم في منتصفه. | I woke up in the middle of my sleep.
+- 집에 가다가 넘어졌어요. | وقعت وأنا في طريقي إلى البيت. | I fell on my way home.
+- 공부하다가 쉬었어요. | توقفت عن الدراسة لأرتاح. | I took a break from studying.
+- 웃다가 울었어요. | ضحكت ثم بكيت. | I was laughing, then I cried.
+> 저는 영화를 보다가 잠이 들었어요. | نمت في منتصف الفيلم. | I fell asleep in the middle of the film.
+> 요리하다가 손을 조금 다쳤어요. | جرحت يدي قليلًا وأنا أطبخ. | I hurt my hand a little while I was cooking.
+? 영화를 ___ 나왔어요. 너무 재미없었어요. | 보다가 / 보면서 / 보러 | تركتُ الفيلم قبل نهايته: 보다가. | I left before the end: 보다가.
+? 시장에 ___ 옛날 친구를 만났어요. | 가다가 / 가는다가 / 갈다가 | -다가 على الجذر بلا تغيير: 가다가. | -다가 goes straight onto the stem: 가다가.
+? “청소하다가 쉬었어요.” 청소는 아직 ___. | 안 끝났어요 / 끝났어요 / 깨끗해요 | -다가: توقف الفعل قبل نهايته. | -다가: the action stopped before its end.
+? 버스를 ___ 지하철로 갈아탔어요. | 타다가 / 타면서 / 타러 | تركنا الباص ثم ركبنا المترو، وليسا معًا. | We left the bus for the metro, not both at once.
+? 케이크를 ___ 우유가 없어서 가게에 갔어요. | 만들다가 / 만들으다가 / 만드다가 | الجذر 만들 كما هو: 만들다가. | The stem 만들 stays as it is: 만들다가.
+? 노래를 ___ 샤워해요. 매일 그래요. | 부르면서 / 부르다가 / 부르러 | معًا كل يوم: -(으)면서. | Both at once, every day: -(으)면서.
+
+@lesson G2 | 누구나·아무도·뭐든지 | الجميع، لا أحد، أي شيء | Everyone, no one, anything
+intro | كلمات السؤال 누구 و 뭐 و 언제 و 어디 تصير كلمات للتعميم: الجميع، أي وقت، أي شيء. ومع النفي نستعمل 아무. | The question words 누구, 뭐, 언제, 어디 turn into words for everyone, any time, anything. With a negative we use 아무.
+sum | الجميع: 누구나. لا أحد: 아무도 مع النفي. أي شيء: 뭐든지. | Everyone: 누구나. No one: 아무도 with a negative. Anything: 뭐든지.
+# 누구나 알아요, 아무도 몰라요 | الجميع ولا أحد | Everyone, no one
+rule | 누구나 = كل الناس، والفعل مثبت: 이 노래는 누구나 알아요. | 누구나 = everybody, with a positive verb: 이 노래는 누구나 알아요.
+rule | 아무도 = لا أحد، والفعل منفي دائمًا: 아무도 안 왔어요. 아무도 없어요. | 아무도 = nobody, always with a negative verb: 아무도 안 왔어요. 아무도 없어요.
+rule | للأشياء 아무것도 (لا شيء)، وللأماكن 아무 데도 (لا مكان)، مع النفي أيضًا. | For things 아무것도 (nothing), for places 아무 데도 (nowhere), also with a negative.
+- 누구나 할 수 있어요. | يستطيع الجميع أن يفعله. | Anyone can do it.
+- 아무도 없어요. | لا يوجد أحد. | There is no one.
+- 아무것도 안 먹었어요. | لم آكل شيئًا. | I didn't eat anything.
+- 아무 데도 안 가요. | لا أذهب إلى أي مكان. | I'm not going anywhere.
+- 언제나 바빠요. | هو مشغول دائمًا. | He is always busy.
+> 불고기는 누구나 쉽게 만들 수 있어요. | يستطيع أي شخص أن يحضّر البولغوغي بسهولة. | Anyone can make bulgogi easily.
+> 냉장고에 아무것도 없어서 시장에 갔어요. | ذهبت إلى السوق لأن الثلاجة فارغة. | There was nothing in the fridge, so I went to the market.
+? 이 요리는 아주 쉬워요. ___ 만들 수 있어요. | 누구나 / 아무도 / 아무것도 | فعل مثبت و«الجميع»: 누구나. | A positive verb and “everyone”: 누구나.
+? 집에 ___ 없어요. 모두 나갔어요. | 아무도 / 누구나 / 언제나 | مع 없어요 ولا أحد: 아무도. | With 없어요, no one: 아무도.
+? 배가 아파서 ___ 안 먹었어요. | 아무것도 / 아무도 / 누구나 | لا شيء من الطعام: 아무것도. | Nothing to eat: 아무것도.
+? 시험이 어려웠어요. 아무도 답을 ___. | 몰랐어요 / 알았어요 / 말했어요 | 아무도 تحتاج فعلًا منفيًا في معناه: 몰랐어요. | 아무도 needs a negative verb: 몰랐어요.
+? 이번 휴가에는 ___ 안 가고 집에서 쉬었어요. | 아무 데도 / 누구나 / 언제나 | مكان مع النفي: 아무 데도. | A place with a negative: 아무 데도.
+? 우리 할머니는 ___ 아침 여섯 시에 일어나세요. | 언제나 / 아무도 / 아무것도 | دائمًا: 언제나. | Always: 언제나.
+# 뭐든지·언제든지·아무거나 | أي شيء، أي وقت | Anything, any time
+rule | كلمة السؤال مع -든지 = أيًّا كان: 뭐든지، 언제든지، 어디든지، 누구든지. | A question word with -든지 = no matter which: 뭐든지, 언제든지, 어디든지, 누구든지.
+rule | نستعملها للعرض والترحيب: 언제든지 오세요. 뭐든지 물어보세요. | We use them to offer and welcome: 언제든지 오세요. 뭐든지 물어보세요.
+rule | 아무거나 = أي شيء بلا اختيار، والفعل مثبت: 아무거나 괜찮아요. | 아무거나 = anything, I'm not choosing, with a positive verb: 아무거나 괜찮아요.
+- 뭐든지 잘 먹어요. | آكل كل شيء. | I eat anything.
+- 언제든지 전화하세요. | اتصل في أي وقت. | Call any time.
+- 어디든지 갈 수 있어요. | أستطيع أن أذهب إلى أي مكان. | I can go anywhere.
+- 아무거나 주세요. | أعطني أي شيء. | Give me anything.
+> 질문이 있으면 언제든지 전화하세요. | إذا كان عندك سؤال فاتصل في أي وقت. | If you have a question, call any time.
+> 제 동생은 뭐든지 맛있게 먹어요. | أخي الصغير يأكل كل شيء بشهية. | My little brother enjoys eating anything.
+? 저는 ___ 잘 먹어요. 매운 것도 좋아해요. | 뭐든지 / 아무도 / 아무것도 | كل شيء مع فعل مثبت: 뭐든지. | Anything, with a positive verb: 뭐든지.
+? – 뭐 마실까요? – ___ 괜찮아요. | 아무거나 / 아무도 / 아무것도 | أي شيء يناسبني: 아무거나. | Anything is fine: 아무거나.
+? 우리 가게는 24시간 문을 열어요. ___ 오세요. | 언제든지 / 아무도 / 아무것도 | المحل مفتوح طوال اليوم: 언제든지. | Open all day: 언제든지.
+? 이 버스 표로 부산도 대구도 ___ 갈 수 있어요. | 어디든지 / 누구든지 / 아무 데도 | نتكلم عن الأماكن والفعل مثبت: 어디든지. | Places, with a positive verb: 어디든지.
+? 회원이 아니어도 돼요. ___ 들어오세요. | 누구든지 / 아무도 / 아무것도 | كل الناس مرحّب بهم: 누구든지. | Everybody is welcome: 누구든지.
+? 지금은 배가 불러요. ___ 먹고 싶지 않아요. | 아무것도 / 아무거나 / 뭐든지 | مع النفي: 아무것도. | With a negative: 아무것도.
+
+@lesson R1 | 옥탑방의 화분 8: 마아물 | أصيص على السطح (8): المعمول | The flowerpot on the rooftop (8): Maamoul
+intro | تتذكّر معلّمة الرسم جدّ أونسو وقبعته الخضراء، وطلبت من سلمى أن تعود بعد أسبوع. تريد سلمى أن تشكرها بهدية من بلدها. | The art teacher remembers Eunseo's grandfather and his green hat, and asked Selma to come back in a week. Selma wants to bring her something from home.
+sum | عندنا الآن اسم شارع: 해바라기길! وتعلّمنا الجذور 식 و 요 و 리 و 품. | Now we have a street name: 해바라기길! And we learned the roots 식, 요, 리 and 품.
+# 선생님의 봉투 | مظروف المعلّمة | The teacher's envelope
+rule | لاحظ 읽으면서 و 먹다가 و 아무도 في النص: كلها من هذه الوحدة. | Notice 읽으면서, 먹다가 and 아무도 in the text: all from this unit.
+- 반죽 | عجين | dough
+- 대추야자 | تمر | dates
+- 봉투 | مظروف | envelope
+- 생각나다 | يخطر بالبال، يتذكّر | come to mind
+> 토요일에 셀마는 지은 씨하고 하준 씨 빵집에 갔어요. | يوم السبت ذهبت سلمى مع جيئون إلى مخبز هاجون. | On Saturday Selma went to Hajun's bakery with Jieun.
+> 셀마는 어머니의 요리법을 읽으면서 반죽을 만들었어요. | صنعت سلمى العجين وهي تقرأ وصفة أمها. | Selma made the dough while reading her mother's recipe.
+> 하준 씨는 대추야자를 작게 썰었어요. | وقطّع هاجون التمر قطعًا صغيرة. | Hajun cut the dates into small pieces.
+> 오븐에서 고소한 냄새가 났어요. 지은 씨는 벌써 배가 고팠어요. | فاحت من الفرن رائحة طيبة، وجاعت جيئون قبل أن ينضج. | A nutty smell came from the oven. Jieun was hungry already.
+> 저녁에 미술 선생님은 마아물을 드시다가 갑자기 말씀하셨어요. | في المساء كانت معلّمة الرسم تأكل المعمول، وفجأة قالت: | That evening the art teacher was eating a maamoul when she suddenly said:
+> “아, 생각났어요! 은서 할아버지의 편지가 있어요.” | آه، تذكّرت! عندي رسالة من جدّ أونسو. | “Ah, I remember! I have a letter from Eunseo's grandfather.”
+> 봉투가 비에 젖어서 집 번호는 아무도 읽을 수 없었어요. | كان المطر قد بلّل المظروف، فلم يستطع أحد قراءة رقم البيت. | Rain had wet the envelope, so no one could read the house number.
+> 하지만 길 이름은 남아 있었어요. “해바라기길.” 내일 거기에 누가 있을까요? | لكن اسم الشارع بقي: «شارع دوّار الشمس». من سيكون هناك غدًا؟ | But the street name was still there: “Sunflower Street”. Who will be there?
+? 세 사람은 ___에서 마아물을 만들었어요. | 빵집 / 학교 / 옥탑방 | ذهبوا إلى مخبز هاجون. | They went to Hajun's bakery.
+? 셀마는 ___의 요리법을 읽었어요. | 어머니 / 선생님 / 은서 | الوصفة من أمها. | The recipe is her mother's.
+? 하준 씨는 ___를 썰었어요. | 대추야자 / 고기 / 감자 | قطّع هاجون التمر. | Hajun cut up the dates.
+? 선생님은 마아물을 드시다가 ___가 생각났어요. | 편지 / 노래 / 전화 | تذكّرت رسالة الجدّ. | She remembered the grandfather's letter.
+? 봉투에서 집 ___는 읽을 수 없었어요. | 번호 / 가구 / 열쇠 | محا المطر رقم البيت. | The rain had washed away the house number.
+? 셀마는 이제 길의 ___을 알아요. | 이름 / 사진 / 그림 | عرفت اسم الشارع فقط. | All she knows is the name of the street.
+# 말의 뿌리: 식·요·리·품 | جذور: 식 و 요 و 리 و 품 | Word roots: 식·요·리·품
+rule | كثير من الكلمات الكورية مركّب من مقاطع لكل منها معنى، فمعرفة المقطع تفتح كلمات كثيرة. | Many Korean words are built from syllables that each have a meaning, so one syllable opens many words.
+rule | قد يتغيّر حرف 리을 في أول الكلمة: 요리 و 재료 فيهما المقطع نفسه (مادة). | The letter ㄹ may change at the start of a word: 요리 and 재료 hold the same syllable (material).
+= 식 | أكل، طعام: 식사، 음식 | food, eating: 식사, 음식
+= 요 | مادة، أجر (료 في غير أول الكلمة): 요리، 재료 | material, fee (료 inside a word): 요리, 재료
+= 리 | ترتيب، معالجة: 요리، 정리 | putting in order, handling: 요리, 정리
+= 품 | شيء، سلعة: 식품، 상품 | article, goods: 식품, 상품
+- 식품 | مواد غذائية | food products
+- 식초 | خل | vinegar
+- 무료 | مجاني | free of charge
+- 상품 | سلعة، بضاعة | goods, product
+> 저는 식사 후에 부엌을 정리해요. | أرتّب المطبخ بعد الطعام. | I tidy the kitchen after the meal.
+> 이 가게는 여러 나라의 식품을 팔아요. | يبيع هذا المحل أغذية من بلاد مختلفة. | This shop sells food from many countries.
+? 저녁 ___를 하고 산책했어요. | 식사 / 정리 / 상품 | الأكل: 식사. | Eating a meal: 식사.
+? 박물관이 오늘은 ___예요. 돈을 안 내요. | 무료 / 재료 / 요리 | بلا أجر: 무료. | No fee: 무료.
+? 방에 책이 너무 많아서 ___를 했어요. | 정리 / 식사 / 식초 | الترتيب: 정리. | Putting in order: 정리.
+? “식품, 식당, 음식”의 “식”은 ___하고 관계가 있어요. | 먹는 것 / 가는 것 / 자는 것 | 식 = أكل. | 식 = eating.
+? 이 가게에는 싸고 좋은 ___이 많아요. | 상품 / 식사 / 정리 | البضاعة: 상품. | Goods: 상품.
+? 샐러드에 ___를 조금 넣으면 맛이 시어요. | 식초 / 설탕 / 정리 | الخل حامض: 식초. | Vinegar is sour: 식초.
+
+@lesson Q1 | 26과 복습 | مراجعة الوحدة 26 | Review: unit 26
+intro | مراجعة الطبخ والمكوّنات، و -(으)면서 و -다가، و 누구나 و 아무도 و 뭐든지. | Review of cooking and ingredients, -(으)면서 and -다가, and 누구나, 아무도, 뭐든지.
+sum | راجعنا الوحدة 26. التالي: السفر والمطار، والأفعال التي تقع على الشيء: 보이다، 들리다. | Unit 26 reviewed. Next: travel and the airport, and passive verbs such as 보이다 and 들리다.
+words
+# 같이 요리해요 | لنطبخ معًا | Let's cook together
+rule | معًا: -(으)면서، وقطع في المنتصف: -다가. | Both at once: -(으)면서. Breaking off: -다가.
+rule | الجميع 누구나، لا أحد 아무도 + نفي، أي شيء 뭐든지. | Everyone 누구나, no one 아무도 + negative, anything 뭐든지.
+- 재료를 준비해요. | أحضّر المكوّنات. | I prepare the ingredients.
+- 요리하면서 노래해요. | أغنّي وأنا أطبخ. | I sing while cooking.
+- 맛이 싱거워요. | الطعم ينقصه ملح. | It tastes bland.
+- 아무거나 괜찮아요. | أي شيء يناسبني. | Anything is fine.
+> 그다음에 고추장을 한 큰술 넣으세요. | بعد ذلك أضف ملعقة كبيرة من معجون الفلفل. | After that, add a tablespoon of chilli paste.
+> 우리는 이야기하면서 만두를 만들었어요. | صنعنا الماندو ونحن نتحدّث. | We made dumplings while chatting.
+? 냄비에 물을 넣고 ___. | 끓이세요 / 써세요 / 구우세요 | الماء يُغلى: 끓이다. | Water is boiled: 끓이다.
+? 저는 영상을 ___ 요리를 배워요. | 보면서 / 보으면서 / 보는면서 | بعد حركة: 보면서. | After a vowel: 보면서.
+? 공부를 ___ 배가 고파서 라면을 끓였어요. | 하다가 / 하러 / 할다가 | توقفت الدراسة في منتصفها: 하다가. | The studying was broken off: 하다가.
+? 국이 너무 짜요. ___을 많이 넣었어요. | 소금 / 물 / 설탕 | المالح سببه الملح: 소금. | Salt makes it salty: 소금.
+? 교실에 ___ 없었어요. 문도 닫혀 있었어요. | 아무도 / 누구나 / 뭐든지 | لا أحد مع النفي: 아무도. | No one, with a negative: 아무도.
+? 김밥은 어렵지 않아요. ___ 만들 수 있어요. | 누구나 / 아무도 / 아무것도 | الجميع مع فعل مثبت: 누구나. | Everyone, with a positive verb: 누구나.
+? 먼저 채소를 씻고, ___ 써세요. | 그다음에 / 먼저 / 아무도 | الخطوة الثانية: 그다음에. | The second step: 그다음에.
+? – 뭐 드시겠어요? – 저는 ___ 다 좋아요. | 뭐든지 / 아무것도 / 아무도 | كل شيء يعجبني: 뭐든지. | I like anything: 뭐든지.

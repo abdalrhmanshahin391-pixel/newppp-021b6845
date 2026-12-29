@@ -1,0 +1,222 @@
+@unit 12 | يومي من الصبح للمسا | My day from morning to evening
+
+@words W1 | روتين اليوم | The daily routine
+하루 | يوم كامل، نهار | a day | 오늘 하루가 아주 길어요. | اليوم طويل جدًا. | Today is a very long day. | 🌞
+일어나요 | يستيقظ، ينهض (일어나다) | get up (일어나다) | 저는 매일 여섯 시에 일어나요. | أستيقظ كل يوم في السادسة. | I get up at six every day. | 🛏️
+알람 | منبّه | alarm | 알람을 일곱 시에 맞춰요. | أضبط المنبّه على السابعة. | I set the alarm for seven. | ⏰
+세수해요 | يغسل وجهه (세수하다) | wash one's face (세수하다) | 저는 아침에 찬물로 세수해요. | أغسل وجهي صباحًا بماء بارد. | In the morning I wash my face with cold water. | 🧼
+양치해요 | ينظّف أسنانه (양치하다) | brush one's teeth (양치하다) | 동생은 밥을 먹고 양치해요. | يأكل أخي الصغير ثم ينظّف أسنانه. | My little brother eats and then brushes his teeth. | 🪥
+샤워 | استحمام (بالدوش) | shower | 저는 저녁에 샤워를 해요. | أستحمّ في المساء. | I take a shower in the evening. | 🚿
+일찍 | باكرًا | early | 할머니는 아침에 일찍 일어나세요. | تستيقظ جدتي باكرًا. | My grandmother gets up early in the morning. | 🐓
+늦게 | متأخرًا (في وقت متأخر) | late | 형은 밤에 늦게 자요. | ينام أخي الأكبر متأخرًا. | My older brother goes to bed late. | 🌙
+준비해요 | يُعِدّ، يجهّز (준비하다) | prepare, get ready (준비하다) | 어머니가 아침을 준비해요. | تُعِدّ أمي الفطور. | My mother prepares breakfast. | 🍳
+출근해요 | يذهب إلى عمله (출근하다) | go to work (출근하다) | 아버지는 여덟 시에 출근해요. | يذهب أبي إلى عمله في الثامنة. | My father goes to work at eight. | 💼
+퇴근해요 | يغادر عمله (퇴근하다) | leave work (퇴근하다) | 언니는 여섯 시에 퇴근해요. | تغادر أختي الكبرى عملها في السادسة. | My older sister leaves work at six. | 🌆
+보통 | عادةً | usually | 저는 보통 열한 시에 자요. | أنام عادةً في الحادية عشرة. | I usually go to bed at eleven. | 🔁
+* 아침에 {알람}이 여섯 시에 울려요. | يرنّ المنبّه في السادسة صباحًا. | The alarm rings at six in the morning.
+* 우리 아버지는 매일 {일찍} 출근해요. | يذهب أبي إلى عمله باكرًا كل يوم. | My father goes to work early every day.
+* 저는 {보통} 버스로 학교에 가요. | أذهب إلى المدرسة بالحافلة عادةً. | I usually go to school by bus.
+* 운동을 하고 {샤워}를 해요. | أتمرّن ثم أستحمّ. | I exercise and then take a shower.
+* 민수 씨는 토요일에 {늦게} 일어나요. | يستيقظ مينسو متأخرًا يوم السبت. | On Saturday Minsu gets up late.
+* 오늘 {하루}도 수고하셨어요. | يعطيك العافية على تعب اليوم. | Thank you for your hard work today.
+
+@lesson S1 | 저의 하루 | يومي | My day
+intro | نصف يومنا العادي بالترتيب: متى نستيقظ، ومتى نذهب إلى الدراسة أو العمل، وماذا نفعل في المساء. | We describe our usual day in order: when we get up, when we go to class or to work, and what we do in the evening.
+sum | نقول: 저는 보통 일곱 시에 일어나요. ونسأل: 보통 몇 시에 자요? | We say: 저는 보통 일곱 시에 일어나요. And we ask: 보통 몇 시에 자요?
+# 아침 | الصباح | The morning
+rule | الترتيب المعتاد: من ثم الوقت ثم الفعل في الآخر: 저는 일곱 시에 일어나요. | The usual order: who, when, and the verb at the end: 저는 일곱 시에 일어나요.
+rule | نضع 보통 (عادةً) قبل الوقت: 보통 여덟 시에 나가요. | Put 보통 (usually) before the time: 보통 여덟 시에 나가요.
+rule | «الصباح» و«الفطور» كلمة واحدة: 아침에 صباحًا، 아침을 먹어요 أتناول الفطور. | “Morning” and “breakfast” are one word: 아침에 in the morning, 아침을 먹어요 I have breakfast.
+- 몇 시에 일어나요? | في أي ساعة تستيقظ؟ | What time do you get up?
+- 일곱 시에 일어나요. | أستيقظ في السابعة. | I get up at seven.
+- 세수를 해요. | أغسل وجهي. | I wash my face.
+- 아침을 먹어요. | أتناول الفطور. | I have breakfast.
+- 옷을 입어요. | ألبس ثيابي. | I get dressed.
+- 집에서 나가요. | أخرج من البيت. | I leave the house.
+> 저는 보통 여섯 시에 일어나요. | أستيقظ عادةً في السادسة. | I usually get up at six.
+> 우리는 일곱 시 반에 아침을 먹어요. | نتناول الفطور في السابعة والنصف. | We have breakfast at half past seven.
+? 알람이 울려요. 저는 ___. | 일어나요 / 자요 / 퇴근해요 | يرنّ المنبّه فنستيقظ: 일어나요. | The alarm rings and we get up: 일어나요.
+? – 보통 ___ 시에 일어나요? – 일곱 시에 일어나요. | 몇 / 뭐 / 어디 | نسأل عن الساعة: 몇 시. | We ask for the hour: 몇 시.
+? 배가 고파요. 아침을 ___. | 먹어요 / 입어요 / 자요 | الفطور نأكله: 아침을 먹어요. | We eat breakfast: 아침을 먹어요.
+? 저는 밥을 먹고 ___. | 양치해요 / 일어나요 / 세 시예요 | بعد الأكل ننظّف الأسنان: 양치해요. | After eating we brush our teeth: 양치해요.
+? 아버지는 여덟 시에 회사에 가요. 여덟 시에 ___. | 출근해요 / 퇴근해요 / 일어나요 | يذهب إلى العمل: 출근해요. | He goes to work: 출근해요.
+? 저는 다섯 시에 일어나요. 아주 ___ 일어나요. | 일찍 / 늦게 / 전혀 | الخامسة صباحًا وقت باكر: 일찍. | Five in the morning is early: 일찍.
+# 저녁 | المساء | The evening
+rule | نقول 집에 와요 أي «أعود إلى البيت»، ولا نحتاج إلى كلمة «بيتي». | We say 집에 와요, “I come home”; there is no need for “my”.
+rule | قبل الظهر 오전 وبعده 오후: 오전 아홉 시، 오후 세 시. | Before noon is 오전, after noon 오후: 오전 아홉 시, 오후 세 시.
+rule | نسأل عن اليوم العادي: 저녁에 보통 뭐 해요? | We ask about someone's usual evening: 저녁에 보통 뭐 해요?
+- 오후 세 시 | الثالثة بعد الظهر | three in the afternoon
+- 수업이 끝나요. | تنتهي الحصة. | Class ends.
+- 집에 와요. | أعود إلى البيت. | I come home.
+- 숙제를 해요. | أكتب واجباتي. | I do my homework.
+- 텔레비전을 봐요. | أشاهد التلفاز. | I watch TV.
+- 늦게 자요. | أنام متأخرًا. | I go to bed late.
+> 저녁에 보통 뭐 해요? | ماذا تفعل عادةً في المساء؟ | What do you usually do in the evening?
+> 저는 오후 다섯 시에 집에 와요. | أعود إلى البيت في الخامسة بعد الظهر. | I come home at five in the afternoon.
+? 수업은 오후 두 시에 ___. 그리고 집에 가요. | 끝나요 / 일어나요 / 먹어요 | تنتهي الحصة ثم نعود: 끝나요. | Class ends and then we go home: 끝나요.
+? 언니는 여섯 시에 ___. 일곱 시에 집에 와요. | 퇴근해요 / 출근해요 / 일어나요 | مغادرة العمل: 퇴근해요. | Leaving work: 퇴근해요.
+? – 저녁에 ___ 뭐 해요? – 책을 읽어요. | 보통 / 전혀 / 몇 | نسأل عن العادة: 보통. | We ask about a habit: 보통.
+? 점심은 보통 ___ 한 시에 먹어요. | 오후 / 오전 / 아침 | الواحدة بعد الظهر: 오후 한 시. | One in the afternoon: 오후 한 시.
+? 형은 밤 두 시에 자요. 아주 ___ 자요. | 늦게 / 일찍 / 조금 | الثانية ليلًا وقت متأخر: 늦게. | Two at night is late: 늦게.
+? 저녁에 숙제를 ___. | 해요 / 마셔요 / 타요 | 숙제를 해요 = أكتب الواجب. | 숙제를 해요 = do homework.
+
+@words W2 | أعمال البيت | Housework
+집안일 | أعمال البيت | housework | 토요일에는 집안일을 해요. | أقوم بأعمال البيت يوم السبت. | On Saturday I do the housework. | 🏡
+청소기 | مكنسة كهربائية | vacuum cleaner | 이 청소기는 조용해요. | هذه المكنسة هادئة. | This vacuum cleaner is quiet. | 🧹
+빨래 | غسيل الملابس | laundry | 오늘은 빨래가 많아요. | غسيل اليوم كثير. | There is a lot of laundry today. | 🧺
+설거지 | غسل الصحون | washing-up | 오빠는 저녁마다 설거지를 해요. | يغسل أخي الأكبر الصحون كل مساء. | My older brother does the washing-up every evening. | 🍽️
+쓰레기 | قمامة، نفايات | rubbish | 쓰레기는 문 앞에 있어요. | القمامة أمام الباب. | The rubbish is in front of the door. | 🗑️
+먼지 | غبار | dust | 책상 위에 먼지가 많아요. | على المكتب غبار كثير. | There is a lot of dust on the desk. | 🌫️
+버려요 | يرمي (في القمامة) (버리다) | throw away (버리다) | 저는 밤에 쓰레기를 버려요. | أرمي القمامة ليلًا. | I take out the rubbish at night. | 🚮
+닦아요 | يمسح (닦다) | wipe (닦다) | 누나가 창문을 닦아요. | تمسح أختي الكبرى النافذة. | My older sister wipes the window. | 🧽
+정리해요 | يرتّب (정리하다) | tidy up (정리하다) | 저는 주말에 방을 정리해요. | أرتّب غرفتي في نهاية الأسبوع. | I tidy my room at the weekend. | 🗂️
+깨끗해요 | نظيف (깨끗하다) | be clean (깨끗하다) | 부엌이 아주 깨끗해요. | المطبخ نظيف جدًا. | The kitchen is very clean. | ✨
+더러워요 | متّسخ (더럽다) | be dirty (더럽다) | 신발이 정말 더러워요. | الحذاء متّسخ حقًا. | The shoes are really dirty. | 👟
+도와줘요 | يساعد (도와주다) | help (도와주다) | 저는 저녁에 동생을 도와줘요. | أساعد أخي الصغير في المساء. | I help my little brother in the evening. | 🤝
+* 저녁을 먹고 {설거지}를 했어요. | تناولت العشاء ثم غسلت الصحون. | I had dinner and then did the washing-up.
+* 동생이 방에서 {청소기}를 돌려요. | ينظّف أخي الصغير الغرفة بالمكنسة. | My little brother is vacuuming in the room.
+* 토요일 아침에 {빨래}를 했어요. | غسلت الملابس صباح السبت. | I did the laundry on Saturday morning.
+* 형은 {집안일}을 아주 잘해요. | يجيد أخي الأكبر أعمال البيت. | My older brother is very good at housework.
+* 방에 {먼지}가 많아요. 창문을 열어요. | في الغرفة غبار كثير. نفتح النافذة. | There is a lot of dust in the room. We open the window.
+* 여기에 {쓰레기}를 버리세요. | ارمِ القمامة هنا. | Throw the rubbish away here.
+
+@lesson G1 | -았어요/었어요 | الماضي | The past
+intro | نتحدث لأول مرة عمّا حدث أمس. نأخذ الصيغة التي نعرفها (가요، 먹어요) ونضع ㅆ مكان 요 ثم 어요. | For the first time we talk about what happened yesterday. We take the form we know (가요, 먹어요), put ㅆ where 요 was, and add 어요.
+sum | 갔어요 ← 가요، 먹었어요 ← 먹어요، 했어요 ← 해요. ومع الاسم: 학생이었어요، 가수였어요. | 가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요. With a noun: 학생이었어요, 가수였어요.
+# 갔어요, 먹었어요 | ذهبتُ، أكلتُ | I went, I ate
+rule | بعد ㅏ أو ㅗ في الجذع -았어요: 앉았어요 ← 앉다. وبعد غيرهما -었어요: 읽었어요 ← 읽다. | After ㅏ or ㅗ in the stem -았어요: 앉다 → 앉았어요. After other vowels -었어요: 읽다 → 읽었어요.
+rule | الحيلة: احذف 요 من صيغة الحاضر وأضف ㅆ어요: 갔어요 ← 가요، 봤어요 ← 봐요. | A trick: drop 요 from the present form and add ㅆ어요: 가요 → 갔어요, 봐요 → 봤어요.
+rule | الصيغة واحدة لكل الأشخاص: 갔어요 = ذهبتُ، ذهبتَ، ذهبَ. | One form serves everyone: 갔어요 = I went, you went, she went.
+= 가요 → 갔어요 | يذهب، ذهب | go, went
+= 먹어요 → 먹었어요 | يأكل، أكل | eat, ate
+- 어제 친구를 만났어요. | التقيت صديقًا أمس. | I met a friend yesterday.
+- 영화를 봤어요. | شاهدت فيلمًا. | I watched a film.
+- 책을 읽었어요. | قرأت كتابًا. | I read a book.
+- 집에 있었어요. | كنت في البيت. | I was at home.
+> 저는 어제 도서관에 갔어요. | ذهبت إلى المكتبة أمس. | I went to the library yesterday.
+> 우리는 김밥을 많이 먹었어요. | أكلنا الكثير من الكيمباب. | We ate a lot of gimbap.
+? 저는 어제 박물관에 ___. | 갔어요 / 가요 / 갈까요 | 어제 = أمس، إذن الماضي: 갔어요. | 어제 = yesterday, so the past: 갔어요.
+? 어제 비빔밥을 ___. | 먹었어요 / 먹았어요 / 먹어요 | الجذع 먹 فيه ㅓ: 먹었어요. | The stem 먹 has ㅓ: 먹었어요.
+? 어제 친구를 ___. | 만났어요 / 만났아요 / 만나요 | 만났어요 ← 만나요: الماضي دائمًا بـ 어요. | 만나요 → 만났어요: the past always ends in 어요.
+? 어제 텔레비전을 ___. | 봤어요 / 봐요 / 봤아요 | 봤어요 ← 봐요. | 봐요 → 봤어요.
+? 저는 어제 책을 ___. | 읽었어요 / 읽았어요 / 읽어요 | الجذع 읽 فيه ㅣ: 읽었어요. | The stem 읽 has ㅣ: 읽었어요.
+? ___ 우리는 영화를 봤어요. | 어제 / 내일 / 지금 | الفعل ماضٍ: 어제. | The verb is in the past: 어제.
+# 했어요, 마셨어요, 였어요 | صيغ مختصرة | Short forms
+rule | كل أفعال 하다 تصبح 했어요: 공부했어요، 청소했어요. | All 하다 verbs become 했어요: 공부했어요, 청소했어요.
+rule | تندمج الحركات كما في الحاضر: 마셨어요 ← 마셔요، 배웠어요 ← 배워요، 썼어요 ← 써요. | The vowels melt together as in the present: 마셔요 → 마셨어요, 배워요 → 배웠어요, 써요 → 썼어요.
+rule | مع الاسم: 이었어요 بعد حرف ساكن و 였어요 بعد حركة: 학생이었어요، 가수였어요. | With a noun: 이었어요 after a consonant, 였어요 after a vowel: 학생이었어요, 가수였어요.
+- 어제 청소를 했어요. | نظّفت أمس. | I cleaned yesterday.
+- 커피를 두 잔 마셨어요. | شربت فنجاني قهوة. | I drank two cups of coffee.
+- 편지를 썼어요. | كتبت رسالة. | I wrote a letter.
+- 음악을 들었어요. | استمعت إلى الموسيقى. | I listened to music.
+- 어제는 토요일이었어요. | كان أمس يوم السبت. | Yesterday was Saturday.
+- 어디였어요? | أين كان ذلك؟ | Where was it?
+> 민수 씨는 어제 집에서 공부했어요. | درس مينسو أمس في البيت. | Minsu studied at home yesterday.
+> 할아버지는 옛날에 의사였어요. | كان جدي طبيبًا فيما مضى. | My grandfather was a doctor long ago.
+? 저는 어제 방을 청소___. | 했어요 / 하었어요 / 해요 | ماضي 해요 هو 했어요. | The past of 해요 is 했어요.
+? 어제 커피를 세 잔 ___. | 마셨어요 / 마시았어요 / 마셔요 | 마셨어요 ← 마셔요. | 마셔요 → 마셨어요.
+? 어제는 일요일___. | 이었어요 / 였어요 / 이에요 | بعد حرف ساكن في الماضي: 이었어요. | After a consonant, in the past: 이었어요.
+? 아버지는 옛날에 축구 선수___. | 였어요 / 이었어요 / 이에요 | بعد حركة في الماضي: 였어요. | After a vowel, in the past: 였어요.
+? 작년에 한국어를 ___. 지금은 영어를 배워요. | 배웠어요 / 배우았어요 / 배워요 | 작년 = السنة الماضية: 배웠어요. | 작년 = last year: 배웠어요.
+? 어제 라디오에서 이 노래를 ___. | 들었어요 / 듣었어요 / 들어요 | 들었어요 ← 들어요 (듣다). | 들어요 → 들었어요 (듣다).
+
+@lesson G2 | -고, -기 전에 | ثم، وقبل أن | And then, and before
+intro | نربط أفعال يومنا: نفعل هذا ثم ذاك بـ -고، ونقول «قبل أن» بـ -기 전에، ونبدأ جملة جديدة بـ 그리고. | We join the actions of our day: this and then that with -고, “before” with -기 전에, and a new sentence with 그리고.
+sum | 밥을 먹고 양치해요: آكل ثم أنظّف أسناني. 자기 전에 양치해요: أنظّفها قبل النوم. | 밥을 먹고 양치해요: I eat and then brush my teeth. 자기 전에 양치해요: I brush them before I go to bed.
+# 먹고 가요 | آكل ثم أذهب | I eat and then go
+rule | نضيف -고 إلى الجذع مباشرة: 먹고، 보고، 마시고. لا تتغيّر أبدًا. | Add -고 straight to the stem: 먹고, 보고, 마시고. It never changes.
+rule | الزمن في الفعل الأخير فقط: 숙제를 하고 잤어요 = كتبت الواجب ثم نمت. | Only the last verb shows the time: 숙제를 하고 잤어요 = I did my homework and then slept.
+rule | 그리고 تبدأ جملة جديدة: 책을 읽었어요. 그리고 잤어요. | 그리고 opens a new sentence: 책을 읽었어요. 그리고 잤어요.
+- 샤워를 하고 자요. | أستحمّ ثم أنام. | I take a shower and then sleep.
+- 이 방은 크고 깨끗해요. | هذه الغرفة كبيرة ونظيفة. | This room is big and clean.
+- 형은 요리하고 저는 설거지해요. | أخي يطبخ وأنا أغسل الصحون. | My brother cooks and I wash up.
+- 그리고 집에 왔어요. | ثم عدت إلى البيت. | And then I came home.
+> 저는 아침을 먹고 학교에 가요. | أتناول الفطور ثم أذهب إلى المدرسة. | I have breakfast and then go to school.
+> 어제 청소를 하고 영화를 봤어요. | نظّفت أمس ثم شاهدت فيلمًا. | Yesterday I cleaned and then watched a film.
+? 저는 세수를 ___ 옷을 입어요. | 하고 / 해고 / 했어요 | الجذع 하 + 고: 하고. | Stem 하 + 고: 하고.
+? 저녁을 ___ 설거지를 해요. | 먹고 / 먹어고 / 먹으고 | الجذع 먹 + 고: 먹고. | Stem 먹 + 고: 먹고.
+? 어제 숙제를 하고 ___. | 잤어요 / 자요 / 잘까요 | الزمن في الفعل الأخير: 잤어요. | The last verb shows the time: 잤어요.
+? 어제 산책을 했어요. ___ 샤워를 했어요. | 그리고 / 하고 / 보통 | تبدأ الجملة الجديدة بـ 그리고. | A new sentence opens with 그리고.
+? 이 카페는 조용하고 ___. | 깨끗해요 / 깨끗하고 / 깨끗하다고 | تنتهي الجملة بـ 해요: 깨끗해요. | The sentence ends in 해요: 깨끗해요.
+? 책을 ___ 자요. | 읽고 / 읽어고 / 읽어요 | الجذع 읽 + 고: 읽고. | Stem 읽 + 고: 읽고.
+# 자기 전에 | قبل النوم | Before going to bed
+rule | «قبل أن» = الجذع + 기 전에: 자기 전에، 먹기 전에. | “Before doing” = stem + 기 전에: 자기 전에, 먹기 전에.
+rule | ومع الاسم 전에 وحدها: 수업 전에، 점심 전에. | With a noun just 전에: 수업 전에, 점심 전에.
+rule | لا يتغيّر الفعل قبل 전에 في الماضي: 자기 전에 책을 읽었어요. | The verb before 전에 stays the same in the past: 자기 전에 책을 읽었어요.
+- 자기 전에 | قبل النوم | before going to bed
+- 밥을 먹기 전에 | قبل الأكل | before eating
+- 수업 전에 | قبل الحصة | before class
+- 한 시간 전에 | قبل ساعة | an hour ago
+- 나가기 전에 | قبل الخروج | before going out
+> 저는 자기 전에 책을 읽어요. | أقرأ قبل النوم. | I read before I go to bed.
+> 밥을 먹기 전에 손을 씻어요. | نغسل أيدينا قبل الأكل. | We wash our hands before we eat.
+? 저는 ___ 전에 양치해요. | 자기 / 자고 / 자요 | الجذع 자 + 기 전에. | Stem 자 + 기 전에.
+? 밥을 ___ 전에 손을 씻어요. | 먹기 / 먹고 / 먹었어요 | الجذع 먹 + 기 전에. | Stem 먹 + 기 전에.
+? 수업 ___ 커피를 마셔요. 수업은 아홉 시예요. 지금은 여덟 시예요. | 전에 / 기 전에 / 하기 | مع الاسم 전에 وحدها. | With a noun just 전에.
+? 집에서 나가기 ___ 옷을 입어요. | 전에 / 부터 / 하고 | نلبس قبل الخروج: 나가기 전에. | We dress before we leave: 나가기 전에.
+? 영화가 세 시에 시작했어요. 지금 네 시예요. 영화는 한 시간 ___ 시작했어요. | 전에 / 까지 / 기 전에 | «قبل ساعة» = 한 시간 전에. | “An hour ago” = 한 시간 전에.
+? 어제 ___ 전에 음악을 들었어요. | 자기 / 잤기 / 잤어요 | لا يتغيّر الفعل قبل 전에: 자기. | The verb before 전에 stays as it is: 자기.
+
+@lesson R1 | 읽기: 오마르의 토요일 | نص للقراءة: سبت عمر | Reading: Omar's Saturday
+intro | كان أمس يوم السبت. عمر يكتب في دفتر يومياته ماذا فعل من الصباح إلى المساء. | Yesterday was Saturday. Omar writes in his diary what he did from morning to evening.
+sum | قرأنا يومًا كاملًا بصيغة الماضي، وتعلمنا أربعة جذور: 일، 시، 오، 전. | We read a whole day in the past and learned four roots: 일, 시, 오, 전.
+# 바쁜 하루 | يوم مزدحم | A busy day
+rule | كل الأفعال هنا في الماضي: ابحث عن -았어요 و -었어요 و 했어요. | All the verbs here are in the past: look for -았어요, -었어요 and 했어요.
+rule | 바빴어요 هو ماضي 바빠요 (مشغول)، و 기뻤어요 ماضي 기뻐요 (مسرور). | 바빴어요 is the past of 바빠요 (be busy), 기뻤어요 the past of 기뻐요 (be glad).
+- 바빴어요. | كنت مشغولًا. | I was busy.
+- 기뻤어요. | كنت مسرورًا. | I was glad.
+- 전화를 했어요. | اتصلت بالهاتف. | I made a phone call.
+- 피곤했어요. | كنت متعبًا. | I was tired.
+> 어제는 토요일이었어요. 저는 아주 바빴어요. | كان أمس يوم السبت. كنت مشغولًا جدًا. | Yesterday was Saturday. I was very busy.
+> 아침에 늦게 일어났어요. 열 시였어요! | استيقظت متأخرًا. كانت الساعة العاشرة! | I got up late. It was ten o'clock!
+> 방이 더러웠어요. 먼저 청소를 하고 빨래를 했어요. | كانت الغرفة متّسخة. نظّفتها أولًا ثم غسلت الملابس. | My room was dirty. First I cleaned it and then did the laundry.
+> 오후에 민수 씨하고 농구를 했어요. 그리고 집에 왔어요. | لعبت كرة السلة مع مينسو بعد الظهر. ثم عدت إلى البيت. | In the afternoon I played basketball with Minsu. Then I came home.
+> 저녁을 먹기 전에 어머니한테 전화를 했어요. 저는 정말 기뻤어요. | اتصلت بأمي قبل العشاء. كنت مسرورًا حقًا. | Before dinner I called my mother. I was really glad.
+> 밤에는 피곤했어요. 책을 조금 읽고 일찍 잤어요. | كنت متعبًا في الليل. قرأت قليلًا ثم نمت باكرًا. | At night I was tired. I read a little and went to bed early.
+? 오마르 씨는 어제 ___ 시에 일어났어요. | 열 / 일곱 / 여섯 | استيقظ متأخرًا في العاشرة: 열 시. | He got up late, at ten: 열 시.
+? 오마르 씨는 ___를 하고 빨래를 했어요. | 청소 / 농구 / 전화 | نظّف الغرفة أولًا: 청소. | First he cleaned his room: 청소.
+? 오후에는 민수 씨하고 ___를 했어요. | 농구 / 축구 / 빨래 | لعبا كرة السلة: 농구. | They played basketball: 농구.
+? 저녁을 먹기 ___ 전화를 했어요. | 전에 / 까지 / 부터 | الاتصال كان قبل العشاء: 전에. | The call came before dinner: 전에.
+? 오마르 씨는 ___한테 전화를 했어요. | 어머니 / 선생님 / 동생 | اتصل بأمه: 어머니한테. | He called his mother: 어머니한테.
+? 밤에 피곤했어요. 책을 조금 읽고 ___ 잤어요. | 일찍 / 늦게 / 전혀 | آخر سطر: 일찍 잤어요. | The last line: 일찍 잤어요.
+# 말의 뿌리: 일·시·오·전 | جذور الكلمات | Word roots
+rule | أيام الأسبوع كلها فيها 일 (يوم): 월요일، 토요일. | All the days of the week hold 일 (day): 월요일, 토요일.
+rule | ومن 오 (ظهر) و 전 (قبل) جاءت 오전 = قبل الظهر. | From 오 (noon) and 전 (before) comes 오전 = before noon.
+= 일 | يوم: 휴일، 일기 | day: 휴일, 일기
+= 시 | وقت، ساعة: 시간، 시계 | time, hour: 시간, 시계
+= 오 | ظهر: 오전، 오후 | noon: 오전, 오후
+= 전 | قبل: 오전، 전날 | before: 오전, 전날
+- 휴일 | يوم عطلة | day off
+- 일기 | يوميات | diary
+- 시계 | ساعة (الجهاز) | clock, watch
+- 전날 | اليوم السابق | the day before
+> 저는 자기 전에 일기를 써요. | أكتب يومياتي قبل النوم. | I write my diary before I go to bed.
+> 휴일에는 늦게 일어나요. | أستيقظ متأخرًا في أيام العطلة. | On my days off I get up late.
+? 저는 밤마다 ___를 써요. | 일기 / 시계 / 휴일 | نكتب اليوميات: 일기를 써요. | We write a diary: 일기를 써요.
+? 내일은 ___이에요. 회사에 안 가요. | 휴일 / 시간 / 일기 | لا عمل في يوم العطلة: 휴일. | There is no work on a day off: 휴일.
+? 지금 몇 시예요? ___를 보세요. | 시계 / 일기 / 지도 | نعرف الوقت من الساعة: 시계. | A clock tells the time: 시계.
+? 시험은 월요일이에요. 시험 ___은 일요일이에요. | 전날 / 휴일 / 오전 | اليوم السابق: 전날. | The day before: 전날.
+? “오전”은 열두 시 ___이에요. | 전 / 끝 / 밖 | 전 = قبل: قبل الثانية عشرة. | 전 = before: before twelve.
+? “시계, 세 시”의 “시”는 ___이에요. | 시간 / 사람 / 이름 | 시 = وقت، أي 시간. | 시 = time, that is 시간.
+
+@lesson Q1 | 12과 복습 | مراجعة الوحدة 12 | Review: unit 12
+intro | مراجعة روتين اليوم وأعمال البيت والماضي و -고 و -기 전에. | Review of the daily routine, housework, the past, -고 and -기 전에.
+sum | راجعنا الوحدة 12. التالي: الطقس والفصول والملابس، ووصف الأشياء، والمقارنة بينها. | Unit 12 reviewed. Next: weather, seasons and clothes, describing things and comparing them.
+words
+# 어제 뭐 했어요? | ماذا فعلت أمس؟ | What did you do yesterday?
+rule | الماضي: 갔어요، 먹었어요، 했어요. ومع الاسم 이었어요 أو 였어요. | The past: 갔어요, 먹었어요, 했어요. With a noun 이었어요 or 였어요.
+rule | -고 = ثم، و -기 전에 = قبل أن، و 그리고 في أول جملة جديدة. | -고 = and then, -기 전에 = before doing, 그리고 at the start of a new sentence.
+- 어제 뭐 했어요? | ماذا فعلت أمس؟ | What did you do yesterday?
+- 방을 정리했어요. | رتّبت الغرفة. | I tidied the room.
+- 쓰레기를 버리고 왔어요. | رميت القمامة ثم عدت. | I took out the rubbish and came back.
+- 출근하기 전에 | قبل الذهاب إلى العمل | before going to work
+> 저는 세수를 하고 옷을 입었어요. | غسلت وجهي ثم لبست ثيابي. | I washed my face and got dressed.
+> 출근하기 전에 커피를 마셔요. | أشرب القهوة قبل الذهاب إلى العمل. | I drink coffee before I go to work.
+? 어제 일찍 ___. | 일어났어요 / 일어나요 / 일어났아요 | أمس: الماضي 일어났어요. | Yesterday: the past 일어났어요.
+? 저는 아침을 ___ 학교에 가요. | 먹고 / 먹어고 / 먹기 | الجذع 먹 + 고: 먹고. | Stem 먹 + 고: 먹고.
+? 저는 ___ 전에 창문을 닫아요. | 자기 / 자고 / 잤어요 | قبل النوم: 자기 전에. | Before going to bed: 자기 전에.
+? 방이 더러웠어요. 어제 청소를 했어요. 지금은 ___. | 깨끗해요 / 더러워요 / 많아요 | بعد التنظيف: 깨끗해요. | After the cleaning: 깨끗해요.
+? 언니는 간호사예요. 옛날에는 가수___. | 였어요 / 이었어요 / 이에요 | الماضي بعد حركة: 였어요. | The past after a vowel: 였어요.
+? 저녁을 먹었어요. 그리고 ___를 했어요. | 설거지 / 알람 / 하루 | بعد العشاء نغسل الصحون: 설거지. | After dinner we wash up: 설거지.
+? 오빠는 오후 일곱 시에 ___. 그리고 집에 와요. | 퇴근해요 / 출근해요 / 일어나요 | نغادر العمل ثم نعود: 퇴근해요. | We leave work and come home: 퇴근해요.
+? 어제는 휴일___. 집에서 쉬었어요. | 이었어요 / 였어요 / 이에요 | الماضي بعد حرف ساكن: 이었어요. | The past after a consonant: 이었어요.

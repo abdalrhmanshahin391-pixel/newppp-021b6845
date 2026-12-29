@@ -1,0 +1,218 @@
+@unit 39 | المدينة والسكن | City life and housing
+
+@words W1 | الحياة في المدينة | Life in the city
+수도권 | العاصمة وما حولها | capital area (Seoul and around it) | 많은 사람이 일자리 때문에 수도권에 살아요. | يعيش كثيرون في منطقة العاصمة من أجل العمل. | Many people live in the capital area for work. | 🗺️
+인구 | عدد السكان | population | 서울의 인구는 암만보다 많아요. | سكان سيول أكثر من سكان عمّان. | Seoul has a larger population than Amman. | 👥
+시민 | مواطن في المدينة | citizen, city resident | 저녁에는 많은 시민이 한강에서 산책해요. | يتمشّى كثير من أهل المدينة مساءً عند نهر الهان. | In the evening many citizens stroll by the Han river. | 🚶
+교통 체증 | ازدحام مروري | traffic congestion | 교통 체증 때문에 한 시간이나 늦었어요. | تأخرت ساعة كاملة بسبب ازدحام المرور. | I was a whole hour late because of the traffic. | 🚗
+번화가 | شارع تجاري مزدحم | busy downtown area | 번화가에는 밤에도 사람이 많아요. | في وسط المدينة ناس كثيرون حتى ليلًا. | Downtown is full of people even at night. | 🌆
+고층 건물 | مبنى عالٍ | high-rise building | 강 옆에 고층 건물이 많이 생겼어요. | ظهرت مبانٍ عالية كثيرة بجانب النهر. | Many high-rise buildings have gone up by the river. | 🏙️
+야경 | منظر المدينة ليلًا | night view | 남산에서 본 서울 야경은 정말 아름다워요. | منظر سيول ليلًا من جبل نامسان جميل حقًا. | The night view of Seoul from Namsan is truly beautiful. | 🌃
+편의 시설 | مرافق وخدمات | amenities, facilities | 이 아파트 근처에는 편의 시설이 많아요. | بالقرب من هذه الشقق مرافق كثيرة. | There are many amenities near this apartment block. | 🏪
+소음 | ضجيج | noise | 공사 소음 때문에 창문을 못 열어요. | لا أستطيع فتح النافذة بسبب ضجيج البناء. | I can't open the window because of the construction noise. | 🔊
+일자리 | فرصة عمل | job, employment | 큰 도시에는 일자리가 더 많아요. | فرص العمل أكثر في المدن الكبيرة. | There are more jobs in big cities. | 💼
+붐벼요 | يزدحم (붐비다) | be crowded (붐비다) | 이 지하철역은 아침마다 붐벼요. | تزدحم محطة المترو هذه كل صباح. | This underground station is crowded every morning. | 🚇
+활기차요 | يكون مليئًا بالحركة (활기차다) | be lively (활기차다) | 새벽 시장은 언제나 활기차요. | سوق الفجر مليء بالحركة دائمًا. | The early-morning market is always lively. | 🐟
+* 퇴근 시간에는 버스도 지하철도 {붐벼요}. | تزدحم الحافلات والمترو في وقت العودة من العمل. | Both buses and trains are crowded after work.
+* 농촌의 {인구}가 점점 줄어들고 있어요. | يتناقص سكان الريف شيئًا فشيئًا. | The rural population is getting smaller and smaller.
+* 우리 가족은 옥상에서 {야경}을 구경했어요. | تفرّجنا أنا وعائلتي على المدينة ليلًا من السطح. | My family looked at the night view from the roof.
+* 도서관 같은 {편의 시설}이 가까우면 좋겠어요. | أتمنى أن تكون المرافق مثل المكتبة قريبة. | I'd like facilities such as a library to be nearby.
+* 암만의 구시가지는 저녁에 더 {활기차요}. | يصير وسط عمّان القديم أكثر حياةً في المساء. | Old downtown Amman is livelier in the evening.
+* {교통 체증}을 피하려고 일찍 출발했어요. | انطلقت باكرًا لأتجنّب الازدحام. | I left early to avoid the traffic.
+
+@lesson S1 | 이웃과 이야기하기 | نتحدّث مع الجيران | Talking to the neighbours
+intro | صوت خطوات فوق رأسك كل ليلة. في كوريا تكثر هذه المشكلة في الشقق. كيف نتكلم مع الجار من غير أن نخسره؟ وكيف نعتذر إن كنا نحن السبب؟ | Footsteps above your head every night: a common problem in Korean flats. How do we talk to a neighbour without losing one? And how do we say sorry if we are the noisy ones?
+sum | نبدأ بالتعريف: 아래층에 사는 사람이에요. ونطلب بلطف: 밤에는 조금만 조심해 주세요. | Introduce yourself: 아래층에 사는 사람이에요. Ask gently: 밤에는 조금만 조심해 주세요.
+# 아래층에 사는 사람인데요 | أسكن في الطابق الأسفل | I live downstairs
+rule | نعرّف بأنفسنا ثم نفتح الموضوع بـ -(으)ㄴ데요: 아래층에 사는 사람인데요. | Say who you are and open the subject with -(으)ㄴ데요: 아래층에 사는 사람인데요.
+rule | نصف المشكلة بلا لوم: 밤에 발소리가 좀 들려요. | Describe the problem without blaming: 밤에 발소리가 좀 들려요.
+rule | ونطلب القليل: 조금만 조심해 주시면 좋겠어요. | And ask for just a little: 조금만 조심해 주시면 좋겠어요.
+- 늦은 시간에 죄송해요. | آسف على الإزعاج في هذا الوقت. | Sorry to bother you so late.
+- 발소리가 좀 들려요. | نسمع صوت خطوات. | We can hear footsteps.
+- 아기가 자꾸 깨요. | يستيقظ الطفل مرارًا. | The baby keeps waking up.
+- 조금만 조심해 주세요. | انتبهوا قليلًا من فضلكم. | Please be a little careful.
+- 이해해 주셔서 감사합니다. | شكرًا لتفهّمكم. | Thank you for understanding.
+> 안녕하세요. 아래층에 사는 사람인데요. | مرحبًا، أنا ساكن الطابق الأسفل. | Hello, I live on the floor below.
+> 밤 10시 이후에는 조금만 조심해 주시면 좋겠어요. | أرجو أن تنتبهوا قليلًا بعد العاشرة ليلًا. | I'd be glad if you could be a little careful after ten at night.
+? 안녕하세요. 아래층에 사는 ___. | 사람인데요 / 사람은데요 / 사람는데요 | اسم + 인데요 لفتح الموضوع. | Noun + 인데요 to open the subject.
+? 밤마다 위층에서 발소리가 ___. | 들려요 / 들어요 / 보여요 | الصوت يصل إلينا: 들리다. | A sound reaches us: 들리다.
+? 피아노는 저녁 8시까지만 쳐 ___ 좋겠어요. | 주시면 / 주셔서 / 주시고 | طلب لطيف: -아/어 주시면 좋겠어요. | A gentle request: -아/어 주시면 좋겠어요.
+? 소리 때문에 아기가 ___ 깨요. | 자꾸 / 아직 / 별로 | يتكرّر الأمر: 자꾸. | It happens again and again: 자꾸.
+? 늦은 시간에 ___. 잠깐 이야기할 수 있을까요? | 죄송해요 / 축하해요 / 반가웠어요 | نعتذر عن الوقت المتأخر. | We apologise for the late hour.
+? 제 사정을 이해해 ___ 감사합니다. | 주셔서 / 주시면 / 주시려고 | سبب الشكر: -아/어 주셔서 감사합니다. | The reason for thanks: -아/어 주셔서 감사합니다.
+# 몰랐어요. 조심할게요 | لم أكن أعرف، سأنتبه | I didn't know, I'll be careful
+rule | نعتذر أولًا ثم نذكر السبب: 죄송해요. 아이가 뛰어서 그래요. | Apologise first, then explain: 죄송해요. 아이가 뛰어서 그래요.
+rule | نعد بحلّ: 두꺼운 매트를 깔게요. | Promise a solution: 두꺼운 매트를 깔게요.
+rule | ونترك الباب مفتوحًا: 시끄러우면 언제든지 말씀해 주세요. | Leave the door open: 시끄러우면 언제든지 말씀해 주세요.
+- 정말 죄송해요. 몰랐어요. | آسف حقًا، لم أكن أعرف. | I'm really sorry. I had no idea.
+- 아이들이 뛰어서 그래요. | السبب أن الأولاد يركضون. | It's because the children run about.
+- 매트를 깔게요. | سأفرش سجادة سميكة. | I'll put down a mat.
+- 언제든지 말씀해 주세요. | أخبرني في أي وقت. | Tell me any time.
+- 이거 좀 드셔 보세요. | تفضّل، ذق هذا. | Please try some of this.
+> 앞으로는 밤에 세탁기를 돌리지 않을게요. | لن أشغّل الغسالة ليلًا بعد الآن. | From now on I won't run the washing machine at night.
+> 시끄러우면 언제든지 편하게 말씀해 주세요. | أخبرني بلا حرج في أي وقت إن كان هناك ضجيج. | If it's noisy, please feel free to tell me any time.
+? – 발소리가 좀 들려요. – 정말 죄송해요. ___. | 몰랐어요 / 잘했어요 / 괜찮았어요 | نعتذر ونقول لم نكن نعرف. | We apologise: we didn't know.
+? 시끄러워서 죄송해요. 내일 두꺼운 매트를 ___. | 깔게요 / 깔아서요 / 깔까 봐요 | نعد بالحلّ: -(으)ㄹ게요. | We promise a solution: -(으)ㄹ게요.
+? 우리 집 아이들이 뛰어서 ___. 죄송해요. | 그래요 / 와요 / 써요 | نذكر السبب: -아서/어서 그래요. | Giving the cause: -아서/어서 그래요.
+? 불편하면 ___ 말씀해 주세요. | 언제든지 / 아무도 / 전혀 | في أي وقت: 언제든지. | At any time: 언제든지.
+? 앞으로는 밤늦게 청소하지 ___. | 않을게요 / 못했어요 / 않았어요 | وعد ألّا نفعل: -지 않을게요. | A promise not to: -지 않을게요.
+? 이거 우리 나라 과자예요. 한번 ___ 보세요. | 드셔 / 주무셔 / 계셔 | نقدّم طعامًا باحترام: 드셔 보세요. | Offering food with respect: 드셔 보세요.
+
+@words W2 | مشاكل البيت وتزيينه | Repairs and decorating
+층간 소음 | ضجيج بين الطوابق | noise between floors | 층간 소음 때문에 이웃과 다퉜어요. | تشاجرت مع الجار بسبب ضجيج الطابق الأعلى. | I had a row with my neighbour about noise between floors. | 👣
+곰팡이 | عفن | mould | 비가 많이 오면 벽에 곰팡이가 생겨요. | يظهر العفن على الجدار إذا كثر المطر. | Mould appears on the wall when it rains a lot. | 🦠
+벽지 | ورق جدران | wallpaper | 밝은 벽지를 바르면 방이 넓어 보여요. | تبدو الغرفة أوسع بورق جدران فاتح. | Light wallpaper makes a room look bigger. | 🖼️
+조명 | إضاءة | lighting | 따뜻한 조명이 있으면 분위기가 좋아져요. | الإضاءة الدافئة تجعل الجوّ أجمل. | Warm lighting creates a nicer mood. | 💡
+커튼 | ستارة | curtain | 햇빛이 강해서 커튼을 달았어요. | علّقت ستارة لأن الشمس قوية. | I put up a curtain because the sun was strong. | 🪟
+선반 | رفّ | shelf | 주방에 선반이 하나 더 필요해요. | نحتاج إلى رفّ آخر في المطبخ. | We need one more shelf in the kitchen. | 📚
+페인트 | دهان | paint | 주말에 형과 함께 문에 페인트를 칠했어요. | دهنت الباب مع أخي في نهاية الأسبوع. | My brother and I painted the door at the weekend. | 🎨
+망치 | مطرقة | hammer | 못을 박으려면 망치가 있어야 해요. | لا بدّ من مطرقة لدقّ المسمار. | You need a hammer to knock in a nail. | 🔨
+전구 | لمبة، مصباح | light bulb | 화장실 전구가 나가서 새로 갈았어요. | احترقت لمبة الحمّام فبدّلتها. | The bathroom bulb had gone, so I changed it. | 🔦
+새요 | يتسرّب (الماء) (새다) | leak (새다) | 비가 오면 천장에서 물이 새요. | يتسرّب الماء من السقف حين تمطر. | When it rains, water leaks from the ceiling. | 💧
+막혀요 | ينسدّ (막히다) | be blocked, be jammed (막히다) | 머리카락 때문에 하수구가 자주 막혀요. | تنسدّ البالوعة كثيرًا بسبب الشعر. | The drain often gets blocked with hair. | 🚿
+꾸며요 | يزيّن (꾸미다) | decorate (꾸미다) | 지은 씨는 작은 방을 예쁘게 꾸며요. | تزيّن جيئون غرفتها الصغيرة تزيينًا جميلًا. | Jieun decorates her small room beautifully. | 🪴
+* 식물 몇 개로 거실을 {꾸몄어요}. | زيّنت غرفة الجلوس ببعض النباتات. | I decorated the living room with a few plants.
+* 수도꼭지에서 물이 계속 {새고} 있어요. | الماء يتسرّب من الحنفية بلا توقّف. | The tap keeps leaking.
+* 싱크대가 {막혀서} 물이 내려가지 않아요. | انسدّ حوض المطبخ فلا ينزل الماء. | The sink is blocked and the water won't go down.
+* {곰팡이}가 생기지 않게 창문을 자주 여세요. | افتح النوافذ كثيرًا كي لا يظهر العفن. | Open the windows often so that no mould grows.
+* 벽에 하얀색 {페인트}를 칠하고 싶어요. | أودّ أن أدهن الجدار باللون الأبيض. | I'd like to paint the wall white.
+* 책이 많아서 벽에 {선반}을 달았어요. | ركّبت رفًّا على الجدار لأن كتبي كثيرة. | I have a lot of books, so I put a shelf on the wall.
+
+@lesson G1 | -기만 하다·-기는 하지만 | لا يفعل إلا، صحيح لكن | Only, and it's true but
+intro | نهايتان مبنيتان على -기: الأولى تقول إن شيئًا واحدًا يحدث ولا شيء غيره، والثانية تعترف بشيء ثم تضيف «لكن». | Two endings built on -기: one says that one thing happens and nothing else, the other admits something and then adds “but”.
+sum | لا غير: 아이가 울기만 해요. نعترف ثم نستدرك: 비싸기는 하지만 정말 좋아요. | Nothing else: 아이가 울기만 해요. Admit, then add: 비싸기는 하지만 정말 좋아요.
+# 웃기만 해요 | لا يفعل إلا أن يضحك | He only laughs
+rule | -기만 하다 = لا يفعل إلا هذا: 물어봐도 웃기만 해요. | -기만 하다 = does only this and nothing else: 물어봐도 웃기만 해요.
+rule | تلتصق -기만 بالجذر دائمًا، والزمن على 하다: 울기만 했어요. | -기만 always goes on the stem, and the tense goes on 하다: 울기만 했어요.
+rule | مع الصفة = هذا وحسب ولا فائدة أخرى: 비싸기만 하고 맛이 없어요. | With an adjective = that and nothing good besides: 비싸기만 하고 맛이 없어요.
+- 울기만 해요. | لا يفعل إلا أن يبكي. | He does nothing but cry.
+- 듣기만 했어요. | استمعتُ فقط. | I only listened.
+- 하루 종일 자기만 했어요. | لم يفعل إلا النوم طوال اليوم. | He did nothing but sleep all day.
+- 버튼을 누르기만 하면 돼요. | يكفي أن تضغط على الزرّ. | You just have to press the button.
+- 크기만 하고 불편해요. | كبير فقط وغير مريح. | It's big and that's all: not comfortable.
+> 동생은 제 말을 듣고 웃기만 해요. | يسمع أخي الصغير كلامي ولا يفعل إلا أن يضحك. | My little brother listens to me and only laughs.
+> 이 가구는 조립하기만 하면 돼요. | لا يحتاج هذا الأثاث إلا إلى التركيب. | You only have to put this furniture together.
+? 왜 우는지 물어봐도 아이는 계속 울___ 해요. | 기만 / 지만 / 려면 | لا شيء غير البكاء: -기만 하다. | Nothing but crying: -기만 하다.
+? 회의에서 저는 말하지 않고 ___ 했어요. | 듣기만 / 들어만 / 들기만 | الجذر 듣 مع -기만: 듣기만. | The stem 듣 with -기만: 듣기만.
+? – 휴일에 뭐 했어요? – 피곤해서 하루 종일 자기만 ___. | 했어요 / 있어요 / 됐어요 | الزمن على 하다: 자기만 했어요. | The tense goes on 하다: 자기만 했어요.
+? 이 소파는 ___ 하고 앉으면 불편해요. | 크기만 / 큰만 / 커만 | صفة + 기만 하다. | Adjective + 기만 하다.
+? 뜨거운 물을 붓기만 하면 ___. 아주 쉬워요. | 돼요 / 안 돼요 / 못 해요 | يكفي أن نفعل هذا: -기만 하면 돼요. | It is enough to do this: -기만 하면 돼요.
+? “민수는 웃기만 했어요.” 민수는 ___. | 웃고 대답하지 않았어요 / 웃지 않았어요 / 크게 화를 냈어요 | ضحك ولم يفعل شيئًا آخر. | He laughed and did nothing else.
+# 비싸기는 하지만 좋아요 | غالٍ، هذا صحيح، لكنه جيد | It is dear, but it's good
+rule | -기는 하지만 = صحيح أنه كذا، لكن: 비싸기는 하지만 튼튼해요. | -기는 하지만 = it is true that…, but: 비싸기는 하지만 튼튼해요.
+rule | الماضي على 하다: 재미있기는 했지만 너무 길었어요. | The past goes on 하다: 재미있기는 했지만 너무 길었어요.
+rule | في الكلام نختصر 기는 إلى 긴: 좋긴 하지만…. | In speech 기는 becomes 긴: 좋긴 하지만….
+- 좋기는 하지만 | صحيح أنه جيد، لكن | it is good, but
+- 작기는 하지만 편해요. | صغير لكنه مريح. | It's small, yes, but comfortable.
+- 먹기는 했지만 | صحيح أنني أكلت، لكن | I did eat, but
+- 알기는 하지만 | صحيح أنني أعرف، لكن | I do know, but
+- 멀긴 하지만 조용해요. | بعيد لكنه هادئ. | It's far, true, but quiet.
+> 이 집은 작기는 하지만 역에서 가까워요. | صحيح أن هذا البيت صغير، لكنه قريب من المحطة. | This house is small, it's true, but it's close to the station.
+> 그 사람을 알기는 하지만 친하지 않아요. | أعرف ذلك الشخص، لكننا لسنا مقرّبين. | I do know him, but we aren't close.
+? 서울은 복잡하기는 ___ 정말 재미있는 도시예요. | 하지만 / 해서 / 하면 | نعترف ثم نستدرك: -기는 하지만. | Admit, then add: -기는 하지만.
+? 어제 영화는 재미있기는 ___ 좀 길었어요. | 했지만 / 하러 / 했으면 | الماضي على 하다: 했지만. | The past goes on 하다: 했지만.
+? 이 방은 비싸기는 하지만 ___. | 아주 편해요 / 너무 비싸요 / 값이 높아요 | بعد «لكن» يأتي شيء مختلف. | After “but” comes something different.
+? 한국어는 어렵___ 하지만 배울수록 재미있어요. | 기는 / 지는 / 고는 | الجذر + 기는 하지만. | Stem + 기는 하지만.
+? 김치를 ___ 하지만 아직 자주 먹지는 않아요. | 먹기는 / 먹어는 / 먹은 | الجذر 먹 مع -기는. | The stem 먹 with -기는.
+? 이 동네는 멀___ 하지만 공기가 맑아요. | 긴 / 은 / 는 | 기는 تُختصر إلى 긴. | 기는 is shortened to 긴.
+
+@lesson G2 | -(이)라는·-다는 | اسمه كذا، والخبر القائل إن | Called, and the news that
+intro | كيف نقول «مقهى اسمه الربيع» و«الخبر الذي يقول إنه سينتقل»؟ بالكورية نضع الكلام كله قبل الاسم الذي يصفه. | How do we say “a café called Spring” or “the news that he is moving”? In Korean the whole statement stands in front of the noun it belongs to.
+sum | الاسم: “봄”이라는 카페. الخبر: 이사한다는 소식، 비싸다는 말، 사실이라는 기사. | A name: “봄”이라는 카페. A statement: 이사한다는 소식, 비싸다는 말, 사실이라는 기사.
+# “봄”이라는 카페 | مقهى اسمه «الربيع» | A café called “Spring”
+rule | الاسم + (이)라는 + اسم عام = شيء اسمه كذا: “봄”이라는 카페. | Name + (이)라는 + noun = a thing called: “봄”이라는 카페.
+rule | بعد حرف ساكن 이라는، وبعد حركة 라는: 하준이라는 사람، 소라라는 사람. | After a consonant 이라는, after a vowel 라는: 하준이라는 사람, 소라라는 사람.
+rule | نستعملها حين لا يعرف السامع الاسم. وأصلها -(이)라고 하는. | Use it when the listener may not know the name. It comes from -(이)라고 하는.
+- 민수라는 친구 | صديق اسمه مينسو | a friend called Minsu
+- 경주라는 도시 | مدينة اسمها غيونغجو | a city called Gyeongju
+- “정”이라는 말 | كلمة «جونغ» (مودّة) | the word “jeong” (warm attachment)
+- 제주도라는 섬 | جزيرة اسمها جيجو | an island called Jeju
+- 만사프라는 음식 | طعام اسمه المنسف | a dish called mansaf
+> 우리 동네에 “봄”이라는 작은 카페가 있어요. | في حيّنا مقهى صغير اسمه «الربيع». | There's a little café called “Spring” in our area.
+> 요르단에는 만사프라는 유명한 음식이 있어요. | في الأردن طعام مشهور اسمه المنسف. | In Jordan there is a famous dish called mansaf.
+? 어제 유진___ 사람을 처음 만났어요. | 이라는 / 라는 / 다는 | بعد حرف ساكن: 이라는. | After a consonant: 이라는.
+? 저는 이르비드___ 도시에서 왔어요. | 라는 / 이라는 / 다는 | بعد حركة: 라는. | After a vowel: 라는.
+? “효도”___ 말은 무슨 뜻이에요? | 라는 / 이라는 / 하는 | نسأل عن كلمة: (이)라는 말. | Asking about a word: (이)라는 말.
+? 전주는 비빔밥___ 유명한 도시예요. | 으로 / 이라는 / 다는 | السبب الذي اشتهرت به: (으)로 유명하다. | What it is famous for: (으)로 유명하다.
+? “행복”이라는 ___에서 꽃을 샀어요. | 꽃집 / 장미 / 물 | الاسم لمكان نشتري منه: 꽃집. | The name belongs to a place we buy from: 꽃집.
+? 누르라는 ___가 저에게 편지를 썼어요. | 친구 / 편지지 / 우체국 | نور اسم إنسان: 친구. | Nur is a person: 친구.
+# 이사한다는 소식 | خبر الانتقال | The news about moving
+rule | الجملة + -다는 + 소식، 말، 이야기، 기사: 이사한다는 소식 = خبر أنه سينتقل. | A statement + -다는 + 소식, 말, 이야기, 기사: 이사한다는 소식 = the news that he's moving.
+rule | قبل 는 أسلوب 한다체: 온다는، 먹는다는، 좋다는، 갔다는. | Before 는 comes the plain style: 온다는, 먹는다는, 좋다는, 갔다는.
+rule | ومع الاسم -(이)라는: 휴일이라는 말. ولطلب أو أمر -(으)라는: 조심하라는 말. | With a noun -(이)라는: 휴일이라는 말. For an order -(으)라는: 조심하라는 말.
+- 결혼한다는 소식 | خبر أنهما سيتزوجان | the news that they're getting married
+- 값이 오른다는 기사 | مقال يقول إن السعر سيرتفع | an article saying the price will rise
+- 맛있다는 말 | القول إنه لذيذ | the comment that it's delicious
+- 조용히 하라는 말 | طلب الهدوء | being told to be quiet
+- 오지 않는다는 연락 | رسالة تقول إنه لن يأتي | a message that he isn't coming
+> 윗집이 이사한다는 소식을 들었어요. | سمعت خبر أن جيران الطابق الأعلى سينتقلون. | I heard the news that the people upstairs are moving.
+> 이 동네가 살기 좋다는 말을 많이 들었어요. | سمعت كثيرًا أن هذا الحيّ جيد للسكن. | I've often heard that this is a good area to live in.
+? 새 지하철역이 ___ 기사를 읽었어요. | 생긴다는 / 생기다는 / 생겨는 | فعل بعد حركة: ㄴ다는. | A verb after a vowel: ㄴ다는.
+? 그 식당이 맛있___ 이야기를 들었어요. | 다는 / 는다는 / 라는 | الصفة + 다는: 맛있다는. | Adjective + 다는: 맛있다는.
+? 하준 씨가 시험에 ___ 소식을 듣고 모두 기뻐했어요. | 합격했다는 / 합격하자는 / 합격하냐는 | خبر عمّا حدث: -았다는/었다는. | News of what happened: -았다는/었다는.
+? 내일이 휴일___ 말을 듣고 깜짝 놀랐어요. | 이라는 / 다는 / 는다는 | اسم + 이라는. | Noun + 이라는.
+? “푹 쉬세요.” 의사 선생님은 저에게 푹 ___ 말을 했어요. | 쉬라는 / 쉰다는 / 쉬었다는 | نصيحة أو أمر: -(으)라는. | Advice or an order: -(으)라는.
+? 유진 씨는 바빠서 못 ___ 연락을 했어요. | 온다는 / 오라는 / 오자는 | تخبرنا أنها لن تأتي: 못 온다는. | She tells us she can't come: 못 온다는.
+
+@lesson R1 | 오래된 카메라 7: 시장의 아이 | الكاميرا القديمة 7: ولد السوق | The old camera 7: The market boy
+intro | سأل راديو البلدة عن الصور القديمة، ولم يعرف أحد لون حزام الكاميرا. لكن امرأة من السوق تعرف الولد في الصورة الثالثة. | The town radio asked about the old photos, and nobody knew the colour of the strap. But a woman from the market knows the boy in the third photo.
+sum | كان الولد يركض دائمًا خلف مصوّرة شابة اسمها يونهي. الآن صار عندنا اسم. وماذا تخبرنا الكاميرا نفسها؟ | The boy was always running after a young photographer called Yunhui. Now there is a name. And what can the camera itself tell us?
+# 강 아주머니의 생선 가게 | دكّان السمك | Mrs Kang's fish stall
+rule | ابحث في النص عن -(이)라는 و -기만 하다، ولاحظ -던 لعادة قديمة. | Look for -(이)라는 and -기만 하다, and notice -던 for an old habit.
+- 생선 가게 | دكّان سمك | fish shop
+- 쫓아다니다 | يركض خلف أحد أينما ذهب | to follow someone around
+- 사진가 | مصوّر | photographer
+- 고개를 젓다 | يهزّ رأسه نفيًا | to shake one's head
+> 다음 날 카림과 소라는 시장에 갔다. 전화한 사람은 생선 가게의 강 아주머니였다. | في اليوم التالي ذهب كريم وسورا إلى السوق. كانت المتصلة بائعة السمك السيدة كانغ. | Next day Karim and Sora went to the market. The caller was Mrs Kang, the fish seller.
+> 아주머니는 세 번째 사진을 보고 한참 동안 웃기만 했다. “이 아이, 정말 빨랐지요!” | نظرت إلى الصورة الثالثة وظلّت تضحك طويلًا: «كم كان هذا الولد سريعًا!». | She looked at the third photo and for a while only laughed. “How fast that boy was!”
+> “날마다 젊은 사진가를 쫓아다니던 아이예요. 사진기를 한번 만져 보고 싶어 했지요.” | «كان يركض كل يوم خلف مصوّرة شابة. كان يتمنى أن يلمس كاميرتها مرة». | “Every day he ran after a young photographer. He longed to touch her camera.”
+> “그 사진가의 이름을 기억하세요?” 카림이 급하게 물었다. | سأل كريم بلهفة: «هل تتذكّرين اسم تلك المصوّرة؟». | “Do you remember the photographer's name?” asked Karim eagerly.
+> “윤희라는 아가씨였어요. 목소리가 작기는 했지만 눈이 별처럼 빛났어요.” | «كانت شابة اسمها يونهي. صوتها خافت، لكن عينيها تلمعان كالنجوم». | “A young woman called Yunhui. She spoke softly, but her eyes shone like stars.”
+> “지금 어디에 살아요?” 아주머니는 고개를 저었다. “어느 날 갑자기 안 보였어요. 문 씨는 알 텐데….” | «أين تعيش الآن؟» هزّت رأسها: «اختفت فجأة ذات يوم. لا بدّ أن السيد مون يعرف…». | “Where is she now?” She shook her head. “One day she was gone. Mr Mun must know…”
+? 라디오를 듣고 전화한 사람은 ___ 강 아주머니였다. | 생선 가게 / 꽃 가게 / 옷 가게 | في النص: 생선 가게의 강 아주머니. | In the text: 생선 가게의 강 아주머니.
+? 아주머니는 사진을 보고 한참 동안 ___. | 웃기만 했다 / 울기만 했다 / 화를 냈다 | في النص: 한참 동안 웃기만 했다. | In the text: 한참 동안 웃기만 했다.
+? 사진 속의 아이는 날마다 ___를 쫓아다녔다. | 사진가 / 고양이 / 자전거 | في النص: 젊은 사진가를 쫓아다니던 아이. | In the text: 젊은 사진가를 쫓아다니던 아이.
+? 그 사진가는 ___라는 아가씨였다. | 윤희 / 소라 / 지희 | في النص: 윤희라는 아가씨였어요. | In the text: 윤희라는 아가씨였어요.
+? 윤희는 ___가 작았지만 눈이 빛났다. | 목소리 / 코 / 머리 | في النص: 목소리가 작기는 했지만. | In the text: 목소리가 작기는 했지만.
+? 아주머니는 윤희가 지금 어디에 사는지 ___. | 모른다 / 안다 / 말하지 말라고 했다 | هزّت رأسها نفيًا: 고개를 저었다. | She shook her head: 고개를 저었다.
+# 말의 뿌리: 시·민·공·용 | جذور الكلمات | Word roots
+rule | المدينة وأهلها: 시 (مدينة) + 민 (ناس) = 시민. | The city and its people: 시 (city) + 민 (people) = 시민.
+rule | 공 = للجميع: 공원 حديقة عامة، 공용 استعمال مشترك. | 공 = for everybody: 공원 is a public park, 공용 is for shared use.
+= 시 | مدينة: 시민، 시청 | city: 시민, 시청
+= 민 | ناس، شعب: 국민، 주민 | people: 국민, 주민
+= 공 | عامّ: 공원، 공무원 | public: 공원, 공무원
+= 용 | استعمال: 사용، 이용 | use: 사용, 이용
+- 시청 | مبنى البلدية | city hall
+- 주민 | ساكن الحيّ | resident
+- 공무원 | موظف حكومي | civil servant
+- 공용 | مشترك الاستعمال | shared, for common use
+> 이 세탁실은 주민 모두가 이용할 수 있어요. | يستطيع كل السكان استعمال غرفة الغسيل هذه. | All residents can use this laundry room.
+> 삼촌은 시청에서 일하는 공무원이에요. | عمّي موظف حكومي يعمل في البلدية. | My uncle is a civil servant at the city hall.
+? 이 부엌은 ___이에요. 모두 같이 써요. | 공용 / 공무원 / 시민 | استعمال مشترك: 공용. | For shared use: 공용.
+? 아파트 ___들이 모여서 마당을 청소했어요. | 주민 / 시청 / 공원 | سكان المبنى: 주민. | The people who live there: 주민.
+? 서류를 내러 ___에 가야 해요. | 시청 / 공용 / 국민 | مبنى البلدية: 시청. | The city hall: 시청.
+? “사용”과 “이용”의 “용”은 ___는 뜻이에요. | 쓴다 / 판다 / 쉰다 | 용 = استعمال. | 용 = use.
+? 언니는 ___이 되려고 시험을 준비하고 있어요. | 공무원 / 주민 / 시청 | وظيفة حكومية: 공무원. | A government job: 공무원.
+? “시민”과 “국민”에 모두 있는 글자는 “___”이에요. | 민 / 시 / 국 | الجذر المشترك 민 = ناس. | The shared root is 민, people.
+
+@lesson Q1 | 39과 복습 | مراجعة الوحدة 39 | Review: unit 39
+intro | مراجعة كلمات المدينة والبيت ومشاكل الجيران، و -기만 하다 و -기는 하지만 و -(이)라는 و -다는. | Review of city and housing words, talking to neighbours, -기만 하다, -기는 하지만, -(이)라는 and -다는.
+sum | راجعنا الوحدة 39. التالي: الأجهزة والاختراعات، وكيف نشرح عطلًا ونذكر الهدف. | Unit 39 reviewed. Next: devices and inventions, explaining a fault and saying what something is for.
+words
+# 작기는 하지만 편한 집 | بيت صغير لكنه مريح | A small but comfy home
+rule | -기만 하다 = لا شيء غيره. و -기는 하지만 = صحيح، لكن. | -기만 하다 = nothing else. -기는 하지만 = it's true, but.
+rule | -(이)라는 لاسم الشيء، و -다는 لمضمون الخبر أو الكلام. | -(이)라는 gives a name, -다는 the content of news or words.
+- 천장에서 물이 새요. | يتسرّب الماء من السقف. | The ceiling is leaking.
+- 조금만 조심해 주세요. | انتبهوا قليلًا من فضلكم. | Please be a little careful.
+- 비싸기는 하지만 좋아요. | غالٍ لكنه جيد. | It's expensive, but it's good.
+- “봄”이라는 카페 | مقهى اسمه «الربيع» | a café called “Spring”
+> 도시는 시끄럽기는 하지만 아주 편리해요. | صحيح أن المدينة صاخبة، لكنها مريحة جدًا. | The city is noisy, it's true, but very convenient.
+> 옆집에 새 이웃이 온다는 이야기를 들었어요. | سمعت أن جارًا جديدًا سيأتي إلى البيت المجاور. | I heard that a new neighbour is moving in next door.
+? 화장실 바닥에 물이 안 내려가요. 하수구가 ___. | 막혔어요 / 붐볐어요 / 꾸몄어요 | البالوعة مسدودة: 막히다. | The drain is blocked: 막히다.
+? 전화해도 받지 않고 문자만 보___ 해요. | 기만 / 지만 / 면서 | لا شيء غيره: -기만 하다. | Nothing else: -기만 하다.
+? 그 집은 크___ 하지만 역에서 너무 멀어요. | 기는 / 지는 / 고는 | صحيح، لكن: -기는 하지만. | It's true, but: -기는 하지만.
+? 칼리드___ 친구가 이 집을 소개해 줬어요. | 라는 / 이라는 / 다는 | بعد حركة: 라는. | After a vowel: 라는.
+? 버스 요금이 ___ 뉴스를 봤어요. | 오른다는 / 오르다는 / 올라는 | فعل بعد حركة: ㄴ다는. | A verb after a vowel: ㄴ다는.
+? 밤에 높은 곳에서 도시의 ___을 봤어요. | 야경 / 벽지 / 인구 | منظر الليل: 야경. | The view at night: 야경.
+? 방이 어두워졌어요. ___를 새로 갈아야겠어요. | 전구 / 망치 / 커튼 | تضعف الإضاءة فنبدّل اللمبة: 전구. | The light is failing, so change the bulb: 전구.
+? 길에 차가 너무 많아서 움직이지 않는 것을 ___이라고 해요. | 교통 체증 / 편의 시설 / 고층 건물 | ازدحام المرور: 교통 체증. | A traffic jam: 교통 체증.

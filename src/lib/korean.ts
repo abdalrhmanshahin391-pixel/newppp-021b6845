@@ -34,8 +34,7 @@ export function withoutKorean(meaning: string): string {
 
 const FIRST = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
 const LAST = " ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ";
-const VOWELS =
-  "a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i".split(" ");
+const VOWELS = "a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i".split(" ");
 const START: Record<string, string> = Object.fromEntries(
   "g kk n d tt r m b pp s ss _ j jj ch k t p h"
     .split(" ")
@@ -234,7 +233,8 @@ export function koreanOrders(words: string[], most = 24): string[][] | null {
   const plain = (w: string) => w.replace(/,$/, "");
   if (between.some((w) => !HERE.test(plain(w)) && !MOVES.test(w) && GOES_ON.test(plain(w))))
     return own;
-  const opens = TOPIC.test(between[0]) && !DESCRIBES.test(plain(between[0])) ? between.slice(0, 1) : [];
+  const opens =
+    TOPIC.test(between[0]) && !DESCRIBES.test(plain(between[0])) ? between.slice(0, 1) : [];
   const groups: string[][] = [[]];
   for (const w of between.slice(opens.length)) {
     const group = groups[groups.length - 1];

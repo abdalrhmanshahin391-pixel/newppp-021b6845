@@ -1,0 +1,217 @@
+@unit 27 | السفر والمطار | Travel and the airport
+
+@words W1 | في المطار والطائرة | At the airport and on the plane
+탑승권 | بطاقة صعود الطائرة | boarding pass | 탑승권을 다시 한번 확인하세요. | تأكّد من بطاقة الصعود مرة أخرى. | Check your boarding pass once more. | 🎫
+탑승구 | بوابة الصعود | boarding gate | 우리 탑승구는 12번이에요. | بوابتنا رقم 12. | Our gate is number 12. | 🚪
+수하물 | أمتعة، حقائب السفر | luggage, baggage | 수하물은 저쪽에서 찾으세요. | استلم أمتعتك من هناك. | Collect your luggage over there. | 🧳
+출국 | مغادرة البلد | leaving a country | 출국 세 시간 전에 공항에 도착했어요. | وصلت إلى المطار قبل المغادرة بثلاث ساعات. | I got to the airport three hours before leaving. | 🛫
+입국 | دخول البلد | entering a country | 입국 심사가 빨리 끝났어요. | انتهى فحص الدخول بسرعة. | Passport control was quick. | 🛂
+이륙해요 | تُقلع الطائرة (이륙하다) | take off (이륙하다) | 비행기가 곧 이륙해요. | ستُقلع الطائرة قريبًا. | The plane is about to take off. | ✈️
+착륙해요 | تهبط الطائرة (착륙하다) | land (착륙하다) | 비행기가 10분 후에 착륙해요. | تهبط الطائرة بعد 10 دقائق. | The plane lands in ten minutes. | 🛬
+승무원 | مضيف، مضيفة طيران | flight attendant | 승무원이 물을 가져왔어요. | أحضرت لي المضيفة الماء. | The flight attendant brought me water. | 🧑‍✈️
+좌석 | مقعد | seat | 제 좌석은 제일 뒤에 있어요. | مقعدي في آخر الطائرة. | My seat is right at the back. | 💺
+창가 | جانب النافذة | by the window | 저는 창가 자리를 좋아해요. | أحب المقعد بجانب النافذة. | I like window seats. | 🪟
+면세점 | سوق حرّة | duty-free shop | 면세점에서 초콜릿을 샀어요. | اشتريت شوكولاتة من السوق الحرّة. | I bought chocolate at the duty-free shop. | 🍫
+안전벨트 | حزام الأمان | seat belt | 안전벨트를 꼭 매세요. | اربط حزام الأمان من فضلك. | Please fasten your seat belt. | 🦺
+* 비행기가 한 시간 늦게 {이륙했어요}. | أقلعت الطائرة متأخرة ساعة. | The plane took off an hour late.
+* {탑승구}가 갑자기 바뀌었어요. | تغيّرت البوابة فجأة. | The gate suddenly changed.
+* {창가} 자리로 주세요. | أعطني مقعدًا بجانب النافذة من فضلك. | A window seat, please.
+* {면세점}은 비행기를 타기 전에 구경하세요. | تفرّج على السوق الحرّة قبل ركوب الطائرة. | Look round the duty-free shops before you board.
+* 비행기가 {착륙할} 때 귀가 아팠어요. | آلمتني أذناي عند هبوط الطائرة. | My ears hurt when the plane landed.
+* 우리는 {수하물}을 30분 동안 기다렸어요. | انتظرنا الأمتعة 30 دقيقة. | We waited half an hour for our luggage.
+
+@lesson S1 | 공항에서 | في المطار | At the airport
+intro | نسلّم الحقائب ونختار المقعد، ثم نجيب عن أسئلة موظف الجوازات، ونطلب المساعدة إذا لم تصل الحقيبة. | We check in our bags and choose a seat, answer the questions at passport control, and ask for help when a bag does not arrive.
+sum | صرنا نقول: 창가 자리로 주세요. 관광하러 왔어요. 제 가방이 안 나왔어요. | We can say: 창가 자리로 주세요. 관광하러 왔어요. 제 가방이 안 나왔어요.
+# 창가 자리로 주세요 | تسليم الحقائب واختيار المقعد | Checking in
+rule | يطلب الموظف: 여권을 보여 주세요 (أرني جوازك). | The clerk asks: 여권을 보여 주세요 (show me your passport, please).
+rule | نختار بـ -(으)로: 창가 자리로 주세요 (النافذة)، 통로 자리로 주세요 (الممر). | We choose with -(으)로: 창가 자리로 주세요 (window), 통로 자리로 주세요 (aisle).
+rule | نسأل عن الوقت والمكان: 몇 시부터 타요? 탑승구가 어디예요? | Ask about time and place: 몇 시부터 타요? 탑승구가 어디예요?
+- 여권을 보여 주세요. | أرني جواز سفرك من فضلك. | Please show me your passport.
+- 짐이 몇 개예요? | كم حقيبة معك؟ | How many bags do you have?
+- 이건 들고 탈 거예요. | سآخذ هذه معي إلى الطائرة. | I'll take this one on board.
+- 통로 자리 | مقعد عند الممر | aisle seat
+- 짐이 너무 무거워요. | الحقيبة ثقيلة جدًا. | The bag is too heavy.
+> 비행기는 11시부터 탈 수 있어요. | يمكن صعود الطائرة ابتداء من الساعة 11. | You can board from eleven o'clock.
+> 저는 통로 자리로 바꾸고 싶어요. | أريد أن أغيّر إلى مقعد عند الممر. | I'd like to change to an aisle seat.
+? – 여권을 ___ 주세요. – 네, 여기 있어요. | 보여 / 봐 / 보고 | نُري الشخص شيئًا: 보여 주다. | To show someone something: 보여 주다.
+? 밖을 보고 싶어요. 창가 자리___ 주세요. | 로 / 에서 / 까지 | نختار بـ -(으)로: 자리로. | We choose with -(으)로: 자리로.
+? – 짐이 몇 ___예요? – 두 개예요. | 개 / 명 / 잔 | الحقائب أشياء: 개. | Bags are things: 개.
+? 이 가방은 작으니까 ___ 탈 거예요. | 들고 / 팔고 / 입고 | آخذها بيدي إلى الطائرة: 들고 타다. | Carrying it on board: 들고 타다.
+? – ___가 어디예요? – 저쪽 25번이에요. | 탑승구 / 승무원 / 안전벨트 | الجواب رقم بوابة: 탑승구. | The answer is a gate number: 탑승구.
+? 화장실에 자주 가니까 ___ 자리가 편해요. | 통로 / 창가 / 운전 | القيام أسهل من الممر: 통로. | It's easier to get up from the aisle: 통로.
+# 무슨 일로 오셨어요? | عند الجوازات | At passport control
+rule | يسألون: 무슨 일로 오셨어요? ونجيب بـ -(으)러 왔어요: 관광하러، 공부하러. | They ask: 무슨 일로 오셨어요? We answer with -(으)러 왔어요: 관광하러, 공부하러.
+rule | مدة الإقامة: 얼마나 계실 거예요? والجواب بلا احترام لأنفسنا: 2주 동안 있을 거예요. | Length of stay: 얼마나 계실 거예요? Answer without honouring yourself: 2주 동안 있을 거예요.
+rule | إذا ضاعت الحقيبة: 제 가방이 안 나왔어요. ثم نصفها: 검은색이고 커요. | If a bag is missing: 제 가방이 안 나왔어요. Then describe it: 검은색이고 커요.
+- 관광하러 왔어요. | جئت للسياحة. | I'm here as a tourist.
+- 얼마나 계실 거예요? | كم ستبقى؟ | How long will you stay?
+- 어디에서 지내실 거예요? | أين ستقيم؟ | Where will you be staying?
+- 제 가방이 안 나왔어요. | لم تخرج حقيبتي. | My bag hasn't come out.
+- 신고서를 써 주세요. | املأ استمارة البلاغ من فضلك. | Please fill in the report form.
+> 저는 한국어를 공부하러 왔어요. | جئت لأدرس الكورية. | I came to study Korean.
+> 친구 집에서 2주 동안 지낼 거예요. | سأقيم أسبوعين في بيت صديقي. | I'll be staying at a friend's place for two weeks.
+? – 무슨 ___로 오셨어요? – 관광하러 왔어요. | 일 / 말 / 옷 | نسأل عن سبب المجيء: 무슨 일로. | Asking the reason for the visit: 무슨 일로.
+? – 얼마나 계실 거예요? – 일주일 동안 ___. | 있을 거예요 / 계실 거예요 / 있었어요 | لا نستعمل 계시다 عن أنفسنا. | We never use 계시다 about ourselves.
+? 저는 회의가 있어서 ___ 왔어요. | 일하러 / 일하면서 / 일하다가 | الهدف من المجيء: -(으)러. | The purpose of coming: -(으)러.
+? 한 시간 기다렸지만 제 가방이 안 ___. | 나왔어요 / 끝났어요 / 만났어요 | لم تخرج الحقيبة: 안 나왔어요. | The bag hasn't come out: 안 나왔어요.
+? – 가방이 어떻게 생겼어요? – ___. | 까만색이고 커요 / 비행기로 왔어요 / 두 시예요 | السؤال عن الشكل. | The question is about how it looks.
+? 어디에서 ___ 거예요? – 호텔에서요. | 지내실 / 지낸 / 지내는 | سؤال مؤدب عن المستقبل: 지내실 거예요. | A polite question about the future: 지내실 거예요.
+
+@words W2 | السياحة ومشاكل السفر | Tourism and travel problems
+해외여행 | سفر إلى خارج البلاد | trip abroad | 이번이 첫 해외여행이에요. | هذه أول رحلة لي خارج البلاد. | This is my first trip abroad. | 🌍
+배낭여행 | سفر بحقيبة الظهر | backpacking trip | 대학교 때 배낭여행을 했어요. | سافرت بحقيبة ظهر أيام الجامعة. | I went backpacking when I was at university. | 🎒
+일정 | برنامج، جدول | schedule, itinerary | 여행 일정이 조금 바빠요. | برنامج الرحلة مزدحم قليلًا. | The travel schedule is a bit busy. | 🗓️
+왕복 | ذهاب وإياب | round trip | 부산까지 왕복으로 얼마예요? | بكم الذهاب والإياب إلى بوسان؟ | How much is a return ticket to Busan? | 🔁
+관광객 | سائح | tourist | 경복궁에는 관광객이 언제나 많아요. | السياح كثيرون دائمًا في قصر غيونغبوك. | There are always many tourists at Gyeongbokgung. | 📷
+관광지 | مكان سياحي | tourist spot | 페트라는 유명한 관광지예요. | البتراء مكان سياحي مشهور. | Petra is a famous tourist site. | 🏜️
+기념품 | تذكار | souvenir | 친구들한테 줄 기념품을 골랐어요. | اخترت تذكارات لأصدقائي. | I chose souvenirs for my friends. | 🎁
+시차 | فرق التوقيت | time difference | 한국과 요르단은 시차가 커요. | فرق التوقيت بين كوريا والأردن كبير. | The time difference between Korea and Jordan is big. | 🕰️
+보관함 | خزانة أمانات | locker | 역 보관함에 가방을 넣었어요. | وضعت حقيبتي في خزانة الأمانات في المحطة. | I put my bag in a locker at the station. | 🔐
+환전해요 | يصرف عملة (환전하다) | change money (환전하다) | 여행 전에 은행에서 환전해요. | أصرف العملة في البنك قبل السفر. | I change money at the bank before a trip. | 💱
+놓쳐요 | يفوته (باص، طائرة) (놓치다) | miss (a bus, a plane) (놓치다) | 언니는 버스를 자주 놓쳐요. | أختي الكبرى يفوتها الباص كثيرًا. | My older sister often misses the bus. | 🚌
+잃어버려요 | يضيّع شيئًا (잃어버리다) | lose (잃어버리다) | 동생은 우산을 자주 잃어버려요. | أخي الصغير يضيّع مظلته كثيرًا. | My little brother often loses his umbrella. | ☂️
+* 늦게 일어나서 기차를 {놓쳤어요}. | تأخّرت في الاستيقاظ ففاتني القطار. | I got up late and missed the train.
+* 공항에서 휴대폰을 {잃어버렸어요}. | أضعت هاتفي في المطار. | I lost my phone at the airport.
+* {시차} 때문에 밤에 잠이 안 와요. | لا أستطيع النوم ليلًا بسبب فرق التوقيت. | I can't sleep at night because of the time difference.
+* 100달러를 원으로 {환전하고} 싶어요. | أريد أن أصرف 100 دولار إلى الوون. | I'd like to change 100 dollars into won.
+* 여행 {일정}을 같이 만들까요? | هل نضع برنامج الرحلة معًا؟ | Shall we plan the trip together?
+* 이 {기념품}은 전주 시장에서 샀어요. | اشتريت هذا التذكار من سوق جونجو. | I bought this souvenir at a market in Jeonju.
+
+@lesson G1 | -아/어 버리다·-아/어 놓다 | انتهى تمامًا، وجاهز مسبقًا | Done completely, done in advance
+intro | فعلان مساعدان بعد صيغة -아/어: الأول يقول إن الأمر انتهى ولا رجعة، والثاني إننا فعلناه مسبقًا وبقي جاهزًا. | Two helping verbs after the -아/어 form: the first says it is over and done with, the second that we did it in advance and it stays ready.
+sum | انتهى تمامًا: 버스가 가 버렸어요. جاهز مسبقًا: 표를 미리 사 놓았어요. | Over and done: 버스가 가 버렸어요. Ready in advance: 표를 미리 사 놓았어요.
+# 버스가 가 버렸어요 | ذهب الباص وانتهى الأمر | The bus has gone
+rule | -아/어 버리다 = انتهى الفعل كله ولا يعود، وفيه غالبًا أسف: 버스가 가 버렸어요. | -아/어 버리다 = completely finished, no way back, often with regret: 버스가 가 버렸어요.
+rule | وقد يكون فيه ارتياح: 숙제를 다 해 버렸어요 (خلصت منها!). | It can also show relief: 숙제를 다 해 버렸어요 (got it out of the way!).
+rule | كلمتان تُكتبان متصلتين دائمًا: 잃어버리다 (يضيّع) و 잊어버리다 (ينسى). | Two verbs are always written as one word: 잃어버리다 (lose) and 잊어버리다 (forget).
+- 다 먹어 버렸어요. | أكله كله ولم يبقَ شيء. | He ate it all up.
+- 아이스크림이 녹아 버렸어요. | ذاب الآيس كريم كله. | The ice cream has melted.
+- 약속을 잊어버렸어요. | نسيت الموعد تمامًا. | I clean forgot the appointment.
+- 돈을 다 써 버렸어요. | صرفت كل المال. | I've spent all the money.
+> 동생이 제 초콜릿을 다 먹어 버렸어요. | أكل أخي الصغير كل شوكولاتتي. | My little brother ate up all my chocolate.
+> 늦게 도착해서 비행기를 놓쳐 버렸어요. | وصلت متأخرًا ففاتتني الطائرة. | I arrived late and missed the plane.
+? 형이 빵을 다 ___ 버렸어요. 하나도 없어요. | 먹어 / 먹고 / 먹은 | قبل 버리다 صيغة -아/어: 먹어. | Before 버리다 the -아/어 form: 먹어.
+? 날씨가 너무 더워서 눈사람이 녹아 ___. | 버렸어요 / 싶었어요 / 줬어요 | انتهى ولن يعود: 녹아 버렸어요. | It's gone for good: 녹아 버렸어요.
+? “아이고, 기차가 가 버렸어요!” 이 사람은 기차를 ___. | 놓쳤어요 / 탔어요 / 샀어요 | ذهب القطار بلا الراكب: 놓치다. | The train left without them: 놓치다.
+? 어려운 일을 오늘 다 해 ___. 이제 마음이 편해요. | 버렸어요 / 있었어요 / 싶었어요 | ارتياح بعد الانتهاء: 해 버렸어요. | Relief that it's done: 해 버렸어요.
+? 비밀번호를 ___. 아무리 생각해도 모르겠어요. | 잊어버렸어요 / 잃어버렸어요 / 알았어요 | ما في الذاكرة ننساه 잊어버리다، أما 잃어버리다 فللأشياء. | We forget with 잊어버리다; 잃어버리다 is for things we lose.
+? 지갑을 버스에서 ___. 그 안에 카드도 있어요. | 잃어버렸어요 / 잊어버렸어요 / 마셨어요 | ضاع الشيء: 잃어버리다. | A thing is lost: 잃어버리다.
+# 표를 미리 사 놓았어요 | اشتريت التذاكر مسبقًا | I got the tickets in advance
+rule | -아/어 놓다 = نفعل الشيء ونتركه جاهزًا لما بعد: 표를 사 놓았어요. | -아/어 놓다 = do something and leave it ready for later: 표를 사 놓았어요.
+rule | تأتي معه كثيرًا 미리 (مسبقًا): 호텔을 미리 예약해 놓으세요. | It often goes with 미리 (in advance): 호텔을 미리 예약해 놓으세요.
+rule | في الكلام نختصر 놓았어요 إلى 놨어요: 짐을 다 싸 놨어요. | In speech 놓았어요 is shortened to 놨어요: 짐을 다 싸 놨어요.
+- 미리 예약해 놓았어요. | حجزته مسبقًا. | I booked it in advance.
+- 창문을 열어 놓았어요. | فتحت النافذة وتركتها مفتوحة. | I opened the window and left it open.
+- 짐을 싸 놓았어요. | حزمت الحقائب وهي جاهزة. | I've packed, it's all ready.
+- 여기에 적어 놓으세요. | اكتبه هنا كي لا ننساه. | Write it down here.
+> 여행 전에 돈을 미리 환전해 놓으세요. | اصرف العملة مسبقًا قبل السفر. | Change some money before the trip.
+> 어머니가 저녁을 벌써 만들어 놓으셨어요. | أمي قد حضّرت العشاء. | My mother has already got dinner ready.
+? 출발하기 전에 호텔을 미리 ___ 놓았어요. | 예약해 / 예약하고 / 예약한 | قبل 놓다 صيغة -아/어: 예약해. | Before 놓다 the -아/어 form: 예약해.
+? 내일 아침은 바쁘니까 오늘 밤에 짐을 싸 ___. | 놓으세요 / 버리세요 / 있으세요 | نتركها جاهزة للغد: 싸 놓다. | Leave it ready for tomorrow: 싸 놓다.
+? “여권을 가방에 넣어 놨어요.” 여권은 지금 ___에 있어요. | 가방 / 책상 / 공항 | وضعته هناك وبقي: 가방. | I put it there and it stays: 가방.
+? 주말에는 표가 없으니까 ___ 사 놓으세요. | 미리 / 갑자기 / 나중에 | قبل الوقت: 미리. | Ahead of time: 미리.
+? 방이 더워서 창문을 열어 ___. | 놓았어요 / 싶었어요 / 주무셨어요 | النافذة بقيت مفتوحة: 열어 놓았어요. | The window stays open: 열어 놓았어요.
+? 아이고, 탑승권을 집에 두고 와 ___! | 버렸어요 / 놓았어요 / 싶어요 | أسف على ما حدث: 와 버렸어요. | Regret about what happened: 와 버렸어요.
+
+@lesson G2 | 보이다·들리다·잡히다 | يُرى، يُسمع، يُمسك | Be seen, be heard, be caught
+intro | في العربية نقول «يُرى» و «يُفتح». في الكورية ندخل مقطعًا صغيرًا في الفعل: 보다 ← 보이다، ويصير المفعول فاعلًا مع 이/가. | English says “be seen”, “be opened”. Korean slips a small syllable into the verb: 보다 → 보이다, and the object becomes the subject with 이/가.
+sum | يُرى: 바다가 보여요. يُسمع: 소리가 들려요. يُمسك: 도둑이 잡혔어요. | Seen: 바다가 보여요. Heard: 소리가 들려요. Caught: 도둑이 잡혔어요.
+# 바다가 보여요, 소리가 들려요 | يظهر البحر ويُسمع الصوت | I can see it, I can hear it
+rule | 보이다 = يظهر لعيني: 창문에서 바다가 보여요. والشيء يأخذ 이/가 وليس 을/를. | 보이다 = it is in view: 창문에서 바다가 보여요. The thing takes 이/가, not 을/를.
+rule | 들리다 = يصل الصوت إلى أذني: 음악 소리가 들려요. | 들리다 = the sound reaches my ears: 음악 소리가 들려요.
+rule | قارن: 바다를 봐요 (أنظر إليه بإرادتي)، 바다가 보여요 (هو أمام عيني). | Compare: 바다를 봐요 (I look at it), 바다가 보여요 (it is there before my eyes).
+- 산이 보여요. | يظهر الجبل. | You can see the mountain.
+- 잘 안 보여요. | لا أرى جيدًا. | I can't see well.
+- 목소리가 들려요. | يُسمع صوت شخص. | I can hear a voice.
+- 잘 안 들려요. | لا أسمع جيدًا. | I can't hear well.
+> 비행기 창문으로 서울이 작게 보여요. | تظهر سيول صغيرة من نافذة الطائرة. | From the plane window Seoul looks small.
+> 옆방에서 아기 소리가 들려요. | يُسمع صوت رضيع من الغرفة المجاورة. | I can hear a baby in the next room.
+? 호텔 방에서 바다___ 보여요. | 가 / 를 / 에 | مع 보이다 يأخذ الشيء 이/가. | With 보이다 the thing takes 이/가.
+? 조용히 해 주세요. 안내 방송이 안 ___. | 들려요 / 들어요 / 보여요 | الصوت لا يصل: 안 들려요. | The sound doesn't reach me: 안 들려요.
+? 앞사람이 키가 커서 무대가 안 ___. | 보여요 / 봐요 / 들려요 | الخشبة لا تظهر لي: 안 보여요. | The stage is out of view: 안 보여요.
+? 저는 밤마다 라디오를 ___. | 들어요 / 들려요 / 보여요 | مع 를 أنا أفعل: 들어요. | With 를 I do it myself: 들어요.
+? 날씨가 좋으면 여기에서 섬이 ___. | 보여요 / 봐요 / 들어요 | مع 이 يظهر الشيء: 보여요. | With 이 the thing is in view: 보여요.
+? – 여보세요? 제 말이 ___? – 네, 잘 들려요. | 들려요 / 보여요 / 들어요 | في الهاتف نسأل: 들려요? | On the phone we ask: 들려요?
+# 문이 열리고, 도둑이 잡혀요 | يُفتح الباب ويُمسك اللص | Opened and caught
+rule | ندخل 이 أو 히 أو 리 أو 기 في الفعل: 쓰이다، 잡히다، 열리다، 끊기다. احفظها كلمة كلمة. | One of 이, 히, 리, 기 goes into the verb: 쓰이다, 잡히다, 열리다, 끊기다. Learn them one by one.
+rule | من فعل ذلك يأخذ 한테 أو 에게: 도둑이 경찰한테 잡혔어요. | The one who did it takes 한테 or 에게: 도둑이 경찰한테 잡혔어요.
+rule | نستعملها كثيرًا للأشياء: 길이 막혀요، 문이 닫혀요، 책이 잘 팔려요. | They are common with things: 길이 막혀요, 문이 닫혀요, 책이 잘 팔려요.
+- 문이 열려요. | يُفتح الباب. | The door opens.
+- 문이 닫혀요. | يُغلق الباب. | The door closes.
+- 길이 막혀요. | الطريق مزدحم. | The traffic is jammed.
+- 잘 팔려요. | يُباع كثيرًا. | It sells well.
+- 전화가 끊겼어요. | انقطعت المكالمة. | The call was cut off.
+> 공항 가는 길이 많이 막혔어요. | كان طريق المطار مزدحمًا جدًا. | The road to the airport was jammed.
+> 지갑을 훔친 도둑이 드디어 잡혔어요. | أُمسك أخيرًا اللص الذي سرق المحفظة. | The thief who stole the wallet was caught at last.
+? 도둑이 경찰한테 ___. | 잡혔어요 / 잡았어요 / 잡아요 | اللص أُمسك ولم يمسك هو: 잡히다. | The thief was caught, he did not catch: 잡히다.
+? 버스가 서고 문이 ___. | 열렸어요 / 열었어요 / 열어요 | مع 문이 يُفتح الباب: 열리다. | With 문이 the door is opened: 열리다.
+? 출근 시간이라서 길이 많이 ___. | 막혀요 / 닫아요 / 잡아요 | زحمة الطريق: 길이 막히다. | A traffic jam: 길이 막히다.
+? 바람 때문에 창문이 갑자기 ___. | 닫혔어요 / 닫았어요 / 닫으세요 | النافذة أُغلقت وحدها: 닫히다. | The window was shut by the wind: 닫히다.
+? 이 기념품은 싸고 예뻐서 잘 ___. | 팔려요 / 팔아요 / 사요 | البضاعة تُباع: 팔리다. | The goods are sold: 팔리다.
+? 엘리베이터 안에서 전화가 ___. | 끊겼어요 / 끊었어요 / 끊으세요 | مع 전화가 انقطعت: 끊기다. | With 전화가 it was cut off: 끊기다.
+
+@lesson R1 | 옥탑방의 화분 9: 빈집 | أصيص على السطح (9): البيت الخالي | The flowerpot on the rooftop (9): The empty house
+intro | في رسالة قديمة وجدت سلمى اسم شارع: 해바라기길. تذهب إليه مع جيئون لتجد جدّ أونسو. | In an old letter Selma found the name of a street: 해바라기길. She goes there with Jieun to look for Eunseo's grandfather.
+sum | العائلة الآن في غانغنونغ قرب البحر! وتعلّمنا الجذور 비 و 국 و 외 و 출. | The family is in Gangneung now, by the sea! And we learned the roots 비, 국, 외 and 출.
+# 해바라기길의 할머니 | الجارة العجوز | The neighbour
+rule | لاحظ 보였어요 و 들리지 않았어요 و 가 버렸어요 في النص: كلها من هذه الوحدة. | Notice 보였어요, 들리지 않았어요 and 가 버렸어요 in the text: all from this unit.
+- 대문 | باب البيت الخارجي | front gate
+- 벨을 눌러요 | يرنّ الجرس | ring the bell
+- 이사를 가요 | ينتقل إلى بيت آخر | move house
+- 깜짝 놀라요 | يندهش كثيرًا | be very surprised
+> 일요일에 셀마하고 지은 씨는 해바라기길에 갔어요. | يوم الأحد ذهبت سلمى وجيئون إلى شارع دوّار الشمس. | On Sunday Selma and Jieun went to Sunflower Street.
+> 길 끝에 오래된 집이 보였어요. 대문은 초록색이었어요. | ظهر في آخر الشارع بيت قديم، بابه أخضر. | At the end of the street they could see an old house. The gate was green.
+> 셀마는 벨을 눌렀어요. 하지만 아무 소리도 들리지 않았어요. | رنّت سلمى الجرس، لكن لم يُسمع أي صوت. | Selma rang the bell. But there was no sound at all.
+> 그때 옆집 문이 열리고 할머니 한 분이 나오셨어요. | عندها فُتح باب الجيران وخرجت امرأة عجوز. | Just then the door next to it opened and an old lady came out.
+> “은서네요? 아이고, 7년 전에 강릉으로 이사를 가 버렸어요.” | عائلة أونسو؟ آه، انتقلوا إلى غانغنونغ قبل سبع سنوات. | “Eunseo's family? Oh dear, they moved away to Gangneung seven years ago.”
+> “은서가 바다를 좋아했어요. 새 주소는 제가 잊어버렸어요.” | كانت أونسو تحب البحر. أما العنوان الجديد فقد نسيته. | “Eunseo loved the sea. But I've forgotten the new address.”
+> 셀마는 조금 슬펐어요. 그런데 지은 씨가 휴대폰을 보여 줬어요. | حزنت سلمى قليلًا، لكن جيئون أرتها هاتفها. | Selma was a little sad. But then Jieun showed her phone.
+> “강릉까지 KTX로 두 시간이에요. 표를 벌써 사 놓았어요!” | إلى غانغنونغ ساعتان بالقطار السريع. وقد اشتريت التذاكر! | “It's two hours to Gangneung by KTX. I've already got the tickets!”
+? 대문은 ___이었어요. | 초록색 / 빨간색 / 하얀색 | الباب أخضر مثل قبعة الجدّ. | The gate is green, like the grandfather's hat.
+? 셀마가 벨을 눌렀을 때 ___. | 소리가 안 들렸어요 / 은서가 나왔어요 / 전화가 왔어요 | لم يُسمع أي صوت. | There was no sound.
+? 옆집에서 ___가 나오셨어요. | 할머니 / 아주머니 / 할아버지 | خرجت امرأة عجوز. | An old lady came out.
+? 은서네는 ___ 이사를 갔어요. | 7년 전에 / 작년에 / 어제 | قبل سبع سنوات. | Seven years ago.
+? 할머니는 새 ___를 잊어버리셨어요. | 주소 / 친구 / 노래 | نسيت العنوان الجديد. | She forgot the new address.
+? 두 사람은 강릉에 ___로 갈 거예요. | 기차 / 비행기 / 버스 | KTX قطار سريع. | KTX is a fast train.
+# 말의 뿌리: 비·국·외·출 | جذور: 비 و 국 و 외 و 출 | Word roots: 비·국·외·출
+rule | مقاطع السفر تتركّب معًا: 외 (خارج) + 국 (بلد) = 외국 (بلد أجنبي). | Travel syllables combine: 외 (outside) + 국 (country) = 외국 (a foreign country).
+rule | انتبه: 비 في «비가 와요» كلمة كورية أصلية (مطر)، ولا علاقة لها بـ 비행기. | Careful: 비 in 비가 와요 is a native Korean word (rain) and has nothing to do with 비행기.
+= 비 | طيران: 비행기، 비행 | flying: 비행기, 비행
+= 국 | بلد، دولة: 한국، 귀국 | country: 한국, 귀국
+= 외 | خارج: 해외، 외출 | outside: 해외, 외출
+= 출 | خروج: 출구، 출발 | going out: 출구, 출발
+- 외국인 | أجنبي | foreigner
+- 외출해요 | يخرج من البيت | go out (of the house)
+- 귀국해요 | يعود إلى بلده | return to one's country
+- 비행시간 | مدة الطيران | flight time
+> 서울에는 외국인 학생이 많이 살아요. | يعيش في سيول طلاب أجانب كثيرون. | Many foreign students live in Seoul.
+> 오마르 씨는 다음 달에 귀국할 거예요. | سيعود عمر إلى بلده الشهر القادم. | Omar will return to his country next month.
+? 어머니는 지금 집에 안 계세요. ___하셨어요. | 외출 / 입국 / 비행 | خرجت من البيت: 외출. | She has gone out: 외출.
+? 지하철에서 내려서 3번 ___로 나오세요. | 출구 / 외국 / 비행 | باب الخروج: 출구. | The way out: 출구.
+? 유학이 끝나서 우리 나라로 ___해요. | 귀국 / 외출 / 출구 | العودة إلى البلد: 귀국. | Going back to one's country: 귀국.
+? “출발, 출구, 외출”의 “출”은 ___. | 나가요 / 먹어요 / 앉아요 | 출 = خروج. | 출 = going out.
+? 암만에서 서울까지 ___이 얼마나 걸려요? | 비행시간 / 외국인 / 출구 | مدة الطيران: 비행시간. | How long the flight is: 비행시간.
+? “해외”의 “외”는 ___하고 관계가 있어요. | 밖 / 안 / 위 | 외 = خارج. | 외 = outside.
+
+@lesson Q1 | 27과 복습 | مراجعة الوحدة 27 | Review: unit 27
+intro | مراجعة المطار والسياحة، و -아/어 버리다 و -아/어 놓다، والأفعال مثل 보이다 و 들리다. | Review of the airport and tourism, -아/어 버리다 and -아/어 놓다, and verbs such as 보이다 and 들리다.
+sum | راجعنا الوحدة 27. التالي: الطبيعة والرحلات، والتخمين بـ -(으)ㄹ 것 같다. | Unit 27 reviewed. Next: nature and outings, and guessing with -(으)ㄹ 것 같다.
+words
+# 여행을 떠나요 | ننطلق في رحلة | Off on a trip
+rule | انتهى تمامًا: -아/어 버리다. جاهز مسبقًا: -아/어 놓다. | Completely over: -아/어 버리다. Ready in advance: -아/어 놓다.
+rule | مع 보이다 و 들리다 و 열리다 يأخذ الشيء 이/가: 산이 보여요. | With 보이다, 들리다, 열리다 the thing takes 이/가: 산이 보여요.
+- 관광하러 왔어요. | جئت للسياحة. | I'm here as a tourist.
+- 표를 사 놓았어요. | اشتريت التذاكر وهي جاهزة. | I've got the tickets ready.
+- 기차가 가 버렸어요. | ذهب القطار وانتهى الأمر. | The train has gone.
+- 잘 안 들려요. | لا أسمع جيدًا. | I can't hear well.
+> 우리는 호텔을 미리 예약해 놓았어요. | حجزنا الفندق مسبقًا. | We booked the hotel in advance.
+> 제 방에서 한강이 잘 보여요. | يظهر نهر الهان جيدًا من غرفتي. | You can see the Han river well from my room.
+? 비행기가 한 시간 후에 ___. 지금 타세요. | 이륙해요 / 환전해요 / 잃어버려요 | الطائرة تُقلع: 이륙하다. | The plane takes off: 이륙하다.
+? 공항에서 달러를 원으로 ___. | 환전했어요 / 착륙했어요 / 놓쳤어요 | تبديل العملة: 환전하다. | Changing money: 환전하다.
+? 친구가 제 이름을 ___ 버렸어요. 슬퍼요. | 잊어 / 잊고 / 잊은 | قبل 버리다 صيغة -아/어: 잊어. | Before 버리다 the -아/어 form: 잊어.
+? 손님이 오시기 전에 방을 청소해 ___. | 놓았어요 / 싶었어요 / 계셨어요 | الغرفة جاهزة: 청소해 놓았어요. | The room is ready: 청소해 놓았어요.
+? 구름이 많아서 산이 안 ___. | 보여요 / 봐요 / 들려요 | الجبل لا يظهر: 보이다. | The mountain is out of view: 보이다.
+? 밖에서 고양이 소리___ 들려요. | 가 / 를 / 로 | مع 들리다: 소리가. | With 들리다: 소리가.
+? 비행기가 출발하기 전에 ___를 매세요. | 안전벨트 / 기념품 / 탑승구 | نربط الحزام: 안전벨트를 매다. | We fasten the belt: 안전벨트를 매다.
+? – 무슨 일로 오셨어요? – 한국어를 ___ 왔어요. | 배우러 / 배우면서 / 배우다가 | هدف المجيء: -(으)러. | The purpose of coming: -(으)러.
