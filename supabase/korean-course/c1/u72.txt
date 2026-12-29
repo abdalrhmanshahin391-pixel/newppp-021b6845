@@ -1,0 +1,215 @@
+@unit 72 | الجسد والعواطف | Body and emotions
+
+@words W1 | الجسد والإحساس | Body and sensation
+감각 | حاسّة، إحساس | sense, sensation | 추운 데 오래 있었더니 손가락에 감각이 없어요. | بقيت طويلًا في البرد فلم أعد أحسّ بأصابعي. | I was in the cold so long that I have no feeling in my fingers. | 🖐️
+촉감 | ملمس | touch, feel (of a material) | 이 담요는 촉감이 아주 부드러워요. | ملمس هذه البطانية ناعم جدًا. | This blanket has a very soft feel. | 🧶
+체온 | حرارة الجسم | body temperature | 간호사가 아침마다 체온을 재요. | تقيس الممرضة حرارة الجسم كل صباح. | The nurse takes my temperature every morning. | 🌡️
+맥박 | نبض | pulse | 뛰고 나서 맥박이 빨라졌어요. | تسارع نبضي بعد الركض. | My pulse quickened after running. | 💓
+소름 | قشعريرة | goosebumps | 무서운 이야기를 듣고 소름이 돋았어요. | سمعت قصة مخيفة فأصابتني قشعريرة. | I got goosebumps when I heard the scary story. | 😨
+식은땀 | عرق بارد | cold sweat | 면접 내내 식은땀이 났어요. | تصبّبت عرقًا باردًا طوال المقابلة. | I was in a cold sweat all through the interview. | 😰
+저려요 | يخدر (عضو) (저리다) | tingle, go numb (저리다) | 바닥에 오래 앉아 있으면 다리가 저려요. | إذا جلست طويلًا على الأرض خدرت ساقاي. | If I sit on the floor for long, my legs go numb. | 🦵
+따끔해요 | يلسع لسعًا خفيفًا (따끔하다) | sting, prick (따끔하다) | 주사를 맞을 때 조금 따끔해요. | الحقنة تلسع قليلًا. | The injection stings a little. | 💉
+간지러워요 | يشعر بحكّة أو دغدغة (간지럽다) | be itchy, ticklish (간지럽다) | 꽃가루 때문에 코가 간지러워요. | أنفي يحكّني بسبب غبار الطلع. | The pollen makes my nose itch. | 🤧
+욱신거려요 | ينبض ألمًا (욱신거리다) | throb with pain (욱신거리다) | 어제 넘어진 무릎이 아직도 욱신거려요. | ركبتي التي وقعت عليها أمس ما زالت تنبض ألمًا. | The knee I fell on yesterday is still throbbing. | 🩹
+나른해요 | مرتخٍ يغالبه النعاس (나른하다) | feel drowsy, languid (나른하다) | 봄에는 점심을 먹으면 몸이 나른해요. | في الربيع يرتخي جسمي بعد الغداء. | In spring I feel drowsy after lunch. | 😌
+떨려요 | يرتجف، يتوتّر (떨리다) | tremble, be nervous (떨리다) | 발표하기 전에는 늘 목소리가 떨려요. | يرتجف صوتي دائمًا قبل أن ألقي عرضًا. | My voice always trembles before I give a talk. | 🎤
+* 너무 놀라서 온몸에 {소름}이 돋았다. | فوجئت كثيرًا فسرت القشعريرة في جسمي كله. | I was so startled that I had goosebumps all over.
+* 비단의 {촉감}을 눈을 감고 느껴 보았다. | أغمضت عينيّ وتحسّست ملمس الحرير. | I closed my eyes and felt the touch of the silk.
+* 악몽을 꾸고 {식은땀}을 흘리며 잠에서 깼다. | رأيت كابوسًا واستيقظت أتصبّب عرقًا باردًا. | I had a nightmare and woke in a cold sweat.
+* 손가락이 {저려서} 글씨를 쓸 수 없었다. | خدرت أصابعي فلم أستطع الكتابة. | My fingers were numb and I couldn't write.
+* {나른한} 오후에는 고양이도 창가에서 존다. | في العصر الخامل تغفو حتى القطة قرب النافذة. | On a languid afternoon even the cat dozes by the window.
+* 이마의 상처가 밤새 {욱신거렸다}. | ظلّ جرح جبيني ينبض ألمًا طوال الليل. | The cut on my forehead throbbed all night.
+
+@lesson S1 | 느낌을 말로 | الإحساس بالكلمات | Putting feelings into words
+intro | الكورية تصف العاطفة من خلال الجسد: قلب يهوي، وجه يحترق. نتعلّم هذه العبارات، ثم كيف نصف شعورًا لا نجد له اسمًا. | Korean describes emotion through the body: a heart that drops, a face that burns. We learn these phrases, then how to describe a feeling without a name.
+sum | 가슴이 철렁하다، 얼굴이 화끈거리다، 손에 땀을 쥐다. وللشعور المختلط: 시원섭섭하다، 뭐라고 할까. | 가슴이 철렁하다, 얼굴이 화끈거리다, 손에 땀을 쥐다. For mixed feelings: 시원섭섭하다, 뭐라고 할까.
+# 몸이 먼저 안다 | الجسد يعرف أولًا | The body knows first
+rule | الخوف المفاجئ: 가슴이 철렁하다 = يهوي القلب. والخجل: 얼굴이 화끈거리다 = يحترق الوجه. | Sudden fright: 가슴이 철렁하다 = one's heart drops. Shame: 얼굴이 화끈거리다 = one's face burns.
+rule | الترقّب: 손에 땀을 쥐다 = نتابع بأنفاس محبوسة. | Suspense: 손에 땀을 쥐다 = to be on the edge of one's seat.
+rule | الحزن: 목이 메다 = يختنق الصوت، 가슴이 미어지다 = يتمزّق القلب. | Grief: 목이 메다 = to have a lump in the throat, 가슴이 미어지다 = one's heart breaks.
+- 가슴이 철렁하다 | يهوي قلبه خوفًا | one's heart drops
+- 얼굴이 화끈거리다 | يحترق وجهه خجلًا | one's face burns (with shame)
+- 손에 땀을 쥐다 | يحبس أنفاسه ترقّبًا | to be on the edge of one's seat
+- 목이 메다 | يختنق صوته من التأثر | to have a lump in one's throat
+- 가슴이 미어지다 | يتمزّق قلبه حزنًا | one's heart breaks with grief
+> 병원에서 온 전화를 보고 가슴이 철렁했다. | رأيت اتصالًا من المستشفى فهوى قلبي. | My heart dropped when I saw a call from the hospital.
+> 마지막 인사를 하려는데 목이 메었다. | أردت أن أودّعهم فاختنق صوتي. | As I was about to say goodbye, a lump rose in my throat.
+? 사람들 앞에서 이름을 잘못 불러 얼굴이 ___. | 화끈거렸다 / 철렁했다 / 미어졌다 | الخجل: 얼굴이 화끈거리다. | Shame: 얼굴이 화끈거리다.
+? 아이가 안 보이자 어머니는 가슴이 ___. | 철렁했다 / 화끈거렸다 / 저렸다 | خوف مفاجئ: 가슴이 철렁하다. | Sudden fright: 가슴이 철렁하다.
+? 끝까지 결과를 알 수 없는, 손에 ___을 쥐게 하는 경기였다. | 땀 / 돈 / 책 | الترقّب: 손에 땀을 쥐다. | Suspense: 손에 땀을 쥐다.
+? 고마움에 ___이 메어 말을 잇지 못했다. | 목 / 손 / 등 | اختناق الصوت: 목이 메다. | A choked voice: 목이 메다.
+? 헤어지는 가족의 모습에 가슴이 ___. | 미어졌다 / 간지러웠다 / 나른했다 | حزن شديد: 가슴이 미어지다. | Deep grief: 가슴이 미어지다.
+? “가슴이 철렁하다”는 갑자기 ___ 때 쓴다. | 놀라고 겁이 날 / 배가 고플 / 기분이 좋을 | خوف ومفاجأة. | Fright and surprise.
+# 뭐라고 할까 | كيف أصفه؟ | How shall I put it?
+rule | شعوران معًا: 시원섭섭하다 = مرتاح وحزين في آن واحد. | Two feelings at once: 시원섭섭하다 = relieved and sad at the same time.
+rule | نبحث عن الكلمة: 뭐라고 할까, -다고나 할까 = لعلّي أقول إنه… | Looking for the word: 뭐라고 할까, -다고나 할까 = one might say…
+rule | سبب مجهول: 왠지 = لا أدري لماذا. | No clear reason: 왠지 = for some reason.
+- 시원섭섭하다 | يرتاح ويحزن في آن واحد | to be both relieved and sad
+- 뭐라고 할까 | كيف أقولها؟ | how shall I put it?
+- 말로 다 할 수 없다 | لا تكفيه الكلمات | words can't express it
+- 만감이 교차하다 | تتزاحم المشاعر في القلب | to have a thousand mixed feelings
+- 왠지 모르게 | لسبب لا أعرفه | for some unknown reason
+> 졸업식에서 만감이 교차했다. | تزاحمت المشاعر في قلبي في حفل التخرج. | At the graduation a thousand feelings crossed my mind.
+> 오늘은 왠지 모르게 마음이 가볍다. | قلبي خفيف اليوم لسبب لا أعرفه. | Today my heart feels light for some unknown reason.
+? 힘들던 일을 그만두니 좋기도 하고 아쉽기도 하다. 한마디로 ___. | 시원섭섭하다 / 따끔하다 / 나른하다 | راحة وحزن معًا: 시원섭섭하다. | Relief and regret together: 시원섭섭하다.
+? 20년 만에 옛집 앞에 서니 ___이 교차했다. | 만감 / 식은땀 / 체온 | مشاعر كثيرة معًا: 만감이 교차하다. | Many feelings at once: 만감이 교차하다.
+? 이유는 모르겠지만 ___ 이 골목이 낯익다. | 왠지 / 반드시 / 비로소 | بلا سبب معروف: 왠지. | No known reason: 왠지.
+? 그때의 기쁨은 ___로 다 할 수 없다. | 말 / 손 / 발 | لا تكفيه الكلمات. | Beyond words.
+? 슬프다기보다 허전하다고나 ___. | 할까 / 하자 / 하마 | نبحث عن الكلمة: -다고나 할까. | Searching for the word: -다고나 할까.
+? “시원섭섭하다”에는 시원한 마음과 ___ 마음이 함께 있다. | 섭섭한 / 무서운 / 부러운 | 시원하다 + 섭섭하다. | 시원하다 + 섭섭하다.
+
+@words W2 | العواطف ودقائقها | Passions and nuances
+분노 | غضب شديد | anger, rage | 그는 분노를 참고 조용히 말했어요. | كتم غضبه وتكلّم بهدوء. | He held back his anger and spoke quietly. | 😠
+질투 | غيرة، حسد | jealousy | 동생이 칭찬을 받자 질투가 났어요. | مُدح أخي الأصغر فشعرت بالغيرة. | When my younger brother was praised, I felt jealous. | 😒
+연민 | شفقة، رأفة | compassion, pity | 주인공에게 깊은 연민을 느꼈어요. | شعرت بشفقة عميقة نحو البطل. | I felt deep compassion for the main character. | 🫂
+집착 | تعلّق مرضيّ | obsession | 점수에 대한 집착이 공부를 망쳐요. | التعلّق المفرط بالعلامات يفسد الدراسة. | An obsession with marks spoils learning. | 🔒
+그리움 | شوق، حنين | longing | 편지마다 고향에 대한 그리움이 가득해요. | كل رسالة مليئة بالحنين إلى الوطن. | Every letter is full of longing for home. | ✉️
+울컥해요 | تغلبه العاطفة فجأة (울컥하다) | well up (with emotion) (울컥하다) | 어머니 목소리만 들어도 울컥해요. | تغلبني الدموع بمجرد سماع صوت أمي. | Just hearing my mother's voice makes me well up. | 🥹
+벅차요 | يفيض بالمشاعر (벅차다) | be overwhelmed, brim over (벅차다) | 합격 소식에 가슴이 벅차요. | يفيض قلبي فرحًا بخبر النجاح. | My heart brims over at the news that I passed. | 🎉
+후련해요 | يشعر بارتياح بعد ضيق (후련하다) | feel relieved, unburdened (후련하다) | 비밀을 털어놓으니까 속이 후련해요. | أفصحت عن السر فارتاح صدري. | Now that I've told the secret, I feel unburdened. | 😮‍💨
+홀가분해요 | خفيف بلا همّ (홀가분하다) | feel light and free (홀가분하다) | 시험이 끝나서 마음이 홀가분해요. | انتهت الامتحانات فصرت خفيف البال. | The exams are over and I feel light and free. | 🎈
+먹먹해요 | مثقل القلب من التأثر (먹먹하다) | feel a heavy ache, be numb with feeling (먹먹하다) | 영화의 마지막 장면을 보고 가슴이 먹먹해요. | قلبي مثقل بعد المشهد الأخير من الفيلم. | After the film's last scene my heart feels heavy. | 🎬
+애틋해요 | حنون يشوبه الحزن (애틋하다) | be tender and wistful (애틋하다) | 멀리 떨어져 사는 가족은 더 애틋해요. | الأهل البعيدون نشعر نحوهم بحنان أكبر. | We feel all the more tenderly for family who live far away. | 🌙
+짜릿해요 | مثير يبعث الرعشة (짜릿하다) | be thrilling (짜릿하다) | 마지막에 이기면 기분이 정말 짜릿해요. | الفوز في اللحظة الأخيرة شعور مثير حقًا. | Winning at the last moment is really thrilling. | ⚡
+* 사과를 받고 나니 속이 {후련해졌다}. | حين تلقّيت الاعتذار ارتاح صدري. | Once I had received an apology, I felt unburdened.
+* {질투}는 자기 마음을 먼저 상하게 한다. | الغيرة تجرح قلب صاحبها أولًا. | Jealousy hurts one's own heart first.
+* 짐을 모두 버리고 {홀가분하게} 길을 떠났다. | تخلّصت من كل الأمتعة وانطلقت خفيفًا. | I threw out all my things and set off light and free.
+* 할머니의 옛 편지를 읽다가 {울컥했다}. | غلبني التأثر وأنا أقرأ رسائل جدتي القديمة. | Reading Grandmother's old letters, I welled up.
+* 정상에 서자 {벅찬} 기쁨이 밀려왔다. | وقفنا على القمة فغمرنا فرح طاغٍ. | As we stood on the summit, an overwhelming joy came over us.
+* 돈에 대한 {집착}이 두 형제를 갈라놓았다. | فرّق التعلّق بالمال بين الأخوين. | Obsession with money drove the two brothers apart.
+
+@lesson G1 | -기 그지없다·-(으)ㄹ 지경이다·-아 견딜 수 없다 | لا حدّ له، يكاد، لا يُحتمل | No end of; about to; can't bear it
+intro | ثلاث درجات من المبالغة الجميلة: بلا حدّ، وعلى وشك الانهيار، ولا أستطيع الاحتمال. نتعلّم متى نستعمل كلًّا منها. | Three kinds of strong expression: beyond all measure, on the point of collapse, and more than I can bear. We learn when to use each.
+sum | 고맙기 그지없다 = شاكر بلا حدّ. 쓰러질 지경이다 = أكاد أسقط. 궁금해 견딜 수 없다 = يقتلني الفضول. | 고맙기 그지없다 = grateful beyond measure. 쓰러질 지경이다 = ready to drop. 궁금해 견딜 수 없다 = dying to know.
+# 고맙기 그지없다 | شكر بلا حدود | Grateful beyond measure
+rule | الصفة + -기 그지없다 = إلى أقصى حد: 고맙기 그지없다، 아름답기 그지없다. | Adjective + -기 그지없다 = beyond measure: 고맙기 그지없다, 아름답기 그지없다.
+rule | للكتابة والكلام الرسمي، وللإيجاب والسلب: 부끄럽기 그지없다. | For writing and formal speech, good or bad: 부끄럽기 그지없다.
+rule | قريب منه: 이루 말할 수 없이 기쁘다 = فرح لا يوصف. | Close to it: 이루 말할 수 없이 기쁘다 = happy beyond words.
+- 고맙기 그지없다 | شاكر بلا حدّ | to be endlessly grateful
+- 평범하기 그지없다 | عادي إلى أبعد حد | to be utterly ordinary
+- 부끄럽기 그지없다 | خجل أشد الخجل | to be deeply ashamed
+- 이루 말할 수 없이 | بما لا يوصف | beyond words
+> 새벽의 바다는 고요하기 그지없었다. | كان البحر فجرًا هادئًا إلى أبعد حد. | The sea at dawn was calm beyond measure.
+> 도와주신 모든 분께 고맙기 그지없습니다. | أشكر كل من ساعدني شكرًا بلا حدود. | I am endlessly grateful to everyone who helped.
+? 이렇게 큰 상을 받게 되어 기쁘기 ___. | 그지없습니다 / 지경입니다 / 못합니다 | بعد -기: 그지없다. | After -기: 그지없다.
+? 눈 덮인 산은 ___ 그지없었다. | 아름답기 / 아름다워 / 아름다운 | -기 그지없다. | -기 그지없다.
+? 그의 방은 책상 하나뿐인, ___ 그지없는 방이었다. | 소박하기 / 화려하기 / 시끄럽기 | مكتب واحد فقط: بسيطة جدًا. | Just one desk: utterly simple.
+? 제 실수로 폐를 끼쳐 죄송하기 ___. | 그지없습니다 / 견딥니다 / 지경입니다 | اعتذار رسمي شديد: 그지없다. | A strong formal apology: 그지없다.
+? 가족을 다시 만난 기쁨은 ___ 말할 수 없었다. | 이루 / 겨우 / 마침 | العبارة: 이루 말할 수 없다. | The phrase: 이루 말할 수 없다.
+? ‘-기 그지없다’는 주로 ___에서 쓴다. | 글이나 격식 있는 말 / 친구와의 문자 / 아이들의 놀이 | أسلوب رسمي أو كتابي. | A formal or written style.
+# 쓰러질 지경, 견딜 수 없다 | أكاد أسقط، لا أحتمل | Ready to drop, unbearable
+rule | الفعل (أو صفة مثل 아프다) + -(으)ㄹ 지경이다 = وصل الحال إلى حد أن: 쓰러질 지경이다. | Verb (or an adjective like 아프다) + -(으)ㄹ 지경이다 = to have got to the point of: 쓰러질 지경이다.
+rule | -아/어 견딜 수 없다 = لا أحتمل من شدة: 궁금해 견딜 수 없다. وفي الكلام: 궁금해 죽겠다. | -아/어 견딜 수 없다 = unbearably: 궁금해 견딜 수 없다. In speech: 궁금해 죽겠다.
+rule | عن غيرنا نضيف -아하다: 그는 궁금해했다. | About other people add -아하다: 그는 궁금해했다.
+- 쓰러질 지경이다 | يكاد يسقط من التعب | to be ready to drop
+- 귀가 아플 지경이다 | إلى حد أن الأذن تؤلم | so much that one's ears hurt
+- 그리워 견딜 수 없다 | لا يحتمل شدة الشوق | to miss someone unbearably
+- 궁금해 죽겠다 | يقتلني الفضول (بين الأصدقاء) | I'm dying to know (casual)
+> 이틀을 못 자서 쓰러질 지경이다. | لم أنم يومين وأكاد أسقط. | I haven't slept for two days and I'm ready to drop.
+> 다음 편이 궁금해 견딜 수 없었다. | لم أحتمل من شدة فضولي إلى الجزء التالي. | I was bursting to know the next episode.
+? 음악 소리가 커서 귀가 ___ 지경이다. | 아플 / 아픈 / 아파서 | -(으)ㄹ 지경이다. | -(으)ㄹ 지경이다.
+? 고향이 ___ 견딜 수 없어 비행기표를 샀다. | 그리워 / 그립기 / 그리울 | -아/어 견딜 수 없다. | -아/어 견딜 수 없다.
+? 하루 종일 서 있었더니 다리가 ___ 지경이다. | 부러질 / 날아갈 / 웃을 | تعب شديد في الساقين. | Extreme tiredness in the legs.
+? 친구에게: “빨리 말해 줘. 궁금해 ___!” | 죽겠어 / 그지없어 / 지경이야 | في الكلام مع الأصدقاء: -아 죽겠다. | With friends: -아 죽겠다.
+? 일이 너무 많아서 밥 먹을 시간도 없을 ___이다. | 지경 / 견딤 / 그지 | إلى حد أنه لا وقت للأكل: 지경. | To the point of having no time to eat: 지경.
+? 동생은 선물이 무엇인지 ___. | 궁금해했다 / 궁금하겠다고나 했다 / 궁금하기 지경이었다 | عن شعور غيرنا: -아하다. | For another person's feeling: -아하다.
+
+@lesson G2 | 나다·들다·잡다 | فعل واحد، معانٍ كثيرة | One verb, many meanings
+intro | ثلاثة أفعال صغيرة تصنع عشرات العبارات: 나다 للمشاعر التي تظهر، 들다 لما يدخل فينا، 잡다 لما نمسك به ونثبّته. | Three small verbs make dozens of phrases: 나다 for what comes up, 들다 for what enters us, 잡다 for what we take hold of and steady.
+sum | 화가 나다، 정이 들다، 마음을 잡다. وانتبه: 생각이 나다 = أتذكّر، 생각이 들다 = خطر لي. | 화가 나다, 정이 들다, 마음을 잡다. And mind the pair: 생각이 나다 = to come back to one, 생각이 들다 = to strike one.
+# 화가 나다, 정이 들다 | ما يظهر وما يدخل | What comes up, what comes in
+rule | 나다 = يظهر، ينبعث: 화가 나다، 겁이 나다، 땀이 나다، 소문이 나다. | 나다 = to come up, break out: 화가 나다, 겁이 나다, 땀이 나다, 소문이 나다.
+rule | 들다 = يدخل: 정이 들다 (ألفة)، 잠이 들다 (نوم)، 철이 들다 (نضج). | 들다 = to enter: 정이 들다 (attachment), 잠이 들다 (sleep), 철이 들다 (maturity).
+rule | 생각이 나다 = تذكّرت شيئًا أعرفه. 생각이 들다 = خطر لي رأي أو إحساس. | 생각이 나다 = something I know comes back. 생각이 들다 = an idea or impression strikes me.
+- 겁이 나다 | يخاف | to get scared
+- 소문이 나다 | ينتشر الخبر بين الناس | to be rumoured, become known
+- 정이 들다 | يألف ويتعلّق | to grow attached
+- 철이 들다 | ينضج عقله | to grow sensible
+- 생각이 들다 | يخطر له رأي | to have the thought that
+> 오래 산 동네라서 정이 많이 들었다. | عشت طويلًا في هذا الحي فتعلّقت به كثيرًا. | I've lived in this neighbourhood so long that I've grown very attached to it.
+> 갑자기 그의 이름이 생각났다. | تذكّرت اسمه فجأة. | Suddenly his name came back to me.
+? 이 식당은 맛있다고 소문이 ___. | 났다 / 들었다 / 잡았다 | انتشار الخبر: 소문이 나다. | Word gets round: 소문이 나다.
+? 2년 동안 함께 지낸 친구들과 정이 ___ 헤어지기 힘들다. | 들어서 / 나서 / 잡아서 | الألفة تدخل القلب: 정이 들다. | Attachment enters the heart: 정이 들다.
+? 이 냄새를 맡으니 어린 시절이 생각___. | 난다 / 든다 / 잡는다 | ذكرى تعود: 생각나다. | A memory comes back: 생각나다.
+? 그의 말을 듣고 내가 틀렸다는 생각이 ___. | 들었다 / 잡혔다 / 풀었다 | رأي خطر لي: -다는 생각이 들다. | An idea struck me: -다는 생각이 들다.
+? 부모가 되고 나서야 비로소 철이 ___. | 들었다 / 걸었다 / 잡았다 | النضج: 철이 들다. | Growing sensible: 철이 들다.
+? 높은 다리 위에 서자 덜컥 겁이 ___. | 났다 / 잡았다 / 걸었다 | الخوف يظهر: 겁이 나다. | Fear comes up: 겁이 나다.
+# 마음을 잡다, 자리를 잡다 | نمسك ونثبّت | Taking hold
+rule | 잡다 = يمسك، ومنه «يثبّت»: 균형을 잡다، 중심을 잡다، 자리를 잡다. | 잡다 = to take hold, hence “to steady”: 균형을 잡다, 중심을 잡다, 자리를 잡다.
+rule | نحدّد موعدًا أو نجد سيارة: 날을 잡다، 택시를 잡다. | Fix a date, get a taxi: 날을 잡다, 택시를 잡다.
+rule | 마음을 잡다 = يستعيد تركيزه وعزمه. وعكسه 마음이 흔들리다 = يتردّد. | 마음을 잡다 = to steady one's mind. Its opposite: 마음이 흔들리다 = to waver.
+- 마음을 잡다 | يستعيد عزمه وتركيزه | to steady one's mind, settle down
+- 자리를 잡다 | يستقرّ في مكان أو عمل | to settle, get established
+- 균형을 잡다 | يحافظ على توازنه | to keep one's balance
+- 날을 잡다 | يحدّد يومًا لأمر مهم | to fix a date
+- 기회를 잡다 | يغتنم الفرصة | to seize a chance
+> 그는 한 달 만에 새 직장에서 자리를 잡았다. | استقرّ في عمله الجديد خلال شهر. | Within a month he had settled into his new job.
+> 이제 마음을 잡고 다시 공부하기로 했다. | قررت أن أستعيد عزمي وأعود إلى الدراسة. | I've decided to steady myself and study again.
+? 부모님과 상의해서 결혼식 ___을 잡았다. | 날 / 정 / 철 | تحديد يوم: 날을 잡다. | Fixing a day: 날을 잡다.
+? 자전거는 균형을 ___ 못하면 넘어진다. | 잡지 / 들지 / 나지 | التوازن: 균형을 잡다. | Balance: 균형을 잡다.
+? 이런 좋은 ___를 잡지 않으면 후회할 거예요. | 기회 / 날씨 / 나이 | اغتنام الفرصة: 기회를 잡다. | Seizing a chance: 기회를 잡다.
+? 비가 와서 택시를 ___가 어려웠다. | 잡기 / 들기 / 나기 | إيجاد سيارة: 택시를 잡다. | Getting a taxi: 택시를 잡다.
+? 유학 생활 1년 만에 겨우 ___를 잡았다. | 자리 / 머리 / 고개 | الاستقرار: 자리를 잡다. | Settling in: 자리를 잡다.
+? 방황하던 동생이 드디어 ___을 잡고 일을 시작했다. | 마음 / 땀 / 잠 | استعادة العزم: 마음을 잡다. | Steadying oneself: 마음을 잡다.
+
+@lesson R1 | 읽기: 무대 뒤의 5분 | قراءة: خمس دقائق خلف المسرح | Reading: Five minutes backstage
+intro | يوجين عازفة بيانو تنتظر دورها خلف المسرح. يداها باردتان وقلبها يدقّ… ثم تأتي كأس ماء دافئ. | Yujin, a pianist, waits backstage. Her hands are cold and her heart is pounding. Then comes a cup of warm water.
+sum | الارتجاف لا يعني الضعف: نرتجف لأن الأمر عزيز علينا. وتعلّمنا عبارات رباعية عن المشاعر. | To tremble isn't to be weak: we tremble because something is dear to us. And we learned four-syllable expressions about feelings.
+# 무대 뒤의 5분 | خمس دقائق خلف المسرح | Five minutes backstage
+rule | انتبه لحركة المشاعر: برد، ثم خجل، ثم دفء، ثم إثارة. | Follow the feelings: cold, then shame, then warmth, then a thrill.
+rule | 건네다 = يناول، و건네셨다 صيغة احترام. و감싸다 = يحيط بيديه. | 건네다 = to hand over, 건네셨다 with respect. 감싸다 = to wrap one's hands round.
+- 손끝 | أطراف الأصابع | fingertips
+- 북 | طبل | drum
+- 감싸다 | يحيط بكفّيه | to wrap (one's hands) round
+- 연주하다 | يعزف | to play (music)
+> 무대에 오르기 5분 전, 유진의 손끝은 얼음처럼 차가웠다. | قبل الصعود إلى المسرح بخمس دقائق كانت أصابع يوجين كالجليد. | Five minutes before going on stage, Yujin's fingertips were cold as ice.
+> 심장은 북처럼 울리고, 등에는 식은땀이 흘렀다. | كان قلبها يدقّ كالطبل والعرق البارد يسيل على ظهرها. | Her heart beat like a drum, and cold sweat ran down her back.
+> ‘도망가고 싶다.’ 그런 생각이 들자 부끄러워 견딜 수 없었다. | «أريد أن أهرب.» خطر لها ذلك فخجلت خجلًا لا يُحتمل. | “I want to run away.” At that thought she felt unbearably ashamed.
+> 그때 청소하던 아주머니가 따뜻한 물 한 컵을 건네셨다. | عندئذ ناولتها عاملة النظافة كأس ماء دافئ. | Just then the cleaning lady handed her a cup of warm water.
+> “저도 첫 출근 날 떨었어요. 떨리는 건 소중하다는 뜻이에요.” | «ارتجفتُ أنا أيضًا في أول يوم عمل. نرتجف لأن الأمر عزيز علينا». | “I shook on my first day too. We tremble because it matters to us.”
+> 유진은 컵을 두 손으로 감싸고 숨을 깊이 쉬었다. | أحاطت يوجين الكأس بكفّيها وتنفّست بعمق. | Yujin wrapped both hands round the cup and breathed deeply.
+> 떨림은 사라지지 않았다. 그러나 이제는 무섭지 않고 짜릿했다. | لم يختفِ الارتجاف، لكنه لم يعد مخيفًا، بل صار مثيرًا. | The trembling didn't go. But now it wasn't frightening, it was thrilling.
+> 그날 유진은 맨 뒤에 서 있는 아주머니를 위해 연주했다. | في ذلك اليوم عزفت يوجين للسيدة الواقفة في آخر القاعة. | That day Yujin played for the lady standing at the very back.
+? 이야기가 시작될 때 유진은 ___ 상태였다. | 몹시 긴장한 / 아주 지루한 / 화가 난 | يدان باردتان وعرق بارد: توتر. | Cold hands, cold sweat: nerves.
+? 유진이 부끄러워한 것은 ___ 때문이다. | 도망가고 싶은 생각이 들었기 / 옷이 더러웠기 / 연주를 틀렸기 | خطر لها أن تهرب. | The thought of running away.
+? 아주머니의 말에 따르면 떨리는 것은 그 일이 ___ 뜻이다. | 소중하다는 / 위험하다는 / 쉽다는 | 떨리는 건 소중하다는 뜻이에요. | 떨리는 건 소중하다는 뜻이에요.
+? 무대에 오를 때 유진의 떨림은 ___. | 그대로 있었지만 느낌이 달라졌다 / 완전히 사라졌다 / 더 무서워졌다 | بقي الارتجاف وتغيّر معناه. | The trembling stayed; its meaning changed.
+? 유진의 손을 따뜻하게 한 것은 ___이다. | 물이 든 컵 / 두꺼운 장갑 / 무대의 불빛 | كأس الماء الدافئ. | The cup of warm water.
+? 아주머니는 유진의 연주를 ___ 들었다. | 서서 / 누워서 / 집에서 | 맨 뒤에 서 있는 아주머니. | 맨 뒤에 서 있는 아주머니.
+# 마음을 말하는 옛말 | أقوال عن القلب | Sayings about the heart
+rule | 희로애락 = أربعة مشاعر: فرح 희، غضب 로، حزن 애، سرور 락. | 희로애락 = four feelings: joy 희, anger 로, sorrow 애, pleasure 락.
+rule | نقول 동병상련을 느끼다 = يشعر بمن أصابه ما أصابه، و노심초사하다 = يقلق ليل نهار. | We say 동병상련을 느끼다 = to feel for a fellow sufferer, 노심초사하다 = to worry day and night.
+- 희로애락 | الفرح والغضب والحزن والسرور: كل المشاعر | joy, anger, sorrow, pleasure: all feelings
+- 동병상련 | تعاطف من أصابهم الهمّ نفسه | sympathy between people in the same trouble
+- 노심초사 | قلق شديد لا يهدأ | worrying oneself sick
+- 열 길 물속은 알아도 한 길 사람 속은 모른다 | نعرف عمق الماء ولا نعرف قلب الإنسان | water can be sounded, a human heart cannot
+> 그 노래에는 인생의 희로애락이 담겨 있다. | في تلك الأغنية كل مشاعر الحياة. | All the joys and sorrows of life are in that song.
+> 부모님은 밤새 노심초사하며 전화를 기다리셨다. | انتظر والداي الهاتف طوال الليل بقلق شديد. | My parents waited for the call all night, worried sick.
+? 똑같이 시험에 떨어진 두 친구는 서로에게 ___을 느꼈다. | 동병상련 / 노심초사 / 설상가상 | الهمّ نفسه يقرّب بينهما: 동병상련. | The same trouble brings them close: 동병상련.
+? 아들이 수술을 받는 동안 어머니는 ___하셨다. | 노심초사 / 동병상련 / 솔선수범 | قلق شديد: 노심초사. | Deep worry: 노심초사.
+? 착해 보이던 사람이 나를 속였다. 한 길 사람 ___은 정말 모르겠다. | 속 / 손 / 밥 | قلب الإنسان لا يُعرف. | A human heart can't be known.
+? 가족은 ___을 함께 나누는 사이이다. | 희로애락 / 노심초사 / 천편일률 | يتشاركون كل المشاعر: 희로애락. | They share all feelings: 희로애락.
+? ‘희로애락’에서 슬픔을 뜻하는 글자는 ___이다. | 애 / 희 / 락 | 애 = الحزن. | 애 = sorrow.
+? 동병상련은 ___ 어려움을 겪는 사람들 사이의 마음이다. | 같은 / 남모르는 / 가벼운 | من أصابهم الهمّ نفسه يفهم بعضهم بعضًا. | People in the same trouble understand one another.
+
+@lesson Q1 | 72과 복습 | مراجعة الوحدة 72 | Review: unit 72
+intro | مراجعة كلمات الجسد والمشاعر، وتعابير المبالغة، والأفعال 나다 و들다 و잡다. | Review of the words for body and feelings, the strong expressions, and the verbs 나다, 들다 and 잡다.
+sum | راجعنا الوحدة 72. التالي: التقنية والإنسان، ومقارنة المحاسن والمساوئ. | Unit 72 reviewed. Next: technology and human beings, and weighing pros and cons.
+words
+# 몸과 마음 | الجسد والقلب | Body and heart
+rule | -기 그지없다 بعد الصفة، و-(으)ㄹ 지경이다 لحدّ وصلنا إليه، و-아 견딜 수 없다 لما لا نحتمله. | -기 그지없다 after adjectives, -(으)ㄹ 지경이다 for a point reached, -아 견딜 수 없다 for the unbearable.
+rule | 생각이 나다 = أتذكّر، 생각이 들다 = يخطر لي. | 생각이 나다 = I remember, 생각이 들다 = it strikes me.
+- 마음을 놓다 | يطمئن | to set one's mind at rest
+- 마음을 쓰다 | يهتم، يشغل باله | to take care, be concerned
+- 속이 상하다 | يتألم ويحزن | to be upset
+- 눈시울이 뜨거워지다 | تدمع عيناه من التأثر | to feel tears coming
+> 무사히 도착했다는 말을 듣고 마음을 놓았다. | سمعت أنهم وصلوا سالمين فاطمأننت. | I heard they had arrived safely and my mind was at rest.
+> 아이의 편지를 읽으며 눈시울이 뜨거워졌다. | دمعت عيناي وأنا أقرأ رسالة الطفل. | As I read the child's letter, I felt tears coming.
+? 양반다리로 한 시간을 앉아 있었더니 다리가 ___. | 저리다 / 벅차다 / 후련하다 | خدر الساقين: 저리다. | Numb legs: 저리다.
+? 오랫동안 숨긴 말을 하고 나니 속이 ___. | 후련하다 / 저리다 / 간지럽다 | راحة بعد البوح: 후련하다. | Relief after speaking out: 후련하다.
+? 시골의 밤은 조용하기 ___. | 그지없다 / 지경이다 / 견딜 수 없다 | الصفة + -기 그지없다. | Adjective + -기 그지없다.
+? 너무 웃어서 배가 ___ 지경이다. | 아플 / 아픈 / 아프기 | -(으)ㄹ 지경이다. | -(으)ㄹ 지경이다.
+? 문득 내가 너무 서두른다는 생각이 ___. | 들었다 / 잡았다 / 쥐었다 | خطر لي رأي: 생각이 들다. | A thought struck me: 생각이 들다.
+? 서울에 온 지 3년, 이제 완전히 자리를 ___. | 잡았다 / 났다 / 들었다 | الاستقرار: 자리를 잡다. | Settling in: 자리를 잡다.
+? 그 소식에 온몸에 ___이 돋았다. | 소름 / 그리움 / 맥박 | العبارة: 소름이 돋다. | The phrase: 소름이 돋다.
+? 나도 유학생이라서 외로운 유학생을 보면 ___을 느낀다. | 동병상련 / 노심초사 / 유비무환 | نحن في الهمّ نفسه: 동병상련. | We share the same trouble: 동병상련.

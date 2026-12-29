@@ -161,8 +161,8 @@ export function availableActions(kind: SelectionKind): StudyAction[] {
 const CELL_ROLES: SegmentRole[] = ["cell", "label", "rowlabel"];
 const TEACHING_ROLES: SegmentRole[] = ["rule", "callout", "intro", "heading"];
 const LETTER = /\p{L}/u;
-/** Letters of the languages learned here: Latin, Armenian and Japanese. */
-const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/;
+/** Letters of the languages learned here: Latin, Armenian, Japanese and Korean. */
+const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]/;
 
 function words(text: string): string[] {
   return japaneseText(text)

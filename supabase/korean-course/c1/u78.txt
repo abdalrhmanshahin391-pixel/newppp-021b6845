@@ -1,0 +1,227 @@
+@unit 78 | السرد والتخييل | Narration and fiction
+
+@words W1 | كيف تُبنى الحكاية | How a story is built
+단편 소설 | قصة قصيرة | short story | 버스에서 단편 소설을 한 편 읽었어요. | قرأت قصة قصيرة في الحافلة. | I read a short story on the bus. | 📖
+복선 | تمهيد خفي لما سيأتي في القصة | foreshadowing | 첫 장면의 열쇠가 복선이었어요. | كان المفتاح في المشهد الأول تمهيدًا خفيًا. | The key in the first scene was foreshadowing. | 🗝️
+발단 | بداية الأحداث وسببها | the event that starts it all | 사건의 발단은 작은 거짓말이었어요. | كانت بداية القصة كذبة صغيرة. | It all began with a small lie. | 🌱
+전개 | سير الأحداث | development of the plot | 이 드라마는 전개가 아주 빨라요. | أحداث هذا المسلسل سريعة جدًا. | The plot of this drama moves very fast. | ⏩
+절정 | ذروة القصة | climax | 이야기는 폭풍이 오는 밤에 절정에 이르러요. | تبلغ القصة ذروتها في ليلة العاصفة. | The story reaches its climax on the night of the storm. | ⛰️
+회상 | استرجاع الماضي في القصة | flashback, recollection | 소설은 할머니의 회상으로 시작돼요. | تبدأ الرواية بذكريات الجدة. | The novel opens with the grandmother's recollections. | 🕰️
+독백 | مناجاة، كلام الشخصية مع نفسها | monologue | 배우가 무대에서 긴 독백을 했어요. | ألقى الممثل مناجاة طويلة على المسرح. | The actor gave a long monologue on stage. | 🗣️
+탐정 | محقّق خاص، تحرٍّ | detective | 탐정이 마침내 범인을 찾아냈어요. | وجد المحقّق المجرم أخيرًا. | The detective has found the culprit at last. | 🕵️
+열린 결말 | نهاية مفتوحة | open ending | 저는 열린 결말이 더 좋아요. | أفضّل النهايات المفتوحة. | I prefer an open ending. | 🚪
+암시해요 | يلمّح (암시하다) | hint at (암시하다) | 검은 구름은 나쁜 소식을 암시해요. | تلمّح الغيوم السوداء إلى خبر سيئ. | The black clouds hint at bad news. | ☁️
+각색해요 | يقتبس عملًا للمسرح أو السينما (각색하다) | adapt for stage or screen (각색하다) | 감독이 유명한 소설을 영화로 각색해요. | يقتبس المخرج رواية مشهورة للسينما. | The director is adapting a famous novel for the screen. | ✍️
+뒤바뀌어요 | ينقلب، تتبدّل المواضع (뒤바뀌다) | be switched, be reversed (뒤바뀌다) | 마지막 장에서 두 사람의 처지가 뒤바뀌어요. | في الفصل الأخير ينقلب حال الاثنين. | In the last chapter the two change places. | 🔄
+* 작가는 첫 문장부터 결말을 {암시했다}. | لمّح الكاتب إلى النهاية منذ الجملة الأولى. | The writer hinted at the ending from the first sentence.
+* 낡은 편지 한 장이 사건의 {실마리}가 되었다. | صارت رسالة قديمة طرف الخيط في القضية. | An old letter became the clue to the case.
+* 이 {단편} 소설은 열 쪽밖에 안 된다. | هذه القصة القصيرة لا تزيد على عشر صفحات. | This short story is only ten pages long.
+* 주인공의 {독백}에서 진심이 드러난다. | تظهر حقيقة مشاعر البطل في مناجاته. | The hero's true feelings show in the monologue.
+* 다시 읽으니 곳곳에 {복선}이 숨어 있었다. | حين أعدت القراءة وجدت التمهيد مخبّأً في كل مكان. | Reading it again, I found foreshadowing hidden everywhere.
+* 그 연극은 옛이야기를 새롭게 {각색한} 작품이다. | تلك المسرحية اقتباس جديد لحكاية قديمة. | That play is a fresh adaptation of an old tale.
+
+@lesson S1 | 단편 분석하기 | نحلّل قصة قصيرة | Analysing a short story
+intro | نادي القراءة يناقش قصة قصيرة. نتعلّم كيف نصف بناءها، ثم كيف نقول ما فهمناه منها دون أن ندّعي أنه التفسير الوحيد. | A reading club discusses a short story. We learn to describe how it is built, then to say what we make of it without claiming that ours is the only reading.
+sum | نقول: 이 작품은 …을 다룬다، و…은 …을 상징한다، و…로 읽을 수 있다، و해석은 독자의 몫이다. | We can say 이 작품은 …을 다룬다, …은 …을 상징한다, …로 읽을 수 있다 and 해석은 독자의 몫이다.
+# 구성을 살피다 | ننظر في البناء | Looking at the structure
+rule | موضوع العمل: 이 작품은 …을/를 다룬다: 이 작품은 외로움을 다룬다. | What a work deals with: 이 작품은 …을/를 다룬다: 이 작품은 외로움을 다룬다.
+rule | نحدّد الموضع: …는 장면에서، …는 대목에서: 편지를 태우는 장면에서. | Point to the place: …는 장면에서, …는 대목에서: 편지를 태우는 장면에서.
+rule | البداية والنهاية: …(으)로 시작해서 …(으)로 끝난다. | Beginning and end: …(으)로 시작해서 …(으)로 끝난다.
+- 외로움을 다룬 작품 | عمل يتناول الوحدة | a work about loneliness
+- 이야기가 뒤집히는 대목 | الموضع الذي تنقلب فيه القصة | the passage where the story turns
+- 첫 문장이 인상적이다 | الجملة الأولى مؤثرة | the first sentence is striking
+- 군더더기가 없다 | لا كلمة زائدة فيه | there is nothing superfluous
+> 이 작품은 노인의 외로움을 다룬다. | يتناول هذا العمل وحدة كبار السن. | This work deals with the loneliness of old age.
+> 소설은 비로 시작해서 눈으로 끝난다. | تبدأ الرواية بالمطر وتنتهي بالثلج. | The novel begins with rain and ends with snow.
+? 이 소설은 형제 사이의 갈등을 ___. | 다룬다 / 달린다 / 다친다 | يتناول موضوعًا: 다루다. | To deal with a subject: 다루다.
+? 주인공이 편지를 태우는 ___에서 눈물이 났다. | 장면 / 작가 / 독자 | نحدّد الموضع: 장면. | We name the place: 장면.
+? 문장이 짧고 깔끔하다. ___가 없는 글이다. | 군더더기 / 실마리 / 줄거리 | لا كلمة زائدة: 군더더기가 없다. | Nothing superfluous: 군더더기가 없다.
+? 이야기는 겨울 아침___ 시작해서 봄밤으로 끝난다. | 으로 / 에게 / 까지 | الصيغة: …(으)로 시작하다. | The pattern: …(으)로 시작하다.
+? 범인이 바로 형사였다! 바로 여기서 이야기가 ___. | 뒤집힌다 / 지루해진다 / 잠든다 | تنقلب القصة: 뒤집히다. | The story turns over: 뒤집히다.
+? 첫 문장이 아주 ___. 지금도 외우고 있다. | 인상적이다 / 평범하다 / 어색하다 | ما زال يحفظها، إذن أثّرت فيه. | Still known by heart, so it made an impression.
+# 해석을 말하다 | نقول تفسيرنا | Giving our reading
+rule | الرمز: 을/를 상징하다: 닫힌 창문은 주인공의 마음을 상징한다. | A symbol: 을/를 상징하다: 닫힌 창문은 주인공의 마음을 상징한다.
+rule | نعرض تفسيرًا بتواضع: …(으)로 읽을 수 있다، …(으)로 해석할 수도 있다. | Offer a reading modestly: …(으)로 읽을 수 있다, …(으)로 해석할 수도 있다.
+rule | نترك الباب مفتوحًا: 해석은 독자의 몫이다. | Leave the door open: 해석은 독자의 몫이다.
+- 자유를 상징하다 | يرمز إلى الحرية | to symbolise freedom
+- 이별로 읽을 수 있다 | يمكن أن نقرأه على أنه فراق | can be read as a parting
+- 해석이 엇갈리다 | تختلف التفسيرات | interpretations differ
+- 독자의 몫 | ما يُترك للقارئ | what is left to the reader
+> 새는 이 소설에서 자유를 상징한다. | يرمز الطائر في هذه الرواية إلى الحرية. | In this novel the bird symbolises freedom.
+> 결말의 해석은 독자의 몫이다. | تفسير النهاية متروك للقارئ. | How to read the ending is left to the reader.
+? 닫힌 창문은 주인공의 닫힌 마음을 ___. | 상징한다 / 수리한다 / 출연한다 | الشيء رمز لشيء آخر: 상징하다. | One thing stands for another: 상징하다.
+? 떠나는 배는 이별___ 읽을 수 있다. | 로 / 에서 / 부터 | الصيغة: …(으)로 읽다. | The pattern: …(으)로 읽다.
+? 결말을 두고 독자들의 해석이 ___. 어떤 이는 행복하다고, 어떤 이는 슬프다고 한다. | 엇갈렸다 / 일치했다 / 사라졌다 | آراء مختلفة: 엇갈리다. | Opinions differ: 엇갈리다.
+? 작가는 답을 주지 않았다. 해석은 독자의 ___이다. | 몫 / 줄 / 탓 | متروك للقارئ: 독자의 몫. | Left to the reader: 독자의 몫.
+? “제 생각에는 이 장면을 꿈으로 ___ 것 같아요.” | 해석할 수도 있을 / 해석하지 못했을 / 해석하기 싫을 | عرض متواضع: -(으)ㄹ 수도 있다. | A modest suggestion: -(으)ㄹ 수도 있다.
+? 문이 열린 채로 소설이 끝난다. 이것은 새로운 시작을 ___ 결말이다. | 암시하는 / 각색하는 / 거절하는 | يلمّح إلى بداية جديدة: 암시하다. | It hints at a new beginning: 암시하다.
+
+@words W2 | الخيال والسينما | Imagination and cinema
+상상력 | قدرة على التخيّل، مخيّلة | imagination | 아이들은 상상력이 풍부해요. | خيال الأطفال واسع. | Children have a rich imagination. | 💭
+허구 | شيء مُتخيَّل لا حقيقة | fiction, something made up | 이 이야기는 모두 허구예요. | هذه القصة كلها من الخيال. | This story is all fiction. | 📝
+환상 | وهم جميل، عالم خيالي | fantasy, illusion | 그 영화는 현실과 환상을 오가요. | ينتقل ذلك الفيلم بين الواقع والخيال. | That film moves between reality and fantasy. | 🦄
+공상 과학 영화 | فيلم خيال علمي | science fiction film | 동생은 공상 과학 영화를 좋아해요. | أخي الصغير يحب أفلام الخيال العلمي. | My little brother likes science fiction films. | 🚀
+각본 | نص الفيلم، سيناريو | screenplay | 좋은 영화는 훌륭한 각본에서 나와요. | الفيلم الجيد يأتي من نص جيد. | A good film comes from a good screenplay. | 📃
+촬영장 | موقع التصوير | film set | 촬영장은 새벽부터 바빴어요. | كان موقع التصوير مزدحمًا بالعمل منذ الفجر. | The film set was busy from dawn. | 🎥
+조연 | دور ثانوي، ممثل مساند | supporting role | 이 영화는 조연이 더 빛나요. | الممثلون المساندون هم الألمع في هذا الفيلم. | In this film the supporting actors shine more. | ⭐
+특수 효과 | مؤثرات خاصة | special effects | 우주선 장면은 특수 효과로 만들었어요. | صُنع مشهد سفينة الفضاء بالمؤثرات الخاصة. | The spaceship scene was made with special effects. | ✨
+배경 음악 | موسيقى تصويرية | background music | 배경 음악이 장면을 더 슬프게 해요. | الموسيقى التصويرية تزيد المشهد حزنًا. | The background music makes the scene sadder. | 🎼
+개봉해요 | يبدأ عرض فيلم (개봉하다) | be released, open (개봉하다) | 그 영화는 다음 주에 개봉해요. | يبدأ عرض ذلك الفيلم الأسبوع القادم. | That film opens next week. | 🎬
+연출해요 | يُخرج عملًا فنيًا (연출하다) | direct (연출하다) | 유명한 배우가 이번에는 연극을 연출해요. | يُخرج الممثل المشهور هذه المرة مسرحية. | This time the famous actor is directing a play. | 🎭
+몰입해요 | يندمج في الشيء كليًا (몰입하다) | be absorbed (몰입하다) | 저는 이야기에 금방 몰입해요. | أندمج في القصة بسرعة. | I am quickly absorbed in a story. | 🌀
+* 소설은 {허구}이지만 진실을 말하기도 한다. | الرواية خيال، لكنها قد تقول الحقيقة. | A novel is fiction, yet it can tell the truth.
+* 관객은 두 시간 동안 영화에 {몰입했다}. | اندمج الجمهور في الفيلم ساعتين كاملتين. | For two hours the audience was absorbed in the film.
+* 그는 {조연}으로 시작해서 주인공이 되었다. | بدأ بدور ثانوي ثم صار بطلًا. | He started in supporting roles and became the lead.
+* {상상력}은 사진 없는 책에서 자란다. | ينمو الخيال من كتب بلا صور. | Imagination grows from books without pictures.
+* 감독은 {각본}을 열 번이나 고쳤다. | عدّل المخرج نص الفيلم عشر مرات. | The director rewrote the screenplay ten times.
+* 영화는 {개봉한} 지 사흘 만에 화제가 되었다. | صار الفيلم حديث الناس بعد ثلاثة أيام من عرضه. | Three days after its release everyone was talking about the film.
+
+@lesson G1 | 누구의 눈으로 | بعيني مَن؟ | Through whose eyes?
+intro | من يروي؟ «أنا» الذي لا يعرف إلا ما يرى، أم راوٍ يعرف كل شيء؟ نتعلّم أيضًا كيف تدخل أفكار الشخصية في النص بلا علامات، وكيف تنقل -더라 ما رأيناه بأعيننا. | Who is telling it? An “I” who knows only what they see, or a narrator who knows everything? We also see how a character's thoughts slip into the text without quotation marks, and how -더라 reports what we saw ourselves.
+sum | الراوي 나 يخمّن مشاعر الآخرين، والراوي العليم يعرفها. والأفكار تأتي بلا علامات: 왜 오지 않을까. و-더라 لما رأيته بنفسي. | The 나 narrator guesses at others' feelings; the all-knowing one knows them. Thoughts come unmarked: 왜 오지 않을까. -더라 is for what I saw.
+# ‘나’와 ‘그’ | «أنا» و«هو» | “I” and “he”
+rule | الراوي بضمير 나 يخمّن ما في نفوس الآخرين: 그는 슬픈 것 같았다. | An “I” narrator can only guess at other minds: 그는 슬픈 것 같았다.
+rule | الراوي العليم يدخل كل القلوب: 그는 슬펐다. 그녀도 그것을 알았다. | An all-knowing narrator enters every heart: 그는 슬펐다. 그녀도 그것을 알았다.
+rule | 그녀 كلمة مكتوبة في الروايات، ونادرًا ما تُقال في الكلام اليومي. | 그녀 belongs to written stories; it is hardly ever said in daily talk.
+- 1인칭 시점 | رواية بضمير المتكلم | first-person point of view
+- 3인칭 시점 | رواية بضمير الغائب | third-person point of view
+- 전지적 작가 시점 | راوٍ يعرف كل شيء | an all-knowing narrator
+- 믿을 수 없는 화자 | راوٍ لا يمكن الوثوق به | an unreliable narrator
+> 나는 그의 마음을 알 수 없었다. | لم أستطع أن أعرف ما في قلبه. | I could not tell what was in his heart.
+> 두 사람은 같은 생각을 하고 있었다. | كان الاثنان يفكران في الأمر نفسه. | The two were thinking the same thing.
+? “나는 문을 열었다.” 이 문장은 ___ 시점이다. | 1인칭 / 3인칭 / 전지적 | الراوي هو 나: 1인칭. | The narrator is 나: 1인칭.
+? 1인칭 소설: “그는 아무 말이 없었다. 화가 ___.” | 난 것 같았다 / 나려면 / 나거든 | 나 يخمّن فقط: 것 같았다. | 나 can only guess: 것 같았다.
+? 모든 인물의 마음을 다 아는 화자는 ___ 시점에 어울린다. | 전지적 작가 / 1인칭 / 믿을 수 없는 | يعرف كل شيء: 전지적. | Knows everything: 전지적.
+? 친구와 말할 때 ‘___’라고 하면 소설을 읽는 것처럼 들린다. | 그녀 / 걔 / 언니 | 그녀 كلمة مكتوبة. | 그녀 is a written word.
+? 화자가 거짓말을 한다는 것을 독자가 나중에 알게 된다. 이런 화자를 ___ 화자라고 한다. | 믿을 수 없는 / 모든 것을 아는 / 말이 없는 | لا يوثق بكلامه. | The narrator's word cannot be trusted.
+? “그는 웃었지만 속으로는 울고 있었다. 그녀도 마찬가지였다.” 이 화자는 두 사람의 속마음을 ___. | 모두 보여 준다 / 전혀 모른다 / 숨기고 있다 | راوٍ عليم يدخل قلبيهما. | An all-knowing narrator looks into both hearts.
+# 마음속의 말 | كلام داخل النفس | Inner speech
+rule | تدخل الفكرة في السرد بلا علامات: 그는 시계를 보았다. 왜 오지 않을까. | A thought slips into the narration without marks: 그는 시계를 보았다. 왜 오지 않을까.
+rule | علامتها: سؤال بـ -(으)ㄹ까 أو -(으)ㄴ/는 걸까، أو تعجّب مفاجئ: 큰일이다. | You can tell it by a question in -(으)ㄹ까 or -(으)ㄴ/는 걸까, or a sudden cry: 큰일이다.
+rule | ومع العلامات نضع ‘ ’ للفكرة و “ ” للكلام المنطوق. | With marks, ‘ ’ is for a thought and “ ” for spoken words.
+- 왜 오지 않을까. | لماذا لا يأتي يا ترى؟ | Why isn't he coming?
+- 길을 잃은 걸까. | أتراه ضلّ الطريق؟ | Could he have lost his way?
+- 큰일이다. | يا للمصيبة. | This is bad.
+- 혼잣말 | كلام المرء مع نفسه | talking to oneself
+> 전화가 또 울렸다. 받아야 할까. | رنّ الهاتف ثانية. هل أردّ يا ترى؟ | The phone rang again. Should I answer?
+> 불이 꺼져 있다. 벌써 자는 걸까. | النور مطفأ. أتراه نام؟ | The light is off. Could he be asleep already?
+? 소라는 창밖을 보았다. 비가 그치지 않았다. 오늘은 갈 수 있___. | 을까 / 어라 / 자 | سؤال في النفس: -(으)ㄹ까. | A question to oneself: -(으)ㄹ까.
+? 그는 주머니를 뒤졌다. 열쇠가 없다. ___. | 큰일이다 / 축하한다 / 안녕하십니까 | صيحة في النفس: 큰일이다. | A cry inside the mind: 큰일이다.
+? 민수는 생각했다. ‘___.’ | 내가 잘못했나 / 선생님, 안녕하세요 / 여러분, 조용히 하세요 | العلامتان ‘ ’ للفكرة لا للكلام مع غيره. | ‘ ’ marks a thought, not words to others.
+? 소설에서 소리 내어 한 말은 ___로 표시한다. | 큰따옴표 / 작은따옴표 / 느낌표 | الكلام المنطوق بين “ ”. | Spoken words stand in “ ”.
+? 방 안이 어두웠다. 아무도 없는 ___. | 걸까 / 걸게 / 거라 | تساؤل في النفس: -는 걸까. | Wondering to oneself: -는 걸까.
+? “왜 말하지 않았을까.” 따옴표가 없다면 이것은 인물의 ___일 수 있다. | 속마음 / 전화번호 / 옷차림 | الفكرة تدخل السرد بلا علامات. | A thought enters the narration unmarked.
+# -더라 | رأيت ذلك بنفسي | I saw it for myself
+rule | -더라 = اكتشفت بنفسي ثم أخبرك: 그 집 냉면이 맛있더라. | -더라 = I found out for myself and now tell you: 그 집 냉면이 맛있더라.
+rule | لا نقولها عادةً عن فعل قمنا به: لا يصح 나는 갔더라. لكن مع المشاعر تصح: 나는 무섭더라. | As a rule not for our own acts: 나는 갔더라 is wrong. With feelings it is fine: 나는 무섭더라.
+rule | وإذا نقلت كلام غيرك فقل -대: 민수가 이사한대. | If you only heard it from others, use -대: 민수가 이사한대.
+- 맛있더라. | جرّبته فكان لذيذًا. | I tried it and it was good.
+- 사람이 많더라고요. | رأيت بنفسي أن الناس كثيرون. | There were a lot of people, I saw.
+- 이사한대. | يقولون إنه سينتقل. | I hear he's moving.
+- 아무도 없더라. | ذهبت فلم أجد أحدًا. | There was nobody there, I found.
+> 어제 가 보니 가게가 문을 닫았더라. | ذهبت أمس فوجدت المحل مغلقًا. | I went yesterday and found the shop closed.
+> 그 영화는 생각보다 슬프더라. | وجدت ذلك الفيلم أحزن مما ظننت. | I found that film sadder than I'd expected.
+? 지난주에 부산에 갔는데 바다가 정말 ___. | 아름답더라 / 아름답자 / 아름다울게 | رآه بنفسه: -더라. | Seen for oneself: -더라.
+? 나는 못 봤지만, 소라가 그러는데 그 영화가 ___. | 재미있대 / 재미있더라 / 재미있을게 | سمعه من غيره: -대. | Heard from someone else: -대.
+? “민수 봤어?” “응, 아까 도서관에서 ___.” | 공부하더라 / 공부할게 / 공부하자 | رآه بعينيه: -더라. | Seen with one's own eyes: -더라.
+? 다음 중 자연스러운 문장은 ‘___’이다. | 민수가 노래를 잘하더라 / 내가 어제 밥을 먹더라 / 나는 학교에 가더라 | لا نقول -더라 عن فعلنا نحن. | We don't use -더라 of our own acts.
+? 윗사람에게는 ‘-더라’ 대신 ‘___’를 쓴다. | -더라고요 / -더냐 / -더군 | الشكل المهذّب: -더라고요. | The polite form: -더라고요.
+? 혼자 밤길을 걸으니 나도 좀 ___. | 무섭더라 / 무섭대 / 무섭자 | المشاعر تصح مع 나: 무섭더라. | Feelings go with 나: 무섭더라.
+
+@lesson G2 | 생략과 이·그·저 | الحذف وأسماء الإشارة | What is left out; this and that
+intro | الكاتب الكوري لا يكرّر ما هو واضح، فقد تمرّ صفحة كاملة بلا فاعل. ثم نرى كيف تشير 그 إلى ما سبق ذكره، و이 إلى ما هو بين أيدينا، ولماذا تغيب 저 من النص. | A Korean writer does not repeat what is clear: a whole page may pass without a subject. Then we see how 그 points back, 이 points to what is at hand, and why 저 is absent from written text.
+sum | نحذف الفاعل ما دام لم يتغيّر، ونعيده إذا تغيّر. و그 لما ذُكر، و이 للقريب في النص، و저 لما نراه أمامنا بعيدًا. | We drop the subject while it stays the same and name it when it changes. 그 = already mentioned, 이 = close at hand in the text, 저 = in sight, far off.
+# 말하지 않은 주어 | الفاعل المحذوف | The unspoken subject
+rule | ما دام الفاعل نفسه لا نعيده: 문을 열었다. 불을 켰다. 아무도 없었다. | While the subject stays the same, don't repeat it: 문을 열었다. 불을 켰다. 아무도 없었다.
+rule | إذا تغيّر الفاعل نذكره: 그는 앉았다. 그녀는 서 있었다. | When it changes, name it: 그는 앉았다. 그녀는 서 있었다.
+rule | -(으)시 تكشف الفاعل المحذوف: 주무신다 لا تُقال عن طفل. | -(으)시 gives away a missing subject: 주무신다 is never said of a child.
+- 불을 켰다. | أشعل النور. | He switched on the light.
+- 말없이 앉아 있었다. | كان جالسًا دون كلام. | He sat there without a word.
+- 벌써 주무신다. | قد نام (الجدّ أو الوالد). | He is already asleep (an elder).
+- 주어를 생략하다 | يحذف الفاعل | to leave out the subject
+> 문을 열고 조용히 불을 켰다. | فتح الباب وأشعل النور بهدوء. | He opened the door and quietly switched on the light.
+> 아이는 웃었고 어머니는 울었다. | ضحك الطفل وبكت الأم. | The child laughed and the mother cried.
+? “할머니와 동생이 거실에 있다. 벌써 주무신다.” 자는 사람은 ___이다. | 할머니 / 동생 / 두 사람 모두 | 주무시다 للكبار فقط. | 주무시다 is only for elders.
+? “나는 역에 도착했다. ___ 표를 샀다.” 주어가 같으니 다시 쓰지 않아도 된다. | 바로 / 그녀가 / 누가 | الفاعل نفسه فلا نعيده. | The subject is the same, so we don't repeat it.
+? 유진은 창가에 앉았다. ___ 문 옆에 서 있었다. 두 사람은 말이 없었다. | 하준은 / 앉아서 / 그래서 | شخص آخر، فيجب ذكره. | It is someone else, so name them.
+? “밥 먹었어?” “응, 먹었어.” 이 대화에서 생략된 주어는 차례로 ___이다. | ‘너’와 ‘나’ / ‘나’와 ‘너’ / ‘우리’와 ‘그’ | السؤال عنك والجواب عني. | The question is about you, the answer about me.
+? 한국어에서는 주어가 분명할 때 주어를 ___ 자연스럽다. | 생략하는 것이 / 두 번 쓰는 것이 / 문장 끝에 두는 것이 | نحذف ما هو واضح. | We leave out what is clear.
+? “선생님, 어디 ___?” 여기서 주어는 듣는 사람이다. | 가세요 / 갈게요 / 갔단다 | -(으)세요 تدل على المخاطَب الكبير. | -(으)세요 points to the respected listener.
+# 이·그·저 | هذا، ذاك، ذلك | This, that, that over there
+rule | 그 = ما ذُكر أو ما يعرفه كلانا: 한 소년이 있었다. 그 소년은… | 그 = already mentioned or known to us both: 한 소년이 있었다. 그 소년은…
+rule | 이 = القريب مني أو ما قلته الآن: 이 점이 중요하다. | 이 = close to me, or just said: 이 점이 중요하다.
+rule | 저 لما نراه بعيدًا أمامنا فقط: 저 산을 봐. لا تشير إلى كلام سابق. | 저 only for what we can both see far off: 저 산을 봐. It never points back in a text.
+- 그 소년 | ذلك الفتى الذي ذكرناه | the boy we mentioned
+- 이 점 | هذه النقطة التي قلتها الآن | this point (just made)
+- 저 산 | ذلك الجبل هناك أمامنا | that mountain over there
+- 그날 | ذلك اليوم (المعروف) | that day (we know which)
+> 저 산 위에 구름이 걸려 있다. | تعلّقت غيمة فوق ذلك الجبل. | A cloud hangs over that mountain there.
+> 그날 이후로 그를 만나지 못했다. | لم ألتقِ به بعد ذلك اليوم. | I never met him after that day.
+? 옛날에 한 노인이 살았다. ___ 노인에게는 아들이 셋 있었다. | 그 / 저 / 어느 | ذُكر من قبل: 그. | Already mentioned: 그.
+? (멀리 보이는 탑을 가리키며) “___ 탑은 언제 세워졌어요?” | 저 / 그런 / 아무 | بعيد لكننا نراه: 저. | Far away but in sight: 저.
+? 손에 든 책을 보여 주며 말했다. “___ 책을 읽어 봐.” | 이 / 저 / 아무 | في يدي: 이. | In my hand: 이.
+? “작년에 같이 갔던 ___ 식당 기억나?” | 그 / 저 / 이런 | يعرفه كلانا ولا نراه: 그. | We both know it and can't see it: 그.
+? 글에서 앞의 내용을 가리킬 때 쓰지 않는 말은 ‘___’이다. | 저 / 그 / 이 | 저 لما نراه بالعين فقط. | 저 is only for what we see.
+? “건강이 가장 중요하다. ___ 점을 잊지 말자.” | 이 / 저 / 어느 | ما قلته الآن: 이 점. | What I have just said: 이 점.
+
+@lesson R1 | 읽기: 사흘째 기다리다 | نص للقراءة: في اليوم الثالث | Reading: The third day of waiting
+intro | قصة قصيرة جدًا بضمير المتكلم. الراوي لا يقول من هو، لكنه يترك لك آثارًا. متى ستعرف؟ | A very short story told in the first person. The narrator never says who they are but leaves you clues. When will you know?
+sum | عرفنا أن الراوي مظلّة، ورأينا كيف مهّد الكاتب لذلك، وتعلّمنا أربع عبارات عن القصص. | We found out that the narrator is an umbrella, saw how the writer prepared for it, and learned four expressions for stories.
+# 나는 누구일까? | مَن أنا يا ترى؟ | Who am I?
+rule | القراءة الثانية تكشف التمهيد: 내 손을 꼭 잡고، 번호를 달고. | A second reading brings out the hints: 내 손을 꼭 잡고, 번호를 달고.
+rule | الراوي يخمّن فقط: 좋은 소식이었을까. فهو لا يعرف ما في قلب غيره. | The narrator can only guess: 좋은 소식이었을까. They cannot see into another's heart.
+- 낯익은 발소리 | وقع خطوات مألوف | familiar footsteps
+- 손잡이 | مقبض | a handle
+- 흠집 | خدش | a scratch
+- 활짝 펴다 | يفتح الشيء على اتساعه | to open wide
+> 나는 사흘째 같은 자리에서 그를 기다리고 있다. | أنا هنا في المكان نفسه أنتظره منذ ثلاثة أيام. | For three days I have been waiting for him in the same spot.
+> 그날은 비가 왔다. 그는 내 손을 꼭 잡고 역까지 뛰었다. | كان المطر ينزل ذلك اليوم. أمسك يدي بقوة وركض إلى المحطة. | It rained that day. He held my hand tight and ran to the station.
+> 전철 안에서 전화를 받고 그의 목소리가 밝아졌다. 좋은 소식이었을까. | ردّ على الهاتف في المترو فأشرق صوته. أكان خبرًا سعيدًا؟ | On the train he took a call and his voice lit up. Was it good news?
+> 문이 열리자 그는 뛰어나갔다. 나를 돌아보지도 않았다. | فُتح الباب فخرج راكضًا، ولم يلتفت إليّ حتى. | The doors opened and he ran out. He didn't even look back at me.
+> 이 방에는 나 같은 이들이 많다. 모두 이름 대신 번호를 달고 있다. | في هذه الغرفة كثيرون مثلي، يحملون أرقامًا بدل الأسماء. | There are many like me in this room. All wear numbers instead of names.
+> 오늘 아침 낯익은 발소리가 들렸다. 창밖에는 다시 비가 내린다. | هذا الصباح سمعت خطوات مألوفة. وفي الخارج عاد المطر. | This morning I heard familiar footsteps. Outside it is raining again.
+> “까만색이고요, 손잡이에 흠집이 있어요.” 직원이 내 번호를 확인했다. | «لونها أسود، وفي مقبضها خدش». فتحقّق الموظف من رقمي. | “It's black, with a scratch on the handle.” The clerk checked my number.
+> 그가 나를 활짝 폈다. 역시 우리는 비 오는 날에 잘 어울린다. | فتحني على اتساعي. حقًا نحن نليق معًا بالأيام الماطرة. | He opened me wide. We do go well together on a rainy day.
+? 이 글의 ‘나’는 ___이다. | 우산 / 강아지 / 휴대폰 | سوداء، بمقبض، وتُفتح في المطر: مظلّة. | Black, with a handle, opened in the rain: an umbrella.
+? ‘나’가 있는 “이 방”은 ___이다. | 분실물 보관소 / 호텔 방 / 교실 | أشياء ضائعة تحمل أرقامًا. | Lost things that wear numbers.
+? 그가 ‘나’를 두고 간 것은 ___ 때문이다. | 급하게 내리느라 잊었기 / 새것을 샀기 / 비가 왔기 | خرج راكضًا بعد مكالمة سعيدة ونسيها. | He ran out after a happy call and forgot it.
+? “내 손을 꼭 잡고”의 ‘손’은 사실 ___이다. | 손잡이 / 발 / 장갑 | المقبض: تمهيد مخبّأ. | The handle: a hidden hint.
+? “좋은 소식이었을까”는 ‘나’의 ___이다. | 추측 / 명령 / 약속 | -었을까 تخمين. | -었을까 is a guess.
+? 마지막 장면에서 ‘나’의 기분은 ___. | 기쁘다 / 억울하다 / 지루하다 | عاد صاحبها وفتحها. | Its owner is back and opens it.
+# 사자성어: 이야기의 모양 | عبارات رباعية عن القصص | Expressions for stories
+rule | 기승전결 أربع مراحل: 기 بداية، 승 تطوّر، 전 انقلاب، 결 خاتمة. | 기승전결 names four steps: 기 opening, 승 development, 전 turn, 결 close.
+rule | 용두사미 = رأس تنين وذيل أفعى: بداية عظيمة ونهاية ضعيفة. | 용두사미 = a dragon's head and a snake's tail: a grand start, a weak end.
+- 기승전결 | بناء القصة بمراحلها الأربع | the four-part shape of a story
+- 용두사미 | بداية عظيمة ونهاية هزيلة | a great start and a feeble end
+- 동상이몽 | معًا في الظاهر، ولكلٍّ غاية مختلفة | side by side but with different aims
+- 오리무중 | غموض تام، كمن ضاع في الضباب | completely in the dark, lost in fog
+> 사건은 아직도 오리무중이다. | ما زالت القضية في غموض تام. | The case is still a complete mystery.
+> 이 글은 기승전결이 분명하다. | مراحل هذا النص الأربع واضحة. | This text has a clear four-part shape.
+? 처음에는 대단했는데 결말이 너무 약하다. ___로 끝난 드라마다. | 용두사미 / 기승전결 / 청출어람 | بداية قوية ونهاية ضعيفة: 용두사미. | A strong start and a weak end: 용두사미.
+? 범인이 누구인지 아직 아무도 모른다. 수사는 ___이다. | 오리무중 / 동상이몽 / 자화자찬 | لا أحد يعرف: 오리무중. | Nobody knows: 오리무중.
+? 형은 산으로, 동생은 바다로 갈 생각을 하며 “좋은 여행이 되겠다”고 했다. ___이다. | 동상이몽 / 이심전심 / 기승전결 | معًا، ولكل واحد فكرة أخرى: 동상이몽. | Together, each with another idea: 동상이몽.
+? 기승전결에서 이야기가 뒤집히는 부분은 ‘___’이다. | 전 / 기 / 결 | 전 = الانقلاب. | 전 = the turn.
+? 이야기를 쓸 때는 ___을 갖추어야 읽는 사람이 따라오기 쉽다. | 기승전결 / 오리무중 / 동상이몽 | بناء واضح يسهّل المتابعة. | A clear shape is easy to follow.
+? 용두사미에서 ‘용두’는 용의 ___이다. | 머리 / 꼬리 / 다리 | 두 = رأس و미 = ذيل. | 두 = head, 미 = tail.
+
+@lesson Q1 | 78과 복습 | مراجعة الوحدة 78 | Review: unit 78
+intro | مراجعة كلمات السرد والسينما، ومنظور الراوي، والحذف، وأسماء الإشارة. | Review of the words of narration and cinema, the narrator's point of view, omission, and this and that.
+sum | راجعنا الوحدة 78. التالي: النقاش الكبير: الحجة والرد، وكيف نقنع بترتيب الكلمات. | Unit 78 reviewed. Next: the great debate: argument and reply, and how word order persuades.
+words
+# 이야기의 기술 | فن الحكاية | The craft of storytelling
+rule | رأيته بنفسي: -더라. سمعته من غيري: -대. | I saw it myself: -더라. I heard it: -대.
+rule | 그 لما ذُكر، و저 لما نراه بعيدًا أمامنا. | 그 for what was mentioned, 저 for what we see far off.
+- 이야기를 풀어 가다 | يسرد القصة شيئًا فشيئًا | to unfold a story
+- 상상력을 펼치다 | يطلق خياله | to give free rein to imagination
+- 눈길을 끌다 | يلفت الأنظار | to catch the eye
+- 여운이 남다 | يبقى الأثر في النفس | to linger in the mind
+> 좋은 이야기는 모든 것을 말하지 않는다. | القصة الجيدة لا تقول كل شيء. | A good story does not tell everything.
+> 결말이 열려 있어서 여운이 길다. | النهاية مفتوحة فيبقى أثرها طويلًا. | The ending is open, so it stays with you.
+? 첫 장면의 깨진 시계가 나중에 중요한 의미를 갖는다. 이런 장치를 ___이라고 한다. | 복선 / 독백 / 조연 | تمهيد خفي: 복선. | A hidden preparation: 복선.
+? 작가가 답을 주지 않고 끝내는 것을 ___이라고 한다. | 열린 결말 / 배경 음악 / 특수 효과 | نهاية مفتوحة: 열린 결말. | An open ending: 열린 결말.
+? 하준한테 들었는데, 그 배우가 다음 달에 결혼___. | 한대 / 하더라 / 할게 | سمعه من غيره: -대. | Heard from someone: -대.
+? 새 영화가 내일 전국 극장에서 ___. | 개봉한다 / 각색한다 / 몰입한다 | يبدأ عرض الفيلم: 개봉하다. | A film opens: 개봉하다.
+? 한 소녀가 숲으로 들어갔다. ___ 소녀의 손에는 등불이 있었다. | 그 / 저 / 아무 | ذُكرت قبل قليل: 그. | Just mentioned: 그.
+? 책이 너무 재미있어서 부르는 소리도 못 들었다. 완전히 ___. | 몰입했다 / 암시했다 / 개봉했다 | اندمج كليًا: 몰입하다. | Completely absorbed: 몰입하다.
+? “나는 아직 모른다. 그가 왜 떠났는지.” 이 이야기의 화자는 ___이다. | 나 / 그 / 독자 | الراوي بضمير المتكلم. | The narrator is “I”.
+? 시작은 거창했지만 끝은 보잘것없었다. 한마디로 ___였다. | 용두사미 / 오리무중 / 이심전심 | رأس تنين وذيل أفعى: 용두사미. | A dragon's head, a snake's tail: 용두사미.

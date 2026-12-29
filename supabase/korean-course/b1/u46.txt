@@ -1,0 +1,214 @@
+@unit 46 | مشاكل السفر | Trouble on a journey
+
+@words W1 | المطار والمطالبات | At the airport
+항공사 | شركة طيران | airline | 항공사에 전화해서 날짜를 바꿨어요. | اتصلت بشركة الطيران وغيّرت التاريخ. | I called the airline and changed the date. | ✈️
+연착 | تأخّر الوصول | late arrival, delay | 이 항공사는 연착이 거의 없어요. | طائرات هذه الشركة لا تتأخّر إلا نادرًا. | This airline's planes are hardly ever late. | 🕰️
+결항 | إلغاء الرحلة | flight cancellation | 안개가 심해서 오늘은 모두 결항이에요. | الضباب كثيف وكل الرحلات ملغاة اليوم. | The fog is thick, so all flights are cancelled today. | 🌫️
+환승 | تبديل الطائرة أو القطار | transfer, change | 직항이 없어서 두바이에서 환승을 해야 해요. | لا رحلة مباشرة، فعلينا أن نبدّل الطائرة في دبي. | There's no direct flight, so we have to change planes in Dubai. | 🔁
+세관 | الجمارك | customs | 세관에서 가방을 열어 보라고 했어요. | طلبوا منّي في الجمارك أن أفتح حقيبتي. | At customs they told me to open my bag. | 🧳
+입국 심사 | فحص الجوازات عند الدخول | passport control | 입국 심사를 받으려고 한 시간이나 기다렸어요. | انتظرت ساعة كاملة لفحص الجوازات. | I waited a whole hour at passport control. | 🛂
+여행자 보험 | تأمين السفر | travel insurance | 떠나기 전에 여행자 보험에 꼭 가입하세요. | اشترك في تأمين السفر قبل أن تسافر. | Be sure to take out travel insurance before you leave. | ☂️
+보상 | تعويض | compensation | 비행기가 취소돼서 보상을 받았어요. | أُلغيت الطائرة فحصلت على تعويض. | My plane was cancelled, so I got compensation. | 💰
+파손 | تلف، كسر | damage | 가방 파손은 공항에서 바로 신고해야 해요. | يجب أن نبلّغ عن تلف الحقيبة في المطار فورًا. | Damage to a bag has to be reported at the airport right away. | 💥
+추가 요금 | رسوم إضافية | extra charge | 짐이 무거우면 추가 요금을 내야 해요. | إذا كانت الأمتعة ثقيلة فعليك دفع رسوم إضافية. | If your luggage is heavy, you have to pay an extra charge. | 🪙
+지연돼요 | يتأجّل، يتأخّر (지연되다) | be delayed (지연되다) | 안개가 짙으면 비행기 출발이 지연돼요. | يتأخّر إقلاع الطائرات إذا كان الضباب كثيفًا. | Departures are delayed when there is thick fog. | ⏳
+항의해요 | يحتجّ (항의하다) | complain, protest (항의하다) | 오래 기다린 승객들이 직원에게 항의해요. | يحتجّ الركاب الذين انتظروا طويلًا لدى الموظف. | Passengers who have waited long complain to the staff. | 😠
+* 갑작스러운 {결항}으로 공항에서 하룻밤을 보냈어요. | قضيت ليلة في المطار بسبب إلغاء مفاجئ للرحلة. | Because of a sudden cancellation I spent a night at the airport.
+* 깨진 가방에 대해서 {보상}을 받고 싶습니다. | أودّ الحصول على تعويض عن حقيبتي المكسورة. | I would like compensation for my broken bag.
+* {입국 심사} 때 직원이 여행 목적을 물었어요. | سألني الموظف عن هدف سفري عند فحص الجوازات. | At passport control the officer asked the purpose of my trip.
+* {환승} 시간이 짧아서 계속 뛰었어요. | كان وقت تبديل الطائرة قصيرًا فركضت طوال الطريق. | There was little time to change planes, so I ran all the way.
+* 두 시간이나 기다려서 결국 {항의했어요}. | انتظرت ساعتين كاملتين ثم احتججت في النهاية. | I waited two whole hours and in the end I complained.
+* 추가 요금에 대해서 {항공사}에 문의했어요. | استفسرت من شركة الطيران عن الرسوم الإضافية. | I asked the airline about the extra charge.
+
+@lesson S1 | 곤란할 때 | في المواقف الصعبة | In difficulty
+intro | وصلت الطائرة ولم تصل الحقيبة. أو مددت يدك إلى جيبك فلم تجد المحفظة. لا تقلق، هذه هي الجمل التي تحتاجها. | The plane has landed but your suitcase hasn't. Or you reach into your pocket and the wallet is gone. Don't worry: here are the sentences you need.
+sum | الحقيبة: 제 가방이 안 나왔어요. السرقة: 지갑을 도둑맞았어요. الطلب: 찾으면 연락해 주세요. | The bag: 제 가방이 안 나왔어요. Theft: 지갑을 도둑맞았어요. The request: 찾으면 연락해 주세요.
+# 제 가방이 안 나왔어요 | لم تخرج حقيبتي | My suitcase hasn't come out
+rule | في مكتب الأمتعة: 제 가방이 안 나왔어요. | At the luggage desk: 제 가방이 안 나왔어요.
+rule | يسألونك عن الشكل: 어떻게 생겼어요? فتجيب باللون والحجم: 크고 파란색이에요. | They ask 어떻게 생겼어요? “What does it look like?” Give colour and size: 크고 파란색이에요.
+rule | تطلب: 찾으면 이 호텔로 보내 주세요. | You ask: 찾으면 이 호텔로 보내 주세요.
+- 어떻게 생겼어요? | كيف شكله؟ | What does it look like?
+- 바퀴가 달린 파란 가방이에요. | حقيبة زرقاء لها عجلات. | It's a blue suitcase with wheels.
+- 안에 뭐가 들어 있어요? | ماذا يوجد في داخلها؟ | What's inside?
+- 찾으면 연락해 주세요. | اتصلوا بي إن وجدتموها. | Please contact me if you find it.
+- 비행기를 놓쳤어요. | فاتتني الطائرة. | I've missed my plane.
+> 한 시간이나 기다렸는데 제 가방이 안 나왔어요. | انتظرت ساعة كاملة ولم تخرج حقيبتي. | I've waited a whole hour, but my suitcase hasn't come out.
+> 가방을 찾으면 이 주소로 보내 주세요. | إن وجدتم الحقيبة فأرسلوها إلى هذا العنوان. | If you find the suitcase, please send it to this address.
+? – 무슨 일이세요? – 한 시간을 기다렸는데 제 가방이 안 ___. | 나왔어요 / 입었어요 / 태어났어요 | الحقيبة «تخرج» على الحزام: 나오다. | A suitcase “comes out” on the belt: 나오다.
+? – 가방이 어떻게 ___? – 크고 초록색이에요. | 생겼어요 / 샀어요 / 갔어요 | السؤال عن الشكل: 어떻게 생겼어요? | Asking about looks: 어떻게 생겼어요?
+? 바퀴가 네 개 ___ 회색 가방이에요. | 달린 / 입은 / 부은 | له عجلات: 바퀴가 달리다. | It has wheels: 바퀴가 달리다.
+? 가방을 찾으면 이 번호___ 전화해 주세요. | 로 / 를 / 에서 | نتصل «على رقم»: (으)로. | Calling “on a number”: (으)로.
+? 비행기를 놓쳤는데 다음 비행기로 바꿀 수 ___? | 있을까요 / 있읍시다 / 있었군요 | نطلب بلطف: -(으)ㄹ 수 있을까요? | Asking politely: -(으)ㄹ 수 있을까요?
+? – 가방 안에 뭐가 있어요? – 옷하고 선물이 ___ 있어요. | 들어 / 태어나 / 일어나 | ما في داخل الشيء: 들어 있다. | What is inside: 들어 있다.
+# 지갑을 도둑맞았어요 | سُرقت محفظتي | My wallet has been stolen
+rule | للشرطة: 지갑을 도둑맞았어요. (سُرق منّي). وإن ضاع فقط: 잃어버렸어요. | To the police: 지갑을 도둑맞았어요 (it was stolen). If you just lost it: 잃어버렸어요.
+rule | نذكر المكان والوقت: 아까 지하철 2호선에서요. | Say where and when: 아까 지하철 2호선에서요.
+rule | ثم نطلب إيقاف البطاقة: 카드를 정지해 주세요. | Then have your card blocked: 카드를 정지해 주세요.
+- 지갑을 도둑맞았어요. | سُرقت محفظتي. | My wallet has been stolen.
+- 어디에서 잃어버리셨어요? | أين أضعتها؟ | Where did you lose it?
+- 신고서를 써 주세요. | اكتب البلاغ من فضلك. | Please fill in the report.
+- 카드를 정지해 주세요. | أوقفوا بطاقتي من فضلكم. | Please block my card.
+- 아랍어 통역이 필요해요. | أحتاج إلى مترجم عربي. | I need an Arabic interpreter.
+> 시장에서 지갑을 도둑맞은 것 같아요. | أظن أن محفظتي سُرقت في السوق. | I think my wallet was stolen at the market.
+> 여권을 잃어버렸는데 어디로 가야 해요? | أضعت جواز سفري، إلى أين أذهب؟ | I've lost my passport. Where should I go?
+? 누가 제 지갑을 몰래 가져갔어요! 지갑을 ___. | 도둑맞았어요 / 되찾았어요 / 선물했어요 | سُرق منّي: 도둑맞다. | It was stolen from me: 도둑맞다.
+? – ___ 잃어버리셨어요? – 지하철 2호선에서요. | 어디에서 / 언제 / 왜 | الجواب مكان: 어디에서. | The answer is a place: 어디에서.
+? 신용 카드를 잃어버렸어요. 빨리 카드를 ___해 주세요. | 정지 / 포장 / 요리 | نوقف البطاقة حتى لا يستعملها أحد: 정지. | We block the card so nobody can use it: 정지.
+? 저는 한국어를 잘 못해서 ___이 필요합니다. | 통역 / 결항 / 매연 | من يترجم الكلام: 통역. | Someone to translate speech: 통역.
+? 외국에서 여권을 잃어버리면 우리나라 ___에 가야 해요. | 대사관 / 면세점 / 놀이공원 | الجواز الجديد من السفارة: 대사관. | A new passport comes from the embassy: 대사관.
+? 여기에 이름과 ___를 써 주세요. 찾으면 전화드리겠습니다. | 연락처 / 소매치기 / 사고 | رقم الهاتف والعنوان: 연락처. | Phone number and address: 연락처.
+
+@words W2 | الشرطة والسفارة | Police and embassy
+분실물 | غرض مفقود | lost item | 분실물은 2층 사무실에서 찾을 수 있어요. | تجد الأغراض المفقودة في مكتب الطابق الثاني. | You can collect lost items at the office on the second floor. | 🧤
+경찰서 | مركز الشرطة | police station | 길에서 주운 지갑을 경찰서에 가져갔어요. | أخذت المحفظة التي وجدتها في الطريق إلى مركز الشرطة. | I took the wallet I found in the street to the police station. | 🚓
+대사관 | سفارة | embassy | 대사관에서 새 여권을 만들어 줬어요. | أصدرت لي السفارة جوازًا جديدًا. | The embassy made me a new passport. | 🏢
+소매치기 | نشّال | pickpocket | 사람이 많은 곳에서는 소매치기를 조심하세요. | احذر النشّالين في الأماكن المزدحمة. | Watch out for pickpockets in crowded places. | 👛
+도난 | سرقة | theft | 자전거 도난을 막으려고 자물쇠를 두 개 샀어요. | اشتريت قفلين حتى لا تُسرق الدراجة. | I bought two locks to prevent the bicycle being stolen. | 🔒
+목격자 | شاهد عيان | eyewitness | 경찰이 사고의 목격자를 찾고 있어요. | تبحث الشرطة عن شاهد عيان للحادث. | The police are looking for an eyewitness to the accident. | 👁️
+통역 | ترجمة شفوية | interpreting | 통역이 필요하시면 이 번호로 전화하세요. | إذا احتجت إلى ترجمة فاتصل بهذا الرقم. | If you need interpreting, call this number. | 💬
+연락처 | رقم الهاتف أو العنوان | contact details | 신청서에 이름과 연락처를 써 주세요. | اكتب اسمك ورقم هاتفك في الاستمارة. | Please write your name and contact details on the form. | 📇
+비상금 | مال للطوارئ | emergency money | 저는 여행할 때 양말 속에 비상금을 넣어 둬요. | أضع مالًا للطوارئ في جوربي حين أسافر. | When I travel I keep emergency money in my sock. | 🧦
+재발급 | إصدار جديد (لوثيقة أو بطاقة) | reissue, replacement | 여권 재발급은 일주일쯤 걸려요. | يستغرق إصدار جواز جديد حوالي أسبوع. | A replacement passport takes about a week. | 📘
+신고해요 | يبلّغ (الشرطة مثلًا) (신고하다) | report (신고하다) | 사고가 나면 바로 경찰에 신고해요. | إذا وقع حادث نبلّغ الشرطة فورًا. | If there is an accident, we report it to the police at once. | 🚨
+되찾아요 | يسترجع (되찾다) | get back, recover (되찾다) | 운이 좋으면 잃어버린 물건을 금방 되찾아요. | إن كنت محظوظًا استرجعت ما أضعته بسرعة. | If you're lucky, you soon get back what you've lost. | 🍀
+* 버스에 두고 내린 우산을 {되찾았어요}. | استرجعت المظلة التي نسيتها في الحافلة. | I got back the umbrella I had left on the bus.
+* 복잡한 지하철에서 {소매치기}를 당했어요. | نُشلت في المترو المزدحم. | I was pickpocketed on the crowded underground.
+* 도둑을 본 {목격자}가 두 명 있었어요. | كان هناك شاهدان رأيا اللصّ. | There were two eyewitnesses who saw the thief.
+* 가방에 {연락처}를 붙여 두면 찾기 쉬워요. | إذا ألصقت رقم هاتفك على الحقيبة سهل العثور عليها. | If you stick your contact details on your bag, it's easy to find.
+* 카드를 잃어버리면 먼저 은행에 {신고하세요}. | إن أضعت بطاقتك فبلّغ البنك أولًا. | If you lose your card, report it to the bank first.
+* 지갑을 잃어버렸지만 {비상금}이 있어서 괜찮았어요. | أضعت محفظتي لكن كان معي مال للطوارئ. | I lost my wallet, but I was all right because I had emergency money.
+
+@lesson G1 | -더니·-았더니 | رأيت ثم حدث | I saw, and then …
+intro | نهايتان لحكاية ما جرى أمام أعيننا. الأولى عن غيرنا: رأيته يفعل ثم حدث شيء. والثانية عن أنفسنا: فعلت ثم اكتشفت. | Two endings for telling what happened before our eyes. The first is about others: I saw it, and then. The second is about ourselves: I did it, and found out.
+sum | عن غيرنا: 춥더니 따뜻해졌어요، 공부하더니 합격했어요. عن أنفسنا: 전화했더니 안 받았어요. | About others: 춥더니 따뜻해졌어요, 공부하더니 합격했어요. About ourselves: 전화했더니 안 받았어요.
+# 아침에는 맑더니 비가 와요 | كان صحوًا ثم أمطرت | It was clear, and now it's raining
+rule | -더니: لاحظت شيئًا، ثم تغيّر أو ظهرت نتيجته: 아침에는 맑더니 지금은 비가 와요. | -더니: I noticed something, and then it changed or led to a result: 아침에는 맑더니 지금은 비가 와요.
+rule | نقولها عادةً عن غيرنا أو عن الأشياء: 동생이 열심히 공부하더니 합격했어요. | It is normally said of others or of things: 동생이 열심히 공부하더니 합격했어요.
+rule | تُضاف إلى أصل الكلمة: 오더니، 먹더니، 춥더니. | It goes straight onto the stem: 오더니, 먹더니, 춥더니.
+- 어제는 덥더니 오늘은 시원해요. | كان أمس حارًّا واليوم لطيف. | Yesterday was hot, but today is cool.
+- 열심히 연습하더니 상을 받았어요. | تدرّب بجدّ ثم نال جائزة. | He practised hard, and he won a prize.
+- 전화를 받더니 밖으로 나갔어요. | ردّ على الهاتف ثم خرج. | She answered the phone and went out.
+- 작년에는 비싸더니 올해는 싸요. | كان غاليًا العام الماضي وهو رخيص الآن. | Last year it was expensive; this year it's cheap.
+> 아침에는 사람이 많더니 지금은 조용하네요. | كان هنا ناس كثيرون في الصباح، والمكان هادئ الآن. | There were a lot of people this morning, but it's quiet now.
+> 하준 씨가 매일 달리더니 정말 건강해졌어요. | كان هاجون يركض كل يوم فصار بصحة جيدة حقًا. | Hajun ran every day, and he has become really fit.
+? 아침에는 하늘이 ___ 오후에는 눈이 많이 왔어요. | 맑더니 / 맑으려면 / 맑도록 | لاحظنا حالًا ثم تغيّرت: -더니. | We noticed one state, then it changed: -더니.
+? 유진 씨가 매일 ___ 드디어 대회에서 상을 받았어요. | 연습하더니 / 연습하거나 / 연습하려고 | رأيناها تتدرّب، ثم جاءت النتيجة: -더니. | We saw her practise, then came the result: -더니.
+? 작년에는 관광객이 많이 ___ 올해는 별로 없어요. | 오더니 / 오려고 / 오도록 | مقارنة بين ما رأيناه وما نراه: -더니. | What we saw then against what we see now: -더니.
+? 아이가 빵을 세 개나 ___ 또 달라고 해요. | 먹더니 / 먹어야 / 먹도록 | أصل الفعل + 더니: 먹더니. | Stem + 더니: 먹더니.
+? 맞는 문장은 “___ 시험에 합격했어요.”예요. | 동생이 열심히 공부하더니 / 제가 열심히 공부하더니 / 제가 열심히 공부하면 | -더니 نقولها عادةً عن غيرنا. | -더니 is normally said of others.
+? 직원이 전화를 ___ 결항이라고 말했어요. | 끊더니 / 끊으러 / 끊도록 | رأيناه يفعل شيئًا ثم شيئًا آخر: -더니. | We saw him do one thing and then another: -더니.
+# 전화했더니 안 받았어요 | اتصلت فلم يردّ أحد | I called, but nobody answered
+rule | -았/었더니: فعلتُ شيئًا فاكتشفت أمرًا: 문을 열었더니 아무도 없었어요. | -았/었더니: I did something and found something out: 문을 열었더니 아무도 없었어요.
+rule | أو جاءت النتيجة: 약을 먹었더니 괜찮아졌어요. | Or it had a result: 약을 먹었더니 괜찮아졌어요.
+rule | بعدها نذكر ما حدث فعلًا، لا أمرًا ولا اقتراحًا. | What follows has really happened: no command and no suggestion.
+- 전화했더니 아무도 안 받았어요. | اتصلت فلم يردّ أحد. | I called, but nobody answered.
+- 약을 먹었더니 괜찮아졌어요. | تناولت الدواء فتحسّنت. | I took the medicine and got better.
+- 많이 걸었더니 다리가 아파요. | مشيت كثيرًا فصارت ساقاي تؤلمانني. | I walked a lot, and now my legs hurt.
+- 물어봤더니 친절하게 알려 줬어요. | سألت فأخبروني بلطف. | I asked, and they told me kindly.
+> 공항에 갔더니 비행기가 결항이었어요. | ذهبت إلى المطار فوجدت الرحلة ملغاة. | I went to the airport and found that the flight was cancelled.
+> 어제 짐을 많이 들었더니 어깨가 아파요. | حملت أمتعة كثيرة أمس فصارت كتفي تؤلمني. | I carried a lot of luggage yesterday, and my shoulder hurts.
+? 제가 사무실에 전화를 ___ 벌써 문을 닫았다고 했어요. | 했더니 / 하더니 / 하려고 | أنا من اتصل: -았/었더니. | I was the one who called: -았/었더니.
+? 저는 어제 너무 많이 ___ 오늘 다리가 아파요. | 걸었더니 / 걷더니 / 걸으려고 | نتيجة ما فعلته أنا: -았/었더니. | The result of what I did: -았/었더니.
+? 가방을 ___ 여권이 없었어요. 깜짝 놀랐어요. | 열었더니 / 열려고 / 열도록 | فعلت ثم اكتشفت: -았/었더니. | I did it and found out: -았/었더니.
+? 경찰에게 길을 ___ 역까지 같이 가 줬어요. | 물었더니 / 물으러 / 물으려면 | سألت، ثم حدث هذا: -었더니. | I asked, and then this happened: -었더니.
+? 따뜻한 차를 마셨더니 목이 ___. | 나았어요 / 나으세요 / 나읍시다 | بعد -았더니 نذكر ما حدث، لا أمرًا. | After -았더니 comes what happened, not a command.
+? 호텔에 도착___ 방이 하나도 없다고 했어요. | 했더니 / 하거나 / 하도록 | وصلت ثم اكتشفت: -했더니. | I arrived and found out: -했더니.
+
+@lesson G2 | 대신(에)·-는 김에·-는 대로 | بدلًا من، وما دمت، وفور | Instead, while at it, as soon as
+intro | الطائرة ملغاة؟ نأخذ القطار بدلًا منها. وما دمنا في بوسان نزور السوق، وفور وصولنا نتصل بالبيت. | The flight is cancelled? We take the train instead. While we're in Busan we visit the market, and as soon as we arrive we ring home.
+sum | بدلًا من: 비행기 대신. ما دمت: 온 김에. فور: 도착하는 대로. | Instead: 비행기 대신. While at it: 온 김에. As soon as: 도착하는 대로.
+# 비행기 대신 기차로 | بالقطار بدل الطائرة | By train instead of by plane
+rule | اسم + 대신(에) = «بدلًا من»: 비행기 대신 기차로 갔어요. | Noun + 대신(에) = “instead of”: 비행기 대신 기차로 갔어요.
+rule | فعل + -는 대신(에): 사는 대신에 빌렸어요. | Verb + -는 대신(에): 사는 대신에 빌렸어요.
+rule | وللموازنة بين عيب وميزة: 비싼 대신 튼튼해요 (غالٍ لكنه متين). | It also balances a drawback against a plus: 비싼 대신 튼튼해요 (dear, but sturdy).
+- 커피 대신 차 주세요. | أعطني شايًا بدل القهوة. | Tea instead of coffee, please.
+- 저 대신 가 주시겠어요? | هلّا ذهبت بدلًا منّي؟ | Could you go in my place?
+- 사는 대신에 빌렸어요. | استعرته بدلًا من شرائه. | I borrowed it instead of buying it.
+- 비싼 대신 튼튼해요. | غالٍ لكنه متين. | It's expensive, but it's sturdy.
+> 결항 때문에 비행기 대신 배를 탔어요. | ركبنا السفينة بدل الطائرة بسبب إلغاء الرحلة. | The flight was cancelled, so we took a boat instead of a plane.
+> 우리는 택시를 타는 대신에 걸어서 갔어요. | ذهبنا مشيًا بدلًا من ركوب سيارة أجرة. | We walked instead of taking a taxi.
+? 설탕이 없어서 설탕 ___ 꿀을 넣었어요. | 대신 / 만큼 / 까지 | شيء مكان شيء: 대신. | One thing in place of another: 대신.
+? 호텔에서 자는 ___ 친구 집에서 잤어요. | 대신에 / 김에 / 채로 | خيار مكان خيار: -는 대신에. | One choice in place of another: -는 대신에.
+? 휴대폰을 새로 ___ 대신에 고쳐서 쓰기로 했어요. | 사는 / 사고 / 사서 | مع الفعل: -는 대신에. | With a verb: -는 대신에.
+? 오늘은 제가 낼게요. 그 ___ 다음에는 리나 씨가 내세요. | 대신 / 정도 / 만큼 | «وفي المقابل»: 그 대신. | “In return”: 그 대신.
+? 이 방은 좁은 ___ 값이 아주 싸요. | 대신 / 김에 / 채로 | عيب تقابله ميزة: -(으)ㄴ 대신. | A drawback balanced by a plus: -(으)ㄴ 대신.
+? 사장님이 편찮으셔서 부장님이 사장님 ___ 인사말을 하셨어요. | 대신 / 까지 / 마다 | مكان شخص آخر: 대신. | In someone's place: 대신.
+# 온 김에, 도착하는 대로 | ما دمت هنا، وفور وصولي | While here, as soon as I arrive
+rule | -는/(으)ㄴ 김에 = «ما دمت أفعل كذا»: نستغلّ الفرصة: 온 김에 구경하세요. | -는/(으)ㄴ 김에 = “while you're at it”: using the chance: 온 김에 구경하세요.
+rule | -는 대로 = «فور»: 도착하는 대로 전화할게요. | -는 대로 = “as soon as”: 도착하는 대로 전화할게요.
+rule | و -(으)ㄴ/는 대로 تعني أيضًا «كما»: 제가 말한 대로 하세요. | -(으)ㄴ/는 대로 can also mean “just as”: 제가 말한 대로 하세요.
+- 온 김에 밥 먹고 가세요. | ما دمت قد جئت فتناول الطعام معنا. | Now that you're here, stay for a meal.
+- 나가는 김에 우유도 사 와. | ما دمت خارجًا فاشترِ حليبًا أيضًا. | Buy some milk too while you're out.
+- 도착하는 대로 전화할게요. | سأتصل فور وصولي. | I'll call as soon as I arrive.
+- 제가 말한 대로 하세요. | افعل كما قلت لك. | Do as I told you.
+> 부산에 온 김에 시장도 구경했어요. | ما دمنا في بوسان فقد زرنا السوق أيضًا. | While we were in Busan we had a look at the market too.
+> 가방을 찾는 대로 호텔로 보내 드리겠습니다. | سنرسل الحقيبة إلى الفندق فور العثور عليها. | We'll send the suitcase to your hotel as soon as we find it.
+? 우체국에 가는 ___ 제 편지도 좀 부쳐 주세요. | 김에 / 채로 / 대신에 | نستغلّ الفرصة: -는 김에. | Using the chance: -는 김에.
+? 공항에 도착하는 ___ 바로 전화해 주세요. | 대로 / 대신에 / 채로 | «فور وصولك»: -는 대로. | “As soon as you arrive”: -는 대로.
+? 제가 메모에 쓴 ___ 하시면 돼요. | 대로 / 김에 / 대신에 | «كما كتبت»: -(으)ㄴ 대로. | “Just as I wrote”: -(으)ㄴ 대로.
+? 제주도까지 온 ___ 한라산에도 올라가 봅시다. | 김에 / 대신에 / 채로 | ما دمنا هنا: -(으)ㄴ 김에. | Since we're here anyway: -(으)ㄴ 김에.
+? 회의가 ___ 대로 연락드리겠습니다. | 끝나는 / 끝나고 / 끝나서 | «فور»: -는 대로. | “As soon as”: -는 대로.
+? 마트에 ___ 김에 휴지도 사 왔어요. | 간 / 갈 / 가고 | حدث من قبل: -(으)ㄴ 김에. | It has already happened: -(으)ㄴ 김에.
+
+@lesson R1 | 오래된 카메라 14: 늦은 기차 | الكاميرا القديمة 14: القطار المتأخّر | The old camera 14: The late train
+intro | الشاب في الصورة الخامسة هو السيد مون في العشرين من عمره. والآن بقي سؤال واحد: أين يونهي، ومن ترك الكاميرا عند الباب؟ | The young man in the fifth photo is Mr Mun at twenty. One question is left: where is Yunhui, and who left the camera at the door?
+sum | يونهي بخير في بوسان، ومعها النصف الثاني من الورقة! بقيت حلقة واحدة. تعلّمنا الجذور 유 و 실 و 신 و 고. | Yunhui is well, in Busan, and she has the other half of the paper! One episode is left. We learned the roots 유, 실, 신 and 고.
+# 윤희의 딸 | ابنة يونهي | Yunhui's daughter
+rule | لاحظ في النص: 어머니 대신، 연착، 도착했더니. | Notice in the text: 어머니 대신, 연착, 도착했더니.
+- 끈 | حزام، شريط | strap, string
+- 염색하다 | يصبغ | to dye
+- 반쪽 | نصف شيء | one half
+- 빛나다 | يلمع | to shine
+> 축제가 끝난 후 편지가 왔다. “카메라를 문 앞에 두고 온 사람입니다. 저는 윤희의 딸입니다.” | بعد المهرجان وصلت رسالة: «أنا من ترك الكاميرا عند الباب. أنا ابنة يونهي». | Then a letter came. “I left the camera at your door. I am Yunhui's daughter.”
+> “어머니는 부산에서 건강하게 지내세요. 그런데 카메라만 보면 우셔서 제가 어머니 대신 가져다 놓았어요.” | «أمي بخير في بوسان. لكنها تبكي كلما رأت الكاميرا، فأخذتها إليك بدلًا منها». | “Mother is well, in Busan. The camera made her cry, so I took it to you for her.”
+> “끈은 파란색이지요? 등대 문과 같은 색으로 어머니가 직접 염색하셨어요.” 카림은 끈을 봤다. 맞았다. | «الحزام أزرق، أليس كذلك؟ صبغته أمي بلون باب المنارة». نظر كريم إلى الحزام. نعم! | “The strap is blue, isn't it? She dyed it like the lighthouse door.” Karim looked. It was.
+> 카림은 바로 부산으로 가는 기차를 탔다. 그런데 비가 많이 와서 기차가 두 시간이나 연착됐다. | ركب كريم فورًا القطار إلى بوسان. لكن المطر كان غزيرًا فتأخّر القطار ساعتين كاملتين. | Karim took the next train to Busan. But it rained hard, and the train was two hours late.
+> 역에 도착했더니 벌써 밤이었다. 기다리는 사람이 없는 것 같았다. 그때 작은 목소리가 들렸다. | وصل إلى المحطة فإذا بالليل قد حلّ. بدا أن لا أحد ينتظره. ثم سمع صوتًا خافتًا. | He arrived at night. Nobody seemed to be waiting. Then he heard a soft voice.
+> “카림 씨지요?” 머리가 하얀 여자가 웃었다. 눈이 별처럼 빛났다. 손에는 종이 반쪽이 있었다. | «أنت كريم؟» ابتسمت امرأة بيضاء الشعر. لمعت عيناها كالنجوم، وفي يدها نصف ورقة. | “Karim?” A white-haired woman smiled, her eyes like stars. She held half a sheet of paper.
+? 편지를 쓴 사람은 윤희의 ___이다. | 딸 / 여동생 / 친구 | في النص: 저는 윤희의 딸입니다. | In the text: 저는 윤희의 딸입니다.
+? 윤희는 지금 ___에서 살고 있다. | 부산 / 서울 / 바람항 | في النص: 어머니는 부산에서 건강하게 지내세요. | In the text: 어머니는 부산에서 건강하게 지내세요.
+? 카메라 끈은 ___이다. | 파란색 / 검은색 / 갈색 | في النص: 끈은 파란색이지요? | In the text: 끈은 파란색이지요?
+? 끈을 염색한 사람은 ___이다. | 윤희 / 카림 / 등대지기 | في النص: 어머니가 직접 염색하셨어요. | In the text: 어머니가 직접 염색하셨어요.
+? 기차가 늦은 이유는 ___ 때문이다. | 비 / 눈 / 사고 | في النص: 비가 많이 와서 연착됐다. | In the text: 비가 많이 와서 연착됐다.
+? 역에서 만난 여자는 손에 ___을 들고 있었다. | 종이 반쪽 / 낡은 가방 / 큰 우산 | في النص: 손에는 종이 반쪽이 있었다. | In the text: 손에는 종이 반쪽이 있었다.
+# 말의 뿌리: 유·실·신·고 | جذور الكلمات | Word roots
+rule | 유 = ما تُرك، 실 = يفقد: 유실물 غرض متروك مفقود. | 유 = left behind, 실 = lose: 유실물 is lost property.
+rule | 신 = يقدّم طلبًا، 고 = يُعلم: 신고 بلاغ، 광고 إعلان. | 신 = state to an office, 고 = tell: 신고 is a report, 광고 an advertisement.
+= 유 | ما تُرك: 유실물، 유적지 | left behind: 유실물, 유적지
+= 실 | يفقد: 분실، 실망 | lose: 분실, 실망
+= 신 | يقدّم إلى مكتب: 신고، 신청 | state to an office: 신고, 신청
+= 고 | يُعلم: 신고، 광고 | tell: 신고, 광고
+- 유실물 센터 | مكتب المفقودات | lost property office
+- 분실 신고 | بلاغ عن غرض مفقود | report of a loss
+- 비자 신청 | طلب تأشيرة | visa application
+- 신문 광고 | إعلان في جريدة | newspaper advert
+> 지하철역 유실물 센터에서 가방을 찾았어요. | وجدت حقيبتي في مكتب المفقودات في محطة المترو. | I found my bag at the lost property office in the station.
+> 비자 신청은 인터넷으로도 할 수 있어요. | يمكن تقديم طلب التأشيرة عبر الإنترنت أيضًا. | You can also apply for a visa online.
+? 기차에 두고 내린 물건은 역의 ___ 센터에서 찾으세요. | 유실물 / 광고 / 건강 검진 | مكتب الأغراض المفقودة: 유실물 센터. | The office for lost things: 유실물 센터.
+? 카드 ___ 신고는 밤에도 할 수 있습니다. | 분실 / 광고 / 유적지 | ضاعت البطاقة: 분실 신고. | The card is lost: 분실 신고.
+? 새 여권을 받으려면 먼저 ___을 해야 해요. | 신청 / 분실 / 실망 | نقدّم طلبًا: 신청. | We apply: 신청.
+? 텔레비전 ___를 보고 그 호텔을 알게 됐어요. | 광고 / 신고 / 분실 | ما يُعلم الناس بمنتج: 광고. | What tells people about a product: 광고.
+? “분실”의 “실”은 “___”라는 뜻이에요. | 잃다 / 만나다 / 알리다 | 실 = يفقد. | 실 = lose.
+? “신고”와 “광고”에 모두 있는 글자는 “___”예요. | 고 / 신 / 광 | الجذر المشترك 고 = يُعلم. | The shared root is 고, tell.
+
+@lesson Q1 | 46과 복습 | مراجعة الوحدة 46 | Review: unit 46
+intro | مراجعة مشاكل المطار والمفقودات، و -더니 و -았더니، و 대신 و -는 김에 و -는 대로. | Review of trouble at the airport and lost things, with -더니 and -았더니, 대신, -는 김에 and -는 대로.
+sum | راجعنا الوحدة 46. التالي: العادات والثقافات، والحلقة الأخيرة من «오래된 카메라». | Unit 46 reviewed. Next: customs and cultures, and the last episode of «오래된 카메라».
+words
+# 걱정하지 마세요 | لا تقلق | Don't worry
+rule | رأيت غيري: 공부하더니 합격했어요. فعلت أنا: 갔더니 문을 닫았어요. | I saw someone else: 공부하더니 합격했어요. I did it myself: 갔더니 문을 닫았어요.
+rule | مكان شيء آخر 대신، استغلال فرصة -는 김에، «فور» أو «كما» -는 대로. | In place of 대신, using a chance -는 김에, “as soon as” or “just as” -는 대로.
+- 어떻게 생겼어요? | كيف شكله؟ | What does it look like?
+- 지갑을 도둑맞았어요. | سُرقت محفظتي. | My wallet has been stolen.
+- 도착하는 대로 전화할게요. | سأتصل فور وصولي. | I'll call as soon as I arrive.
+- 온 김에 구경하세요. | ما دمت هنا فتفرّج. | Have a look while you're here.
+> 역에 물어봤더니 제 우산이 거기 있었어요. | سألت في المحطة فوجدت مظلتي هناك. | I asked at the station, and my umbrella was there.
+> 아침에는 춥더니 낮에는 덥네요. | كان الصباح باردًا والظهر حارّ! | It was cold this morning, but now it's hot!
+? 눈이 너무 많이 와서 오늘 비행기는 모두 ___입니다. | 결항 / 통역 / 비자 | الرحلات ملغاة: 결항. | Flights are cancelled: 결항.
+? 여행 중에 다치면 ___으로 병원비를 받을 수 있어요. | 여행자 보험 / 세관 / 결항 | يدفع كلفة العلاج: 여행자 보험. | It pays for treatment: 여행자 보험.
+? 어제까지는 ___ 오늘은 갑자기 추워졌어요. | 따뜻하더니 / 따뜻하려면 / 따뜻하도록 | حال لاحظناها ثم تغيّرت: -더니. | A state we noticed, then a change: -더니.
+? 제가 찬물로 세수를 ___ 잠이 깼어요. | 했더니 / 하더니 / 하려고 | نتيجة ما فعلته أنا: -았/었더니. | The result of what I did: -았/었더니.
+? 밥이 없어서 밥 ___ 라면을 먹었어요. | 대신 / 만큼 / 까지 | شيء مكان شيء: 대신. | One thing in place of another: 대신.
+? 청소하는 ___ 창문도 닦읍시다. | 김에 / 대신에 / 채로 | نستغلّ الفرصة: -는 김에. | Using the chance: -는 김에.
+? 숙소에 도착하는 ___ 문자를 보내 주세요. | 대로 / 대신에 / 채로 | «فور»: -는 대로. | “As soon as”: -는 대로.
+? 경찰은 그 사고를 직접 본 ___를 찾고 있어요. | 목격자 / 소매치기 / 연락처 | من رأى الحادث: 목격자. | Someone who saw it: 목격자.

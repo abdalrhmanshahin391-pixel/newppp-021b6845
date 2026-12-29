@@ -1,0 +1,233 @@
+@unit 1 | التعارف والتحية وأول الحروف | Greetings, introductions and first letters
+
+@words W1 | التحية والوداع | Hello and goodbye
+안녕하세요 | مرحبًا، السلام عليكم | hello | 안녕하세요, 리나 씨. | مرحبًا يا لينا. | Hello, Lina. | 👋
+안녕히 가세요 | مع السلامة (لمن يغادر) | goodbye (to someone leaving) | 선생님, 안녕히 가세요. | مع السلامة يا أستاذ. | Goodbye, teacher. | 🚶
+안녕히 계세요 | مع السلامة (لمن يبقى) | goodbye (to someone staying) | 지은 씨, 안녕히 계세요. | مع السلامة يا جيئون. | Goodbye, Jieun. | 🏠
+안녕히 주무세요 | تصبح على خير (باحترام) | good night (polite) | 어머니, 안녕히 주무세요. | تصبحين على خير يا أمي. | Good night, Mother. | 🌙
+감사합니다 | شكرًا جزيلًا | thank you very much | 선생님, 감사합니다. | شكرًا جزيلًا يا أستاذ. | Thank you very much, teacher. | 🙏
+고마워요 | شكرًا (بلطف) | thanks | 민수 씨, 고마워요. | شكرًا يا مينسو. | Thanks, Minsu. | 😊
+괜찮아요 | لا بأس، أنا بخير (괜찮다) | it's all right, I'm fine (괜찮다) | 네, 저는 괜찮아요. | نعم، أنا بخير. | Yes, I'm fine. | 👌
+네 | نعم | yes | 네, 저는 리나예요. | نعم، أنا لينا. | Yes, I'm Lina. | ✅
+아니요 | لا | no | 아니요, 저는 사라예요. | لا، أنا سارة. | No, I'm Sara. | ❌
+죄송합니다 | آسف، أعتذر | I'm sorry | 선생님, 죄송합니다. | آسف يا أستاذ. | I'm sorry, teacher. | 🙇
+반가워요 | سعيد بلقائك (반갑다) | nice to meet you (반갑다) | 오마르 씨, 반가워요. | سعيد بلقائك يا عمر. | Nice to meet you, Omar. | 🤝
+여기요 | من فضلك (لننادي أحدًا) | excuse me (to call someone) | 여기요, 물 주세요. | من فضلك، أعطني ماء. | Excuse me, water please. | 🙋
+* {안녕하세요}, 저는 사라예요. | مرحبًا، أنا سارة. | Hello, I'm Sara.
+* 저는 민수예요. 만나서 {반가워요}. | أنا مينسو. سعيد بلقائك. | I'm Minsu. Nice to meet you.
+* 네, 제 {이름}은 오마르예요. | نعم، اسمي عمر. | Yes, my name is Omar.
+* 여기요, 커피 하나 {주세요}. | من فضلك، قهوة واحدة. | Excuse me, one coffee please.
+* 안녕히 가세요. {내일} 만나요. | مع السلامة. نلتقي غدًا. | Goodbye. See you tomorrow.
+* 아니요, {괜찮아요}. 정말 감사합니다. | لا، لا بأس. شكرًا جزيلًا حقًا. | No, it's all right. Thank you very much.
+
+@lesson S1 | 저는 리나예요 | عرّف بنفسك | Introducing yourself
+intro | نتعلّم أول جمل بالكورية: نحيّي الناس، ونقول اسمنا، ونسأل عن اسم الآخر. لا قواعد الآن، فقط جمل جاهزة نستعملها. | Our first Korean sentences: greet people, say our name and ask for theirs. No grammar yet, just ready-made sentences to use.
+sum | صرنا نقول: 저는 리나예요. ونسأل: 이름이 뭐예요? ونقول عند التعارف: 만나서 반가워요. | We can say: 저는 리나예요. We can ask: 이름이 뭐예요? And when we meet: 만나서 반가워요.
+# 저는 리나예요 | أنا لينا | I'm Lina
+rule | لنقول من نحن: 저는 ثم الاسم وتلتصق به 예요 أو 이에요: 리나예요، 칼리드예요. | To say who you are: 저는, then the name with 예요 or 이에요 written onto it: 리나예요, 칼리드예요.
+rule | بعد حركة نكتب 예요، وبعد حرف ساكن 이에요: 사라예요، 지은이에요. | After a vowel write 예요, after a consonant 이에요: 사라예요, 지은이에요.
+rule | نسأل عن الاسم: 이름이 뭐예요? والجملة العادية تصير سؤالًا بنبرة صاعدة وعلامة ؟ فقط: 사라 씨예요? | Ask for a name: 이름이 뭐예요? A plain sentence becomes a question just with a rising voice and a ?: 사라 씨예요?
+- 저는 리나예요. | أنا لينا. | I'm Lina.
+- 제 이름은 리나예요. | اسمي لينا. | My name is Lina.
+- 이름이 뭐예요? | ما اسمك؟ | What is your name?
+- 사라 씨예요? | هل أنتِ سارة؟ | Are you Sara?
+- 네, 맞아요. | نعم، هذا صحيح. | Yes, that's right.
+> 안녕하세요, 저는 오마르예요. | مرحبًا، أنا عمر. | Hello, I'm Omar.
+> 제 이름은 사라예요. | اسمي سارة. | My name is Sara.
+? 안녕하세요. 저는 리나___. | 예요 / 이에요 / 네 | الاسم ينتهي بحركة: 예요. | The name ends in a vowel: 예요.
+? 저는 지은___. | 이에요 / 예요 / 씨 | الاسم ينتهي بحرف ساكن: 이에요. | The name ends in a consonant: 이에요.
+? ___ 오마르예요. | 저는 / 네는 / 뭐는 | 저는 = أنا. | 저는 = I.
+? 이름이 ___예요? | 뭐 / 저 / 네 | نسأل بـ 뭐 = ماذا. | We ask with 뭐 = what.
+? – ___이 뭐예요? – 리나예요. | 이름 / 선생님 / 내일 | الجواب اسم، فالسؤال: 이름이 뭐예요? | The answer is a name, so we ask: 이름이 뭐예요?
+? – 사라 씨예요? – ___, 맞아요. | 네 / 아니요 / 여기요 | الجواب «صحيح» يبدأ بـ 네. | “That's right” opens with 네.
+# 만나서 반가워요 | سعيد بلقائك | Nice to meet you
+rule | عند أول لقاء نقول الاسم ثم: 만나서 반가워요. | At a first meeting say your name, then: 만나서 반가워요.
+rule | نضيف 씨 بعد اسم غيرنا احترامًا، بينهما فراغ: 민수 씨. ولا نقولها أبدًا مع اسمنا. | Add 씨 after other people's names out of respect, with a space: 민수 씨. Never with your own name.
+rule | لنقدّم شخصًا: 이분은 ثم الاسم: 이분은 박 선생님이에요. | To introduce someone: 이분은 and the name: 이분은 박 선생님이에요.
+- 만나서 반가워요. | سعيد بلقائك. | Nice to meet you.
+- 저도 반가워요. | وأنا سعيد أيضًا. | Nice to meet you too.
+- 이분은 지은 씨예요. | هذه جيئون. | This is Jieun.
+- 제 친구예요. | هو صديقي، هي صديقتي. | He or she is my friend.
+- 잘 부탁합니다. | أرجو أن نتعاون معًا. | I look forward to working with you.
+> 이분은 박 선생님이에요. | هذا الأستاذ باك. | This is Mr Park, the teacher.
+> 저는 리나예요. 만나서 반가워요. | أنا لينا. سعيدة بلقائك. | I'm Lina. Nice to meet you.
+? 저는 사라예요. 만나서 ___. | 반가워요 / 안녕히 가세요 / 죄송합니다 | في أول لقاء: 만나서 반가워요. | At a first meeting: 만나서 반가워요.
+? 이분은 민수 ___예요. | 씨 / 저 / 제 | نضيف 씨 لاسم غيرنا. | We add 씨 to someone else's name.
+? ___ 지은 씨예요. 제 친구예요. | 이분은 / 저는 / 이름은 | نقدّم شخصًا بـ 이분은. | We introduce someone with 이분은.
+? 이분은 민수 씨예요. 제 ___예요. | 친구 / 내일 / 여기 | 제 친구 = صديقي. | 제 친구 = my friend.
+? – 만나서 반가워요. – 저___ 반가워요. | 도 / 는요 / 씨 | 저도 = أنا أيضًا. | 저도 = me too.
+? 이분은 박 ___이에요. | 선생님 / 아니요 / 감사 | المعلّم: 선생님. | The teacher: 선생님.
+
+@words W2 | كلمات لأول الحروف | Words for our first letters
+저 | أنا (بأدب) | I (polite) | 저는 학생이에요. | أنا طالب. | I'm a student. | 🙋
+이름 | اسم | name | 제 이름은 누르예요. | اسمي نور. | My name is Nur. | 📛
+친구 | صديق، صديقة | friend | 지은 씨는 제 친구예요. | جيئون صديقتي. | Jieun is my friend. | 👭
+선생님 | معلّم، معلّمة | teacher | 박 선생님은 우리 선생님이에요. | الأستاذ باك معلّمنا. | Mr Park is our teacher. | 🧑‍🏫
+학생 | طالب، طالبة | student | 사라 씨는 학생이에요. | سارة طالبة. | Sara is a student. | 🎓
+나무 | شجرة | tree | 이거는 나무예요. | هذه شجرة. | This is a tree. | 🌳
+나라 | بلد | country | 요르단은 제 나라예요. | الأردن بلدي. | Jordan is my country. | 🗺️
+다리 | جسر | bridge | 저거는 다리예요. | ذلك جسر. | That is a bridge. | 🌉
+고기 | لحم | meat | 이거는 고기예요. | هذا لحم. | This is meat. | 🥩
+구두 | حذاء رسمي | dress shoes | 이거는 제 구두예요. | هذا حذائي. | These are my shoes. | 👞
+머리 | رأس | head | 여기는 머리예요. | هنا الرأس. | This is the head. | 🗣️
+거미 | عنكبوت | spider | 저거는 거미예요. | ذلك عنكبوت. | That is a spider. | 🕷️
+* 이거는 제 {나무}예요. | هذه شجرتي. | This is my tree.
+* 저는 {학생}이에요. 만나서 반가워요. | أنا طالب. سعيد بلقائك. | I'm a student. Nice to meet you.
+* 한 번 {더} 말해 주세요. | قلها مرة أخرى من فضلك. | Please say it once more.
+* 선생님, {천천히} 말해 주세요. | تكلّم ببطء من فضلك يا أستاذ. | Please speak slowly, teacher.
+* 이분은 우리 {선생님}이에요. | هذا معلّمنا. | This is our teacher.
+* 우리 {같이} 천천히 읽어요. | لنقرأ معًا ببطء. | Let's read slowly together.
+
+@lesson S2 | 잘 지내세요? | كيف الحال؟ | How are you?
+intro | نسأل عن الحال ونجيب، ونعرف كيف نودّع: للكورية تحيتان للوداع، واحدة لمن يذهب وأخرى لمن يبقى. | We ask how someone is and answer, and learn to say goodbye: Korean has one goodbye for the person who leaves and one for the person who stays.
+sum | السؤال: 잘 지내세요? والجواب: 네, 잘 지내요. ولمن يغادر 안녕히 가세요 ولمن يبقى 안녕히 계세요. | The question: 잘 지내세요? The answer: 네, 잘 지내요. To someone leaving 안녕히 가세요, to someone staying 안녕히 계세요.
+# 네, 잘 지내요 | نعم، أنا بخير | Yes, I'm fine
+rule | نسأل عن الحال: 잘 지내세요? ونجيب: 네, 잘 지내요. | Ask how someone is: 잘 지내세요? Answer: 네, 잘 지내요.
+rule | -세요 احترام للآخر، فلا نقولها عن أنفسنا: السؤال 지내세요? والجواب 지내요. | -세요 shows respect to the other person, never to ourselves: the question 지내세요?, the answer 지내요.
+rule | نردّ السؤال بالاسم و 는요 أو 은요: 사라 씨는요? | Return the question with the name and 는요 or 은요: 사라 씨는요?
+- 잘 지내세요? | كيف حالك؟ | How are you?
+- 네, 잘 지내요. | نعم، أنا بخير. | Yes, I'm fine.
+- 조금 피곤해요. | أنا متعب قليلًا. | I'm a little tired.
+- 사라 씨는요? | وأنتِ يا سارة؟ | And you, Sara?
+- 저도 잘 지내요. | وأنا بخير أيضًا. | I'm fine too.
+> 네, 저는 잘 지내요. | نعم، أنا بخير. | Yes, I'm fine.
+> 저는 오늘 조금 피곤해요. | أنا متعب قليلًا اليوم. | I'm a little tired today.
+? – 리나 씨, 잘 ___? – 네, 잘 지내요. | 지내세요 / 주무세요 / 가세요 | نسأل عن الحال: 잘 지내세요? | We ask how someone is: 잘 지내세요?
+? – 잘 지내세요? – 네, 잘 ___. | 지내요 / 지내세요 / 뭐예요 | عن أنفسنا بلا 세: 지내요. | About ourselves without 세: 지내요.
+? 저는 잘 지내요. 사라 씨___? | 는요 / 은요 / 예요 | نردّ السؤال، و 씨 تنتهي بحركة: 사라 씨는요? | We return the question, and 씨 ends in a vowel: 사라 씨는요?
+? – 잘 지내세요? – 아니요, 조금 ___. | 피곤해요 / 반가워요 / 고마워요 | الجواب «لا»، إذن: 피곤해요 (متعب). | The answer is “no”, so: 피곤해요 (tired).
+? – 저는 잘 지내요. – 저___ 잘 지내요. | 도 / 씨 / 뭐 | 저도 = وأنا أيضًا. | 저도 = me too.
+? ___, 잘 지내요. 감사합니다. | 네 / 아니요 / 여기요 | نعم، أنا بخير: 네. | Yes, I'm fine: 네.
+# 안녕히 가세요, 안녕히 계세요 | وداعان | Two goodbyes
+rule | لمن يغادر نقول 안녕히 가세요 (اذهب بسلام). | To the person who leaves we say 안녕히 가세요 (go in peace).
+rule | لمن يبقى نقول 안녕히 계세요 (ابقَ بسلام). | To the person who stays we say 안녕히 계세요 (stay in peace).
+rule | بين الأصدقاء تكفي 안녕 للسلام وللوداع. | Among friends 안녕 is enough, for hello and for goodbye.
+- 안녕! | أهلًا! أو باي! (لصديق) | Hi! or Bye! (to a friend)
+- 내일 만나요. | نلتقي غدًا. | See you tomorrow.
+- 잘 가요. | مع السلامة (بلطف لمن يغادر). | Bye (friendly, to someone leaving).
+- 수고하셨습니다. | يعطيك العافية (بعد العمل). | Thank you for your hard work.
+- 또 만나요. | إلى لقاء آخر. | See you again.
+> 안녕히 가세요. 내일 만나요. | مع السلامة. نلتقي غدًا. | Goodbye. See you tomorrow.
+> 우리 내일 또 만나요. | نلتقي غدًا مرة أخرى. | See you again tomorrow.
+? 선생님이 집에 가요. “안녕히 ___.” | 가세요 / 계세요 / 주무세요 | المعلّم يغادر: 안녕히 가세요. | The teacher leaves: 안녕히 가세요.
+? 제가 가요. 친구는 집에 있어요. “안녕히 ___.” | 계세요 / 가세요 / 주세요 | صديقي يبقى: 안녕히 계세요. | My friend stays: 안녕히 계세요.
+? 밤이에요. 저는 자요. “어머니, 안녕히 ___.” | 주무세요 / 가세요 / 주세요 | قبل النوم: 안녕히 주무세요. | Before sleep: 안녕히 주무세요.
+? 친구예요. “___, 민수야!” | 안녕 / 안녕히 / 죄송 | بين الأصدقاء: 안녕. | Among friends: 안녕.
+? 안녕히 가세요. ___ 만나요. | 내일 / 네 / 이름 | نلتقي غدًا: 내일 만나요. | See you tomorrow: 내일 만나요.
+? 안녕히 계세요. 또 ___. | 만나요 / 뭐예요 / 반가워요 | إلى لقاء آخر: 또 만나요. | See you again: 또 만나요.
+
+@lesson S3 | 한글: 첫 글자 | الحروف الأولى | Our first letters
+intro | الأبجدية الكورية اسمها 한글، وفيها حروف قليلة نجمعها في مربّعات: كل مربّع مقطع واحد. نتعلّم هنا ست حركات وخمسة حروف. | The Korean alphabet is called 한글. It has few letters, and we build them into blocks: one block is one syllable. Here are six vowels and five consonants.
+sum | نقرأ الآن: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ و ㄱ ㄴ ㄷ ㄹ ㅁ، وكلمات مثل 나무 و 다리. | We can now read ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ and ㄱ ㄴ ㄷ ㄹ ㅁ, and words such as 나무 and 다리.
+# ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ | الحركات الست | Six vowels
+rule | الحركة حرف كامل يُكتب دائمًا، وليست علامة صغيرة كالفتحة والضمة في العربية. | A vowel is a full letter and is always written, never a small mark above another letter.
+rule | لا يبدأ المقطع بحركة وحدها: نضع قبلها ㅇ وهو هنا صامت: 아، 오. | A syllable never starts with a bare vowel: put ㅇ before it, silent here: 아, 오.
+rule | الحركة العمودية تقف على يمين الحرف: 아. والحركة الأفقية توضع تحته: 오. | A tall vowel stands on the right: 아. A flat vowel lies below: 오.
+= ㅏ | a = فتحة طويلة قليلًا كما في «باب» | a as in “father”
+= ㅓ | eo = بين a و o، والفم مفتوح | eo, like the o in “son”, mouth open
+= ㅗ | o كما في «يوم» بالعامية، والشفتان مدوّرتان | o as in “go”, lips round
+= ㅜ | u = ضمة طويلة كما في «نور» | u as in “moon”
+= ㅡ | eu = كصوت u لكن الشفتين مبسوطتان كأنك تبتسم | eu, like “u” with your lips spread flat
+= ㅣ | i = كسرة طويلة كما في «فيل» | i as in “machine”
+> 아이가 우유를 마셔요. | الطفل يشرب حليبًا. | The child drinks milk.
+> 이거는 오이예요. | هذه خيارة. | This is a cucumber.
+? ___이 🥒 | 오 / 어 / 우 | الخيارة: 오이. | The cucumber: 오이.
+? 아___ 👶 | 이 / 으 / 오 | الطفل: 아이. | The child: 아이.
+? 고___ 🥩 | 기 / 구 / 거 | اللحم: 고기. | The meat: 고기.
+? 나___ 🗺️ | 라 / 러 / 리 | البلد: 나라. | The country: 나라.
+? 나___ 🌳 | 무 / 모 / 므 | الشجرة: 나무. | The tree: 나무.
+? ___두 👞 | 구 / 고 / 그 | الحذاء: 구두. | The shoes: 구두.
+# ㄱ ㄴ ㄷ ㄹ ㅁ | خمسة حروف | Five consonants
+rule | المقطع = حرف ثم حركة: ㄱ + ㅏ = 가. | A syllable is a consonant and a vowel: ㄱ + ㅏ = 가.
+rule | ㄱ و ㄷ في أول الكلمة أقرب إلى k و t، وبين حركتين g و d. | ㄱ and ㄷ sound nearer to k and t at the start of a word, and like g and d between vowels.
+rule | ㄹ بين حركتين راء خفيفة: 나라 = nara. | ㄹ between vowels is a light r: 나라 = nara.
+= ㄱ | g أو k خفيفة: 가 | g, or a soft k: 가
+= ㄴ | n = ن: 나 | n as in “no”: 나
+= ㄷ | d أو t خفيفة: 다 | d, or a soft t: 다
+= ㄹ | r خفيفة، قريبة من ر: 라 | a light r: 라
+= ㅁ | m = م: 마 | m as in “me”: 마
+> 저거는 나무예요. | تلك شجرة. | That is a tree.
+> 요르단은 제 나라예요. | الأردن بلدي. | Jordan is my country.
+? ___리 🌉 | 다 / 나 / 마 | الجسر: 다리. | The bridge: 다리.
+? ___무 🌳 | 나 / 다 / 라 | الشجرة: 나무. | The tree: 나무.
+? 거___ 🕷️ | 미 / 니 / 리 | العنكبوت: 거미. | The spider: 거미.
+? 머___ 🗣️ | 리 / 기 / 디 | الرأس: 머리. | The head: 머리.
+? 구___ 👞 | 두 / 누 / 무 | الحذاء: 구두. | The shoes: 구두.
+? ___기 🥩 | 고 / 노 / 도 | اللحم: 고기. | The meat: 고기.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | اقرأ مقطعًا مقطعًا ثم الكلمة كاملة: 나 ثم 무، 나무. | Read block by block, then the whole word: 나, then 무, 나무.
+rule | نكتب من اليسار إلى اليمين، ونترك فراغًا بين الكلمات كما في العربية. | We write from left to right and leave a space between words, as in English.
+- 누나 | الأخت الكبرى (يقولها الأخ) (nuna) | older sister, said by a brother (nuna)
+- 가구 | أثاث (gagu) | furniture (gagu)
+- 노래 | أغنية (norae) | song (norae)
+- 아이 | طفل (ai) | child (ai)
+- 우리 | نحن (uri) | we (uri)
+- 어머니 | أم (eomeoni) | mother (eomeoni)
+> 이거는 우리 나무예요. | هذه شجرتنا. | This is our tree.
+> 여기는 다리예요. | هنا جسر. | This is a bridge.
+? 이거는 ___예요. 🌳 | 나무 / 다리 / 거미 | الشجرة: 나무. | The tree: 나무.
+? 저거는 ___예요. 🌉 | 다리 / 머리 / 구두 | الجسر: 다리. | The bridge: 다리.
+? 이거는 ___예요. 🥩 | 고기 / 거미 / 아이 | اللحم: 고기. | The meat: 고기.
+? 어___니 👩 | 머 / 너 / 모 | الأم: 어머니. | The mother: 어머니.
+? 우___ 👥 | 리 / 디 / 니 | نحن: 우리. | We: 우리.
+? “나무”의 첫 글자는 ___예요. | 나 / 다 / 무 | تبدأ 나무 بالمقطع 나. | 나무 starts with the block 나.
+
+@lesson R1 | 읽기: 첫날 | نص للقراءة: اليوم الأول | Reading: The first day
+intro | لينا في أول يوم في دورة الكورية. نقرأ الحوار ونرى كيف يتعارف الناس. | It is Lina's first day in the Korean course. We read the dialogue and see how people meet.
+sum | فهمنا حوار اليوم الأول، وصرنا نستعمل جمله لنتعارف. | We understood the first-day dialogue and can use its sentences to meet people.
+# 교실에서 | في الصف | In class
+rule | اقرأ الحوار سطرًا سطرًا. لاحظ أن لينا تقول 죄송합니다 لأنها تأخّرت. | Read the dialogue line by line. Notice that Lina says 죄송합니다 because she is late.
+- 늦었어요. | تأخّرتُ. | I'm late.
+- 괜찮아요. | لا بأس. | It's all right.
+- 어서 오세요. | أهلًا وسهلًا. | Welcome.
+- 앉으세요. | تفضّل بالجلوس. | Please sit down.
+> 리나: “선생님, 죄송합니다. 늦었어요.” | لينا: آسفة يا أستاذ. تأخّرت. | Lina: I'm sorry, teacher. I'm late.
+> 선생님: “괜찮아요. 이름이 뭐예요?” | المعلّم: لا بأس. ما اسمك؟ | Teacher: It's all right. What is your name?
+> 리나: “저는 리나예요. 만나서 반가워요.” | لينا: أنا لينا. سعيدة بلقائك. | Lina: I'm Lina. Nice to meet you.
+> 선생님: “어서 오세요, 리나 씨. 앉으세요.” | المعلّم: أهلًا وسهلًا يا لينا. تفضّلي بالجلوس. | Teacher: Welcome, Lina. Please sit down.
+> 민수: “안녕하세요. 저는 민수예요.” | مينسو: مرحبًا. أنا مينسو. | Minsu: Hello. I'm Minsu.
+> 리나: “네, 민수 씨. 반가워요.” | لينا: أهلًا يا مينسو. سعيدة بلقائك. | Lina: Hello, Minsu. Nice to meet you.
+? 리나: “선생님, 죄송합니다. ___.” | 늦었어요 / 앉으세요 / 괜찮아요 | لينا متأخرة: 늦었어요. | Lina is late: 늦었어요.
+? 선생님: “___. 이름이 뭐예요?” | 괜찮아요 / 늦었어요 / 안녕히 가세요 | المعلّم يطمئنها: 괜찮아요. | The teacher reassures her: 괜찮아요.
+? 학생 이름은 민수하고 ___예요. | 리나 / 사라 / 누르 | في الصف مينسو ولينا. | Minsu and Lina are in the class.
+? 선생님: “___, 리나 씨.” | 어서 오세요 / 안녕히 주무세요 / 아니요 | يرحّب بها: 어서 오세요. | He welcomes her: 어서 오세요.
+? 민수: “안녕하세요. 저는 ___예요.” | 민수 / 리나 / 선생님 | مينسو يقول اسمه. | Minsu says his name.
+? 리나: “네, 민수 씨. ___.” | 반가워요 / 늦었어요 / 죄송합니다 | تردّ لينا: 반가워요. | Lina answers: 반가워요.
+# 리나처럼 말해요 | نتكلم مثل لينا | Let's talk like Lina
+rule | إذا لم تفهم فقل: 잘 모르겠어요. واطلب الإعادة: 한 번 더 말해 주세요. | If you don't understand: 잘 모르겠어요. To hear it again: 한 번 더 말해 주세요.
+rule | نطلب بأدب بـ 주세요: 천천히 말해 주세요. | We ask politely with 주세요: 천천히 말해 주세요.
+rule | لنسأل عن كلمة: 이거는 한국어로 뭐예요? | To ask for a word: 이거는 한국어로 뭐예요?
+- 알겠어요. | فهمتُ. | I understand.
+- 잘 모르겠어요. | لا أعرف، لم أفهم. | I don't know, I don't understand.
+- 한 번 더 말해 주세요. | قلها مرة أخرى من فضلك. | Please say it once more.
+- 한국어로 뭐예요? | ما هو بالكورية؟ | What is it in Korean?
+> 천천히 다시 말해 주세요. | قلها مرة أخرى ببطء من فضلك. | Please say it again, slowly.
+> 이거는 한국어로 뭐예요? | ما هذا بالكورية؟ | What is this in Korean?
+? 선생님, 잘 ___. 다시 말해 주세요. | 모르겠어요 / 알겠어요 / 반가워요 | نطلب الإعادة لأننا لم نفهم. | We ask again because we don't understand.
+? 네, ___. 감사합니다. | 알겠어요 / 모르겠어요 / 늦었어요 | «نعم» والشكر: فهمت. | “Yes” and thanks: I understand.
+? 한 ___ 더 말해 주세요. | 번 / 씨 / 분은 | 한 번 = مرة واحدة. | 한 번 = one time.
+? 어서 오세요. 여기 ___. | 앉으세요 / 늦었어요 / 모르겠어요 | تفضّل بالجلوس: 앉으세요. | Please sit down: 앉으세요.
+? 이거는 ___로 뭐예요? | 한국어 / 선생님 / 친구 | بالكورية: 한국어로. | In Korean: 한국어로.
+? – 죄송합니다. 늦었어요. – 아니요, ___. | 괜찮아요 / 반가워요 / 맞아요 | نطمئن من اعتذر: 괜찮아요. | We reassure someone who says sorry: 괜찮아요.
+
+@lesson Q1 | 1과 복습 | مراجعة الوحدة 1 | Review: unit 1
+intro | مراجعة التحيات والتعارف وأول أحد عشر حرفًا. | Review of greetings, introductions and our first eleven letters.
+sum | راجعنا الوحدة 1. التالي: البلاد واللغات والأرقام، وحروف جديدة، وأول قاعدة. | Unit 1 reviewed. Next: countries, languages, numbers, new letters and our first grammar.
+words
+# 만나서 반가워요, 리나 씨 | نتعارف | Getting to know people
+rule | نعرّف بأنفسنا: 저는 …예요 أو 이에요. ونضيف 씨 لاسم غيرنا فقط. | Introduce yourself: 저는 …예요 or 이에요. 씨 goes only with other people's names.
+rule | لمن يغادر 안녕히 가세요، ولمن يبقى 안녕히 계세요. | To someone leaving 안녕히 가세요, to someone staying 안녕히 계세요.
+- 저는 누르예요. | أنا نور. | I'm Nur.
+- 잘 지내세요? | كيف حالك؟ | How are you?
+- 내일 만나요. | نلتقي غدًا. | See you tomorrow.
+- 잘 모르겠어요. | لا أعرف. | I don't know.
+> 안녕하세요, 저는 누르예요. | مرحبًا، أنا نور. | Hello, I'm Nur.
+> 이분은 제 친구예요. | هذا صديقي. | This is my friend.
+? 저는 누르___. 만나서 반가워요. | 예요 / 이에요 / 씨 | بعد حركة: 예요. | After a vowel: 예요.
+? 저는 학생___. | 이에요 / 예요 / 는요 | بعد حرف ساكن: 이에요. | After a consonant: 이에요.
+? 이분은 사라 ___예요. 제 친구예요. | 씨 / 제 / 저 | نقدّم غيرنا مع 씨. | We introduce others with 씨.
+? 선생님, ___. 늦었어요. | 죄송합니다 / 감사합니다 / 반가워요 | نعتذر عن التأخير: 죄송합니다. | We say sorry for being late: 죄송합니다.
+? 밤이에요. “어머니, 안녕히 ___.” | 주무세요 / 가세요 / 오세요 | قبل النوم: 안녕히 주무세요. | Before sleep: 안녕히 주무세요.
+? ___머니 👩 | 어 / 우 / 이 | الأم: 어머니. | The mother: 어머니.
+? 나___ 🗺️ | 라 / 무 / 이 | البلد: 나라. | The country: 나라.
+? – 이름이 ___예요? – 민수예요. | 뭐 / 저 / 씨 | نسأل عن الاسم بـ 뭐. | We ask for the name with 뭐.

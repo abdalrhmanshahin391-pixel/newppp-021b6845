@@ -1,0 +1,218 @@
+@unit 35 | أحلام وأماني | Dreams and wishes
+
+@words W1 | الأحلام والأهداف | Dreams and goals
+의지 | إرادة، عزيمة | willpower | 의지가 강한 사람은 쉽게 흔들리지 않아요. | صاحب الإرادة القوية لا يتردّد بسهولة. | People with strong willpower aren't easily shaken. | 💪
+희망 | أمل | hope | 어려울 때도 희망을 잃지 마세요. | لا تفقد الأمل حتى في الأوقات الصعبة. | Don't lose hope even in hard times. | 🌅
+자유 | حرّية، وقت حرّ | freedom | 방학은 학생에게 자유예요. | العطلة حرّية للطالب. | For a student, the holidays are freedom. | 🕊️
+용기 | شجاعة | courage | 처음 말할 때는 용기가 필요해요. | نحتاج إلى الشجاعة حين نتكلم أول مرة. | Speaking for the first time takes courage. | 🦁
+재능 | موهبة | talent | 유진 씨는 음악에 재능이 있어요. | عند يوجين موهبة في الموسيقى. | Yujin has a talent for music. | 🎻
+가능성 | احتمال، إمكانية | possibility | 이 계획은 성공할 가능성이 높아요. | احتمال نجاح هذه الخطة كبير. | This plan has a good chance of success. | 🔑
+도전 | تحدٍّ، محاولة أمر صعب | challenge | 혼자 하는 여행은 큰 도전이에요. | السفر وحدك تحدٍّ كبير. | Travelling alone is a big challenge. | 🧗
+버킷리스트 | قائمة أشياء نتمنى فعلها | bucket list | 제 버킷리스트에는 제주도 여행이 있어요. | في قائمة أمنياتي رحلة إلى جزيرة جيجو. | A trip to Jeju is on my bucket list. | 📋
+상상해요 | يتخيّل (상상하다) | imagine (상상하다) | 저는 가끔 10년 후를 상상해요. | أتخيّل أحيانًا نفسي بعد عشر سنوات. | I sometimes imagine life ten years from now. | 💭
+포기해요 | يستسلم، يترك (포기하다) | give up (포기하다) | 어떤 사람들은 너무 빨리 포기해요. | بعض الناس يستسلمون بسرعة كبيرة. | Some people give up too quickly. | 🏳️
+이루어져요 | يتحقّق (이루어지다) | come true (이루어지다) | 열심히 노력하면 꿈이 이루어져요. | إذا اجتهدت يتحقّق حلمك. | If you work hard, dreams come true. | 🌈
+간절해요 | يكون شديدًا وصادقًا (간절하다) | be earnest, deeply felt (간절하다) | 고향에 가고 싶은 마음이 간절해요. | شوقي إلى بلدي شديد. | My wish to go home is very strong. | 🙏
+* 제 {소원}은 가족과 함께 사는 것이에요. | أمنيتي أن أعيش مع عائلتي. | My wish is to live with my family.
+* 실패해도 {포기하지} 않는 사람이 멋있어요. | رائع من لا يستسلم حتى إن فشل. | People who don't give up even when they fail are great.
+* 드디어 어릴 때 꿈이 {이루어졌어요}. | تحقّق أخيرًا حلم الطفولة. | My childhood dream has finally come true.
+* {용기}를 내서 먼저 인사해 보세요. | تشجّع وسلّم أنت أولًا. | Be brave and say hello first.
+* 바다가 없는 부산은 {상상할} 수 없어요. | لا يمكن تخيّل بوسان بلا بحر. | I can't imagine Busan without the sea.
+* 하준 씨는 요리에 {재능}이 있는 것 같아요. | يبدو أن عند هاجون موهبة في الطبخ. | Hajun seems to have a talent for cooking.
+
+@lesson S1 | 일 년 내내 방학이라면 | لو كانت لي سنة حرّة | If I had a year off
+intro | سؤال يحبّه الجميع: لو كانت عندك سنة كاملة حرّة، ماذا تفعل؟ نتعلّم كيف نتكلم عن أحلامنا وكيف نشجّع من يحكي لنا حلمه. | A question everyone likes: if you had a whole year free, what would you do? We learn to talk about our dreams and to cheer on someone who tells us theirs.
+sum | السؤال: 일 년 내내 방학이라면 뭐 하고 싶어요? والتشجيع: 할 수 있을 거예요. 응원할게요. | The question: 일 년 내내 방학이라면 뭐 하고 싶어요? Encouragement: 할 수 있을 거예요. 응원할게요.
+# 뭐 하고 싶어요? | ماذا تودّ أن تفعل؟ | What would you like to do?
+rule | نتخيّل بـ -(이)라면 بعد الاسم: 일 년 내내 방학이라면 = لو كانت السنة كلها عطلة. | Imagine with -(이)라면 after a noun: 일 년 내내 방학이라면 = if it were holidays all year.
+rule | نرتّب أحلامنا: 먼저… 그다음에… 마지막으로…. | Put your dreams in order: 먼저… 그다음에… 마지막으로….
+rule | نذكر السبب بـ -아서/어서: 바다가 좋아서 부산에 살고 싶어요. | Give the reason with -아서/어서: 바다가 좋아서 부산에 살고 싶어요.
+- 세계 여행을 하고 싶어요. | أودّ أن أسافر حول العالم. | I'd like to travel round the world.
+- 책을 한 권 쓰고 싶어요. | أودّ أن أكتب كتابًا. | I'd like to write a book.
+- 시골에서 살아 보고 싶어요. | أودّ أن أجرّب العيش في الريف. | I'd like to try living in the country.
+- 아무 계획도 없어요. | ليس عندي أي خطة. | I have no plans at all.
+- 생각만 해도 좋아요. | مجرد التفكير فيه يسعدني. | Just thinking of it makes me happy.
+> 저는 먼저 제주도에서 한 달 살고 싶어요. | أودّ أولًا أن أعيش شهرًا في جيجو. | First I'd like to live in Jeju for a month.
+> 그다음에 작은 카페를 열고 싶어요. | وبعد ذلك أودّ أن أفتح مقهى صغيرًا. | After that I'd like to open a small café.
+? 일 년 내내 방학___ 뭐 하고 싶어요? | 이라면 / 라면 / 다면 | 방학 اسم ينتهي بحرف ساكن: 이라면. | 방학 is a noun ending in a consonant: 이라면.
+? 저는 시골에서 한번 살아 보___ 싶어요. | 고 / 지 / 러 | الرغبة: -고 싶어요. | A wish: -고 싶어요.
+? 먼저 책을 쓰고, ___ 세계 여행을 할 거예요. | 그다음에 / 그렇지만 / 왜냐하면 | الخطوة الثانية: 그다음에. | The second step: 그다음에.
+? 바다가 ___ 부산에서 살고 싶어요. | 좋아서 / 좋지만 / 좋으려고 | هذا هو السبب: -아서. | This is the reason: -아서.
+? 제주도 여행은 생각만 ___ 기분이 좋아요. | 해도 / 하러 / 하려고 | العبارة: 생각만 해도 = بمجرد التفكير. | The phrase is 생각만 해도, just thinking of it.
+? 저는 아무 계획도 ___. 그냥 쉬고 싶어요. | 없어요 / 있어요 / 많아요 | مع 아무…도 يأتي النفي. | 아무…도 goes with a negative.
+# 응원할게요! | أنا معك وأشجّعك | I'm rooting for you!
+rule | نشجّع بـ -(으)ㄹ 수 있을 거예요: 꼭 할 수 있을 거예요. | Encourage with -(으)ㄹ 수 있을 거예요: 꼭 할 수 있을 거예요.
+rule | نعد بالتشجيع: 응원할게요. ونقول لمن تعب: 힘내세요. | Promise your support: 응원할게요. To someone who is tired: 힘내세요.
+rule | نسأل عن الحلم بلطف: 어떤 꿈이 있으세요? | Ask about a dream politely: 어떤 꿈이 있으세요?
+- 정말 멋진 꿈이네요! | يا له من حلم رائع! | What a wonderful dream!
+- 꼭 할 수 있을 거예요. | ستقدر على ذلك بالتأكيد. | I'm sure you can do it.
+- 응원할게요. | سأشجّعك. | I'll be cheering for you.
+- 힘내세요! | تشجّع! | Keep your spirits up!
+- 늦지 않았어요. | لم يفت الأوان. | It's not too late.
+> 유진 씨는 꼭 할 수 있을 거예요. | ستقدرين على ذلك بالتأكيد يا يوجين. | Yujin, I'm sure you can do it.
+> 어려워도 포기하지 말고 힘내세요. | لا تستسلم وإن كان صعبًا، وتشجّع. | Don't give up even if it's hard. Keep going!
+? – 작가가 되고 싶어요. – 정말 멋진 ___이네요! | 꿈 / 잠 / 밤 | هذا حلم: 꿈. | That is a dream: 꿈.
+? – 시험이 걱정돼요. – 열심히 했으니까 잘할 수 ___ 거예요. | 있을 / 없을 / 않을 | نطمئنه: 할 수 있을 거예요. | We reassure: 할 수 있을 거예요.
+? 저는 항상 리나 씨를 ___. | 응원할게요 / 포기할게요 / 거절할게요 | نعد بالتشجيع: 응원할게요. | We promise support: 응원할게요.
+? – 너무 힘들어서 그만두고 싶어요. – 포기하지 ___! | 마세요 / 않으세요 / 못하세요 | نطلب ألّا يفعل: -지 마세요. | Asking someone not to: -지 마세요.
+? – 서른 살인데 대학교에 가고 싶어요. – 아직 ___ 않았어요. 해 보세요! | 늦지 / 이르지 / 가깝지 | لم يفت الأوان: 늦지 않았어요. | It isn't too late: 늦지 않았어요.
+? – 요즘 일이 너무 많아서 힘들어요. – ___! 곧 휴가예요. | 힘내세요 / 축하해요 / 실례해요 | نشجّع المتعب: 힘내세요. | Cheer up someone tired: 힘내세요.
+
+@words W2 | التطوّع في الخارج وتغيير الحياة | Volunteering abroad and a new life
+해외 봉사 | تطوّع في الخارج | volunteering abroad | 여름 방학에 해외 봉사를 다녀왔어요. | تطوّعت في الخارج في العطلة الصيفية. | I volunteered abroad in the summer holidays. | 🌍
+보람 | الرضا عن عمل مفيد | feeling that something was worthwhile | 아이들을 가르치면서 보람을 느꼈어요. | شعرت بقيمة عملي وأنا أعلّم الأطفال. | Teaching the children felt truly worthwhile. | 🌻
+현지인 | من أهل البلد | local person | 그 식당은 현지인에게도 인기가 많아요. | ذلك المطعم محبوب عند أهل البلد أيضًا. | That restaurant is popular with local people too. | 🧑‍🌾
+인생 | حياة الإنسان، العمر | life (as a whole) | 그 여행이 제 인생을 바꿨어요. | غيّرت تلك الرحلة حياتي. | That trip changed my life. | 🛤️
+새 출발 | بداية جديدة | fresh start | 이번 이사는 저에게 새 출발이에요. | هذا الانتقال بداية جديدة لي. | This move is a fresh start for me. | 🚀
+전환점 | نقطة تحوّل | turning point | 유학은 제 삶의 전환점이었어요. | كانت الدراسة في الخارج نقطة تحوّل في حياتي. | Studying abroad was the turning point of my life. | ↩️
+결심해요 | يعزم على أمر (결심하다) | make up one's mind (결심하다) | 새해가 되면 모두 운동을 결심해요. | في السنة الجديدة يعزم الجميع على الرياضة. | At New Year everyone resolves to exercise. | ✊
+적응해요 | يتأقلم (적응하다) | adapt, settle in (적응하다) | 아이들은 새 학교에 빨리 적응해요. | يتأقلم الأطفال بسرعة مع المدرسة الجديدة. | Children settle in quickly at a new school. | 🌱
+낯설어요 | يكون غريبًا غير مألوف (낯설다) | be unfamiliar, feel strange (낯설다) | 처음 온 도시라서 모든 것이 낯설어요. | كل شيء غريب عليّ لأنني جديد في المدينة. | Everything feels strange because I'm new to the city. | 🧭
+휴학해요 | يوقف دراسته مؤقتًا (휴학하다) | take time off from university (휴학하다) | 군대에 가는 학생들은 보통 휴학해요. | عادةً يوقف الطلاب دراستهم للخدمة العسكرية. | Students usually take time off to do military service. | ⏸️
+참가해요 | يشارك (في نشاط) (참가하다) | take part (참가하다) | 매년 말하기 대회에 많은 학생이 참가해요. | يشارك طلاب كثيرون كل سنة في مسابقة التحدّث. | Many students take part in the speech contest every year. | 🏆
+귀국해요 | يعود إلى بلده (귀국하다) | return to one's country (귀국하다) | 오마르 씨는 다음 달에 귀국해요. | يعود عمر إلى بلده الشهر القادم. | Omar goes back to his country next month. | 🛬
+* 처음에는 {낯설었지만} 이제는 이 동네가 편해요. | كان الحيّ غريبًا في البداية لكنني الآن مرتاح فيه. | It felt strange at first, but now I'm at home in this area.
+* 저는 한 학기 {휴학하고} 여행을 하기로 했어요. | قرّرت أن أوقف الدراسة فصلًا وأسافر. | I decided to take a semester off and travel.
+* 남을 도와주면 {보람}을 느낄 수 있어요. | تشعر بقيمة ما تفعل حين تساعد الآخرين. | Helping others makes you feel it was worthwhile.
+* 사라 씨는 한국 생활에 잘 {적응했어요}. | تأقلمت سارة جيدًا مع الحياة في كوريا. | Sara has adapted well to life in Korea.
+* {현지인}처럼 시장에서 아침을 먹어 봤어요. | جرّبت الفطور في السوق مثل أهل البلد. | I tried having breakfast in the market like a local.
+* 회사를 그만두고 {새 출발}을 하고 싶어요. | أودّ أن أترك الشركة وأبدأ بداية جديدة. | I want to quit my company and make a fresh start.
+
+@lesson G1 | -(으)면 좋겠다·-았으면 하다 | أتمنى لو | I wish, I'd like it if
+intro | «أتمنى لو» بالكورية: نقول الشرط أولًا ثم «سيكون جميلًا». ونتعلّم أيضًا كيف نطلب شيئًا بلطف كأنه أمنية. | “I wish” in Korean: say the condition first and then “it would be nice”. We also learn to ask for something gently, as if it were a wish.
+sum | أمنية: 비가 안 오면 좋겠어요، 언니가 있었으면 좋겠어요. طلب لطيف: 회의를 내일 했으면 해요. | A wish: 비가 안 오면 좋겠어요, 언니가 있었으면 좋겠어요. A gentle request: 회의를 내일 했으면 해요.
+# 비가 안 오면 좋겠어요 | أتمنى ألّا تمطر | I hope it doesn't rain
+rule | -(으)면 좋겠어요 = أتمنى، حرفيًا «إذا… سيكون جميلًا»: 봄이 빨리 오면 좋겠어요. | -(으)면 좋겠어요 = I wish, literally “if…, it would be nice”: 봄이 빨리 오면 좋겠어요.
+rule | بعد حركة أو ㄹ نضيف 면، وبعد حرف ساكن 으면: 살면، 많으면. | After a vowel or ㄹ add 면, after another consonant 으면: 살면, 많으면.
+rule | مع الاسم: (이)면 좋겠어요: 내일이 휴일이면 좋겠어요. | With a noun: (이)면 좋겠어요: 내일이 휴일이면 좋겠어요.
+- 시간이 많으면 좋겠어요. | أتمنى لو كان عندي وقت كثير. | I wish I had lots of time.
+- 빨리 나으면 좋겠어요. | أتمنى أن تتحسّن بسرعة. | I hope you get well soon.
+- 비가 안 오면 좋겠어요. | أتمنى ألّا تمطر. | I hope it doesn't rain.
+- 선물이 책이면 좋겠어요. | أتمنى أن تكون الهدية كتابًا. | I hope the present is a book.
+- 어떻게 하면 좋겠어요? | ما الأفضل أن نفعل؟ | What do you think we should do?
+> 이번 겨울에는 눈이 많이 오면 좋겠어요. | أتمنى أن ينزل ثلج كثير هذا الشتاء. | I hope it snows a lot this winter.
+> 저는 바다 근처에 살면 좋겠어요. | أتمنى لو أسكن قرب البحر. | I wish I lived near the sea.
+? 내일 소풍을 가요. 비가 안 ___ 좋겠어요. | 오면 / 오려고 / 오지만 | الأمنية: -(으)면 좋겠어요. | A wish: -(으)면 좋겠어요.
+? 방이 조금 더 넓___ 좋겠어요. | 으면 / 면 / 으러 | بعد حرف ساكن: 으면. | After a consonant: 으면.
+? 저도 이 동네에 ___ 좋겠어요. | 살면 / 살으면 / 살아면 | بعد ㄹ نضيف 면 مباشرة: 살면. | After ㄹ add 면 directly: 살면.
+? 오늘이 금요일이___ 좋겠어요. | 면 / 으면 / 지만 | مع الاسم: (이)면. | With a noun: (이)면.
+? 감기에 걸렸어요? 빨리 나으면 ___. | 좋겠어요 / 좋았어요 / 좋아졌어요 | نتمنى الشفاء: 좋겠어요. | We hope for a recovery: 좋겠어요.
+? “시간이 많으면 좋겠어요.” 이 사람은 지금 ___. | 바빠요 / 한가해요 / 시간이 많아요 | يتمنى الوقت لأنه لا يملكه. | He wishes for time because he has none.
+# 언니가 있었으면 좋겠어요 | ليت لي أختًا | I wish I had a sister
+rule | -았으면/었으면 좋겠어요 = أمنية أقوى، لشيء بعيد عن الواقع: 언니가 있었으면 좋겠어요. | -았으면/었으면 좋겠어요 = a stronger wish, for something far from reality: 언니가 있었으면 좋겠어요.
+rule | الصيغة ماضية لكن المعنى عن الآن أو المستقبل، مثل «ليتني كنت» بالعربية. | The form is past but the meaning is now or later, like “I wish I were” in English.
+rule | -았으면/었으면 해요 = طلب لطيف في العمل: 내일 만났으면 해요. | -았으면/었으면 해요 = a gentle request, good at work: 내일 만났으면 해요.
+- 키가 좀 더 컸으면 좋겠어요. | ليتني أطول قليلًا. | I wish I were a bit taller.
+- 여기가 제 방이었으면 좋겠어요. | ليت هذه غرفتي. | I wish this were my room.
+- 같이 갔으면 좋겠어요. | أتمنى أن نذهب معًا. | I'd love us to go together.
+- 조금 일찍 왔으면 해요. | أودّ أن تأتوا أبكر قليلًا. | I'd like you to come a little earlier.
+- 다시 한번 생각해 봤으면 해요. | أرجو أن تفكّر مرة أخرى. | I'd like you to think it over again.
+> 저도 언니가 한 명 있었으면 좋겠어요. | ليت لي أختًا كبرى أنا أيضًا. | I wish I had an older sister too.
+> 회의를 내일 오전에 했으면 해요. | أودّ أن نعقد الاجتماع صباح الغد. | I'd like to hold the meeting tomorrow morning.
+? 저는 혼자 커서 외로웠어요. 동생이 ___ 좋겠어요. | 있었으면 / 있었지만 / 있었고 | أمنية بعيدة عن الواقع: -었으면 좋겠어요. | A wish far from reality: -었으면 좋겠어요.
+? 키가 조금 더 ___ 좋겠어요. | 컸으면 / 크었으면 / 큰으면 | «크다 ← 컸으면». | «크다 → 컸으면».
+? 이 일을 유진 씨가 맡아 줬___ 해요. | 으면 / 으러 / 으니까 | طلب لطيف: -았으면/었으면 해요. | A gentle request: -았으면/었으면 해요.
+? “눈이 왔으면 좋겠어요.” 지금 눈이 ___. | 안 와요 / 와요 / 많이 쌓였어요 | نتمنى ما ليس موجودًا الآن. | We wish for what isn't there now.
+? 부장님, 이 서류를 오늘 안에 봐 주셨으면 ___. | 합니다 / 갑니다 / 옵니다 | طلب لطيف في العمل: -았으면 합니다. | A gentle request at work: -았으면 합니다.
+? 이 집이 우리 집___ 좋겠어요. | 이었으면 / 였으면 / 았으면 | اسم ينتهي بحرف ساكن: 이었으면. | A noun ending in a consonant: 이었으면.
+
+@lesson G2 | -기를 바라다·-다면 | أرجو أن، لو | I hope that, if only
+intro | حين نهنّئ أو نكتب بطاقة نقول «أرجو أن»: -기를 바랍니다. وحين نتخيّل شيئًا غير حقيقي نقول «لو»: -다면. | In cards and good wishes we say “I hope that…”: -기를 바랍니다. To picture something that isn't real we say “if”: -다면.
+sum | الرجاء: 건강하시기를 바랍니다. التخيّل: 시간이 많다면، 돈이 생긴다면، 제가 새라면. | A hope: 건강하시기를 바랍니다. Imagining: 시간이 많다면, 돈이 생긴다면, 제가 새라면.
+# 건강하시기를 바랍니다 | أرجو لك الصحة | I wish you good health
+rule | -기를 바라다 = أرجو أن، ونكتبها في البطاقات والرسائل: 행복하시기를 바랍니다. | -기를 바라다 = I hope that, common in cards and letters: 행복하시기를 바랍니다.
+rule | تلتصق -기 بجذر الفعل، ومع الاحترام -시기: 건강하시기를. | -기 goes onto the verb stem, and -시기 when we show respect: 건강하시기를.
+rule | الصيغة الصحيحة كتابةً 바라요. كثيرون يقولون 바래요 لكنها غير معتمدة. | The correct spelling is 바라요. Many people say 바래요, but it is not standard.
+- 합격하기를 바라요. | أرجو أن تنجح. | I hope you pass.
+- 빨리 나으시기를 바랍니다. | أرجو لك الشفاء العاجل. | I wish you a speedy recovery.
+- 모든 일이 잘되기를 바랍니다. | أرجو أن تسير كل أمورك على خير. | I hope everything goes well.
+- 즐거운 여행이 되기를 바랍니다. | أرجو لكم رحلة ممتعة. | I hope you have a pleasant trip.
+- 새해에도 건강하시기를 바랍니다. | أرجو لك الصحة في السنة الجديدة. | I wish you good health in the new year.
+> 두 분이 오래오래 행복하시기를 바랍니다. | أرجو لكما السعادة طول العمر. | I wish you both lasting happiness.
+> 이번 시험에 꼭 합격하기를 바라요. | أرجو أن تنجح في هذا الامتحان. | I really hope you pass this exam.
+? 할머니께서 빨리 나으시___ 바랍니다. | 기를 / 기에 / 기로 | العبارة: -기를 바라다. | The pattern is -기를 바라다.
+? 새 가게가 잘되기를 ___. | 바랍니다 / 봅니다 / 줍니다 | الرجاء للآخرين: 바랍니다. | Hoping for others: 바랍니다.
+? 맞는 맞춤법은 “성공하기를 ___”예요. | 바라요 / 바래요 / 발라요 | الصيغة المعتمدة: 바라요 من 바라다. | The standard form is 바라요, from 바라다.
+? 할아버지께서 오래오래 ___ 바라요. | 사시기를 / 살으시기를 / 사시는 | 살다 مع الاحترام: 사시기를. | 살다 with respect: 사시기를.
+? 결혼식에서: “두 분, 늘 ___ 바랍니다.” | 행복하시기를 / 졸업하시기를 / 귀국하시기를 | نتمنى السعادة للعروسين. | We wish the couple happiness.
+? 공항에서: “즐거운 여행이 ___ 바랍니다.” | 되기를 / 돼기를 / 되가를 | الجذر 되 مع -기: 되기. | The stem 되 with -기: 되기.
+# 시간이 많다면 | لو كان عندي وقت كثير | If I had plenty of time
+rule | الصفة + 다면، والفعل + ㄴ다면/는다면: 많다면، 간다면، 먹는다면. | Adjective + 다면, verb + ㄴ다면/는다면: 많다면, 간다면, 먹는다면.
+rule | الاسم + (이)라면: 제가 새라면، 제가 선생님이라면. | Noun + (이)라면: 제가 새라면, 제가 선생님이라면.
+rule | -(으)면 شرط عادي، أما -다면 فللتخيّل ولما يصعب تحقّقه. | -(으)면 is an ordinary “if”; -다면 pictures something unreal or unlikely.
+- 돈이 많다면 | لو كان عندي مال كثير | if I had a lot of money
+- 과거로 돌아간다면 | لو عدتُ إلى الماضي | if I went back to the past
+- 하루만 남는다면 | لو بقي يوم واحد فقط | if only one day were left
+- 제가 의사라면 | لو كنتُ طبيبًا | if I were a doctor
+- 그게 사실이라면 | لو كان ذلك صحيحًا | if that were true
+> 제가 새라면 고향까지 날아갈 거예요. | لو كنت طائرًا لطرت إلى بلدي. | If I were a bird, I'd fly all the way home.
+> 시간이 많다면 세계 여행을 하고 싶어요. | لو كان عندي وقت كثير لسافرت حول العالم. | If I had plenty of time, I'd like to travel the world.
+? 제가 가수___ 이 노래를 부르고 싶어요. | 라면 / 이라면 / 다면 | اسم ينتهي بحركة: 라면. | A noun ending in a vowel: 라면.
+? 시간이 ___ 피아노를 배우고 싶어요. | 많다면 / 많는다면 / 많이라면 | صفة + 다면: 많다면. | Adjective + 다면: 많다면.
+? 갑자기 천만 원이 ___ 뭐 할 거예요? | 생긴다면 / 생기다면 / 생기는다면 | فعل بعد حركة: ㄴ다면. | Verb after a vowel: ㄴ다면.
+? 제가 선생님___ 숙제를 안 낼 거예요. | 이라면 / 라면 / 다면 | اسم ينتهي بحرف ساكن: 이라면. | A noun ending in a consonant: 이라면.
+? 한국에 다시 간다면 ___. | 부산에 가 보고 싶어요 / 부산에 갔어요 / 부산이었어요 | بعد التخيّل نقول ما نودّ أن نفعل. | After imagining, say what you would like to do.
+? 매일 김밥만 먹___ 어떨까요? | 는다면 / ㄴ다면 / 다면 | فعل بعد حرف ساكن: 는다면. | Verb after a consonant: 는다면.
+
+@lesson R1 | 오래된 카메라 3: 파란 문 | الكاميرا القديمة 3: الباب الأزرق | The old camera 3: The blue door
+intro | أظهرت سورا الصور الخمس من الفيلم القديم. ويذهب كريم معها الآن إلى مكان الصورة الأولى: منارة بارامهانغ. | Sora has developed the five photos from the old film. Now she and Karim go to the place in the first one: the lighthouse of Baramhang.
+sum | باب المنارة في الصورة أزرق وهو اليوم أبيض. من التقط الصورة؟ ومن القادم من داخل المنارة؟ | In the photo the lighthouse door is blue; today it is white. Who took the photo? And who is coming out of the lighthouse?
+# 등대 앞에서 | أمام المنارة | In front of the lighthouse
+rule | ابحث في النص عن الأمنية: -(으)면 좋겠다، وعن التخيّل: -(이)라면. | Look for a wish with -(으)면 좋겠다 and for imagining with -(이)라면.
+- 언덕 | تلّة | hill
+- 페인트 | دهان | paint
+- 벗겨지다 | يتقشّر | to peel off
+- 발소리 | صوت خطوات | footsteps
+> 바람이 많이 부는 아침, 카림과 소라는 언덕 위의 등대로 올라갔다. | في صباح شديد الريح صعد كريم وسورا إلى المنارة فوق التلّة. | One windy morning Karim and Sora walked up to the lighthouse on the hill.
+> 카림은 첫 번째 사진을 꺼내서 등대와 비교했다. “이상해요. 문 색깔이 달라요.” | أخرج كريم الصورة الأولى وقارنها بالمنارة. «غريب! لون الباب مختلف». | Karim compared the first photo with the lighthouse. “Strange. The door is another colour.”
+> 사진 속의 문은 바다처럼 파란색이었다. 그런데 지금은 하얀색이었다. | كان الباب في الصورة أزرق كالبحر، أما الآن فهو أبيض. | In the photo the door was as blue as the sea. But now it was white.
+> 소라가 문을 자세히 봤다. 페인트가 벗겨진 곳에 파란색이 조금 남아 있었다. | نظرت سورا إلى الباب عن قرب. حيث تقشّر الدهان بقي قليل من الأزرق. | Sora looked closely. Where the paint had peeled off, a little blue was left.
+> “이 사진을 누가 찍었는지 알면 정말 좋겠어요. 제가 그 사람이라면 카메라를 다시 찾고 싶을 거예요.” | «ليتني أعرف من التقط هذه الصورة. لو كنت مكانه لأردت أن أستعيد الكاميرا». | “I wish I knew who took this. If I were that person, I'd want my camera back.”
+> 그때 등대 안에서 무거운 발소리가 들렸다. 그리고 하얀 문이 천천히 열렸다. | عندها سُمعت خطوات ثقيلة داخل المنارة، وانفتح الباب الأبيض ببطء. | Just then heavy footsteps sounded in the lighthouse, and the white door slowly opened.
+? 등대는 ___ 위에 있었다. | 언덕 / 다리 / 지붕 | في النص: 언덕 위의 등대. | In the text: 언덕 위의 등대.
+? 사진 속의 문은 ___이었다. | 파란색 / 하얀색 / 노란색 | في النص: 바다처럼 파란색. | In the text: 바다처럼 파란색.
+? 지금 등대의 문은 ___이다. | 하얀색 / 초록색 / 빨간색 | في النص: 지금은 하얀색이었다. | In the text: 지금은 하얀색이었다.
+? 페인트가 벗겨진 곳에 ___이 남아 있었다. | 파란색 / 검은색 / 이름 | في النص: 파란색이 조금 남아 있었다. | In the text: 파란색이 조금 남아 있었다.
+? “이 사진을 ___ 알면 정말 좋겠어요.” | 누가 찍었는지 / 얼마에 팔았는지 / 어디에 버렸는지 | في النص: 누가 찍었는지 알면 좋겠어요. | In the text: 누가 찍었는지 알면 좋겠어요.
+? 마지막에 등대 안에서 ___가 들렸다. | 발소리 / 노랫소리 / 전화 소리 | في النص: 무거운 발소리가 들렸다. | In the text: 무거운 발소리가 들렸다.
+# 말의 뿌리: 원·망·미·래 | جذور الكلمات | Word roots
+rule | المستقبل بالكورية 미래: 미 (لم… بعد) + 래 (يأتي) = ما لم يأتِ بعد. | The future is 미래: 미 (not yet) + 래 (come) = what hasn't come yet.
+rule | 망 فيها النظر والرجاء: 희망 أمل، و 실망 خيبة أمل. | 망 is about looking and hoping: 희망 is hope, 실망 is disappointment.
+= 원 | رغبة: 소원، 지원 | wish: 소원, 지원
+= 망 | رجاء، نظر بعيد: 희망، 전망 | hope, look out: 희망, 전망
+= 미 | لم يحدث بعد: 미래، 미혼 | not yet: 미래, 미혼
+= 래 | يأتي: 미래، 외래어 | come: 미래, 외래어
+- 전망 | منظر من مكان عالٍ، توقّعات | view, outlook
+- 실망 | خيبة أمل | disappointment
+- 미혼 | غير متزوّج | unmarried
+- 장래 | المستقبل (لشخص) | one's future
+> 이 호텔은 바다 전망이 아주 좋아요. | منظر البحر من هذا الفندق جميل جدًا. | This hotel has a very good sea view.
+> 제 장래 희망은 의사가 되는 거예요. | أتمنى أن أصير طبيبًا في المستقبل. | My hope for the future is to be a doctor.
+? 이 방은 ___이 좋아서 산이 다 보여요. | 전망 / 실망 / 소원 | منظر من النافذة: 전망. | What you see from the window: 전망.
+? 영화가 재미없어서 ___을 했어요. | 실망 / 희망 / 전망 | خيبة أمل: 실망. | A disappointment: 실망.
+? 우리 형은 아직 결혼을 안 했어요. ___이에요. | 미혼 / 미래 / 신혼 | لم يتزوّج بعد: 미혼. | Not married yet: 미혼.
+? “미래”의 “래”는 ___는 뜻이에요. | 온다 / 간다 / 쉰다 | 래 = يأتي. | 래 = come.
+? “희망”과 “실망”에 모두 있는 글자는 “___”이에요. | 망 / 희 / 실 | الجذر المشترك: 망. | The shared root is 망.
+? 어릴 때 제 ___ 희망은 가수였어요. | 장래 / 미혼 / 전망 | ما نتمنى أن نصيره: 장래 희망. | What you hope to become: 장래 희망.
+
+@lesson Q1 | 35과 복습 | مراجعة الوحدة 35 | Review: unit 35
+intro | مراجعة الأحلام والتطوّع، والأماني بـ -(으)면 좋겠다 و -기를 바라다، والتخيّل بـ -다면. | Review of dreams and volunteering, wishes with -(으)면 좋겠다 and -기를 바라다, and imagining with -다면.
+sum | راجعنا الوحدة 35. التالي: المشاعر والعلاقات، وكيف نقول «بفضل» و«بسبب». | Unit 35 reviewed. Next: feelings and relationships, and how to say “thanks to” and “because of”.
+words
+# 꿈이 이루어지면 좋겠어요 | أتمنى أن يتحقّق الحلم | I hope the dream comes true
+rule | نتمنى لأنفسنا أو لغيرنا: -(으)면 좋겠어요. وفي البطاقات: -기를 바랍니다. | For any wish: -(으)면 좋겠어요. In cards and letters: -기를 바랍니다.
+rule | نتخيّل: صفة + 다면، فعل + ㄴ다면/는다면، اسم + (이)라면. | Imagining: adjective + 다면, verb + ㄴ다면/는다면, noun + (이)라면.
+- 시험이 쉬웠으면 좋겠어요. | أتمنى أن يكون الامتحان سهلًا. | I hope the exam is easy.
+- 건강하시기를 바랍니다. | أرجو لك الصحة. | I wish you good health.
+- 제가 의사라면 | لو كنت طبيبًا | if I were a doctor
+- 응원할게요! | سأشجّعك! | I'm rooting for you!
+> 내년에는 한국에서 공부했으면 좋겠어요. | أتمنى أن أدرس في كوريا السنة القادمة. | I hope I can study in Korea next year.
+> 다시 태어난다면 화가가 되고 싶어요. | لو وُلدت من جديد لأردت أن أكون رسّامًا. | If I were born again, I'd like to be a painter.
+? 새 이웃이 조용한 사람이___ 좋겠어요. | 면 / 으면 / 지만 | اسم + (이)면 좋겠어요. | Noun + (이)면 좋겠어요.
+? 모든 일이 잘되기를 ___. | 바랍니다 / 바램니다 / 바릅니다 | الفعل 바라다: 바랍니다. | The verb is 바라다: 바랍니다.
+? 제가 부자___ 큰 도서관을 지을 거예요. | 라면 / 이라면 / 다면 | اسم ينتهي بحركة: 라면. | A noun ending in a vowel: 라면.
+? 새로운 곳에서 살면 ___ 데 시간이 걸려요. | 적응하는 / 귀국하는 / 포기하는 | التأقلم يحتاج إلى وقت: 적응하다. | Settling in takes time: 적응하다.
+? 아이들을 도와주고 큰 ___을 느꼈어요. | 보람 / 재능 / 전환점 | الرضا عن عمل مفيد: 보람. | The joy of useful work: 보람.
+? 세 번 떨어졌지만 ___ 않고 다시 시험을 봤어요. | 포기하지 / 도전하지 / 참가하지 | لم يستسلم: 포기하지 않다. | He didn't give up: 포기하지 않다.
+? 처음 가는 나라는 모든 것이 ___. | 낯설어요 / 간절해요 / 이루어져요 | غير مألوف: 낯설다. | Unfamiliar: 낯설다.
+? 비행기가 무서워요. 하지만 ___를 내서 탈 거예요. | 용기 / 소원 / 자유 | نتشجّع: 용기를 내다. | To pluck up courage: 용기를 내다.

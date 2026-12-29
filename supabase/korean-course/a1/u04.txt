@@ -1,0 +1,237 @@
+@unit 4 | الأشياء من حولي | Things around me
+
+@words W1 | في الصف وفي الحقيبة | In class and in my bag
+책 | كتاب | book | 이거는 한국어 책이에요. | هذا كتاب اللغة الكورية. | This is a Korean book. | 📕
+공책 | دفتر | notebook | 제 공책은 여기 있어요. | دفتري هنا. | My notebook is here. | 📓
+연필 | قلم رصاص | pencil | 연필이 두 개 있어요. | عندي قلما رصاص. | I have two pencils. | ✏️
+볼펜 | قلم حبر جاف | ballpoint pen | 사라 씨, 볼펜이 있어요? | هل عندك قلم حبر يا سارة؟ | Do you have a pen, Sara? | 🖊️
+지우개 | ممحاة | eraser | 저는 지우개가 없어요. | ليس عندي ممحاة. | I don't have an eraser. | 🧽
+가방 | حقيبة | bag | 저거는 제 가방이에요. | تلك حقيبتي. | That is my bag. | 🎒
+지갑 | محفظة | wallet | 이거는 아버지 지갑이에요. | هذه محفظة أبي. | This is my father's wallet. | 👛
+열쇠 | مفتاح | key | 우리 집 열쇠가 없어요. | مفتاح بيتنا ليس معي. | I don't have the key to our house. | 🔑
+우산 | مظلة | umbrella | 민수 씨, 우산이 있어요? | هل عندك مظلة يا مينسو؟ | Do you have an umbrella, Minsu? | ☂️
+안경 | نظّارة | glasses | 이거는 할머니 안경이에요. | هذه نظّارة جدتي. | These are my grandmother's glasses. | 👓
+사전 | قاموس | dictionary | 이거는 영어 사전이에요. | هذا قاموس إنجليزي. | This is an English dictionary. | 📖
+칠판 | سبّورة، لوح | board, blackboard | 저거는 우리 교실 칠판이에요. | تلك سبّورة صفّنا. | That is our classroom board. | 🧑‍🏫
+* 제 {가방}에 책하고 공책이 있어요. | في حقيبتي كتاب ودفتر. | There is a book and a notebook in my bag.
+* 이 {우산}은 유진 씨 거예요. | هذه المظلة ليوجين. | This umbrella is Yujin's.
+* 이거는 연필이 아니에요. {볼펜}이에요. | هذا ليس قلم رصاص. هو قلم حبر. | This isn't a pencil. It's a pen.
+* {열쇠}는 여기 있어요, 선생님. | المفتاح هنا يا أستاذ. | The key is here, teacher.
+* 제 {안경}이 없어요. | نظّارتي ليست هنا. | My glasses are gone.
+* 저는 아랍어 {사전}이 하나 있어요. | عندي قاموس عربي واحد. | I have one Arabic dictionary.
+
+@lesson S1 | 이게 뭐예요? | ما هذا؟ | What is this?
+intro | نشير إلى الشيء ونسأل عن اسمه، ثم عن لونه. بهذين السؤالين نتعلّم كلمات جديدة من أي كوري. | We point at a thing and ask what it is, then what colour it is. With these two questions you can learn new words from any Korean.
+sum | ما هذا؟ 이게 뭐예요? وما لونه؟ 무슨 색이에요? والألوان تنتهي بـ 색: 빨간색، 파란색. | What is this? 이게 뭐예요? What colour? 무슨 색이에요? Colours end in 색: 빨간색, 파란색.
+# 이게 뭐예요? | نسأل عن الشيء | Asking what it is
+rule | نشير إلى شيء قريب منا ونسأل: 이게 뭐예요? | Point at something near you and ask: 이게 뭐예요?
+rule | الجواب اسم الشيء مع 이에요 أو 예요: 책이에요، 열쇠예요. | The answer is the thing with 이에요 or 예요: 책이에요, 열쇠예요.
+rule | لنسأل عن الاسم الكوري: 이게 한국어로 뭐예요? | To ask for the Korean word: 이게 한국어로 뭐예요?
+- 이게 뭐예요? | ما هذا؟ | What is this?
+- 사전이에요. | هذا قاموس. | It's a dictionary.
+- 지우개예요. | هذه ممحاة. | It's an eraser.
+- 이게 한국어로 뭐예요? | ما اسم هذا بالكورية؟ | What is this in Korean?
+- 사전이 아니에요. | هذا ليس قاموسًا. | It isn't a dictionary.
+> 이거는 한국어 사전이에요. | هذا قاموس كوري. | This is a Korean dictionary.
+> 이거는 제 볼펜이 아니에요. | هذا ليس قلمي. | This is not my pen.
+? – 이게 ___예요? – 사전이에요. | 뭐 / 누구 / 어디 | نسأل عن الشيء بـ 뭐 = ماذا. | We ask about a thing with 뭐 = what.
+? – 이게 뭐예요? – 연필___. | 이에요 / 예요 / 은 | آخر 연필 حرف ساكن: 이에요. | 연필 ends in a consonant: 이에요.
+? – 이게 뭐예요? – 열쇠___. | 예요 / 이에요 / 는 | آخر 열쇠 حركة: 예요. | 열쇠 ends in a vowel: 예요.
+? 선생님, 이게 한국어___ 뭐예요? | 로 / 를 / 가 | «بالكورية»: 한국어로. | “In Korean”: 한국어로.
+? – 연필이에요? – 아니요, 연필이 ___. 볼펜이에요. | 아니에요 / 아니요 / 이에요 | ننفي الاسم بـ 아니에요. | We deny a noun with 아니에요.
+? – 이게 뭐예요? – ___이에요. 👓 | 안경 / 우산 / 지갑 | النظّارة: 안경. | Glasses: 안경.
+# 무슨 색이에요? | ما اللون؟ | What colour is it?
+rule | نسأل عن اللون: 무슨 색이에요? (أيّ لون؟) | To ask about colour: 무슨 색이에요? (what colour?)
+rule | كلمة اللون تنتهي بـ 색: 빨간색 أحمر، 파란색 أزرق. | A colour word ends in 색: 빨간색 red, 파란색 blue.
+rule | اللون قبل الاسم، بعكس العربية: 파란색 가방 (حقيبة زرقاء). | The colour comes before the noun, as in English: 파란색 가방 (a blue bag).
+- 무슨 색이에요? | ما اللون؟ | What colour is it?
+- 빨간색이에요. | أحمر. | It's red.
+- 제 가방은 파란색이에요. | حقيبتي زرقاء. | My bag is blue.
+- 하얀색 공책 | دفتر أبيض | a white notebook
+> 제 우산은 노란색이에요. | مظلتي صفراء. | My umbrella is yellow.
+> 민수 씨 가방은 검은색이에요. | حقيبة مينسو سوداء. | Minsu's bag is black.
+? – 가방이 ___ 색이에요? – 파란색이에요. | 무슨 / 누구 / 어디 | نسأل عن اللون: 무슨 색이에요? | We ask about colour: 무슨 색이에요?
+? 바다는 ___이에요. 🌊 | 파란색 / 빨간색 / 노란색 | البحر أزرق: 파란색. | The sea is blue: 파란색.
+? 토마토는 ___이에요. 🍅 | 빨간색 / 파란색 / 하얀색 | الطماطم حمراء: 빨간색. | A tomato is red: 빨간색.
+? 우유는 ___이에요. 🥛 | 하얀색 / 검은색 / 초록색 | الحليب أبيض: 하얀색. | Milk is white: 하얀색.
+? 오이는 ___이에요. 🥒 | 초록색 / 빨간색 / 하얀색 | الخيار أخضر: 초록색. | A cucumber is green: 초록색.
+? 제 지갑은 검은색___. | 이에요 / 예요 / 가 | آخر 색 حرف ساكن: 이에요. | 색 ends in a consonant: 이에요.
+
+@words W2 | أشياء الغرفة والألوان | Things in a room, and colours
+시계 | ساعة | clock, watch | 이 시계는 할아버지 거예요. | هذه الساعة لجدّي. | This watch is my grandfather's. | ⏰
+창문 | نافذة | window | 우리 교실은 창문이 네 개예요. | في صفّنا أربع نوافذ. | Our classroom has four windows. | 🪟
+문 | باب | door | 저 문은 하얀색이에요. | ذلك الباب أبيض. | That door is white. | 🚪
+달력 | تقويم، روزنامة | calendar | 이거는 하준 씨 달력이에요. | هذه روزنامة هاجون. | This is Hajun's calendar. | 📅
+책상 | مكتب، طاولة للدراسة | desk | 저 책상은 선생님 거예요. | ذلك المكتب للمعلّم. | That desk is the teacher's. | 📚
+의자 | كرسي | chair | 의자가 하나 없어요. | ينقص كرسي واحد. | One chair is missing. | 🪑
+빨간색 | اللون الأحمر | red | 제 가방은 빨간색이에요. | حقيبتي حمراء. | My bag is red. | 🔴
+파란색 | اللون الأزرق | blue | 바다는 파란색이에요. | البحر أزرق. | The sea is blue. | 🔵
+노란색 | اللون الأصفر | yellow | 바나나는 노란색이에요. | الموز أصفر. | A banana is yellow. | 🟡
+하얀색 | اللون الأبيض | white | 우유는 하얀색이에요. | الحليب أبيض. | Milk is white. | ⚪
+검은색 | اللون الأسود | black | 아버지 구두는 검은색이에요. | حذاء أبي أسود. | My father's shoes are black. | ⚫
+초록색 | اللون الأخضر | green | 이 나무는 초록색이에요. | هذه الشجرة خضراء. | This tree is green. | 🟢
+* 우리 교실에 {시계}가 없어요. | لا توجد ساعة في صفّنا. | There is no clock in our classroom.
+* 제 방에 {책상}하고 의자가 있어요. | في غرفتي مكتب وكرسي. | There is a desk and a chair in my room.
+* 저 {달력}은 누구 거예요? | لمن تلك الروزنامة؟ | Whose is that calendar?
+* 우리 집 문은 {파란색}이에요. | باب بيتنا أزرق. | The door of our house is blue.
+* 이거는 {노란색} 연필이에요. | هذا قلم رصاص أصفر. | This is a yellow pencil.
+* 제 방 {창문}은 정말 작아요. | نافذة غرفتي صغيرة جدًا. | The window of my room is really small.
+
+@lesson S2 | 한글: ㅐㅔ, ㅘㅝㅢ | الحركات المركّبة | Combined vowels
+intro | بعض الحركات مركّبة من حركتين. لا تقلق: كثير منها متشابه في النطق اليوم، والكتابة وحدها تختلف. | Some vowels are built from two. Don't worry: many of them sound the same today, and only the spelling differs.
+sum | نقرأ الآن كل حركات 한글: ㅐ ㅔ ㅒ ㅖ ثم ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ. و ㅐ مثل ㅔ في النطق. | We can now read every vowel of 한글: ㅐ ㅔ ㅒ ㅖ and ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ. ㅐ and ㅔ sound alike.
+# ㅐ ㅔ ㅒ ㅖ | صوت e | The e sounds
+rule | ㅐ و ㅔ صوتهما اليوم واحد تقريبًا، مثل e في bed. نحفظ الكتابة مع الكلمة. | ㅐ and ㅔ sound almost the same today, like the e in “bed”. Learn the spelling with each word.
+rule | الخط الزائد يضيف الياء كما عرفنا: ㅒ و ㅖ = ye. | The extra stroke adds a y, as before: ㅒ and ㅖ are ye.
+= ㅐ | ae = كصوت e: 개 | ae, as in “bed”: 개
+= ㅔ | e: 네 | e, as in “bed”: 네
+= ㅒ | yae = ye، نادرة: 얘 | yae, as in “yes”, rare: 얘
+= ㅖ | ye: 예 | ye, as in “yes”: 예
+- 개 | كلب | dog
+- 배 | إجاص، كمّثرى | pear
+- 노래 | أغنية | song
+- 카메라 | كاميرا، آلة تصوير | camera
+> 이거는 한국 노래예요. | هذه أغنية كورية. | This is a Korean song.
+> 저 개는 정말 귀여워요. | ذلك الكلب ظريف جدًا. | That dog is really cute.
+? 저거는 ___예요. 🐕 | 개 / 고 / 기 | الكلب: 개. | The dog: 개.
+? 카___라 📷 | 메 / 머 / 모 | الكاميرا: 카메라. | The camera: 카메라.
+? 노___ 🎵 | 래 / 라 / 로 | الأغنية: 노래. | The song: 노래.
+? 이거는 ___예요. 🍐 | 배 / 비 / 보 | الإجاصة: 배. | The pear: 배.
+? 시___ ⏰ | 계 / 기 / 고 | الساعة: 시계، بالحركة ㅖ. | The clock: 시계, with ㅖ.
+? ㅐ 소리는 “___”에 있어요. | 노래 / 나무 / 포도 | في 노래 المقطع 래 فيه ㅐ. | 노래 has ㅐ in the block 래.
+# ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ | حركات مع صوت الواو | Vowels with a w sound
+rule | نركّب حركتين بسرعة: ㅗ + ㅏ = ㅘ (wa)، و ㅜ + ㅓ = ㅝ (wo). | Say two vowels quickly as one: ㅗ + ㅏ = ㅘ (wa), ㅜ + ㅓ = ㅝ (wo).
+rule | ㅙ و ㅞ و ㅚ صوتها اليوم واحد تقريبًا: we. | ㅙ, ㅞ and ㅚ sound almost the same today: we.
+rule | ㅢ في أول الكلمة: ㅡ ثم ㅣ بسرعة: 의자. | ㅢ at the start of a word is ㅡ and ㅣ said quickly: 의자.
+= ㅘ | wa = وا: 사과 | wa, as in “want”: 사과
+= ㅝ | wo: 뭐 | wo, as in “won”: 뭐
+= ㅙ | wae = we: 왜 | wae, as in “wet”: 왜
+= ㅞ | we، نادرة: 웨 | we, as in “wet”, rare: 웨
+= ㅚ | oe = we: 회사 | oe, said like “we” in “wet”: 회사
+= ㅟ | wi = وي: 귀 | wi, like the word “we”: 귀
+= ㅢ | ui: 의자 | ui: 의자
+> 이거는 우리 의자예요. | هذا كرسيّنا. | This is our chair.
+> 저는 사과를 좋아해요. | أحبّ التفاح. | I like apples.
+? ___자 🪑 | 의 / 와 / 워 | الكرسي: 의자. | The chair: 의자.
+? 사___ 🍎 | 과 / 귀 / 구 | التفاحة: 사과. | The apple: 사과.
+? 이게 ___예요? | 뭐 / 모 / 무 | ماذا: 뭐، بالحركة ㅝ. | What: 뭐, with ㅝ.
+? 가___ ✂️ | 위 / 의 / 와 | المقصّ: 가위. | Scissors: 가위.
+? 저는 ___국인이에요. | 외 / 와 / 위 | أجنبي: 외국인، بالحركة ㅚ. | Foreigner: 외국인, with ㅚ.
+? ___사 🏢 | 회 / 화 / 휘 | الشركة: 회사. | The company: 회사.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | اقرأ الحرف ثم الحركة المركّبة دفعة واحدة: 과، لا «고 아». | Read the consonant and the combined vowel in one go: 과, not “고 아”.
+rule | ㅢ في وسط الكلمة نسمعها غالبًا ㅣ: 회의 (اجتماع). | Inside a word ㅢ is often heard as ㅣ: 회의 (meeting).
+- 의자 | كرسي (uija) | chair (uija)
+- 사과 | تفاحة (sagwa) | apple (sagwa)
+- 가위 | مقصّ (gawi) | scissors (gawi)
+- 귀 | أذن (gwi) | ear (gwi)
+- 왜 | لماذا (wae) | why (wae)
+- 회사 | شركة (hoesa) | company (hoesa)
+> 우리 회사는 서울에 있어요. | شركتنا في سيول. | Our company is in Seoul.
+> 토끼는 귀가 정말 커요. | أذنا الأرنب كبيرتان جدًا. | A rabbit's ears are really big.
+? 이거는 ___예요. 🍎 | 사과 / 가위 / 회사 | التفاحة: 사과. | The apple: 사과.
+? 저거는 ___예요. ✂️ | 가위 / 의자 / 사과 | المقصّ: 가위. | Scissors: 가위.
+? 토끼는 ___가 커요. 👂 | 귀 / 개 / 배 | الأذن: 귀. | The ear: 귀.
+? 오빠는 ___에 있어요. 🏢 | 회사 / 사과 / 가위 | الشركة: 회사. | The company: 회사.
+? – 우산 있어요? – ___요? 비가 와요? | 왜 / 와 / 위 | لماذا: 왜요? | Why: 왜요?
+? “의자”의 첫 글자는 ___예요. | 의 / 위 / 자 | تبدأ 의자 بالمقطع 의. | 의자 starts with the block 의.
+
+@lesson G1 | 이거, 그거, 저거 | هذا، ذاك، ذلك | This, that, that over there
+intro | للكورية ثلاث كلمات للإشارة: ما هو قربي، وما هو قربك، وما هو بعيد عنا كلينا. ثم نسأل: لمن هذا؟ | Korean has three pointing words: for what is near me, near you, and far from us both. Then we ask whose something is.
+sum | قربي 이، قربك 그، بعيد عنا 저. وحده: 이거، ومع اسم: 이 책. ولمن هذا؟ 누구 거예요? | Near me 이, near you 그, far from both 저. Alone: 이거; with a noun: 이 책. Whose is it? 누구 거예요?
+# 이거, 그거, 저거 | ثلاث كلمات للإشارة | Three pointing words
+rule | 이거 = هذا الشيء، قريب مني. و 그거 = ذاك الشيء، قريب منك. | 이거 = this thing, near me. 그거 = that thing, near you.
+rule | 저거 = ذلك الشيء هناك، بعيد عني وعنك. | 저거 = that thing over there, far from you and me.
+rule | مع أداة الموضوع: 이거는، 그거는، 저거는. وفي السؤال: 이게 뭐예요? | With the topic particle: 이거는, 그거는, 저거는. In the question: 이게 뭐예요?
+- 이거는 제 책이에요. | هذا كتابي (هنا). | This is my book (here).
+- 그거는 뭐예요? | ما ذاك الذي معك؟ | What is that (near you)?
+- 저거는 우리 학교예요. | تلك مدرستنا (هناك). | That over there is our school.
+= 이거 | قريب مني | near me
+= 그거 | قريب منك | near you
+= 저거 | بعيد عنا كلينا | far from both of us
+> 이거는 제 공책이에요. | هذا دفتري. | This is my notebook.
+> 저거는 선생님 책상이에요. | ذلك مكتب المعلّم. | That is the teacher's desk.
+? 책이 제 손에 있어요. “___는 제 책이에요.” | 이거 / 그거 / 저거 | الشيء في يدي أنا: 이거. | The thing is in my hand: 이거.
+? 사라 씨 손에 열쇠가 있어요. “사라 씨, ___는 뭐예요?” | 그거 / 이거 / 저거 | الشيء عند سارة: 그거. | The thing is with Sara: 그거.
+? 버스가 멀리 있어요. “민수 씨, ___는 부산 버스예요.” | 저거 / 이거 / 여기 | بعيد عنا كلينا: 저거. | Far from both of us: 저거.
+? 이거___ 제 지우개예요. | 는 / 은 / 을 | آخر 이거 حركة: 는. | 이거 ends in a vowel: 는.
+? 저거는 사전이 ___. 공책이에요. | 아니에요 / 아니요 / 빌려주세요 | «ليس»: 아니에요. | “Is not”: 아니에요.
+? 그거는 제 우산___. | 이에요 / 예요 / 이 | آخر 우산 حرف ساكن: 이에요. | 우산 ends in a consonant: 이에요.
+# 이 책은 누구 거예요? | لمن هذا الكتاب؟ | Whose book is this?
+rule | مع اسم الشيء نقول 이، 그، 저 ثم فراغ: 이 책، 그 책، 저 책. | With a noun use 이, 그, 저 and a space: 이 책, 그 책, 저 책.
+rule | لمن هذا؟ 누구 거예요? والجواب: صاحبه ثم 거예요: 민수 씨 거예요. | Whose is it? 누구 거예요? The answer is the owner and 거예요: 민수 씨 거예요.
+rule | لي: 제 거예요. ليس لي: 제 거 아니에요، وفي الكلام نقولها عادة بلا أداة. | Mine: 제 거예요. Not mine: 제 거 아니에요, in speech usually with no particle.
+- 누구 거예요? | لمن هذا؟ | Whose is it?
+- 제 거예요. | هذا لي. | It's mine.
+- 제 거 아니에요. | هذا ليس لي. | It isn't mine.
+- 이 책은 사라 씨 거예요. | هذا الكتاب لسارة. | This book is Sara's.
+- 저 그림은 누구 거예요? | لمن تلك اللوحة؟ | Whose is that picture?
+> 이 지갑은 누구 거예요? | لمن هذه المحفظة؟ | Whose wallet is this?
+> 저 가방은 제 거예요. | تلك الحقيبة لي. | That bag is mine.
+? ___ 책은 사라 씨 거예요. | 이 / 이거 / 이게 | قبل الاسم: 이 책. | Before a noun: 이 책.
+? – 이 우산은 ___ 거예요? – 제 거예요. | 누구 / 뭐 / 어디 | نسأل عن صاحب الشيء بـ 누구. | We ask for the owner with 누구.
+? – 누구 거예요? – 민수 씨 ___예요. | 거 / 이 / 저 | «لمينسو»: 민수 씨 거예요. | “Minsu's”: 민수 씨 거예요.
+? – 사라 씨 거예요? – 아니요, 제 거 ___. | 아니에요 / 아니요 / 누구예요 | «ليس لي»: 제 거 아니에요. | “It isn't mine”: 제 거 아니에요.
+? ___ 지갑은 제 거예요. 감사합니다. | 그 / 그거 / 그게 | قبل الاسم: 그 지갑. | Before a noun: 그 지갑.
+? 이 시계는 ___ 거예요. 저는 시계가 없어요. | 언니 / 제 / 무슨 | ليست لي، بل لأختي: 언니 거예요. | It isn't mine but my sister's: 언니 거예요.
+
+@lesson R1 | 읽기: 이 가방은 누구 거예요? | نص للقراءة: لمن هذه الحقيبة؟ | Reading: Whose bag is this?
+intro | في الصف حقيبة بلا صاحب. المعلّم يسأل، والطلاب يبحثون عن الجواب. | There is a bag without an owner in the classroom. The teacher asks, and the students look for the answer.
+sum | عرفنا صاحب الحقيبة، وتعلّمنا كيف نستعير شيئًا ونعطيه: 여기 있어요. | We found the owner of the bag, and learned to borrow something and hand it over: 여기 있어요.
+# 검은색 가방 | الحقيبة السوداء | The black bag
+rule | انتبه إلى ما يقوله كل طالب عن حقيبته ولونها. | Watch what each student says about their bag and its colour.
+rule | 안에 = في الداخل: 가방 안에 (في داخل الحقيبة). | 안에 means inside: 가방 안에 (inside the bag).
+- 가방 안에 | في داخل الحقيبة | inside the bag
+- 여기 있어요. | هو هنا. | It's here.
+- 책하고 안경 | كتاب ونظّارة | a book and glasses
+- 하나 더 | واحد آخر | one more
+> 선생님: “이 검은색 가방은 누구 거예요?” | المعلّم: لمن هذه الحقيبة السوداء؟ | Teacher: Whose is this black bag?
+> 리나: “제 거 아니에요. 제 가방은 파란색이에요.” | لينا: ليست لي. حقيبتي زرقاء. | Lina: It isn't mine. My bag is blue.
+> 민수: “제 가방은 여기 있어요.” | مينسو: حقيبتي هنا. | Minsu: My bag is here.
+> 선생님: “가방 안에 사전하고 안경이 있어요.” | المعلّم: في الحقيبة قاموس ونظّارة. | Teacher: There is a dictionary and a pair of glasses in the bag.
+> 사라: “그거는 오마르 씨 안경이에요!” | سارة: تلك نظّارة عمر! | Sara: Those are Omar's glasses!
+> 오마르: “네, 제 거예요. 감사합니다, 선생님.” | عمر: نعم، هي لي. شكرًا يا أستاذ. | Omar: Yes, it's mine. Thank you, teacher.
+? 이 가방은 ___이에요. | 검은색 / 파란색 / 하얀색 | الحقيبة سوداء: 검은색. | The bag is black: 검은색.
+? 리나 씨 가방은 ___이에요. | 파란색 / 검은색 / 빨간색 | حقيبة لينا زرقاء. | Lina's bag is blue.
+? 가방 안에 ___하고 안경이 있어요. | 사전 / 우산 / 지갑 | في الحقيبة قاموس ونظّارة. | In the bag are a dictionary and glasses.
+? 안경은 ___ 씨 거예요. | 오마르 / 민수 / 사라 | النظّارة لعمر. | The glasses are Omar's.
+? 민수 씨 가방은 ___ 있어요. | 여기 / 누구 / 무슨 | مينسو يقول: حقيبتي هنا. | Minsu says: my bag is here.
+? 이 검은색 가방은 ___ 씨 거예요. | 오마르 / 리나 / 민수 | صاحب الحقيبة عمر. | The owner is Omar.
+# 볼펜 좀 빌려주세요 | نستعير شيئًا | Borrowing something
+rule | نسأل أولًا: 볼펜 있어요? وفي الكلام اليومي نترك 이/가. | First ask: 볼펜 있어요? In everyday speech 이/가 is often left out.
+rule | نطلب الإعارة: 볼펜 좀 빌려주세요. وكلمة 좀 تلطّف الطلب. | To borrow: 볼펜 좀 빌려주세요. The word 좀 softens the request.
+rule | عندما نعطي الشيء نقول: 여기 있어요. | When we hand something over we say: 여기 있어요.
+- 볼펜 좀 빌려주세요. | أعرني قلمًا من فضلك. | Please lend me a pen.
+- 네, 여기 있어요. | تفضّل، ها هو. | Yes, here you are.
+- 잠깐만요. | لحظة من فضلك. | One moment, please.
+- 고마워요. | شكرًا. | Thanks.
+> 민수 씨, 지우개 좀 빌려주세요. | أعرني الممحاة من فضلك يا مينسو. | Minsu, please lend me an eraser.
+> 잠깐만요, 사전은 여기 있어요. | لحظة، القاموس هنا. | One moment, here is the dictionary.
+? 볼펜 좀 ___. 저는 볼펜이 없어요. | 빌려주세요 / 누구예요 / 안녕히 가세요 | نطلب الإعارة: 빌려주세요. | We ask to borrow: 빌려주세요.
+? – 연필 좀 빌려주세요. – 네, 여기 ___. | 있어요 / 없어요 / 뭐예요 | نعطي الشيء: 여기 있어요. | We hand it over: 여기 있어요.
+? – 사전 있어요? – 아니요, ___. | 없어요 / 있어요 / 빌려주세요 | لا يوجد: 없어요. | There is none: 없어요.
+? – 여기 있어요. – ___. | 고마워요 / 죄송합니다 / 반가워요 | نشكر من أعارنا: 고마워요. | We thank the lender: 고마워요.
+? 지우개 ___ 빌려주세요. | 좀 / 가 / 는요 | 좀 تلطّف الطلب. | 좀 softens the request.
+? – 우산 있어요? – ___, 가방 안에 있어요. | 네 / 아니요 / 누구 | عنده مظلة: 네. | He has one: 네.
+
+@lesson Q1 | 4과 복습 | مراجعة الوحدة 4 | Review: unit 4
+intro | مراجعة أشياء الصف والغرفة والألوان، و 이거 و 그거 و 저거، والحركات المركّبة. | Review of things in class and at home, colours, 이거, 그거 and 저거, and the combined vowels.
+sum | راجعنا الوحدة 4. التالي: العمل واليوم، وأول الأفعال مع النهاية -아요/어요. | Unit 4 reviewed. Next: jobs and daily life, and our first verbs with the ending -아요/어요.
+words
+# 이거는 제 거예요 | هذا لي | This is mine
+rule | وحده: 이거، 그거، 저거. وقبل اسم: 이 책، 그 책، 저 책. | Alone: 이거, 그거, 저거. Before a noun: 이 책, 그 책, 저 책.
+rule | لمن هذا؟ 누구 거예요? وما لونه؟ 무슨 색이에요? | Whose is it? 누구 거예요? What colour is it? 무슨 색이에요?
+- 이게 뭐예요? | ما هذا؟ | What is this?
+- 저 의자는 하얀색이에요. | ذلك الكرسي أبيض. | That chair is white.
+- 제 거 아니에요. | هذا ليس لي. | It isn't mine.
+- 여기 있어요. | تفضّل، ها هو. | Here you are.
+> 이 초록색 우산은 제 거예요. | هذه المظلة الخضراء لي. | This green umbrella is mine.
+> 저 창문은 정말 커요. | تلك النافذة كبيرة جدًا. | That window is really big.
+? ___ 시계는 할아버지 거예요. | 이 / 이거 / 이게 | قبل الاسم: 이 시계. | Before a noun: 이 시계.
+? 저거___ 제 의자예요. | 는 / 은 / 을 | آخر 저거 حركة: 는. | 저거 ends in a vowel: 는.
+? – 이 열쇠는 ___ 거예요? – 언니 거예요. | 누구 / 무슨 / 어디 | نسأل عن صاحب الشيء: 누구 거예요? | We ask for the owner: 누구 거예요?
+? – ___ 색이에요? – 빨간색이에요. | 무슨 / 누구 / 몇 | نسأل عن اللون: 무슨 색이에요? | We ask about colour: 무슨 색이에요?
+? 이거는 제 지갑이 ___. 민수 씨 거예요. | 아니에요 / 아니요 / 고마워요 | «ليس»: 아니에요. | “Is not”: 아니에요.
+? 볼펜이 없어요. 볼펜 좀 ___. | 빌려주세요 / 반가워요 / 뭐예요 | نستعير القلم: 빌려주세요. | We borrow a pen: 빌려주세요.
+? ___자 🪑 | 의 / 와 / 워 | الكرسي: 의자. | The chair: 의자.
+? 노___ 🎵 | 래 / 라 / 로 | الأغنية: 노래. | The song: 노래.

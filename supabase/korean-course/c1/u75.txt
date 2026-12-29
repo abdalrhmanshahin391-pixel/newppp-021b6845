@@ -1,0 +1,232 @@
+@unit 75 | الفكاهة والسخرية | Humour and satire
+
+@words W1 | الضحك والمزاح | Laughing and joking
+유머 | روح الدعابة، الفكاهة | humour | 그 선생님은 유머가 있어서 인기가 많아요. | ذلك المعلم محبوب لأن عنده روح دعابة. | That teacher is popular for a good sense of humour. | 😄
+농담 | مزحة، مزاح | joke | 농담이니까 화내지 마세요. | إنها مزحة فلا تغضب. | It's a joke, so don't be angry. | 😜
+코미디언 | ممثل كوميدي | comedian | 코미디언이 무대에 나오자 모두 웃었어요. | ضحك الجميع حين ظهر الكوميدي على المسرح. | Everybody laughed when the comedian came on stage. | 🎤
+말장난 | لعب بالكلمات | play on words | 아버지는 식사 때마다 말장난을 하세요. | أبي يلعب بالكلمات كلما جلسنا للأكل. | My father makes puns at every meal. | 🔤
+수수께끼 | لغز، أحجية | riddle | 아이가 할머니께 수수께끼를 냈어요. | طرح الطفل لغزًا على جدته. | The child asked Grandma a riddle. | ❓
+폭소 | انفجار بالضحك | burst of laughter | 그 한마디에 교실에서 폭소가 터졌어요. | انفجر الصف ضحكًا من تلك الكلمة. | That one remark made the class burst out laughing. | 🤣
+재치 | سرعة بديهة، خفّة ظل | wit | 재치가 있는 대답에 다들 감탄했어요. | أُعجب الجميع بالجواب الذكي. | Everyone admired the witty answer. | 💡
+웃겨요 | مضحك، يُضحك (웃기다) | be funny, make laugh (웃기다) | 이 만화는 정말 웃겨요. | هذه الرسوم مضحكة حقًا. | This cartoon is really funny. | 😂
+썰렁해요 | (نكتة) باردة لا تُضحك (썰렁하다) | fall flat, be a lame joke (썰렁하다) | 삼촌의 농담은 늘 썰렁해요. | نكات عمّي باردة دائمًا. | My uncle's jokes always fall flat. | 🥶
+엉뚱해요 | غريب الأفكار، غير متوقَّع (엉뚱하다) | be quirky, unexpected (엉뚱하다) | 막내의 질문은 가끔 엉뚱해요. | أسئلة أصغرنا غريبة أحيانًا. | Our youngest one's questions are sometimes quite odd. | 🤪
+놀려요 | يمازح أحدًا ويغيظه (놀리다) | tease (놀리다) | 친구들이 제 새 머리 모양을 보고 놀려요. | يمازحني أصدقائي بشأن قصّة شعري الجديدة. | My friends tease me about my new haircut. | 😝
+능청스러워요 | يتصنّع الجدّ أو الجهل بخفّة ظل (능청스럽다) | be playfully deadpan (능청스럽다) | 그 배우의 연기는 참 능청스러워요. | تمثيل ذلك الممثل خفيف الظل وهو يتصنّع الجدّ. | That actor's performance is wonderfully deadpan. | 🎭
+* 그의 농담에 모두 배를 잡고 {웃었다}. | أمسك الجميع بطونهم ضحكًا من مزحته. | Everyone held their sides laughing at the joke.
+* 긴장된 분위기를 {유머}로 풀었다. | خفّف التوتر بالدعابة. | They eased the tension with humour.
+* 아이는 {수수께끼}의 답을 끝까지 말하지 않았다. | لم يقل الطفل جواب اللغز حتى النهاية. | The child would not tell the answer to the riddle.
+* 사회자의 {재치} 덕분에 행사가 즐거웠다. | كانت الفعالية ممتعة بفضل بديهة المقدّم. | The event was fun thanks to the host's wit.
+* 썰렁한 {말장난}이었지만 다 같이 웃어 주었다. | كان لعبًا باردًا بالكلمات، لكنهم ضحكوا مجاملة. | It was a lame pun, but they all kindly laughed.
+* 동생을 자꾸 {놀리면} 나중에 후회한다. | إن ظللت تغيظ أخاك الصغير فستندم لاحقًا. | Keep teasing your little brother and you'll regret it.
+
+@lesson S1 | 웃긴 이야기 | حكاية مضحكة | A funny story
+intro | رواية نكتة بلغة أجنبية من أصعب الأشياء: يجب أن نهيّئ السامع ونبني التوقّع ثم نفاجئه. نتعلّم أيضًا كيف نردّ حين لا تُضحكنا النكتة. | Telling a joke in a foreign language is one of the hardest things: prepare the listener, build an expectation, then surprise them. We also learn how to react when a joke falls flat.
+sum | نبدأ: 웃긴 얘기 하나 해 줄까? ونفاجئ: 알고 보니. ونردّ: 진짜 웃겨! أو 썰렁하다. | We begin: 웃긴 얘기 하나 해 줄까? We surprise: 알고 보니. We react: 진짜 웃겨! or 썰렁하다.
+# 이야기를 꺼내다 | نفتح الحكاية | Starting the story
+rule | نفتح بسؤال: 웃긴 얘기 하나 해 줄까? أو بحادثة: 어제 진짜 황당한 일이 있었어. | Open with a question: 웃긴 얘기 하나 해 줄까? Or with an event: 어제 진짜 황당한 일이 있었어.
+rule | -(으)ㄴ/는 줄 알았는데 = ظننت أن…، ثم المفاجأة: 도둑인 줄 알았는데 고양이였어. | -(으)ㄴ/는 줄 알았는데 = I thought…, then the surprise: 도둑인 줄 알았는데 고양이였어.
+rule | 알고 보니 = تبيّن أن: 알고 보니 우리 아버지였어. | 알고 보니 = it turned out that: 알고 보니 우리 아버지였어.
+- 웃긴 얘기 하나 해 줄까? | هل أحكي لك شيئًا مضحكًا؟ | Shall I tell you something funny?
+- 황당한 일이 있었어. | حدث لي شيء لا يُصدَّق. | Something absurd happened to me.
+- 알고 보니 | تبيّن أن | it turned out that
+- 끝까지 들어 봐. | اسمع حتى النهاية. | Hear me out.
+- 결정적인 한마디 | الجملة الأخيرة المضحكة | the punch line
+> 도둑인 줄 알았는데 고양이였어. | ظننته لصًا فإذا هو قطة. | I thought it was a burglar, but it was a cat.
+> 어제 정말 황당한 일이 있었어. | حدث لي أمس شيء لا يُصدَّق. | Something quite absurd happened yesterday.
+? 모르는 사람에게 반갑게 인사했는데, ___ 거울 속의 나였어. | 알고 보니 / 그러니까 / 왜냐하면 | المفاجأة بعد 알고 보니. | The surprise comes after 알고 보니.
+? 휴대폰을 잃어버린 ___ 알았는데 손에 들고 있었어. | 줄 / 수 / 적 | ظننتُ أن: -(으)ㄴ 줄 알았다. | I thought that: -(으)ㄴ 줄 알았다.
+? ___ 얘기 하나 해 줄까? 듣고 나면 한참 웃을 거야. | 웃긴 / 슬픈 / 지루한 | سيضحك طويلًا، إذن: 웃긴 얘기. | You'll laugh for ages, so: 웃긴 얘기.
+? 아직 안 끝났어. ___ 들어 봐. | 끝까지 / 처음부터 / 가끔 | لم تنتهِ الحكاية: 끝까지. | The story isn't over: 끝까지.
+? 도둑인 줄 알았는데 ___. | 옆집 아저씨였어 / 정말 도둑이었어 / 경찰에 신고해 | بعد 줄 알았는데 يأتي عكس الظن. | After 줄 알았는데 comes something other than you thought.
+? 농담의 마지막에 웃음을 터뜨리는 말을 ‘결정적인 ___’라고 할 수 있다. | 한마디 / 수수께끼 / 분위기 | الجملة التي تفجّر الضحك: 한마디. | The remark that sets off the laughter: 한마디.
+# 웃음으로 대답하다 | كيف نردّ على النكتة | Reacting to a joke
+rule | بين الأصدقاء: 진짜 웃겨! أو 배꼽 빠지는 줄 알았어 (ظننت أن سرّتي ستسقط من الضحك). | Among friends: 진짜 웃겨! or 배꼽 빠지는 줄 알았어 (I nearly laughed my belly button off).
+rule | إذا كانت النكتة باردة: 썰렁하다، أو نمزح: 갑자기 추워졌어. | When a joke falls flat: 썰렁하다, or teasingly: 갑자기 추워졌어.
+rule | إذا آلمت المزحة أحدًا: 농담이 지나쳤어. 미안해. | When a joke has hurt someone: 농담이 지나쳤어. 미안해.
+- 배꼽 빠지는 줄 알았어. | كدت أموت من الضحك. | I nearly died laughing.
+- 갑자기 추워졌어. | برد الجو فجأة (نكتة باردة). | It got cold in here (a lame joke).
+- 농담이 지나쳤어. | تجاوزتُ الحد في المزاح. | I took the joke too far.
+- 웃을 일이 아니야. | ليس هذا أمرًا يُضحَك منه. | It's no laughing matter.
+- 농담으로 한 말이야. | قلتها مازحًا. | I was only joking.
+> 너무 웃겨서 눈물이 났어. | ضحكت حتى دمعت عيناي. | It was so funny that I cried.
+> 농담으로 한 말이니까 화내지 마. | قلتها مازحًا فلا تغضب. | I was only joking, so don't be angry.
+? 어제 그 영화 봤어? 난 ___ 빠지는 줄 알았어. | 배꼽 / 어깨 / 손톱 | العبارة الثابتة: 배꼽이 빠지다. | The set phrase: 배꼽이 빠지다.
+? 아무도 웃지 않았다. 민수가 말했다. “와, 갑자기 ___.” | 추워졌네 / 배고파졌네 / 밝아졌네 | النكتة الباردة «تبرّد» الجو. | A lame joke makes the room “cold”.
+? 유진이 울 것 같은 얼굴이 되었다. “미안해. 농담이 ___.” | 지나쳤어 / 부족했어 / 어려웠어 | تجاوزت المزحة الحد: 지나치다. | The joke went too far: 지나치다.
+? 사람이 다쳤는데 왜 웃어? 웃을 ___이 아니야. | 일 / 줄 / 적 | 웃을 일이 아니다 = ليس مضحكًا. | 웃을 일이 아니다 = no laughing matter.
+? 진심이 아니야. 그냥 ___으로 한 말이야. | 농담 / 진담 / 고민 | عكس الجدّ: 농담. | The opposite of being serious: 농담.
+? 너무 웃어서 ___이 났어. | 눈물 / 짜증 / 고장 | يضحك حتى يدمع: 눈물이 나다. | Laughing till you cry: 눈물이 나다.
+
+@words W2 | السخرية والهجاء | Irony and satire
+풍자 | هجاء ساخر، نقد بالضحك | satire | 이 연극은 욕심 많은 양반에 대한 풍자예요. | هذه المسرحية هجاء للنبلاء الطمّاعين. | This play is a satire on greedy noblemen. | 🎭
+만평 | رسم كاريكاتير في صحيفة | newspaper cartoon | 신문을 펴면 만평부터 봐요. | أول ما أنظر إليه في الصحيفة هو الكاريكاتير. | The first thing I look at in the paper is the cartoon. | 📰
+패러디 | محاكاة ساخرة | parody | 이 광고는 유명한 영화의 패러디예요. | هذا الإعلان محاكاة ساخرة لفيلم مشهور. | This advert is a parody of a famous film. | 🎬
+냉소 | سخرية باردة، تهكّم | cynicism | 그의 말에는 냉소가 섞여 있어요. | في كلامه شيء من السخرية الباردة. | There is a touch of cynicism in what he says. | 😏
+조롱 | استهزاء | mockery | 풍자와 조롱은 분명히 달라요. | الهجاء الساخر والاستهزاء مختلفان بوضوح. | Satire and mockery are clearly different. | 🙃
+아첨 | تملّق | flattery | 사장님은 아첨을 아주 싫어하세요. | المدير يكره التملّق كثيرًا. | The boss hates flattery. | 🍯
+허세 | تباهٍ فارغ | empty show, bravado | 그 사람 말은 반이 허세예요. | نصف كلام ذلك الشخص تباهٍ فارغ. | Half of what that person says is bravado. | 🦚
+위선 | نفاق | hypocrisy | 작가는 부자들의 위선을 비판했어요. | انتقد الكاتب نفاق الأغنياء. | The writer criticised the hypocrisy of the rich. | 😇
+허풍 | كلام مبالغ فيه لا يُصدَّق | tall talk | 형의 낚시 이야기는 늘 허풍이에요. | حكايات أخي عن الصيد مبالغات دائمًا. | My brother's fishing stories are always tall tales. | 🐟
+비꼬아요 | يتهكّم، يلمز (비꼬다) | be sarcastic, make snide remarks (비꼬다) | 동료가 제 실수를 자꾸 비꼬아요. | زميلي يتهكّم على خطئي باستمرار. | A colleague keeps making snide remarks about my mistake. | 😒
+신랄해요 | لاذع، قاسٍ في النقد (신랄하다) | be biting, scathing (신랄하다) | 그 평론가의 글은 언제나 신랄해요. | مقالات ذلك الناقد لاذعة دائمًا. | That critic's writing is always scathing. | 🌶️
+뻔뻔해요 | وقح، بلا حياء (뻔뻔하다) | be shameless (뻔뻔하다) | 거짓말을 하고도 웃다니 정말 뻔뻔해요. | يكذب ثم يضحك! يا له من وقح. | Lying and then smiling about it: how shameless. | 😤
+* 좋은 풍자는 약한 사람을 {조롱하지} 않는다. | الهجاء الجيد لا يستهزئ بالضعفاء. | Good satire does not mock the weak.
+* 그의 칭찬은 {아첨}처럼 들렸다. | بدا مديحه كأنه تملّق. | His praise sounded like flattery.
+* 탈춤에는 양반을 향한 {풍자}가 담겨 있다. | في رقصة الأقنعة هجاء للنبلاء. | The mask dance contains satire aimed at the nobility.
+* 신문의 {만평} 한 장이 긴 글보다 강하다. | رسم كاريكاتير واحد أقوى من مقال طويل. | One cartoon in a paper is stronger than a long article.
+* 늦은 사람에게 “일찍 왔네” 하고 {비꼬았다}. | قال للمتأخر متهكّمًا: ما أبكرك! | “You're early,” they said snidely to the latecomer.
+* 조금 {과장하면} 이야기가 더 재미있어진다. | إذا بالغنا قليلًا صارت الحكاية أمتع. | A little exaggeration makes a story more fun.
+
+@lesson G1 | 관용구의 재미 | متعة التعابير | The fun of idioms
+intro | لماذا يعني «أكلتُ حساء الأعشاب البحرية» أنني رسبت في الامتحان؟ تعابير كورية يومية لا يُفهم معناها من كلماتها، وكثير منها من المطبخ. | Why does “I ate seaweed soup” mean “I failed the exam”? Everyday Korean idioms whose meaning cannot be read off their words, many of them from the kitchen.
+sum | تعلّمنا: 미역국을 먹다، 파김치가 되다، 시치미를 떼다، 바가지를 쓰다، 비행기를 태우다. كلماتها ثابتة لا نبدّلها. | We learned 미역국을 먹다, 파김치가 되다, 시치미를 떼다, 바가지를 쓰다, 비행기를 태우다. Their words are fixed.
+# 부엌에서 나온 말 | تعابير من المطبخ | Idioms from the kitchen
+rule | حساء الأعشاب البحرية زلق، لذلك 미역국을 먹다 = يرسب في امتحان: 시험에서 미역국을 먹었다. | Seaweed soup is slippery, so 미역국을 먹다 = fail an exam: 시험에서 미역국을 먹었다.
+rule | 파김치 كيمتشي البصل الأخضر الذابل، ومنه: 파김치가 되다 = يصير منهكًا تمامًا. | 파김치 is limp green-onion kimchi, hence 파김치가 되다 = be completely worn out.
+rule | 국수를 먹다 = يحضر عرسًا، فالشعرية طعام الأعراس: 언제 국수 먹여 줄 거야? | 국수를 먹다 = go to a wedding, where noodles were served: 언제 국수 먹여 줄 거야?
+- 미역국을 먹다 | يرسب في امتحان | to fail an exam
+- 파김치가 되다 | يصير منهكًا تمامًا | to be dead tired
+- 식은 죽 먹기 | أمر سهل جدًا | a piece of cake
+- 언제 국수 먹여 줄 거야? | متى نفرح بعرسك؟ | When are you getting married?
+- 그림의 떡 | شيء جميل لا نناله | something nice but out of reach
+> 운전면허 시험에서 또 미역국을 먹었다. | رسبت مرة أخرى في امتحان رخصة القيادة. | I failed my driving test again.
+> 하루 종일 걸었더니 파김치가 되었다. | مشيت طوال اليوم فصرت منهكًا. | After walking all day I was dead tired.
+? 이삿짐을 다 옮기고 나니 온몸이 ___가 되었다. | 파김치 / 미역국 / 국수 | التعب الشديد: 파김치가 되다. | Exhaustion: 파김치가 되다.
+? 공부를 안 하더니 결국 시험에서 ___을 먹었다. | 미역국 / 식은 죽 / 그림의 떡 | الرسوب: 미역국을 먹다. | Failing: 미역국을 먹다.
+? 사귄 지 오래됐잖아. 너희는 언제 ___ 먹여 줄 거야? | 국수 / 죽 / 떡 | الشعرية رمز العرس: 국수를 먹다. | Noodles stand for a wedding: 국수를 먹다.
+? 요리사인 하준에게 계란 부치기는 ___ 먹기다. | 식은 죽 / 뜨거운 국 / 매운 김치 | أمر سهل: 식은 죽 먹기. | Something easy: 식은 죽 먹기.
+? 이 차는 정말 멋지지만 월급으로는 살 수 없다. 나에게는 그림의 ___이다. | 떡 / 꽃 / 집 | جميل ولا نناله: 그림의 떡. | Lovely but out of reach: 그림의 떡.
+? “미역국을 먹었다”가 시험 이야기라면, 그 사람은 시험에 ___. | 떨어졌다 / 붙었다 / 늦었다 | الأعشاب زلقة، فالمعنى رسب. | Seaweed is slippery, so the person failed.
+# 사람의 모습을 그리는 말 | تعابير عن سلوك الناس | Idioms about people
+rule | 시치미를 떼다 = يتظاهر بأنه لا يعرف. و시치미 كانت علامة اسم صاحب الصقر، ومن ينزعها يخفي صاحبه. | 시치미를 떼다 = play innocent. A 시치미 was a hunting falcon's name tag; take it off and nobody knows the owner.
+rule | 바가지를 쓰다 = يدفع أكثر من السعر بكثير. ومن يبيع بهذا السعر: 바가지를 씌우다. | 바가지를 쓰다 = pay far too much. The seller who does this: 바가지를 씌우다.
+rule | 비행기를 태우다 = يمدح أحدًا كثيرًا: 비행기 태우지 마세요! | 비행기를 태우다 = praise someone to the skies: 비행기 태우지 마세요!
+- 시치미를 떼다 | يتظاهر بأنه لا يعرف | to play innocent
+- 바가지를 쓰다 | يُستغفل فيدفع أكثر بكثير | to be overcharged
+- 비행기를 태우다 | يبالغ في مدح أحد | to flatter someone to the skies
+- 찬물을 끼얹다 | يفسد الجو والحماسة | to pour cold water on something
+- 바람을 맞다 | ينتظر من وعده فلا يأتي | to be stood up
+> 동생은 아무것도 모른다고 시치미를 뗐다. | تظاهر أخي الصغير بأنه لا يعرف شيئًا. | My little brother pretended to know nothing.
+> 관광지에서 택시비 바가지를 썼다. | استُغفلت في أجرة التاكسي في مكان سياحي. | I was overcharged for a taxi in a tourist spot.
+? 입가에 초콜릿을 묻힌 아이가 안 먹었다고 ___를 뗐다. | 시치미 / 바가지 / 비행기 | يتظاهر بالبراءة: 시치미를 떼다. | Playing innocent: 시치미를 떼다.
+? 오천 원짜리 모자를 삼만 원에 샀다고? 완전히 바가지를 ___. | 썼네 / 뗐네 / 탔네 | دفع أكثر من السعر: 바가지를 쓰다. | Paid far too much: 바가지를 쓰다.
+? “오늘 정말 멋지세요!” “아이고, ___ 태우지 마세요.” | 비행기 / 기차 / 택시 | ردّ متواضع على المديح: 비행기 태우지 마세요. | A modest answer to praise: 비행기 태우지 마세요.
+? 두 시간을 기다렸는데 친구가 안 왔다. ___을 맞은 것이다. | 바람 / 비행기 / 찬물 | لم يأتِ من وعده: 바람을 맞다. | The friend never came: 바람을 맞다.
+? 모두 신이 났는데 그가 “돈이 없잖아” 하고 ___을 끼얹었다. | 찬물 / 국물 / 바람 | أفسد الحماسة: 찬물을 끼얹다. | He killed the mood: 찬물을 끼얹다.
+? 관용구는 단어를 마음대로 ___. | 바꿀 수 없다 / 바꿔야 한다 / 바꾸면 좋다 | كلمات التعبير ثابتة. | The words of an idiom are fixed.
+
+@lesson G2 | 말장난과 반어 | اللعب بالكلمات والسخرية | Wordplay and irony
+intro | في الكورية كلمات كثيرة متشابهة الصوت، ومنها تولد نكات يسمّيها الكوريون «نكات الأعمام». ثم نتعلّم السخرية: أن نقول عكس ما نعني. | Korean has many words that sound alike, and out of them come what Koreans call “uncle jokes”. Then we learn irony: saying the opposite of what we mean.
+sum | نفهم نكتة تقوم على كلمتين متشابهتين، ونعرف أن 일찍도 왔네 لمن تأخّر ليست مديحًا. | We can follow a joke built on two words that sound the same, and we know that 일찍도 왔네 to a latecomer is no praise.
+# 소리가 같은 말 | كلمات لها الصوت نفسه | Words that sound the same
+rule | كلمة واحدة في الصوت ولها معانٍ: 배 = بطن، سفينة، إجاصة. السياق يحدّد المعنى. | One sound, several meanings: 배 = belly, ship, pear. The context decides.
+rule | 말 = كلام، وأيضًا حصان: 가는 말 قد يكون هذا أو ذاك، وهنا تبدأ النكتة. | 말 = speech and also horse: 가는 말 can be either, and there the joke begins.
+rule | في 사과를 받다 قد أتلقّى تفاحة أو اعتذارًا. | With 사과를 받다 I may get an apple or an apology.
+- 배가 고프다 | جائع | to be hungry
+- 배를 타다 | يركب سفينة | to take a ship
+- 배를 깎다 | يقشّر إجاصة | to peel a pear
+- 말을 타다 | يركب حصانًا | to ride a horse
+- 말을 걸다 | يبادر بالكلام مع أحد | to start talking to someone
+> 배를 타고 가면서 배도 깎아 먹었다. | قشّرت إجاصة وأكلتها وأنا على السفينة. | On the ship I peeled and ate a pear.
+> 눈에 눈이 들어가서 눈물이 났다. | دخل الثلج في عيني فدمعت. | Snow got into my eye and made it water.
+? 제주도까지 ___를 타고 갔다. 바다가 잔잔했다. | 배 / 말 / 눈 | البحر هادئ، فالمقصود السفينة: 배. | The sea was calm, so a ship: 배.
+? “사과하고 싶어서 사과를 가져왔어.” 여기서 뒤의 ‘사과’는 ___이다. | 과일 / 미안하다는 말 / 동물 | يمكن أن نحضر تفاحة: 사과를 가져오다. | What you can bring along is an apple.
+? “눈이 와서 눈이 부시다.” 앞의 ‘눈’은 ___ 온다. | 하늘에서 / 얼굴에서 / 바다에서 | الأولى ثلج يسقط من السماء. | The first one is snow falling from the sky.
+? 낯선 사람이 말을 ___ 깜짝 놀랐다. | 걸어서 / 타서 / 먹여서 | الكلام مع أحد: 말을 걸다. | To start a conversation: 말을 걸다.
+? 배를 깎다가 손을 베었다. 이 ‘배’는 ___이다. | 과일 / 몸 / 탈것 | نقشّر الفاكهة. | What we peel is a fruit.
+? 농장에서 말을 ___ 산책했다. | 타고 / 걸고 / 하고 | ركوب الحصان: 말을 타다. | Riding a horse: 말을 타다.
+# 아재 개그 | نكات الأعمام | Uncle jokes
+rule | 아재 개그 نكتة بسيطة تقوم على صوت الكلمة. صيغتها سؤال: -(으)면? أو 은/는? | An 아재 개그 is a simple joke on the sound of a word. It comes as a question: -(으)면? or 은/는?
+rule | مثال: 물고기의 반대말은? 불고기! لأن 물 (ماء) و 불 (نار) متقابلان. | Example: 물고기의 반대말은? 불고기! Because 물 (water) and 불 (fire) are opposites.
+rule | نختم بالتفسير إذا لم يضحك أحد: -라서 그래. | If nobody laughs, we explain: -라서 그래.
+- 물고기의 반대말은? 불고기! | عكس السمك (ماء)؟ لحم على النار! | Opposite of water-meat? Fire-meat!
+- 가장 착한 사자는? 자원봉사자! | ألطف «أسد»؟ المتطوّع! (…사자) | The kindest “lion”? A volunteer!
+- 가장 뜨거운 과일은? 천도복숭아! | أسخن فاكهة؟ دراق «الألف درجة»! | The hottest fruit? The “1000-degree” peach!
+- 왕이 넘어지면? 킹콩! | إذا سقط الملك؟ «كينغ» ثم «كونغ»! | When a king falls over? King… kong!
+> 아재 개그는 썰렁할수록 재미있다. | كلما كانت نكتة الأعمام أبرد كانت أمتع. | The lamer the uncle joke, the funnier it is.
+> 물고기의 반대말은 불고기라고 한다. | يقولون إن عكس السمك هو البولغوغي. | They say the opposite of fish is bulgogi.
+? 물고기의 반대말이 불고기인 것은 ‘물’의 반대가 ‘___’이기 때문이다. | 불 / 고기 / 밥 | الماء عكسه النار: 불. | The opposite of water is fire: 불.
+? 가장 착한 사자는 자원봉사자이다. 이 농담은 ‘___’라는 소리가 같아서 웃긴다. | 사자 / 자원 / 봉사 | 사자 (أسد) في آخر 자원봉사자. | 사자 (lion) sits at the end of 자원봉사자.
+? 천도복숭아가 뜨거운 과일인 이유는 ‘천도’가 ‘___’처럼 들리기 때문이다. | 1,000도 / 1,000원 / 1,000개 | 천 도 = ألف درجة. | 천 도 = a thousand degrees.
+? “‘쿵’ 하고 넘어진 왕은?” “킹콩!” 이 농담의 ‘킹’은 ___이라는 뜻이다. | 왕 / 소리 / 원숭이 | king بالإنجليزية = 왕. | “King” is 왕 in Korean.
+? 삼촌의 아재 개그에 아무도 웃지 않았다. 분위기가 ___. | 썰렁했다 / 뜨거웠다 / 흥겨웠다 | نكتة لا تُضحك «تبرّد» المكان. | A joke nobody laughs at leaves the room cold.
+? 말장난을 이해하려면 단어의 뜻과 함께 ___도 알아야 한다. | 소리 / 값 / 색깔 | النكتة تقوم على الصوت. | The joke rests on the sound.
+# 반대로 말하기 | أن تقول العكس | Saying the opposite
+rule | السخرية تقول العكس، والموقف يكشفها: 참 잘했다! لمن كسر الكأس. | Irony says the opposite, and the situation gives it away: 참 잘했다! to someone who broke the glass.
+rule | الأداة 도 بعد الظرف كثيرًا ما تسخر: 일찍도 왔네، 빨리도 말한다. | 도 after an adverb is often ironic: 일찍도 왔네, 빨리도 말한다.
+rule | انتبه: السخرية جارحة لمن هو أكبر منك، فلا تقلها إلا للمقرّبين. | Careful: irony can wound. Keep it for close friends, never for elders.
+- 일찍도 왔네. | ما أبكرك! (لمن تأخّر) | Early, aren't you! (to a latecomer)
+- 참 잘했다! | أحسنتَ فعلًا! (لوم ساخر) | Well done, you! (ironic)
+- 빨리도 말한다. | الآن فقط تقولها؟ | Now you tell me!
+- 그래, 너 잘났다. | نعم نعم، أنت الأفضل. | Sure, you're the greatest.
+> 두 시간이나 늦고서 일찍도 왔네. | تأخّرتَ ساعتين، فما أبكرك! | Two hours late: early, aren't you!
+> 시험이 끝났는데 빨리도 말한다. | انتهى الامتحان، والآن فقط تقولها؟ | The exam is over, and now you tell me!
+? 약속에 한 시간 늦은 친구에게 반어로: “___도 왔네.” | 일찍 / 늦게 / 멀리 | السخرية تقول العكس: 일찍도 왔네. | Irony says the opposite: 일찍도 왔네.
+? 동생이 컵을 깼다. 누나가 말했다. “참 ___!” 이 말은 칭찬이 아니다. | 잘했다 / 못했다 / 아프다 | كلام مديح ومعناه لوم. | Words of praise that mean blame.
+? “오늘 휴강이래.” “학교에 다 왔는데 ___ 말한다!” | 빨리도 / 아마도 / 별로 | 도 بعد الظرف تسخر: 빨리도. | 도 after the adverb is ironic: 빨리도.
+? 비가 쏟아지는데 하준이 말했다. “소풍 가기 딱 ___ 날씨네.” 물론 반어였다. | 좋은 / 나쁜 / 추운 | يقول العكس، فالجو سيئ. | He says the opposite: the weather is awful.
+? 윗사람에게 반어를 쓰면 ___ 들릴 수 있다. | 무례하게 / 친절하게 / 공손하게 | السخرية من الأكبر سنًا قلة أدب. | Irony towards elders is rude.
+? “그래, 너 잘났다.”는 보통 ___ 사람에게 하는 말이다. | 자기 자랑을 하는 / 병이 난 / 길을 잃은 | ردّ ساخر على المتباهي. | An ironic answer to someone who boasts.
+
+@lesson R1 | 읽기: 회의를 줄이는 회의 | نص للقراءة: اجتماع لتقليل الاجتماعات | Reading: The meeting about meetings
+intro | عمود ساخر عن شركة تريد أن تقلّل اجتماعاتها. اقرأه بوجه جادّ، فالكاتب لا يقول أبدًا إنه يمزح. | A satirical column about a company that wants fewer meetings. Read it with a straight face: the writer never says that he is joking.
+sum | قرأنا نصًا ساخرًا وعرفنا كيف تسخر الجملة الجادّة، ومعه أربع عبارات عن الضحك والتباهي. | We read a piece of satire, saw how a serious sentence can mock, and met four sayings about laughter and showing off.
+# 회의가 너무 많다 | اجتماعات كثيرة جدًا | Too many meetings
+rule | الهجاء لا يشرح نفسه: يعرض أمرًا غير معقول بلهجة عادية. | Satire does not explain itself: it reports something absurd in an ordinary tone.
+rule | 이나 بعد العدد تعني الكثرة: 두 시간이나 걸렸다. و-(이)라며 تنقل كلام غيرنا. | 이나 after a number means “as much as”: 두 시간이나 걸렸다. -(이)라며 reports someone's words.
+- 소통 | تواصل وتفاهم | communication
+- 손뼉을 치다 | يصفّق | to clap one's hands
+- 특별 회의 | اجتماع استثنائي | a special meeting
+- 대단한 발전 | تقدّم عظيم | great progress
+> 우리 회사는 회의가 너무 많다. 그래서 회의를 줄이려고 회의를 열었다. | في شركتنا اجتماعات كثيرة جدًا، فعقدنا اجتماعًا لتقليلها. | Our firm has too many meetings. So we held a meeting to cut them down.
+> 첫 회의에서는 다음 회의를 언제 열지 정했다. 두 시간이나 걸렸다. | في الاجتماع الأول حدّدنا موعد الاجتماع التالي. استغرق ذلك ساعتين. | At the first we settled when to hold the next one. It took two whole hours.
+> 두 번째 회의에서는 회의실 이름을 ‘소통의 방’으로 바꿨다. 모두 손뼉을 쳤다. | في الثاني غيّرنا اسم القاعة إلى «غرفة التواصل»، فصفّق الجميع. | At the second we renamed the room “Room of Communication”. All clapped.
+> 세 번째 회의에는 부장님이 빠지셨다. 다른 회의가 있었기 때문이다. | غاب المدير عن الاجتماع الثالث، فقد كان عنده اجتماع آخر. | The department head missed the third, because he had another meeting.
+> 네 번째 회의에서 신입 사원이 물었다. “그냥 이메일로 하면 안 될까요?” | في الرابع سأل موظف جديد: ألا يكفي البريد الإلكتروني؟ | At the fourth a new employee asked, “Couldn't we just use email?”
+> 방 안이 조용해졌다. 부장님은 참 좋은 의견이라며 웃으셨다. | ساد الصمت. ابتسم المدير وقال إنه رأي ممتاز. | The room fell silent. The head smiled and called it an excellent idea.
+> 그리고 그 의견을 검토하기 위해 다음 주에 특별 회의를 열기로 했다. | ثم تقرّر عقد اجتماع استثنائي الأسبوع القادم لدراسة هذا الرأي. | And to consider that idea, a special meeting was set for next week.
+> 이제 우리는 낮에는 회의를 하고 일은 밤에 한다. 참 대단한 발전이다. | صرنا نجتمع نهارًا ونعمل ليلًا. يا له من تقدّم عظيم! | Now we meet by day and do our work at night. What great progress.
+? 이 회사는 회의를 ___ 위해 회의를 시작했다. | 줄이기 / 늘리기 / 즐기기 | الهدف تقليل الاجتماعات. | The aim was fewer meetings.
+? 첫 회의에서 정한 것은 ___이다. | 다음 회의의 날짜 / 회의실의 이름 / 새 사원의 월급 | حدّدوا موعد الاجتماع التالي فقط. | They only set the date of the next meeting.
+? 부장님이 세 번째 회의에 오지 않은 것은 ___ 때문이다. | 다른 회의가 있었기 / 몸이 아팠기 / 휴가를 갔기 | كان في اجتماع آخر، وهنا السخرية. | He was in another meeting, and that is the joke.
+? 신입 사원은 회의 대신 ___ 쓰자고 했다. | 이메일을 / 전화를 / 편지를 | اقترح البريد الإلكتروني. | The suggestion was email.
+? “참 대단한 발전이다.”라는 마지막 말은 ___이다. | 반어 / 칭찬 / 사과 | يقول العكس: لا تقدّم أبدًا. | It says the opposite: no progress at all.
+? 글쓴이가 풍자하는 것은 ___이다. | 쓸데없이 많은 회의 / 이메일을 못 쓰는 사원 / 좁은 회의실 | يسخر من كثرة الاجتماعات بلا فائدة. | The target is the pointless number of meetings.
+# 웃음과 자랑에 대한 말 | عن الضحك والتباهي | On laughter and showing off
+rule | 박장대소하다 = يضحك وهو يصفّق. و자화자찬하다 = يمدح لوحته بنفسه، أي يمدح نفسه. | 박장대소하다 = laugh and clap out loud. 자화자찬하다 = praise your own painting, i.e. yourself.
+rule | المثل جملة كاملة، نقدّمها بـ -다고: 빈 수레가 요란하다고, 그는 말만 많다. | A proverb is a whole sentence, brought in with -다고: 빈 수레가 요란하다고, 그는 말만 많다.
+- 박장대소 | ضحك عالٍ مع التصفيق | clapping one's hands with laughter
+- 자화자찬 | مدح النفس | blowing one's own trumpet
+- 빈 수레가 요란하다 | الفارغ أكثر الناس ضجيجًا | Empty vessels make the most noise
+- 웃는 얼굴에 침 못 뱉는다 | الوجه المبتسم لا يُقابَل بالإساءة | Nobody can be harsh to a smiling face
+> 그의 농담에 온 가족이 박장대소했다. | ضحكت العائلة كلها بصوت عالٍ من مزحته. | The whole family roared with laughter at his joke.
+> 발표는 처음부터 끝까지 자화자찬이었다. | كان العرض مدحًا للنفس من أوله إلى آخره. | The talk was self-praise from start to finish.
+? “내가 만든 요리가 세계 최고야.” 삼촌은 오늘도 ___을 늘어놓았다. | 자화자찬 / 박장대소 / 적반하장 | يمدح نفسه: 자화자찬. | He praises himself: 자화자찬.
+? 코미디언의 한마디에 관객들이 ___했다. | 박장대소 / 자화자찬 / 시시비비 | ضحك الجمهور عاليًا: 박장대소. | The audience roared with laughter: 박장대소.
+? 자랑은 많은데 할 줄 아는 것이 없다. ___ 수레가 요란한 법이다. | 빈 / 새 / 큰 | المثل: 빈 수레가 요란하다. | The proverb: 빈 수레가 요란하다.
+? 화가 났지만 그가 웃으며 사과하자 풀렸다. 웃는 ___에 침 못 뱉는다. | 얼굴 / 마음 / 목소리 | المثل: 웃는 얼굴에 침 못 뱉는다. | The proverb: 웃는 얼굴에 침 못 뱉는다.
+? “빈 수레가 요란하다”는 ___ 사람에게 하는 말이다. | 아는 것 없이 떠드는 / 조용히 일하는 / 짐이 많은 | العربة الفارغة أعلى صوتًا. | The empty cart makes the most noise.
+? 손님이 화를 내도 유진은 미소를 잃지 않는다. “___”는 말을 믿기 때문이다. | 웃는 얼굴에 침 못 뱉는다 / 빈 수레가 요란하다 / 식은 죽 먹기 | الابتسامة تليّن الغضب. | A smile softens anger.
+
+@lesson Q1 | 75과 복습 | مراجعة الوحدة 75 | Review: unit 75
+intro | مراجعة كلمات الضحك والسخرية والتعابير واللعب بالكلمات. | Review of the words of laughter and irony, of idioms and wordplay.
+sum | راجعنا الوحدة 75. التالي: المدرسة ونقل المعرفة، والكلمات الصينية الأصل، والسوابق. | Unit 75 reviewed. Next: school and passing on knowledge, Sino-Korean words and prefixes.
+words
+# 웃음과 말 | الضحك والكلام | Laughter and words
+rule | هل المتكلم جادّ أم يقول العكس؟ الموقف يكشف السخرية: 일찍도 왔네. | Is the speaker serious or saying the opposite? The situation tells: 일찍도 왔네.
+rule | كلمات التعبير ثابتة: 시치미를 떼다، 바가지를 쓰다. | The words of an idiom are fixed: 시치미를 떼다, 바가지를 쓰다.
+- 농담을 하다 | يمزح | to joke
+- 수수께끼를 풀다 | يحلّ لغزًا | to solve a riddle
+- 웃음을 참다 | يكتم ضحكه | to hold back one's laughter
+- 허세를 부리다 | يتباهى | to show off
+> 웃음은 사람 사이의 거리를 줄인다. | الضحك يقرّب بين الناس. | Laughter shortens the distance between people.
+> 그의 농담을 너무 진지하게 듣지 마세요. | لا تأخذ مزاحه بجدّية زائدة. | Don't take his jokes too seriously.
+? 신문의 그림 한 장이 정치가를 웃음으로 비판한다. 이것이 ___이다. | 풍자 / 아첨 / 허세 | النقد بالضحك: 풍자. | Criticism through laughter: 풍자.
+? “부장님은 세상에서 제일 똑똑하세요!” 승진하고 싶어서 하는 이런 말은 ___이다. | 아첨 / 조롱 / 수수께끼 | مديح لأجل مصلحة: 아첨. | Praise with an aim: 아첨.
+? 10센티미터짜리 물고기를 1미터라고 했다. 많이 ___ 것이다. | 과장한 / 비꼰 / 놀린 | مبالغة كبيرة: 과장하다. | A great exaggeration: 과장하다.
+? 시험에 떨어진 오빠가 말했다. “나 또 ___ 먹었어.” | 미역국 / 식은 죽 / 국수 | الرسوب: 미역국을 먹다. | Failing an exam: 미역국을 먹다.
+? 화병을 깬 아이가 모르는 일이라고 시치미를 ___. | 뗐다 / 썼다 / 맞았다 | العبارة الثابتة: 시치미를 떼다. | The set phrase: 시치미를 떼다.
+? 시장에서 사과 하나에 만 원을 냈다. 완전히 ___를 썼다. | 바가지 / 시치미 / 모자 | دفع أكثر بكثير: 바가지를 쓰다. | Paid far too much: 바가지를 쓰다.
+? 회의에 한 시간 늦은 사람에게 “일찍도 오셨네요”라고 하면 ___. | 비꼬는 말이다 / 칭찬하는 말이다 / 축하하는 말이다 | يقول العكس متهكّمًا: 비꼬다. | Saying the opposite as a dig: 비꼬다.
+? “아무도 안 웃네.” “그러게, 농담이 너무 ___.” | 썰렁했어 / 웃겼어 / 재치 있었어 | نكتة باردة: 썰렁하다. | A joke that falls flat: 썰렁하다.

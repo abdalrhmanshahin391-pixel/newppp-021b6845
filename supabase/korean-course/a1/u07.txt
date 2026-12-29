@@ -1,0 +1,238 @@
+@unit 7 | الأكل والمقهى | Food and the café
+
+@words W1 | المشروبات والمقهى | Drinks and the café
+물 | ماء | water | 여기요, 물 좀 주세요. | من فضلك، أعطني ماء. | Excuse me, some water please. | 💧
+커피 | قهوة | coffee | 저는 아침에 커피를 마셔요. | أشرب القهوة صباحًا. | I drink coffee in the morning. | ☕
+홍차 | شاي أسود | black tea | 요르단 사람은 홍차를 많이 마셔요. | يشرب الأردنيون الشاي كثيرًا. | Jordanians drink a lot of black tea. | 🫖
+녹차 | شاي أخضر | green tea | 우리 언니는 녹차를 좋아해요. | أختي الكبرى تحبّ الشاي الأخضر. | My older sister likes green tea. | 🍵
+우유 | حليب | milk | 아이가 우유를 마셔요. | الطفل يشرب الحليب. | The child is drinking milk. | 🥛
+주스 | عصير | juice | 오렌지 주스 한 잔 주세요. | كأس عصير برتقال من فضلك. | A glass of orange juice, please. | 🧃
+콜라 | كولا | cola | 콜라는 냉장고에 있어요. | الكولا في الثلاجة. | The cola is in the fridge. | 🥤
+얼음 | ثلج (للمشروبات) | ice | 이 주스에 얼음이 많아요. | في هذا العصير ثلج كثير. | There is a lot of ice in this juice. | 🧊
+설탕 | سكّر | sugar | 커피에 설탕이 없어요. | لا سكّر في القهوة. | There is no sugar in the coffee. | 🍬
+카페 | مقهى | café | 내일 카페에서 만나요. | لنلتقِ غدًا في المقهى. | Let's meet at the café tomorrow. | 🏪
+메뉴 | قائمة الطعام | menu | 메뉴 좀 주세요. | قائمة الطعام من فضلك. | The menu, please. | 📋
+케이크 | كعكة، كيك | cake | 이 케이크는 정말 예뻐요. | هذه الكعكة جميلة جدًا. | This cake is really pretty. | 🍰
+* 저는 매일 {녹차}를 마셔요. | أشرب الشاي الأخضر كل يوم. | I drink green tea every day.
+* 여기요, {커피} 두 잔 주세요. | من فضلك، فنجانا قهوة. | Excuse me, two coffees please.
+* 이 {카페}는 밤 열 시까지 해요. | هذا المقهى يعمل حتى العاشرة ليلًا. | This café is open until ten at night.
+* 저는 홍차에 {설탕}을 넣어요. | أضع السكّر في الشاي. | I put sugar in my tea.
+* {얼음} 좀 더 주세요. | مزيدًا من الثلج من فضلك. | A little more ice, please.
+* 유진 씨는 {우유}를 안 마셔요. | يوجين لا تشرب الحليب. | Yujin doesn't drink milk.
+
+@lesson S1 | 카페에서 | في المقهى | At the café
+intro | ندخل مقهى في سيول ونطلب بأدب: ماذا نشرب، وكم، وساخنًا أم باردًا، وهنا أم معنا. | We walk into a café in Seoul and order politely: what we want, how many, hot or iced, for here or to take away.
+sum | نطلب بـ 주세요: 커피 한 잔 주세요. ونأخذه معنا: 포장해 주세요. وبلا سكّر: 설탕은 빼 주세요. | We order with 주세요: 커피 한 잔 주세요. To take away: 포장해 주세요. Without sugar: 설탕은 빼 주세요.
+# 뭐 드릴까요? | ماذا تطلب؟ | What can I get you?
+rule | البائع يسأل: 뭐 드릴까요? ونجيب بما نريد ثم 주세요: 커피 주세요. | The person at the counter asks 뭐 드릴까요? Answer with what you want and 주세요: 커피 주세요.
+rule | يسألك: 여기에서 드세요? (هل تشرب هنا؟) وإن كنت ستأخذه معك: 포장해 주세요. | You will be asked 여기에서 드세요? (for here?). To take it away: 포장해 주세요.
+rule | عند التقديم يقول: 맛있게 드세요 (بالهناء والشفاء). | When it is served you hear 맛있게 드세요 (enjoy your meal).
+- 뭐 드릴까요? | ماذا أقدّم لك؟ | What can I get you?
+- 커피 한 잔 주세요. | فنجان قهوة من فضلك. | A cup of coffee, please.
+- 여기에서 드세요? | هل تشرب هنا؟ | Is it for here?
+- 포장해 주세요. | غلّفه لي من فضلك (سآخذه معي). | To take away, please.
+- 맛있게 드세요. | بالهناء والشفاء. | Enjoy your meal.
+> 녹차 한 잔하고 케이크 하나 주세요. | كأس شاي أخضر وكعكة واحدة من فضلك. | A green tea and one cake, please.
+> 저기요, 메뉴 좀 주세요. | عفوًا، قائمة الطعام من فضلك. | Excuse me, the menu please.
+? – 어서 오세요. 뭐 ___? – 커피 주세요. | 드릴까요 / 가세요 / 계세요 | سؤال البائع: 뭐 드릴까요? | The question at the counter: 뭐 드릴까요?
+? 홍차 한 잔 ___. | 주세요 / 와요 / 알아요 | نطلب بـ 주세요. | We order with 주세요.
+? – 여기에서 드세요? – 아니요, ___ 주세요. | 포장해 / 앉아 / 만나 | سنأخذه معنا: 포장해 주세요. | We take it away: 포장해 주세요.
+? 저기요, ___ 좀 주세요. 📋 | 메뉴 / 얼음 / 설탕 | قائمة الطعام: 메뉴. | The menu: 메뉴.
+? – 여기 커피 있어요. 맛있게 ___. – 감사합니다. | 드세요 / 가세요 / 계세요 | قبل الأكل والشرب: 맛있게 드세요. | Before eating and drinking: 맛있게 드세요.
+? – 커피 드릴까요? – 아니요, ___ 주세요. 🍵 | 녹차 / 우유 / 콜라 | الشاي الأخضر: 녹차. | Green tea: 녹차.
+# 얼음 많이 주세요 | ساخن أم بارد؟ | Hot or cold?
+rule | مشروب دافئ 따뜻한 거، ومشروب بارد 차가운 거: 따뜻한 거 주세요. | Something warm is 따뜻한 거, something cold 차가운 거: 따뜻한 거 주세요.
+rule | نريد أكثر: 많이 (كثيرًا) أو 더 (مزيدًا): 얼음 많이 주세요. | If you want more: 많이 (a lot) or 더 (more): 얼음 많이 주세요.
+rule | لا نريد شيئًا: نقول 빼 주세요 (بدونه): 설탕은 빼 주세요. | If you don't want something, say 빼 주세요 (leave it out): 설탕은 빼 주세요.
+- 따뜻한 거 주세요. | أريد شيئًا دافئًا. | Something warm, please.
+- 차가운 거 주세요. | أريد شيئًا باردًا. | Something cold, please.
+- 설탕은 빼 주세요. | بدون سكّر من فضلك. | No sugar, please.
+- 물 좀 더 주세요. | مزيدًا من الماء من فضلك. | Some more water, please.
+- 뜨거워요. | إنه ساخن جدًا. | It's hot.
+> 여기 차가운 우유 한 잔 주세요. | كأس حليب بارد هنا من فضلك. | A glass of cold milk here, please.
+> 저는 따뜻한 홍차를 좋아해요. | أحبّ الشاي الدافئ. | I like warm tea.
+? 콜라 한 잔 주세요. ___ 많이 주세요. 🧊 | 얼음 / 설탕 / 우유 | الثلج: 얼음. | Ice: 얼음.
+? 오늘은 정말 추워요. ___ 홍차 주세요. | 따뜻한 / 차가운 / 시원한 | الجوّ بارد، فنطلب شيئًا دافئًا: 따뜻한. | It's cold out, so something warm: 따뜻한.
+? 저는 설탕을 안 먹어요. 설탕은 ___ 주세요. | 빼 / 더 / 많이 | لا نريد السكّر: 빼 주세요. | We don't want sugar: 빼 주세요.
+? 물 ___ 더 주세요. | 좀 / 를 / 가 | 좀 تلطّف الطلب. | 좀 softens the request.
+? 이 주스는 아주 ___. 얼음이 많아요. | 차가워요 / 뜨거워요 / 따뜻해요 | الثلج كثير، إذن بارد: 차가워요. | A lot of ice, so cold: 차가워요.
+? 조심하세요! 이 커피는 아주 ___. ♨️ | 뜨거워요 / 차가워요 / 시원해요 | نحذّر من الساخن: 뜨거워요. | We warn about something hot: 뜨거워요.
+
+@words W2 | الطعام والوجبات | Food and meals
+밥 | أرز مطبوخ، وجبة | cooked rice, a meal | 한국 사람은 매일 밥을 먹어요. | يأكل الكوريون الأرز كل يوم. | Koreans eat rice every day. | 🍚
+빵 | خبز | bread | 저는 아침에 빵을 먹어요. | آكل الخبز صباحًا. | I eat bread in the morning. | 🍞
+김밥 | كيمباب: أرز ملفوف بالأعشاب البحرية | gimbap, rice rolled in seaweed | 김밥 두 줄 주세요. | لفّتا كيمباب من فضلك. | Two gimbap rolls, please. | 🍙
+비빔밥 | بيبيمباب: أرز مخلوط بالخضار | bibimbap, rice mixed with vegetables | 비빔밥 두 그릇 주세요. | صحنا بيبيمباب من فضلك. | Two bowls of bibimbap, please. | 🥗
+불고기 | بولغوغي: لحم متبّل مشوي | bulgogi, marinated grilled beef | 불고기는 소고기예요. | البولغوغي من لحم البقر. | Bulgogi is beef. | 🥩
+라면 | نودلز سريعة التحضير | instant noodles, ramyeon | 동생은 저녁에 라면을 먹어요. | أخي الأصغر يأكل النودلز مساءً. | My younger brother eats noodles in the evening. | 🍜
+김치 | كيمتشي: ملفوف مخمّر حارّ | kimchi, spicy fermented cabbage | 이 김치는 조금 매워요. | هذا الكيمتشي حارّ قليلًا. | This kimchi is a bit spicy. | 🌶️
+계란 | بيض | egg | 비빔밥에 계란이 있어요. | في البيبيمباب بيضة. | There is an egg in bibimbap. | 🥚
+생선 | سمك (للأكل) | fish (as food) | 아버지는 생선을 좋아해요. | أبي يحبّ السمك. | My father likes fish. | 🐟
+점심 | غداء | lunch | 우리는 열두 시에 점심을 먹어요. | نتغدّى في الثانية عشرة. | We have lunch at twelve. | 🍱
+식당 | مطعم | restaurant | 이 식당은 일요일에 쉬어요. | هذا المطعم يغلق يوم الأحد. | This restaurant is closed on Sundays. | 🍽️
+맛있어요 | لذيذ (맛있다) | delicious (맛있다) | 우리 어머니 케이크는 정말 맛있어요. | كعكة أمي لذيذة جدًا. | My mother's cake is really delicious. | 😋
+* 저는 매일 회사 {식당}에서 먹어요. | آكل كل يوم في مطعم الشركة. | I eat at the company canteen every day.
+* {김치}하고 밥 좀 더 주세요. | مزيدًا من الكيمتشي والأرز من فضلك. | Some more kimchi and rice, please.
+* 사라 씨는 {생선}을 안 먹어요. | سارة لا تأكل السمك. | Sara doesn't eat fish.
+* 오늘 {점심}은 김밥이에요. | غداء اليوم كيمباب. | Today's lunch is gimbap.
+* 이 {라면}은 너무 매워요. | هذه النودلز حارّة جدًا. | These noodles are too spicy.
+* 와, 이 불고기는 정말 {맛있어요}! | يا سلام، هذا البولغوغي لذيذ جدًا! | Wow, this bulgogi is really delicious!
+
+@lesson S2 | 한글: 소리가 바뀌어요 | الأصوات تتغيّر | Sounds that change
+intro | أحيانًا يغيّر الحرف صوته بسبب جاره، مثل «من بعد» في العربية. لا تحفظ القواعد كلها: اسمع الكلمة واقرأها. | Sometimes a letter changes its sound because of its neighbour. No need to learn every rule by heart: hear the word and read it.
+sum | قبل ㄴ أو ㅁ تصير ㅂ ㄷ ㄱ في النطق ㅁ ㄴ ㅇ: 작년 تُقرأ 장년. و ㅎ تعطي نفَسًا: 축하 تُقرأ 추카. | Before ㄴ or ㅁ the sounds ㅂ ㄷ ㄱ become ㅁ ㄴ ㅇ: 작년 is read 장년. ㅎ adds air: 축하 is read 추카.
+# 감사합니다 → 감사함니다 | قبل ㄴ و ㅁ | Before ㄴ and ㅁ
+rule | قبل ㄴ أو ㅁ يخرج الصوت من الأنف: ㅂ تصير ㅁ، و ㄷ تصير ㄴ، و ㄱ تصير ㅇ. | Before ㄴ or ㅁ the sound goes through the nose: ㅂ becomes ㅁ, ㄷ becomes ㄴ, ㄱ becomes ㅇ.
+rule | لذلك نسمع 감사합니다 هكذا: 감사함니다. ونسمع 작년 هكذا: 장년. | That is why 감사합니다 sounds like 감사함니다, and 작년 like 장년.
+= ㅂ + ㄴ | ㅁ + ㄴ: 입니다 – 임니다 | ㅁ + ㄴ: 입니다 – 임니다
+= ㄱ + ㄴ | ㅇ + ㄴ: 작년 – 장년 | ㅇ + ㄴ: 작년 – 장년
+= ㄱ + ㅁ | ㅇ + ㅁ: 한국말 – 한궁말 | ㅇ + ㅁ: 한국말 – 한궁말
+- 작년 | السنة الماضية | last year
+- 한국말 | الكلام الكوري، اللغة الكورية | spoken Korean
+- 국물 | مرق | broth
+> 저는 한국말을 조금 알아요. | أعرف الكورية قليلًا. | I know a little Korean.
+> 이 라면은 국물이 맛있어요. | مرق هذه النودلز لذيذ. | The broth of these noodles is delicious.
+? “한국말”은 “___”처럼 읽어요. | 한궁말 / 한군말 / 한굼말 | ㄱ قبل ㅁ تصير ㅇ. | ㄱ before ㅁ becomes ㅇ.
+? “작년”은 “___”처럼 읽어요. | 장년 / 잔년 / 잠년 | ㄱ قبل ㄴ تصير ㅇ. | ㄱ before ㄴ becomes ㅇ.
+? “입니다”는 “___”처럼 읽어요. | 임니다 / 인니다 / 잉니다 | ㅂ قبل ㄴ تصير ㅁ. | ㅂ before ㄴ becomes ㅁ.
+? “국물”은 “___”처럼 읽어요. | 궁물 / 군물 / 굼물 | ㄱ قبل ㅁ تصير ㅇ. | ㄱ before ㅁ becomes ㅇ.
+? “앞문”은 “___”처럼 읽어요. | 암문 / 안문 / 앙문 | ㅍ صوتها ㅂ، وقبل ㅁ تصير ㅁ. | ㅍ sounds like ㅂ, and before ㅁ it becomes ㅁ.
+? “감사합니다”는 “___”처럼 읽어요. | 감사함니다 / 감사한니다 / 감사항니다 | ㅂ قبل ㄴ تصير ㅁ. | ㅂ before ㄴ becomes ㅁ.
+# 축하 → 추카 | ㅎ وتغيّرات أخرى | ㅎ and other changes
+rule | ㅎ مع ㄱ ㄷ ㅂ ㅈ تعطي صوتًا بنفَس قوي: 축하 تُقرأ 추카. وقبل حركة تختفي: 좋아요 تُقرأ 조아요. | ㅎ with ㄱ ㄷ ㅂ ㅈ makes one puffed sound: 축하 is read 추카. Before a vowel it drops out: 좋아요 is read 조아요.
+rule | ㄴ بجانب ㄹ تصير ㄹ في معظم الكلمات: 연락 تُقرأ 열락. | ㄴ next to ㄹ becomes ㄹ in most words: 연락 is read 열락.
+rule | ㅌ قبل 이 تصير ㅊ: 같이 تُقرأ 가치. | ㅌ before 이 becomes ㅊ: 같이 is read 가치.
+= 좋아요 | تُقرأ 조아요 | read 조아요
+= 많이 | تُقرأ 마니 | read 마니
+= 같이 | تُقرأ 가치 | read 가치
+- 축하해요 | مبارك | congratulations
+- 연락 | اتصال، تواصل | contact, getting in touch
+- 설날 | رأس السنة القمرية | Lunar New Year
+> 생일 정말 축하해요. | عيد ميلاد سعيد جدًا. | A very happy birthday.
+> 우리는 설날에 할머니 집에 가요. | نذهب إلى بيت جدتي في رأس السنة القمرية. | At Lunar New Year we go to my grandmother's house.
+? “좋아요”는 “___”처럼 읽어요. | 조아요 / 조하요 / 조타요 | ㅎ تختفي قبل حركة. | ㅎ drops out before a vowel.
+? “많이”는 “___”처럼 읽어요. | 마니 / 만히 / 마히 | ㅎ تختفي و ㄴ تنتقل: 마니. | ㅎ drops out and ㄴ moves over: 마니.
+? “같이”는 “___”처럼 읽어요. | 가치 / 가티 / 가디 | ㅌ قبل 이 تصير ㅊ. | ㅌ before 이 becomes ㅊ.
+? “축하”는 “___”처럼 읽어요. | 추카 / 추하 / 추가 | ㄱ مع ㅎ = ㅋ. | ㄱ and ㅎ make ㅋ.
+? “연락”은 “___”처럼 읽어요. | 열락 / 연낙 / 염락 | ㄴ بجانب ㄹ تصير ㄹ. | ㄴ next to ㄹ becomes ㄹ.
+? “설날”은 “___”처럼 읽어요. | 설랄 / 선날 / 섬날 | ㄴ بجانب ㄹ تصير ㄹ. | ㄴ next to ㄹ becomes ㄹ.
+# 같이 읽어요 | لنقرأ معًا | Let's read together
+rule | قل الكلمة كاملة بسرعة عادية: الصوت الصحيح يأتي وحده تقريبًا. | Say the whole word at normal speed: the right sound comes almost by itself.
+rule | الكتابة ثابتة دائمًا، والذي يتغيّر هو النطق فقط. | The spelling always stays; only the sound changes.
+- 감사합니다 | شكرًا (gamsahamnida) | thank you (gamsahamnida)
+- 작년 | السنة الماضية (jangnyeon) | last year (jangnyeon)
+- 국물 | مرق (gungmul) | broth (gungmul)
+- 축하해요 | مبارك (chukahaeyo) | congratulations (chukahaeyo)
+- 같이 | معًا (gachi) | together (gachi)
+- 좋아요 | جيّد (joayo) | good (joayo)
+> 우리 같이 점심을 먹어요. | لنتغدَّ معًا. | Let's have lunch together.
+> 누르 씨는 작년에 한국에 왔어요. | جاءت نور إلى كوريا السنة الماضية. | Nur came to Korea last year.
+? 오늘이 생일이에요? “___!” 🎂 | 축하해요 / 미안해요 / 안녕히 가세요 | في عيد الميلاد: 축하해요. | On a birthday: 축하해요.
+? 저는 친구하고 ___ 영화를 봐요. | 같이 / 작년 / 국물 | معًا: 같이. | Together: 같이.
+? 이 ___이 정말 맛있어요. 🍲 | 국물 / 작년 / 연락 | المرق: 국물. | Broth: 국물.
+? ___에 한국에 왔어요. 지금은 서울에 살아요. | 작년 / 내일 / 국물 | حدث في الماضي: 작년. | It was in the past: 작년.
+? – 토요일은 어때요? – ___. 토요일에 만나요. | 좋아요 / 미안해요 / 몰라요 | نوافق: 좋아요. | We agree: 좋아요.
+? 친구가 선물을 줘요. “___!” 🎁 | 감사합니다 / 죄송합니다 / 여기요 | نشكر على الهدية: 감사합니다. | We say thanks for a gift: 감사합니다.
+
+@lesson G1 | 물 한 잔 주세요 | نطلب ونعدّ | Ordering and counting
+intro | للطلب كلمة واحدة تكفي: 주세요. ولنقول كم نريد، نحتاج كلمة عدّ لكل نوع: كأس، زجاجة، صحن، قطعة. | One word is enough to ask for things: 주세요. To say how many, each kind of thing has its counting word: cup, bottle, bowl, piece.
+sum | الترتيب في الكورية: الشيء ثم العدد ثم كلمة العدّ ثم 주세요: 커피 두 잔 주세요. و«و» هي 하고. | The Korean order: thing, number, counting word, 주세요: 커피 두 잔 주세요. “And” is 하고.
+# 빵하고 우유 주세요 | أريد كذا وكذا | This and that, please
+rule | نطلب: اسم الشيء ثم 주세요 (أعطني من فضلك): 물 주세요. | To ask for something: the thing and 주세요 (please give me): 물 주세요.
+rule | «و» بين اسمين: 하고، نكتبها في آخر الأول: 빵하고 우유. | “And” between two nouns is 하고, written onto the first: 빵하고 우유.
+rule | نترك 을/를 غالبًا في الطلب: 커피 주세요. ونضيف 좀 للأدب. | When ordering we usually leave out 을/를: 커피 주세요. Add 좀 to be polite.
+- 메뉴 주세요. | قائمة الطعام من فضلك. | The menu, please.
+- 빵하고 우유 주세요. | خبز وحليب من فضلك. | Bread and milk, please.
+- 김치 좀 더 주세요. | مزيدًا من الكيمتشي من فضلك. | A little more kimchi, please.
+- 비빔밥 하나 주세요. | واحد بيبيمباب من فضلك. | One bibimbap, please.
+> 저는 빵하고 계란을 먹어요. | آكل الخبز والبيض. | I eat bread and eggs.
+> 김밥하고 라면 하나 주세요. | كيمباب وطبق نودلز واحد من فضلك. | Gimbap and one ramyeon, please.
+? 여기요, 물 좀 ___. | 주세요 / 가세요 / 계세요 | نطلب بـ 주세요. | We ask with 주세요.
+? 케이크___ 커피 주세요. | 하고 / 까지 / 부터 | «و» بين اسمين: 하고. | “And” between nouns: 하고.
+? 김밥하고 ___ 주세요. 🍜 | 라면 / 식당 / 점심 | نطلب طعامًا: 라면. | We order food: 라면.
+? 저는 밥하고 생선___ 먹어요. | 을 / 를 / 가 | آخر 생선 حرف ساكن: 을. | 생선 ends in a consonant: 을.
+? 김치가 없어요. 김치 좀 ___ 주세요. | 더 / 몇 / 안 | نريد مزيدًا: 더 주세요. | We want more: 더 주세요.
+? 여기요, 비빔밥 ___ 주세요. | 하나 / 한 / 일 | بلا كلمة عدّ نقول العدد كاملًا: 하나. | Without a counting word use the full number: 하나.
+# 두 잔, 세 병, 한 그릇 | كلمات العدّ | Counting words
+rule | الترتيب: الشيء، العدد، كلمة العدّ: 커피 두 잔 (فنجانا قهوة). | The order: thing, number, counting word: 커피 두 잔 (two cups of coffee).
+rule | قبل كلمة العدّ يقصر العدد: 한، 두، 세، 네: 한 개، 두 잔. | Before a counting word the number is short: 한, 두, 세, 네: 한 개, 두 잔.
+rule | للناس 명، وباحترام 분: 몇 분이세요? (كم أنتم؟) | For people 명, and respectfully 분: 몇 분이세요? (how many are you?)
+- 콜라 한 병 | زجاجة كولا | a bottle of cola
+- 비빔밥 두 그릇 | صحنا بيبيمباب | two bowls of bibimbap
+- 학생 세 명 | ثلاثة طلاب | three students
+- 계란 네 개 | أربع بيضات | four eggs
+= 잔 | كأس، فنجان | a cup or a glass
+= 병 | زجاجة | a bottle
+= 그릇 | صحن عميق، زبدية | a bowl
+= 개 | حبّة، قطعة (لأشياء كثيرة) | a piece (many kinds of things)
+> 여기 물 세 잔 주세요. | ثلاث كؤوس ماء هنا من فضلك. | Three glasses of water here, please.
+> 식당에 사람이 열 명 있어요. | في المطعم عشرة أشخاص. | There are ten people in the restaurant.
+? 홍차 두 ___ 주세요. 🫖 | 잔 / 그릇 / 명 | المشروبات في كأس: 잔. | Drinks come in a cup: 잔.
+? 콜라 한 ___ 주세요. 🍾 | 병 / 그릇 / 명 | الزجاجة: 병. | A bottle: 병.
+? 비빔밥 세 ___ 주세요. | 그릇 / 병 / 명 | الأرز في صحن: 그릇. | Rice comes in a bowl: 그릇.
+? 사과 다섯 ___ 주세요. 🍎 | 개 / 잔 / 명 | نعدّ الفاكهة بـ 개. | Fruit is counted with 개.
+? 우리는 모두 네 ___이에요. | 명 / 잔 / 병 | نعدّ الناس بـ 명. | People are counted with 명.
+? 물 ___ 잔 주세요. | 두 / 둘 / 이 | قبل 잔 يقصر العدد: 두 잔. | Before 잔 the number is short: 두 잔.
+
+@lesson R1 | 읽기: 점심을 먹어요 | نص للقراءة: وقت الغداء | Reading: Lunch
+intro | سارة ومينسو في مطعم كوري. سارة لا تأكل اللحم اليوم وتسأل صاحب المطعم. | Sara and Minsu are in a Korean restaurant. Sara is not eating meat today and asks the owner.
+sum | فهمنا طلبًا كاملًا في مطعم، وصرنا نسأل عن اللحم ونطلب الطعام بدونه. | We understood a whole order in a restaurant and can ask about meat or have it left out.
+# 식당에서 | في المطعم | At the restaurant
+rule | اقرأ من يطلب ماذا. تنبّه إلى 빼 드릴까요؟ أي: هل أقدّمه بدونه؟ | Read who orders what. Watch for 빼 드릴까요?: “shall I leave it out for you?”
+rule | في المطاعم الكورية الأطباق الجانبية 반찬 مجانية عادة، وكذلك الماء. | In Korean restaurants the side dishes, 반찬, are usually free, and so is the water.
+- 몇 분이세요? | كم شخصًا أنتم؟ | How many are you?
+- 고기 | لحم | meat
+- 빼 드릴까요? | هل أقدّمه بدونه؟ | Shall I leave it out?
+- 매워요. | إنه حارّ. | It's spicy.
+> 주인: “어서 오세요! 몇 분이세요?” | صاحب المطعم: أهلًا وسهلًا! كم أنتم؟ | Owner: Welcome! How many are you?
+> 민수: “두 명이에요. 메뉴 좀 주세요.” | مينسو: اثنان. القائمة من فضلك. | Minsu: Two. The menu, please.
+> 사라: “이 비빔밥에 고기가 있어요?” | سارة: هل في هذا البيبيمباب لحم؟ | Sara: Is there meat in this bibimbap?
+> 주인: “네, 조금 있어요. 고기를 빼 드릴까요?” | صاحب المطعم: نعم، قليل. هل أقدّمه بلا لحم؟ | Owner: Yes, a little. Shall I leave it out?
+> 사라: “네, 고기는 빼 주세요. 계란은 괜찮아요.” | سارة: نعم، بلا لحم من فضلك. البيض لا بأس به. | Sara: Yes, no meat please. Egg is fine.
+> 민수: “저는 불고기하고 밥 한 그릇 주세요.” | مينسو: وأنا بولغوغي وصحن أرز من فضلك. | Minsu: Bulgogi and a bowl of rice for me, please.
+> 사라: “와, 맛있어요! 그런데 조금 매워요. 물 좀 주세요!” | سارة: لذيذ! لكنه حارّ قليلًا. ماء من فضلك! | Sara: Wow, delicious! But a bit spicy. Water, please!
+? 식당에 사라 씨하고 ___ 씨가 있어요. | 민수 / 하준 / 지은 | سارة مع مينسو. | Sara is with Minsu.
+? 사라 씨는 ___을 먹어요. | 비빔밥 / 라면 / 생선 | سارة تأكل البيبيمباب. | Sara eats bibimbap.
+? 사라 씨 비빔밥에 ___가 없어요. | 고기 / 채소 / 김치 | طلبت سارة الطعام بلا لحم. | Sara asked for no meat.
+? 민수 씨는 ___하고 밥을 먹어요. | 불고기 / 김밥 / 계란 | مينسو طلب البولغوغي. | Minsu ordered bulgogi.
+? 비빔밥은 맛있어요. 그런데 조금 ___. | 매워요 / 차가워요 / 비싸요 | سارة تقول: 매워요. | Sara says: 매워요.
+? 사라: “조금 매워요. ___ 좀 주세요!” | 물 / 콜라 / 설탕 | سارة تطلب الماء. | Sara asks for water.
+# 무슨 고기예요? | أيّ لحم هذا؟ | What meat is it?
+rule | نسأل عن نوع اللحم: 이거는 무슨 고기예요? والجواب مثلًا: 소고기예요 (لحم بقر). | Ask what meat it is: 이거는 무슨 고기예요? The answer may be 소고기예요 (beef).
+rule | نقول ما لا نأكله بـ 안 قبل الفعل: 저는 고기를 안 먹어요. | To say what you don't eat, put 안 before the verb: 저는 고기를 안 먹어요.
+rule | الطعام الحلال: 할랄 음식. نسأل: 할랄 음식이 있어요? | Halal food is 할랄 음식. Ask: 할랄 음식이 있어요?
+- 소고기예요. | هو لحم بقر. | It's beef.
+- 닭고기예요. | هو لحم دجاج. | It's chicken.
+- 고기는 빼 주세요. | بلا لحم من فضلك. | No meat, please.
+- 할랄 음식이 있어요? | هل عندكم طعام حلال؟ | Do you have halal food?
+- 안 매워요? | أليس حارًّا؟ | Isn't it spicy?
+> 저는 닭고기를 정말 좋아해요. | أحبّ لحم الدجاج كثيرًا. | I really like chicken.
+> 서울에 할랄 식당이 있어요. | في سيول مطاعم حلال. | There are halal restaurants in Seoul.
+? – 이거는 ___ 고기예요? – 소고기예요. | 무슨 / 누구 / 몇 | نسأل عن النوع بـ 무슨. | We ask for the kind with 무슨.
+? 저는 고기를 안 먹어요. 고기는 ___ 주세요. | 빼 / 더 / 많이 | لا نريد اللحم: 빼 주세요. | We don't want meat: 빼 주세요.
+? – 김치가 매워요? – 아니요, ___ 매워요. | 안 / 정말 / 아주 | ننفي الفعل بـ 안 قبله. | We deny a verb with 안 before it.
+? – 몇 ___이세요? – 세 명이에요. | 분 / 잔 / 개 | نعدّ الضيوف باحترام: 분. | Guests are counted with respect: 분.
+? 너무 매워요. ___ 좀 주세요. | 물 / 의자 / 가방 | مع الطعام الحارّ نشرب الماء: 물. | With spicy food we drink water: 물.
+? 와, 이거 정말 ___! 하나 더 주세요. | 맛있어요 / 없어요 / 몰라요 | نريد المزيد لأنه لذيذ: 맛있어요. | We want more because it is delicious: 맛있어요.
+
+@lesson Q1 | 7과 복습 | مراجعة الوحدة 7 | Review: unit 7
+intro | مراجعة الطعام والشراب والطلب بـ 주세요 وكلمات العدّ والأصوات التي تتغيّر. | Review of food and drink, ordering with 주세요, the counting words and the sounds that change.
+sum | راجعنا الوحدة 7. التالي: التسوّق والأسعار، والكلمات الأجنبية، وكيف نكتب اسمنا بالكورية. | Unit 7 reviewed. Next: shopping and prices, loanwords, and how to write your own name in Korean.
+words
+# 커피 두 잔 주세요 | فنجانا قهوة من فضلك | Two coffees, please
+rule | الشيء، العدد القصير، كلمة العدّ، 주세요: 물 한 잔 주세요. | Thing, short number, counting word, 주세요: 물 한 잔 주세요.
+rule | «و» بين اسمين 하고. وبدونه: 빼 주세요. ومزيدًا: 더 주세요. | “And” between nouns is 하고. Without it: 빼 주세요. More: 더 주세요.
+- 뭐 드릴까요? | ماذا أقدّم لك؟ | What can I get you?
+- 포장해 주세요. | غلّفه لي من فضلك (سآخذه معي). | To take away, please.
+- 설탕은 빼 주세요. | بدون سكّر من فضلك. | No sugar, please.
+- 정말 맛있어요. | لذيذ جدًا. | It's really delicious.
+> 여기 녹차 두 잔 주세요. | كأسا شاي أخضر هنا من فضلك. | Two green teas here, please.
+> 저는 점심에 김밥을 먹어요. | آكل الكيمباب على الغداء. | I eat gimbap for lunch.
+? 커피 ___ 잔 주세요. | 세 / 셋 / 삼 | قبل 잔 يقصر العدد: 세 잔. | Before 잔 the number is short: 세 잔.
+? 라면 한 ___ 주세요. 🍜 | 그릇 / 병 / 명 | النودلز في صحن: 그릇. | Noodles come in a bowl: 그릇.
+? 빵___ 우유 주세요. | 하고 / 부터 / 까지 | «و» بين اسمين: 하고. | “And” between nouns: 하고.
+? 저는 고기를 안 먹어요. 고기는 ___ 주세요. | 빼 / 더 / 많이 | بدون لحم: 빼 주세요. | Without meat: 빼 주세요.
+? – 뭐 ___? – 홍차 한 잔 주세요. | 드릴까요 / 주세요 / 계세요 | سؤال البائع: 뭐 드릴까요? | The question at the counter: 뭐 드릴까요?
+? 우리는 열두 시에 ___을 먹어요. | 점심 / 식당 / 메뉴 | وجبة الظهر: 점심. | The midday meal: 점심.
+? “작년”은 “___”처럼 읽어요. | 장년 / 잔년 / 잠년 | ㄱ قبل ㄴ تصير ㅇ. | ㄱ before ㄴ becomes ㅇ.
+? “같이”는 “___”처럼 읽어요. | 가치 / 가티 / 가디 | ㅌ قبل 이 تصير ㅊ. | ㅌ before 이 becomes ㅊ.

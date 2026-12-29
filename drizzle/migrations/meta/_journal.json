@@ -594,7 +594,42 @@
       "idx": 84,
       "version": "7",
       "when": 1798020090000,
-      "tag": "0084_free_start_for_everyone",
+      "tag": "0084_korean_a1",
+      "breakpoints": true
+    },
+    {
+      "idx": 85,
+      "version": "7",
+      "when": 1798020100000,
+      "tag": "0085_korean_a2",
+      "breakpoints": true
+    },
+    {
+      "idx": 86,
+      "version": "7",
+      "when": 1798020110000,
+      "tag": "0086_korean_b1",
+      "breakpoints": true
+    },
+    {
+      "idx": 87,
+      "version": "7",
+      "when": 1798020120000,
+      "tag": "0087_korean_b2",
+      "breakpoints": true
+    },
+    {
+      "idx": 88,
+      "version": "7",
+      "when": 1798020130000,
+      "tag": "0088_korean_c1",
+      "breakpoints": true
+    },
+    {
+      "idx": 89,
+      "version": "7",
+      "when": 1798020140000,
+      "tag": "0089_free_start_for_everyone",
       "breakpoints": true
     }
   ]

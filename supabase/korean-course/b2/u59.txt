@@ -1,0 +1,212 @@
+@unit 59 | الصحة والأخلاق | Health and ethics
+
+@words W1 | أخلاقيات الطب | Medical ethics
+생명 윤리 | أخلاقيات الطبّ والحياة | bioethics | 이번 학기에 생명 윤리 수업을 들어요. | أحضر هذا الفصل مادة أخلاقيات الطب. | This term I'm taking a bioethics class. | ⚖️
+장기 기증 | التبرّع بالأعضاء | organ donation | 가족과 장기 기증에 대해 이야기했어요. | تحدّثت مع عائلتي عن التبرّع بالأعضاء. | I talked with my family about organ donation. | 💞
+유전자 | جين، مورّثة | gene | 눈 색은 유전자가 결정해요. | الجينات هي التي تحدّد لون العينين. | Genes decide the colour of our eyes. | 🧬
+임상 시험 | تجربة سريرية | clinical trial | 그 약은 아직 임상 시험을 하고 있어요. | ما زال ذلك الدواء في التجارب السريرية. | That medicine is still in clinical trials. | 🧪
+동의서 | ورقة موافقة | consent form | 수술 전에 동의서를 꼼꼼히 읽었어요. | قرأت ورقة الموافقة بدقّة قبل العملية. | I read the consent form carefully before the operation. | 📝
+백신 | لقاح | vaccine | 겨울이 오기 전에 백신을 맞았어요. | أخذت اللقاح قبل مجيء الشتاء. | I had the vaccine before winter came. | 💉
+부작용 | أعراض جانبية | side effect | 이 약은 부작용이 거의 없어요. | ليس لهذا الدواء أعراض جانبية تقريبًا. | This medicine has hardly any side effects. | 🤢
+신약 | دواء جديد | new drug | 연구팀이 십 년 만에 신약을 만들었어요. | صنع فريق البحث دواءً جديدًا بعد عشر سنوات. | After ten years the research team produced a new drug. | 💊
+의료진 | الطاقم الطبّي | medical staff | 의료진이 밤새 환자를 지켜봤어요. | راقب الطاقم الطبي المريض طوال الليل. | The medical staff watched over the patient all night. | 🏥
+난치병 | مرض يصعب شفاؤه | hard-to-cure disease | 그 의사는 20년 동안 난치병을 연구했어요. | بحث ذلك الطبيب في الأمراض المستعصية عشرين سنة. | That doctor has studied hard-to-cure diseases for 20 years. | 🔬
+존엄성 | كرامة الإنسان | human dignity | 병원은 환자의 존엄성을 지켜야 해요. | على المستشفى أن يحفظ كرامة المريض. | A hospital must protect the patient's dignity. | 🕊️
+회복해요 | يتعافى (회복하다) | recover (회복하다) | 환자들은 대개 집에서 건강을 회복해요. | يستعيد المرضى صحتهم في البيت عادةً. | Patients usually recover their health at home. | 🌤️
+* 환자가 {동의서}에 서명하지 않으면 수술할 수 없어요. | لا يمكن إجراء العملية إن لم يوقّع المريض الموافقة. | We can't operate unless the patient signs the consent form.
+* 그 {백신}은 아이들에게도 안전하다고 해요. | يقال إن ذلك اللقاح آمن للأطفال أيضًا. | They say that vaccine is safe for children too.
+* 약을 먹은 뒤에 {부작용}이 생겼어요. | ظهرت أعراض جانبية بعد تناول الدواء. | I had side effects after taking the medicine.
+* 어머니는 수술 후에 빨리 {회복하셨어요}. | تعافت أمي بسرعة بعد العملية. | My mother recovered quickly after the operation.
+* {신약}이 나오려면 시간이 오래 걸려요. | يحتاج ظهور دواء جديد إلى وقت طويل. | It takes a long time for a new drug to come out.
+* {의료진} 덕분에 아버지가 다시 걸으세요. | بفضل الطاقم الطبي عاد أبي يمشي. | Thanks to the medical staff my father can walk again.
+
+@lesson S1 | 부드럽게 의견 말하기 | نقول رأينا بلطف | Giving an opinion gently
+intro | المواضيع الحسّاسة مثل المرض والعلاج تحتاج إلى كلام ليّن. نتعلّم أن نمهّد لرأينا، وأن نترك للآخر مساحة ليخالفنا من غير خصام. | Sensitive subjects such as illness call for soft words. We learn to lead up to an opinion and to leave the other person room to disagree without a quarrel.
+sum | نمهّد: 조심스러운 이야기지만. نترك مساحة: 사람마다 다를 수 있지만. ونتفهّم: 그럴 수도 있겠네요. | Lead up: 조심스러운 이야기지만. Leave room: 사람마다 다를 수 있지만. Show understanding: 그럴 수도 있겠네요.
+# 조심스러운 이야기지만 | هذا كلام حسّاس لكن | It's a delicate matter, but
+rule | نمهّد قبل الرأي: 조심스러운 이야기지만، 제가 잘 모를 수도 있지만. | Lead up to the opinion: 조심스러운 이야기지만, 제가 잘 모를 수도 있지만.
+rule | نقدّم الرأي سؤالًا لا حكمًا: 본인에게 먼저 물어보면 어떨까요? | Offer the opinion as a question, not a verdict: 본인에게 먼저 물어보면 어떨까요?
+rule | نذكر أن الناس مختلفون: 사람마다 생각이 다를 수 있지만. | Admit that people differ: 사람마다 생각이 다를 수 있지만.
+- 조심스러운 이야기지만 | هذا موضوع حسّاس لكن | it's a delicate matter, but
+- 제가 잘 모를 수도 있지만 | قد لا أعرف جيدًا لكن | I may not know enough, but
+- 사람마다 다를 수 있지만 | قد يختلف من شخص لآخر لكن | it may differ from person to person, but
+- 본인에게 물어보면 어떨까요? | ما رأيك أن نسأل صاحب الشأن؟ | How about asking the person concerned?
+> 조심스러운 이야기지만 한번 생각해 보세요. | الموضوع حسّاس، لكن فكّر فيه. | It's a delicate matter, but please think about it.
+> 환자 본인에게 먼저 물어보면 어떨까요? | ما رأيكم أن نسأل المريض نفسه أولًا؟ | How about asking the patient first?
+? ___ 이야기지만, 이제 운전을 그만두시는 게 어떨까요? | 조심스러운 / 신나는 / 맛있는 | نمهّد لموضوع حسّاس: 조심스러운 이야기지만. | Leading up to a delicate subject: 조심스러운 이야기지만.
+? 제가 잘 모를 ___ 있지만, 다른 병원에도 가 보세요. | 수도 / 줄도 / 지도 | احتمال: -(으)ㄹ 수도 있다. | A possibility: -(으)ㄹ 수도 있다.
+? 사람___ 생각이 다를 수 있지만, 저는 집이 더 편할 것 같아요. | 마다 / 부터 / 까지 | كل شخص على حدة: 마다. | Each and every person: 마다.
+? 결정하기 전에 가족과 이야기해 보면 ___? | 어떨까요 / 어땠어요 / 어디예요 | اقتراح لطيف: -(으)면 어떨까요? | A gentle suggestion: -(으)면 어떨까요?
+? 우리가 정하지 말고 환자 ___에게 물어봅시다. | 본인 / 의견 / 동의서 | الشخص نفسه: 본인. | The person concerned: 본인.
+? 친구가 아파요. 부드럽게 말하고 싶어요. “___” | 좀 쉬는 게 어떨까요? / 당장 쉬어라! / 왜 안 쉬어? | السؤال ألطف من الأمر. | A question is softer than an order.
+# 그럴 수도 있겠네요 | قد يكون كذلك | That may well be
+rule | نتفهّم رأي الآخر من غير أن نوافق: 그럴 수도 있겠네요. | Show that you see the other view without agreeing: 그럴 수도 있겠네요.
+rule | ثم نضيف رأينا: 그런데 한편으로는 걱정도 돼요. | Then add your own view: 그런데 한편으로는 걱정도 돼요.
+rule | ونترك القرار لصاحبه: 결정은 가족이 하셔야죠. | And leave the decision to those concerned: 결정은 가족이 하셔야죠.
+- 그럴 수도 있겠네요. | قد يكون ذلك صحيحًا. | That may well be.
+- 한편으로는 | من ناحية أخرى | on the other hand
+- 무슨 말씀인지 알겠어요. | أفهم ما تقصده. | I see what you mean.
+- 마음이 이해돼요. | أتفهّم شعورك. | I understand how you feel.
+> 무슨 말씀인지 알겠어요. 그런데 조금 걱정돼요. | أفهم ما تقصده، لكنني قلق قليلًا. | I see what you mean. But I'm a little worried.
+> 한편으로는 할머니의 마음도 이해돼요. | من ناحية أخرى أتفهّم شعور جدّتي أيضًا. | On the other hand, I understand how Grandmother feels too.
+? – 저는 요양원이 더 안전하다고 생각해요. – 그럴 수도 ___. | 있겠네요 / 없었어요 / 있으세요 | نتفهّم رأيه: 그럴 수도 있겠네요. | Seeing the other view: 그럴 수도 있겠네요.
+? 새 치료법이 기대돼요. 그런데 ___ 부작용이 걱정되기도 해요. | 한편으로는 / 그 덕분에 / 그러니까 | نذكر الوجه الآخر: 한편으로는. | The other side of the matter: 한편으로는.
+? 무슨 말씀인지 ___. 그래도 저는 생각이 조금 달라요. | 알겠어요 / 잊었어요 / 물었어요 | نُظهر أننا فهمنا قبل أن نخالف. | We show that we understood before disagreeing.
+? 혼자 결정하기 힘드셨겠어요. 그 마음이 ___. | 이해돼요 / 취소돼요 / 지루해요 | نواسي الآخر: 마음이 이해돼요. | Comforting someone: 마음이 이해돼요.
+? 제 의견은 여기까지예요. ___은 환자 가족이 하셔야죠. | 결정 / 부작용 / 백신 | نترك القرار لأصحابه: 결정. | Leaving the decision to them: 결정.
+? 다른 사람의 말을 이해한다고 할 때 쓰는 말은 “___”이다. | 그럴 수도 있겠네요 / 말도 안 돼요 / 큰일 났어요 | العبارة اللطيفة: 그럴 수도 있겠네요. | The gentle phrase: 그럴 수도 있겠네요.
+
+@words W2 | الرعاية والتقدّم في السن | Care and ageing
+고령화 | شيخوخة المجتمع | ageing of the population | 농촌에서는 고령화가 더 빨라요. | شيخوخة السكان أسرع في الريف. | The population is ageing faster in the countryside. | 📈
+노인 | كبير السن | elderly person | 이 식당은 노인에게 점심을 무료로 줘요. | يقدّم هذا المطعم الغداء مجانًا لكبار السن. | This restaurant gives elderly people a free lunch. | 👵
+치매 | الخَرَف | dementia | 치매는 빨리 발견하는 것이 중요해요. | المهم في الخرف أن يُكتشف مبكرًا. | With dementia it is important to find it early. | 🧠
+간병인 | مُرافق المريض | carer (for a patient) | 낮에는 간병인이 할아버지 옆에 있어요. | يبقى المرافق بجانب جدّي في النهار. | During the day a carer stays with my grandfather. | 🧑‍⚕️
+요양원 | دار رعاية المسنّين | nursing home | 주말마다 요양원에서 피아노를 쳐요. | أعزف البيانو في دار المسنّين كل نهاية أسبوع. | Every weekend I play the piano at a nursing home. | 🏡
+돌봄 | رعاية | care | 혼자 사시는 분들께는 돌봄이 필요해요. | يحتاج من يعيشون وحدهم إلى رعاية. | People who live alone need care. | 🤲
+보청기 | سمّاعة أذن | hearing aid | 할머니는 보청기를 끼고 전화를 받으세요. | تضع جدّتي السمّاعة وتردّ على الهاتف. | My grandmother puts in her hearing aid to answer the phone. | 👂
+휠체어 | كرسي متحرّك | wheelchair | 이 버스는 휠체어도 탈 수 있어요. | يمكن للكراسي المتحركة ركوب هذه الحافلة. | Wheelchairs can get on this bus too. | 🧑‍🦽
+지팡이 | عكّاز، عصا | walking stick | 할아버지는 산책할 때 지팡이를 짚으세요. | يتوكّأ جدّي على عصا حين يتمشّى. | My grandfather uses a stick when he goes for a walk. | 🦯
+수명 | عمر الإنسان (المتوقّع) | lifespan | 한국인의 평균 수명이 많이 늘었어요. | ارتفع متوسط عمر الكوريين كثيرًا. | The average lifespan of Koreans has risen a lot. | ⏳
+보살펴요 | يعتني بـ (보살피다) | look after (보살피다) | 이모는 아픈 외할머니를 정성껏 보살펴요. | تعتني خالتي بجدّتي المريضة بكل حب. | My aunt looks after my sick grandmother devotedly. | 💗
+부축해요 | يسند شخصًا ليمشي (부축하다) | support someone walking (부축하다) | 하준 씨가 다친 친구를 부축해요. | يسند هاجون صديقه المصاب. | Hajun supports his injured friend. | 🤝
+* 간호사가 환자를 {부축해서} 화장실에 갔어요. | أسندت الممرضة المريض وأخذته إلى الحمّام. | The nurse supported the patient and took him to the bathroom.
+* 누가 우리 부모님을 {보살필} 수 있을까요? | من يستطيع أن يعتني بوالدينا؟ | Who could look after our parents?
+* {고령화} 때문에 일할 사람이 줄어들고 있어요. | يقلّ عدد القادرين على العمل بسبب شيخوخة السكان. | Because of the ageing population there are fewer people to work.
+* 계단이 많아서 {휠체어}로는 못 올라가요. | لا يمكن الصعود بالكرسي المتحرك لكثرة الدرج. | There are too many steps to get up in a wheelchair.
+* {치매}에 걸린 할머니가 제 이름을 기억하셨어요. | تذكّرت جدّتي المصابة بالخرف اسمي. | My grandmother, who has dementia, remembered my name.
+* 그 {간병인}은 말도 참 따뜻하게 해요. | كلام ذلك المرافق دافئ حقًا. | That carer has such a warm way of speaking too.
+
+@lesson G1 | -지 않을까 싶다·-다고 볼 수 있다 | ربما، ويمكن أن نعدّه | I rather think, one could say
+intro | لا نقول دائمًا «هذا صحيح» بقوة. للكورية عبارات تليّن الرأي: ظنّ شخصي حذر، وحكم هادئ يستند إلى أسباب. | We don't always say flatly “this is right”. Korean has phrases that soften an opinion: a careful personal guess, and a calm judgement with reasons behind it.
+sum | ظنّ لطيف: 어렵지 않을까 싶어요. حكم مبني على أسباب: 성공이라고 볼 수 있다. | A soft guess: 어렵지 않을까 싶어요. A judgement with grounds: 성공이라고 볼 수 있다.
+# 어렵지 않을까 싶어요 | أظنّه صعبًا ربما | I rather think it's hard
+rule | -지 않을까 싶다 نفي في الشكل، وإثبات في المعنى: 어렵지 않을까 싶어요 = أظنّه صعبًا. | -지 않을까 싶다 looks negative but means yes: 어렵지 않을까 싶어요 = I rather think it's hard.
+rule | للماضي: -지 않았을까 싶다: 힘들지 않았을까 싶어요. | For the past: -지 않았을까 싶다: 힘들지 않았을까 싶어요.
+rule | هي رأي المتكلم، فلا نستعملها لما نعرفه يقينًا. | It gives the speaker's own guess, so not for facts we are sure of.
+- 어렵지 않을까 싶어요. | أظنّه صعبًا. | I rather think it's difficult.
+- 이게 더 낫지 않을까 싶어요. | ربما كان هذا أفضل. | I'd say this one may be better.
+- 힘들지 않았을까 싶어요. | أظنّه كان متعبًا. | I imagine it was hard.
+- 필요하지 않을까 싶습니다. | أظنّ أنه لازم (رسميًا). | I would think it is necessary (formal).
+> 할머니께는 집이 더 편하지 않을까 싶어요. | أظنّ أن البيت أريح لجدّتي. | I rather think home is more comfortable for Grandmother.
+> 환자도 그때 많이 힘들지 않았을까 싶어요. | أظنّ أن المريض أيضًا تعب كثيرًا حينها. | I imagine it was very hard for the patient too.
+? 이 약은 아이에게 너무 강하지 ___ 싶어요. | 않을까 / 않아서 / 않으면 | العبارة: -지 않을까 싶다. | The phrase: -지 않을까 싶다.
+? “비싸지 않을까 싶어요”는 ___는 뜻이다. | 비쌀 것 같다 / 싸다 / 비싸지 않다 | نفي في الشكل وإثبات في المعنى. | Negative in form, positive in meaning.
+? 답장이 없네요. 어제 많이 바쁘지 ___ 싶어요. | 않았을까 / 않을까 / 않니 | عن الأمس: -지 않았을까. | About yesterday: -지 않았을까.
+? 혼자 사시니까 많이 ___ 않을까 싶어요. | 외롭지 / 외로워 / 외로운 | الجذر + 지: 외롭지. | The stem + 지: 외롭지.
+? 의견을 부드럽게 말할 때: “수술보다 약이 낫지 않을까 ___.” | 싶어요 / 봤어요 / 줘요 | تنتهي العبارة بـ 싶다. | The phrase ends with 싶다.
+? 아는 사실을 말할 때 알맞은 문장은 “___”이다. | 이 병원은 1990년에 생겼어요 / 1990년에 생기지 않았을까 싶어요 / 1990년에 생겼나 봐요 | الحقيقة المعروفة نقولها مباشرة. | A known fact is stated directly.
+# 성공이라고 볼 수 있다 | يمكن أن نعدّه نجاحًا | It can be called a success
+rule | -다고 볼 수 있다 = يمكن أن نعدّه كذا، وهي شائعة في المقالات والتقارير. | -다고 볼 수 있다 = it can be seen as, common in essays and reports.
+rule | فعل + ㄴ/는다고، صفة + 다고، اسم + (이)라고: 변한다고، 안전하다고، 성공이라고. | Verb + ㄴ/는다고, adjective + 다고, noun + (이)라고: 변한다고, 안전하다고, 성공이라고.
+rule | والنفي حكم حذر: 아직 안전하다고 볼 수 없다. | The negative is a careful judgement too: 아직 안전하다고 볼 수 없다.
+- 성공이라고 볼 수 있다 | يمكن أن نعدّه نجاحًا | it can be seen as a success
+- 안전하다고 볼 수 없다 | لا يمكن أن نعدّه آمنًا | it cannot be considered safe
+- 생각이 달라졌다고 볼 수 있다 | يمكن القول إن الفكر تغيّر | one could say views have changed
+- 가장 큰 이유라고 볼 수 있다 | يمكن عدّه السبب الأكبر | it can be seen as the main reason
+> 이번 임상 시험은 성공이라고 볼 수 있다. | يمكن أن نعدّ هذه التجربة السريرية ناجحة. | This clinical trial can be considered a success.
+> 아직은 그 약이 안전하다고 볼 수 없다. | لا يمكن بعدُ أن نعدّ ذلك الدواء آمنًا. | That medicine can't be considered safe yet.
+? 환자의 90%가 회복했다. 새 치료법은 효과가 ___ 볼 수 있다. | 있다고 / 없다고 / 있어서 | شُفي معظمهم، إذن له أثر: 있다고. | Most recovered, so it works: 있다고.
+? 이것은 우리 사회의 큰 ___ 볼 수 있다. | 문제라고 / 문제다고 / 문제여서 | اسم + (이)라고. | Noun + (이)라고.
+? 부작용이 많이 나타났다. 아직 안전하다고 볼 수 ___. | 없다 / 있다 / 같다 | الأعراض كثيرة، إذن ليس آمنًا. | Many side effects, so not safe yet.
+? 노인에 대한 생각이 점점 ___ 볼 수 있다. | 변한다고 / 변하라고 / 변하자고 | فعل + ㄴ/는다고. | Verb + ㄴ/는다고.
+? 고령화는 앞으로 더 ___ 볼 수 있다. | 심해진다고 / 심해지다고 / 심해지라고 | الفعل 심해지다 يصير 심해진다고. | The verb 심해지다 becomes 심해진다고.
+? 표를 보면 두 병원의 결과는 거의 같다고 볼 ___ 있다. | 수 / 것 / 줄 | العبارة: -다고 볼 수 있다. | The phrase: -다고 볼 수 있다.
+
+@lesson G2 | -(으)ㄹ 만하다·우려가 있다·-기 십상이다 | يستحق، يُخشى، يسهل أن يقع | Worth it, a risk, bound to
+intro | نقيّم الأشياء: هذا يستحق التجربة، وهذا يُخشى منه، وهذا ينتهي غالبًا بمشكلة. | We weigh things up: this is worth trying, that carries a risk, and this usually ends badly.
+sum | يستحق: 해 볼 만하다. خوف رسمي: 커질 우려가 있다. نهاية سيئة متوقّعة: 다치기 십상이다. | Worth doing: 해 볼 만하다. A formal concern: 커질 우려가 있다. A likely bad end: 다치기 십상이다.
+# 읽을 만해요 | يستحق القراءة | Worth reading
+rule | -(으)ㄹ 만하다 = يستحق أن نفعله: 읽을 만한 책 كتاب يستحق القراءة. | -(으)ㄹ 만하다 = worth doing: 읽을 만한 책, a book worth reading.
+rule | ومع 화나다، 놀라다: له ما يبرّره: 화날 만해요 (معه حق أن يغضب). | With 화나다, 놀라다 it means “understandably”: 화날 만해요 (no wonder they're angry).
+rule | كثيرًا ما تأتي مع -아/어 보다: 한번 해 볼 만해요. | It often goes with -아/어 보다: 한번 해 볼 만해요.
+- 읽을 만한 책 | كتاب يستحق القراءة | a book worth reading
+- 한번 해 볼 만해요. | يستحق أن نجرّبه. | It's worth a try.
+- 믿을 만한 사람 | شخص جدير بالثقة | a person you can trust
+- 화날 만해요. | معه حق أن يغضب. | No wonder they're angry.
+> 이 치료는 한번 받아 볼 만해요. | هذا العلاج يستحق أن نجرّبه. | This treatment is worth trying.
+> 그분은 정말 믿을 만한 의사예요. | هو طبيب جدير بالثقة حقًا. | He is a doctor you can really trust.
+? 이 책은 두 번 ___ 만해요. 정말 재미있어요. | 읽을 / 읽는 / 읽은 | قبل 만하다 نضع -(으)ㄹ. | -(으)ㄹ comes before 만하다.
+? 약속을 다섯 번이나 어겼어요? 친구가 ___ 만하네요. | 화날 / 기쁠 / 웃을 | غضبه مبرَّر: 화날 만하다. | The anger is understandable: 화날 만하다.
+? 그 사람은 거짓말을 한 적이 없어요. 믿을 ___ 사람이에요. | 만한 / 만하게 / 만해서 | قبل اسم: 만한. | Before a noun: 만한.
+? 경주에는 가 볼 ___ 곳이 많아요. | 만한 / 뻔한 / 척한 | مكان يستحق الزيارة: 가 볼 만한 곳. | A place worth visiting: 가 볼 만한 곳.
+? 값은 좀 비싸지만 효과가 좋아서 살 ___. | 만해요 / 뻔해요 / 적 있어요 | يستحق الشراء: 살 만하다. | Worth buying: 살 만하다.
+? – 이 영화 재미있어요? – 네, 주말에 한번 볼 ___. | 만해요 / 줄 알아요 / 수 없어요 | ننصح به: 볼 만하다. | Recommending it: 볼 만하다.
+# 커질 우려가 있다·다치기 십상이다 | خوف، ونهاية متوقّعة | A concern, a likely end
+rule | -(으)ㄹ 우려가 있다 = يُخشى أن. أسلوب رسمي للأخبار والتقارير، ولأمر سيّئ فقط. | -(으)ㄹ 우려가 있다 = there is a risk that: formal, for news and reports, and only for bad things.
+rule | -기 십상이다 = هذا ما يحدث غالبًا، والنتيجة سيئة: 그렇게 뛰면 넘어지기 십상이다. | -기 십상이다 = that is what usually happens, a bad result: 그렇게 뛰면 넘어지기 십상이다.
+rule | قبل 십상 يأتي الجذر + 기، وقبل 우려 يأتي -(으)ㄹ. | The stem + 기 comes before 십상, and -(으)ㄹ before 우려.
+- 병이 퍼질 우려가 있다 | يُخشى أن ينتشر المرض | there is a risk of the disease spreading
+- 정보가 새어 나갈 우려가 있다 | يُخشى أن تتسرّب المعلومات | there is a risk that data will leak
+- 넘어지기 십상이다 | يسهل جدًا أن يقع | one is bound to fall
+- 오해받기 십상이다 | يسهل أن يُساء فهمه | one is bound to be misunderstood
+> 환자의 정보가 밖으로 나갈 우려가 있다. | يُخشى أن تخرج معلومات المرضى. | There is a risk that patients' data will get out.
+> 어두운 계단에서는 넘어지기 십상이에요. | يسهل الوقوع على الدرج المظلم. | On dark stairs you're bound to fall.
+? 손을 씻지 않으면 병이 퍼질 ___가 있다. | 우려 / 자랑 / 효과 | خوف من أمر سيّئ: 우려가 있다. | A worry about something bad: 우려가 있다.
+? 준비 운동 없이 달리면 다치기 ___이에요. | 십상 / 우려 / 만 | بعد -기 نقول 십상이다. | After -기 we say 십상이다.
+? 비가 계속 오면 강물이 ___ 우려가 있습니다. | 넘칠 / 넘치기 / 넘쳐 | قبل 우려 نضع -(으)ㄹ. | -(으)ㄹ comes before 우려.
+? 약을 마음대로 먹으면 건강을 ___ 십상이다. | 해치기 / 해칠 / 해친 | قبل 십상 نضع -기. | -기 comes before 십상.
+? 말을 그렇게 짧게 하면 ___ 십상이에요. | 오해받기 / 칭찬받기 / 합격하기 | 십상 للنتيجة السيئة. | 십상 is for bad results.
+? 뉴스 문장으로 알맞은 것은 “가격이 크게 오를 ___”이다. | 우려가 있습니다 / 걸 그랬어 / 줄 몰랐지 | أسلوب الأخبار الرسمي: 우려가 있다. | The formal style of the news: 우려가 있다.
+
+@lesson R1 | 읽기: 로봇이 할머니를 돌본다면 | قراءة: إذا اعتنى الروبوت بالجدّة | Reading: If a robot looks after Grandmother
+intro | مقال رأي: وصل روبوت صغير إلى بيت جدّة تعيش وحدها. ماذا ربحت، وماذا قد تخسر؟ | An opinion piece: a small robot has come to the home of a grandmother who lives alone. What has she gained, and what might she lose?
+sum | الروبوت يذكّر بالدواء ولا يمسك اليد. يساعد العائلة، لكنه لا يحلّ محلّها. | The robot remembers the medicine but cannot hold a hand. It helps the family but does not replace it.
+# 로봇은 손을 잡아 줄 수 없다 | الروبوت لا يمسك اليد | A robot can't hold your hand
+rule | لاحظ كيف يزن الكاتب الأمر: فائدة أولًا، ثم 그러나، ثم رأي لطيف بـ -지 않을까 싶다. | See how the writer weighs things up: a benefit, then 그러나, then a gentle opinion with -지 않을까 싶다.
+- 말을 걸다 | يبادر بالكلام | to start talking to someone
+- 기록하다 | يسجّل | to record
+- 새어 나가다 | يتسرّب | to leak out
+- 대신하다 | يحلّ محلّ | to take the place of
+> 혼자 사시는 할머니 댁에 작은 로봇이 왔다. 약 먹을 시간을 알려 주고 말도 걸어 준다. | وصل روبوت صغير إلى بيت جدّتي التي تعيش وحدها. يذكّرها بالدواء ويحدّثها. | Grandmother lives alone. Now a small robot reminds her of her medicine and chats to her.
+> 할머니는 처음에 “기계하고 무슨 말을 해?” 하고 웃으셨다. 지금은 아침마다 먼저 인사하신다. | ضحكت أولًا وقالت: «وهل أكلّم آلة؟». أما الآن فهي تحيّيه كل صباح. | At first she laughed: “Talk to a machine?” Now she greets it first every morning.
+> 이 로봇 덕분에 약을 잊는 노인이 줄었다고 한다. 간병인이 부족한 지금, 써 볼 만한 방법이다. | يقال إن نسيان الدواء قلّ بفضله. والمرافقون قليلون، فالفكرة تستحق التجربة. | Fewer old people forget their medicine, they say. With few carers, it's worth trying.
+> 그러나 걱정도 있다. 로봇이 할머니의 하루를 모두 기록하기 때문에 정보가 새어 나갈 우려가 있다. | لكن هناك ما يقلق: الروبوت يسجّل يومها كله، ويُخشى أن تتسرّب المعلومات. | But there are worries. It records her whole day, and the data might leak out.
+> 더 큰 문제는 마음이다. 로봇이 있으니 괜찮다고 생각하면 가족의 전화가 줄어들기 십상이다. | والمشكلة الأكبر هي القلب: إن اطمأننّا إلى الروبوت قلّت اتصالات العائلة. | The bigger problem is the heart. If we rely on the robot, we will soon call less.
+> “로봇은 대답은 잘하는데 손은 못 잡아 줘.” 할머니의 말씀이다. 가족을 대신할 수는 없지 않을까 싶다. | تقول جدّتي: «يجيب جيدًا لكنه لا يمسك يدي». أظنّه لا يحلّ محلّ العائلة. | “It answers well but can't hold my hand,” she says. I doubt it can replace a family.
+? 로봇은 할머니께 ___ 시간을 알려 준다. | 약 먹을 / 잠잘 / 운동할 | في النص: 약 먹을 시간을 알려 주고. | In the text: 약 먹을 시간을 알려 주고.
+? 지금 할머니는 아침마다 로봇에게 ___. | 먼저 인사하신다 / 화를 내신다 / 약을 주신다 | في النص: 아침마다 먼저 인사하신다. | In the text: 아침마다 먼저 인사하신다.
+? 글쓴이는 로봇을 ___ 방법이라고 생각한다. | 한번 써 볼 만한 / 절대 쓰면 안 되는 / 아주 완벽한 | في النص: 써 볼 만한 방법이다. | In the text: 써 볼 만한 방법이다.
+? 글쓴이는 할머니의 ___가 새어 나갈까 봐 걱정한다. | 정보 / 목소리 / 약 | في النص: 정보가 새어 나갈 우려가 있다. | In the text: 정보가 새어 나갈 우려가 있다.
+? 글쓴이는 가족의 ___가 줄어드는 것을 더 큰 문제로 본다. | 전화 / 월급 / 휴가 | في النص: 가족의 전화가 줄어들기 십상이다. | In the text: 가족의 전화가 줄어들기 십상이다.
+? 할머니의 말씀에 따르면 로봇은 ___ 못한다. | 손을 잡아 주지 / 대답하지 / 말을 걸지 | في النص: 손은 못 잡아 줘. | In the text: 손은 못 잡아 줘.
+# 말의 뿌리: 치·환·노·수 | جذور الكلمات | Word roots
+rule | 노인 = 노 (كبير السن) + 인 (إنسان). وفي وسط الكلمة تصير 로: 경로석 مقعد كبار السن. | 노인 = 노 (old) + 인 (person). Inside a word it becomes 로: 경로석, seats for the elderly.
+rule | 수명 و 장수 فيهما 수 = عمر طويل: 장수 = طول العمر. | 수명 and 장수 share 수, length of life: 장수 = a long life.
+= 치 | يعالج: 치료، 완치 | cure: 치료, 완치
+= 환 | مرض: 환자، 질환 | ailment: 환자, 질환
+= 노 | كبير السن: 노인، 노후 | old: 노인, 노후
+= 수 | عمر الإنسان: 수명، 장수 | length of life: 수명, 장수
+- 완치 | شفاء تامّ | complete cure
+- 질환 | مرض (لفظ طبي) | disease (medical word)
+- 노후 | سنوات الشيخوخة | old age, later years
+- 장수 | طول العمر | long life
+> 할아버지의 장수 비결은 매일 하는 산책이에요. | سرّ طول عمر جدّي هو المشي كل يوم. | The secret of my grandfather's long life is his daily walk.
+> 많은 사람이 노후를 걱정한다. | يقلق كثيرون من سنوات الشيخوخة. | Many people worry about their old age.
+? 백 살이 넘은 할머니께 ___의 비결을 물었다. | 장수 / 질환 / 완치 | طول العمر: 장수. | A long life: 장수.
+? 일찍 발견하면 이 병은 ___될 수 있어요. | 완치 / 노후 / 장수 | شفاء تامّ: 완치. | A complete cure: 완치.
+? 편안한 ___를 위해 젊을 때부터 저축해요. | 노후 / 질환 / 완치 | سنوات ما بعد العمل: 노후. | The later years of life: 노후.
+? 담배는 여러 가지 폐 ___의 원인이 된다. | 질환 / 장수 / 노후 | لفظ طبي للمرض: 질환. | The medical word for a disease: 질환.
+? “치료”와 “완치”의 “치”는 ___는 뜻이다. | 병을 고친다 / 오래 산다 / 나이가 많다 | 치 = يعالج. | 치 = cure.
+? “노인”과 “노후”의 “노”는 ___는 뜻이다. | 늙었다 / 아프다 / 건강하다 | 노 = كبير السن. | 노 = old.
+
+@lesson Q1 | 59과 복습 | مراجعة الوحدة 59 | Review: unit 59
+intro | مراجعة كلمات الطب والرعاية، والرأي اللطيف بـ -지 않을까 싶다، والتقييم بـ -(으)ㄹ 만하다 وأخواتها. | Review of medical and care words, gentle opinions with -지 않을까 싶다, and weighing things up with -(으)ㄹ 만하다 and its companions.
+sum | راجعنا الوحدة 59. التالي: الاقتصاد والمجتمع، وكيف نقرأ الأرقام والرسوم البيانية. | Unit 59 reviewed. Next: economy and society, and how to read figures and graphs.
+words
+# 한번 생각해 볼 만한 문제 | مسألة تستحق التفكير | A question worth a thought
+rule | رأي لطيف: -지 않을까 싶다. حكم مع أسباب: -다고 볼 수 있다. | A soft opinion: -지 않을까 싶다. A judgement with grounds: -다고 볼 수 있다.
+rule | يستحق: -(으)ㄹ 만하다. يُخشى: -(으)ㄹ 우려가 있다. غالبًا ما يسوء: -기 십상이다. | Worth it: -(으)ㄹ 만하다. A risk: -(으)ㄹ 우려가 있다. Bound to go wrong: -기 십상이다.
+- 그럴 수도 있겠네요. | قد يكون ذلك صحيحًا. | That may well be.
+- 믿을 만한 의사 | طبيب جدير بالثقة | a doctor one can trust
+- 조심스러운 이야기지만 | هذا موضوع حسّاس لكن | it's a delicate matter, but
+- 환자의 존엄성을 지키다 | يحفظ كرامة المريض | to protect a patient's dignity
+> 가족의 의견도 들어야 하지 않을까 싶습니다. | أظنّ أن علينا سماع رأي العائلة أيضًا. | I would think we should hear the family's view too.
+> 이 연구는 큰 발전이라고 볼 수 있다. | يمكن أن نعدّ هذا البحث تقدّمًا كبيرًا. | This research can be seen as great progress.
+? 혼자 지내시면 외롭지 ___ 싶어요. | 않을까 / 않아서 / 않지만 | رأي لطيف: -지 않을까 싶다. | A gentle opinion: -지 않을까 싶다.
+? 수명이 늘고 아이는 줄었다. 이런 변화를 ___라고 한다. | 고령화 / 유전자 / 동의서 | شيخوخة المجتمع: 고령화. | The population growing older: 고령화.
+? 이 식당은 멀지만 한번 가 볼 ___. | 만해요 / 뻔해요 / 십상이에요 | يستحق الذهاب: 가 볼 만하다. | Worth going: 가 볼 만하다.
+? 환자는 설명을 다 들은 뒤에 ___에 서명했다. | 동의서 / 지팡이 / 보청기 | ورقة الموافقة: 동의서. | The consent form: 동의서.
+? 밤에 불을 안 켜고 다니면 ___ 십상이에요. | 넘어지기 / 넘어질 / 넘어진 | قبل 십상 نضع -기. | -기 comes before 십상.
+? 환자가 줄고 있으므로 백신은 효과가 있___ 볼 수 있다. | 다고 / 라고 / 자고 | 있다 في الخبر المنقول: 있다고. | 있다 in reported form: 있다고.
+? 할아버지가 잘 안 들리신대요. ___가 필요하실 것 같아요. | 보청기 / 휠체어 / 지팡이 | السمع ضعيف: 보청기. | Poor hearing: 보청기.
+? 날씨가 더 더워지면 물이 부족해질 ___가 있다. | 우려 / 십상 / 만 | خوف رسمي من أمر سيّئ: 우려가 있다. | A formal concern: 우려가 있다.

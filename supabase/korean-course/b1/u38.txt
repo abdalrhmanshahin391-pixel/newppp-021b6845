@@ -1,0 +1,218 @@
+@unit 38 | الإعلام والأخبار | Media and news
+
+@words W1 | الصحافة والتلفاز | Press and television
+언론 | الصحافة، وسائل الإعلام | the press, the media | 언론은 사실을 전해야 해요. | على الصحافة أن تنقل الحقيقة. | The press must report the facts. | 🗞️
+기사 | مقال صحفي، خبر | article, news story | 아침마다 신문에서 재미있는 기사를 읽어요. | أقرأ كل صباح مقالًا ممتعًا في الصحيفة. | Every morning I read an interesting article in the paper. | 📰
+기자 | صحفي، مراسل | journalist, reporter | 기자가 시장에서 상인들을 만났어요. | التقى صحفي بالباعة في السوق. | A reporter met the traders at the market. | 🎤
+방송국 | محطة إذاعة أو تلفاز | broadcasting station | 사촌 언니는 방송국에서 일해요. | تعمل ابنة عمّي في محطة تلفاز. | My cousin works at a TV station. | 📡
+제목 | عنوان (مقال، كتاب) | title, headline | 제목만 읽고 판단하지 마세요. | لا تحكم من قراءة العنوان وحده. | Don't judge by reading the headline alone. | 🔠
+생방송 | بثّ مباشر | live broadcast | 이 프로그램은 매주 금요일에 생방송으로 해요. | يُبثّ هذا البرنامج مباشرة كل يوم جمعة. | This programme goes out live every Friday. | 🔴
+시청자 | مشاهد التلفاز | TV viewer | 시청자가 직접 질문을 보낼 수 있어요. | يستطيع المشاهد أن يرسل سؤاله بنفسه. | Viewers can send in their own questions. | 📺
+속보 | خبر عاجل | breaking news | 방금 휴대 전화로 속보가 왔어요. | وصل إلى هاتفي خبر عاجل قبل لحظات. | Breaking news has just come in on my phone. | 🚨
+채널 | قناة | channel | 재미없으면 다른 채널을 보세요. | شاهد قناة أخرى إن كان مملًّا. | If it's boring, watch another channel. | 🎛️
+일기 예보 | النشرة الجوية | weather forecast | 일기 예보에서 내일 눈이 온다고 했어요. | قالت النشرة الجوية إن الثلج سينزل غدًا. | The weather forecast said it will snow tomorrow. | 🌨️
+보도해요 | ينشر خبرًا (보도하다) | report, cover in the news (보도하다) | 여러 신문이 이 소식을 크게 보도해요. | تنشر صحف كثيرة هذا الخبر بعناوين كبيرة. | Several papers are giving this news big coverage. | 📣
+구독해요 | يشترك في صحيفة أو قناة (구독하다) | subscribe (구독하다) | 저는 요리 채널을 세 개 구독해요. | أنا مشترك في ثلاث قنوات للطبخ. | I subscribe to three cooking channels. | 🔔
+* 이 {기사}는 사진이 많아서 읽기 쉬워요. | هذا المقال سهل القراءة لكثرة صوره. | This article is easy to read because it has many photos.
+* 할아버지는 아직도 종이 신문을 {구독하세요}. | ما زال جدي مشتركًا في صحيفة ورقية. | My grandfather still subscribes to a printed newspaper.
+* {제목}이 길면 사람들이 잘 안 읽어요. | لا يقرأ الناس كثيرًا إذا كان العنوان طويلًا. | People don't read much if the headline is long.
+* 텔레비전에서 갑자기 {속보}가 나왔어요. | ظهر فجأة خبر عاجل في التلفاز. | Breaking news suddenly came on television.
+* 유진 씨는 신문사에서 {기자}로 일하고 있어요. | تعمل يوجين صحفية في جريدة. | Yujin works as a reporter for a newspaper.
+* {생방송}이라서 실수를 하면 안 돼요. | البثّ مباشر فلا مجال للخطأ. | It's live, so we mustn't make mistakes.
+
+@lesson S1 | 뉴스 이야기 | نتحدّث عن الأخبار | Talking about the news
+intro | «هل سمعت الخبر؟» جملة تبدأ بها أحاديث كثيرة. نتعلّم كيف ننقل خبرًا، وكيف نُظهر دهشتنا، وكيف نسأل من أين جاء. | “Have you heard?” opens many conversations. We learn to pass on a piece of news, to show surprise, and to ask where it comes from.
+sum | نفتح الكلام: 그 소식 들었어요? وننقل بـ -다고 해요، ونتأكد: 어디에서 봤어요? | Open with 그 소식 들었어요?, pass it on with -다고 해요, and check: 어디에서 봤어요?
+# 그 소식 들었어요? | هل سمعت الخبر؟ | Have you heard the news?
+rule | 뉴스 أخبار الإعلام، و 소식 خبر عن الناس أو الأشياء: 좋은 소식이 있어요. | 뉴스 is the news in the media, 소식 a piece of news about someone: 좋은 소식이 있어요.
+rule | ننقل ما سمعناه بـ -다고 해요: 새 도서관이 생긴다고 해요. | Pass on what you heard with -다고 해요: 새 도서관이 생긴다고 해요.
+rule | الدهشة: 정말이에요? 진짜요? 말도 안 돼요! | Surprise: 정말이에요? 진짜요? 말도 안 돼요!
+- 좋은 소식이 있어요. | عندي خبر سارّ. | I have good news.
+- 뉴스에 나왔어요. | ظهر في الأخبار. | It was on the news.
+- 저도 방금 들었어요. | سمعت به الآن أنا أيضًا. | I've only just heard too.
+- 말도 안 돼요! | غير معقول! | No way!
+- 처음 듣는 이야기예요. | أسمع هذا أول مرة. | That's the first I've heard of it.
+> 우리 동네에 새 도서관이 생긴다고 해요. | يقال إن مكتبة جديدة ستُفتح في حيّنا. | They say a new library is opening in our area.
+> 어제 우리 학교가 뉴스에 나왔어요. | ظهرت مدرستنا في الأخبار أمس. | Our school was on the news yesterday.
+? 유진 씨, 그 ___ 들었어요? 민수 씨가 결혼한다고 해요. | 소식 / 채널 / 제목 | خبر عن شخص: 소식. | News about a person: 소식.
+? 내년에 지하철역이 새로 ___고 해요. | 생긴다 / 생기다 / 생겨 | فعل قبل -고 해요: 생긴다. | A verb before -고 해요: 생긴다.
+? – 라면이 건강에 제일 좋다고 해요. – 네? ___! | 말도 안 돼요 / 잘 먹었어요 / 수고하셨어요 | كلام غير معقول: 말도 안 돼요! | Something unbelievable: 말도 안 돼요!
+? 어제 제 친구가 텔레비전 뉴스에 ___. | 나왔어요 / 만났어요 / 켰어요 | الظهور في الأخبار: 뉴스에 나오다. | To appear on the news: 뉴스에 나오다.
+? 정말요? 저는 ___ 듣는 이야기예요. | 처음 / 매일 / 자주 | الدهشة: أسمعه أول مرة. | Surprise: hearing it for the first time.
+? 좋은 소식이 ___. 제가 장학금을 받았어요! | 있어요 / 없어요 / 싫어요 | نبشّر بخبر سارّ: 좋은 소식이 있어요. | Announcing good news: 좋은 소식이 있어요.
+# 어디에서 봤어요? | أين قرأت ذلك؟ | Where did you see that?
+rule | قبل أن نصدّق نسأل عن المصدر: 어디에서 봤어요? 누가 그래요? | Before believing it, ask for the source: 어디에서 봤어요? 누가 그래요?
+rule | نعبّر عن الشك بلطف: 글쎄요, 잘 모르겠어요. | Express doubt politely: 글쎄요, 잘 모르겠어요.
+rule | نقترح التأكد: 한번 확인해 볼까요? | Suggest checking: 한번 확인해 볼까요?
+- 누가 그래요? | من قال ذلك؟ | Who says so?
+- 인터넷에서 봤어요. | رأيته على الإنترنت. | I saw it on the internet.
+- 글쎄요. | لست متأكدًا. | I'm not so sure.
+- 믿을 수 있는 뉴스예요? | هل هو خبر موثوق؟ | Is it news we can trust?
+- 한번 확인해 볼까요? | هل نتأكد منه؟ | Shall we check it?
+> 이 이야기가 사실인지 한번 확인해 볼까요? | هل نتأكد إن كانت هذه القصة صحيحة؟ | Shall we check whether this story is true?
+> 저는 인터넷에서 본 것을 다 믿지 않아요. | لا أصدّق كل ما أراه على الإنترنت. | I don't believe everything I see on the internet.
+? – 그 이야기 어디에서 ___? – 신문에서요. | 봤어요 / 샀어요 / 잤어요 | نسأل عن المصدر: 어디에서 봤어요? | Asking for the source: 어디에서 봤어요?
+? – 내일 수업이 없다고 해요. – 정말요? 누가 ___? | 그래요 / 와요 / 계세요 | نسأل من قال: 누가 그래요? | We ask who said it: 누가 그래요?
+? 저도 잘 모르겠어요. 선생님께 한번 ___ 볼까요? | 확인해 / 구독해 / 보도해 | نتأكد من الأمر: 확인하다. | To check: 확인하다.
+? 이 소식이 사실___ 아직 몰라요. | 인지 / 이고 / 이라서 | «هل هو» داخل الجملة: 인지. | “Whether it is”: 인지.
+? – 이거 진짜일까요? – ___, 저도 잘 모르겠어요. | 글쎄요 / 그럼요 / 축하해요 | الشكّ بلطف: 글쎄요. | Polite doubt: 글쎄요.
+? 인터넷에서 본 것을 다 ___ 마세요. 거짓말도 많아요. | 믿지 / 의심하지 / 확인하지 | فيه أكاذيب، فلا تصدّق كل شيء. | There are lies too, so don't believe everything.
+
+@words W2 | وسائل التواصل والأخبار الكاذبة | Social media and false news
+가짜 뉴스 | أخبار كاذبة | fake news | 가짜 뉴스는 진짜보다 빨리 퍼져요. | تنتشر الأخبار الكاذبة أسرع من الصحيحة. | Fake news spreads faster than the truth. | 🤥
+댓글 | تعليق على منشور | comment (online) | 제 사진에 친구가 댓글을 남겼어요. | ترك صديقي تعليقًا على صورتي. | A friend left a comment on my photo. | 💬
+출처 | مصدر المعلومة | source (of information) | 글을 쓸 때는 출처를 꼭 밝히세요. | اذكر المصدر دائمًا حين تكتب. | Always give your source when you write. | 🔎
+게시물 | منشور | post (online) | 이 게시물은 만 명이 봤어요. | شاهد هذا المنشور عشرة آلاف شخص. | Ten thousand people have seen this post. | 📌
+조회 수 | عدد المشاهدات | number of views | 하루 만에 조회 수가 크게 늘었어요. | ارتفع عدد المشاهدات كثيرًا في يوم واحد. | The number of views shot up in just one day. | 📈
+개인 정보 | بيانات شخصية | personal information | 모르는 사람에게 개인 정보를 알려 주지 마세요. | لا تعطِ بياناتك الشخصية لمن لا تعرفه. | Don't give personal information to strangers. | 🪪
+영향 | تأثير | influence, effect | 광고는 아이들에게 큰 영향을 줘요. | للإعلانات تأثير كبير في الأطفال. | Advertising has a big influence on children. | 🌊
+거짓말 | كذبة | lie | 그 사람은 거짓말을 자주 해요. | ذلك الشخص يكذب كثيرًا. | That person often tells lies. | 🙊
+공유해요 | يشارك، ينشر (공유하다) | share (공유하다) | 사람들은 재미있는 영상을 많이 공유해요. | يتشارك الناس مقاطع ممتعة كثيرة. | People share lots of funny videos. | 🔄
+의심해요 | يشكّ في (의심하다) | doubt, suspect (의심하다) | 저는 너무 싼 물건은 먼저 의심해요. | أشكّ أولًا في كل ما سعره رخيص جدًا. | I'm suspicious at first of anything too cheap. | 🤨
+차단해요 | يحظر (차단하다) | block (차단하다) | 이상한 메시지를 보내는 사람은 바로 차단해요. | أحظر فورًا من يرسل رسائل غريبة. | I block anyone who sends strange messages at once. | 🚫
+삭제해요 | يحذف (삭제하다) | delete (삭제하다) | 잘못 쓴 글은 바로 삭제해요. | أحذف فورًا ما كتبته خطأً. | I delete a post right away if I got it wrong. | 🗑️
+* 기사를 {공유하기} 전에 끝까지 읽으세요. | اقرأ المقال كاملًا قبل أن تشاركه. | Read an article to the end before you share it.
+* {출처}가 없는 글은 믿기 어려워요. | يصعب تصديق نصّ بلا مصدر. | It's hard to trust a text without a source.
+* 나쁜 {댓글} 때문에 마음이 아팠어요. | آلمني تعليق سيّئ. | A nasty comment hurt my feelings.
+* 부모의 말은 아이에게 {영향}을 줘요. | كلام الوالدين يؤثّر في الطفل. | What parents say has an effect on their child.
+* 비밀번호 같은 {개인 정보}를 쓰지 마세요. | لا تكتب بيانات شخصية مثل كلمة السر. | Don't write personal information such as passwords.
+* 어제 올린 {게시물}을 다시 고쳤어요. | عدّلت المنشور الذي نشرته أمس. | I edited the post I put up yesterday.
+
+@lesson G1 | 한다체: 글에서 쓰는 말 | أسلوب الكتابة | The plain written style
+intro | الصحف والكتب واليوميات لا تكتب 가요 بل 간다. قرأنا هذا الأسلوب في قصتنا، والآن نتعلّم كيف نصنعه. لا يخاطب أحدًا، لذلك ليس فيه احترام ولا قلّة احترام. | Newspapers, books and diaries don't write 가요 but 간다. We have met this style in our story; now we learn to form it. It addresses nobody, so it is neither polite nor rude.
+sum | الفعل: 간다، 먹는다. الصفة: 춥다. الاسم: 학생이다. الماضي: 갔다. المستقبل: 갈 것이다. | Verb: 간다, 먹는다. Adjective: 춥다. Noun: 학생이다. Past: 갔다. Future: 갈 것이다.
+# 비가 온다, 책을 읽는다 | تمطر، يقرأ كتابًا | It rains, he reads a book
+rule | الفعل بعد حركة + ㄴ다، وبعد حرف ساكن + 는다: «가다 ← 간다»، «먹다 ← 먹는다». | Verb after a vowel + ㄴ다, after a consonant + 는다: «가다 → 간다», «먹다 → 먹는다».
+rule | ㄹ تسقط: «살다 ← 산다»، «만들다 ← 만든다». | ㄹ drops: «살다 → 산다», «만들다 → 만든다».
+rule | الماضي -았다/었다 والمستقبل -(으)ㄹ 것이다: 갔다، 갈 것이다. | Past -았다/었다, future -(으)ㄹ 것이다: 갔다, 갈 것이다.
+- 비가 온다. | تمطر. | It is raining.
+- 책을 읽는다. | يقرأ كتابًا. | He reads a book.
+- 서울에 산다. | يسكن في سيول. | She lives in Seoul.
+- 어제 친구를 만났다. | التقيت صديقًا أمس. | I met a friend yesterday.
+- 내일은 눈이 올 것이다. | سينزل الثلج غدًا. | It will snow tomorrow.
+> 나는 매일 아침 신문을 읽는다. | أقرأ الصحيفة كل صباح. | I read the newspaper every morning.
+> 우리 할머니는 시골에 혼자 사신다. | تسكن جدتي وحدها في الريف. | My grandmother lives alone in the country.
+? (일기) 나는 매일 아침 일찍 ___. | 일어난다 / 일어나는다 / 일어나다 | فعل بعد حركة: ㄴ다. | A verb after a vowel: ㄴ다.
+? (신문) 학생들은 점심시간에 김밥을 많이 ___. | 먹는다 / 먹다 / 먹은다 | فعل بعد حرف ساكن: 는다. | A verb after a consonant: 는다.
+? 지은은 어머니와 함께 부산에 ___. | 산다 / 살는다 / 살은다 | ㄹ تسقط: «살다 ← 산다». | ㄹ drops: «살다 → 산다».
+? 어제는 친구와 영화를 ___. | 봤다 / 본다 / 볼 것이다 | أمس، إذن الماضي: 봤다. | Yesterday, so the past: 봤다.
+? 다음 주부터 새 역이 문을 ___. | 열 것이다 / 열었다 / 열는다 | الأسبوع القادم: -(으)ㄹ 것이다. | Next week: -(으)ㄹ 것이다.
+? “저는 책을 읽어요.”를 일기에 쓰면 “나는 책을 ___.”이다. | 읽는다 / 읽다 / 읽은다 | فعل بعد حرف ساكن: 읽는다. | A verb after a consonant: 읽는다.
+# 날씨가 춥다, 오늘은 휴일이다 | الجوّ بارد، واليوم عطلة | It is cold, it is a holiday
+rule | الصفة تبقى كما هي في المعجم: 춥다، 크다، 좋다. وكذلك 있다 و 없다. | An adjective stays as in the dictionary: 춥다, 크다, 좋다. So do 있다 and 없다.
+rule | الاسم + 이다، وبعد حركة 다: 학생이다، 친구다. والنفي 아니다. | Noun + 이다, after a vowel 다: 학생이다, 친구다. The negative is 아니다.
+rule | نكتب 나 و 내 بدل 저 و 제، والنفي: 가지 않는다، 춥지 않다. | Write 나 and 내 for 저 and 제. Negatives: 가지 않는다 (verb), 춥지 않다 (adjective).
+- 날씨가 춥다. | الجوّ بارد. | The weather is cold.
+- 시간이 없다. | لا وقت. | There is no time.
+- 내 동생은 학생이다. | أخي الصغير طالب. | My younger brother is a student.
+- 이것은 사실이 아니다. | هذا ليس صحيحًا. | This is not true.
+- 한국에 가고 싶다. | أودّ أن أذهب إلى كوريا. | I want to go to Korea.
+> 오늘은 하늘이 맑고 바람이 시원하다. | السماء صافية اليوم والريح منعشة. | Today the sky is clear and the wind is fresh.
+> 한글날은 10월 9일이다. | يوم الهانغول هو التاسع من تشرين الأول. | Hangeul Day is on 9 October.
+? (일기) 오늘은 날씨가 아주 ___. | 좋다 / 좋는다 / 존다 | الصفة تبقى كما في المعجم: 좋다. | An adjective stays as in the dictionary: 좋다.
+? 내 꿈은 의사가 되는 것___. | 이다 / 다고 / 는다 | الاسم بعد حرف ساكن + 이다. | A noun after a consonant + 이다.
+? 나는 커피를 마시지 ___. | 않는다 / 않다 / 아니다 | نفي الفعل: -지 않는다. | The negative of a verb: -지 않는다.
+? 이 가방은 별로 비싸지 ___. | 않다 / 않는다 / 아니다 | نفي الصفة: -지 않다. | The negative of an adjective: -지 않다.
+? 오늘은 약속이 ___. 그래서 집에서 쉰다. | 없다 / 없는다 / 없다다 | 없다 تبقى كما هي. | 없다 stays as it is.
+? 일기에서는 “제 방” 대신에 “___ 방”이라고 쓴다. | 내 / 너 / 저 | في هذا الأسلوب 내 بدل 제. | In this style 내 replaces 제.
+
+@lesson G2 | -에 따르면·-다고 한다 | وفقًا لـ، يقال إن | According to, it is said
+intro | الخبر الجيد يذكر من أين جاء. نتعلّم جملة الصحافة «وفقًا للنشرة الجوية ستمطر غدًا»، ثم صيغتها القصيرة في الكلام اليومي. | A good news story says where it comes from. We learn the reporter's sentence “according to the forecast it will rain tomorrow”, and then its short form for everyday talk.
+sum | في الكتابة: 일기 예보에 따르면 비가 온다고 한다. في الكلام: 비가 온대요، 학생이래요. | In writing: 일기 예보에 따르면 비가 온다고 한다. In speech: 비가 온대요, 학생이래요.
+# 일기 예보에 따르면 | وفقًا للنشرة الجوية | According to the forecast
+rule | المصدر + 에 따르면 = وفقًا لـ، وفي آخر الجملة -다고 한다: 기사에 따르면… | Source + 에 따르면 = according to, and the sentence ends in -다고 한다: 기사에 따르면…
+rule | قبل -고 한다 أسلوب 한다체: 온다고 한다، 춥다고 한다. ومع الاسم -(이)라고 한다. | Before -고 한다 comes the plain style: 온다고 한다, 춥다고 한다. With a noun: -(이)라고 한다.
+rule | وللصحافة أفعال أخرى: 말했다 قال، 밝혔다 أعلن، 전했다 نقل. | Reporters also write 말했다 (said), 밝혔다 (announced), 전했다 (reported).
+- 뉴스에 따르면 | وفقًا للأخبار | according to the news
+- 의사들에 따르면 | وفقًا للأطباء | according to doctors
+- 비가 온다고 한다. | يقال إنها ستمطر. | It is said that it will rain.
+- 값이 올랐다고 한다. | يقال إن السعر ارتفع. | The price is said to have risen.
+- 사실이라고 밝혔다. | أعلن أن ذلك صحيح. | He announced that it was true.
+> 일기 예보에 따르면 주말에 눈이 온다고 한다. | وفقًا للنشرة الجوية سينزل الثلج في نهاية الأسبوع. | According to the forecast, it will snow at the weekend.
+> 시장은 새 공원을 만들겠다고 밝혔다. | أعلن رئيس البلدية أنه سينشئ حديقة جديدة. | The mayor announced that he would create a new park.
+? 일기 예보에 ___ 내일은 바람이 많이 분다고 한다. | 따르면 / 따라서 / 따르지만 | نذكر المصدر: 에 따르면. | Naming the source: 에 따르면.
+? 기사에 따르면 요즘 책을 읽는 사람이 ___고 한다. | 늘었다 / 늘었어요 / 늘어 | قبل -고 한다 أسلوب 한다체. | Before -고 한다 use the plain style.
+? 뉴스에 따르면 이 식당은 100년 된 가게___고 한다. | 라 / 다 / 이라 | اسم ينتهي بحركة: 라고 한다. | A noun ending in a vowel: 라고 한다.
+? 조사___ 따르면 대학생의 반이 아르바이트를 한다고 한다. | 에 / 를 / 와 | الأداة قبل 따르면 هي 에. | The particle before 따르면 is 에.
+? 시장은 내년에 새 도서관을 짓겠다고 ___. | 밝혔다 / 읽혔다 / 막혔다 | فعل الإعلان: 밝히다. | The verb for announcing: 밝히다.
+? 의사들에 따르면 매일 걷는 것이 건강에 ___고 한다. | 좋다 / 좋는다 / 좋아요 | الصفة تبقى كما في المعجم: 좋다고. | An adjective keeps its dictionary form: 좋다고.
+# 내일 비가 온대요 | يقولون إنها ستمطر غدًا | I hear it'll rain tomorrow
+rule | في الكلام نختصر -다고 해요 إلى -대요: 온다고 해요 = 온대요. | In speech -다고 해요 shrinks to -대요: 온다고 해요 = 온대요.
+rule | مع الاسم: -(이)라고 해요 = -(이)래요: 학생이래요، 의사래요. | With a noun -(이)라고 해요 = -(이)래요: 학생이래요, 의사래요.
+rule | نكتبها 대 لا 데، لأن أصلها 다고 해. | Write it with 대, not 데: it comes from 다고 해.
+- 내일 비가 온대요. | يقولون إنها ستمطر غدًا. | I hear it will rain tomorrow.
+- 그 영화가 재미있대요. | يقولون إن ذلك الفيلم ممتع. | I hear that film is good.
+- 두 사람이 결혼했대요. | يقولون إنهما تزوّجا. | I hear they got married.
+- 저분이 새 선생님이래요. | يقولون إن ذاك هو المعلّم الجديد. | They say that's the new teacher.
+- 내일은 쉰대요. | يقولون إن غدًا عطلة. | They say tomorrow is off.
+> 민수 씨가 다음 달에 이사한대요. | يقول مينسو إنه سينتقل الشهر القادم. | Minsu says he's moving next month.
+> 그 식당은 주말에 문을 닫는대요. | يقولون إن ذلك المطعم يغلق في نهاية الأسبوع. | I hear that restaurant is closed at weekends.
+? 하준 씨한테 들었어요. 내일 시험이 ___. | 있대요 / 있데요 / 있래요 | اختصار 있다고 해요: 있대요. | Short for 있다고 해요: 있대요.
+? 저 사람은 유명한 화가___. 지은 씨가 말해 줬어요. | 래요 / 이래요 / 대요 | اسم ينتهي بحركة: 래요. | A noun ending in a vowel: 래요.
+? “눈이 온다고 해요.”를 짧게 말하면 “눈이 ___.”예요. | 온대요 / 오대요 / 온래요 | 온다고 해요 = 온대요. | 온다고 해요 = 온대요.
+? 라나 씨 동생은 대학생___. | 이래요 / 래요 / 대요 | اسم ينتهي بحرف ساكن: 이래요. | A noun ending in a consonant: 이래요.
+? 유진 씨가 그러는데 그 책이 정말 ___. | 재미있대요 / 재미있는대요 / 재미있래요 | صفة + 대요: 재미있대요. | Adjective + 대요: 재미있대요.
+? 소라 씨는 매일 한 시간씩 걷___. 본인이 말했어요. | 는대요 / 대요 / 은대요 | فعل بعد حرف ساكن: 는대요. | A verb after a consonant: 는대요.
+
+@lesson R1 | 오래된 카메라 6: 라디오 방송 | الكاميرا القديمة 6: على الراديو | The old camera 6: On the radio
+intro | وجد كريم في صورة محل الحلاقة تقويم عام 1984. قرّر أن يسأل أهل البلدة كلهم، والراديو أسرع طريق. | In the photo of the barber's shop Karim found a calendar from 1984. He decides to ask the whole town, and the radio is the quickest way.
+sum | ثلاثة قالوا إن الكاميرا لهم، ولم يعرف أحد لون حزامها. ثم اتصلت بائعة سمك تعرف الولد في الصورة. | Three people claimed the camera, but none knew the colour of its strap. Then a fish seller rang: she knows the boy in the photo.
+# 끈은 무슨 색이에요? | ما لون الحزام؟ | What colour is the strap?
+rule | ابحث في النص عن الكلام المنقول: -다고، -(이)라고. | Look for reported speech in the text: -다고, -(이)라고.
+- 끈 | حزام، رباط | strap, string
+- 주인 | صاحب الشيء | owner
+- 맞히다 | يحزر الجواب الصحيح | to guess right
+- 전화를 끊다 | ينهي المكالمة | to hang up
+> 월요일 아침, 바람항 라디오가 오래된 사진 다섯 장의 이야기를 방송했다. | صباح الاثنين أذاع راديو بارامهانغ قصة الصور الخمس القديمة. | On Monday morning Radio Baramhang told the story of the five old photos.
+> 방송에 따르면 카메라 주인은 카메라를 찾아갈 수 있다고 했다. 전화가 계속 왔다. | قال البرنامج إن صاحب الكاميرا يستطيع أن يستعيدها. فتوالت المكالمات. | According to the programme, the owner could collect the camera. The phone kept ringing.
+> 세 사람이 자기 카메라라고 말했다. 카림은 똑같은 질문을 했다. “카메라 끈은 무슨 색입니까?” | قال ثلاثة إن الكاميرا لهم. وسألهم كريم السؤال نفسه: «ما لون حزامها؟». | Three people said it was theirs. Karim asked each one: “What colour is the strap?”
+> 첫 번째 사람은 검은색, 두 번째 사람은 갈색, 세 번째 사람은 빨간색이라고 했다. | قال الأول أسود، والثاني بنّيّ، والثالث أحمر. | The first said black, the second brown, the third red.
+> 아무도 맞히지 못했다. 카림은 고맙다고 말하고 전화를 끊었다. | لم يحزر أحد. شكرهم كريم وأنهى المكالمات. | Nobody guessed right. Karim thanked them and hung up.
+> 저녁에 다시 전화가 울렸다. “카메라는 제 것이 아니에요. 그런데 시장 사진 속의 아이를 알아요.” | رنّ الهاتف مساءً: «الكاميرا ليست لي، لكنني أعرف الولد في صورة السوق». | In the evening it rang again. “The camera isn't mine. But I know the boy in the photo.”
+? 라디오는 ___ 이야기를 방송했다. | 오래된 사진 / 새 등대 / 비싼 카메라 가게 | في النص: 오래된 사진 다섯 장의 이야기. | In the text: 오래된 사진 다섯 장의 이야기.
+? 자기 카메라라고 말한 사람은 모두 ___이었다. | 세 명 / 다섯 명 / 한 명 | في النص: 세 사람이 자기 카메라라고 말했다. | In the text: 세 사람이 자기 카메라라고 말했다.
+? 카림은 카메라 끈의 ___을 물었다. | 색 / 값 / 이름 | في النص: 끈은 무슨 색입니까? | In the text: 끈은 무슨 색입니까?
+? 두 번째 사람은 끈이 ___이라고 말했다. | 갈색 / 검은색 / 빨간색 | في النص: 두 번째 사람은 갈색. | In the text: 두 번째 사람은 갈색.
+? 세 사람의 대답은 ___. | 다 틀렸다 / 다 맞았다 / 하나만 맞았다 | في النص: 아무도 맞히지 못했다. | In the text: 아무도 맞히지 못했다.
+? 저녁에 전화한 사람은 사진 속의 ___를 안다고 했다. | 아이 / 의사 / 가수 | في النص: 시장 사진 속의 아이를 알아요. | In the text: 시장 사진 속의 아이를 알아요.
+# 말의 뿌리: 방·송·보·기 | جذور الكلمات | Word roots
+rule | البثّ 방송: 방 (يُطلق) + 송 (يُرسل) = نطلق الصوت والصورة إلى الناس. | 방송 is broadcasting: 방 (let out) + 송 (send), sending sound and pictures out.
+rule | 기 = كتابة لحفظ الشيء: 기자 من يكتب، 기사 ما كُتب، 일기 يوميات. | 기 is writing something down: 기자 is the writer, 기사 the article, 일기 a diary.
+= 방 | يُطلق، يترك: 방송، 방학 | let go: 방송, 방학
+= 송 | يُرسل: 방송، 배송 | send: 방송, 배송
+= 보 | يُخبر: 정보، 속보 | inform: 정보, 속보
+= 기 | يكتب ويسجّل: 기자، 일기 | write down: 기자, 일기
+- 배송 | توصيل البضائع | delivery
+- 정보 | معلومات | information
+- 일기 | يوميات | diary
+- 기록 | تسجيل، سجلّ، رقم قياسي | record
+> 저는 자기 전에 한국어로 일기를 써요. | أكتب يومياتي بالكورية قبل النوم. | I write my diary in Korean before I go to bed.
+> 인터넷에는 정보가 너무 많아요. | المعلومات على الإنترنت كثيرة جدًا. | There is too much information on the internet.
+? 어제 주문한 책이 오늘 왔어요. ___이 정말 빨라요. | 배송 / 방송 / 기록 | توصيل ما طلبناه: 배송. | Delivery of an order: 배송.
+? 여행을 가기 전에 인터넷에서 ___를 찾았어요. | 정보 / 일기 / 배송 | معلومات عن السفر: 정보. | Information for a trip: 정보.
+? 매일 밤 하루의 일을 ___에 써요. | 일기 / 속보 / 방송 | اليوميات: 일기. | A diary: 일기.
+? “방송”과 “배송”의 “송”은 ___는 뜻이에요. | 보낸다 / 만든다 / 먹는다 | 송 = يُرسل. | 송 = send.
+? 그 선수가 세계 ___을 새로 세웠어요. | 기록 / 배송 / 방학 | رقم قياسي عالمي: 세계 기록. | A world record: 세계 기록.
+? “기자”와 “일기”에 모두 있는 글자는 “___”예요. | 기 / 자 / 일 | الجذر المشترك 기 = يكتب. | The shared root is 기, write down.
+
+@lesson Q1 | 38과 복습 | مراجعة الوحدة 38 | Review: unit 38
+intro | مراجعة كلمات الإعلام ووسائل التواصل، وأسلوب 한다체، ونقل الأخبار بـ 에 따르면 و -다고 한다 و -대요. | Review of media and social media words, the 한다체 style, and reporting with 에 따르면, -다고 한다 and -대요.
+sum | راجعنا الوحدة 38. التالي: المدينة والسكن، ومشاكل الجيران، ونقول «لا يفعل إلا». | Unit 38 reviewed. Next: city life and housing, problems with neighbours, and “does nothing but”.
+words
+# 뉴스에 따르면 눈이 온다고 한다 | ثلج، وفقًا للأخبار | Snow, says the news
+rule | في الكتابة: فعل + ㄴ다/는다، صفة + 다، اسم + (이)다. | In writing: verb + ㄴ다/는다, adjective + 다, noun + (이)다.
+rule | ننقل كتابةً بـ -다고 한다، وكلامًا بـ -대요 و -(이)래요. | Report in writing with -다고 한다, in speech with -대요 and -(이)래요.
+- 그 소식 들었어요? | هل سمعت الخبر؟ | Have you heard the news?
+- 신문에 따르면 | وفقًا للصحيفة | according to the newspaper
+- 나는 학교에 간다. | أذهب إلى المدرسة. | I go to school.
+- 한번 확인해 볼까요? | هل نتأكد منه؟ | Shall we check it?
+> 기자는 많은 사람을 만나고 기사를 쓴다. | يلتقي الصحفي بناس كثيرين ويكتب المقالات. | A journalist meets many people and writes articles.
+> 그 이야기는 가짜 뉴스래요. | يقولون إن تلك القصة خبر كاذب. | They say that story is fake news.
+? (신문) 많은 사람이 주말에 한강 공원을 ___. | 찾는다 / 찾다 / 찾은다 | فعل بعد حرف ساكن: 는다. | A verb after a consonant: 는다.
+? (일기) 나는 오늘 기분이 별로 좋지 ___. | 않다 / 않는다 / 아니다 | نفي الصفة: -지 않다. | The negative of an adjective: -지 않다.
+? 신문___ 따르면 올해는 관광객이 늘었다고 한다. | 에 / 을 / 과 | المصدر + 에 따르면. | Source + 에 따르면.
+? 민수 씨한테 들었어요. 오마르 씨가 내일 ___. | 온대요 / 온데요 / 온래요 | اختصار 온다고 해요: 온대요. | Short for 온다고 해요: 온대요.
+? 글을 읽을 때 어디에서 나온 정보인지 ___를 확인하세요. | 출처 / 채널 / 조회 수 | مصدر المعلومة: 출처. | Where information comes from: 출처.
+? 이상한 문자를 계속 보내서 그 번호를 ___. | 차단했어요 / 구독했어요 / 공유했어요 | نمنع الرقم من مراسلتنا: 차단하다. | Stopping a number from reaching us: 차단하다.
+? 재미있는 영상을 친구들에게 ___. | 공유했어요 / 의심했어요 / 보도했어요 | ننشره بين الأصدقاء: 공유하다. | Passing it on to friends: 공유하다.
+? 경기를 보고 싶으면 7번 ___을 보세요. | 채널 / 제목 / 댓글 | قناة التلفاز: 채널. | A TV channel: 채널.

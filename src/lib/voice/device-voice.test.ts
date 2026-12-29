@@ -68,3 +68,15 @@ test("Japanese is said by a Japanese voice or not at all, without the signs betw
   assert.equal(await speakPhrase("わたし\u200bは リナ\u200bです。", "ja-JP", 1), true);
   assert.deepEqual(spoken, ["ja_JP"]);
 });
+
+test("Korean is said by a Korean voice or not at all", async () => {
+  spoken.length = 0;
+  browser(["en-US", "ja-JP"]);
+  assert.equal(await canSay("ko"), false);
+  assert.equal(await speakPhrase("안녕하세요", "ko-KR", 1), false);
+  assert.deepEqual(spoken, []);
+  browser(["en-US", "ko_KR"]);
+  assert.equal(await canSay("ko"), true);
+  assert.equal(await speakPhrase("안녕하세요", "ko-KR", 1), true);
+  assert.deepEqual(spoken, ["ko_KR"]);
+});

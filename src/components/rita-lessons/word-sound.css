@@ -1,4 +1,4 @@
-/* How a word is said (WordSound.tsx): the line under an Armenian or beginner's Japanese text, the readings
+/* How a word is said (WordSound.tsx): the line under an Armenian, Korean or beginner's Japanese text, the readings
    above kanji, and the pill that shows or hides them. */
 
 .hy-sound {
@@ -90,6 +90,17 @@
   margin: 0;
   font-size: 13px;
   line-height: 1.25;
+}
+
+/* Korean: a line breaks between words only, never slanted. */
+.ko-text {
+  font-family:
+    "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  font-style: normal;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+  text-transform: none;
+  word-break: keep-all;
 }
 
 /* Japanese: lines break between phrases (the text says where), never slanted; the letters of a reading

@@ -209,10 +209,12 @@ export function QuestionPreview() {
                   {lang === "ar"
                     ? question.why.ar
                         .split(
-                          /(-?[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]+(?:[ /.-]+[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]+)*[.։。？！]?)/g,
+                          /(-?[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]+(?:[ /.-]+[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]+)*[.։。？！]?)/g,
                         )
                         .map((part, index) =>
-                          /[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/.test(part) ? (
+                          /[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]/.test(
+                            part,
+                          ) ? (
                             <bdi dir="ltr" key={index}>
                               {part}
                             </bdi>

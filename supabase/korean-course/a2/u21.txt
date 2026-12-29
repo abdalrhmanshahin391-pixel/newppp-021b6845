@@ -1,0 +1,217 @@
+@unit 21 | البيت والانتقال | Housing and moving
+
+@words W1 | الإيجار والانتقال | Renting and moving
+부동산 | مكتب عقارات | estate agency | 부동산에서 방을 세 개 봤어요. | رأيت ثلاث غرف عن طريق مكتب العقارات. | I saw three rooms with the estate agency. | 🏢
+월세 | إيجار شهري | monthly rent | 이 방은 월세가 50만 원이에요. | إيجار هذه الغرفة 500 ألف وون شهريًا. | The monthly rent for this room is 500,000 won. | 💸
+전세 | إيجار بتأمين كبير بلا أجرة شهرية | lease with a big deposit and no monthly rent | 삼촌은 전세로 살고 있어요. | عمّي يسكن بنظام التأمين الكبير. | My uncle lives in a flat on a big-deposit lease. | 🔐
+보증금 | تأمين يُستردّ | deposit | 보증금은 500만 원이에요. | التأمين خمسة ملايين وون. | The deposit is five million won. | 💰
+관리비 | رسوم خدمات المبنى | building maintenance fee | 관리비에 인터넷이 들어 있어요. | الإنترنت مشمول في رسوم المبنى. | The maintenance fee includes the internet. | 🧾
+집주인 | صاحب البيت المؤجَّر | landlord, landlady | 집주인은 1층에 살아요. | صاحب البيت يسكن في الطابق الأرضي. | The landlord lives on the ground floor. | 🔑
+원룸 | شقة من غرفة واحدة | one-room flat, studio | 저는 학교 앞 원룸에 살아요. | أسكن في شقة صغيرة أمام الجامعة. | I live in a studio in front of the university. | 🛏️
+옥상 | سطح المبنى | rooftop | 옥상에서 한강이 보여요. | يظهر نهر الهان من السطح. | You can see the Han River from the rooftop. | 🌇
+구해요 | يبحث عن شيء ليحصل عليه (구하다) | look for, find (구하다) | 저는 지하철역 근처에서 방을 구해요. | أبحث عن غرفة قرب محطة المترو. | I'm looking for a room near the subway station. | 🔎
+이사해요 | ينتقل إلى بيت جديد (이사하다) | move house (이사하다) | 우리는 다음 주에 이사해요. | ننتقل إلى بيت جديد الأسبوع القادم. | We're moving next week. | 🚚
+이삿짐 | أغراض الانتقال | things to move, household goods | 이삿짐이 아주 많아요. | أغراض الانتقال كثيرة جدًا. | There is a lot to move. | 📦
+옮겨요 | ينقل من مكان إلى آخر (옮기다) | move, carry over (옮기다) | 친구하고 침대를 옮겨요. | أنقل السرير مع صديقي. | I'm moving the bed with a friend. | 🛋️
+* 이 방은 {보증금}이 없고 월세만 있어요. | هذه الغرفة بلا تأمين، بإيجار شهري فقط. | This room has no deposit, only monthly rent.
+* {이삿짐}을 싸는 것은 정말 힘들어요. | حزم أغراض الانتقال متعب حقًا. | Packing for a move is really hard work.
+* 학교 근처에서 {원룸}을 찾고 있어요. | أبحث عن شقة صغيرة قرب الجامعة. | I'm looking for a studio near the university.
+* {집주인}한테 전화해서 물어보세요. | اتصل بصاحب البيت واسأله. | Ring the landlord and ask.
+* 책상을 창문 옆으로 {옮겼어요}. | نقلت المكتب إلى جانب النافذة. | I moved the desk next to the window.
+* 여름밤에 {옥상}에서 별을 봤어요. | رأيت النجوم من السطح في ليلة صيف. | One summer night I looked at the stars from the rooftop.
+
+@lesson S1 | 방을 구해요 | أبحث عن غرفة | Looking for a room
+intro | نسأل عن غرفة للإيجار: السعر والتأمين والمكان، ثم نذهب لنراها. | We ask about a room to rent, its price, deposit and place, and then go to see it.
+sum | نقول في المكتب: 방을 구하고 있어요. ونسأل: 월세가 얼마예요? 언제 이사할 수 있어요? | At the agency: 방을 구하고 있어요. We ask: 월세가 얼마예요? 언제 이사할 수 있어요?
+# 부동산에서 | في مكتب العقارات | At the estate agency
+rule | نبدأ بـ 방을 구하고 있어요 ثم نصف ما نريد: 역에서 가까운 방. | Start with 방을 구하고 있어요, then say what you want: 역에서 가까운 방.
+rule | الإيجار الكوري رقمان: تأمين 보증금 يعود إليك، وأجرة شهرية 월세. | Korean rent has two figures: the 보증금, which you get back, and the monthly 월세.
+rule | نسأل عمّا يشمله السعر: 관리비가 따로 있어요? | Ask what the price covers: 관리비가 따로 있어요?
+- 방을 구하고 있어요. | أبحث عن غرفة. | I'm looking for a room.
+- 보증금은 얼마예요? | كم التأمين؟ | How much is the deposit?
+- 관리비가 따로 있어요? | هل رسوم المبنى منفصلة؟ | Is the maintenance fee extra?
+- 역에서 가까운 방 | غرفة قريبة من المحطة | a room near the station
+- 더 싼 방은 없어요? | أليس هناك غرفة أرخص؟ | Isn't there a cheaper room?
+> 학교에서 가까운 방을 구하고 있어요. | أبحث عن غرفة قريبة من الجامعة. | I'm looking for a room near the university.
+> 월세가 너무 비싸요. 더 싼 방은 없어요? | الإيجار مرتفع جدًا. أليس هناك غرفة أرخص؟ | The rent is too high. Isn't there a cheaper room?
+? 안녕하세요. 방을 ___ 있어요. | 구하고 / 태어나고 / 졸업하고 | نبحث عن غرفة: 방을 구하다. | We look for a room: 방을 구하다.
+? – ___가 얼마예요? – 한 달에 45만 원이에요. | 월세 / 전화번호 / 나이 | «في الشهر»: 월세. | “A month”: 월세.
+? 역___ 가까운 방이 좋아요. | 에서 / 를 / 으로 | القرب من مكان: 에서 가깝다. | Near to a place: 에서 가깝다.
+? 이사 나갈 때 ___을 다시 받아요. | 보증금 / 월세 / 관리비 | المبلغ الذي يعود إلينا: 보증금. | The money that comes back: 보증금.
+? 이 방은 너무 비싸요. 더 ___ 방은 없어요? | 싼 / 비싼 / 큰 | عكس الغالي: 싼. | The opposite of dear: 싼.
+? – 관리비가 따로 있어요? – 네, 한 달에 ___이에요. | 5만 원 / 두 명 / 3층 | الجواب مبلغ. | The answer is an amount.
+# 방을 보러 갔어요 | ذهبنا لنرى الغرفة | Seeing the room
+rule | في المبنى نعدّ الطوابق بـ 층، والأرضي هو 1층. | Floors are counted with 층, and the ground floor is 1층.
+rule | نستأذن بـ -아/어 봐도 돼요?: 창문을 열어 봐도 돼요? | Ask leave with -아/어 봐도 돼요?: 창문을 열어 봐도 돼요?
+rule | إذا أعجبنا المكان: 마음에 들어요. وإذا لم يعجبنا: 마음에 안 들어요. | When we like it: 마음에 들어요. When we don't: 마음에 안 들어요.
+- 몇 층이에요? | في أي طابق؟ | Which floor is it?
+- 햇빛이 잘 들어와요. | تدخلها الشمس جيدًا. | It gets good sunlight.
+- 창문을 열어 봐도 돼요? | هل يمكنني فتح النافذة؟ | May I open the window?
+- 마음에 들어요. | يعجبني. | I like it.
+- 언제 이사할 수 있어요? | متى يمكنني الانتقال؟ | When can I move in?
+> 이 방은 햇빛이 잘 들어와요. | تدخل الشمس هذه الغرفة جيدًا. | This room gets good sunlight.
+> 방이 정말 마음에 들어요. | تعجبني الغرفة حقًا. | I really like the room.
+? – 방이 몇 ___이에요? – 4층이에요. | 층 / 명 / 권 | نعدّ الطوابق بـ 층. | Floors are counted with 층.
+? 방이 밝고 깨끗해요. 정말 ___에 들어요. | 마음 / 머리 / 생각 | «يعجبني»: 마음에 들어요. | “I like it”: 마음에 들어요.
+? 창문이 커서 ___이 잘 들어와요. | 햇빛 / 이삿짐 / 보증금 | من النافذة تدخل الشمس: 햇빛. | Sunlight comes in through a window: 햇빛.
+? 창문을 열어 ___ 돼요? | 봐도 / 보고 / 봐서 | الاستئذان: -아도 돼요? | Asking leave: -아도 돼요?
+? – ___부터 살 수 있어요? – 이번 토요일부터요. | 언제 / 어디 / 누가 | الجواب يوم: 언제. | The answer is a day: 언제.
+? 방이 어둡고 시끄러워요. 마음에 ___. | 안 들어요 / 들어요 / 들었어요 | عيوب، إذن لا تعجبنا. | It has faults, so we don't like it.
+
+@words W2 | الحيّ والجيران | Neighbourhood and neighbours
+이웃 | جار | neighbour | 우리 이웃은 아주 친절해요. | جيراننا لطفاء جدًا. | Our neighbours are very kind. | 🏡
+동네 | حيّ | neighbourhood | 이 동네에는 나무가 많아요. | في هذا الحيّ أشجار كثيرة. | There are many trees in this neighbourhood. | 🗺️
+주민 | ساكن، أحد السكان | resident | 주민들이 함께 골목을 청소했어요. | نظّف السكان الزقاق معًا. | The residents cleaned the alley together. | 👥
+세탁소 | مصبغة، محل تنظيف الملابس | dry cleaner's | 세탁소에 코트를 맡겼어요. | تركت معطفي في المصبغة. | I left my coat at the dry cleaner's. | 👔
+가로등 | عمود إنارة في الشارع | street lamp | 가로등이 없어서 골목이 어두워요. | الزقاق مظلم لأنه بلا إنارة. | The alley is dark because there is no street lamp. | 💡
+초인종 | جرس الباب | doorbell | 누가 초인종을 눌렀어요. | ضغط أحدهم جرس الباب. | Someone rang the doorbell. | 🔔
+인사해요 | يسلّم على (인사하다) | greet (인사하다) | 엘리베이터에서 만나면 서로 인사해요. | نتبادل السلام إذا التقينا في المصعد. | We greet each other when we meet in the lift. | 👋
+시끄러워요 | صاخب، مزعج الصوت (시끄럽다) | be noisy (시끄럽다) | 밤에도 이 길은 시끄러워요. | هذا الشارع صاخب حتى في الليل. | This street is noisy even at night. | 📣
+편리해요 | مريح وعملي (편리하다) | be convenient (편리하다) | 이 동네는 교통이 편리해요. | المواصلات في هذا الحيّ مريحة. | Transport is convenient in this area. | 🚇
+불편해요 | غير مريح (불편하다) | be inconvenient, uncomfortable (불편하다) | 엘리베이터가 없어서 불편해요. | الأمر غير مريح لأنه لا مصعد. | It's inconvenient because there is no lift. | 😕
+안전해요 | آمن (안전하다) | be safe (안전하다) | 우리 동네는 밤에도 안전해요. | حيّنا آمن حتى في الليل. | Our neighbourhood is safe even at night. | 🛡️
+빌려줘요 | يُعير (빌려주다) | lend (빌려주다) | 이웃이 가끔 의자를 빌려줘요. | يُعيرني جاري الكراسي أحيانًا. | My neighbour sometimes lends me chairs. | 🪑
+* 옆집 {이웃}한테 과일을 줬어요. | أعطيت جارتي بعض الفاكهة. | I gave my next-door neighbour some fruit.
+* {초인종}이 고장 났으니까 문을 두드리세요. | الجرس معطّل، فاطرق الباب. | The bell is broken, so please knock.
+* 위층이 너무 {시끄러워서} 못 잤어요. | لم أنم لأن الطابق العلوي صاخب جدًا. | Upstairs was so noisy that I couldn't sleep.
+* 지하철역이 가까워서 아주 {편리해요}. | المكان مريح لأن محطة المترو قريبة. | It's very convenient because the subway station is near.
+* 지은 씨가 저한테 우산을 {빌려줬어요}. | أعارتني جيئون مظلة. | Jieun lent me an umbrella.
+* 우리 {동네}에는 작은 시장이 있어요. | في حيّنا سوق صغير. | There is a small market in our neighbourhood.
+
+@lesson G1 | -(으)면 | إذا | If
+intro | «إذا» في الكورية ليست كلمة في أول الجملة، بل نهاية نلصقها بالفعل: 가면، 먹으면. | “If” is not a word at the start of the sentence in Korean but an ending on the verb: 가면, 먹으면.
+sum | للشرط: 비가 오면. ولنقول «يكفي أن»: 버스를 타면 돼요. | A condition: 비가 오면. To say “it's enough to”: 버스를 타면 돼요.
+# 비가 오면 | إذا أمطرت | If it rains
+rule | جذر ينتهي بحركة أو ㄹ + 면: 가면، 살면. وبحرف ساكن + 으면: 먹으면. | A stem in a vowel or ㄹ + 면: 가면, 살면. In another consonant + 으면: 먹으면.
+rule | الجذور الخاصة: 춥다 تعطي 추우면، و 듣다 تعطي 들으면. | Special stems: 춥다 gives 추우면, 듣다 gives 들으면.
+rule | النهاية نفسها تصلح لـ«كلما» و«متى»: 봄이 되면 꽃이 피어요. | The same ending serves for “whenever”: 봄이 되면 꽃이 피어요.
+- 비가 오면 | إذا أمطرت | if it rains
+- 시간이 있으면 | إذا كان عندك وقت | if you have time
+- 방이 추우면 | إذا كانت الغرفة باردة | if the room is cold
+- 돈이 많으면 | إذا كان المال كثيرًا | if I have a lot of money
+- 봄이 되면 | متى جاء الربيع | when spring comes
+> 시간이 있으면 우리 집에 놀러 오세요. | زُرنا إذا كان عندك وقت. | If you have time, come and visit us.
+> 봄이 되면 옥상에 꽃을 심을 거예요. | سأزرع زهورًا على السطح متى جاء الربيع. | When spring comes I'll plant flowers on the roof.
+? 비가 ___ 집에 있을 거예요. | 오면 / 오으면 / 와면 | جذر بحركة: 오면. | A stem in a vowel: 오면.
+? 약을 ___ 괜찮을 거예요. | 먹으면 / 먹면 / 먹어면 | جذر بساكن: 먹으면. | A stem in a consonant: 먹으면.
+? 방이 ___ 창문을 닫으세요. | 추우면 / 춥으면 / 추워면 | في 춥다 تصير ㅂ صوت 우: 추우면. | In 춥다 the ㅂ turns into 우: 추우면.
+? 서울에 ___ 한국말을 자주 해요. | 살면 / 살으면 / 사면 | بعد ㄹ نضع 면 مباشرة: 살면. | After ㄹ comes plain 면: 살면.
+? 돈이 많으면 ___. | 큰 집을 살 거예요 / 돈이 없어요 / 어제 샀어요 | النتيجة خطة ممكنة. | The result is a possible plan.
+? 이 노래를 ___ 고향이 그리워요. | 들으면 / 듣으면 / 들면 | الجذر 듣 يصير 들: 들으면. | The stem 듣 becomes 들: 들으면.
+# 버스를 타면 돼요 | يكفي أن تركب الحافلة | Just take the bus
+rule | تعني -(으)면 돼요 «يكفي أن تفعل كذا»: 여기에 이름을 쓰면 돼요. | -(으)면 돼요 means “you only need to”: 여기에 이름을 쓰면 돼요.
+rule | والعكس -(으)면 안 돼요 = ممنوع: 밤에 떠들면 안 돼요. | The opposite, -(으)면 안 돼요, means “you must not”: 밤에 떠들면 안 돼요.
+rule | نسأل عن الطريقة: 어떻게 하면 돼요? | To ask how to do something: 어떻게 하면 돼요?
+- 어떻게 하면 돼요? | ماذا عليّ أن أفعل؟ | What do I need to do?
+- 전화하면 돼요. | يكفي أن تتصل. | You just need to ring.
+- 여기에 쓰면 돼요. | اكتب هنا فقط. | Just write it here.
+- 밤에 떠들면 안 돼요. | ممنوع الضجيج ليلًا. | You mustn't make noise at night.
+- 늦으면 안 돼요. | يجب ألا نتأخر. | We mustn't be late.
+> 여기에서 2번 버스를 타면 돼요. | يكفي أن تركب الحافلة رقم 2 من هنا. | You just take bus number 2 from here.
+> 월세는 매달 1일에 보내면 돼요. | يكفي أن ترسل الإيجار في اليوم الأول من كل شهر. | You just send the rent on the first of every month.
+? – 시청에 어떻게 가요? – 지하철을 타면 ___. | 돼요 / 안 돼요 / 싶어요 | طريقة تكفي: -면 돼요. | One way that does it: -면 돼요.
+? 도서관에서 큰 소리로 ___ 안 돼요. | 말하면 / 말해서 / 말하고 | المنع: -(으)면 안 돼요. | Not allowed: -(으)면 안 돼요.
+? 약속 시간이 2시예요. 그때까지 ___ 돼요. | 오면 / 온 / 와서 | يكفي أن تأتي: 오면 돼요. | It's enough to come: 오면 돼요.
+? – 세탁기를 ___ 하면 돼요? – 이 버튼을 누르세요. | 어떻게 / 얼마나 / 누가 | نسأل عن الطريقة: 어떻게. | We ask about the way to do it: 어떻게.
+? 밤 12시예요. 지금 피아노를 치면 ___. | 안 돼요 / 돼요 / 좋아요 | وقت النوم، فهذا ممنوع. | It's bedtime, so it isn't allowed.
+? 문이 안 열려요. 이 번호로 ___ 돼요. | 전화하면 / 전화해서 / 전화하고 | يكفي أن تتصل: 전화하면 돼요. | Just ring: 전화하면 돼요.
+
+@lesson G2 | -(으)니까·-아서 | لأن: طريقتان | Because: two ways
+intro | عرفنا -아서/어서 للسبب. النهاية الثانية -(으)니까 نحتاج إليها قبل الطلب والاقتراح. | We know -아서/어서 for a reason. The second ending, -(으)니까, is the one we need before a request or a suggestion.
+sum | قبل -(으)세요 و -(으)ㄹ까요 نستعمل -(으)니까. وللاعتذار والشكر نستعمل -아서/어서. | Before -(으)세요 and -(으)ㄹ까요 use -(으)니까. For apologies and thanks use -아서/어서.
+# 비가 오니까 우산을 가져가세요 | خذ مظلة لأنها تمطر | Take an umbrella, it's raining
+rule | جذر بحركة أو ㄹ + 니까: 오니까، 머니까 (من 멀다). وبساكن + 으니까: 좋으니까. | A stem in a vowel or ㄹ + 니까: 오니까, 머니까 (from 멀다). In a consonant + 으니까: 좋으니까.
+rule | بعد السبب طلب أو اقتراح: 추우니까 문을 닫으세요. 바쁘니까 내일 만날까요? | The reason is followed by a request or suggestion: 추우니까 문을 닫으세요. 바쁘니까 내일 만날까요?
+rule | تقبل الماضي: 먹었으니까. ومع الاسم (이)니까: 토요일이니까. | It takes the past: 먹었으니까. With a noun (이)니까: 토요일이니까.
+- 비가 오니까 | لأنها تمطر | since it's raining
+- 날씨가 좋으니까 | لأن الجو جميل | since the weather is nice
+- 길이 머니까 | لأن الطريق طويل | since it's a long way
+- 벌써 먹었으니까 | لأنني أكلت قبل قليل | since I've already eaten
+- 일요일이니까 | لأن اليوم الأحد | since it's Sunday
+> 날씨가 좋으니까 같이 산책할까요? | الجو جميل، فهل نتمشّى معًا؟ | It's nice out, so shall we go for a walk?
+> 길이 머니까 택시를 타세요. | اركب سيارة أجرة لأن الطريق طويل. | It's a long way, so take a taxi.
+? 비가 ___ 우산을 가져가세요. | 오니까 / 와서 / 오으니까 | قبل الطلب: -니까. | Before a request: -니까.
+? 날씨가 ___ 공원에 갈까요? | 좋으니까 / 좋아서 / 좋니까 | قبل الاقتراح، وجذر بساكن: 좋으니까. | Before a suggestion, stem in a consonant: 좋으니까.
+? 오늘은 ___ 은행이 문을 닫았어요. | 일요일이니까 / 일요일으니까 / 일요일니까 | الاسم + (이)니까: 일요일이니까. | Noun + (이)니까: 일요일이니까.
+? 저는 벌써 ___ 혼자 드세요. | 먹었으니까 / 먹어서 / 먹었아서 | الماضي قبل الطلب: 먹었으니까. | Past, before a request: 먹었으니까.
+? 역이 ___ 버스를 타세요. | 머니까 / 멀으니까 / 멀어서 | تسقط ㄹ قبل 니까: 머니까. | ㄹ drops before 니까: 머니까.
+? 아기가 자니까 ___. | 조용히 하세요 / 시끄러워요 / 크게 노래하세요 | نوم الطفل سبب للهدوء. | The sleeping baby is a reason for quiet.
+# 늦어서 죄송합니다 | آسف على التأخير | Sorry I'm late
+rule | مع الاعتذار والشكر -아서/어서 فقط: 늦어서 죄송합니다. 와 줘서 고마워요. | With apologies and thanks only -아서/어서: 늦어서 죄송합니다. 와 줘서 고마워요.
+rule | لا نضع الماضي قبل -아서: نقول 어제 아파서 못 갔어요، والماضي في آخر الجملة. | No past before -아서: 어제 아파서 못 갔어요. The past stands at the end of the sentence.
+rule | في الخبر العادي تصلح النهايتان: 비싸서 안 샀어요. 비싸니까 안 샀어요. | In a plain statement both are possible: 비싸서 안 샀어요. 비싸니까 안 샀어요.
+- 늦어서 죄송합니다. | آسف على التأخير. | I'm sorry I'm late.
+- 도와주셔서 감사합니다. | شكرًا على مساعدتك. | Thank you for helping me.
+- 와 줘서 고마워요. | شكرًا لأنك أتيت. | Thanks for coming.
+- 아파서 못 갔어요. | لم أستطع الذهاب لأنني كنت مريضًا. | I couldn't go because I was ill.
+> 이사를 도와주셔서 정말 감사합니다. | شكرًا جزيلًا على مساعدتكم في الانتقال. | Thank you very much for helping me move.
+> 어제 머리가 아파서 일찍 잤어요. | نمت مبكرًا أمس لأن رأسي كان يؤلمني. | I went to bed early yesterday because I had a headache.
+? ___ 죄송합니다. 길이 막혔어요. | 늦어서 / 늦으니까 / 늦었어서 | مع الاعتذار: -어서. | With an apology: -어서.
+? 저를 ___ 감사합니다. | 도와주셔서 / 도와주시니까 / 도와주셨으니까 | مع الشكر: -아서/어서. | With thanks: -아서/어서.
+? 어제 배가 ___ 회사에 못 갔어요. | 아파서 / 아팠어서 / 아프서 | لا ماضي قبل -아서: 아파서. | No past before -아서: 아파서.
+? 밖이 시끄러우니까 창문을 ___. | 닫으세요 / 닫았으니까 / 닫아서 | بعد -니까 طلب. | After -니까 comes a request.
+? 시간이 ___ 빨리 가세요. | 없으니까 / 없어서 / 없니까 | قبل الطلب: -(으)니까. | Before a request: -(으)니까.
+? 생일 파티에 와 ___ 고마워요. | 줘서 / 주니까 / 줬으니까 | مع الشكر: 와 줘서. | With thanks: 와 줘서.
+
+@lesson R1 | 옥탑방의 화분 3: 두 번째 글 | أصيص على السطح (3): السطر الثاني | The flowerpot on the rooftop (3): The second line
+intro | عرفت سلمى أن رجلًا مسنًّا كان يسكن غرفتها ثم رحل فجأة. واليوم اشترت طاولة، لكنها ثقيلة. | Selma knows that an old man lived in her room and left suddenly. Today she has bought a table, and it is heavy.
+sum | تحت الأصيص سطر ثانٍ: ستزهر النبتة في آذار. تعلّمنا الجذور 주 و 소 و 가 و 층. | Under the pot is a second line: the plant will flower in March. We learned the roots 주, 소, 가 and 층.
+# 화분 밑의 글 | كتابة تحت الأصيص | Words under the pot
+rule | لاحظ الشرط والسبب في النص: 물을 주면… و 무거우니까…. | Notice “if” and “because” in the text: 물을 주면…, 무거우니까….
+- 무거워요. | ثقيل. | It's heavy.
+- 계단 | درج | stairs
+- 바닥 | أسفل الشيء، أرضية | bottom, floor
+- 꽃이 피어요. | تتفتّح الزهرة. | The flower opens.
+> 셀마는 중고 가게에서 탁자를 샀어요. 하지만 너무 무거워서 혼자 못 옮겼어요. | اشترت سلمى طاولة مستعملة، لكنها ثقيلة جدًا فلم تستطع نقلها وحدها. | Selma bought a second-hand table. But it was too heavy to move alone.
+> 그때 이웃이 계단으로 내려왔어요. “무거우니까 같이 옮겨요. 저는 2층에 사는 지은이에요.” | نزلت جارة على الدرج: «إنها ثقيلة، فلننقلها معًا. أنا جيئون من الطابق الثاني.» | A neighbour came down. “Let's carry it together. I'm Jieun from the second floor.”
+> 두 사람은 탁자를 옥탑방까지 옮겼어요. 문이 좁아서 화분도 치웠어요. | نقلتا الطاولة إلى غرفة السطح، وأبعدتا الأصيص لأن الباب ضيّق. | They carried the table up to the roof. The door was narrow, so they moved the pot aside.
+> “셀마 씨, 여기 보세요! 화분 바닥에 글이 있어요.” | «انظري يا سلمى! على أسفل الأصيص كتابة.» | “Selma, look here! There are words on the bottom of the pot.”
+> 작은 글씨였어요. “삼월에 꽃이 피어요.” | كان خطًا صغيرًا: «تتفتّح الزهرة في آذار.» | The writing was small: “It flowers in March.”
+> 지금은 시월이에요. 흙은 아직 말라 있어요. 물을 계속 주면 정말 꽃이 필까요? | نحن في تشرين الأول والتراب ما زال جافًا. هل تتفتّح زهرة إذا واصلت سلمى السقي؟ | It's October and the earth is still dry. If she keeps watering, will a flower come?
+? 셀마는 중고 가게에서 ___를 샀어요. | 탁자 / 화분 / 침대 | اشترت طاولة: 탁자. | She bought a table: 탁자.
+? 탁자가 ___ 혼자 못 옮겼어요. | 무거워서 / 작아서 / 비싸서 | السبب أنها ثقيلة. | The reason is that it was heavy.
+? 지은 씨는 ___에 살아요. | 2층 / 1층 / 옥탑방 | جيئون من الطابق الثاني. | Jieun lives on the second floor.
+? 두 번째 글은 화분 ___에 있었어요. | 바닥 / 안 / 옆 | الكتابة على أسفل الأصيص. | The words were on the bottom of the pot.
+? 글: “___에 꽃이 피어요.” | 삼월 / 시월 / 오월 | تتفتّح في آذار. | It flowers in March.
+? 지금 화분에는 ___. | 아직 꽃이 없어요 / 꽃이 피었어요 / 나무가 있어요 | التراب ما زال جافًا بلا زهرة. | The earth is still dry and there is no flower.
+# 말의 뿌리: 주·소·가·층 | جذور الكلمات | Word roots
+rule | كلمة 주소 (عنوان) = 주 (سكن) + 소 (مكان): مكان السكن. | 주소 (address) = 주 (living) + 소 (place): the place where one lives.
+rule | نجد 소 في آخر أسماء أماكن كثيرة: 세탁소، 사무소. | 소 ends the names of many places: 세탁소, 사무소.
+= 주 | سكن: 주소، 주민 | living somewhere: 주소, 주민
+= 소 | مكان: 장소، 세탁소 | place: 장소, 세탁소
+= 가 | بيت، عائلة: 가족، 가구 | house, family: 가족, 가구
+= 층 | طابق، طبقة: 층수، 고층 | floor, layer: 층수, 고층
+- 주소 | عنوان | address
+- 장소 | مكان، موضع | place, spot
+- 가정 | أسرة، بيت العائلة | home, household
+- 고층 건물 | مبنى عالٍ | high-rise building
+> 새 집 주소를 문자로 보내 주세요. | أرسل لي عنوان البيت الجديد برسالة من فضلك. | Please text me the address of your new home.
+> 서울에는 고층 건물이 많아요. | في سيول مبانٍ عالية كثيرة. | There are many high-rise buildings in Seoul.
+? 택배를 받을 ___를 여기에 써 주세요. | 주소 / 가구 / 이름표 | يصل الطرد إلى عنوان: 주소. | A parcel goes to an address: 주소.
+? – 약속 ___가 어디예요? – 역 앞 카페예요. | 장소 / 시간 / 가족 | السؤال عن المكان: 장소. | The question is about the place: 장소.
+? 이 호텔은 30층이 넘는 ___ 건물이에요. | 고층 / 1층 / 낮은 | عدد كبير من الطوابق: 고층. | Many floors: 고층.
+? 책상과 침대는 ___예요. | 가구 / 가족 / 장소 | الأثاث: 가구. | Furniture: 가구.
+? – “세탁소, 장소”의 “소”는 무슨 뜻이에요? – ‘___’. | 곳 / 물 / 옷 | 소 = مكان. | 소 = place.
+? 이 아파트에 사는 사람들은 이 아파트의 ___이에요. | 주민 / 주말 / 주인공 | 주 = سكن: 주민 = ساكن. | 주 = living: 주민 = resident.
+
+@lesson Q1 | 21과 복습 | مراجعة الوحدة 21 | Review: unit 21
+intro | نراجع كلمات السكن والجيران، و -(으)면، وطريقتي السبب. | We review housing and neighbours, -(으)면 and the two ways to give a reason.
+sum | راجعنا الوحدة 21. التالي: الإصابات والرياضة، وكيف ننصح بـ -는 게 좋아요. | Unit 21 reviewed. Next: injuries and sport, and giving advice with -는 게 좋아요.
+words
+# 새 집, 새 이웃 | بيت جديد وجيران جدد | New home, new neighbours
+rule | قبل الطلب والاقتراح -(으)니까، ومع الاعتذار والشكر -아서/어서. | Before a request or suggestion -(으)니까, with apologies and thanks -아서/어서.
+rule | الشرط -(으)면، و«يكفي أن» -(으)면 돼요، والمنع -(으)면 안 돼요. | “If” -(으)면, “just” -(으)면 돼요, “must not” -(으)면 안 돼요.
+- 이사하면 연락할게요. | سأتصل بك حين أنتقل. | I'll get in touch when I've moved.
+- 새 이웃한테 인사해요. | أسلّم على الجيران الجدد. | I say hello to my new neighbours.
+- 월세가 싸면 이사할 거예요. | سأنتقل إذا كان الإيجار رخيصًا. | I'll move if the rent is low.
+- 방이 넓어서 좋아요. | يعجبني أن الغرفة واسعة. | I like it because the room is big.
+> 시끄러우니까 창문을 닫아 주세요. | أغلق النافذة من فضلك لأن الصوت عالٍ. | It's noisy, so please close the window.
+> 이 동네는 밤에도 안전해요. | هذا الحيّ آمن حتى في الليل. | This neighbourhood is safe even at night.
+? 방을 보고 싶으면 ___에 전화하세요. | 부동산 / 세탁소 / 유치원 | من يعرض الغرف: 부동산. | Who shows rooms: 부동산.
+? 심심___ 우리 집에 놀러 와. | 하면 / 으면 / 해서 | صفة تنتهي بـ 하다: 심심하면. | An adjective in 하다: 심심하면.
+? 짐이 ___ 같이 옮길까요? | 무거우니까 / 무거워서 / 무겁으니까 | قبل الاقتراح: 무거우니까. | Before a suggestion: 무거우니까.
+? 초대해 ___ 감사합니다. | 주셔서 / 주시니까 / 주셨으니까 | مع الشكر: 주셔서. | With thanks: 주셔서.
+? 이 문은 어떻게 열어요? – 이 버튼을 누르면 ___. | 돼요 / 안 돼요 / 싶어요 | يكفي أن تضغط: 누르면 돼요. | Just press it: 누르면 돼요.
+? 새 이웃을 만났어요. “안녕하세요?” 하고 ___. | 인사했어요 / 옮겼어요 / 구했어요 | السلام على الجار: 인사하다. | Saying hello: 인사하다.
+? 옆집이 밤마다 시끄러워서 정말 ___. | 불편해요 / 편리해요 / 안전해요 | الضجيج مزعج: 불편해요. | Noise is unpleasant: 불편해요.
+? 매달 집주인한테 ___를 보내요. | 월세 / 전세 / 주소 | المبلغ الشهري: 월세. | The monthly sum: 월세.
