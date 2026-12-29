@@ -1,0 +1,116 @@
+name: Armenian voice
+# Records the Armenian lessons' voice (scripts/voice-library/armenian) on GitHub's free machines and
+# keeps it in the voice's release, from which the site's /api/voice serves it. Run it by hand when
+# the lessons get new words; nothing here touches the site or its database.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: armenian-voice
+  cancel-in-progress: true
+env:
+  PARTS: 20
+jobs:
+  timbre:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
+      - run: |
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy
+          python -m spacy download en_core_web_sm
+          python scripts/voice-library/armenian/timbre.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timbre
+          path: timbre.wav
+  record:
+    needs: timbre
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: timbre
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+      - name: Two listeners and a voice (each listener with its own libraries)
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy soundfile huggingface_hub "transformers<5" onnx onnxruntime hydra-core omegaconf sentencepiece tqdm accelerate
+          pip install -q qwen-tts==0.1.1
+          python -m venv second && second/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          second/bin/pip install -q "nemo_toolkit[asr]" soundfile
+          node scripts/voice-library/texts.mjs > voice-texts.json
+      - name: First readings, what the listeners hear, and the doubtful ones again
+        run: |
+          set -o pipefail
+          part="voice-texts.json ${{ matrix.part }} $PARTS"
+          here=scripts/voice-library/armenian
+          for take in 0 1 2 3; do python $here/read.py $part $take; done
+          second/bin/python $here/second.py $part 2>&1 | tail -3
+          for take in 4 5 6; do python $here/read.py $part $take; done
+          second/bin/python $here/second.py $part 2>&1 | tail -3
+          python $here/pack.py $part out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out
+  keep:
+    needs: record
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          merge-multiple: true
+          path: out
+      # The new public/voice/hy.txt belongs in the repository together with this file: it says where
+      # each clip is. The site keeps every stretch for good, so once hy.txt is live, a new recording
+      # needs a new name here and in src/lib/voice/voice-files.ts.
+      - run: |
+          python3 scripts/voice-library/index.py out
+          node scripts/voice-library/pack.mjs out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: |
+            out/clips-hy.bin
+            out/doubts.json
+            public/voice/hy.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload shadowing-voice-v1 out/clips-hy.bin --clobber --repo ${{ github.repository }}
+      - name: The list and the doubts, for the log
+        run: |
+          gzip -9c public/voice/hy.txt | base64 -w 200 | sed 's/^/LIST /'
+          gzip -9c out/doubts.json | base64 -w 200 | sed 's/^/DOUBT /'

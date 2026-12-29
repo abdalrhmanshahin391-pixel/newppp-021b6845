@@ -1,0 +1,218 @@
+@unit 41 | عالم العمل | The world of work
+
+@words W1 | المقابلة والعقد | Interview and contract
+면접 | مقابلة عمل | job interview | 내일 오전에 첫 면접이 있어요. | عندي أول مقابلة عمل صباح الغد. | I have my first job interview tomorrow morning. | 👔
+지원자 | متقدّم للوظيفة | applicant | 이번에는 지원자가 100명이 넘었어요. | تجاوز عدد المتقدّمين هذه المرة المئة. | There were over a hundred applicants this time. | 🧑‍💼
+면접관 | من يُجري المقابلة | interviewer | 면접관이 웃으면서 첫 질문을 했어요. | سأل من يُجري المقابلة سؤاله الأول وهو يبتسم. | The interviewer smiled and asked the first question. | 🧐
+지원 동기 | سبب التقدّم للوظيفة | reason for applying | 회사에서는 보통 지원 동기를 먼저 물어봐요. | تسأل الشركات عادةً أولًا عن سبب التقدّم. | Companies usually ask first why you are applying. | 💭
+정규직 | وظيفة دائمة | permanent position | 1년 후에 정규직이 될 수 있어요. | يمكن أن تصبح وظيفتك دائمة بعد سنة. | You can become permanent after one year. | 🏢
+계약서 | عقد مكتوب | written contract | 이름을 쓰기 전에 계약서를 잘 읽으세요. | اقرأ العقد جيدًا قبل أن تكتب اسمك. | Read the contract carefully before you put your name to it. | 📄
+연봉 | راتب سنوي | annual salary | 연봉보다 하는 일이 더 중요해요. | العمل نفسه أهمّ من الراتب السنوي. | The work itself matters more than the salary. | 💰
+장점 | ميزة، نقطة قوة | strong point, advantage | 제 장점은 시간을 잘 지키는 거예요. | نقطة قوتي أنني ألتزم بالمواعيد. | My strong point is that I'm punctual. | 👍
+단점 | عيب، نقطة ضعف | weak point, drawback | 누구에게나 단점은 있어요. | لكل إنسان عيوب. | Everybody has weak points. | 👎
+추천서 | رسالة توصية | letter of recommendation | 이 일에 지원하려면 추천서가 필요해요. | للتقدّم إلى هذا العمل تلزم رسالة توصية. | To apply for this job you need a letter of recommendation. | ✉️
+수습 기간 | فترة تجربة | probation period | 수습 기간은 보통 석 달이에요. | فترة التجربة عادةً ثلاثة أشهر. | The probation period is usually three months. | ⏱️
+채용해요 | يوظّف (채용하다) | hire (채용하다) | 이 회사는 외국인도 많이 채용해요. | توظّف هذه الشركة أجانب كثيرين أيضًا. | This company hires many foreigners too. | 🤝
+* {면접} 볼 때는 큰 소리로 대답하세요. | أجب بصوت واضح في المقابلة. | Answer in a clear voice at the interview.
+* 다음 주에 {계약서}에 서명하기로 했어요. | اتفقنا أن نوقّع العقد الأسبوع القادم. | We agreed to sign the contract next week.
+* 우리 회사는 {경력}이 없어도 지원할 수 있어요. | يمكن التقدّم إلى شركتنا بلا خبرة أيضًا. | You can apply to our company even without experience.
+* 올해는 직원을 두 명만 {채용했어요}. | وظّفنا شخصين فقط هذا العام. | We hired only two people this year.
+* 박 선생님이 저에게 {추천서}를 써 주셨어요. | كتب لي الأستاذ باك رسالة توصية. | Mr Park wrote me a letter of recommendation.
+* 제 {단점}은 걱정이 너무 많은 거예요. | عيبي أنني أقلق كثيرًا. | My weak point is that I worry too much.
+
+@lesson S1 | 면접을 봐요 | في مقابلة العمل | At a job interview
+intro | تدخل الغرفة، تنحني قليلًا، وتبدأ. المقابلة في كوريا بالأسلوب الرسمي -습니다، ونتعلّم هنا جملها الجاهزة قبل أن نشرح القاعدة. | You go in, bow a little, and begin. A Korean interview is held in the formal -습니다 style; here are the ready-made sentences, before we explain the grammar.
+sum | نبدأ: 안녕하십니까? 지원자 리나입니다. نذكر ميزتنا: 제 장점은…. ونختم: 열심히 하겠습니다. | Begin: 안녕하십니까? 지원자 리나입니다. Name a strength: 제 장점은…. Close: 열심히 하겠습니다.
+# 안녕하십니까? 지원자입니다 | مرحبًا، أنا المتقدّم للوظيفة | Good morning, I'm applying
+rule | التحية الرسمية 안녕하십니까? والتعريف 입니다: 지원자 리나입니다. | The formal greeting is 안녕하십니까? and you introduce yourself with 입니다: 지원자 리나입니다.
+rule | نذكر سبب التقدّم بـ -고 싶어서: 한국에서 일하고 싶어서 지원했습니다. | Say why you apply with -고 싶어서: 한국에서 일하고 싶어서 지원했습니다.
+rule | يُقال لك 앉으세요 فتجيب 감사합니다 ثم تجلس. | You are told 앉으세요; answer 감사합니다 and then sit down.
+- 안녕하십니까? | مرحبًا (رسمي). | Good morning (formal).
+- 지원자 리나입니다. | أنا لينا، المتقدّمة للوظيفة. | I'm Lina, the applicant.
+- 왜 지원하셨습니까? | لماذا تقدّمت إلينا؟ | Why did you apply?
+- 전공은 경영학입니다. | تخصّصي إدارة الأعمال. | My major is business administration.
+- 만나 뵙게 되어 반갑습니다. | يسعدني لقاؤكم. | I'm pleased to meet you.
+> 안녕하십니까? 지원자 오마르입니다. | مرحبًا، أنا عمر، المتقدّم للوظيفة. | Good morning. I'm Omar, applying for the job.
+> 저는 한국 회사에서 일하고 싶어서 지원했습니다. | تقدّمت لأنني أودّ العمل في شركة كورية. | I applied because I want to work in a Korean company.
+? (면접) “___? 지원자 사라입니다.” | 안녕하십니까 / 잘 지냈어 / 여보세요 | التحية الرسمية: 안녕하십니까? | The formal greeting: 안녕하십니까?
+? 저는 대학교에서 경영학을 ___했습니다. | 전공 / 면접 / 채용 | نذكر التخصّص: 전공하다. | Naming the major: 전공하다.
+? – 왜 우리 회사에 ___? – 한국에서 일하고 싶어서 지원했습니다. | 지원하셨습니까 / 앉으셨습니까 / 졸업하셨습니까 | الجواب 지원했습니다، فالسؤال: 지원하셨습니까? | The answer is 지원했습니다, so the question is 지원하셨습니까?
+? – 여기 앉으세요. – 네, ___. | 감사합니다 / 미안해 / 안녕히 가십시오 | نشكر ثم نجلس. | We say thank you and sit down.
+? 처음 뵙겠습니다. 만나 뵙게 되어 ___. | 반갑습니다 / 속상합니다 / 피곤합니다 | عبارة اللقاء الأول الرسمية. | The formal phrase for a first meeting.
+? 저는 지원자 칼리드___. | 입니다 / 습니다 / 합니다 | نعرّف بأنفسنا: اسم + 입니다. | Introducing yourself: name + 입니다.
+# 제 장점은 성실함입니다 | ميزتي الجدّ في العمل | My strength is diligence
+rule | الميزة: 제 장점은 … 입니다، أو -는 것입니다: 약속을 잘 지키는 것입니다. | A strength: 제 장점은 … 입니다, or -는 것입니다: 약속을 잘 지키는 것입니다.
+rule | نذكر العيب ومعه ما نفعله: 말이 빠른 편이지만 고치고 있습니다. | Name a weakness with what you do about it: 말이 빠른 편이지만 고치고 있습니다.
+rule | ونختم بوعد: 열심히 하겠습니다. | Close with a promise: 열심히 하겠습니다.
+- 약속을 잘 지킵니다. | ألتزم بالمواعيد. | I keep my appointments.
+- 외국어를 세 개 합니다. | أتكلم ثلاث لغات أجنبية. | I speak three foreign languages.
+- 경험은 없지만 빨리 배웁니다. | لا خبرة لي لكنني أتعلّم بسرعة. | I have no experience, but I learn fast.
+- 언제부터 일할 수 있습니까? | متى يمكنك أن تبدأ العمل؟ | When can you start?
+- 열심히 하겠습니다. | سأبذل جهدي. | I'll do my best.
+> 제 장점은 약속을 잘 지키는 것입니다. | ميزتي أنني ألتزم بمواعيدي. | My strength is that I keep my appointments.
+> 경력은 짧지만 누구보다 열심히 하겠습니다. | خبرتي قصيرة، لكنني سأجتهد أكثر من أي أحد. | My experience is short, but I'll work harder than anyone.
+? 제 ___은 어려운 일도 끝까지 하는 것입니다. | 장점 / 단점 / 연봉 | صفة جيدة: 장점. | A good quality: 장점.
+? 제 단점은 말이 좀 ___ 것입니다. 그래서 천천히 말하려고 합니다. | 빠른 / 느린 / 예쁜 | يحاول أن يبطئ، إذن كلامه سريع. | He tries to slow down, so he talks fast.
+? 뽑아 주시면 정말 열심히 ___. | 하겠습니다 / 했습니다 / 하십시오 | وعد رسمي: -겠습니다. | A formal promise: -겠습니다.
+? – ___부터 일할 수 있습니까? – 다음 달부터 할 수 있습니다. | 언제 / 어디 / 누구 | الجواب وقت: 언제부터. | The answer is a time: 언제부터.
+? 이 일은 처음이지만 빨리 ___. | 배웁니다 / 배우습니다 / 배웁습니다 | «배우다 ← 배웁니다». | «배우다 → 배웁니다».
+? 저는 회사 일을 한 ___이 없지만 자신 있습니다. | 적 / 편 / 채 | خبرة سابقة: -(으)ㄴ 적이 없다. | Past experience: -(으)ㄴ 적이 없다.
+
+@words W2 | الاجتماعات والزملاء | Meetings and colleagues
+회의실 | قاعة الاجتماعات | meeting room | 회의실은 3층 승강기 옆에 있어요. | قاعة الاجتماعات في الطابق الثالث بجانب المصعد. | The meeting room is on the third floor, by the lift. | 🪑
+안건 | بند في جدول الأعمال | item on the agenda | 오늘 회의의 안건은 세 가지예요. | في اجتماع اليوم ثلاثة بنود. | There are three items on today's agenda. | 📋
+보고서 | تقرير | report | 보고서를 금요일까지 내야 해요. | يجب تسليم التقرير قبل نهاية يوم الجمعة. | The report has to be in by Friday. | 📑
+담당자 | الموظف المسؤول عن الأمر | person in charge | 담당자가 지금 자리에 없어요. | الموظف المسؤول ليس في مكتبه الآن. | The person in charge isn't at their desk right now. | 🙋
+마감 | آخر موعد | deadline | 이 일은 마감이 내일이에요. | آخر موعد لهذا العمل غدًا. | The deadline for this work is tomorrow. | ⏰
+업무 | مهام العمل | duties, work tasks | 신입 사원에게 업무를 하나씩 가르쳐 줘요. | نعلّم الموظف الجديد المهام واحدة واحدة. | We teach new staff their duties one by one. | 🗂️
+상사 | رئيس في العمل | boss, superior | 제 상사는 의견을 잘 들어 주세요. | رئيسي يسمع آراءنا جيدًا. | My boss listens well to our opinions. | 🧑‍💼
+부서 | قسم في شركة | department | 저는 지난달에 다른 부서로 옮겼어요. | انتقلت إلى قسم آخر الشهر الماضي. | I moved to another department last month. | 🏬
+참석해요 | يحضر (اجتماعًا، حفلًا) (참석하다) | attend (참석하다) | 저도 오늘 회의에 참석해요. | أنا أيضًا أحضر اجتماع اليوم. | I'm attending today's meeting too. | 👥
+검토해요 | يراجع ويفحص (نصًا، خطة) (검토하다) | look over, review (검토하다) | 우리는 보내기 전에 서류를 다시 검토해요. | نراجع الأوراق مرة أخرى قبل إرسالها. | We review the papers again before sending them. | 🔎
+협력해요 | يتعاون (협력하다) | cooperate (협력하다) | 어려운 일이 있으면 두 팀이 협력해요. | يتعاون الفريقان إذا كان العمل صعبًا. | When something is difficult, the two teams cooperate. | 🤝
+퇴직해요 | يترك العمل عند التقاعد (퇴직하다) | retire, leave one's job (퇴직하다) | 삼촌은 30년 동안 일한 회사에서 곧 퇴직해요. | سيتقاعد عمّي قريبًا من شركة عمل فيها ثلاثين سنة. | My uncle will soon retire from the company where he has worked for 30 years. | 👋
+* {마감}이 가까워서 모두 바쁘게 일하고 있어요. | اقترب آخر موعد فالجميع يعمل بسرعة. | The deadline is close, so everyone is working busily.
+* 아파서 어제 회의에 {참석하지} 못했어요. | لم أستطع حضور اجتماع أمس لأنني كنت مريضًا. | I was ill and couldn't attend yesterday's meeting.
+* 카림 씨가 쓴 {보고서}는 읽기 쉬워요. | التقرير الذي كتبه كريم سهل القراءة. | The report Karim wrote is easy to read.
+* 질문이 있으면 {담당자}에게 전화하세요. | اتصل بالموظف المسؤول إن كان عندك سؤال. | If you have a question, call the person in charge.
+* 다른 회사와 {협력해서} 새 제품을 만들었어요. | صنعنا منتجًا جديدًا بالتعاون مع شركة أخرى. | We made a new product together with another company.
+* 우리 {부서}에는 여덟 명이 일하고 있어요. | يعمل في قسمنا ثمانية أشخاص. | Eight people work in our department.
+
+@lesson G1 | 격식체 (-습니다) | الأسلوب الرسمي | The formal style
+intro | في المقابلة والاجتماع والأخبار والإعلانات تحلّ -습니다 محلّ -아요/어요. ليست أكثر احترامًا فقط، بل أكثر رسمية ومسافة. | In interviews, meetings, the news and announcements -습니다 takes the place of -아요/어요. It isn't just more polite: it is more official and keeps a distance.
+sum | خبر: 갑니다، 먹습니다. سؤال: 갑니까? طلب: 앉으십시오. اقتراح: 시작합시다. | Statement: 갑니다, 먹습니다. Question: 갑니까? Request: 앉으십시오. Suggestion: 시작합시다.
+# 갑니다, 먹습니다 | يذهب، يأكل (رسمي) | Formal statements
+rule | بعد حركة + ㅂ니다، وبعد حرف ساكن + 습니다: «가다 ← 갑니다»، «먹다 ← 먹습니다». | After a vowel + ㅂ니다, after a consonant + 습니다: «가다 → 갑니다», «먹다 → 먹습니다».
+rule | ㄹ تسقط: «만들다 ← 만듭니다». والماضي دائمًا -았습니다/었습니다. | ㄹ drops: «만들다 → 만듭니다». The past is always -았습니다/었습니다.
+rule | السؤال: 다 تصير 까: 갑니까? 먹습니까? والاسم 입니다، 입니까? | In a question 다 becomes 까: 갑니까? 먹습니까? With nouns 입니다, 입니까?
+- 지금 회의를 합니다. | نعقد اجتماعًا الآن. | We are having a meeting now.
+- 보고서를 읽습니다. | أقرأ التقرير. | I read the report.
+- 어제 끝냈습니다. | أنهيته أمس. | I finished it yesterday.
+- 질문이 있습니까? | هل هناك أسئلة؟ | Are there any questions?
+- 담당자가 누구입니까? | من المسؤول عن هذا؟ | Who is in charge?
+> 우리 부서는 새 제품을 개발합니다. | يطوّر قسمنا منتجات جديدة. | Our department develops new products.
+> 회의는 오후 2시에 시작됩니다. | يبدأ الاجتماع في الثانية بعد الظهر. | The meeting begins at two in the afternoon.
+? 저는 매일 아침 신문을 ___. | 읽습니다 / 읽읍니다 / 읽ㅂ니다 | بعد حرف ساكن: 습니다. | After a consonant: 습니다.
+? 이 공장에서는 자동차를 ___. | 만듭니다 / 만들습니다 / 만들읍니다 | ㄹ تسقط: «만들다 ← 만듭니다». | ㄹ drops: «만들다 → 만듭니다».
+? 어제 보고서를 다 ___. | 썼습니다 / 씁니다 / 쓰았습니다 | الماضي: «쓰다 ← 썼습니다». | The past: «쓰다 → 썼습니다».
+? – 회의가 몇 시에 ___? – 3시에 끝납니다. | 끝납니까 / 끝습니까 / 끝나습니까 | السؤال بعد حركة: ㅂ니까? | A question after a vowel: ㅂ니까?
+? 이분은 우리 회사 사장님___. | 입니다 / 습니다 / 합니다 | اسم + 입니다. | Noun + 입니다.
+? “날씨가 추워요.”를 격식체로 말하면 “날씨가 ___.”입니다. | 춥습니다 / 추습니다 / 추웁니다 | 춥다 قبل 습니다 لا يتغيّر: 춥습니다. | 춥다 doesn't change before 습니다: 춥습니다.
+# 앉으십시오, 시작합시다 | تفضّل بالجلوس، لنبدأ | Requests and suggestions
+rule | طلب رسمي: -(으)십시오: 들어오십시오، 앉으십시오. نسمعه في الإعلانات كثيرًا. | A formal request: -(으)십시오: 들어오십시오, 앉으십시오. You hear it a lot in announcements.
+rule | والنهي: -지 마십시오: 뛰지 마십시오. | “Don't”: -지 마십시오: 뛰지 마십시오.
+rule | الاقتراح -(으)ㅂ시다 لزملاء من مستوانا، لا لمن هو أكبر منّا. ونعد بـ -겠습니다. | -(으)ㅂ시다 = let's, to equals, not to those above us. We promise with -겠습니다.
+- 잠시만 기다리십시오. | انتظر لحظة من فضلك. | Please wait a moment.
+- 여기에 이름을 쓰십시오. | اكتب اسمك هنا من فضلك. | Please write your name here.
+- 문에 기대지 마십시오. | لا تتكئ على الباب. | Do not lean on the door.
+- 그럼 시작합시다. | لنبدأ إذن. | Let's begin, then.
+- 제가 하겠습니다. | سأقوم أنا بذلك. | I'll do it.
+> 이쪽으로 들어오십시오. | تفضّلوا بالدخول من هنا. | Please come in this way.
+> 다음 회의에서 다시 이야기합시다. | لنتكلم في هذا مرة أخرى في الاجتماع القادم. | Let's talk about it again at the next meeting.
+? 손님, 여기에 잠깐 ___. | 앉으십시오 / 앉십시오 / 앉아십시오 | بعد حرف ساكن: 으십시오. | After a consonant: 으십시오.
+? (지하철) “문이 열립니다. 문에 기대지 ___.” | 마십시오 / 않습니다 / 못합니다 | النهي الرسمي: -지 마십시오. | A formal “don't”: -지 마십시오.
+? 모두 오셨으니까 이제 회의를 ___. | 시작합시다 / 시작했습니까 / 시작하지 마십시오 | اقتراح للجميع: -(으)ㅂ시다. | A suggestion to all: -(으)ㅂ시다.
+? – 이 서류를 누가 보낼까요? – 제가 ___. | 보내겠습니다 / 보내십시오 / 보냅시다 | نعرض أن نفعل نحن: -겠습니다. | Offering to do it: -겠습니다.
+? 사장님께 부탁할 때 쓰지 않는 말은 “같이 ___.”입니다. | 갑시다 / 가시겠습니까 / 가시지요 | -(으)ㅂ시다 لا تُقال لمن هو أعلى منّا. | -(으)ㅂ시다 isn't said to people above us.
+? 도착하면 바로 연락해 ___. | 주십시오 / 주습니다 / 줍시오 | طلب رسمي: -아/어 주십시오. | A formal request: -아/어 주십시오.
+
+@lesson G2 | 저희·드리다·여쭙다·뵙다 | التواضع في الكلام | Humble words
+intro | عرفنا كيف نرفع الآخر: 드시다، 계시다. وهناك طريق ثانٍ إلى الاحترام: أن نخفض أنفسنا نحن. لهذا كلمات خاصة نحتاجها مع المدير والزبون. | We know how to raise the other person: 드시다, 계시다. There is a second road to respect: lowering ourselves. It has words of its own, and we need them with bosses and customers.
+sum | نحن 저희، أعطي 드리다، أسأل 여쭙다، ألقى 뵙다: 내일 뵙겠습니다. | We 저희, give 드리다, ask 여쭙다, meet 뵙다: 내일 뵙겠습니다.
+# 저희가 도와드리겠습니다 | سنساعدكم نحن | We will help you
+rule | 저희 = «نحن» بتواضع، مثل 저 بدل 나: 저희 회사، 저희 부모님. | 저희 = a humble “we, our”, as 저 is for 나: 저희 회사, 저희 부모님.
+rule | مع بلدنا نقول 우리나라 دائمًا، لا 저희 나라. | Of one's own country always say 우리나라, not 저희 나라.
+rule | 드리다 = يعطي لمن هو أعلى: 선물을 드리다، 말씀드리다، 전화 드리다. | 드리다 = give to someone above you: 선물을 드리다, 말씀드리다, 전화 드리다.
+- 저희 회사 | شركتنا (بتواضع) | our company (humble)
+- 말씀드릴 게 있습니다. | عندي ما أودّ أن أقوله لكم. | There is something I'd like to tell you.
+- 제가 도와드리겠습니다. | سأساعدكم. | I will help you.
+- 내일 전화 드리겠습니다. | سأتصل بكم غدًا. | I'll call you tomorrow.
+- 저희 부모님은 요르단에 계십니다. | والداي في الأردن. | My parents are in Jordan.
+> 저희 회사를 소개해 드리겠습니다. | سأعرّفكم بشركتنا. | Let me introduce our company to you.
+> 어제 부장님께 보고서를 드렸습니다. | أعطيت المدير التقرير أمس. | I gave the report to the department head yesterday.
+? (손님에게) ___ 가게에 와 주셔서 감사합니다. | 저희 / 너희 / 자기 | «نحن» بتواضع مع الزبون: 저희. | A humble “our” to a customer: 저희.
+? 할아버지께 생신 선물을 ___. | 드렸습니다 / 줬습니다 / 주셨습니다 | نعطي لمن هو أكبر: 드리다. | Giving to an elder: 드리다.
+? 사장님, 잠깐 말씀___ 것이 있습니다. | 드릴 / 하실 / 주실 | أنا أكلّم المدير: 말씀드리다. | I am speaking to the boss: 말씀드리다.
+? 외국 사람에게 한국을 소개할 때는 “___나라”라고 합니다. | 우리 / 저희 / 너희 | مع بلدنا: 우리나라. | Of one's own country: 우리나라.
+? 무거우시지요? 제가 들어 ___. | 드리겠습니다 / 주십시오 / 드십시오 | نعرض المساعدة على كبير: -아/어 드리다. | Offering help to an elder: -아/어 드리다.
+? 부장님이 저에게 새 업무를 ___. | 주셨습니다 / 드렸습니다 / 드리셨습니다 | المدير هو من أعطى، فنرفعه: 주시다. | The boss is the giver, so we raise the boss: 주시다.
+# 여쭙다, 뵙다 | أسأل وألقى باحترام | Asking and meeting humbly
+rule | 여쭙다، 여쭈다 = أسأل من هو أعلى: 선생님께 여쭤봤어요. | 여쭙다, 여쭈다 = ask someone above you: 선생님께 여쭤봤어요.
+rule | 뵙다، 뵈다 = ألقى من هو أعلى: 내일 뵙겠습니다. وفي 해요체: 내일 봬요. | 뵙다, 뵈다 = meet someone above you: 내일 뵙겠습니다. In 해요체: 내일 봬요.
+rule | هذه الكلمات عن أفعالنا نحن. أما فعل المدير فنرفعه: 사장님이 물어보셨어요. | These words are for our own actions. For the boss's, use -시-: 사장님이 물어보셨어요.
+- 처음 뵙겠습니다. | تشرّفنا (أول لقاء). | How do you do? (first meeting)
+- 내일 뵙겠습니다. | أراكم غدًا (رسمي). | I'll see you tomorrow (formal).
+- 내일 봬요. | أراك غدًا (بأدب). | See you tomorrow (polite).
+- 하나 여쭤봐도 될까요? | هل يمكنني أن أسألكم سؤالًا؟ | May I ask you something?
+- 할머니를 모시고 갔어요. | رافقت جدتي إلى هناك. | I took my grandmother there.
+> 모르는 것은 선배님께 여쭤보세요. | اسأل زميلك الأقدم عمّا لا تعرفه. | Ask your senior colleague about anything you don't know.
+> 그럼 다음 주 월요일에 뵙겠습니다. | إذن أراكم يوم الاثنين القادم. | I'll see you next Monday, then.
+? 교수님께 궁금한 것을 ___. | 여쭤봤어요 / 가르쳤어요 / 모셨어요 | نسأل من هو أعلى منّا: 여쭤보다. | Asking someone above us: 여쭤보다.
+? 안녕하십니까? 처음 ___. | 뵙겠습니다 / 보십시오 / 계십니다 | عبارة أول لقاء: 처음 뵙겠습니다. | The phrase for a first meeting: 처음 뵙겠습니다.
+? 맞는 맞춤법은 “선생님, 내일 ___.”입니다. | 봬요 / 뵈요 / 뵤요 | 뵈 + 어요 = 봬요. | 뵈 + 어요 = 봬요.
+? 주말에 할아버지를 ___ 병원에 갔어요. | 모시고 / 여쭙고 / 드리고 | نرافق كبيرًا في السن: 모시다. | Accompanying an elder: 모시다.
+? 사장님이 저에게 이름을 ___. | 물어보셨어요 / 여쭤보셨어요 / 뵈셨어요 | السائل هو المدير، فنرفعه: 물어보시다. | The boss is the one asking: 물어보시다.
+? 과장님, 하나 여쭤봐도 ___? | 될까요 / 줄까요 / 볼까요 | نستأذن: -아도 될까요? | Asking permission: -아도 될까요?
+
+@lesson R1 | 오래된 카메라 9: 선생님의 기억 | الكاميرا القديمة 9: ذاكرة المعلّم | The old camera 9: What he recalls
+intro | وجد كريم خلف مقياس الضوء ورقة عليها نصف جملة قد تكون بخط يونهي. وتظن سورا أن معلّم المدرسة القديم قد يعرف هذا الخط. | Behind the light meter Karim found half a sentence in what may be Yunhui's handwriting. Sora thinks the old schoolteacher may recognise it.
+sum | تركت يونهي البلدة بعد شجار لتعمل على سفينة. مع من تشاجرت؟ نظر المعلّم نحو المنارة، وفي البحر تتجمّع الغيوم. | Yunhui left town after a quarrel to work on a ship. A quarrel with whom? The teacher looked towards the lighthouse, and clouds are gathering over the sea.
+# 낡은 학교 사진 | صورة مدرسية قديمة | An old school photo
+rule | لاحظ كيف يكلّم كريم المعلّم الكبير: 여쭤보다، 말씀. | Notice how Karim speaks to the old teacher: 여쭤보다, 말씀.
+- 은퇴하다 | يتقاعد | to retire
+- 제자 | تلميذ (لمعلّم) | former pupil
+- 다투다 | يتشاجر | to quarrel
+- 구름 | غيوم | clouds
+> 은퇴한 학교 선생님은 여든다섯 살이었지만 기억력이 아주 좋았다. | المعلّم المتقاعد في الخامسة والثمانين، لكن ذاكرته ممتازة. | The retired schoolteacher was eighty-five, but his memory was excellent.
+> “선생님, 하나 여쭤봐도 될까요? 혹시 이 글씨를 아십니까?” 카림이 쪽지를 드렸다. | «هل لي أن أسألك شيئًا؟ هل تعرف هذا الخط؟» وأعطاه كريم الورقة. | “Sir, may I ask you something? Do you know this writing?” Karim gave him the note.
+> 선생님은 안경을 쓰고 천천히 웃었다. “윤희군요. 제 제자 중에서 글씨를 제일 잘 썼지요.” | لبس المعلّم نظارته وابتسم ببطء: «يونهي! كان خطها أجمل خط بين تلاميذي». | He put on his glasses and slowly smiled. “Yunhui! The best handwriting of all my pupils.”
+> “윤희는 큰 배에서 일하게 됐어요. 승객의 사진을 찍는 직업이었지요. 그래서 마을을 떠났어요.” | «وجدت يونهي عملًا على سفينة كبيرة تصوّر الركاب، فتركت البلدة». | “She found a job on a big ship, taking photos of the passengers. So she left town.”
+> “그런데 떠나기 전날 친한 친구와 크게 다퉜다고 들었어요.” 선생님은 등대 쪽을 바라봤다. | «لكنني سمعت أنها تشاجرت مع صديق مقرّب عشيّة رحيلها». ونظر المعلّم نحو المنارة. | “But she quarrelled with a close friend the day before.” He looked at the lighthouse.
+> 카림이 밖으로 나오자 바다 위에 검은 구름이 모이고 있었다. 바람이 점점 세졌다. | حين خرج كريم كانت غيوم سوداء تتجمّع فوق البحر، والريح تشتدّ. | When Karim came out, black clouds were gathering over the sea. The wind was rising.
+? 선생님은 나이가 많지만 ___이 아주 좋았다. | 기억력 / 청력 / 체력 | في النص: 기억력이 아주 좋았다. | In the text: 기억력이 아주 좋았다.
+? 카림은 선생님께 ___를 드렸다. | 쪽지 / 카메라 / 꽃다발 | في النص: 카림이 쪽지를 드렸다. | In the text: 카림이 쪽지를 드렸다.
+? 윤희는 선생님의 ___였다. | 제자 / 딸 / 손녀 | في النص: 제 제자 중에서. | In the text: 제 제자 중에서.
+? 윤희는 배에서 ___ 일을 했다. | 사진 찍는 / 요리하는 / 청소하는 | في النص: 승객의 사진을 찍는 직업. | In the text: 승객의 사진을 찍는 직업.
+? 윤희는 마을을 떠나기 전날 ___. | 친구와 다퉜다 / 카메라를 샀다 / 상을 받았다 | في النص: 친한 친구와 크게 다퉜다고. | In the text: 친한 친구와 크게 다퉜다고.
+? 카림이 나왔을 때 날씨는 ___. | 나빠지고 있었다 / 아주 맑았다 / 눈이 오고 있었다 | في النص: 검은 구름이 모이고 있었다. | In the text: 검은 구름이 모이고 있었다.
+# 말의 뿌리: 직·원·계·급 | جذور الكلمات | Word roots
+rule | 직 = وظيفة، 원 = عضو في مجموعة: 직원 موظف، 회원 عضو. | 직 = job, 원 = member of a group: 직원 is an employee, 회원 a member.
+rule | 급 = ما يُدفع: 월급 راتب شهري، 시급 أجر الساعة. | 급 = what is paid: 월급 is a monthly salary, 시급 an hourly wage.
+= 직 | وظيفة: 직업، 직장 | job: 직업, 직장
+= 원 | عضو في مجموعة: 직원، 회원 | member: 직원, 회원
+= 계 | حساب وتدبير: 계획، 계산 | reckon, plan: 계획, 계산
+= 급 | دفع أجر: 월급، 시급 | pay: 월급, 시급
+- 직장 | مكان العمل | workplace
+- 회원 | عضو | member
+- 계산 | حساب | calculation, paying the bill
+- 시급 | أجر الساعة | hourly wage
+> 이 카페의 아르바이트 시급은 얼마입니까? | كم أجر الساعة للعمل الجزئي في هذا المقهى؟ | How much is the hourly wage for part-time work at this café?
+> 저는 집에서 직장까지 걸어서 다녀요. | أذهب من البيت إلى العمل ماشيًا. | I walk from home to work.
+? 한 시간 일하고 받는 돈을 ___이라고 합니다. | 시급 / 월급 / 계산 | أجر الساعة: 시급. | Pay by the hour: 시급.
+? 이 운동 시설은 ___만 이용할 수 있습니다. | 회원 / 계획 / 월급 | للأعضاء فقط: 회원. | Members only: 회원.
+? 식사 후에 제가 ___을 했습니다. 모두 4만 원이었습니다. | 계산 / 직장 / 회원 | دفع الحساب: 계산하다. | Paying the bill: 계산하다.
+? “직업”과 “직장”의 “직”은 ___과 관계가 있습니다. | 일 / 물 / 잠 | 직 = وظيفة. | 직 = job.
+? 삼촌은 일하고 싶어서 새 ___을 구하고 있어요. | 직장 / 월급 / 계산 | يبحث عن عمل: 직장을 구하다. | Looking for a job: 직장을 구하다.
+? “월급”과 “시급”에 모두 있는 글자는 “___”입니다. | 급 / 월 / 시 | الجذر المشترك 급 = دفع. | The shared root is 급, pay.
+
+@lesson Q1 | 41과 복습 | مراجعة الوحدة 41 | Review: unit 41
+intro | مراجعة المقابلة والعقد والاجتماعات، والأسلوب الرسمي -습니다، وكلمات التواضع 저희 و 드리다 و 여쭙다 و 뵙다. | Review of interviews, contracts and meetings, the formal style -습니다, and the humble words 저희, 드리다, 여쭙다 and 뵙다.
+sum | راجعنا الوحدة 41. التالي: البيئة والمناخ، ونقول «ربما» و«لا يُعقل». | Unit 41 reviewed. Next: the environment and the climate, with “might” and “it can't be”.
+words
+# 다음 주에 뵙겠습니다 | أراكم الأسبوع القادم | See you next week
+rule | خبر -습니다، سؤال -습니까? طلب -(으)십시오، اقتراح -(으)ㅂ시다. | Statement -습니다, question -습니까? request -(으)십시오, suggestion -(으)ㅂ시다.
+rule | نخفض أنفسنا: 저희، 드리다، 여쭙다، 뵙다. ونرفع الآخر بـ -시-. | Lower yourself: 저희, 드리다, 여쭙다, 뵙다. Raise others with -시-.
+- 처음 뵙겠습니다. | تشرّفنا. | How do you do?
+- 질문이 있습니까? | هل هناك أسئلة؟ | Are there any questions?
+- 잠시만 기다리십시오. | انتظر لحظة من فضلك. | Please wait a moment.
+- 제가 도와드리겠습니다. | سأساعدكم. | I will help you.
+> 저는 지난주에 새 계약서에 서명했습니다. | وقّعت عقدًا جديدًا الأسبوع الماضي. | I signed a new contract last week.
+> 회의 자료는 제가 보내 드리겠습니다. | سأرسل إليكم أوراق الاجتماع. | I will send you the papers for the meeting.
+? 보고서는 금요일까지 내야 합니다. ___은 금요일입니다. | 마감 / 안건 / 연봉 | آخر موعد: 마감. | The last possible day: 마감.
+? 저는 한국 음식을 자주 ___. | 먹습니다 / 먹읍니다 / 먹니다 | بعد حرف ساكن: 습니다. | After a consonant: 습니다.
+? 위험합니다. 들어가지 ___. | 마십시오 / 말습니다 / 맙니다 | النهي الرسمي: -지 마십시오. | A formal “don't”: -지 마십시오.
+? 할머니께 따뜻한 차를 ___. | 드렸습니다 / 줬습니다 / 주셨습니다 | نقدّم لكبير: 드리다. | Giving to an elder: 드리다.
+? 부장님, 그럼 내일 ___. | 뵙겠습니다 / 보십시오 / 만납시다 | نودّع مديرنا بتواضع: 뵙겠습니다. | Taking leave of a boss: 뵙겠습니다.
+? 일을 잘해서 팀장으로 ___. | 승진했습니다 / 입학했습니다 / 졸업했습니다 | ارتفع منصبه: 승진하다. | Moving up: 승진하다.
+? 회의에 ___ 사람은 모두 열 명입니다. | 참석한 / 채용한 / 검토한 | من حضر الاجتماع: 참석하다. | Those who attended: 참석하다.
+? 처음 석 달은 ___이라서 일을 배우는 때입니다. | 수습 기간 / 정규직 / 자격증 | فترة التجربة: 수습 기간. | The trial period: 수습 기간.

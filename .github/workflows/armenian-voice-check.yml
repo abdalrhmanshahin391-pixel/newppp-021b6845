@@ -1,0 +1,44 @@
+name: Armenian voice check
+on:
+  pull_request:
+    paths:
+      - "src/lib/voice/**"
+      - "src/components/rita-study/CardListen.tsx"
+      - "src/components/rita-study/card-*"
+      - "public/voice-engine/**"
+      - "public/voice/hy.txt"
+      - "scripts/check-armenian-voice.mjs"
+      - ".github/workflows/armenian-voice-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: armenian-voice-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: The sounds, the recordings' places and every lesson text recorded
+        run: node --test src/lib/voice/phonemes.test.ts src/lib/voice/voice-files.test.ts src/lib/armenian-course.test.ts
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          curl -sSfL -o "$RUNNER_TEMP/hy.onnx" https://github.com/abdalrhmanshahin391-pixel/newppp-021b6845/releases/download/shadowing-voice-v1/hy.onnx
+      - name: A new word on an iPad, an iPhone and an Android phone
+        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" MODEL="$RUNNER_TEMP/hy.onnx" node scripts/check-armenian-voice.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: armenian-voice
+          path: output/armenian-voice/*.png
+          if-no-files-found: ignore

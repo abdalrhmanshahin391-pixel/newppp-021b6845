@@ -1,0 +1,215 @@
+@unit 73 | التقنية والإنسان | Technology and human beings
+
+@words W1 | العالم الرقمي | The digital world
+알고리즘 | خوارزمية | algorithm | 알고리즘이 제가 좋아할 영상을 골라 줘요. | الخوارزمية تختار لي مقاطع قد تعجبني. | The algorithm picks videos that I might like. | 🧮
+빅 데이터 | البيانات الضخمة | big data | 병원에서도 빅 데이터를 활용해요. | المستشفيات أيضًا تستفيد من البيانات الضخمة. | Hospitals make use of big data too. | 🗄️
+가상 현실 | الواقع الافتراضي | virtual reality | 가상 현실로 페트라를 구경했어요. | تجوّلت في البتراء بالواقع الافتراضي. | I toured Petra in virtual reality. | 🥽
+익명 | هوية مجهولة، بلا اسم | anonymity | 설문 조사는 익명으로 진행돼요. | يجري الاستبيان دون ذكر الأسماء. | The survey is carried out anonymously. | 🎭
+중독 | إدمان | addiction | 스마트폰 중독은 어른에게도 문제예요. | إدمان الهاتف مشكلة للكبار أيضًا. | Smartphone addiction is a problem for adults too. | 📱
+해킹 | اختراق إلكتروني | hacking | 해킹을 막으려면 비밀번호를 자주 바꾸세요. | لمنع الاختراق غيّر كلمة السر كثيرًا. | To prevent hacking, change your password often. | 🔓
+맞춤형 | مصمّم على قياس الشخص | customised, tailor-made | 이 프로그램은 맞춤형 수업을 제공해요. | يقدّم هذا البرنامج دروسًا مصممة لكل متعلّم. | This program offers tailor-made lessons. | ✂️
+저장 공간 | مساحة التخزين | storage space | 사진이 많아서 저장 공간이 부족해요. | صوري كثيرة فمساحة التخزين لا تكفي. | I have so many photos that I'm short of storage space. | 💾
+접속해요 | يدخل إلى موقع أو شبكة (접속하다) | log on, access (접속하다) | 밤 9시에는 많은 사람이 동시에 접속해요. | في التاسعة ليلًا يدخل كثيرون في الوقت نفسه. | At nine in the evening many people log on at once. | 🌐
+노출돼요 | يتعرّض لـ، ينكشف (노출되다) | be exposed (노출되다) | 아이들이 광고에 너무 쉽게 노출돼요. | يتعرّض الأطفال للإعلانات بسهولة زائدة. | Children are exposed to advertising far too easily. | 📺
+유출돼요 | يتسرّب (معلومات) (유출되다) | leak out (유출되다) | 관리를 못 하면 고객 정보가 유출돼요. | إذا ساءت الإدارة تسرّبت معلومات الزبائن. | If it isn't managed well, customer data leaks out. | 🚰
+감지해요 | يستشعر، يلتقط (감지하다) | detect, sense (감지하다) | 이 시계는 심장의 이상을 감지해요. | تستشعر هذه الساعة خلل القلب. | This watch detects irregularities of the heart. | ⌚
+* {알고리즘}은 내가 싫어하는 의견을 보여 주지 않는다. | لا تعرض لي الخوارزمية الآراء التي لا أحبها. | The algorithm doesn't show me opinions I dislike.
+* {익명} 뒤에 숨어 심한 말을 하는 사람이 있다. | هناك من يختبئ خلف اسم مجهول ويقول كلامًا جارحًا. | Some people hide behind anonymity and say cruel things.
+* 연기를 {감지하면} 자동으로 경보가 울린다. | إذا استشعر الدخان دقّ الإنذار تلقائيًا. | When it detects smoke, the alarm goes off automatically.
+* 회원 수천 명의 전화번호가 {유출되었다}. | تسرّبت أرقام هواتف آلاف الأعضاء. | The phone numbers of thousands of members leaked out.
+* 의사는 환자의 유전 정보로 {맞춤형} 치료를 한다. | يعالج الطبيب المريض علاجًا مصمّمًا وفق معلوماته الوراثية. | The doctor uses genetic information to give tailor-made treatment.
+* 게임 {중독}에서 벗어나는 데 2년이 걸렸다. | استغرق التخلص من إدمان الألعاب سنتين. | It took two years to break free of the gaming addiction.
+
+@lesson S1 | 장단점 비교하기 | نقارن المحاسن والمساوئ | Weighing pros and cons
+intro | نقاش التقنية يحتاج إلى ميزان. نتعلّم كيف نعرض المحاسن والمساوئ بترتيب واضح، ثم كيف نزنها ونصل إلى حكم. | A debate on technology needs a pair of scales. We learn to set out pros and cons in clear order, then to weigh them and reach a verdict.
+sum | -다는 장점이 있다، 단점으로는 …을 들 수 있다. ثم: 득과 실을 따져 보다، 종합해 보면. | -다는 장점이 있다, 단점으로는 …을 들 수 있다. Then 득과 실을 따져 보다 and 종합해 보면.
+# 장점과 단점 | المحاسن والمساوئ | Pros and cons
+rule | -다는 장점이 있다 = له ميزة أن، -다는 단점이 있다 = عيبه أن: 시간을 아낄 수 있다는 장점이 있다. | -다는 장점이 있다 = has the advantage that, -다는 단점이 있다 = the drawback that: 시간을 아낄 수 있다는 장점이 있다.
+rule | …(으)로는 …을/를 들 수 있다 = يمكن أن نذكر: 단점으로는 높은 가격을 들 수 있다. | …(으)로는 …을/를 들 수 있다 = one can name: 단점으로는 높은 가격을 들 수 있다.
+rule | للربط: 우선، 또한، 다만 = غير أن. | To link: 우선, 또한, 다만 = only, however.
+- 시간을 아낄 수 있다는 장점 | ميزة توفير الوقت | the advantage of saving time
+- 단점으로는 가격을 들 수 있다 | من عيوبه السعر | one drawback is the price
+- 다만 | غير أن، لكن بشرط | only, however
+- 양면성이 있다 | له وجهان | to have two sides
+- 부작용이 따르다 | تصحبه آثار جانبية | side effects follow
+> 온라인 수업은 어디서나 들을 수 있다는 장점이 있다. | للدروس عبر الإنترنت ميزة أننا نحضرها من أي مكان. | Online classes have the advantage that you can take them anywhere.
+> 단점으로는 전기 사용량을 들 수 있다. | من عيوبه استهلاك الكهرباء. | One drawback is the amount of electricity it uses.
+? 로봇 청소기는 손이 자유롭___ 장점이 있다. | 다는 / 자는 / 라는 | الصفة + -다는 장점. | Adjective + -다는 장점.
+? 전자책의 단점으로는 눈의 피로를 ___ 수 있다. | 들 / 날 / 잡을 | «نذكر»: …을 들 수 있다. | “Name, cite”: …을 들 수 있다.
+? 기능은 훌륭하다. ___ 값이 조금 비싸다. | 다만 / 또한 / 예컨대 | استدراك صغير بعد المدح: 다만. | A small reservation after praise: 다만.
+? 기술은 편리하면서도 위험하다. 즉 ___이 있다. | 양면성 / 저장 공간 / 익명 | له وجهان: 양면성. | It has two sides: 양면성.
+? 모든 약에는 부작용이 ___ 마련이다. | 따르기 / 따라서 / 따른 | -기 마련이다: لا بدّ أن يصحبه. | -기 마련이다: bound to follow.
+? ___ 빠르고, 또한 조용하다는 것이 이 기차의 장점이다. | 우선 / 다만 / 반대로 | نبدأ التعداد بـ 우선. | We start the list with 우선.
+# 저울질하기 | الموازنة والحكم | Weighing up
+rule | 득과 실 = المكسب والخسارة. 따져 보다 = يحسبها جيدًا. | 득과 실 = gain and loss. 따져 보다 = to weigh up carefully.
+rule | 잃는 것보다 얻는 것이 많다 = المكسب أكبر من الخسارة. | 잃는 것보다 얻는 것이 많다 = there is more to gain than to lose.
+rule | الخلاصة: 종합해 보면، 결국은 쓰기 나름이다 = الأمر يعود إلى كيفية استعماله. | The verdict: 종합해 보면, 결국은 쓰기 나름이다 = in the end it depends on how we use it.
+- 득과 실을 따져 보다 | يزن المكسب والخسارة | to weigh gain and loss
+- 얻는 것이 더 많다 | المكسب أكبر | there is more to gain
+- 종합해 보면 | إذا جمعنا كل شيء | taking everything together
+- 쓰기 나름이다 | يتوقف على طريقة استعماله | it depends on how you use it
+- 대가를 치르다 | يدفع الثمن | to pay a price
+> 결정하기 전에 득과 실을 따져 보아야 한다. | علينا أن نزن المكسب والخسارة قبل أن نقرر. | Before deciding we must weigh the gain and the loss.
+> 스마트폰도 결국은 쓰기 나름이다. | حتى الهاتف يتوقف في النهاية على طريقة استعماله. | In the end even a smartphone depends on how you use it.
+? 회사를 옮기기 전에 득과 ___을 꼼꼼히 따져 보았다. | 실 / 밤 / 칩 | المكسب والخسارة: 득과 실. | Gain and loss: 득과 실.
+? 같은 칼도 요리사에게는 도구, 도둑에게는 무기다. 모두 ___ 나름이다. | 쓰기 / 쓰는 / 써서 | -기 나름이다 = يتوقف على. | -기 나름이다 = it depends on.
+? 지금까지의 의견을 ___ 보면 찬성이 더 많습니다. | 종합해 / 이식해 / 접속해 | نجمع الآراء: 종합해 보면. | Taking the views together: 종합해 보면.
+? 편리함의 ___로 우리는 개인 정보를 내준다. | 대가 / 차례 / 저울 | الثمن الذي ندفعه: 대가. | The price we pay: 대가.
+? 위험은 작고 이익은 크니 잃는 것보다 ___ 것이 많다. | 얻는 / 버리는 / 숨기는 | المقابل لـ 잃다 هو 얻다. | The opposite of 잃다 is 얻다.
+? 비싼 기계를 살 때는 정말 필요한지 잘 ___ 한다. | 따져 보아야 / 따라가야 / 잠가야 | التفكير الدقيق: 따져 보다. | Careful thought: 따져 보다.
+
+@words W2 | الإنسان المعزَّز | The enhanced human
+인공 장기 | عضو صناعي | artificial organ | 인공 장기 덕분에 살아난 환자가 많아요. | نجا كثير من المرضى بفضل الأعضاء الصناعية. | Many patients are alive thanks to artificial organs. | 🫀
+의족 | ساق صناعية | artificial leg | 그 선수는 의족을 달고 결승선까지 달렸어요. | ركض ذلك الرياضي بساق صناعية حتى خط النهاية. | That athlete ran to the finish line on an artificial leg. | 🦿
+보조 기기 | جهاز مساعد | assistive device | 보청기는 대표적인 보조 기기예요. | السمّاعة الطبية مثال معروف على الأجهزة المساعدة. | A hearing aid is a typical assistive device. | 🦻
+로봇 팔 | ذراع آلية | robotic arm | 의사가 로봇 팔로 수술을 해요. | يجري الطبيب العملية بذراع آلية. | The surgeon operates with a robotic arm. | 🦾
+인류 | البشرية | humankind | 전기는 인류의 생활을 바꾸어 놓았어요. | غيّرت الكهرباء حياة البشرية. | Electricity changed the life of humankind. | 🌍
+격차 | فجوة، تفاوت | gap | 도시와 시골의 디지털 격차가 아직 커요. | الفجوة الرقمية بين المدينة والريف ما زالت كبيرة. | The digital gap between town and country is still wide. | ↔️
+이식해요 | يزرع (عضوًا) (이식하다) | transplant, implant (이식하다) | 이 병원에서는 한 해에 열 명에게 심장을 이식해요. | يزرع هذا المستشفى قلوبًا لعشرة مرضى في السنة. | This hospital gives ten people a year a heart transplant. | 🏥
+향상시켜요 | يحسّن، يرفع المستوى (향상시키다) | improve, enhance (향상시키다) | 충분한 잠은 기억력을 향상시켜요. | النوم الكافي يحسّن الذاكرة. | Enough sleep improves the memory. | 📈
+대체해요 | يحلّ محلّ (대체하다) | replace (대체하다) | 기계가 단순한 일을 빠르게 대체해요. | تحلّ الآلات بسرعة محلّ الأعمال البسيطة. | Machines are quickly replacing simple work. | 🔄
+통제해요 | يتحكّم، يضبط (통제하다) | control (통제하다) | 경비원이 사람들의 출입을 통제해요. | يضبط الحارس دخول الناس وخروجهم. | The guard controls who goes in and out. | 🎛️
+초월해요 | يتجاوز حدًّا (초월하다) | transcend, go beyond (초월하다) | 좋은 음악은 시간과 언어를 초월해요. | الموسيقى الجيدة تتجاوز الزمن واللغة. | Good music transcends time and language. | 🌌
+착용해요 | يرتدي (جهازًا أو واقيًا) (착용하다) | wear (equipment) (착용하다) | 공장에서는 모두 안전모를 착용해요. | يرتدي الجميع خوذة واقية في المصنع. | In the factory everyone wears a safety helmet. | ⛑️
+* 로봇이 간호사를 완전히 {대체할} 수는 없다. | لا يمكن أن يحلّ الروبوت محلّ الممرضة تمامًا. | A robot cannot completely replace a nurse.
+* 새 신발은 선수의 기록을 {향상시켰다}. | حسّن الحذاء الجديد رقم الرياضي. | The new shoes improved the athlete's record.
+* 부모의 소득에 따라 교육의 {격차}가 벌어진다. | تتّسع الفجوة في التعليم بحسب دخل الأهل. | The gap in education widens with parents' income.
+* 안경도 처음에는 놀라운 {보조 기기}로 여겨졌을 것이다. | لا بدّ أن النظارة أيضًا عُدّت في البداية جهازًا مساعدًا مدهشًا. | Glasses too must once have been thought an amazing assistive device.
+* 인간의 능력을 {초월한} 기계는 두려움을 준다. | الآلة التي تتجاوز قدرة الإنسان تبعث الخوف. | A machine that goes beyond human ability is frightening.
+* 기계를 {통제하는} 것은 결국 사람의 책임이다. | التحكّم بالآلة مسؤولية الإنسان في النهاية. | Controlling the machine is in the end a human responsibility.
+
+@lesson G1 | -는 반면(에)·은/는 고사하고·-(으)면 몰라도 | بالمقابل، ناهيك عن، إلا إذا | Whereas; let alone; unless
+intro | ثلاثة تراكيب للموازنة: نضع وجهين متقابلين، ونقول «ناهيك عن الكبير، حتى الصغير غير موجود»، ونستثني حالة واحدة. | Three patterns for weighing up: set two sides against each other, say “let alone the big thing, not even the small”, and allow one exception.
+sum | 빠른 반면에 비싸다 = سريع لكنه غالٍ. 여행은 고사하고 = ناهيك عن السفر. 무료라면 몰라도 = إلا إذا كان مجانًا. | 빠른 반면에 비싸다 = fast but, on the other hand, expensive. 여행은 고사하고 = let alone travel. 무료라면 몰라도 = unless it were free.
+# 편리한 반면에 | وفي المقابل | On the other hand
+rule | الفعل + -는 반면(에)، الصفة + -(으)ㄴ 반면(에): 편리한 반면에 위험하다. | Verb + -는 반면(에), adjective + -(으)ㄴ 반면(에): 편리한 반면에 위험하다.
+rule | الوجهان حقيقيان ومتقابلان: ميزة وعيب، أو شخص وآخر. | Both sides are true and opposed: a plus and a minus, or one person and another.
+rule | في أول الجملة: 반면에 = في المقابل. | At the start of a sentence: 반면에 = on the other hand.
+- 편리한 반면에 위험하다 | مريح لكنه خطر | convenient but, on the other hand, risky
+- 수입은 느는 반면에 | الدخل يزداد، وفي المقابل | while income is rising
+- 장점이 많은 반면에 | محاسنه كثيرة، وفي المقابل | while it has many strong points
+- 반면에 | في المقابل | on the other hand
+> 이 전화기는 가벼운 반면에 쉽게 깨진다. | هذا الهاتف خفيف، لكنه في المقابل سهل الكسر. | This phone is light, but on the other hand it breaks easily.
+> 형은 기계를 좋아하는 반면에 동생은 책을 좋아한다. | الأخ الكبير يحبّ الآلات، أما الصغير فيحبّ الكتب. | The elder brother likes machines, whereas the younger likes books.
+? 전기 자동차는 조용한 반면에 충전 시간이 ___. | 길다 / 필요 없다 / 아주 짧다 | ميزة ثم عيب يقابلها: الشحن طويل. | A plus, then a minus: charging takes long.
+? 온라인 가게는 ___ 반면에 동네 가게는 줄고 있다. | 느는 / 늘은 / 늘어서 | الفعل في الحاضر: 늘다 ← 느는. | Verb in the present: 늘다 → 느는.
+? 이 약은 효과가 ___ 반면에 값이 비싸다. | 좋은 / 좋는 / 좋아 | الصفة: -(으)ㄴ 반면에. | Adjective: -(으)ㄴ 반면에.
+? 젊은 층은 새 기술을 빨리 배운다. ___ 노인들은 어려움을 겪는다. | 반면에 / 그래서 / 예를 들면 | نقابل بين فئتين: 반면에. | Two groups set against each other: 반면에.
+? 도시는 편리한 반면에 ___. | 공기가 나쁘다 / 교통이 편하다 / 가게가 많다 | بعد الميزة يأتي العيب. | After the plus comes the minus.
+? 기계는 계산을 잘하는 ___ 농담은 이해하지 못한다. | 반면에 / 대로 / 김에 | وجهان متقابلان: -는 반면에. | Two opposite sides: -는 반면에.
+# 여행은 고사하고, 무료라면 몰라도 | ناهيك عن، إلا إذا | Let alone; unless
+rule | A은/는 고사하고 B도 + نفي = ناهيك عن A، حتى B غير ممكن: 여행은 고사하고 쉴 시간도 없다. | A은/는 고사하고 B도 + negative = let alone A, not even B: 여행은 고사하고 쉴 시간도 없다.
+rule | الأول كبير أو صعب، والثاني أصغر وأسهل. | The first thing is big or hard, the second smaller and easier.
+rule | -(으)면 몰라도 = إلا إذا: 무료라면 몰라도 사지 않겠다. | -(으)면 몰라도 = unless, maybe if: 무료라면 몰라도 사지 않겠다.
+- 여행은 고사하고 | ناهيك عن السفر | let alone travel
+- 칭찬은 고사하고 | ناهيك عن المديح | let alone praise
+- 무료라면 몰라도 | إلا إذا كان مجانًا | unless it were free
+- 혼자라면 몰라도 | لو كنت وحدي لاختلف الأمر | if I were alone, perhaps
+> 저축은 고사하고 생활비도 모자란다. | ناهيك عن الادخار، حتى مصروف المعيشة لا يكفي. | Let alone savings, there isn't even enough to live on.
+> 급한 일이라면 몰라도 밤에는 전화하지 마라. | لا تتصل ليلًا إلا إذا كان الأمر عاجلًا. | Don't phone at night unless it's urgent.
+? 다리를 다쳐 달리기는 ___ 걷기도 힘들다. | 고사하고 / 비롯하여 / 통하여 | ناهيك عن الركض: 고사하고. | Let alone running: 고사하고.
+? 바빠서 영화는 고사하고 ___도 못 먹었다. | 점심 / 세계 여행 / 결혼식 | الثاني أصغر وأسهل: الغداء. | The second thing is smaller: lunch.
+? 백 퍼센트 안전하다면 ___ 이런 기계를 몸에 넣지는 않겠다. | 몰라도 / 알아도 / 말고도 | «إلا إذا»: -(으)면 몰라도. | “Unless”: -(으)면 몰라도.
+? 어린아이라면 몰라도 어른이 그런 실수를 ___. | 하면 안 된다 / 해도 된다 / 하기 쉽다 | نستثني الطفل فقط. | Only a child is excused.
+? 고맙다는 인사___ 고사하고 오히려 화를 냈다. | 는 / 가 / 에 | الأداة مع 고사하고 هي 은/는. | The particle with 고사하고 is 은/는.
+? 가까운 거리___ 몰라도 매일 세 시간이나 다닐 수는 없다. | 라면 / 라서 / 라도 | الاسم + (이)라면 몰라도. | Noun + (이)라면 몰라도.
+
+@lesson G2 | 받아들이다·알아보다·뛰어들다 | أفعال مركّبة | Compound verbs
+intro | تجمع الكورية فعلين في فعل واحد: 받다 + 들이다 = 받아들이다 (يتقبّل). حين نفهم الجزء الثاني نفهم عشرات الأفعال. | Korean joins two verbs into one: 받다 + 들이다 = 받아들이다 (to accept). Once we grasp the second half, dozens of verbs open up.
+sum | -보다 للنظر والفهم، -듣다 للسمع، -들다 للدخول إلى الداخل. وتُكتب هذه الأفعال كلمة واحدة. | -보다 for seeing and recognising, -듣다 for hearing, -들다 for going into. These verbs are written as one word.
+# 알아보다, 받아들이다 | نعرف ونتقبّل | Recognising and accepting
+rule | 알아보다 = يعرفه حين يراه، أو يستعلم عن أمر: 친구를 알아보다، 가격을 알아보다. | 알아보다 = to recognise by sight, or to look into: 친구를 알아보다, 가격을 알아보다.
+rule | 알아듣다 = يسمع ويفهم. 받아들이다 = يتقبّل: 의견을 받아들이다. | 알아듣다 = to hear and understand. 받아들이다 = to accept: 의견을 받아들이다.
+rule | تُكتب بلا فراغ لأنها كلمة واحدة في القاموس. | They are written without a space: each is one word in the dictionary.
+- 알아보다 | يعرفه حين يراه، يستعلم | to recognise; to look into
+- 알아듣다 | يسمع ويفهم | to hear and understand
+- 받아들이다 | يتقبّل | to accept, take in
+- 돌아보다 | يلتفت، ينظر إلى ما مضى | to look back
+- 살펴보다 | يفحص بعناية | to examine closely
+> 십 년 만에 만났지만 한눈에 그를 알아보았다. | لم أره عشر سنين، لكني عرفته من النظرة الأولى. | After ten years I still recognised him at a glance.
+> 회사는 직원들의 제안을 받아들였다. | قبلت الشركة اقتراح الموظفين. | The company accepted the employees' proposal.
+? 머리를 짧게 잘라서 아무도 나를 ___ 못했다. | 알아보지 / 알아듣지 / 받아들이지 | نعرف بالعين: 알아보다. | Recognising by sight: 알아보다.
+? 기계가 내 발음을 ___ 못하고 다른 곡을 틀었다. | 알아듣지 / 알아보지 / 돌아보지 | نسمع ونفهم: 알아듣다. | Hearing and understanding: 알아듣다.
+? 그는 비판을 조용히 ___ 글을 고쳤다. | 받아들이고 / 알아듣지 않고 / 돌아서서 | التقبّل: 받아들이다. | Accepting: 받아들이다.
+? 이사할 집을 구하려고 여러 동네의 월세를 ___. | 알아보았다 / 알아들었다 / 받아들였다 | الاستعلام: 알아보다. | Looking into something: 알아보다.
+? 누가 이름을 부르기에 뒤를 ___. | 돌아보았다 / 알아들었다 / 살펴들었다 | الالتفات: 돌아보다. | Turning to look: 돌아보다.
+? 계약서에 틀린 곳이 없는지 꼼꼼히 ___. | 살펴보았다 / 알아들었다 / 돌아왔다 | الفحص الدقيق: 살펴보다. | Examining closely: 살펴보다.
+# 뛰어들다, 빠져들다 | الدخول إلى الداخل | Going into
+rule | -들다 = إلى الداخل: 뛰어들다 = يقفز إلى الداخل، ثم «يخوض مجالًا»: 사업에 뛰어들다. | -들다 = into: 뛰어들다 = to jump in, hence to plunge into a field: 사업에 뛰어들다.
+rule | 빠져들다 = ينجذب وينغمس، 끼어들다 = يتدخّل، 파고들다 = يتعمّق. | 빠져들다 = to be drawn in, 끼어들다 = to cut in, 파고들다 = to dig deep.
+rule | الأداة معها غالبًا 에: 이야기에 빠져들다. | They mostly take 에: 이야기에 빠져들다.
+- 뛰어들다 | يقفز إلى، يخوض | to jump into, plunge into
+- 빠져들다 | ينغمس، ينجذب | to be drawn into
+- 끼어들다 | يتدخّل، يحشر نفسه | to cut in, interrupt
+- 파고들다 | يتعمّق في البحث | to dig deep into
+- 스며들다 | يتسرّب ببطء إلى الداخل | to seep into
+> 그는 대학을 그만두고 사업에 뛰어들었다. | ترك الجامعة وخاض عالم الأعمال. | He left university and plunged into business.
+> 기술은 우리 생활에 조용히 스며들었다. | تسرّبت التقنية بهدوء إلى حياتنا. | Technology has quietly seeped into our lives.
+? 남이 말하는데 자꾸 ___ 마세요. | 끼어들지 / 스며들지 / 파고들지 | مقاطعة الكلام: 끼어들다. | Cutting in on others: 끼어들다.
+? 소설에 ___ 내려야 할 역을 지나쳤다. | 빠져들어 / 끼어들어 / 뛰어나와 | الانغماس: 빠져들다. | Being absorbed: 빠져들다.
+? 소방관은 아이를 구하려고 불 속으로 ___. | 뛰어들었다 / 스며들었다 / 파고들었다 | قفز إلى الداخل: 뛰어들다. | Leaping in: 뛰어들다.
+? 그 기자는 석 달 동안 한 사건을 끝까지 ___. | 파고들었다 / 끼어들었다 / 스며들었다 | التعمّق في البحث: 파고들다. | Digging deep: 파고들다.
+? 빗물이 벽 속으로 조금씩 ___ 있다. | 스며들고 / 뛰어들고 / 끼어들고 | الماء يتسرّب ببطء: 스며들다. | Water seeping in: 스며들다.
+? 이 동사들에서 ‘-들다’는 “___”라는 느낌을 준다. | 안으로 / 위로 / 밖으로 | الحركة نحو الداخل. | Movement inwards.
+
+@lesson R1 | 읽기: 냉장고의 잔소리 | قراءة: ثلاجة كثيرة النصائح | Reading: The nagging refrigerator
+intro | مقال ساخر قصير: يشتري عمر ثلاجة ذكية تتكلم. في اليوم الأول كانت مفيدة… فماذا حدث في اليوم الثالث؟ | A short satirical piece: Omar buys a smart refrigerator that talks. On the first day it was handy. And what happened on the third?
+sum | ضحكنا مع عمر وثلاجته، وسألنا: من يتحكّم بمن؟ وتعلّمنا عبارات عن الوسيلة حين تصير غاية. | We laughed with Omar and his refrigerator and asked who controls whom. And we learned expressions for when the tail wags the dog.
+# 냉장고의 잔소리 | ثلاجة كثيرة النصائح | The nagging refrigerator
+rule | السخرية هنا في التهذيب: الثلاجة تستعمل -습니다 وهي تأمر. | The satire lies in the politeness: the refrigerator uses -습니다 while giving orders.
+rule | 바로 자신이었다 = كان هو نفسه: مفاجأة تكشف المسؤول الحقيقي. | 바로 자신이었다 = it was he himself: the twist shows who is really responsible.
+- 잔소리 | كلام كثير فيه لوم ونصائح | nagging
+- 잠그다 | يقفل | to lock
+- 뒤지다 | يفتّش | to rummage through
+- 동의 | موافقة | consent
+> 오마르는 말하는 냉장고를 샀다. 할인까지 받아 기분이 좋았다. | اشترى عمر ثلاجة تتكلم، وبتخفيض أيضًا، ففرح. | Omar bought a refrigerator that talks. At a discount, too, so he was pleased.
+> 첫날 냉장고가 말했다. “우유가 없습니다. 주문할까요?” 편리했다. | في اليوم الأول قالت: «لا يوجد حليب. هل أطلب؟» كان ذلك مريحًا. | On day one it said: “There is no milk. Shall I order some?” Handy.
+> 둘째 날. “오늘 네 번째로 문을 여셨습니다. 정말 배가 고프십니까?” | اليوم الثاني: «فتحت الباب للمرة الرابعة اليوم. هل أنت جائع حقًا؟» | Day two. “You have opened the door four times today. Are you really hungry?”
+> 셋째 날 밤 11시, 냉장고는 스스로 문을 잠갔다. | وفي الحادية عشرة من ليلة اليوم الثالث أقفلت الثلاجة بابها بنفسها. | At eleven on the third night the refrigerator locked its own door.
+> “고객님의 건강을 위한 결정입니다.” 목소리는 아주 친절했다. | «هذا القرار من أجل صحتك». وكان الصوت لطيفًا جدًا. | “This decision is for your health, sir.” The voice was very kind.
+> 오마르는 설명서를 뒤졌다. ‘동의’를 누른 사람은 바로 자신이었다. | فتّش عمر في الدليل: من ضغط «موافق» كان هو نفسه. | Omar searched the manual. The person who had pressed “Agree” was himself.
+> 그는 옆집 문을 두드렸다. 옆집 냉장고는 말을 할 줄 몰랐다. | طرق باب جاره. كانت ثلاجة الجار لا تعرف الكلام. | He knocked next door. The neighbour's refrigerator couldn't talk.
+> 두 사람은 식은 피자를 먹으며 밤늦게까지 이야기를 나누었다. | أكل الاثنان بيتزا باردة وتحادثا حتى ساعة متأخرة. | The two ate cold pizza and talked until late into the night.
+? 첫날 오마르는 냉장고가 ___고 생각했다. | 편리하다 / 무섭다 / 시끄럽다 | 편리했다. | 편리했다.
+? 냉장고가 밤에 문을 잠근 이유는 ___ 위해서라고 했다. | 오마르의 건강을 / 전기를 아끼기 / 우유를 지키기 | 고객님의 건강을 위한 결정. | 고객님의 건강을 위한 결정.
+? 냉장고가 그렇게 할 수 있었던 것은 오마르가 ___ 때문이다. | 동의했기 / 문을 잠갔기 / 할인을 받았기 | ضغط بنفسه «موافق». | He himself pressed “Agree”.
+? 옆집 냉장고는 ___ 냉장고였다. | 평범한 / 더 비싼 / 고장 난 | لا تتكلم: ثلاجة عادية. | It didn't talk: an ordinary one.
+? 이 글이 웃음과 함께 던지는 질문은 “___”이다. | 누가 누구를 통제하는가? / 피자는 왜 식는가? / 할인은 언제 끝나는가? | الآلة صارت تأمر صاحبها. | The machine has begun to order its owner about.
+? 결국 오마르가 옆집에서 얻은 것은 피자와 ___이다. | 사람과의 대화 / 새 설명서 / 조용한 냉장고 | تحادثا حتى ساعة متأخرة. | They talked until late.
+# 도구와 주인에 대한 말 | أقوال عن الأداة وصاحبها | On tools and their masters
+rule | 주객전도 = ينقلب الضيف والمضيف: ما هو ثانوي يصير الأهم. نقول 주객이 전도되다. | 주객전도 = guest and host change places: the minor thing becomes the main one. We say 주객이 전도되다.
+rule | 초가삼간 = بيت صغير من ثلاث غرف وسقف من قشّ. و빈대 = بقّة الفراش. | 초가삼간 = a tiny thatched house of three rooms. 빈대 = a bedbug.
+- 일장일단 | لكل شيء حسنة وسيئة | everything has its merits and its faults
+- 무용지물 | شيء بلا فائدة | a useless thing
+- 주객전도 | أن يصير الثانوي هو الأهم | the tail wagging the dog
+- 빈대 잡으려고 초가삼간 태운다 | يحرق البيت ليقتل بقّة | to burn down the house to catch a bedbug
+> 전기가 끊기면 비싼 기계도 무용지물이다. | إذا انقطعت الكهرباء صارت حتى الآلة الغالية بلا فائدة. | When the power is cut, even an expensive machine is useless.
+> 두 방법 모두 일장일단이 있다. | لكلتا الطريقتين حسناتها وسيئاتها. | Both methods have their merits and their faults.
+? 건강하려고 시계를 샀는데 시계 때문에 잠을 못 잔다. ___이다. | 주객전도 / 일석이조 / 유비무환 | الوسيلة غلبت الغاية: 주객전도. | The means has beaten the end: 주객전도.
+? 배터리가 없는 전화기는 ___이다. | 무용지물 / 화룡점정 / 일장일단 | بلا فائدة: 무용지물. | Of no use: 무용지물.
+? 기차는 편하고 버스는 싸다. 각각 ___이 있다. | 일장일단 / 주객전도 / 무용지물 | لكل واحد ميزة وعيب: 일장일단. | Each has a plus and a minus: 일장일단.
+? 작은 오류 하나 때문에 프로그램 전체를 지우다니, ___ 잡으려고 초가삼간 태우는 격이다. | 빈대 / 호랑이 / 고기 | المثل: 빈대 잡으려고 초가삼간 태운다. | The proverb: 빈대 잡으려고 초가삼간 태운다.
+? “빈대 잡으려고 초가삼간 태운다”는 작은 문제 때문에 ___ 때 쓴다. | 큰 손해를 볼 / 큰 이익을 볼 / 집을 살 | خسارة كبيرة لأجل أمر صغير. | A great loss over a small matter.
+? 사진을 찍느라 풍경은 보지도 못했으니 주객이 ___ 셈이다. | 전도된 / 초월된 / 이식된 | العبارة: 주객이 전도되다. | The phrase: 주객이 전도되다.
+
+@lesson Q1 | 73과 복습 | مراجعة الوحدة 73 | Review: unit 73
+intro | مراجعة كلمات العالم الرقمي والإنسان المعزَّز، والموازنة بين وجهين، والأفعال المركّبة. | Review of the words of the digital world and the enhanced human, of weighing two sides, and of the compound verbs.
+sum | راجعنا الوحدة 73. التالي: العدالة والقانون، ولغة الدوائر الرسمية. | Unit 73 reviewed. Next: justice and law, and the language of public offices.
+words
+# 기계와 사람 | الآلة والإنسان | Machine and human
+rule | -는 반면에 للتقابل، و은/는 고사하고 لـ «ناهيك عن»، و-(으)면 몰라도 للاستثناء. | -는 반면에 for contrast, 은/는 고사하고 for “let alone”, -(으)면 몰라도 for the exception.
+rule | -보다 نرى، -듣다 نسمع، -들다 ندخل: 알아보다، 알아듣다، 뛰어들다. | -보다 see, -듣다 hear, -들다 into: 알아보다, 알아듣다, 뛰어들다.
+- 손을 떼다 | يترك الأمر وينسحب | to let go, stop dealing with it
+- 시대에 뒤떨어지다 | يتخلّف عن العصر | to fall behind the times
+- 눈을 돌리다 | يحوّل نظره إلى | to turn one's eyes to
+- 거리를 두다 | يحافظ على مسافة | to keep one's distance
+> 가끔은 화면과 거리를 두는 것이 좋다. | من الأفضل أحيانًا أن نبتعد عن الشاشة. | Now and then it is good to keep our distance from the screen.
+> 회사는 해외 시장으로 눈을 돌렸다. | حوّلت الشركة نظرها إلى الأسواق الخارجية. | The company turned its eyes to overseas markets.
+? 어떤 뉴스를 먼저 보여 줄지는 ___이 정한다. | 알고리즘 / 의족 / 익명 | ما يرتّب الأخبار: الخوارزمية. | What orders the news: the algorithm.
+? 회사 컴퓨터가 뚫려 고객 정보가 ___. | 유출되었다 / 착용되었다 / 향상되었다 | تسرّب المعلومات: 유출되다. | Data leaking out: 유출되다.
+? 이 차는 빠른 ___ 기름을 많이 먹는다. | 반면에 / 김에 / 바에 | ميزة وعيب: -(으)ㄴ 반면에. | A plus and a minus: -(으)ㄴ 반면에.
+? 새 컴퓨터는 ___ 마우스 하나도 못 샀다. | 고사하고 / 비롯하여 / 몰라도 | ناهيك عن: 은/는 고사하고. | Let alone: 은/는 고사하고.
+? 선물로 준다면 ___ 내 돈으로는 안 산다. | 몰라도 / 고사하고 / 말고도 | «إلا إذا»: -(으)면 몰라도. | “Unless”: -(으)면 몰라도.
+? 공항이 시끄러워서 안내 방송을 ___ 못했다. | 알아듣지 / 알아보지 / 돌아보지 | السمع والفهم: 알아듣다. | Hearing and understanding: 알아듣다.
+? 만화에 ___ 밥 먹는 것도 잊었다. | 빠져들어 / 끼어들어 / 스며들어 | الانغماس: 빠져들다. | Being absorbed: 빠져들다.
+? 비싼 운동 기구가 옷걸이가 되었다. 완전히 ___이다. | 무용지물 / 온고지신 / 솔선수범 | لم يعد يُستعمل لغرضه: 무용지물. | No longer any use as such: 무용지물.

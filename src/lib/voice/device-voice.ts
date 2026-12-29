@@ -15,14 +15,14 @@ export function deviceVoice(tag: string): SpeechSynthesisVoice | undefined {
 const VOICES_MS = 1200;
 
 /**
- * Armenian and Japanese are said by a voice of their own or not at all: a voice of another language
+ * Armenian, Japanese and Korean are said by a voice of their own or not at all: a voice of another language
  * skips their letters or guesses at them (a Chinese voice reads kanji the Chinese way).
  */
-export const needsOwnVoice = (language: string): boolean => /^(?:hy|ja)\b/i.test(language);
+export const needsOwnVoice = (language: string): boolean => /^(?:hy|ja|ko)\b/i.test(language);
 
 /**
  * Whether the device can say this language. Only the languages that need a voice of their own are
- * asked: few devices have one for Armenian, most have one for Japanese. Any other language is left to
+ * asked: few devices have one for Armenian, most have one for Japanese and Korean. Any other language is left to
  * the browser, as before.
  */
 export async function canSay(language: string): Promise<boolean> {

@@ -1,0 +1,218 @@
+@unit 37 | نمط الحياة والصحة | Lifestyle and health
+
+@words W1 | التوتّر والنوم والراحة | Stress, sleep and rest
+스트레스 | ضغط نفسي، توتّر | stress | 산책을 하면 스트레스가 풀려요. | المشي يخفّف توتّري. | Going for a walk relieves my stress. | 😣
+수면 | نوم | sleep (formal word) | 어른에게는 하루 일곱 시간 이상의 수면이 필요해요. | يحتاج البالغ إلى سبع ساعات من النوم أو أكثر يوميًا. | Adults need seven or more hours of sleep a day. | 😴
+불면증 | أرق | insomnia | 커피를 많이 마시면 불면증이 심해져요. | يزداد الأرق إذا أكثرت من القهوة. | Insomnia gets worse if you drink a lot of coffee. | 🌃
+피로 | تعب، إرهاق | fatigue | 따뜻한 물로 목욕하면 피로가 풀려요. | يزول التعب بحمّام دافئ. | A warm bath takes away your fatigue. | 🛁
+휴식 | راحة | rest, break | 두 시간 일한 후에는 휴식이 필요해요. | نحتاج إلى راحة بعد ساعتين من العمل. | After two hours of work you need a break. | 🛋️
+활력 | حيوية، نشاط | energy, vitality | 아침 운동은 하루에 활력을 줘요. | رياضة الصباح تملأ يومك حيوية. | Morning exercise gives you energy for the day. | ⚡
+과로 | إفراط في العمل | overwork | 의사는 제 병이 과로 때문이라고 했어요. | قال الطبيب إن مرضي سببه الإفراط في العمل. | The doctor said my illness was due to overwork. | 🥵
+명상 | تأمّل لتهدئة النفس | meditation | 자기 전에 10분 동안 명상을 해요. | أتأمّل عشر دقائق قبل النوم. | I meditate for ten minutes before going to bed. | 🧘
+여유 | سعة من الوقت أو البال | time to spare, ease of mind | 요즘은 책을 읽을 여유가 없어요. | لا وقت عندي للقراءة هذه الأيام. | These days I have no time to spare for reading. | ⏳
+한숨 | تنهيدة | sigh | 민수 씨는 시험지를 보고 한숨을 쉬었어요. | تنهّد مينسو حين رأى ورقة الامتحان. | Minsu sighed when he saw the exam paper. | 💨
+지쳐요 | يُنهَك (지치다) | get worn out (지치다) | 매일 밤늦게까지 일하면 누구나 지쳐요. | من يعمل كل يوم إلى آخر الليل يُنهَك. | Anyone gets worn out working late every night. | 🪫
+무리해요 | يجهد نفسه فوق طاقته (무리하다) | overdo it, push oneself too hard (무리하다) | 운동을 처음 하는 사람들은 자주 무리해요. | المبتدئون في الرياضة يجهدون أنفسهم كثيرًا. | People new to exercise often overdo it. | 🏋️
+* {스트레스}를 받으면 저는 단것을 먹어요. | آكل الحلوى حين أتوتّر. | When I'm stressed, I eat something sweet.
+* 요즘 {불면증} 때문에 병원에 다녀요. | أراجع الطبيب هذه الأيام بسبب الأرق. | I'm seeing a doctor these days because of insomnia.
+* 너무 {지쳐서} 저녁도 안 먹고 잤어요. | كنت منهكًا فنمت بلا عشاء. | I was so worn out that I went to bed without dinner.
+* 아플 때는 {무리하지} 말고 푹 쉬세요. | لا تجهد نفسك وأنت مريض، بل ارتح جيدًا. | When you're ill, don't push yourself; get a good rest.
+* 주말에는 공원에서 {여유}를 즐겨요. | أستمتع بالهدوء في الحديقة في نهاية الأسبوع. | At weekends I enjoy taking it easy in the park.
+* 긴 {낮잠}을 자면 밤에 잠이 안 와요. | إذا نمت قيلولة طويلة فلن يأتيك النوم ليلًا. | If you take a long nap, you can't sleep at night.
+
+@lesson S1 | 조언하기 | نقدّم نصيحة | Giving advice
+intro | صديقك لا ينام جيدًا منذ أسابيع. كيف تسأله عن حاله، وكيف تنصحه بلطف من غير أن تبدو كأنك تأمره؟ | Your friend hasn't slept well for weeks. How do you ask about it, and how do you give advice kindly, without sounding as if you were giving orders?
+sum | نصف المشكلة: 요즘 잠이 안 와요. وننصح بلطف: 커피를 줄여 보는 게 어때요? | Describe the problem: 요즘 잠이 안 와요. Advise gently: 커피를 줄여 보는 게 어때요?
+# 요즘 잠이 안 와요 | لا يأتيني النوم | I can't sleep these days
+rule | النوم بالكورية «يأتي» أو لا يأتي: 잠이 안 와요. | In Korean sleep “comes” or doesn't come: 잠이 안 와요.
+rule | نسأل بلطف: 어디 안 좋으세요? أو 무슨 일 있어요? | Ask with care: 어디 안 좋으세요? or 무슨 일 있어요?
+rule | نذكر منذ متى: 2주 전부터، 지난달부터. | Say since when: 2주 전부터, 지난달부터.
+- 잠이 안 와요. | لا يأتيني النوم. | I can't get to sleep.
+- 입맛이 없어요. | ليست لي شهية. | I have no appetite.
+- 머리가 무거워요. | رأسي ثقيل. | My head feels heavy.
+- 무슨 일 있어요? | هل حدث شيء؟ | Is something the matter?
+- 얼굴이 피곤해 보여요. | يبدو وجهك متعبًا. | You look tired.
+> 지난달부터 밤에 잠이 잘 안 와요. | لا يأتيني النوم جيدًا ليلًا منذ الشهر الماضي. | I've had trouble sleeping at night since last month.
+> 요즘은 입맛도 없고 머리도 무거워요. | ليست لي شهية هذه الأيام ورأسي ثقيل. | These days I have no appetite and my head feels heavy.
+? 어젯밤에 커피를 마셔서 잠이 안 ___. | 왔어요 / 갔어요 / 했어요 | النوم «يأتي»: 잠이 오다. | Sleep “comes”: 잠이 오다.
+? – 얼굴이 피곤해 ___. – 네, 요즘 잠을 못 자요. | 보여요 / 봐요 / 보여 줘요 | يبدو متعبًا: -아/어 보이다. | He looks tired: -아/어 보이다.
+? 2주 전___ 계속 머리가 아파요. | 부터 / 까지 / 마다 | نقطة البداية: 부터. | The starting point: 부터.
+? 요즘 ___이 없어서 밥을 조금만 먹어요. | 입맛 / 잠 / 손님 | الشهية: 입맛. | Appetite: 입맛.
+? – 기운이 없어 보여요. 무슨 ___ 있어요? – 시험을 못 봤어요. | 일 / 말 / 날 | نسأل عن السبب: 무슨 일 있어요? | We ask what happened: 무슨 일 있어요?
+? 잠을 못 자서 머리가 ___. | 무거워요 / 가벼워요 / 시원해요 | قلة النوم تُثقل الرأس: 무겁다. | Lack of sleep makes the head heavy: 무겁다.
+# 이렇게 해 보는 게 어때요? | ما رأيك أن تجرّب هذا؟ | How about trying this?
+rule | نصيحة لطيفة: -아/어 보는 게 어때요? = ما رأيك أن تجرّب…؟ | A gentle suggestion: -아/어 보는 게 어때요? = how about trying…?
+rule | رأي متواضع: -는 게 좋을 것 같아요: 일찍 자는 게 좋을 것 같아요. | A modest opinion: -는 게 좋을 것 같아요: 일찍 자는 게 좋을 것 같아요.
+rule | ونختم بكلمة طيبة: 너무 무리하지 마세요. | End with a kind word: 너무 무리하지 마세요.
+- 좀 쉬는 게 어때요? | ما رأيك أن ترتاح قليلًا؟ | Why don't you rest a little?
+- 병원에 가 보는 게 좋겠어요. | الأفضل أن تراجع الطبيب. | You'd better see a doctor.
+- 너무 무리하지 마세요. | لا تجهد نفسك كثيرًا. | Don't overdo it.
+- 푹 쉬세요. | ارتح جيدًا. | Get a good rest.
+- 저도 그런 적이 있어요. | مررت بهذا أنا أيضًا. | I've been through that too.
+> 자기 전에 휴대폰을 꺼 보는 게 어때요? | ما رأيك أن تجرّب إطفاء الهاتف قبل النوم؟ | How about trying to switch off your phone before bed?
+> 커피를 조금 줄이는 게 좋을 것 같아요. | أظن أن من الأفضل أن تقلّل القهوة. | I think it would be good to cut down on coffee a little.
+? – 요즘 잠이 안 와요. – 따뜻한 우유를 마셔 보는 게 ___? | 어때요 / 누구예요 / 얼마예요 | الاقتراح: -아/어 보는 게 어때요? | A suggestion: -아/어 보는 게 어때요?
+? 감기가 심하네요. 병원에 가 보___ 게 좋겠어요. | 는 / 고 / 지 | النصيحة: -는 게 좋겠어요. | Advice: -는 게 좋겠어요.
+? 많이 아파 보여요. 오늘은 ___ 쉬세요. | 푹 / 꽉 / 뚝 | الراحة التامة: 푹 쉬다. | To rest well: 푹 쉬다.
+? 아직 다 낫지 않았으니까 너무 ___ 마세요. | 무리하지 / 쉬지 / 낫지 | لا تجهد نفسك: 무리하지 마세요. | Don't overdo it: 무리하지 마세요.
+? 저녁 늦게 먹지 않는 게 좋을 ___ 같아요. | 것 / 수 / 때 | رأي متواضع: 좋을 것 같아요. | A modest opinion: 좋을 것 같아요.
+? – 시험 때문에 잠을 못 자요. – 저도 그런 ___이 있어요. | 적 / 데 / 뿐 | خبرة سابقة: 그런 적이 있어요. | A past experience: 그런 적이 있어요.
+
+@words W2 | الغذاء والعلاج | Food and medical care
+영양 | تغذية | nutrition | 콩은 영양이 풍부한 음식이에요. | البقول غذاء مغذٍّ جدًا. | Beans are full of nutrition. | 🫘
+단백질 | بروتين | protein | 달걀과 생선에는 단백질이 많아요. | في البيض والسمك بروتين كثير. | Eggs and fish contain a lot of protein. | 🥚
+비타민 | فيتامين | vitamin | 귤에는 비타민이 많아서 겨울에 자주 먹어요. | في اليوسفي فيتامين كثير، لذلك آكله كثيرًا في الشتاء. | Tangerines are full of vitamins, so I eat them often in winter. | 🍊
+채식 | أكل النبات من دون لحم | vegetarian diet | 소라 씨는 3년 전부터 채식을 해요. | تتّبع سورا نظامًا نباتيًا منذ ثلاث سنوات. | Sora has been a vegetarian for three years. | 🥗
+식습관 | عادات الأكل | eating habits | 어릴 때부터 좋은 식습관이 중요해요. | عادات الأكل الجيدة مهمة منذ الصغر. | Good eating habits matter from childhood. | 🍽️
+체중 | وزن الجسم | body weight | 병원에서 체중을 재고 혈압도 쟀어요. | قاسوا وزني وضغط دمي في المستشفى. | At the hospital they checked my weight and blood pressure. | 🩺
+건강 검진 | فحص طبي شامل | medical check-up | 아버지는 해마다 건강 검진을 받으세요. | يُجري أبي فحصًا طبيًا شاملًا كل سنة. | My father has a check-up every year. | 🏥
+수술 | عملية جراحية | operation, surgery | 할머니는 지난주에 무릎 수술을 받으셨어요. | أُجريت لجدتي عملية في الركبة الأسبوع الماضي. | Grandmother had knee surgery last week. | 😷
+골고루 | من كل نوع بالتساوي | evenly, a bit of everything | 채소와 고기를 골고루 드세요. | كُل من الخضار واللحم معًا. | Eat a balanced mix of vegetables and meat. | 🥦
+예방해요 | يقي من مرض أو ضرر (예방하다) | prevent (예방하다) | 손을 자주 씻어서 감기를 예방해요. | نغسل أيدينا كثيرًا فنقي أنفسنا من الزكام. | We prevent colds by washing our hands often. | 🧼
+치료해요 | يعالج (치료하다) | treat, cure (치료하다) | 이 병원에서는 허리 아픈 사람들을 치료해요. | يعالجون في هذا المستشفى من يشكو من ظهره. | This hospital treats people with back pain. | 🩹
+소화돼요 | يُهضَم (소화되다) | be digested (소화되다) | 죽은 밥보다 빨리 소화돼요. | تُهضم العصيدة أسرع من الأرز. | Porridge is digested faster than rice. | 🥣
+* 급하게 먹으면 잘 {소화되지} 않아요. | الأكل بسرعة لا يُهضم جيدًا. | Food isn't digested well if you eat in a hurry.
+* 이를 잘 닦으면 충치를 {예방할} 수 있어요. | يمكن الوقاية من تسوّس الأسنان بتنظيفها جيدًا. | You can prevent tooth decay by brushing well.
+* 아이가 채소도 {골고루} 먹으면 좋겠어요. | أتمنى أن يأكل طفلي من كل الأنواع حتى الخضار. | I wish my child would eat everything, vegetables too.
+* {수술}은 잘 끝났으니까 걱정하지 마세요. | انتهت العملية بنجاح فلا تقلق. | The operation went well, so don't worry.
+* 바빠서 {건강 검진}을 아직 못 받았어요. | لم أُجرِ الفحص الطبي بعد لأنني مشغول. | I've been too busy to have my check-up.
+* 아침을 거르는 {식습관}은 고치는 게 좋아요. | من الأفضل أن تغيّر عادة ترك الفطور. | It's best to change the habit of skipping breakfast.
+
+@lesson G1 | -아야겠다·-는 편이다 | عليّ أن أفعل، وأميل إلى | I'd better, and I tend to
+intro | نهايتان لحديثنا عن أنفسنا: الأولى حين نقول لأنفسنا «حان الوقت، يجب أن أفعل»، والثانية حين نصف عاداتنا من غير مبالغة: «أنام متأخرًا نوعًا ما». | Two endings for talking about ourselves: one for telling ourselves “I really should”, and one for describing habits without exaggerating: “I tend to go to bed late”.
+sum | عزم: 오늘은 일찍 자야겠어요. وصف معتدل: 저는 많이 먹는 편이에요، 키가 큰 편이에요. | Resolve: 오늘은 일찍 자야겠어요. Mild description: 저는 많이 먹는 편이에요, 키가 큰 편이에요.
+# 일찍 자야겠어요 | عليّ أن أنام باكرًا | I'd better go to bed early
+rule | -아야겠어요/어야겠어요 = رأيت الحال فقلت لنفسي: يجب أن أفعل. 피곤해서 자야겠어요. | -아야겠어요/어야겠어요 = seeing how things are, I tell myself I must: 피곤해서 자야겠어요.
+rule | نأخذ صيغة 해요 ونحذف 요: 자요، 자야겠어요 / 먹어요، 먹어야겠어요. | Take the 해요 form without 요: 자요, 자야겠어요 / 먹어요, 먹어야겠어요.
+rule | -아야 해요 واجب عام، أما -아야겠어요 فعزم يولد الآن. | -아야 해요 is a duty in general; -아야겠어요 is a resolve formed just now.
+- 이제 가야겠어요. | عليّ أن أذهب الآن. | I'd better go now.
+- 물을 마셔야겠어요. | عليّ أن أشرب ماء. | I need to drink some water.
+- 운동을 해야겠어요. | عليّ أن أمارس الرياضة. | I really should exercise.
+- 병원에 가 봐야겠어요. | عليّ أن أراجع الطبيب. | I think I should see a doctor.
+- 친구에게 물어봐야겠어요. | سأسأل صديقي. | I'd better ask a friend.
+> 너무 피곤해서 오늘은 일찍 자야겠어요. | أنا متعب جدًا، فعليّ أن أنام باكرًا اليوم. | I'm so tired. I'd better go to bed early today.
+> 내일부터 매일 30분씩 걸어야겠어요. | عليّ أن أمشي نصف ساعة كل يوم ابتداءً من الغد. | From tomorrow I'm going to walk half an hour a day.
+? 목이 마르네요. 물을 좀 ___. | 마셔야겠어요 / 마시야겠어요 / 마셨어야겠어요 | «마시다 ← 마셔야겠어요». | «마시다 → 마셔야겠어요».
+? 비가 올 것 같으니까 우산을 가져___. | 가야겠어요 / 간 편이에요 / 간 적이 없어요 | نرى الجوّ فنعزم: -아야겠어요. | We see the sky and decide: -아야겠어요.
+? 바지가 작아졌어요. 이제 운동을 ___. | 해야겠어요 / 하야겠어요 / 했야겠어요 | «하다 ← 해야겠어요». | «하다 → 해야겠어요».
+? 벌써 10시네요. 저는 이제 집에 ___. | 가야겠어요 / 가 버릴까요 / 갈 줄 알아요 | نستأذن بالذهاب: 이제 가야겠어요. | Taking our leave: 이제 가야겠어요.
+? 이 단어는 모르겠어요. 사전을 ___. | 찾아봐야겠어요 / 찾아보야겠어요 / 찾아볼야겠어요 | صيغة 해요 بلا 요: 찾아봐 + 야겠어요. | The 해요 form without 요: 찾아봐 + 야겠어요.
+? 냉장고가 비었어요. ___에 가야겠어요. | 시장 / 학교 / 병원 | الثلاجة فارغة، فنذهب إلى السوق. | The fridge is empty, so off to the market.
+# 저는 늦게 자는 편이에요 | أميل إلى السهر | I tend to go to bed late
+rule | -는 편이다 = أقرب إلى كذا، نصف بلا مبالغة: 저는 늦게 자는 편이에요. | -는 편이다 = rather, on the whole: 저는 늦게 자는 편이에요.
+rule | الفعل + 는 편، والصفة + (으)ㄴ 편: 많이 먹는 편، 키가 큰 편. | Verb + 는 편, adjective + (으)ㄴ 편: 많이 먹는 편, 키가 큰 편.
+rule | النفي: 저는 커피를 많이 마시지 않는 편이에요. | The negative: 저는 커피를 많이 마시지 않는 편이에요.
+- 키가 큰 편이에요. | طوله أكثر من المتوسط. | He's on the tall side.
+- 일찍 일어나는 편이에요. | أستيقظ باكرًا في العادة. | I tend to get up early.
+- 말이 많은 편이에요. | يميل إلى كثرة الكلام. | She's rather talkative.
+- 매운 것을 잘 먹는 편이에요. | آكل الحارّ جيدًا نوعًا ما. | I'm fairly good with spicy food.
+- 값이 싼 편이에요. | السعر رخيص نوعًا ما. | It's rather cheap.
+> 저는 아침에 일찍 일어나는 편이에요. | أستيقظ باكرًا في الصباح عادةً. | I tend to get up early in the morning.
+> 이 동네는 밤에도 조용한 편이에요. | هذا الحيّ هادئ نوعًا ما حتى في الليل. | This area is fairly quiet even at night.
+? 우리 형은 키가 ___ 편이에요. | 큰 / 크는 / 클 | الصفة قبل 편: -(으)ㄴ. | An adjective before 편: -(으)ㄴ.
+? 저는 채소를 많이 ___ 편이에요. | 먹는 / 먹고 / 먹을 | الفعل قبل 편: -는. | A verb before 편: -는.
+? 이 식당은 다른 데보다 값이 싼 ___이에요. | 편 / 적 / 줄 | «نوعًا ما»: 편이다. | “On the whole” is 편이다.
+? – 운동을 자주 하세요? – 아니요, 잘 하지 ___ 편이에요. | 않는 / 않은데 / 않고 | النفي مع الفعل: -지 않는 편. | The negative with a verb: -지 않는 편.
+? 유진 씨는 말이 ___ 편이라서 옆에 있으면 심심하지 않아요. | 많은 / 많는 / 많이 | 많다 صفة: 많은 편. | 많다 is an adjective: 많은 편.
+? 저는 일주일에 책을 두 권 읽어요. 책을 많이 ___ 편이에요. | 읽는 / 읽던 / 읽기 | عادة حاضرة: -는 편이다. | A present habit: -는 편이다.
+
+@lesson G2 | -지 않으면 안 되다·-(으)ㄴ 채로 | لا بدّ من، وهو على حاله | Must, and just as it was
+intro | تركيب بنفيين معناه واجب قوي: «لا يصحّ ألّا أفعل». وآخر يصف كيف بقينا على حال ونحن نفعل شيئًا آخر: نمت والنور مضاء. | Two negatives that make a strong must: “it won't do not to”. And an ending for doing one thing while still in some state: I slept with the light on.
+sum | واجب: 약을 먹지 않으면 안 돼요. حال باقية: 안경을 쓴 채로 잤어요. | A must: 약을 먹지 않으면 안 돼요. A state left as it was: 안경을 쓴 채로 잤어요.
+# 쉬지 않으면 안 돼요 | لا بدّ أن ترتاح | You simply must rest
+rule | -지 않으면 안 돼요 = لا بدّ أن. نفيان معناهما إثبات: 쉬지 않으면 안 돼요. | -지 않으면 안 돼요 = must. Two negatives make a strong yes: 쉬지 않으면 안 돼요.
+rule | وبالقصير: 안 -(으)면 안 돼요: 지금 안 가면 안 돼요. | The short way: 안 -(으)면 안 돼요: 지금 안 가면 안 돼요.
+rule | أقوى من -아야 해요: 약을 꼭 먹지 않으면 안 돼요. | It is stronger than -아야 해요: 약을 꼭 먹지 않으면 안 돼요.
+- 쉬지 않으면 안 돼요. | لا بدّ أن ترتاح. | You simply must rest.
+- 지금 안 가면 안 돼요. | لا بدّ أن أذهب الآن. | I have to go now.
+- 수술하지 않으면 안 돼요. | لا بدّ من العملية. | An operation is unavoidable.
+- 서두르지 않으면 안 돼요. | لا بدّ أن نستعجل. | We must hurry.
+- 여기서 담배를 피우면 안 돼요. | ممنوع التدخين هنا. | You mustn't smoke here.
+> 이 약은 하루에 세 번 먹지 않으면 안 돼요. | لا بدّ من أخذ هذا الدواء ثلاث مرات في اليوم. | This medicine must be taken three times a day.
+> 내일 시험이라서 공부하지 않으면 안 돼요. | لا بدّ أن أدرس لأن الامتحان غدًا. | The exam is tomorrow, so I simply must study.
+? 의사 선생님이 말했어요. “푹 쉬지 ___ 안 돼요.” | 않으면 / 않아서 / 않지만 | لا بدّ من الراحة: -지 않으면 안 돼요. | You must rest: -지 않으면 안 돼요.
+? 기차가 곧 떠나요. 지금 안 뛰면 안 ___. | 돼요 / 되어서 / 됐네요 | الصيغة القصيرة: 안 -(으)면 안 돼요. | The short form: 안 -(으)면 안 돼요.
+? “수술하지 않으면 안 돼요.” 이 사람은 ___. | 수술해야 해요 / 수술하면 안 돼요 / 수술이 끝났어요 | نفيان = إثبات: لا بدّ من العملية. | Two negatives make a yes: the operation is needed.
+? 내일까지 서류를 ___ 않으면 안 돼요. 꼭 내세요. | 내지 / 내고 / 내서 | النفي الأول: -지 않으면. | The first negative: -지 않으면.
+? 운전할 때는 안전벨트를 ___. | 매지 않으면 안 돼요 / 매면 안 돼요 / 맬 뻔했어요 | حزام الأمان واجب. | A seat belt is a must.
+? “지금 안 가면 안 돼요.” 이 말은 “지금 ___”와 비슷해요. | 가야 해요 / 가지 마세요 / 가도 돼요 | المعنى واجب: -아야 해요. | It means a duty: -아야 해요.
+# 불을 켠 채로 잤어요 | نمت والنور مضاء | I slept with the light on
+rule | -(으)ㄴ 채로 = والحال باقية كما هي: 불을 켠 채로 잤어요. | -(으)ㄴ 채로 = with things left as they were: 불을 켠 채로 잤어요.
+rule | الفعل قبلها ينتهي ويبقى أثره: 신발을 신은 채로 = وهو لابس حذاءه. | The verb before it is done and its result stays: 신발을 신은 채로 = with shoes on.
+rule | يجوز حذف 로: 문을 연 채 나갔어요. | 로 may be dropped: 문을 연 채 나갔어요.
+- 옷을 입은 채로 | وهو لابس ثيابه | with one's clothes on
+- 문을 연 채로 | والباب مفتوح | with the door open
+- 눈을 감은 채로 | وعيناه مغمضتان | with one's eyes closed
+- 고개를 숙인 채로 | وهو مطأطئ رأسه | with one's head down
+- 텔레비전을 켜 놓은 채로 | والتلفاز مشغّل | with the TV left on
+> 너무 피곤해서 옷을 입은 채로 잤어요. | كنت متعبًا جدًا فنمت بثيابي. | I was so tired that I slept with my clothes on.
+> 오마르 씨는 창문을 연 채로 나갔어요. | خرج عمر وترك النافذة مفتوحة. | Omar went out with the window open.
+? 어젯밤에 안경을 ___ 채로 잤어요. | 쓴 / 쓰는 / 쓸 | الحال التي بقيت: -(으)ㄴ 채로. | The state that stayed: -(으)ㄴ 채로.
+? 한국 집에서는 신발을 신은 ___ 들어가면 안 돼요. | 채로 / 줄로 / 만큼 | «وهو لابس»: -(으)ㄴ 채로. | “With shoes on”: -(으)ㄴ 채로.
+? 아이가 텔레비전을 켜 ___ 채로 잠이 들었어요. | 놓은 / 놓고 / 놓을 | تركه مشغّلًا: 켜 놓은 채로. | Left it on: 켜 놓은 채로.
+? 문을 ___ 채로 나가서 고양이가 도망갔어요. | 연 / 여는 / 열은 | ㄹ تسقط قبل ㄴ: «열다 ← 연». | ㄹ drops before ㄴ: «열다 → 연».
+? 눈을 감은 ___ 음악을 들었어요. | 채로 / 줄로 / 만큼 | الحال: -(으)ㄴ 채로. | The state: -(으)ㄴ 채로.
+? 화장을 지우지 않은 채로 ___ 피부에 안 좋아요. | 자면 / 자러 / 자지만 | الشرط ثم النتيجة: -(으)면. | Condition and result: -(으)면.
+
+@lesson R1 | 오래된 카메라 5: 달력 속의 숫자 | الكاميرا القديمة 5: رقم على التقويم | The old camera 5: The calendar
+intro | طردهما حارس المنارة، لكن كريمًا وجد على الصورة أثر دمعة. تلك الليلة لا يأتيه النوم. | The lighthouse keeper sent them away, but Karim found the mark of a tear on the photo. That night he can't get to sleep.
+sum | في صورة محل الحلاقة تقويم، وعليه: 1984. الصور قديمة أكثر ممّا ظنّا. ماذا لو تكلّم عنها الراديو؟ | In the photo of the barber's shop there is a calendar with the year 1984. The photos are older than they thought. What if the radio spoke about them?
+# 잠이 오지 않는 밤 | ليلة بلا نوم | A sleepless night
+rule | لاحظ الحال الباقية بـ -(으)ㄴ 채로، والعزم بـ -아야겠다. | Notice a state that stays with -(으)ㄴ 채로 and a resolve with -아야겠다.
+- 돋보기 | عدسة مكبّرة | magnifying glass
+- 달력 | تقويم | calendar
+- 구석 | زاوية | corner
+- 숫자 | رقم | number, figure
+> 그날 밤 카림은 잠이 오지 않았다. 눈을 감아도 문 씨의 눈물이 자꾸 생각났다. | لم يأتِ النوم إلى كريم تلك الليلة. كلّما أغمض عينيه تذكّر دمعة السيد مون. | Karim couldn't sleep that night. Even with his eyes shut he kept thinking of that tear.
+> 새벽 2시, 그는 잠옷을 입은 채로 가게에 내려가서 불을 켰다. | في الثانية ليلًا نزل بثياب النوم إلى الدكّان وأضاء النور. | At two in the morning he went down to the shop in his pyjamas and put on the light.
+> 카림은 돋보기로 두 번째 사진을 천천히 봤다. 이발소 안에 의자와 거울이 있었다. | تأمّل الصورة الثانية ببطء بعدسة مكبّرة. كان في محل الحلاقة كرسي ومرآة. | He went slowly over the second photo with a magnifying glass: a chair and a mirror.
+> 그리고 벽 구석에 작은 달력이 걸려 있었다. 숫자가 아주 작았지만 읽을 수 있었다. | وفي زاوية الجدار تقويم صغير معلّق. كانت الأرقام صغيرة جدًا لكنها تُقرأ. | And in a corner of the wall hung a small calendar. The figures were tiny but readable.
+> 1984년. 카림이 태어나기도 전이었다. “사진을 찍은 사람은 지금 몇 살일까?” | 1984. كان ذلك قبل أن يولد كريم. «كم عمر صاحب الصور الآن؟». | 1984. Karim hadn't even been born. “How old is the photographer now?”
+> 카림은 더 많은 사람에게 물어봐야겠다고 생각했다. 책상 위의 낡은 라디오가 눈에 들어왔다. | فكّر كريم: عليّ أن أسأل ناسًا أكثر. ثم وقعت عينه على الراديو القديم على الطاولة. | He thought: I must ask more people. Then the old radio on the desk caught his eye.
+? 그날 밤 카림은 ___. | 잠이 오지 않았다 / 일찍 잤다 / 등대에 다시 갔다 | في النص: 잠이 오지 않았다. | In the text: 잠이 오지 않았다.
+? 카림은 ___ 채로 가게에 내려갔다. | 잠옷을 입은 / 모자를 쓴 / 신발을 벗은 | في النص: 잠옷을 입은 채로. | In the text: 잠옷을 입은 채로.
+? 카림은 ___로 사진을 봤다. | 돋보기 / 휴대 전화 / 컴퓨터 | في النص: 돋보기로 두 번째 사진을. | In the text: 돋보기로 두 번째 사진을.
+? 이발소의 벽 구석에는 ___이 걸려 있었다. | 달력 / 그림 / 옷 | في النص: 작은 달력이 걸려 있었다. | In the text: 작은 달력이 걸려 있었다.
+? 사진을 찍은 때는 ___이었다. | 1984년 / 1994년 / 2004년 | في النص: 1984년. | In the text: 1984년.
+? 카림은 더 많은 사람에게 ___고 생각했다. | 물어봐야겠다 / 사진을 팔아야겠다 / 화를 내야겠다 | في النص: 물어봐야겠다고 생각했다. | In the text: 물어봐야겠다고 생각했다.
+# 말의 뿌리: 수·면·휴·양 | جذور الكلمات | Word roots
+rule | النوم في اللغة الرسمية 수면، وهو مركّب من مقطعين كلاهما بمعنى النوم. | The formal word for sleep is 수면: both of its syllables mean sleep.
+rule | 휴 للراحة: 휴일 يوم عطلة، 휴가 إجازة. و 양 للتغذية والعناية. | 휴 is rest: 휴일 is a day off, 휴가 is leave. 양 is feeding and caring.
+= 수 | نوم: 수면، 수면제 | sleep: 수면, 수면제
+= 면 | نوم: 불면증، 숙면 | asleep: 불면증, 숙면
+= 휴 | راحة: 휴식، 휴일 | rest: 휴식, 휴일
+= 양 | تغذية وعناية: 영양، 휴양지 | nourish: 영양, 휴양지
+- 수면제 | حبوب منوّمة | sleeping pill
+- 숙면 | نوم عميق | deep sleep
+- 휴일 | يوم عطلة | day off, holiday
+- 휴양지 | منتجع للراحة | holiday resort
+> 가벼운 운동은 숙면에 도움이 돼요. | الرياضة الخفيفة تساعد على النوم العميق. | Light exercise helps you sleep deeply.
+> 휴일에는 가족과 함께 집에서 쉬어요. | أرتاح في البيت مع عائلتي في العطلة. | On days off I relax at home with my family.
+? 내일은 ___이라서 학교에 안 가요. | 휴일 / 숙면 / 수면 | يوم العطلة: 휴일. | A day off: 휴일.
+? 제주도는 바다가 아름다운 ___예요. | 휴양지 / 수면제 / 불면증 | مكان للراحة: 휴양지. | A place to rest: 휴양지.
+? 어젯밤에는 ___을 해서 몸이 아주 가벼워요. | 숙면 / 과로 / 수술 | نوم عميق: 숙면. | Deep sleep: 숙면.
+? ___는 의사와 상담한 후에 먹어야 해요. | 수면제 / 휴양지 / 수면 | الدواء المنوّم: 수면제. | The pill for sleep: 수면제.
+? “휴식”, “휴일”, “휴가”의 “휴”는 ___는 뜻이에요. | 쉰다 / 먹는다 / 달린다 | 휴 = راحة. | 휴 = rest.
+? “수면”과 “숙면”에 모두 있는 글자는 “___”이에요. | 면 / 수 / 숙 | الجذر المشترك 면 = نوم. | The shared root is 면, sleep.
+
+@lesson Q1 | 37과 복습 | مراجعة الوحدة 37 | Review: unit 37
+intro | مراجعة النوم والتوتّر والتغذية، والنصائح، و -아야겠다 و -는 편이다 و -지 않으면 안 되다 و -(으)ㄴ 채로. | Review of sleep, stress and food, giving advice, -아야겠다, -는 편이다, -지 않으면 안 되다 and -(으)ㄴ 채로.
+sum | راجعنا الوحدة 37. التالي: الإعلام والأخبار، وأسلوب الكتابة 한다체. | Unit 37 reviewed. Next: the media and the news, and the written style 한다체.
+words
+# 오늘은 푹 쉬어야겠어요 | عليّ أن أرتاح اليوم | I need a good rest today
+rule | -아야겠다 عزم يولد الآن، و -지 않으면 안 되다 واجب قوي. | -아야겠다 is a resolve formed now, -지 않으면 안 되다 a strong must.
+rule | -는 편이다 وصف معتدل، و -(으)ㄴ 채로 حال باقية. | -는 편이다 is a mild description, -(으)ㄴ 채로 a state left as it was.
+- 요즘 잠이 안 와요. | لا يأتيني النوم هذه الأيام. | I can't sleep these days.
+- 좀 쉬는 게 어때요? | ما رأيك أن ترتاح قليلًا؟ | Why don't you rest a little?
+- 저는 적게 먹는 편이에요. | آكل قليلًا في العادة. | I tend to eat little.
+- 불을 켠 채로 잤어요. | نمت والنور مضاء. | I slept with the light on.
+> 건강을 위해서 식습관을 바꿔야겠어요. | عليّ أن أغيّر عادات أكلي من أجل صحتي. | For my health I'd better change my eating habits.
+> 저는 스트레스를 잘 받지 않는 편이에요. | لا أتوتّر بسهولة في العادة. | I don't tend to get stressed easily.
+? 이가 계속 아프네요. 내일 치과에 ___. | 가야겠어요 / 갔야겠어요 / 간 편이에요 | عزم الآن: -아야겠어요. | A resolve formed now: -아야겠어요.
+? 우리 딸은 또래보다 키가 ___ 편이에요. | 작은 / 작는 / 작고 | صفة: -(으)ㄴ 편이다. | An adjective: -(으)ㄴ 편이다.
+? 양말을 신은 ___ 바다에 들어갔어요. | 채로 / 편으로 / 뿐으로 | بقي لابسًا جوربه: -(으)ㄴ 채로. | He still had his socks on: -(으)ㄴ 채로.
+? 병이 심해서 바로 치료하지 ___ 안 돼요. | 않으면 / 않아도 / 않으려고 | واجب قوي: -지 않으면 안 돼요. | A strong must: -지 않으면 안 돼요.
+? 밤에 잠을 못 자는 병은 ___이에요. | 불면증 / 단백질 / 휴식 | الأرق: 불면증. | Insomnia: 불면증.
+? 한 가지만 먹지 말고 ___ 드세요. | 골고루 / 억지로 / 급하게 | من كل الأنواع: 골고루. | A bit of everything: 골고루.
+? 손을 잘 씻으면 여러 가지 병을 ___ 수 있어요. | 예방할 / 지칠 / 소화될 | نقي أنفسنا من المرض: 예방하다. | To keep illness away: 예방하다.
+? – 요즘 일이 많아서 너무 지쳤어요. – 며칠 푹 쉬어 보는 게 ___? | 어때요 / 있어요 / 뭐예요 | اقتراح لطيف: -는 게 어때요? | A gentle suggestion: -는 게 어때요?

@@ -67,11 +67,11 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
+import { withoutKorean } from "@/lib/korean";
 import { ReadText, SoundLine, SoundSwitch, useWordSound, WordSounds } from "../WordSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
-import { canSay } from "@/lib/voice/device-voice";
-import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
+import { prepareWord, sayWord, stopWordVoice, wordsHeard } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
 import "./path-words-page.css";
@@ -113,6 +113,8 @@ function meaningLang(): "ar" | "en" {
 function meaningDir(): "rtl" | "ltr" {
   return meaningLang() === "ar" ? "rtl" : "ltr";
 }
+/** A meaning inside a question: a Korean verb's dictionary form beside it would give the word away. */
+const askedMeaning = (word: StopWord): string => withoutKorean(word.meaning);
 
 function message(error: unknown) {
   return error && typeof error === "object" && "message" in error
@@ -237,7 +239,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   useEffect(() => {
     if (!language) return;
     let here = true;
-    void canSay(language).then((can) => here && setVoiced(can));
+    void wordsHeard(language).then((can) => here && setVoiced(can));
     return () => {
       here = false;
     };
@@ -740,19 +742,28 @@ function VoiceButton({
   big?: boolean;
 }) {
   const [on, setOn] = useState(false);
+  const [making, setMaking] = useState(false);
   if (!useContext(Voiced)) return null;
   return (
     <button
       type="button"
       className={`pwp-say${big ? " pwp-say-big" : ""}${slow ? " pwp-say-slow" : ""}`}
       data-on={on ? "" : undefined}
+      aria-busy={making || undefined}
       aria-label={label}
       title={label}
       onClick={() => {
         unlockSound();
         setOn(true);
-        window.setTimeout(() => setOn(false), 900);
-        void sayWord(text, language, { asked: true, slow });
+        const off = () => window.setTimeout(() => setOn(false), 900);
+        // It beats until the sound starts: a word that an admin added is made on the device first.
+        const beat = window.setTimeout(() => setMaking(true), 400);
+        const started = () => {
+          window.clearTimeout(beat);
+          setMaking(false);
+          off();
+        };
+        void sayWord(text, language, { asked: true, slow, onStart: started }).finally(started);
       }}
     >
       {slow ? (
@@ -765,20 +776,16 @@ function VoiceButton({
   );
 }
 
-/** Said once, on the first card, where the device has no voice for the language. */
+/** Said once, on the first card, where the device has no voice for the language (Japanese and Korean ask). */
 function NoVoiceNote({ language, t }: { language: string; t: Copy }) {
   if (useContext(Voiced)) return null;
+  const [english, arabic] = language === "ko" ? ["Korean", "كوري"] : ["Japanese", "ياباني"];
   return (
     <p className="pwp-novoice">
-      {language === "ja"
-        ? t(
-            "This device has no Japanese voice. You can add one in its settings, under speech or text-to-speech.",
-            "جهازك ما فيه صوت ياباني. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.",
-          )
-        : t(
-            "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
-            "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
-          )}
+      {t(
+        `This device has no ${english} voice. You can add one in its settings, under speech or text-to-speech.`,
+        `جهازك ما فيه صوت ${arabic}. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.`,
+      )}
     </p>
   );
 }
@@ -1140,7 +1147,11 @@ function Choice({
 
   const meaningOptions = step.type === "meaning";
   const optionText = (i: number) =>
-    meaningOptions ? words[i].meaning : step.type === "blank" ? words[i].word : shown(words[i]);
+    meaningOptions
+      ? askedMeaning(words[i])
+      : step.type === "blank"
+        ? words[i].word
+        : shown(words[i]);
   const right = words[step.word];
 
   return (
@@ -1181,7 +1192,7 @@ function Choice({
               </span>
             )}
             <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
-              {word.meaning}
+              {askedMeaning(word)}
             </span>
           </div>
         </>
@@ -1234,7 +1245,11 @@ function Choice({
             onNext={onNext}
             answer={
               <span dir="auto">
-                {meaningOptions ? right.meaning : step.type === "blank" ? right.word : shown(right)}
+                {meaningOptions
+                  ? askedMeaning(right)
+                  : step.type === "blank"
+                    ? right.word
+                    : shown(right)}
               </span>
             }
             extra={
@@ -1702,7 +1717,7 @@ function Match({
               onClick={() => pickMeaning(i)}
             >
               {words[i].emoji && <span aria-hidden="true">{words[i].emoji} </span>}
-              {words[i].meaning}
+              {askedMeaning(words[i])}
             </button>
           ))}
         </div>
@@ -1778,7 +1793,7 @@ function Letters({
           </span>
         )}
         <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
-          {word.meaning}
+          {askedMeaning(word)}
         </span>
         <SayButton word={word} language={language} t={t} />
       </div>

@@ -19,6 +19,7 @@ import {
 } from "@/lib/study/study-practice";
 import type { StudyLessonData } from "@/lib/study/study-types";
 import { PhraseDialog } from "@/components/rita/PhraseDialog";
+import { fetchEarly } from "@/lib/voice/maker";
 import { MAX_CONTEXT_CHARS, resolveSelection } from "@/lib/study/study-resolve";
 import { MAX_TABLE_CHARS, MAX_TABLE_PIECES } from "@/lib/study/study-limits";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
@@ -141,7 +142,7 @@ export function StudyPage({
     (learner === "en" && stored.content_en ? lesson.title : lesson.title_ar || lesson.title) ||
     guide.title;
 
-  // Armenian and Japanese lessons: how the words are said.
+  // Armenian, Japanese and Korean lessons: how the words are said.
   const said = useWordSound(lesson.title, lesson.language);
 
   const sections = useMemo(
@@ -219,6 +220,7 @@ export function StudyPage({
   useEffect(() => setSound(soundOn()), []);
   // Wake the sound on the first touch anywhere (and after every tab switch), before it is needed.
   useEffect(() => installSoundUnlock(), []);
+  useEffect(() => fetchEarly(lesson.language), [lesson.language]);
 
   const selected = useMemo(() => {
     if (!selection) return null;

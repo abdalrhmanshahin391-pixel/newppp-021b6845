@@ -1,0 +1,214 @@
+@unit 56 | الهجرة والهوية | Migration and identity
+
+@words W1 | الهجرة | Migration
+이민 | هجرة | immigration, emigration | 삼촌 가족은 캐나다로 이민을 갔어요. | هاجرت عائلة عمّي إلى كندا. | My uncle's family emigrated to Canada. | 🧳
+이민자 | مهاجر | immigrant | 이 동네에는 여러 나라에서 온 이민자가 많아요. | في هذا الحي مهاجرون كثيرون من بلدان مختلفة. | There are many immigrants from different countries in this area. | 👥
+이중 국적 | جنسية مزدوجة | dual nationality | 이중 국적에 대한 법은 나라마다 달라요. | قوانين الجنسية المزدوجة تختلف من بلد إلى بلد. | The laws on dual nationality differ from country to country. | 🛂
+국적 | جنسية | nationality | 제 국적은 요르단이에요. | جنسيتي أردنية. | My nationality is Jordanian. | 🪪
+영주권 | إقامة دائمة | permanent residency | 칼리드 씨는 작년에 영주권을 받았어요. | حصل خالد على الإقامة الدائمة في السنة الماضية. | Khalid was given permanent residency last year. | 🏡
+유학생 | طالب يدرس في الخارج | student studying abroad | 우리 학교에는 아랍 유학생이 스무 명 있어요. | في جامعتنا عشرون طالبًا عربيًا. | There are twenty Arab students from abroad at our school. | 🎓
+체류 기간 | مدة الإقامة | length of stay | 체류 기간이 끝나기 전에 연장하세요. | مدّد إقامتك قبل أن تنتهي مدتها. | Extend your stay before it runs out. | 📅
+타향 | بلد الغربة | a place far from home | 타향에서 고향 친구를 만나면 정말 반가워요. | لقاء صديق من بلدك في الغربة فرح كبير. | It's a real joy to meet a friend from home in a strange place. | 🌆
+향수병 | حنين موجع إلى الوطن | homesickness | 첫겨울에는 향수병 때문에 많이 울었어요. | بكيت كثيرًا في شتائي الأول من الحنين إلى الوطن. | In my first winter I cried a lot from homesickness. | 😢
+언어 장벽 | حاجز اللغة | language barrier | 처음에는 언어 장벽이 가장 힘들었어요. | كان حاجز اللغة أصعب شيء في البداية. | At first the language barrier was the hardest thing. | 🧱
+이주해요 | ينتقل للعيش في مكان آخر (이주하다) | migrate, move (이주하다) | 많은 사람이 일을 찾아서 도시로 이주해요. | ينتقل كثيرون إلى المدينة بحثًا عن عمل. | Many people move to the city in search of work. | 🚚
+정착해요 | يستقرّ في مكان (정착하다) | settle down (정착하다) | 어떤 유학생들은 졸업 후에 한국에 정착해요. | يستقرّ بعض الطلاب في كوريا بعد التخرج. | Some international students settle in Korea after graduating. | ⚓
+* 부모님은 삼십 년 전에 {이민}을 오셨어요. | هاجر والداي إلى هنا قبل ثلاثين سنة. | My parents immigrated thirty years ago.
+* {비자} 신청에 필요한 서류를 준비하고 있어요. | أجهّز الأوراق المطلوبة لطلب التأشيرة. | I'm preparing the documents for my visa application.
+* 이 식당은 {유학생}에게 인기가 많아요. | هذا المطعم محبوب عند الطلاب المغتربين. | This restaurant is popular with students from abroad.
+* 우리 가족은 이 도시에 {정착한} 지 오래됐어요. | استقرّت عائلتي في هذه المدينة منذ زمن طويل. | It is a long time since my family settled in this city.
+* 어머니 음식을 생각하면 {향수병}이 심해져요. | يشتدّ حنيني إلى الوطن حين أفكر في طبخ أمي. | My homesickness gets worse when I think of my mother's cooking.
+* 웃음에는 {언어 장벽}이 없다고 생각해요. | أظن أن الضحك لا يعرف حاجز اللغة. | I think there is no language barrier in laughter.
+
+@lesson S1 | 삶의 변화 말하기 | نحكي عن تغيّر حياتنا | Talking about changes in life
+intro | منذ متى أنت هنا؟ ما أصعب شيء كان؟ وبماذا تغيّرت؟ أسئلة يسمعها كل مغترب، ونتعلّم أن نجيب عنها بصدق ووضوح. | How long have you been here? What was hardest? How have you changed? Everyone who lives abroad hears these; we learn to answer clearly and honestly.
+sum | نقيس الزمن: 한국에 온 지 3년이 됐어요. ونصف التغيّر: 처음에는 …았는데 지금은… | Measure time: 한국에 온 지 3년이 됐어요. Describe the change: 처음에는 …았는데 지금은…
+# 한국에 온 지 3년이 됐어요 | مضت ثلاث سنوات منذ جئت | It's three years since I came
+rule | -(으)ㄴ 지 + مدة + 되다 = مضت مدة منذ: 온 지 3년이 됐어요. | -(으)ㄴ 지 + a length of time + 되다 = it is so long since: 온 지 3년이 됐어요.
+rule | هذه 지 للزمن وقبلها فراغ، أما 지 في 왜 왔는지 فملتصقة. | This 지 of time has a space before it; the 지 of 왜 왔는지 is written on.
+rule | نذكر سبب المجيء: 공부하러 왔다가 일하게 됐어요. | Say why you came: 공부하러 왔다가 일하게 됐어요 = I came to study and ended up working.
+- 온 지 얼마나 됐어요? | منذ متى جئت؟ | How long is it since you came?
+- 벌써 3년이 됐어요. | مضت ثلاث سنوات بهذه السرعة. | It's three years already.
+- 온 지 얼마 안 됐어요. | جئت منذ مدة قصيرة. | I came only recently.
+- 어떻게 오게 됐어요? | كيف حدث أن جئت؟ | How did you come to be here?
+- 공부하러 왔다가 | جئت للدراسة ثم… | I came to study, and then…
+> 한국어를 배운 지 벌써 2년이 됐어요. | مضت سنتان منذ بدأت أتعلّم الكورية. | It's two years already since I began learning Korean.
+> 저는 공부하러 왔다가 여기에서 일하게 됐어요. | جئت للدراسة ثم صرت أعمل هنا. | I came to study and ended up working here.
+? 서울에 ___ 지 5년이 됐어요. | 온 / 오는 / 올 | مضت مدة منذ حدث: -(으)ㄴ 지. | Time since an event: -(으)ㄴ 지.
+? 이 회사에서 일한 ___ 얼마나 됐어요? | 지 / 데 / 때 | المدة: -(으)ㄴ 지 얼마나 됐어요? | The length of time: -(으)ㄴ 지 얼마나 됐어요?
+? 온 지 얼마 안 ___. 아직 길을 잘 몰라요. | 됐어요 / 갔어요 / 있어요 | المدة مع 되다: 얼마 안 됐어요. | Time goes with 되다: 얼마 안 됐어요.
+? 여행하러 ___ 이 도시가 좋아서 살게 됐어요. | 왔다가 / 오려고 / 오느라고 | جاء لغرض ثم تغيّر الأمر: -았/었다가. | Came for one thing, then it changed: -았/었다가.
+? – 한국에는 어떻게 오게 ___? – 장학금을 받았어요. | 됐어요 / 했어요 / 봤어요 | كيف آل الأمر إلى هذا: -게 되다. | How things came about: -게 되다.
+? 고향을 떠난 지 10년___ 넘었어요. | 이 / 에 / 에서 | المدة هي الفاعل: 10년이 넘다. | The length of time is the subject: 10년이 넘다.
+# 처음에는, 지금은 | في البداية، والآن | At first, and now
+rule | نقارن بين زمنين: 처음에는 힘들었는데 지금은 괜찮아요. | Compare two times: 처음에는 힘들었는데 지금은 괜찮아요.
+rule | التغيّر التدريجي: 점점 -아/어지다: 점점 익숙해졌어요. | Gradual change: 점점 -아/어지다: 점점 익숙해졌어요.
+rule | 익숙하다 = معتاد، ومعها 에: 매운 음식에 익숙해졌어요. | 익숙하다 = be used to, with 에: 매운 음식에 익숙해졌어요.
+- 처음에는 모든 것이 낯설었어요. | كان كل شيء غريبًا في البداية. | At first everything was strange.
+- 점점 익숙해졌어요. | اعتدت الأمر شيئًا فشيئًا. | I gradually got used to it.
+- 이제는 제2의 고향이에요. | صارت الآن وطني الثاني. | It is my second home now.
+- 가족이 그리울 때도 있어요. | أحيانًا أشتاق إلى أهلي. | There are times when I miss my family.
+- 생각이 넓어졌어요. | اتسع تفكيري. | My outlook has broadened.
+> 처음에는 외로웠는데 지금은 친구가 많아요. | كنت وحيدًا في البداية، أما الآن فأصدقائي كثيرون. | At first I was lonely, but now I have many friends.
+> 저는 이제 한국의 추운 겨울에 익숙해졌어요. | اعتدت الآن شتاء كوريا البارد. | I've got used to Korea's cold winters now.
+? 처음에는 말이 안 통해서 ___ 이제는 농담도 해요. | 힘들었는데 / 힘들어서 / 힘들어야 | نقارن الماضي بالحاضر: -았/었는데. | Comparing then and now: -았/었는데.
+? 이제 혼자 사는 것___ 익숙해요. | 에 / 을 / 의 | معتاد على: 에 익숙하다. | Used to: 에 익숙하다.
+? 시간이 지나면서 ___ 편해졌어요. | 점점 / 갑자기 / 한번 | مع مرور الوقت، أي شيئًا فشيئًا: 점점. | As time went by, so bit by bit: 점점.
+? 여기에서 10년을 살았어요. 이 도시는 저의 제2의 ___이에요. | 고향 / 국적 / 여권 | وطن ثانٍ: 제2의 고향. | A second home: 제2의 고향.
+? 잘 지내지만 가끔 가족이 ___. | 그리워요 / 지겨워요 / 부러워요 | الشوق إلى الأهل: 그립다. | Missing one's family: 그립다.
+? 처음 왔을 때는 모든 것이 ___. 지금은 집처럼 편해요. | 낯설었어요 / 익숙했어요 / 편했어요 | عكس «مريح كالبيت الآن»: 낯설다. | The opposite of “like home now”: 낯설다.
+
+@words W2 | الجذور والانتماء | Roots and belonging
+뿌리 | جذر، أصل | root | 제 뿌리는 요르단의 작은 마을에 있어요. | جذوري في قرية صغيرة في الأردن. | My roots are in a small village in Jordan. | 🌱
+소속감 | شعور بالانتماء | sense of belonging | 합창단에서 처음으로 소속감을 느꼈어요. | شعرت بالانتماء لأول مرة في الكورال. | It was in the choir that I first felt I belonged. | 🫂
+이방인 | غريب، أجنبي بين الناس | stranger, outsider | 두 나라에서 모두 이방인처럼 느껴질 때가 있어요. | أشعر أحيانًا أنني غريب في البلدين. | There are times when I feel like a stranger in both countries. | 🚶
+모국어 | اللغة الأم | mother tongue | 제 모국어는 아랍어예요. | لغتي الأم هي العربية. | My mother tongue is Arabic. | 🗣️
+조상 | أجداد، أسلاف | ancestor | 우리 조상은 바닷가에서 살았어요. | عاش أجدادنا على شاطئ البحر. | Our ancestors lived by the sea. | 🏺
+고국 | الوطن الأم | one's home country | 할머니는 고국의 노래를 자주 부르세요. | كثيرًا ما تغنّي جدتي أغاني وطنها. | Grandma often sings songs of her home country. | 🎶
+족보 | كتاب نسب العائلة | family tree book | 할아버지 방에는 오래된 족보가 있어요. | في غرفة جدي كتاب قديم لنسب العائلة. | There is an old family record in Grandfather's room. | 📖
+제2의 고향 | وطن ثانٍ | second home | 부산은 저에게 제2의 고향이에요. | بوسان وطن ثانٍ لي. | Busan is a second home to me. | 🏘️
+포용해요 | يحتضن الاختلاف ويتقبّله (포용하다) | embrace, be inclusive of (포용하다) | 건강한 사회는 서로 다른 사람들을 포용해요. | المجتمع السليم يحتضن المختلفين. | A healthy society embraces people who differ. | 🤗
+물려받아요 | يرث (물려받다) | inherit (물려받다) | 손자가 할아버지의 가게를 물려받아요. | يرث الحفيد متجر جده. | The grandson takes over his grandfather's shop. | 🎁
+어우러져요 | يمتزج في انسجام (어우러지다) | blend in harmony (어우러지다) | 이 음악에는 동양과 서양이 어우러져요. | يمتزج في هذه الموسيقى الشرق والغرب. | East and West blend in this music. | 🎼
+낯익어요 | مألوف الملامح (낯익다) | look familiar (낯익다) | 저 사람의 얼굴이 왠지 낯익어요. | وجه ذلك الشخص مألوف لي ولا أدري لماذا. | That person's face looks familiar somehow. | 🤔
+* 언어는 우리의 {뿌리}를 기억하게 해요. | اللغة تذكّرنا بجذورنا. | Language makes us remember our roots.
+* 저는 어머니에게서 큰 눈을 {물려받았어요}. | ورثت عن أمي عينيها الكبيرتين. | I inherited my big eyes from my mother.
+* 아이들은 집에서 {모국어}로 이야기해요. | يتكلم الأطفال في البيت بلغتهم الأم. | The children speak their mother tongue at home.
+* 함께 일하면서 조금씩 {소속감}이 생겼어요. | نشأ شعوري بالانتماء شيئًا فشيئًا ونحن نعمل معًا. | A sense of belonging grew little by little as we worked together.
+* 시장에는 여러 나라의 맛이 {어우러져} 있어요. | تمتزج في السوق نكهات بلدان كثيرة. | Flavours of many countries mingle at the market.
+* 새로운 이웃을 {포용하는} 마을이 되고 싶어요. | نريد أن نكون بلدة تحتضن جيرانها الجدد. | We want to be a village that welcomes new neighbours.
+
+@lesson G1 | -(으)ㅁ에도 불구하고·-(으)면서도·-고도 | «رغم أنّ» و«وهو يعلم» و«حتى بعد أن» | “In spite of”, “while”, “even after”
+intro | حياة المهاجر مليئة بالمفارقات: يتعب ويستمر، يفرح ويحنّ. ثلاث صيغ للتعبير عن أمرين متناقضين معًا. | Life abroad is full of contradictions: one is tired yet goes on, happy yet homesick. Here are three ways to say two opposite things together.
+sum | رسمي: 어려움에도 불구하고. وفي وقت واحد: 알면서도. وبعد وقوع الفعل: 듣고도. | Formal: 어려움에도 불구하고. At the same time: 알면서도. After the act: 듣고도.
+# -(으)ㅁ에도 불구하고 | رغم | In spite of
+rule | اسم + 에도 불구하고 = رغم: 비에도 불구하고 많은 사람이 왔다. | Noun + 에도 불구하고 = in spite of: 비에도 불구하고 많은 사람이 왔다.
+rule | نجعل الفعل اسمًا بـ -(으)ㅁ: 어렵다 ← 어려움에도، 노력했다 ← 노력했음에도. | Make a verb a noun with -(으)ㅁ: 어렵다 → 어려움에도, 노력했다 → 노력했음에도.
+rule | أسلوب رسمي. وفي الكلام اليومي نكتفي بـ -는데도: 비가 오는데도. | It is formal. In everyday speech -는데도 is enough: 비가 오는데도.
+- 비에도 불구하고 | رغم المطر | in spite of the rain
+- 어려움에도 불구하고 | رغم الصعوبة | in spite of the difficulty
+- 노력했음에도 불구하고 | رغم أنه بذل جهده | although he had tried hard
+- 그럼에도 불구하고 | ومع ذلك، رغم هذا | nevertheless
+> 추운 날씨에도 불구하고 많은 사람이 모였다. | اجتمع ناس كثيرون رغم الطقس البارد. | Many people gathered in spite of the cold weather.
+> 몸이 아팠음에도 불구하고 그는 끝까지 일했다. | عمل حتى النهاية رغم أنه كان مريضًا. | Although he was ill, he worked to the end.
+? 바쁘신___ 불구하고 와 주셔서 감사합니다. | 데도 / 데를 / 데서 | تعبير رسمي للشكر: 바쁘신데도 불구하고. | A formal thank-you: 바쁘신데도 불구하고.
+? 언어 장벽에도 ___ 그는 친구를 많이 사귀었다. | 불구하고 / 막론하고 / 비롯하여 | «رغم»: 에도 불구하고. | “In spite of”: 에도 불구하고.
+? 여러 번 ___ 불구하고 그는 다시 도전했다. | 실패했음에도 / 실패했음으로 / 실패했음을 | فعل ماضٍ + 음에도 불구하고. | Past verb + 음에도 불구하고.
+? 나이가 많음에도 불구하고 할아버지는 매일 ___. | 운동하신다 / 쉬기만 하신다 / 누워 계신다 | نتوقع العكس مع الكِبر: يمارس الرياضة. | Unexpected at that age: he exercises.
+? 길이 멀다. 그럼___ 불구하고 매년 고향에 간다. | 에도 / 에는 / 에서 | «ومع ذلك»: 그럼에도 불구하고. | “Nevertheless”: 그럼에도 불구하고.
+? 비싼 가격에도 불구하고 이 식당은 늘 손님이 ___. | 많다 / 없다 / 적다 | نتيجة غير متوقعة مع الغلاء: 많다. | Surprising at such prices: 많다.
+# -(으)면서도, -고도 | وهو كذلك، وحتى بعد أن | While, even after
+rule | -(으)면서도 = أمران متناقضان في الوقت نفسه: 알면서도 모르는 척했다. | -(으)면서도 = two opposite things at once: 알면서도 모르는 척했다.
+rule | -고도 = حدث الفعل ثم جاء عكس المتوقّع: 소식을 듣고도 놀라지 않았다. | -고도 = the act was done, then the unexpected: 소식을 듣고도 놀라지 않았다.
+rule | الفاعل واحد في الجزأين. وقبل -고도 لا نضع الماضي: 듣고도، لا 들었고도. | Both parts share one subject. No past before -고도: 듣고도, not 들었고도.
+- 알면서도 말하지 않았다. | كان يعرف ولم يقل. | He knew and yet said nothing.
+- 기쁘면서도 슬펐다. | كنت فرحًا وحزينًا معًا. | I was happy and sad at once.
+- 듣고도 못 들은 척했다. | سمع وتظاهر بأنه لم يسمع. | He heard and pretended not to.
+- 그렇게 자고도 피곤해요? | أما زلت متعبًا بعد كل هذا النوم؟ | Tired even after so much sleep?
+> 고향을 떠나는 날은 설레면서도 무서웠다. | كنت يوم تركت بلدي متحمسًا وخائفًا معًا. | The day I left home I was excited and yet afraid.
+> 그는 큰 상을 받고도 자랑하지 않았다. | نال جائزة كبيرة ومع ذلك لم يتباهَ. | Even after winning a big prize he did not boast.
+? 그 사람은 사실을 ___ 저에게 말해 주지 않았어요. | 알면서도 / 알아서 / 알려고 | يعرف وفي الوقت نفسه يسكت: -(으)면서도. | Knowing and yet silent: -(으)면서도.
+? 밥을 두 그릇이나 ___ 또 배가 고파요? | 먹고도 / 먹었고도 / 먹으려면 | بعد الفعل عكس المتوقّع، وبلا ماضٍ: 먹고도. | After the act, the unexpected; no past: 먹고도.
+? 이 집은 작으면서도 아주 ___. | 편리해요 / 좁아요 / 불편해요 | صفتان متناقضتان: صغير لكنه عملي. | Two opposite qualities: small yet handy.
+? 편지를 다 읽고도 무슨 뜻인지 ___. | 몰랐다 / 이해했다 / 잘 알았다 | بعد القراءة عكس المتوقّع: لم يفهم. | After reading, the unexpected: not understanding.
+? 웃으___ 눈에는 눈물이 있었다. | 면서도 / 고도 / 려고 | حالان في وقت واحد: 웃으면서도. | Two states at once: 웃으면서도.
+? 그는 돈이 ___ 항상 없다고 말해요. | 있으면서도 / 있어서 / 있거나 | عنده مال ويقول العكس: 있으면서도. | He has money yet says the opposite: 있으면서도.
+
+@lesson G2 | 아무리 -아/어도·-다 하더라도 | «مهما» و«حتى إن صحّ أنّ» | “No matter how”, “even supposing”
+intro | «مهما ابتعدت يبقى البيت بيتًا». نتعلّم المبالغة في الشرط بـ 아무리، ثم صيغة أكثر رسمية للافتراض. | “However far you go, home is home.” We push a condition to its limit with 아무리, then learn a more formal way of supposing.
+sum | مهما: 아무리 멀어도 갈게요. وافتراض رسمي: 어렵다 하더라도 포기할 수 없다. | However much: 아무리 멀어도 갈게요. A formal supposition: 어렵다 하더라도 포기할 수 없다.
+# 아무리 -아/어도 | مهما | No matter how
+rule | 아무리 + صفة أو فعل + 아/어도 = مهما كان، لا فرق: 아무리 바빠도 밥은 먹어요. | 아무리 + adjective or verb + 아/어도 = however much, no difference: 아무리 바빠도 밥은 먹어요.
+rule | الجزء الثاني كثيرًا ما يكون نفيًا: 아무리 찾아도 없어요. | The second part is often negative: 아무리 찾아도 없어요.
+rule | مع الاسم (이)라도: 아무리 친구라도 그건 안 돼요. | With a noun (이)라도: 아무리 친구라도 그건 안 돼요.
+- 아무리 바빠도 | مهما كنت مشغولًا | however busy one is
+- 아무리 생각해도 | مهما فكرت | however much I think
+- 아무리 멀어도 괜찮아요. | لا بأس مهما كان بعيدًا. | It's fine, however far it is.
+- 아무리 친구라도 | حتى لو كان صديقًا | even if it is a friend
+> 아무리 설명해도 아무도 믿지 않았어요. | مهما شرحت لم يصدّقني أحد. | However much I explained, nobody believed me.
+> 아무리 피곤해도 매일 가족에게 전화해요. | أتصل بأهلي كل يوم مهما كنت متعبًا. | However tired I am, I call my family every day.
+? 아무리 ___ 열쇠가 안 보여요. | 찾아도 / 찾아서 / 찾으면 | بعد 아무리 تأتي -아/어도. | 아무리 goes with -아/어도.
+? 아무리 비싸도 꼭 필요하면 ___. | 사야 해요 / 안 사요 / 팔아요 | السعر لا يغيّر الحاجة: 사야 해요. | The price doesn't change the need: 사야 해요.
+? ___ 오래 살아도 고향의 맛은 잊을 수 없어요. | 아무리 / 별로 / 결코 | «مهما»: 아무리 … -아/어도. | “However long”: 아무리 … -아/어도.
+? 아무리 어른___ 실수할 때가 있어요. | 이라도 / 이라서 / 이어서 | اسم + (이)라도. | Noun + (이)라도.
+? 아무리 ___ 약속은 지켜야 합니다. | 바빠도 / 바쁘도 / 바빠서 | 바쁘다 تصير 바빠도. | 바쁘다 becomes 바빠도.
+? 아무리 생각해도 그 사람 이름이 ___. | 생각나지 않아요 / 생각나요 / 쉬워요 | الجزء الثاني عكس الجهد: لا أتذكر. | The second part goes against the effort.
+# -다 하더라도 | حتى إن صحّ أنّ | Even supposing that
+rule | -다 하더라도 (= -다고 하더라도) افتراض رسمي: 그 말이 사실이라 하더라도. | -다 하더라도 (= -다고 하더라도) is a formal supposition: 그 말이 사실이라 하더라도.
+rule | صفة وماضٍ + 다 하더라도، فعل + ㄴ/는다، اسم + (이)라. | Adjective or past + 다 하더라도, verb + ㄴ/는다, noun + (이)라.
+rule | قريبة من -더라도، لكنها تسلّم أولًا برأي أو قول ثم تقول إن النتيجة لا تتغيّر. | Close to plain -더라도, but it first grants a claim and then says that the result still stands.
+- 사실이라 하더라도 | حتى إن كان ذلك صحيحًا | even if it is true
+- 늦었다 하더라도 | حتى إن فات الوقت | even if it is late
+- 국적이 다르다 하더라도 | حتى إن اختلفت الجنسية | even if nationalities differ
+- 실패한다 하더라도 | حتى إن فشلنا | even if we fail
+> 말이 서툴다 하더라도 마음은 통할 수 있다. | قد تتواصل القلوب حتى إن كانت اللغة ضعيفة. | Even if the words are clumsy, hearts can meet.
+> 실패한다 하더라도 도전한 것은 후회하지 않겠다. | حتى إن فشلت فلن أندم على المحاولة. | Even if I fail, I won't regret having tried.
+? 그 소문이 사실___ 하더라도 말하지 않는 게 좋겠습니다. | 이라 / 이다 / 인 | اسم + (이)라 하더라도. | Noun + (이)라 하더라도.
+? 돈을 많이 ___ 하더라도 건강을 잃으면 소용이 없다. | 번다 / 벌다 / 벌은 | فعل + ㄴ다: 번다 (تُحذف ㄹ). | Verb + ㄴ다: 번다, with ㄹ dropped.
+? 이미 ___ 하더라도 사과하는 것이 좋습니다. | 늦었다 / 늦는 / 늦고 | ماضٍ + 다 하더라도. | Past + 다 하더라도.
+? 국적이 다르다 하더라도 우리는 ___. | 친구가 될 수 있다 / 친구가 될 수 없다 / 만나면 안 된다 | الاختلاف لا يغيّر النتيجة. | The difference doesn't change the result.
+? 비록 작은 도움이라 ___ 큰 힘이 됩니다. | 하더라도 / 하느라고 / 하거든 | 비록 … -(이)라 하더라도. | 비록 … -(이)라 하더라도.
+? 내일 비가 ___ 하더라도 행사는 열립니다. | 온다 / 오다 / 오는 | فعل بعد حركة: 온다 하더라도. | A verb after a vowel: 온다 하더라도.
+
+@lesson R1 | 읽기: 두 개의 부엌 | قراءة: مطبخان | Reading: Two kitchens
+intro | صورة قلمية لنور من إربد، تعيش في كوريا منذ إحدى عشرة سنة وتدير مطعمًا صغيرًا. إلى أين تنتمي؟ | A portrait of Nur from Irbid, eleven years in Korea, who runs a small restaurant. Where does she belong?
+sum | لم تختر نور بين بلدين، بل جمعتهما على مائدة واحدة. والهوية عندها ليست سؤالًا له جواب واحد. | Nur did not choose between two countries but set them on one table. For her, identity is not a question with a single answer.
+# 마늘과 레몬 | الثوم والليمون | Garlic and lemon
+rule | انتبه إلى المفارقات: -(으)면서도 و 에도 불구하고 و 아무리 -아도. | Watch the contradictions: -(으)면서도, 에도 불구하고 and 아무리 -아도.
+- 떠나온 곳 | المكان الذي جئنا منه | the place one has left
+- 향신료 | توابل | spices
+- 단골손님 | زبون دائم | regular customer
+- 고르다 | يختار | to choose
+> 이르비드에서 온 누르 씨가 한국에 산 지 11년이 됐다. 처음 1년은 향수병으로 매일 울었다. | مضت إحدى عشرة سنة على عيش نور، من إربد، في كوريا. بكت كل يوم في سنتها الأولى من الحنين. | Nur from Irbid has lived in Korea for eleven years. In her first year she cried daily.
+> 아무리 열심히 만들어도 고향의 맛이 나지 않았다. 필요한 향신료를 구할 수 없었기 때문이다. | مهما اجتهدت لم يخرج طعم بلدها، لأنها لم تجد التوابل اللازمة. | However hard she tried, it never tasted of home, for she couldn't find the spices.
+> 언어 장벽에도 불구하고 누르 씨는 시장에 매일 갔다. 상인들은 나물 이름을 하나씩 가르쳐 주었다. | رغم حاجز اللغة كانت تذهب إلى السوق كل يوم، وعلّمها الباعة أسماء الأعشاب واحدًا واحدًا. | In spite of the language barrier she went to market daily; traders taught her the greens.
+> 5년 전 그녀는 작은 할랄 식당을 열었다. 단골손님이 가장 좋아하는 음식은 레몬을 넣은 나물이다. | قبل خمس سنوات فتحت مطعمًا حلالًا صغيرًا. وأحبّ طبق إلى زبائنها خضار كورية بالليمون. | Five years ago she opened a small halal restaurant. The favourite: greens with lemon.
+> “고향에 가면 기쁘면서도 며칠 뒤에는 서울이 그리워요. 예전에는 그게 슬펐어요.” | «حين أزور بلدي أفرح، ثم أشتاق إلى سول بعد أيام. كان هذا يحزنني قديمًا». | “Back home I'm happy, yet in a few days I miss Seoul. That used to make me sad.”
+> “지금은 하나를 고르지 않아요. 뿌리가 둘이면 나무는 더 튼튼하잖아요.” | «الآن لا أختار واحدًا. فالشجرة ذات الجذرين أقوى، أليس كذلك؟». | “Now I don't choose one. A tree with two roots is stronger, isn't it?”
+? 누르 씨는 한국에서 ___ 동안 살았다. | 11년 / 5년 / 1년 | في النص: 한국에 산 지 11년이 됐다. | In the text: 한국에 산 지 11년이 됐다.
+? 고향의 맛이 나지 않은 이유는 ___가 없었기 때문이다. | 향신료 / 친구 / 비자 | في النص: 향신료를 구할 수 없었다. | In the text: 향신료를 구할 수 없었다.
+? 나물 이름을 가르쳐 준 사람은 ___이다. | 시장 상인들 / 학교 선생님들 / 단골손님들 | في النص: 상인들은 나물 이름을 가르쳐 주었다. | In the text: 상인들은 나물 이름을 가르쳐 주었다.
+? 단골손님이 가장 좋아하는 음식에는 ___이 들어간다. | 레몬 / 설탕 / 얼음 | في النص: 레몬을 넣은 나물. | In the text: 레몬을 넣은 나물.
+? 누르 씨는 고향에 가면 며칠 뒤에 ___. | 서울이 그립다 / 식당을 연다 / 매일 운다 | في النص: 며칠 뒤에는 서울이 그리워요. | In the text: 며칠 뒤에는 서울이 그리워요.
+? “뿌리가 둘”이라는 말은 “___”는 뜻이다. | 두 나라에 모두 속한다 / 나무를 두 그루 심었다 / 식당이 두 개 있다 | الجذران صورة لبلدين تنتمي إليهما. | The two roots are the two countries she belongs to.
+# 말의 뿌리: 이·향·착·족 | جذور الكلمات | Word roots
+rule | 이 هنا = ينتقل: 이민، 이사، 이동. وليست الرقم اثنين. | 이 here = move: 이민, 이사, 이동. It is not the number two.
+rule | 향 = بلد المنشأ: 고향، 타향، 향수병. أما 향 في 향기 فمعناه «رائحة». | 향 = home place: 고향, 타향, 향수병. The 향 of 향기 is another one, “scent”.
+= 이 | ينتقل: 이민، 이사 | move, shift: 이민, 이사
+= 향 | بلد المنشأ: 고향، 타향 | home place: 고향, 타향
+= 착 | يصل، يلتصق: 도착، 정착 | arrive, stick: 도착, 정착
+= 족 | عائلة، قوم: 가족، 민족 | clan, people: 가족, 민족
+- 이동 | تنقّل، انتقال | movement
+- 귀향 | العودة إلى مسقط الرأس | going back to one's home town
+- 애착 | تعلّق عاطفي | attachment, fondness
+- 민족 | قوم، شعب ذو أصل واحد | a people, ethnic group
+> 저는 이 오래된 집에 애착이 있어요. | أنا متعلّق بهذا البيت القديم. | I am attached to this old house.
+> 명절에는 귀향하는 차가 많아서 길이 막혀요. | يزدحم الطريق في العيد بسيارات العائدين إلى بلداتهم. | On feast days the roads are full of cars going home.
+? 추석에는 ___하는 사람들로 기차역이 붐벼요. | 귀향 / 애착 / 민족 | العودة إلى مسقط الرأس في العيد: 귀향. | Going back home for the feast: 귀향.
+? 할머니가 주신 시계라서 ___이 커요. | 애착 / 이동 / 귀향 | تعلّق عاطفي بشيء: 애착. | Fondness for a thing: 애착.
+? “이사”와 “이민”의 “이”는 ___는 뜻이에요. | 옮긴다 / 돕는다 / 다르다 | 이 = ينتقل. | 이 = move.
+? “고향”의 “향”과 뜻이 다른 것은 “___”의 “향”이에요. | 향기 / 타향 / 귀향 | 향 في 향기 = رائحة. | 향 in 향기 = scent.
+? 버스로 ___하는 동안 음악을 들었어요. | 이동 / 정착 / 애착 | الانتقال بالحافلة: 이동. | Going from place to place: 이동.
+? “도착”과 “정착”에 모두 있는 글자는 “___”이에요. | 착 / 도 / 정 | الجذر المشترك 착. | The shared root is 착.
+
+@lesson Q1 | 56과 복습 | مراجعة الوحدة 56 | Review: unit 56
+intro | مراجعة كلمات الهجرة والجذور، والحديث عن التغيّر، وصيغ «رغم» و«مهما» و«حتى إن». | Review of the words for migration and roots, of telling how life changed, and of “in spite of”, “however” and “even supposing”.
+sum | راجعنا الوحدة 56. التالي: التعليم والمستقبل، والنصح غير المباشر، و«لا بد أن». | Unit 56 reviewed. Next: education and the future, passing on advice, and “things are bound to”.
+words
+# 아무리 멀어도 고향은 고향 | الوطن وطن مهما ابتعد | However far, home is home
+rule | رغم: 에도 불구하고 (رسمي)، -(으)면서도 (معًا)، -고도 (بعد الفعل). | In spite of: 에도 불구하고 (formal), -(으)면서도 (at once), -고도 (after the act).
+rule | مهما: 아무리 -아/어도. افتراض: -다 하더라도. | However: 아무리 -아/어도. Supposing: -다 하더라도.
+- 온 지 얼마나 됐어요? | منذ متى جئت؟ | How long is it since you came?
+- 점점 익숙해졌어요. | اعتدت الأمر شيئًا فشيئًا. | I gradually got used to it.
+- 그럼에도 불구하고 | ومع ذلك | nevertheless
+- 아무리 생각해도 | مهما فكرت | however much I think
+> 저는 낯선 도시에서도 외롭지 않았어요. | لم أشعر بالوحدة حتى في مدينة غريبة. | Even in a strange city I wasn't lonely.
+> 그는 힘들면서도 항상 웃었어요. | كان يبتسم دائمًا وهو متعب. | He was having a hard time, yet always smiled.
+? 이 마을에 산 ___ 벌써 20년이 됐어요. | 지 / 때 / 데 | مضت مدة منذ: -(으)ㄴ 지. | So long since: -(으)ㄴ 지.
+? 많은 반대___ 불구하고 그는 이민을 결정했다. | 에도 / 에는 / 에서 | «رغم»: 에도 불구하고. | “In spite of”: 에도 불구하고.
+? 답을 ___ 모른다고 했어요. | 알면서도 / 알아서 / 알거나 | يعرف ويقول العكس: 알면서도. | Knowing yet saying otherwise: 알면서도.
+? 아무리 힘들___ 웃으면서 일해요. | 어도 / 어서 / 으니까 | 아무리 مع -아/어도. | 아무리 goes with -아/어도.
+? 그 이야기가 사실이라 ___ 저는 걱정하지 않습니다. | 하더라도 / 하자마자 / 하느라고 | افتراض: -(이)라 하더라도. | A supposition: -(이)라 하더라도.
+? 태어나서 처음 배운 말을 ___라고 해요. | 모국어 / 외국어 / 사투리 | أول لغة نتعلمها: 모국어. | The first language we learn: 모국어.
+? 여행을 하다가 이 섬이 좋아서 여기에 ___. | 정착했어요 / 포용했어요 / 물려받았어요 | استقرّ في الجزيرة: 정착하다. | Settling on the island: 정착하다.
+? 처음 만났는데 얼굴이 왠지 ___. 어디에서 봤을까요? | 낯익어요 / 낯설어요 / 쓸쓸해요 | نظن أننا رأيناه من قبل: 낯익다. | We think we've seen the face before: 낯익다.

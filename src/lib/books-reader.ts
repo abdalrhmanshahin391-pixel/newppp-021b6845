@@ -5,9 +5,10 @@
 // on the page as parts of the page's width and height (0 to 1), so the reader can lay the words over
 // the picture at any size. The page's text is those pieces in the same order, which is also the
 // order the browser reads them back when the reader selects across several of them.
-import { countWords } from "./japanese.ts";
+import { countWords, WORD_GAP } from "./japanese.ts";
 import { MAX_SELECTION_CHARS } from "./study/study-limits.ts";
 import type { SelectionKind } from "./study/study-actions.ts";
+import { hasJapanese, japaneseWords, joinJapaneseLines } from "./book-japanese.ts";
 
 /** [text, left, top, width, height]; the four numbers are parts of the page (0 to 1). */
 export type PageRun = [string, number, number, number, number];
@@ -152,7 +153,7 @@ export function pageQuote(
   if (at < 0) return null;
   const start = positions[at];
   const end = positions[at + wanted.length - 1] + 1;
-  const quote = pageText.slice(start, end).replace(/\s+/g, " ").trim();
+  const quote = joinJapaneseLines(pageText.slice(start, end)).replace(/\s+/g, " ").trim();
   const room = Math.max(0, maxContext - quote.length);
   // Half the room before the selection and the rest after; room one side does not use goes to the other.
   const span = end - start + room;
@@ -163,18 +164,19 @@ export function pageQuote(
 }
 
 const LETTER = /\p{L}/u;
-/** Letters of the languages learned here: Latin, Armenian and Japanese. */
-const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/;
+/** Letters of the languages learned here: Latin and Armenian, and Japanese kana and kanji. */
+const LEARNED = /[A-Za-zÀ-ÿԱ-և\u3005\u3041-\u30ff\u3400-\u4dbf\u4e00-\u9fff]/;
 
 /** What kind of piece of a page the reader selected (decides which circle actions fit). */
 export function bookSelectionKind(exact: string): SelectionKind {
   const text = exact.replace(/\s+/g, " ").trim();
   if (!text || !LETTER.test(text)) return "non_text";
   if (text.length > MAX_SELECTION_CHARS) return "too_long";
-  if (!LATIN.test(text)) return "arabic_only";
-  const words = countWords(text);
+  if (!LEARNED.test(text)) return "arabic_only";
+  const words =
+    hasJapanese(text) && !text.includes(WORD_GAP) ? japaneseWords(text).length : countWords(text);
   if (words <= 1) return "word";
-  if (words <= 6 && !/[.!?؟։。？！]["'”’)»」』]?$/.test(text)) return "phrase";
+  if (words <= 6 && !/[.!?؟։。！？]["'”’)»」』）]?$/.test(text)) return "phrase";
   return "sentence";
 }
 
@@ -192,7 +194,7 @@ export const MAX_CARDS_CHARS = 1500;
 
 export function canMakeCards(exact: string): boolean {
   const text = exact.replace(/\s+/g, " ").trim();
-  return Boolean(text) && LATIN.test(text) && text.length <= MAX_CARDS_CHARS;
+  return Boolean(text) && LEARNED.test(text) && text.length <= MAX_CARDS_CHARS;
 }
 
 export function canTranslate(exact: string): boolean {

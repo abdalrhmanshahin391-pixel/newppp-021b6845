@@ -1,0 +1,218 @@
+@unit 9 | البيت | The house
+
+@words W1 | الغرف والبناية | Rooms and the building
+집 | بيت | house, home | 우리 집은 학교 앞에 있어요. | بيتنا أمام المدرسة. | Our house is in front of the school. | 🏠
+방 | غرفة | room | 제 방은 아주 작아요. | غرفتي صغيرة جدًا. | My room is very small. | 🚪
+거실 | غرفة الجلوس | living room | 우리 가족은 거실에서 텔레비전을 봐요. | تشاهد عائلتي التلفاز في غرفة الجلوس. | My family watches television in the living room. | 🛋️
+부엌 | مطبخ | kitchen | 오빠는 지금 부엌에 있어요. | أخي الأكبر في المطبخ الآن. | My older brother is in the kitchen now. | 🍳
+화장실 | مرحاض، حمّام | toilet, bathroom | 화장실은 이 층에 있어요. | المرحاض في الطابق الثاني. | The toilet is on the second floor. | 🚻
+현관 | مدخل البيت | entrance hall | 우산은 현관에 있어요. | المظلة عند مدخل البيت. | The umbrella is in the entrance hall. | 👞
+엘리베이터 | مصعد | lift, elevator | 이 건물은 엘리베이터가 없어요. | لا مصعد في هذه البناية. | This building has no lift. | 🛗
+지하 | قبو، طابق تحت الأرض | basement | 세탁기는 지하에 있어요. | الغسّالة في القبو. | The washing machine is in the basement. | 🔦
+층 | طابق | floor, storey | 우리 회사는 십 층에 있어요. | شركتنا في الطابق العاشر. | Our office is on the tenth floor. | 🏢
+아파트 | شقة في بناية سكنية | flat, apartment block | 서울에는 아파트가 아주 많아요. | الشقق كثيرة جدًا في سيول. | There are a great many apartment blocks in Seoul. | 🏙️
+복도 | ممرّ، رواق | corridor | 이 복도 끝에 교실이 있어요. | في آخر هذا الممرّ صفّ. | There is a classroom at the end of this corridor. | 🚶
+마당 | فناء البيت، حوش | yard | 할머니 집에는 마당이 있어요. | لبيت جدتي فناء. | My grandmother's house has a yard. | 🌳
+* 우리 집은 {방}이 세 개 있어요. | في بيتنا ثلاث غرف. | There are three rooms in our house.
+* {거실}에 큰 창문이 있어요. | في غرفة الجلوس نافذة كبيرة. | There is a big window in the living room.
+* 저는 {아파트} 오 층에 살아요. | أسكن في الطابق الخامس من البناية. | I live on the fifth floor of an apartment block.
+* 저기요, {화장실}이 어디예요? | عفوًا، أين المرحاض؟ | Excuse me, where is the toilet?
+* 어머니는 {부엌}에서 요리를 해요. | أمي تطبخ في المطبخ. | My mother is cooking in the kitchen.
+* 고양이가 {마당}에서 자요. | القطة نائمة في الفناء. | The cat is sleeping in the yard.
+
+@lesson S1 | 우리 집 | بيتنا | Our house
+intro | نصف بيتنا: كم غرفة فيه، وهل هو واسع أو هادئ؟ ثم نستقبل ضيفًا عند الباب كما يفعل الكوريون. | We describe our home: how many rooms it has, whether it is big or quiet. Then we welcome a guest at the door the Korean way.
+sum | نصف البيت: 방이 세 개 있어요. 아주 넓어요. ونستقبل الضيف: 어서 들어오세요. والحذاء يبقى في 현관. | We describe a home: 방이 세 개 있어요. 아주 넓어요. We welcome a guest: 어서 들어오세요. Shoes stay in the 현관.
+# 집이 어때요? | كيف البيت؟ | What is your home like?
+rule | نعدّ الغرف بـ 개: 방이 두 개 있어요. | Rooms are counted with 개: 방이 두 개 있어요.
+rule | نصف البيت بفعل في آخر الجملة: 우리 집은 조용해요 (هادئ). | Describe it with a word at the end: 우리 집은 조용해요 (it is quiet).
+rule | أزواج مفيدة: 넓어요 واسع – 좁아요 ضيّق، 깨끗해요 نظيف – 더러워요 متّسخ. | Useful pairs: 넓어요 spacious – 좁아요 cramped, 깨끗해요 clean – 더러워요 dirty.
+- 집이 어때요? | كيف بيتك؟ | What is your home like?
+- 방이 두 개 있어요. | فيه غرفتان. | It has two rooms.
+- 거실이 아주 넓어요. | غرفة الجلوس واسعة جدًا. | The living room is very spacious.
+- 부엌이 조금 좁아요. | المطبخ ضيّق قليلًا. | The kitchen is a bit cramped.
+- 정말 조용해요. | هادئ جدًا. | It's really quiet.
+> 우리 아파트는 아주 조용해요. | شقتنا هادئة جدًا. | Our flat is very quiet.
+> 제 방은 작아요. 그런데 깨끗해요. | غرفتي صغيرة، لكنها نظيفة. | My room is small. But it's clean.
+? – 집이 ___? – 아주 조용해요. | 어때요 / 누구예요 / 몇 시예요 | نسأل عن الوصف: 어때요? | We ask what it is like: 어때요?
+? 우리 집은 방이 네 ___ 있어요. | 개 / 명 / 잔 | نعدّ الغرف بـ 개. | Rooms are counted with 개.
+? 거실이 정말 ___. 의자가 스무 개 있어요. | 넓어요 / 좁아요 / 작아요 | يتّسع لعشرين كرسيًا: 넓어요. | Room for twenty chairs: 넓어요.
+? 이 방은 너무 ___. 침대가 안 들어가요. | 좁아요 / 넓어요 / 커요 | السرير لا يدخل، إذن ضيّق: 좁아요. | The bed doesn't fit, so it's cramped: 좁아요.
+? 밤에 버스가 없어요. 사람도 없어요. 아주 ___. | 조용해요 / 비싸요 / 바빠요 | لا حافلات ولا ناس: هادئ، 조용해요. | No buses and no people: quiet, 조용해요.
+? 오빠가 매일 화장실을 청소해요. 그래서 아주 ___. | 깨끗해요 / 더러워요 / 맛있어요 | بعد التنظيف: نظيف، 깨끗해요. | After cleaning: clean, 깨끗해요.
+# 어서 들어오세요 | تفضّل بالدخول | Please come in
+rule | نرحّب بالضيف عند الباب: 어서 들어오세요 (تفضّل بالدخول). | Welcome a guest at the door: 어서 들어오세요 (please come in).
+rule | في البيوت الكورية نخلع الحذاء عند المدخل 현관، مثل كثير من بيوتنا. | In Korean homes you take off your shoes in the 현관, the entrance hall.
+rule | الضيف يمدح البيت: 집이 참 예뻐요 (بيتكم جميل حقًا). | A guest praises the house: 집이 참 예뻐요 (your home is really lovely).
+- 어서 들어오세요. | تفضّل بالدخول. | Please come in.
+- 신발은 여기에 벗으세요. | اخلع حذاءك هنا من فضلك. | Please take off your shoes here.
+- 이쪽으로 오세요. | تفضّل من هنا. | This way, please.
+- 집이 참 예뻐요. | بيتكم جميل حقًا. | Your home is really lovely.
+- 화장실이 어디예요? | أين المرحاض؟ | Where is the toilet?
+> 사라 씨, 여기 소파에 앉으세요. | تفضّلي بالجلوس على الأريكة هنا يا سارة. | Sara, please sit here on the sofa.
+> 거실이 정말 넓어요. 아주 예뻐요. | غرفة الجلوس واسعة وجميلة جدًا. | The living room is really spacious. It's lovely.
+? 친구가 우리 집에 와요. “어서 ___.” | 들어오세요 / 계세요 / 주무세요 | نرحّب بالضيف: 어서 들어오세요. | We welcome a guest: 어서 들어오세요.
+? 여기는 현관이에요. 신발은 여기에 ___. | 벗으세요 / 드세요 / 읽으세요 | نخلع الحذاء عند المدخل: 벗으세요. | We take off our shoes in the hall: 벗으세요.
+? 의자가 있어요. 여기 ___. | 앉으세요 / 벗으세요 / 마시세요 | على الكرسي نجلس: 앉으세요. | On a chair we sit: 앉으세요.
+? – 화장실이 ___예요? – 저기예요. | 어디 / 누구 / 얼마 | نسأل عن المكان: 어디예요? | We ask for a place: 어디예요?
+? – 집이 참 예뻐요. – ___. | 감사합니다 / 죄송합니다 / 안녕히 가세요 | نردّ على المدح بالشكر. | We answer praise with thanks.
+? 홍차하고 케이크예요. 맛있게 ___. | 드세요 / 벗으세요 / 가세요 | نقدّم للضيف: 맛있게 드세요. | We serve a guest: 맛있게 드세요.
+
+@words W2 | الأثاث والأجهزة | Furniture and appliances
+침대 | سرير | bed | 제 침대는 창문 옆에 있어요. | سريري بجانب النافذة. | My bed is next to the window. | 🛏️
+소파 | أريكة، كنبة | sofa | 고양이가 소파 위에서 자요. | القطة نائمة على الأريكة. | The cat is sleeping on the sofa. | 🛋️
+식탁 | طاولة الطعام | dining table | 식탁 위에 과일이 있어요. | على طاولة الطعام فاكهة. | There is fruit on the dining table. | 🍽️
+옷장 | خزانة ملابس | wardrobe | 옷장 안에 옷이 많아요. | في الخزانة ملابس كثيرة. | There are a lot of clothes in the wardrobe. | 👗
+책장 | رفّ كتب، خزانة كتب | bookcase | 책장에 한국어 책이 있어요. | على رفّ الكتب كتب كورية. | There are Korean books in the bookcase. | 📚
+냉장고 | ثلاجة | fridge | 우유는 냉장고 안에 있어요. | الحليب في الثلاجة. | The milk is in the fridge. | 🧊
+세탁기 | غسّالة | washing machine | 세탁기는 베란다에 있어요. | الغسّالة في الشرفة. | The washing machine is on the balcony. | 🧺
+텔레비전 | تلفاز | television | 제 방에는 텔레비전이 없어요. | لا تلفاز في غرفتي. | There is no television in my room. | 📺
+에어컨 | مكيّف هواء | air conditioner | 우리 교실에 에어컨이 있어요. | في صفّنا مكيّف هواء. | There is an air conditioner in our classroom. | ❄️
+거울 | مرآة | mirror | 거울은 현관에 있어요. | المرآة عند المدخل. | The mirror is in the entrance hall. | 🪞
+이불 | لحاف، غطاء | quilt, blanket | 이 이불은 정말 따뜻해요. | هذا اللحاف دافئ جدًا. | This quilt is really warm. | 😴
+카펫 | سجادة | carpet, rug | 거실에 파란색 카펫이 있어요. | في غرفة الجلوس سجادة زرقاء. | There is a blue rug in the living room. | 🟦
+* {침대} 옆에 작은 책상이 있어요. | بجانب السرير مكتب صغير. | Next to the bed there is a small desk.
+* 주스는 {냉장고} 안에 있어요. | العصير في الثلاجة. | The juice is in the fridge.
+* 동생은 {소파}에 앉아요. | يجلس أخي الأصغر على الأريكة. | My younger brother sits down on the sofa.
+* 우리 집에는 {에어컨}이 없어요. | لا مكيّف في بيتنا. | There is no air conditioner in our house.
+* {식탁} 아래에 고양이가 있어요. | تحت طاولة الطعام قطة. | There is a cat under the dining table.
+* 이 {옷장}은 너무 커요. | هذه الخزانة كبيرة جدًا. | This wardrobe is too big.
+
+@lesson G1 | 책상 위에 있어요 | أين الأشياء؟ | Where things are
+intro | لنقول أين الشيء نكتب 에 في آخر المكان ثم 있어요. وكلمات مثل «فوق» و«تحت» تأتي بعد الاسم، لا قبله. | To say where something is, write 에 onto the place and end with 있어요. Words like “on” and “under” come after the noun, not before it.
+sum | المكان مع 에 있어요 أو 에 없어요. والترتيب: 책상 위에 (المكتب، فوقه). و 위، 아래، 안، 앞، 뒤، 옆. | A place takes 에 있어요 or 에 없어요. The order is 책상 위에 (desk, on it). And 위, 아래, 안, 앞, 뒤, 옆.
+# 부엌에 있어요 | في المطبخ | It's in the kitchen
+rule | المكان الذي يوجد فيه الشيء يأخذ 에: 부엌에 있어요، 집에 없어요. | The place where something is takes 에: 부엌에 있어요, 집에 없어요.
+rule | نسأل: 어디에 있어요? والجواب: 냉장고는 부엌에 있어요 (الثلاجة في المطبخ). | Ask 어디에 있어요? Answer: 냉장고는 부엌에 있어요 (the fridge is in the kitchen).
+rule | «في الغرفة سرير»: المكان أولًا ثم الشيء مع 이/가: 방에 침대가 있어요. | “There is a bed in the room”: the place first, then the thing with 이/가: 방에 침대가 있어요.
+- 어디에 있어요? | أين هو؟ | Where is it?
+- 거실에 있어요. | هو في غرفة الجلوس. | It's in the living room.
+- 집에 없어요. | ليس في البيت. | He isn't at home.
+- 방에 침대가 있어요. | في الغرفة سرير. | There is a bed in the room.
+- 침대는 방에 있어요. | السرير في الغرفة. | The bed is in the room.
+> 세탁기는 화장실에 있어요. | الغسّالة في الحمّام. | The washing machine is in the bathroom.
+> 우리 집에는 큰 거울이 없어요. | لا مرآة كبيرة في بيتنا. | There is no big mirror in our house.
+? 언니는 지금 부엌___ 있어요. | 에 / 를 / 가 | المكان يأخذ 에. | A place takes 에.
+? – 지은 씨는 ___ 있어요? – 방에 있어요. | 어디에 / 누구 / 무슨 | نسأل عن المكان: 어디에? | We ask for the place: 어디에?
+? 냉장고는 거실에 ___. 부엌에 있어요. | 없어요 / 있어요 / 이에요 | هي في المطبخ، إذن ليست هنا: 없어요. | It's in the kitchen, so not here: 없어요.
+? 제 방에는 텔레비전___ 없어요. | 이 / 가 / 를 | آخر 텔레비전 حرف ساكن: 이. | 텔레비전 ends in a consonant: 이.
+? 이 방에 침대___ 두 개 있어요. | 가 / 이 / 을 | آخر 침대 حركة: 가. | 침대 ends in a vowel: 가.
+? 민수 씨는 집에 ___. 지금 회사에서 일해요. | 없어요 / 있어요 / 이에요 | هو في الشركة، إذن ليس في البيت: 없어요. | He is at the office, so not at home: 없어요.
+# 위, 아래, 안, 앞, 뒤, 옆 | فوق وتحت وداخل | On, under, inside
+rule | كلمة الجهة تأتي بعد الاسم وتأخذ 에: 책상 위에 (على المكتب). | The position word follows the noun and takes 에: 책상 위에 (on the desk).
+rule | بين الاسم وكلمة الجهة فراغ: 가방 안에، 문 뒤에. | There is a space between the noun and the position word: 가방 안에, 문 뒤에.
+- 책상 위에 | على المكتب | on the desk
+- 의자 아래에 | تحت الكرسي | under the chair
+- 가방 안에 | داخل الحقيبة | inside the bag
+- 집 앞에 | أمام البيت | in front of the house
+- 문 뒤에 | خلف الباب | behind the door
+- 침대 옆에 | بجانب السرير | next to the bed
+> 제 안경은 책장 위에 있어요. | نظّارتي فوق خزانة الكتب. | My glasses are on top of the bookcase.
+> 우리 아파트 앞에 공원이 있어요. | أمام بنايتنا حديقة عامة. | There is a park in front of our building.
+? 가방을 열어요. 지갑이 가방 ___에 있어요. | 안 / 뒤 / 앞 | نفتح الحقيبة فنجدها في الداخل: 안. | We open the bag and it is inside: 안.
+? 식탁 ___에 밥하고 김치가 있어요. 같이 먹어요! | 위 / 아래 / 뒤 | الطعام على الطاولة: 위. | Food is on the table: 위.
+? 비가 와요. 우산이 없어요. 큰 나무 ___에 있어요. | 아래 / 위 / 안 | نحتمي من المطر تحت الشجرة: 아래. | We shelter under the tree: 아래.
+? 거울이 제 ___에 있어요. 제 얼굴을 봐요. | 앞 / 뒤 / 아래 | نرى وجهنا والمرآة أمامنا: 앞. | We see our face when the mirror is in front: 앞.
+? 숨바꼭질을 해요. 아이가 문 ___에 있어요. 🙈 | 뒤 / 앞 / 위 | في لعبة الغمّيضة نختبئ خلف الباب: 뒤. | In hide-and-seek you hide behind the door: 뒤.
+? 우유는 냉장고 ___에 있어요. 아주 차가워요. | 안 / 위 / 앞 | الحليب البارد داخل الثلاجة: 안. | Cold milk is inside the fridge: 안.
+
+@lesson G2 | 도, 만, 하고 | أيضًا، فقط، مع | Too, only, with
+intro | ثلاث أدوات صغيرة تغيّر المعنى كثيرًا: 도 = أيضًا، 만 = فقط، 하고 = و، مع. كلها تُكتب في آخر الاسم. | Three small particles that change the meaning a lot: 도 = too, 만 = only, 하고 = and, with. All are written onto the end of the noun.
+sum | 저도 = أنا أيضًا، 커피만 = القهوة فقط، 친구하고 = مع صديقي. و 도 و 만 تأخذان مكان 은/는 و 이/가 و 을/를. | 저도 = me too, 커피만 = only coffee, 친구하고 = with my friend. 도 and 만 take the place of 은/는, 이/가 and 을/를.
+# 저도, 커피만 | أيضًا وفقط | Too and only
+rule | 도 = أيضًا: 저도 학생이에요. و 만 = فقط: 커피만 마셔요. | 도 = too, also: 저도 학생이에요. 만 = only: 커피만 마셔요.
+rule | 도 و 만 تأخذان مكان 은/는 و 이/가 و 을/를: نقول 저도 لا «저는도». | 도 and 만 take the place of 은/는, 이/가 and 을/를: say 저도, not “저는도”.
+rule | أما 에 فتبقى، وتأتي الأداة بعدها: 방에도، 집에만. | But 에 stays, and the particle follows it: 방에도, 집에만.
+- 저도 좋아해요. | أنا أيضًا أحبّه. | I like it too.
+- 물만 주세요. | ماء فقط من فضلك. | Just water, please.
+- 방에도 있어요. | يوجد في الغرفة أيضًا. | There is one in the room too.
+- 하나만 있어요. | عندي واحد فقط. | I have only one.
+> 우리 집에는 고양이도 있어요. | في بيتنا قطة أيضًا. | We have a cat at home too.
+> 동생은 매일 라면만 먹어요. | أخي الأصغر لا يأكل كل يوم إلا النودلز. | My younger brother eats only noodles every day.
+? 저는 사과를 좋아해요. 포도___ 좋아해요. | 도 / 만 / 에 | أحبّ هذا وذاك: 도. | I like both: 도.
+? 이 방에 침대___ 있어요. 다른 거는 없어요. | 만 / 도 / 를 | لا شيء غيره: 만. | Nothing else: 만.
+? 민수 씨는 회사원이에요. 저___ 회사원이에요. | 도 / 만 / 를 | نحن الاثنان موظّفان: 저도. | We both are: 저도.
+? – 커피하고 케이크 드릴까요? – 아니요, 커피___ 주세요. | 만 / 도 / 에 | القهوة وحدها: 만. | Only the coffee: 만.
+? 거실에 텔레비전이 있어요. 방에___ 텔레비전이 있어요. | 도 / 만 / 를 | واحد هنا وواحد هناك: 방에도. | One here and one there: 방에도.
+? 우리 가족은 모두 할머니 집에 있어요. 집에 저___ 있어요. | 만 / 도 / 를 | الجميع خارج البيت، وأنا وحدي فيه: 저만. | Everyone is away and only I am at home: 저만.
+# 친구하고 같이 | مع صديقي | Together with a friend
+rule | 하고 بين اسمين = و: 침대하고 책상. ومع شخص = مع: 친구하고. | 하고 between two nouns = and: 침대하고 책상. With a person = with: 친구하고.
+rule | كثيرًا ما نضيف 같이 (معًا): 친구하고 같이 살아요. وعكسها 혼자 (وحدي). | We often add 같이 (together): 친구하고 같이 살아요. The opposite is 혼자 (alone).
+rule | في آخر القائمة تأتي أداة الجملة: 빵하고 우유를 사요. | The last item takes the particle of the sentence: 빵하고 우유를 사요.
+- 누구하고 살아요? | مع من تسكن؟ | Who do you live with?
+- 가족하고 같이 살아요. | أسكن مع عائلتي. | I live with my family.
+- 혼자 살아요. | أسكن وحدي. | I live alone.
+- 소파하고 식탁이 있어요. | توجد أريكة وطاولة طعام. | There is a sofa and a dining table.
+> 저는 언니하고 같이 살아요. | أسكن مع أختي الكبرى. | I live with my older sister.
+> 거실에 소파하고 카펫이 있어요. | في غرفة الجلوس أريكة وسجادة. | There is a sofa and a rug in the living room.
+? 방에 침대___ 책상이 있어요. | 하고 / 를 / 가 | «و» بين اسمين: 하고. | “And” between nouns: 하고.
+? 저는 친구___ 같이 공부해요. | 하고 / 를 / 에 | «مع» شخص: 하고. | “With” a person: 하고.
+? – ___하고 살아요? – 부모님하고 살아요. | 누구 / 뭐 / 얼마 | الجواب أشخاص، فنسأل بـ 누구. | The answer is people, so we ask with 누구.
+? 저는 ___ 살아요. 우리 가족은 암만에 있어요. | 혼자 / 같이 / 하고 | العائلة بعيدة، فأنا وحدي: 혼자. | My family is far away, so I'm alone: 혼자.
+? 편의점에서 빵하고 우유___ 사요. | 를 / 을 / 가 | آخر 우유 حركة: 를. | 우유 ends in a vowel: 를.
+? 토요일에 동생하고 ___ 시장에 가요. | 같이 / 혼자 / 누구 | مع أخي، إذن معًا: 같이. | With my brother, so together: 같이.
+
+@lesson R1 | 읽기: 열쇠가 어디에 있어요? | نص للقراءة: أين المفتاح؟ | Reading: Where is the key?
+intro | عمر يسكن في شقة صغيرة. يريد أن يخرج، لكن المفتاح اختفى! نبحث معه في البيت كله. | Omar lives in a small flat. He wants to go out, but his key has gone! We search the whole flat with him.
+sum | وجدنا المفتاح في مكان غريب، وتعلّمنا أربعة جذور: 실 (غرفة)، 문 (باب)، 방 (حجرة)، 내 (داخل). | We found the key in a strange place and learned four roots: 실 (room), 문 (door), 방 (chamber), 내 (inside).
+# 오마르 씨 집 | بيت عمر | Omar's flat
+rule | ارسم الشقة وأنت تقرأ: ماذا بجانب ماذا؟ وأين بحث عمر؟ | Draw the flat as you read: what is next to what, and where does Omar look?
+rule | 에도 مع النفي = ولا في: 책상 위에도 없어요 (ولا على المكتب). | 에도 with a negative = not … either: 책상 위에도 없어요 (not on the desk either).
+- 작은 아파트 | شقة صغيرة | a small flat
+- 그런데 | لكن | but, however
+- 열어요 | يفتح | opens
+- 어디에도 없어요. | ليس في أيّ مكان. | It's nowhere.
+> 오마르 씨는 작은 아파트에 혼자 살아요. 집은 사 층에 있어요. | يسكن عمر وحده في شقة صغيرة في الطابق الرابع. | Omar lives alone in a small flat. It is on the fourth floor.
+> 방하고 부엌하고 화장실이 있어요. 거실은 없어요. | فيها غرفة ومطبخ وحمّام. ليس فيها غرفة جلوس. | It has a room, a kitchen and a bathroom. There is no living room.
+> 방에 큰 침대하고 작은 책상이 있어요. 책상 옆에 책장도 하나 있어요. | في الغرفة سرير كبير ومكتب صغير. وبجانب المكتب خزانة كتب. | The room has a big bed and a small desk. Next to the desk is a bookcase.
+> 오늘은 일요일이에요. 그런데 오마르 씨 열쇠가 없어요! | اليوم الأحد. لكن مفتاح عمر ليس موجودًا! | Today is Sunday. But Omar's key is gone!
+> 책상 위에도 없어요. 침대 아래에도 없어요. 가방 안에도 없어요. 어디에도 없어요. | ليس على المكتب ولا تحت السرير ولا في الحقيبة. ليس في أيّ مكان. | It isn't on the desk, under the bed or in the bag. It's nowhere.
+> 오마르 씨는 냉장고를 열어요. 물을 마셔요. 아! | يفتح عمر الثلاجة. يشرب الماء. آه! | Omar opens the fridge. He drinks some water. Oh!
+> 열쇠가 냉장고 안에 있어요. 우유 바로 옆에요! | المفتاح داخل الثلاجة، بجانب الحليب! | The key is inside the fridge, next to the milk!
+? 오마르 씨는 ___ 살아요. | 혼자 / 친구하고 / 가족하고 | عمر يسكن وحده. | Omar lives alone.
+? 오마르 씨 집은 ___ 층에 있어요. | 사 / 삼 / 오 | الشقة في الطابق الرابع. | The flat is on the fourth floor.
+? 오마르 씨 집에는 ___이 없어요. | 거실 / 부엌 / 화장실 | ليس فيها غرفة جلوس. | There is no living room.
+? 책장은 책상 ___에 있어요. | 옆 / 위 / 아래 | خزانة الكتب بجانب المكتب: 옆. | The bookcase is next to the desk: 옆.
+? 열쇠는 침대 아래에 ___. | 없어요 / 있어요 / 이에요 | بحث هناك ولم يجده. | He looked there and didn't find it.
+? 열쇠는 ___ 안에 있어요. | 냉장고 / 가방 / 책상 | المفتاح في الثلاجة! | The key is in the fridge!
+# 말의 뿌리: 실·문·방·내 | جذور الكلمات | Word roots
+rule | كلمات كورية كثيرة مبنية من مقاطع لها معنى ثابت، تشبه الجذور في العربية. | Many Korean words are built from syllables with a fixed meaning, a bit like roots in Arabic.
+rule | إذا عرفت 실 (غرفة) فهمت 교실 و 거실 و 화장실. | Once you know 실 (room), you understand 교실, 거실 and 화장실.
+= 실 | غرفة: 교실، 화장실 | room: 교실, 화장실
+= 문 | باب: 창문، 정문 | door, gate: 창문, 정문
+= 방 | حجرة: 주방، 노래방 | chamber: 주방, 노래방
+= 내 | داخل: 실내، 시내 | inside: 실내, 시내
+- 실내 | داخل المبنى | indoors
+- 시내 | وسط المدينة | town centre
+- 주방 | مطبخ (المطعم خصوصًا) | kitchen (above all of a restaurant)
+- 정문 | البوابة الرئيسية | main gate
+> 오늘은 비가 와요. 우리는 실내에 있어요. | اليوم مطر. نحن داخل المبنى. | It's raining today. We are indoors.
+> 요리사는 식당 주방에서 일해요. | يعمل الطبّاخ في مطبخ المطعم. | The cook works in the restaurant kitchen.
+? “교실, 거실, 화장실”의 “실”은 “___”이에요. | 방 / 문 / 집 | 실 = غرفة. | 실 = room.
+? “창문”하고 “___”에는 “문”이 있어요. | 정문 / 거실 / 시내 | 문 = باب: 창문، 정문. | 문 = door, gate: 창문, 정문.
+? 비가 와요. 아이들이 ___에서 놀아요. | 실내 / 정문 / 마당 | نلعب في الداخل: 실내. | We play inside: 실내.
+? 하준 씨는 요리사예요. 지금 ___에서 요리해요. | 주방 / 정문 / 창문 | مطبخ المطعم: 주방. | The restaurant kitchen: 주방.
+? 토요일에 ___에서 친구를 만나요. 영화도 봐요. | 시내 / 주방 / 창문 | نلتقي في وسط المدينة: 시내. | We meet in the town centre: 시내.
+? 학교 ___ 앞에서 버스를 기다려요. | 정문 / 이불 / 거울 | بوابة المدرسة: 정문. | The school gate: 정문.
+
+@lesson Q1 | 9과 복습 | مراجعة الوحدة 9 | Review: unit 9
+intro | مراجعة غرف البيت والأثاث وكلمات المكان والأدوات 도 و 만 و 하고. | Review of rooms, furniture, position words and the particles 도, 만 and 하고.
+sum | راجعنا الوحدة 9. التالي: الهوايات والرياضة والموسيقى، وكيف نقول ماذا نحبّ أن نفعل. | Unit 9 reviewed. Next: hobbies, sport and music, and how to say what we like doing.
+words
+# 냉장고 옆에 있어요 | بجانب الثلاجة | Next to the fridge
+rule | المكان ثم كلمة الجهة ثم 에 있어요: 침대 옆에 있어요. | The place, the position word, then 에 있어요: 침대 옆에 있어요.
+rule | 도 = أيضًا، 만 = فقط، 하고 = و، مع. | 도 = too, 만 = only, 하고 = and, with.
+- 어디에 있어요? | أين هو؟ | Where is it?
+- 문 뒤에 있어요. | هو خلف الباب. | It's behind the door.
+- 어서 들어오세요. | تفضّل بالدخول. | Please come in.
+- 혼자 살아요. | أسكن وحدي. | I live alone.
+> 식탁은 부엌 안에 있어요. | طاولة الطعام داخل المطبخ. | The dining table is inside the kitchen.
+> 저는 친구하고 같이 살아요. | أسكن مع صديقي. | I live with a friend.
+? 텔레비전은 거실___ 있어요. | 에 / 를 / 하고 | المكان يأخذ 에. | A place takes 에.
+? 가방을 열어요. 책은 가방 ___에 있어요. | 안 / 앞 / 뒤 | داخل الحقيبة: 안. | Inside the bag: 안.
+? 저는 녹차를 좋아해요. 홍차___ 좋아해요. | 도 / 만 / 에 | أحبّ هذا وذاك: 도. | I like both: 도.
+? 지갑에 천 원___ 있어요. 다른 돈은 없어요. | 만 / 도 / 을 | لا شيء غيره: 만. | Nothing else: 만.
+? – 누구___ 살아요? – 동생하고 살아요. | 하고 / 를 / 에 | «مع من»: 누구하고? | “With whom”: 누구하고?
+? 어머니는 ___에서 요리를 해요. | 부엌 / 옷장 / 현관 | نطبخ في المطبخ: 부엌. | We cook in the kitchen: 부엌.
+? 밤이에요. 아이가 ___에서 자요. | 침대 / 식탁 / 냉장고 | ننام في السرير: 침대. | We sleep in bed: 침대.
+? 우유하고 과일은 ___ 안에 있어요. 🧊 | 냉장고 / 옷장 / 세탁기 | في الثلاجة: 냉장고. | In the fridge: 냉장고.

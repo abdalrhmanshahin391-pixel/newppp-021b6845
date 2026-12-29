@@ -17,6 +17,7 @@ import type { PageView, PageWords } from "@/lib/book-reader-data";
 import { thumbHashToDataURL } from "thumbhash";
 import { decodePicture, readyPicture } from "@/lib/book-pictures";
 import { SETTLE_MS, base64ToBytes } from "@/lib/books-reader";
+import { hasJapanese } from "@/lib/book-japanese";
 import type { HighlightColor } from "@/lib/book-highlights";
 import type { ArabicBlock } from "@/lib/book-page-translation";
 import { layerRange } from "./highlight-layer";
@@ -297,7 +298,12 @@ export const BookPageView = forwardRef<
     const ranges: Range[] = [];
     const escape = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const re = new RegExp(
-      `(?<![\\p{L}\\p{N}])(${terms.map(escape).join("|")})(?![\\p{L}\\p{N}])`,
+      // Whole words, but for Japanese, whose words touch each other.
+      terms
+        .map((term) =>
+          hasJapanese(term) ? escape(term) : `(?<![\\p{L}\\p{N}])${escape(term)}(?![\\p{L}\\p{N}])`,
+        )
+        .join("|"),
       "giu",
     );
     for (const span of Array.from(el.querySelectorAll("span"))) {

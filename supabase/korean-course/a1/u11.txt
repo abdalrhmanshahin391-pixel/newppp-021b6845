@@ -1,0 +1,238 @@
+@unit 11 | المدينة والطريق | The town and finding the way
+
+@words W1 | أماكن في المدينة | Places in town
+도시 | مدينة | city, town | 암만은 큰 도시예요. | عمّان مدينة كبيرة. | Amman is a big city. | 🏙️
+역 | محطة (قطار أو مترو) | station (train, metro) | 역은 저기에 있어요. | المحطة هناك. | The station is over there. | 🚉
+공원 | حديقة عامة | park | 이 공원에는 나무가 많아요. | في هذه الحديقة أشجار كثيرة. | There are many trees in this park. | 🌳
+도서관 | مكتبة عامة | library | 저는 도서관에서 책을 읽어요. | أقرأ في المكتبة العامة. | I read at the library. | 📚
+은행 | مصرف، بنك | bank | 은행은 네 시에 문을 닫아요. | يغلق المصرف في الرابعة. | The bank closes at four. | 🏦
+우체국 | مكتب البريد | post office | 우체국은 역 앞에 있어요. | مكتب البريد أمام المحطة. | The post office is in front of the station. | 📮
+박물관 | متحف | museum | 일요일에 박물관에 가요. | أذهب إلى المتحف يوم الأحد. | On Sunday I go to the museum. | 🏛️
+길 | طريق، شارع | street, way | 이 길은 아주 넓어요. | هذا الطريق واسع جدًا. | This street is very wide. | 🛣️
+지도 | خريطة | map | 휴대폰으로 지도를 봐요. | أنظر إلى الخريطة في الهاتف. | I look at the map on my phone. | 🗺️
+신호등 | إشارة مرور | traffic lights | 신호등이 빨간색이에요. | إشارة المرور حمراء. | The traffic light is red. | 🚦
+사거리 | تقاطع طرق | crossroads | 다음 사거리에 은행이 있어요. | عند التقاطع القادم مصرف. | There is a bank at the next crossroads. | 🚸
+주차장 | موقف سيارات | car park | 주차장은 건물 뒤에 있어요. | موقف السيارات خلف المبنى. | The car park is behind the building. | 🅿️
+* 실례합니다. {역}이 어디예요? | عفوًا، أين المحطة؟ | Excuse me, where is the station?
+* {은행} 옆에 카페가 있어요. | بجانب المصرف مقهى. | There is a café next to the bank.
+* 아버지는 아침에 {공원}에서 운동을 해요. | يتمرّن أبي صباحًا في الحديقة العامة. | In the morning my father exercises in the park.
+* 우리 도시에는 {박물관}이 두 개 있어요. | في مدينتنا متحفان. | There are two museums in our city.
+* 이 {지도}를 보세요. 여기가 시청이에요. | انظر إلى هذه الخريطة. هنا دار البلدية. | Look at this map. The city hall is here.
+* 저는 토요일마다 {도서관}에 가요. | أذهب إلى المكتبة العامة كل سبت. | I go to the library every Saturday.
+
+@lesson S1 | 역이 어디예요? | أين المحطة؟ | Where is the station?
+intro | نوقف أحد المارّة بأدب، ونسأل عن الطريق وعن المواصلات، ونفهم الجواب القصير. | We politely stop someone in the street, ask for the way and about transport, and understand a short answer.
+sum | نبدأ بـ 실례합니다 ثم 역이 어디예요? ونسأل: 어떻게 가요? و 얼마나 걸려요? | We begin with 실례합니다, then 역이 어디예요? We also ask: 어떻게 가요? and 얼마나 걸려요?
+# 실례합니다 | عفوًا | Excuse me
+rule | نبدأ مع شخص لا نعرفه بـ 실례합니다 ثم نسأل: 은행이 어디예요? | With someone we don't know we begin with 실례합니다, then ask: 은행이 어디예요?
+rule | الجواب القريب: 여기 هنا، 저기 هناك. والاتجاه: 오른쪽 يمين، 왼쪽 يسار. | A short answer: 여기 here, 저기 over there. The direction: 오른쪽 right, 왼쪽 left.
+rule | نقول للقريب 가까워요 وللبعيد 멀어요. | For near we say 가까워요, for far 멀어요.
+- 실례합니다. | عفوًا، لو سمحت. | Excuse me.
+- 은행이 어디예요? | أين المصرف؟ | Where is the bank?
+- 저기 오른쪽에 있어요. | هناك على اليمين. | Over there on the right.
+- 여기에서 가까워요. | قريب من هنا. | It's near here.
+- 조금 멀어요. | بعيد قليلًا. | It's a little far.
+> 우체국이 어디에 있어요? | أين يوجد مكتب البريد؟ | Where is the post office?
+> 도서관은 공원 옆에 있어요. | المكتبة بجانب الحديقة العامة. | The library is next to the park.
+? ___. 역이 어디예요? | 실례합니다 / 안녕히 가세요 / 반가워요 | نوقف المارّ بأدب: 실례합니다. | We stop someone politely: 실례합니다.
+? – 박물관이 ___예요? – 저기예요. | 어디 / 언제 / 누구 | الجواب مكان: 어디. | The answer is a place: 어디.
+? – 역이 멀어요? – 아니요, ___. | 가까워요 / 멀어요 / 커요 | الجواب «لا»: قريبة، 가까워요. | The answer is “no”: near, 가까워요.
+? 왼쪽이 아니에요. ___에 있어요. | 오른쪽 / 왼쪽 / 언제 | ليس يسارًا، إذن يمينًا: 오른쪽. | Not left, so right: 오른쪽.
+? 우체국은 역 앞에 ___. | 있어요 / 이에요 / 가요 | المكان مع 있어요: 앞에 있어요. | A position goes with 있어요: 앞에 있어요.
+? – 여기가 은행이에요? – 아니요, 은행은 ___예요. | 저기 / 여기 / 누구 | ليس هنا بل هناك: 저기. | Not here but over there: 저기.
+# 어떻게 가요? | كيف أذهب؟ | How do I get there?
+rule | نسأل عن الوسيلة: 어떻게 가요? ونجيب: 버스를 타요. | Ask how to go: 어떻게 가요? Answer: 버스를 타요.
+rule | نسأل عن المدة: 얼마나 걸려요? والجواب: 십 분 걸려요. | Ask how long it takes: 얼마나 걸려요? Answer: 십 분 걸려요.
+rule | سيرًا على الأقدام: 걸어서 가요. | On foot: 걸어서 가요.
+- 시청에 어떻게 가요? | كيف أذهب إلى دار البلدية؟ | How do I get to the city hall?
+- 지하철을 타요. | نركب المترو. | You take the metro.
+- 얼마나 걸려요? | كم يستغرق ذلك؟ | How long does it take?
+- 이십 분 걸려요. | يستغرق عشرين دقيقة. | It takes twenty minutes.
+- 걸어서 오 분이에요. | خمس دقائق سيرًا. | It's five minutes on foot.
+> 버스로 십오 분쯤 걸려요. | يستغرق ربع ساعة تقريبًا بالحافلة. | It takes about fifteen minutes by bus.
+> 박물관까지 어떻게 가요? | كيف نذهب إلى المتحف؟ | How do we get to the museum?
+? – 역까지 ___ 가요? – 버스를 타요. | 어떻게 / 얼마나 / 누구 | الجواب وسيلة: 어떻게. | The answer is a means of transport: 어떻게.
+? – ___ 걸려요? – 십 분 걸려요. | 얼마나 / 어디 / 누구 | الجواب مدة: 얼마나 걸려요? | The answer is a length of time: 얼마나 걸려요?
+? 여기에서 가까워요. 걸어서 오 ___이에요. | 분 / 년 / 원 | مدة قصيرة: 오 분 (خمس دقائق). | A short time: 오 분 (five minutes).
+? 지하철을 ___. 이십 분 걸려요. | 타요 / 먹어요 / 읽어요 | نركب المترو: 지하철을 타요. | We take the metro: 지하철을 타요.
+? 버스가 없어요. 우리는 ___ 가요. | 걸어서 / 버스로 / 얼마나 | لا توجد حافلة، فنمشي: 걸어서. | There is no bus, so we walk: 걸어서.
+? 기차로 두 시간쯤 ___. | 걸려요 / 타요 / 있어요 | المدة مع 걸려요. | A length of time goes with 걸려요.
+
+@words W2 | المواصلات والاتجاهات | Transport and directions
+지하철 | مترو الأنفاق | underground, metro | 서울 지하철은 아주 편해요. | مترو سيول مريح جدًا. | The Seoul metro is very convenient. | 🚇
+버스 | حافلة | bus | 이 버스는 시청에 가요. | هذه الحافلة تذهب إلى دار البلدية. | This bus goes to the city hall. | 🚌
+택시 | سيارة أجرة | taxi | 역 앞에 택시가 많아요. | أمام المحطة سيارات أجرة كثيرة. | There are many taxis in front of the station. | 🚕
+기차 | قطار | train | 부산까지 기차를 타요. | نركب القطار إلى بوسان. | We take the train to Busan. | 🚆
+자전거 | دراجة هوائية | bicycle | 한강 공원에서 자전거를 타요. | نركب الدراجة في حديقة نهر الهان. | We ride bicycles in the Han River park. | 🚲
+정류장 | موقف الحافلة | bus stop | 정류장은 은행 앞에 있어요. | موقف الحافلة أمام المصرف. | The bus stop is in front of the bank. | 🚏
+표 | تذكرة | ticket | 표가 두 장 있어요. | عندي تذكرتان. | I have two tickets. | 🎫
+오른쪽 | يمين | right | 약국은 오른쪽에 있어요. | الصيدلية على اليمين. | The pharmacy is on the right. | ➡️
+왼쪽 | يسار | left | 공원은 왼쪽에 있어요. | الحديقة على اليسار. | The park is on the left. | ⬅️
+똑바로 | إلى الأمام مباشرة | straight on | 이 길로 똑바로 가세요. | اذهب في هذا الطريق إلى الأمام مباشرة. | Go straight along this street. | ⬆️
+타요 | يركب (타다) | get on, ride, take (타다) | 저는 매일 아침 버스를 타요. | أركب الحافلة كل صباح. | I take the bus every morning. | 🚋
+내려요 | ينزل (من حافلة أو قطار) (내리다) | get off (내리다) | 저는 다음 역에서 내려요. | أنزل في المحطة القادمة. | I get off at the next station. | 🚪
+* 저는 {자전거}로 학교에 가요. | أذهب إلى المدرسة بالدراجة. | I go to school by bicycle.
+* 늦었어요. 역까지 {택시}를 타요. | تأخّرنا. نركب سيارة أجرة إلى المحطة. | We're late. We take a taxi to the station.
+* 버스 {정류장}이 어디에 있어요? | أين موقف الحافلة؟ | Where is the bus stop?
+* 부산까지 {표} 한 장 주세요. | تذكرة واحدة إلى بوسان من فضلك. | One ticket to Busan, please.
+* 사거리에서 {왼쪽}으로 가세요. | اذهب يسارًا عند التقاطع. | Go left at the crossroads.
+* {지하철}은 정말 빨라요. | المترو سريع حقًا. | The metro is really fast.
+
+@lesson G1 | 에, 에서, (으)로 | ثلاث أدوات للمكان | Three particles for places
+intro | ثلاث أدوات تلتصق بآخر الاسم: 에 للوجهة والموضع، و 에서 لمكان الفعل وللبداية، و (으)로 للوسيلة والاتجاه. | Three particles are written onto the noun: 에 for where to and where at, 에서 for the place of an action and for “from”, (으)로 for the means and the direction.
+sum | 학교에 가요 إلى المدرسة، 학교에서 공부해요 أدرس في المدرسة، 버스로 가요 أذهب بالحافلة. | 학교에 가요 go to school, 학교에서 공부해요 study at school, 버스로 가요 go by bus.
+# 학교에 가요 | أذهب إلى المدرسة | I go to school
+rule | مع 가요 و 와요 تعني 에 «إلى»: 은행에 가요، 집에 와요. | With 가요 and 와요, 에 means “to”: 은행에 가요, 집에 와요.
+rule | ومع 있어요 و 없어요 تعني 에 «في»: 집에 있어요. | With 있어요 and 없어요, 에 means “in, at”: 집에 있어요.
+rule | نسأل عن الوجهة: 어디에 가요? | We ask where someone is going: 어디에 가요?
+- 어디에 가요? | إلى أين تذهب؟ | Where are you going?
+- 우체국에 가요. | أذهب إلى مكتب البريد. | I'm going to the post office.
+- 친구가 우리 집에 와요. | يأتي صديقي إلى بيتنا. | A friend is coming to our home.
+- 오마르 씨는 도서관에 있어요. | عمر في المكتبة. | Omar is at the library.
+- 아무 데도 안 가요. | لا أذهب إلى أي مكان. | I'm not going anywhere.
+> 저는 일요일에 박물관에 가요. | أذهب إلى المتحف يوم الأحد. | I go to the museum on Sunday.
+> 언니는 지금 집에 없어요. | أختي الكبرى ليست في البيت الآن. | My older sister isn't at home now.
+? 저는 지금 은행___ 가요. | 에 / 이 / 가 | الوجهة مع 가요: 은행에. | The place we go to: 은행에.
+? 어머니는 지금 집___ 있어요. | 에 / 에서 / 를 | مع 있어요: 집에. | With 있어요: 집에.
+? 친구가 우리 집에 ___. | 와요 / 읽어요 / 마셔요 | الصديق يأتي إلى بيتنا: 와요. | The friend comes to our home: 와요.
+? – ___에 가요? – 우체국에 가요. | 어디 / 언제 / 뭐 | الجواب مكان: 어디에. | The answer is a place: 어디에.
+? 공원에 나무가 많이 ___. | 있어요 / 가요 / 와요 | الأشجار موجودة في الحديقة: 있어요. | The trees are in the park: 있어요.
+? 사라 씨는 토요일___ 도서관에 가요. | 에 / 에서 / 를 | مع اليوم أيضًا نستعمل 에: 토요일에. | A day takes 에 too: 토요일에.
+# 도서관에서 공부해요 | أدرس في المكتبة | I study at the library
+rule | إذا حدث فعل في المكان نستعمل 에서: 도서관에서 공부해요، 카페에서 만나요. | When something is done in a place we use 에서: 도서관에서 공부해요, 카페에서 만나요.
+rule | قارن: 집에 있어요 وجود فقط، 집에서 쉬어요 فعل يحدث. | Compare: 집에 있어요 just being there, 집에서 쉬어요 doing something there.
+rule | وتعني 에서 أيضًا «من»: 집에서 역까지 = من البيت إلى المحطة. | 에서 also means “from”: 집에서 역까지 = from home to the station.
+- 카페에서 친구를 만나요. | ألتقي صديقي في المقهى. | I meet a friend at a café.
+- 공원에서 운동을 해요. | أتمرّن في الحديقة. | I exercise in the park.
+- 요르단에서 왔어요. | جئت من الأردن. | I'm from Jordan.
+- 집에서 역까지 걸어요. | أمشي من البيت إلى المحطة. | I walk from home to the station.
+- 어디에서 내려요? | أين ننزل؟ | Where do we get off?
+> 우리는 도서관에서 한국어를 공부해요. | ندرس الكورية في المكتبة. | We study Korean at the library.
+> 여기에서 공항까지 얼마나 걸려요? | كم يستغرق الطريق من هنا إلى المطار؟ | How long does it take from here to the airport?
+? 저는 도서관___ 책을 읽어요. | 에서 / 에 / 까지 | القراءة فعل يحدث في المكان: 에서. | Reading happens in the place: 에서.
+? – 어디에서 왔어요? – 요르단___ 왔어요. | 에서 / 에 / 까지 | 에서 هنا = من. | Here 에서 = from.
+? 서울___ 부산까지 기차로 가요. | 에서 / 에 / 을 | من … إلى: 에서 … 까지. | From … to: 에서 … 까지.
+? 동생은 지금 공원에 ___. | 있어요 / 운동해요 / 자요 | بعد 에 يأتي الوجود: 공원에 있어요. | After 에 comes “be”: 공원에 있어요.
+? 우리는 카페에서 ___. | 만나요 / 있어요 / 없어요 | بعد 에서 يأتي فعل: 만나요. | After 에서 comes an action: 만나요.
+? 저는 다음 역___ 내려요. | 에서 / 부터 / 까지 | ننزل في مكان: 역에서 내려요. | We get off at a place: 역에서 내려요.
+# 버스로 가요 | أذهب بالحافلة | I go by bus
+rule | الأداة 로 تعني «بـ» للوسيلة: 버스로 가요، 젓가락으로 먹어요. | 로 means “by, with”: 버스로 가요, 젓가락으로 먹어요.
+rule | بعد حركة أو ㄹ نكتب 로 (버스로، 지하철로)، وبعد حرف ساكن آخر 으로 (오른쪽으로). | After a vowel or ㄹ write 로 (버스로, 지하철로), after another consonant 으로 (오른쪽으로).
+rule | وللاتجاه أيضًا «نحو»: 왼쪽으로 가요. | It also gives the direction, “towards”: 왼쪽으로 가요.
+- 지하철로 가요. | أذهب بالمترو. | I go by metro.
+- 오른쪽으로 가요. | نذهب يمينًا. | We go right.
+- 한국말로 말해요. | نتكلم بالكورية. | We speak in Korean.
+- 젓가락으로 먹어요. | نأكل بعيدان الطعام. | We eat with chopsticks.
+= 버스로, 지하철로, 손으로 | بعد حركة أو ㄹ: 로، وبعد غيرهما: 으로 | after a vowel or ㄹ: 로, else 으로
+> 저는 매일 지하철로 학교에 가요. | أذهب إلى المدرسة بالمترو كل يوم. | I go to school by metro every day.
+> 다음 사거리에서 왼쪽으로 가요. | نذهب يسارًا عند التقاطع القادم. | We go left at the next crossroads.
+? 저는 버스___ 학교에 가요. | 로 / 으로 / 를 | بعد حركة: 버스로. | After a vowel: 버스로.
+? 사거리에서 오른쪽___ 가세요. | 으로 / 로 / 이 | بعد حرف ساكن: 오른쪽으로. | After a consonant: 오른쪽으로.
+? 우리는 지하철___ 가요. | 로 / 으로 / 이 | بعد ㄹ نكتب 로: 지하철로. | After ㄹ write 로: 지하철로.
+? 저는 여덟 시에 버스___ 타요. | 를 / 로 / 에서 | مع 타요 مفعول به: 버스를 타요. | 타요 takes an object: 버스를 타요.
+? 한국 사람은 밥을 숟가락___ 먹어요. | 으로 / 로 / 에 | الوسيلة بعد حرف ساكن: 숟가락으로. | The tool, after a consonant: 숟가락으로.
+? 표가 없어요. 기차___ 못 가요. | 로 / 으로 / 에서 | الوسيلة بعد حركة: 기차로. | The means, after a vowel: 기차로.
+
+@lesson G2 | 같이 갈까요? | هل نذهب معًا؟ | Shall we go together?
+intro | نقترح على الآخر أن نفعل شيئًا معًا، ونقبل أو نعتذر، ثم ندلّ شخصًا على الطريق بأدب. | We suggest doing something together, accept or say sorry, and then politely tell someone the way.
+sum | للاقتراح: 같이 갈까요? وللإرشاد بأدب: 똑바로 가세요، 여기에서 내리세요. | To suggest: 같이 갈까요? To give directions politely: 똑바로 가세요, 여기에서 내리세요.
+# 같이 갈까요? | هل نذهب معًا؟ | Shall we go together?
+rule | للاقتراح نضيف -(으)ㄹ까요? إلى الجذع: 가다 ← 갈까요، 보다 ← 볼까요. | To suggest something add -(으)ㄹ까요? to the stem: 가다 → 갈까요, 보다 → 볼까요.
+rule | بعد حرف ساكن -을까요: 먹다 ← 먹을까요. وبعد ㄹ نضيف 까요 فقط: 놀다 ← 놀까요. | After a consonant -을까요: 먹다 → 먹을까요. After ㄹ only 까요: 놀다 → 놀까요.
+rule | نقبل بـ 좋아요. 같이 가요. ونعتذر بـ 미안해요. 오늘은 못 가요. | We accept with 좋아요. 같이 가요. We say sorry with 미안해요. 오늘은 못 가요.
+- 같이 영화를 볼까요? | هل نشاهد فيلمًا معًا؟ | Shall we watch a film together?
+- 점심을 먹을까요? | هل نتناول الغداء؟ | Shall we have lunch?
+- 어디에서 만날까요? | أين نلتقي؟ | Where shall we meet?
+- 좋아요. 같이 가요. | حسنًا، لنذهب معًا. | Good. Let's go together.
+- 미안해요. 오늘은 못 가요. | آسف. لا أستطيع الذهاب اليوم. | Sorry. I can't go today.
+> 우리 같이 공원에서 자전거를 탈까요? | هل نركب الدراجات معًا في الحديقة؟ | Shall we ride bicycles in the park together?
+> 내일 몇 시에 만날까요? | في أي ساعة نلتقي غدًا؟ | What time shall we meet tomorrow?
+? 날씨가 좋아요. 같이 공원에 ___? | 갈까요 / 가을까요 / 가까요 | الجذع 가 بلا حرف ساكن: 갈까요. | Stem 가 without a final consonant: 갈까요.
+? 배가 고파요. 점심을 ___? | 먹을까요 / 먹까요 / 먹으까요 | الجذع 먹 ينتهي بحرف ساكن: 먹을까요. | Stem 먹 ends in a consonant: 먹을까요.
+? – 같이 영화를 볼까요? – ___. 같이 봐요. | 좋아요 / 못 봐요 / 안녕히 가세요 | نقبل الاقتراح: 좋아요. | We accept the suggestion: 좋아요.
+? – 커피를 마실까요? – 미안해요. 시간이 ___. | 없어요 / 있어요 / 좋아요 | نعتذر لضيق الوقت: 시간이 없어요. | We say no because of time: 시간이 없어요.
+? – ___에서 만날까요? – 역 앞에서 만나요. | 어디 / 언제 / 뭐 | الجواب مكان: 어디에서. | The answer is a place: 어디에서.
+? 우리 ___ 도서관에 갈까요? | 같이 / 혼자 / 전혀 | نقترح أن نكون معًا: 같이. | We suggest going together: 같이.
+# 똑바로 가세요 | اذهب إلى الأمام | Go straight on
+rule | نطلب أو نرشد بأدب بـ -(으)세요: 가다 ← 가세요، 앉다 ← 앉으세요. | We ask or guide politely with -(으)세요: 가다 → 가세요, 앉다 → 앉으세요.
+rule | مع 돌다 (ينعطف) تسقط ㄹ: 오른쪽으로 도세요. | With 돌다 (turn) the ㄹ drops: 오른쪽으로 도세요.
+rule | نعبر الشارع: 길을 건너세요. ونركب وننزل: 타세요، 내리세요. | Cross the street: 길을 건너세요. Get on and off: 타세요, 내리세요.
+- 똑바로 가세요. | اذهب إلى الأمام مباشرة. | Go straight on.
+- 왼쪽으로 도세요. | انعطف يسارًا. | Turn left.
+- 길을 건너세요. | اعبر الشارع. | Cross the street.
+- 여기에서 버스를 타세요. | اركب الحافلة هنا. | Take the bus here.
+- 시청역에서 내리세요. | انزل في محطة دار البلدية. | Get off at City Hall station.
+> 은행 앞에서 오른쪽으로 도세요. | انعطف يمينًا أمام المصرف. | Turn right in front of the bank.
+> 다음 정류장에서 내리세요. | انزل في الموقف القادم. | Get off at the next stop.
+? 이 길로 똑바로 ___. | 가세요 / 가으세요 / 앉으세요 | الجذع 가 + 세요: 가세요. | Stem 가 + 세요: 가세요.
+? 신호등이 초록색이에요. 길을 ___. | 건너세요 / 드세요 / 읽으세요 | الإشارة خضراء فنعبر: 건너세요. | The light is green, so we cross: 건너세요.
+? 사거리에서 왼쪽으로 ___. | 도세요 / 돌세요 / 돌으세요 | تسقط ㄹ من 돌다: 도세요. | 돌다 loses its ㄹ: 도세요.
+? 여기에 ___. 자리가 있어요. | 앉으세요 / 앉세요 / 건너세요 | بعد حرف ساكن -으세요: 앉으세요. | After a consonant -으세요: 앉으세요.
+? 시청은 다음 역이에요. 다음 역에서 ___. | 내리세요 / 타세요 / 앉으세요 | وصلنا، إذن ننزل: 내리세요. | That is our station, so get off: 내리세요.
+? 공항에 가요? 여기에서 이 버스를 ___. | 타세요 / 내리세요 / 건너세요 | نركب الحافلة: 버스를 타세요. | We get on the bus: 버스를 타세요.
+
+@lesson R1 | 읽기: 박물관이 어디예요? | نص للقراءة: أين المتحف؟ | Reading: Where is the museum?
+intro | لينا أمام المحطة وتبحث عن المتحف. تسأل امرأة في الشارع. | Lina is in front of the station and is looking for the museum. She asks a woman in the street.
+sum | فهمنا وصف طريق كامل، وتعلمنا أربعة جذور: 역، 차، 도، 장. | We understood a full set of directions and learned four roots: 역, 차, 도, 장.
+# 역 앞에서 | أمام المحطة | In front of the station
+rule | تابع الطريق في ذهنك: إلى الأمام، ثم التقاطع، ثم اليسار، ثم المتحف. | Follow the way in your mind: straight on, the crossroads, left, and the museum.
+rule | نقول 저도 거기에 가요 أي «أنا أيضًا ذاهبة إلى هناك». | 저도 거기에 가요 means “I'm going there too”.
+- 거기 | هناك (المكان الذي ذكرناه) | there (the place we spoke of)
+- 먼저 | أولًا | first
+- 그다음에 | بعد ذلك | after that
+- 건물 | مبنى | building
+> 리나: “실례합니다. 박물관이 어디예요?” | لينا: عفوًا، أين المتحف؟ | Lina: Excuse me, where is the museum?
+> 여자: “먼저 이 길로 똑바로 가세요. 사거리가 있어요.” | المرأة: اذهبي أولًا في هذا الطريق إلى الأمام. ستجدين تقاطعًا. | Woman: First go straight along this street. There is a crossroads.
+> 여자: “그다음에 왼쪽으로 도세요. 큰 은행이 있어요.” | المرأة: بعد ذلك انعطفي يسارًا. هناك مصرف كبير. | Woman: After that, turn left. There is a big bank.
+> 여자: “박물관은 은행 옆에 있어요. 하얀 건물이에요.” | المرأة: المتحف بجانب المصرف. إنه مبنى أبيض. | Woman: The museum is next to the bank. It is a white building.
+> 리나: “버스로 가요?” | لينا: هل أذهب بالحافلة؟ | Lina: Do I go by bus?
+> 여자: “아니요, 가까워요. 걸어서 십 분 걸려요.” | المرأة: لا، المتحف قريب. عشر دقائق سيرًا. | Woman: No, it's near. It takes ten minutes on foot.
+> 여자: “저도 거기에 가요. 같이 갈까요?” | المرأة: أنا أيضًا ذاهبة إلى هناك. هل نذهب معًا؟ | Woman: I'm going there too. Shall we go together?
+> 리나: “네, 좋아요! 정말 감사합니다.” | لينا: نعم، حسنًا! شكرًا جزيلًا. | Lina: Yes, gladly! Thank you very much.
+? 리나 씨는 ___에 가요. | 박물관 / 은행 / 도서관 | تسأل لينا عن المتحف: 박물관. | Lina asks about the museum: 박물관.
+? 사거리에서 ___으로 가요. | 왼쪽 / 오른쪽 / 뒤쪽 | قالت المرأة: 왼쪽으로 도세요. | The woman says: 왼쪽으로 도세요.
+? 박물관은 ___ 옆에 있어요. | 은행 / 역 / 공원 | المتحف بجانب المصرف: 은행 옆. | The museum is next to the bank: 은행 옆.
+? 박물관은 ___ 건물이에요. | 하얀 / 빨간 / 파란 | إنه مبنى أبيض: 하얀 건물. | It is a white building: 하얀 건물.
+? 걸어서 십 ___ 걸려요. | 분 / 시간 / 일 | المتحف قريب: عشر دقائق. | The museum is near: ten minutes.
+? 여자도 박물관에 ___. | 가요 / 안 가요 / 못 가요 | قالت المرأة: 저도 거기에 가요. | The woman says: 저도 거기에 가요.
+# 말의 뿌리: 역·차·도·장 | جذور الكلمات | Word roots
+rule | لافتات المدينة مليئة بمقاطع متكررة: 장 مكان واسع لشيء ما، كما في 주차장. | Signs in town repeat the same syllables: 장 is a place for something, as in 주차장.
+rule | اقرأ 자동차 و 기차 و 주차장: المقطع 차 يعني مركبة في الكلمات الثلاث. | Read 자동차, 기차 and 주차장: 차 means a vehicle in all three.
+= 역 | محطة: 지하철역، 서울역 | station: 지하철역, 서울역
+= 차 | مركبة: 기차، 자동차 | vehicle: 기차, 자동차
+= 도 | طريق: 도로، 인도 | road: 도로, 인도
+= 장 | مكان لشيء ما: 주차장، 운동장 | place for something: 주차장, 운동장
+- 자동차 | سيارة | car
+- 도로 | طريق للسيارات | road
+- 지하철역 | محطة مترو | metro station
+- 운동장 | ملعب المدرسة | sports ground
+> 도로에 자동차가 아주 많아요. | في الطريق سيارات كثيرة جدًا. | There are a lot of cars on the road.
+> 학생들이 운동장에서 축구를 해요. | يلعب الطلاب كرة القدم في الملعب. | The students play football on the sports ground.
+? 지하철을 타요. ___이 어디예요? | 지하철역 / 주차장 / 운동장 | نركب المترو من محطته: 지하철역. | We take the metro at the metro station: 지하철역.
+? 학생들은 ___에서 농구를 해요. | 운동장 / 주차장 / 도로 | نلعب في الملعب: 운동장. | We play on the sports ground: 운동장.
+? 차가 있어요. ___이 어디예요? | 주차장 / 정류장 / 운동장 | نوقف السيارة في 주차장. | We leave the car in the 주차장.
+? 아버지는 ___로 회사에 가요. | 자동차 / 나무 / 지도 | نذهب بالسيارة: 자동차로. | We go by car: 자동차로.
+? “주차장, 운동장”의 “장”은 ___예요. | 장소 / 머리 / 다리 | 장 = مكان لشيء ما، أي 장소. | 장 = a place for something, that is 장소.
+? “기차, 자동차”에서 같은 글자는 ___예요. | 차 / 기 / 자 | المقطع المشترك 차 = مركبة. | The shared syllable is 차 = vehicle.
+
+@lesson Q1 | 11과 복습 | مراجعة الوحدة 11 | Review: unit 11
+intro | مراجعة أماكن المدينة والمواصلات والأدوات 에 و 에서 و (으)로 والاقتراح والإرشاد. | Review of places in town, transport, the particles 에, 에서 and (으)로, suggestions and directions.
+sum | راجعنا الوحدة 11. التالي: يومنا من الصباح إلى المساء، والحديث عن الماضي لأول مرة. | Unit 11 reviewed. Next: our day from morning to evening, and our first talk about the past.
+words
+# 시청까지 어떻게 가요? | كيف أصل إلى البلدية؟ | How do I get to the city hall?
+rule | 에 وجهة أو موضع، 에서 مكان الفعل أو «من»، (으)로 وسيلة أو اتجاه. | 에 is where to or where at, 에서 the place of an action or “from”, (으)로 the means or the direction.
+rule | نقترح: 같이 갈까요? ونرشد: 똑바로 가세요. | We suggest: 같이 갈까요? We give directions: 똑바로 가세요.
+- 버스 정류장이 어디예요? | أين موقف الحافلة؟ | Where is the bus stop?
+- 지하철로 이십 분 걸려요. | عشرون دقيقة بالمترو. | It takes twenty minutes by metro.
+- 신호등에서 길을 건너세요. | اعبر الشارع عند الإشارة. | Cross the street at the lights.
+- 역 앞에서 만날까요? | هل نلتقي أمام المحطة؟ | Shall we meet in front of the station?
+> 우리는 역에서 택시를 타요. | نركب سيارة أجرة من المحطة. | We take a taxi at the station.
+> 도서관에서 같이 공부할까요? | هل ندرس معًا في المكتبة؟ | Shall we study together at the library?
+? 저는 도서관___ 공부해요. | 에서 / 에 / 까지 | الدراسة فعل يحدث في المكان: 에서. | Studying happens in the place: 에서.
+? 누르 씨는 지금 은행___ 있어요. | 에 / 에서 / 를 | مع 있어요: 은행에. | With 있어요: 은행에.
+? 부산까지 기차___ 가요. | 로 / 으로 / 에서 | الوسيلة بعد حركة: 기차로. | The means, after a vowel: 기차로.
+? 다음 사거리에서 왼쪽___ 가세요. | 으로 / 로 / 이 | الاتجاه بعد حرف ساكن: 왼쪽으로. | The direction, after a consonant: 왼쪽으로.
+? 내일 같이 점심을 ___? | 먹을까요 / 먹까요 / 먹으까요 | الاقتراح بعد حرف ساكن: 먹을까요. | A suggestion, after a consonant: 먹을까요.
+? – 여기에서 역까지 ___ 걸려요? – 십 분 걸려요. | 얼마나 / 어디 / 언제 | السؤال عن المدة: 얼마나. | We ask how long: 얼마나.
+? 편지가 있어요. ___에 가요. | 우체국 / 공원 / 주차장 | نرسل الرسالة من مكتب البريد: 우체국. | We send letters at the post office: 우체국.
+? 다음 역이 시청이에요. 우리는 거기에서 ___. | 내려요 / 먹어요 / 읽어요 | ننزل من المترو: 내려요. | We get off the metro: 내려요.

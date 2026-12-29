@@ -1,0 +1,214 @@
+@unit 58 | المدن والمساحات | Cities and spaces
+
+@words W1 | تخطيط المدينة | Planning a city
+도시 계획 | تخطيط المدن | urban planning | 시청에서 새 도시 계획을 발표했어요. | أعلنت البلدية خطة جديدة للمدينة. | City hall announced a new urban plan. | 📐
+도심 | وسط المدينة | city centre | 주말에는 도심까지 버스로 가요. | أذهب إلى وسط المدينة بالحافلة في نهاية الأسبوع. | At weekends I go to the city centre by bus. | 🏙️
+신도시 | مدينة جديدة مخطَّطة | new town, planned city | 부모님은 작년에 신도시로 이사하셨어요. | انتقل والداي إلى مدينة جديدة العام الماضي. | My parents moved to a new town last year. | 🏘️
+재개발 | إعادة بناء حيّ قديم | redevelopment | 이 동네는 곧 재개발을 시작해요. | سيبدأ قريبًا تطوير هذا الحي من جديد. | Redevelopment of this neighbourhood starts soon. | 🏗️
+구시가지 | المدينة القديمة | old town | 구시가지에는 오래된 돌집이 많아요. | في المدينة القديمة بيوت حجرية كثيرة. | The old town has many old stone houses. | 🏛️
+녹지 | مساحة خضراء | green space | 우리 동네에는 녹지가 부족해요. | المساحات الخضراء قليلة في حيّنا. | Our neighbourhood is short of green space. | 🌳
+건축가 | مهندس معماري | architect | 그 건축가는 작은 집을 주로 지어요. | يبني ذلك المعماري البيوت الصغيرة غالبًا. | That architect mostly builds small houses. | 👷
+빈집 | بيت مهجور | empty house | 골목 끝의 빈집이 카페가 됐어요. | صار البيت المهجور في آخر الزقاق مقهى. | The empty house at the end of the alley became a café. | 🏚️
+임대료 | إيجار (محلّ أو مبنى) | rent (of a shop or building) | 임대료가 올라서 작은 가게들이 떠났어요. | ارتفع الإيجار فرحلت المحلّات الصغيرة. | The rent went up, so the small shops left. | 💸
+상가 | مبنى محلّات تجارية | building of shops, arcade | 역 앞 상가에 새 서점이 생겼어요. | فُتحت مكتبة جديدة في مبنى المحلّات أمام المحطة. | A new bookshop opened in the arcade by the station. | 🏬
+철거해요 | يهدم مبنى (철거하다) | demolish (철거하다) | 다음 달에 낡은 건물을 철거해요. | سيهدمون المبنى القديم الشهر القادم. | They will demolish the old building next month. | 🚧
+조성해요 | ينشئ حديقة أو حيًّا (조성하다) | create, lay out (a park, an area) (조성하다) | 시에서 강가에 공원을 조성해요. | تنشئ البلدية حديقة على ضفة النهر. | The city is laying out a park by the river. | 🌷
+* {도심} 한가운데에 넓은 공원이 생겼어요. | ظهرت حديقة واسعة في قلب وسط المدينة. | A large park has appeared right in the city centre.
+* 오래된 극장을 {철거하지} 말고 고쳐 씁시다. | لا نهدم المسرح القديم، بل لنصلحه ونستعمله. | Let's not demolish the old theatre but repair it and use it.
+* {임대료}가 너무 비싸서 가게를 옮겼어요. | نقلت المحلّ لأن الإيجار غالٍ جدًا. | The rent was too high, so I moved the shop.
+* 많은 주민은 {재개발}보다 수리를 원해요. | يفضّل كثير من السكان الترميم على إعادة البناء. | Many residents want repairs rather than redevelopment.
+* 젊은 {건축가}가 이 도서관을 설계했어요. | صمّم هذه المكتبة معماري شاب. | A young architect designed this library.
+* 학교 옆에 작은 숲을 {조성할} 계획이에요. | الخطة أن ننشئ غابة صغيرة بجانب المدرسة. | The plan is to create a small wood beside the school.
+
+@lesson S1 | 계획 소개하기 | نعرض مشروعًا | Presenting a plan
+intro | البلدية تسأل السكان: ماذا نفعل بموقف السيارات القديم؟ نتعلّم أن نعرض مشروعًا أمام الناس بأسلوب رسمي، وأن نجيب عن أسئلتهم بهدوء. | The city asks residents what to do with an old car park. We learn to present a plan to an audience in formal style and to answer questions calmly.
+sum | نبدأ بـ 말씀드리겠습니다، ونعرض الهدف والمراحل، ثم نجيب: 좋은 질문입니다. | Open with 말씀드리겠습니다, give the aim and the stages, and answer questions with 좋은 질문입니다.
+# 계획을 말씀드리겠습니다 | أعرض عليكم الخطة | Let me present the plan
+rule | نفتتح العرض: 오늘은 …에 대해 말씀드리겠습니다. | Open a presentation: 오늘은 …에 대해 말씀드리겠습니다.
+rule | نذكر الهدف: 이 계획의 목적은 …는 것입니다. | State the aim: 이 계획의 목적은 …는 것입니다.
+rule | نرتّب المراحل: 먼저، 다음으로، 마지막으로. | Order the stages: 먼저, 다음으로, 마지막으로.
+- 말씀드리겠습니다. | سأحدّثكم، سأعرض عليكم. | I will tell you, I will present.
+- 이 계획의 목적 | هدف هذه الخطة | the aim of this plan
+- 먼저 | أولًا | first
+- 다음으로 | بعد ذلك | next
+- 마지막으로 | أخيرًا | finally
+> 오늘은 공원 계획에 대해 말씀드리겠습니다. | سأحدّثكم اليوم عن مشروع الحديقة. | Today I will talk about the plan for the park.
+> 이 계획의 목적은 녹지를 늘리는 것입니다. | هدف هذه الخطة زيادة المساحات الخضراء. | The aim of this plan is to increase green space.
+? 오늘은 새 주차장 계획에 대해 ___. | 말씀드리겠습니다 / 말씀하시겠습니다 / 말씀하십니까 | نتكلم عن أنفسنا بتواضع: 말씀드리다. | Humble, about ourselves: 말씀드리다.
+? 이 계획의 ___은 아이들이 안전하게 놀 곳을 만드는 것입니다. | 목적 / 질문 / 가격 | ما نريد الوصول إليه: 목적. | What we want to achieve: 목적.
+? 먼저 땅을 정리하고, ___ 나무를 심겠습니다. | 다음으로 / 때문에 / 반대로 | المرحلة التالية: 다음으로. | The next stage: 다음으로.
+? 이제 끝낼 시간입니다. ___ 예산을 보여 드리겠습니다. | 마지막으로 / 처음으로 / 먼저 | آخر نقطة في العرض: 마지막으로. | The last point of the talk: 마지막으로.
+? 이 계획의 목적은 교통사고를 ___ 것입니다. | 줄이는 / 줄이기 / 줄여서 | قبل 것 نضع صيغة -는: 줄이는 것. | Before 것 comes the -는 form: 줄이는 것.
+? 지금부터 공원의 위치___ 대해 설명하겠습니다. | 에 / 를 / 에서 | التعبير ثابت: 에 대해. | A fixed phrase: 에 대해.
+# 좋은 질문입니다 | سؤال جيد | A good question
+rule | نشكر السائل ثم نجيب: 좋은 질문입니다. | Thank the person, then answer: 좋은 질문입니다.
+rule | نعترف بالعيب ونقول إننا نفكّر فيه: 그 점은 저희도 고민하고 있습니다. | Admit a weak point and say you are working on it: 그 점은 저희도 고민하고 있습니다.
+rule | إن لم نعرف الجواب: 확인해서 알려 드리겠습니다. | If you don't know the answer: 확인해서 알려 드리겠습니다.
+- 질문 있으십니까? | هل لديكم أسئلة؟ | Do you have any questions?
+- 그 점은 고민하고 있습니다. | نفكّر في هذه النقطة. | We are thinking about that point.
+- 확인해서 알려 드리겠습니다. | سأتحقق وأخبركم. | I will check and let you know.
+- 의견을 듣고 싶습니다. | نودّ أن نسمع رأيكم. | We would like to hear your opinion.
+> 그 문제는 확인해서 알려 드리겠습니다. | سأتحقق من هذه المسألة وأخبركم. | I will check that matter and let you know.
+> 주민 여러분의 의견을 듣고 싶습니다. | نودّ أن نسمع رأي السكان. | We would like to hear what the residents think.
+? 발표는 여기까지입니다. 혹시 질문 ___? | 있으십니까 / 있을게요 / 있읍시다 | نسأل الحضور باحترام: 있으십니까. | Asking an audience politely: 있으십니까.
+? – 공사는 몇 달 걸립니까? – 지금은 정확히 모릅니다. ___ 알려 드리겠습니다. | 확인해서 / 포기해서 / 취소해서 | نتحقق أولًا ثم نخبرهم: 확인해서. | First we check, then we tell them: 확인해서.
+? – 공사 소음이 걱정됩니다. – 맞습니다. 그 점은 저희도 ___ 있습니다. | 고민하고 / 자랑하고 / 축하하고 | نعترف أن المشكلة تشغلنا: 고민하다. | Admitting that it concerns us: 고민하다.
+? 확인한 뒤에 이메일로 알려 ___. | 드리겠습니다 / 주시겠습니다 / 계시겠습니다 | أنا أفعل ذلك لكم: 드리다. | I do it for you: 드리다.
+? 주민들의 ___을 듣고 계획을 조금 바꿨습니다. | 의견 / 임대료 / 광장 | نسمع الآراء: 의견을 듣다. | We listen to opinions: 의견을 듣다.
+? ___ 질문입니다. 자료를 보면서 설명해 드리겠습니다. | 좋은 / 좋게 / 좋아서 | صفة قبل اسم: 좋은 질문. | An adjective before a noun: 좋은 질문.
+
+@words W2 | التنقّل والأماكن العامة | Getting around and public space
+보행자 | مارّ، ماشٍ في الشارع | pedestrian | 이 길은 보행자가 먼저예요. | الأولوية في هذا الطريق للمشاة. | On this street pedestrians come first. | 🚶
+횡단보도 | ممرّ المشاة | pedestrian crossing | 횡단보도에서 손을 들고 건너요. | نرفع يدنا ونعبر من ممرّ المشاة. | We raise a hand and cross at the crossing. | 🚸
+인도 | رصيف | pavement, sidewalk | 여기는 인도가 좁아서 위험해요. | الرصيف هنا ضيّق ولهذا هو خطر. | The pavement is narrow here, so it's dangerous. | 👣
+자전거 도로 | طريق الدراجات | cycle path | 강을 따라 자전거 도로가 이어져요. | يمتدّ طريق الدراجات على طول النهر. | A cycle path runs along the river. | 🚴
+대중교통 | المواصلات العامة | public transport | 저는 출근할 때 대중교통을 이용해요. | أستعمل المواصلات العامة للذهاب إلى العمل. | I use public transport to go to work. | 🚌
+환승역 | محطة تبديل الخطوط | transfer station | 다음 역은 2호선 환승역이에요. | المحطة التالية محطة تبديل إلى الخط الثاني. | The next stop is a transfer station for Line 2. | 🚇
+광장 | ساحة | square, plaza | 여름밤에는 광장에서 음악회가 열려요. | تقام حفلة موسيقية في الساحة في ليالي الصيف. | On summer nights there are concerts in the square. | ⛲
+벤치 | مقعد في الشارع أو الحديقة | bench | 할머니 두 분이 벤치에 앉아 계세요. | تجلس جدّتان على المقعد. | Two old ladies are sitting on the bench. | 🌲
+쉼터 | مكان للاستراحة | rest area, shelter | 더운 날에는 그늘진 쉼터가 필요해요. | نحتاج في الحرّ إلى مكان استراحة مظلّل. | On hot days we need a shady place to rest. | ⛱️
+경사로 | منحدر (بدل الدرج) | ramp | 계단 옆에 경사로를 만들었어요. | أنشأنا منحدرًا بجانب الدرج. | We built a ramp next to the stairs. | ♿
+이동해요 | ينتقل (이동하다) | move, get around (이동하다) | 이 도시에서는 모두 전차로 이동해요. | يتنقّل الجميع في هذه المدينة بالترام. | In this city everyone gets around by tram. | 🚋
+개방해요 | يفتح للجمهور (개방하다) | open to the public (개방하다) | 주말에는 학교 운동장을 개방해요. | يفتحون ملعب المدرسة للناس في نهاية الأسبوع. | At weekends they open the school playground to everyone. | 🔓
+* 휠체어도 올라갈 수 있게 {경사로}를 만듭시다. | لنبنِ منحدرًا حتى تصعد الكراسي المتحركة أيضًا. | Let's build a ramp so that wheelchairs can get up too.
+* {대중교통}이 편리하면 자동차가 필요 없어요. | لا حاجة إلى سيارة إذا كانت المواصلات سهلة. | With good public transport you don't need a car.
+* 차가 {인도} 위에 서 있어요. | تقف سيارة على الرصيف. | A car is parked on the pavement.
+* 이 정원은 봄에만 시민에게 {개방합니다}. | تُفتح هذه الحديقة للناس في الربيع فقط. | This garden is open to the public only in spring.
+* {광장}에 모인 사람들이 노래를 불렀어요. | غنّى الناس المجتمعون في الساحة. | The people gathered in the square sang.
+* 짐이 많을 때는 택시로 {이동하는} 게 편해요. | التنقّل بسيارة أجرة أسهل حين تكثر الأمتعة. | With a lot of luggage it's easier to get around by taxi.
+
+@lesson G1 | 따라서·그러므로·이로 인해 | لذلك، وبناءً عليه، وبسبب هذا | Therefore, hence, because of this
+intro | في الحديث نقول 그래서. أما في التقارير والمقالات فتربط الجملتين كلمات أقوى: واحدة تستنتج، وأخرى تعرض النتيجة. | In conversation we say 그래서. Reports and articles join two sentences with stronger words: some draw a conclusion, another shows a result.
+sum | للاستنتاج 따라서 أو 그러므로، ولعرض نتيجة ما حدث 이로 인해. | To conclude, 따라서 or 그러므로; to show what something led to, 이로 인해.
+# 따라서·그러므로 | بناءً على ذلك | Therefore, hence
+rule | 따라서 و 그러므로 = إذن، بناءً على ذلك. الجملة الأولى دليل والثانية استنتاج. | 따라서 and 그러므로 = therefore. The first sentence is the ground, the second the conclusion.
+rule | كثيرًا ما تنتهي الثانية بـ -아야 한다 أو -(으)ㄹ 필요가 있다. | The second sentence often ends in -아야 한다 or -(으)ㄹ 필요가 있다.
+rule | إذا خالفت الجملة الثانية الأولى نقول 그러나 لا 따라서. | If the second sentence goes against the first, use 그러나, not 따라서.
+- 따라서 | بناءً على ذلك | therefore
+- 그러므로 | إذن، ولهذا | hence, for that reason
+- 그러나 | لكن (كتابةً) | however (in writing)
+- 대책이 필요하다 | نحتاج إلى حلّ | measures are needed
+= 원인 → 따라서 → 결론 | سبب ← استنتاج | ground → conclusion
+> 따라서 새로운 대책을 세워야 한다. | بناءً على ذلك يجب أن نضع حلولًا جديدة. | Therefore new measures must be drawn up.
+> 그러므로 보행자의 안전이 가장 중요하다. | إذن سلامة المشاة هي الأهم. | Hence the safety of pedestrians matters most.
+? 이 길에서는 사고가 자주 난다. ___ 신호등을 설치해야 한다. | 따라서 / 그러나 / 반면에 | من الدليل إلى الاستنتاج: 따라서. | From the ground to the conclusion: 따라서.
+? 도심의 공기가 나빠지고 있다. ___ 자동차를 줄일 필요가 있다. | 그러므로 / 그렇지만 / 오히려 | استنتاج منطقي: 그러므로. | A logical conclusion: 그러므로.
+? 새 공원은 아름답다. ___ 집에서 너무 멀다. | 그러나 / 따라서 / 그러므로 | الثانية تخالف الأولى: 그러나. | The second goes against the first: 그러나.
+? 광장은 모두의 공간이다. 따라서 누구나 이용할 수 ___. | 있어야 한다 / 있으면 안 된다 / 없어야 한다 | الاستنتاج يوافق الدليل: للجميع. | The conclusion fits the ground: for everyone.
+? 이 다리는 지은 지 60년이 넘었다. 따라서 안전 점검을 ___. | 서둘러야 한다 / 미뤄도 된다 / 할 리가 없다 | جسر قديم، إذن نسرع بالفحص. | An old bridge, so the check is urgent.
+? “따라서”는 ___을 말할 때 쓴다. | 결론 / 예 / 반대 의견 | 따라서 تقدّم الاستنتاج. | 따라서 introduces a conclusion.
+# 이로 인해 | وبسبب هذا | Because of this
+rule | 이로 인해 = وبسبب هذا الأمر. نذكر حدثًا ثم ما نتج عنه، وغالبًا مشكلة. | 이로 인해 = because of this. First an event, then what came of it, often a problem.
+rule | بعدها خبر عن نتيجة، لا طلب ولا اقتراح: لا نقول 이로 인해 갑시다. | What follows reports a result, never a request or suggestion: not 이로 인해 갑시다.
+rule | تشبهها 그 결과 (والنتيجة)، وتصلح للنتائج الجيدة أيضًا. | 그 결과 (as a result) is similar, and works for good results too.
+- 이로 인해 | وبسبب هذا | because of this
+- 그 결과 | ونتيجةً لذلك | as a result
+- 불편을 겪다 | يعاني من الإزعاج | to suffer inconvenience
+- 피해가 크다 | الضرر كبير | the damage is great
+> 이로 인해 많은 시민이 불편을 겪었다. | وبسبب هذا انزعج كثير من السكان. | Because of this many citizens were inconvenienced.
+> 그 결과 동네가 훨씬 조용해졌다. | ونتيجةً لذلك صار الحي أهدأ بكثير. | As a result the neighbourhood became much quieter.
+? 어젯밤 지하철이 두 시간 동안 멈췄다. ___ 많은 사람이 집에 늦게 갔다. | 이로 인해 / 그러나 / 예를 들어 | حدث ثم ما نتج عنه: 이로 인해. | An event and what it caused: 이로 인해.
+? 임대료가 크게 올랐다. 이로 인해 작은 가게들이 문을 ___. | 닫았다 / 닫읍시다 / 닫아라 | بعد 이로 인해 خبر لا طلب. | 이로 인해 is followed by a statement, not a request.
+? 차 없는 거리를 만들었다. ___ 걷는 사람이 두 배로 늘었다. | 그 결과 / 그렇지만 / 왜냐하면 | نتيجة جيدة: 그 결과. | A good result: 그 결과.
+? 공사가 석 달 늦어졌다. 이로 ___ 주민들이 불편을 겪었다. | 인해 / 위해 / 대해 | التعبير ثابت: 이로 인해. | A fixed phrase: 이로 인해.
+? 폭우로 도로가 물에 잠겼다. 이로 인해 ___. | 버스가 다니지 못했다 / 날씨가 맑았다 / 우산을 사세요 | نتيجة إغلاق الطريق: توقّف الحافلات. | What the flooded road caused: no buses.
+? 비가 올 것 같네요. ___ 우산을 가져가세요. | 그러니까 / 이로 인해 / 그 결과 | مع الطلب نقول 그러니까. | With a request we say 그러니까.
+
+@lesson G2 | -(으)ㄴ 나머지·-(으)ㄴ/는 탓에·-기에 | أسباب بألوان مختلفة | Reasons with a colour
+intro | ثلاث طرق لذكر السبب، ولكل واحدة لون: مبالغة أدّت إلى نتيجة، أو لوم على سبب سيّئ، أو شيء لاحظناه فتصرّفنا. | Three ways to give a reason, each with its own colour: too much of something led to a result, blame for something bad, or something we noticed and acted on.
+sum | زاد عن حدّه: 놀란 나머지. نلوم السبب: 늦은 탓에. لاحظنا فتصرّفنا: 춥기에. | Too much of it: 놀란 나머지. Blaming the cause: 늦은 탓에. We noticed and acted: 춥기에.
+# 놀란 나머지 | من شدّة الدهشة | So surprised that
+rule | -(으)ㄴ 나머지 = زاد الأمر عن حدّه فحدث شيء: 놀란 나머지 소리를 질렀다. | -(으)ㄴ 나머지 = something went so far that it led to a result: 놀란 나머지 소리를 질렀다.
+rule | نستعمل -(으)ㄴ دائمًا مع الفعل والصفة: 서두른 나머지، 기쁜 나머지. | Always -(으)ㄴ, with verbs and adjectives: 서두른 나머지, 기쁜 나머지.
+rule | كثيرًا ما تسبقها 너무. وبعدها خبر عمّا حدث، لا طلب. | 너무 often stands before it. A report of what happened follows, not a request.
+- 놀란 나머지 | من شدّة الدهشة | so surprised that
+- 기쁜 나머지 | من شدّة الفرح | so happy that
+- 서두른 나머지 | من شدّة الاستعجال | in too much of a hurry
+- 긴장한 나머지 | من شدّة التوتّر | so nervous that
+> 너무 서두른 나머지 지갑을 두고 나왔다. | استعجلت كثيرًا حتى نسيت محفظتي. | I was in such a hurry that I left my wallet behind.
+> 사라는 기쁜 나머지 눈물을 흘렸다. | بكت سارة من شدّة الفرح. | Sara was so happy that she shed tears.
+? 갑자기 불이 꺼져서 너무 ___ 나머지 컵을 떨어뜨렸다. | 놀란 / 놀라는 / 놀랄 | قبل 나머지 دائمًا -(으)ㄴ. | Always -(으)ㄴ before 나머지.
+? 발표 전에 너무 긴장한 ___ 이름도 말하지 못했다. | 나머지 / 덕분에 / 대신에 | شدّة التوتّر أدّت إلى نتيجة: 나머지. | Too much nervousness led to this: 나머지.
+? 건축가는 일을 너무 많이 한 나머지 결국 ___. | 쓰러졌다 / 건강해졌다 / 쉬세요 | المبالغة تؤدّي إلى نتيجة سيئة. | Going too far leads to a bad result.
+? 너무 ___ 나머지 문을 잠그지 않고 나갔다. | 서두른 / 서둘러 / 서두르기 | الفعل مع -(으)ㄴ: 서두른. | The verb with -(으)ㄴ: 서두른.
+? 합격 소식을 듣고 ___ 나머지 모르는 사람을 안을 뻔했다. | 기쁜 / 기뻐 / 기쁘게 | الصفة مع -(으)ㄴ: 기쁜. | The adjective with -(으)ㄴ: 기쁜.
+? 배가 너무 고픈 나머지 식은 밥을 다 ___. | 먹어 버렸다 / 먹읍시다 / 먹으세요 | بعد 나머지 خبر لا طلب. | After 나머지 comes a statement, not a request.
+# 늦은 탓에·춥기에 | لوم السبب، وملاحظته | Blaming, and noticing
+rule | 탓에 تلوم سببًا جلب نتيجة سيئة: 길이 좁은 탓에 사고가 난다. للنتيجة الجيدة 덕분에. | 탓에 blames a cause for a bad result: 길이 좁은 탓에 사고가 난다. For a good one: 덕분에.
+rule | -기에 كتابية: لاحظت شيئًا فتصرّفت: 날씨가 춥기에 창문을 닫았다. | -기에 is bookish: I noticed something and acted on it: 날씨가 춥기에 창문을 닫았다.
+rule | لا يأتي عادةً بعد -기에 أمر ولا اقتراح؛ معهما نقول -(으)니까. | As a rule no order or suggestion after -기에; use -(으)니까 for those.
+- 길이 좁은 탓에 | بسبب ضيق الطريق | because the road is narrow
+- 잠을 못 잔 탓에 | بسبب قلّة النوم | through lack of sleep
+- 날씨가 춥기에 | لمّا رأيت الجوّ باردًا | as the weather was cold
+- 맛있어 보이기에 | لأنه بدا لذيذًا | as it looked delicious
+> 길이 좁은 탓에 버스가 들어오지 못한다. | لا تدخل الحافلة بسبب ضيق الطريق. | Buses can't get in because the road is too narrow.
+> 빵이 맛있어 보이기에 두 개 샀다. | بدا الخبز لذيذًا فاشتريت اثنين. | The bread looked delicious, so I bought two.
+? 녹지가 부족한 ___ 여름에 도시가 더 덥다. | 탓에 / 덕분에 / 대신에 | نلوم سببًا سيّئًا: 탓에. | Blaming a bad cause: 탓에.
+? 이웃들이 도와준 ___ 이사를 빨리 끝냈다. | 덕분에 / 탓에 / 나머지 | نتيجة جيدة: 덕분에. | A good result: 덕분에.
+? 문이 열려 ___ 안으로 들어가 보았다. | 있기에 / 있어도 / 있거나 | لاحظت الباب مفتوحًا فدخلت: -기에. | I noticed the open door and went in: -기에.
+? 날씨가 ___ 따뜻한 옷을 입으세요. | 추우니까 / 추운 탓에 / 추운 나머지 | مع الطلب نستعمل -(으)니까. | With a request use -(으)니까.
+? 어제 늦게 ___ 탓에 아침 회의에 늦었다. | 잔 / 자 / 자서 | قبل 탓에 صيغة الوصف: 잔. | 탓에 follows the modifying form: 잔.
+? 길에서 아이가 울고 ___ 왜 우는지 물어보았다. | 있기에 / 있는 나머지 / 있느라고 | ما لاحظته دفعني إلى السؤال: -기에. | What I noticed made me ask: -기에.
+
+@lesson R1 | 읽기: 철길이 공원이 된 동네 | قراءة: سكّة صارت حديقة | Reading: The railway that became a park
+intro | مقال قصير عن حيّ مات فيه خط قطار قديم، ثم اختلف السكان: موقف سيارات أم حديقة؟ | A short article about a neighbourhood with a dead railway line, and a disagreement: a car park or a park?
+sum | صارت السكّة حديقة، وزاد الزوّار والإيجار معًا. النجاح أيضًا يحتاج إلى تخطيط. | The railway became a park; visitors rose, and so did the rent. Success needs planning too.
+# 주차장이냐, 공원이냐 | موقف سيارات أم حديقة؟ | Car park or park?
+rule | ابحث في النص عن 따라서 و 이로 인해 و 그러나: كل واحدة تكشف صلة الجملة بما قبلها. | Look for 따라서, 이로 인해 and 그러나 in the text: each shows how a sentence ties to the last.
+- 철길 | سكّة القطار | railway track
+- 찬성과 반대 | التأييد والمعارضة | for and against
+- 산책하다 | يتمشّى | to go for a walk
+- 고민 | همّ، مشكلة تشغل البال | worry, problem to solve
+> 우리 동네에는 오래된 철길이 있었다. 기차가 다니지 않게 된 뒤로 쓰레기만 쌓였다. | كانت في حيّنا سكّة قديمة. توقّفت القطارات فلم يبقَ فيها إلا القمامة. | We had an old railway. Once the trains stopped, only rubbish piled up there.
+> 시청은 그 자리에 주차장을 만들려고 했다. 그러나 주민의 절반 이상이 반대했다. | أرادت البلدية موقف سيارات هناك، لكن أكثر من نصف السكان عارضوا. | City hall wanted a car park there, but over half of the residents were against it.
+> “차가 쉴 곳은 많지만 사람이 쉴 곳은 없습니다.” 회의에서 한 할머니가 말했다. | قالت جدّة في الاجتماع: «أماكن راحة السيارات كثيرة، ولا مكان لراحة الناس». | “Cars have many places to rest. People have none,” a grandmother told the meeting.
+> 결국 철길은 긴 공원이 되었다. 아침에는 노인들이, 저녁에는 가족들이 이곳을 산책한다. | صارت السكّة حديقة طويلة: يتمشّى فيها كبار السن صباحًا والعائلات مساءً. | In the end it became a long park: the elderly walk there early, families at night.
+> 공원이 유명해지자 카페가 늘었다. 이로 인해 임대료가 올라 오래된 가게 세 곳이 떠났다. | اشتهرت الحديقة فزادت المقاهي وارتفع الإيجار، فرحلت ثلاثة محلّات قديمة. | The park grew famous and cafés came. Rents rose, and three old shops left.
+> 공원을 만드는 것으로 끝이 아니다. 따라서 이웃을 지키는 계획도 함께 세워야 한다. | لا ينتهي الأمر بإنشاء حديقة. يجب أن نخطّط لحماية الجيران أيضًا. | Making a park isn't the end. We must also plan how to keep our neighbours.
+? 기차가 다니지 않게 된 뒤 철길에는 ___가 쌓였다. | 쓰레기 / 나무 / 자전거 | في النص: 쓰레기만 쌓였다. | In the text: 쓰레기만 쌓였다.
+? 시청의 처음 계획은 ___을 만드는 것이었다. | 주차장 / 공원 / 시장 | في النص: 주차장을 만들려고 했다. | In the text: 주차장을 만들려고 했다.
+? 주민의 절반 이상은 시청의 계획에 ___. | 반대했다 / 찬성했다 / 관심이 없었다 | في النص: 절반 이상이 반대했다. | In the text: 절반 이상이 반대했다.
+? 할머니는 ___이 쉴 곳이 필요하다고 생각했다. | 사람 / 자동차 / 관광객 | في النص: 사람이 쉴 곳은 없습니다. | In the text: 사람이 쉴 곳은 없습니다.
+? 오래된 가게들이 떠난 이유는 ___이다. | 오른 임대료 / 줄어든 손님 / 시끄러운 기차 | في النص: 임대료가 올라 떠났다. | In the text: 임대료가 올라 떠났다.
+? 글쓴이는 ___ 계획도 필요하다고 말한다. | 이웃을 지키는 / 카페를 늘리는 / 철길을 다시 여는 | في النص: 이웃을 지키는 계획. | In the text: 이웃을 지키는 계획.
+# 말의 뿌리: 통·로·보·건 | جذور الكلمات | Word roots
+rule | 로 = طريق: 도로، 통로. وفي أول الكلمة تصير 노: 노선 (خط السير). | 로 = road, way: 도로, 통로. At the start of a word it becomes 노: 노선 (route).
+rule | 보행자 = 보 (يمشي) + 행 (يسير) + 자 (شخص). | 보행자 = 보 (walk) + 행 (go) + 자 (person).
+= 통 | يمرّ، يصل بين شيئين: 교통، 통과 | pass through: 교통, 통과
+= 로 | طريق: 도로، 통로 | way, route: 도로, 통로
+= 보 | يمشي: 보행자، 도보 | walk: 보행자, 도보
+= 건 | يبني: 건물، 건설 | build: 건물, 건설
+- 통과 | عبور، مرور | passing through
+- 통로 | ممرّ | passage, aisle
+- 도보 | المشي على القدمين | going on foot
+- 건설 | تشييد، بناء | construction
+> 역에서 박물관까지 도보로 10분 걸려요. | من المحطة إلى المتحف عشر دقائق مشيًا. | It's a ten-minute walk from the station to the museum.
+> 통로에 짐을 두지 마세요. | لا تضعوا الأمتعة في الممرّ. | Please don't leave luggage in the aisle.
+? 버스를 타지 않아도 돼요. ___로 5분이면 가요. | 도보 / 통로 / 건설 | مشيًا على القدمين: 도보. | On foot: 도보.
+? 비행기에서 창가 자리와 ___ 자리 중에 어디가 좋으세요? | 통로 / 도로 / 통과 | المقعد عند الممرّ: 통로 자리. | An aisle seat: 통로 자리.
+? 새 다리의 ___에 3년이 걸렸다. | 건설 / 도보 / 통로 | بناء الجسر: 건설. | Building a bridge: 건설.
+? “도로”와 “통로”의 “로”는 ___이라는 뜻이다. | 길 / 물 / 집 | 로 = طريق. | 로 = way, road.
+? “보행자”의 “보”는 ___는 뜻이다. | 걷는다 / 짓는다 / 만난다 | 보 = يمشي. | 보 = walk.
+? 터널을 ___하면 바로 바다가 보여요. | 통과 / 건설 / 도보 | نعبر النفق: 통과하다. | Going through a tunnel: 통과하다.
+
+@lesson Q1 | 58과 복습 | مراجعة الوحدة 58 | Review: unit 58
+intro | مراجعة كلمات المدينة والتنقّل، وعرض المشاريع، وروابط الاستنتاج، والأسباب بألوانها. | Review of city and transport words, presenting a plan, linking words for conclusions, and the coloured reasons.
+sum | راجعنا الوحدة 58. التالي: الصحة والأخلاق، وكيف نقول رأينا بلطف وحذر. | Unit 58 reviewed. Next: health and ethics, and how to give an opinion softly and with care.
+words
+# 따라서 더 걷기 좋은 도시가 필요하다 | نحو مدينة أصلح للمشي | For a more walkable city
+rule | للاستنتاج 따라서 و 그러므로، ولعرض النتيجة 이로 인해 و 그 결과. | To conclude: 따라서, 그러므로. To show a result: 이로 인해, 그 결과.
+rule | المبالغة -(으)ㄴ 나머지، واللوم 탓에، والملاحظة -기에. | Excess: -(으)ㄴ 나머지. Blame: 탓에. Noticing: -기에.
+- 살기 좋은 도시 | مدينة العيش فيها جيد | a city good to live in
+- 의견을 듣고 싶습니다. | نودّ سماع رأيكم. | We would like to hear your views.
+- 불편을 겪다 | يعاني من الإزعاج | to suffer inconvenience
+- 놀란 나머지 | من شدّة الدهشة | so surprised that
+> 인도가 좁은 탓에 유모차가 다니기 어렵다. | يصعب مرور عربات الأطفال بسبب ضيق الرصيف. | The pavement is so narrow that prams can hardly pass.
+> 이로 인해 도심의 빈집이 크게 늘었다. | وبسبب هذا زادت البيوت المهجورة كثيرًا في وسط المدينة. | Because of this, empty houses in the centre have greatly increased.
+? 사고가 많은 길이다. ___ 횡단보도를 더 만들어야 한다. | 따라서 / 그러나 / 반면에 | استنتاج: 따라서. | A conclusion: 따라서.
+? 오래된 시장을 ___ 그 자리에 고층 건물을 지었다. | 철거하고 / 개방하고 / 이동하고 | هُدم السوق أولًا: 철거하다. | The market was knocked down first: 철거하다.
+? 너무 ___ 나머지 버스를 반대쪽에서 탔다. | 서두른 / 서두를 / 서두르는 | -(으)ㄴ 나머지. | Always -(으)ㄴ 나머지.
+? 지하철을 갈아타려면 ___에서 내려야 해요. | 환승역 / 횡단보도 / 쉼터 | نبدّل الخط في 환승역. | We change lines at a 환승역.
+? 어젯밤 정전이 있었다. 이로 ___ 신호등이 모두 꺼졌다. | 인해 / 위해 / 대해 | تعبير ثابت: 이로 인해. | A fixed phrase: 이로 인해.
+? 다음 주부터 시청 옥상 정원을 시민들에게 ___. | 개방합니다 / 철거합니다 / 이사합니다 | نفتحها للناس: 개방하다. | Opening it to people: 개방하다.
+? 오늘은 새 도서관 계획에 대해 말씀___. | 드리겠습니다 / 하시겠습니다 / 하십시오 | نتحدّث عن أنفسنا بتواضع: 말씀드리다. | Humbly, about ourselves: 말씀드리다.
+? 가게 앞에 사람이 많이 서 ___ 나도 줄을 섰다. | 있기에 / 있거나 / 있더라도 | لاحظت الناس فوقفت معهم: -기에. | I noticed the queue and joined it: -기에.

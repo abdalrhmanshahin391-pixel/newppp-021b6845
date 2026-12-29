@@ -1,0 +1,122 @@
+name: Korean lessons
+on:
+  pull_request:
+    paths:
+      - "supabase/korean-course/**"
+      - "supabase/migrations/*_korean_*.sql"
+      - "drizzle/migrations/*_korean_*.sql"
+      - "scripts/build-korean-course-sql.*"
+      - "scripts/check-french-lessons.mjs"
+      - "scripts/path-course.*"
+      - "src/lib/path-course-checks.ts"
+      - "src/lib/course-language.ts"
+      - "src/lib/korean-course.test.ts"
+      - "src/lib/korean*"
+      - "src/lib/guides/guide-html.ts"
+      - "src/components/rita-lessons/WordSound.tsx"
+      - "src/components/rita-lessons/word-sound.css"
+      - "src/lib/path-titles-*"
+      - "src/lib/path-words*"
+      - "src/lib/rita-lesson-*"
+      - "src/components/rita-lessons/words-page/**"
+      - "src/components/rita-lessons/quiz-page/**"
+      - "src/components/rita-study/StudyPage.tsx"
+      - "src/components/rita-study/GuideFrame.tsx"
+      - "src/styles.css"
+      - "src/components/rita/PhraseDialog.tsx"
+      - "src/assets/korean-fonts.css"
+      - "public/fonts/guides/noto-sans-kr-*"
+      - "src/lib/voice/device-voice*"
+      - "src/components/rita/FreeTalk.tsx"
+      - "src/lib/title-words.ts"
+      - ".github/workflows/korean-lessons-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  course:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Words, sounds, letters, types and format
+        run: |
+          node --test src/lib/korean.test.ts src/lib/card-speech.test.ts src/lib/voice/device-voice.test.ts src/lib/path-words.test.ts src/lib/guides/*.test.ts src/lib/books-reader.test.ts src/lib/pairs/*.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          bun test src/lib/study/study-practice.test.ts
+          bunx tsc --noEmit
+          FILES="$(tr '\n' ' ' <<'LIST'
+          src/lib/korean-course.test.ts
+          src/lib/korean.ts
+          src/lib/korean.test.ts
+          src/lib/korean-fonts.ts
+          src/lib/path-titles-en.ts
+          src/lib/path-words.ts
+          src/lib/path-words.test.ts
+          src/lib/course-language.ts
+          src/lib/card-speech.ts
+          src/lib/card-speech.test.ts
+          src/lib/filler-language.ts
+          src/lib/free-talk-emith.ts
+          src/lib/guides/guide-html.ts
+          src/lib/phrase-cache.ts
+          src/lib/rita-learning-guard.ts
+          src/lib/rita-phrase.ts
+          src/lib/rita-phrase.functions.ts
+          src/lib/sentence-coach.ts
+          src/lib/study/study-actions.ts
+          src/lib/study/study-practice.ts
+          src/lib/title-words.ts
+          src/lib/voice/device-voice.ts
+          src/lib/voice/device-voice.test.ts
+          src/components/rita-lessons/WordSound.tsx
+          src/components/rita-lessons/LessonPathView.tsx
+          src/components/rita-lessons/words-page/PathWordsPage.tsx
+          src/components/rita-lessons/words/WordStopEditor.tsx
+          src/components/rita-lessons/admin/book/BookBits.tsx
+          src/components/rita-study/QuestionPreview.tsx
+          src/components/rita-study/GuideFrame.tsx
+          src/components/rita-study/StudyPage.tsx
+          src/components/rita/PhraseDialog.tsx
+          src/components/rita/RitaSheet.tsx
+          src/components/rita/chat-text.ts
+          scripts/path-course.mjs
+          scripts/build-korean-course-sql.mjs
+          scripts/check-french-lessons.mjs
+          LIST
+          )"
+          bunx eslint $FILES || { bunx eslint --fix $FILES; echo FORMAT-START; git diff; echo FORMAT-END; exit 1; }
+      - name: Lessons, words, questions and migrations
+        run: node --test src/lib/korean-course.test.ts
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Browsers
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - name: The Korean pages, phone, iPad and laptop, Arabic and English
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          for dir in supabase/korean-course/*/; do
+            level="$(basename "$dir")"
+            COURSE=korean PRINT_PREVIEW=1 node scripts/check-french-lessons.mjs "$level"
+            COURSE=korean BROWSER=webkit node scripts/check-french-lessons.mjs "$level"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: korean-lessons-preview
+          path: output/korean-lessons/*.png
+          if-no-files-found: ignore

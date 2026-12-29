@@ -172,7 +172,11 @@ export async function getPhraseAudio(
 
 let current: HTMLAudioElement | null = null;
 
+/** Counts the stops, so that a sound still being made then is not played after one. */
+let stops = 0;
+
 export function stopPhraseAudio() {
+  stops += 1;
   if (speaking) {
     speaking = false;
     window.speechSynthesis.cancel();
@@ -186,12 +190,56 @@ export function stopPhraseAudio() {
 
 let speaking = false;
 
-/** The browser's own voice, for a language without a recorded one; false when it has none. */
-export async function speakPhrase(text: string, tag: string, rate: number): Promise<boolean> {
+const inArmenian = (tag: string) => /^hy\b/i.test(tag);
+
+/**
+ * Starts on an Armenian phrase's sound, so that it is there by the time the learner taps: the lessons'
+ * recording, or one made on the device, since few devices have a voice for Armenian.
+ */
+export function preparePhrase(text: string, tag: string): void {
+  if (inArmenian(tag)) void siteVoice(text);
+}
+async function siteVoice(text: string): Promise<string | null> {
+  try {
+    const { prepareVoice } = await import("./voice/free-voice.ts");
+    return (await prepareVoice(text, "hy"))?.address ?? null;
+  } catch {
+    return null;
+  }
+}
+/** A blink of silence: a player that a tap has started may be given its clip later (an iPad's rule). */
+const BLINK = `data:audio/wav;base64,${"UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACA"}${"gICA".repeat(133)}`;
+
+/**
+ * The browser's own voice, for a language without a recorded one; false when it has none. Armenian
+ * has the site's voice first. `onStart`: the sound begins now, after it was made if need be.
+ */
+export async function speakPhrase(
+  text: string,
+  tag: string,
+  rate: number,
+  onStart?: () => void,
+): Promise<boolean> {
   stopPhraseAudio();
+  const mine = stops;
+  if (inArmenian(tag) && typeof Audio !== "undefined") {
+    const audio = new Audio(BLINK);
+    void audio.play().catch(() => undefined);
+    const address = await siteVoice(text);
+    if (mine !== stops) return false;
+    if (address) {
+      onStart?.();
+      audio.defaultPlaybackRate = rate;
+      audio.src = address;
+      audio.playbackRate = rate;
+      return playToTheEnd(audio);
+    }
+  }
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  // Armenian and Japanese are said by a voice of their own or not at all.
+  // Armenian, Japanese and Korean are said by a voice of their own or not at all.
   if (needsOwnVoice(tag) && !(await canSay(tag))) return false;
+  if (mine !== stops) return false;
+  onStart?.();
   return new Promise((resolve) => {
     const said = new SpeechSynthesisUtterance(plainJapanese(text));
     said.lang = tag;
@@ -216,16 +264,20 @@ export async function speakPhrase(text: string, tag: string, rate: number): Prom
 /** Plays a URL, replacing anything already playing; resolves when it ends or fails. */
 export function playPhraseUrl(url: string): Promise<boolean> {
   stopPhraseAudio();
+  return playToTheEnd(new Audio(url));
+}
+
+function playToTheEnd(audio: HTMLAudioElement): Promise<boolean> {
   return new Promise((resolve) => {
-    const audio = new Audio(url);
     current = audio;
     const done = (ok: boolean) => {
       if (current === audio) current = null;
       resolve(ok);
     };
-    audio.onended = () => done(true);
+    // Checked, because an event of the player's clip before may still arrive.
+    audio.onended = () => audio.ended && done(true);
     audio.onerror = () => done(false);
-    audio.onpause = () => done(false);
+    audio.onpause = () => audio.paused && !audio.ended && done(false);
     audio.play().catch(() => done(false));
   });
 }

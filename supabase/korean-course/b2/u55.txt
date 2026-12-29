@@ -1,0 +1,214 @@
+@unit 55 | الأدب والقصص | Literature and stories
+
+@words W1 | الرواية والراوي | The novel and its narrator
+화자 | الراوي | narrator | 이 소설의 화자는 열 살 소녀예요. | راوية هذه الرواية بنت في العاشرة. | The narrator of this novel is a ten-year-old girl. | 👧
+시점 | وجهة نظر السرد | point of view (in a story) | 이 이야기는 고양이의 시점에서 시작해요. | تبدأ هذه القصة من وجهة نظر قطة. | This story opens from a cat's point of view. | 👁️
+등장인물 | شخصيات القصة | character (in a story) | 등장인물이 많아서 이름을 외우기 힘들어요. | الشخصيات كثيرة ويصعب حفظ أسمائها. | There are so many characters that their names are hard to remember. | 🎭
+추리 소설 | رواية بوليسية | detective novel | 추리 소설은 범인을 찾는 재미가 있어요. | متعة الرواية البوليسية في البحث عن الجاني. | The fun of a detective novel is finding the culprit. | 🕵️
+장편 소설 | رواية طويلة | full-length novel | 방학 동안 장편 소설을 세 권 읽었어요. | قرأت ثلاث روايات طويلة في العطلة. | I read three full-length novels in the holidays. | 📚
+배경 | خلفية القصة (المكان والزمان) | setting | 이 소설의 배경은 겨울 바다예요. | مكان أحداث هذه الرواية بحر في الشتاء. | The setting of this novel is the winter sea. | 🏞️
+범인 | الجاني | culprit | 형사가 마지막 장에서 범인을 찾아요. | يعثر المحقق على الجاني في الفصل الأخير. | The detective finds the culprit in the last chapter. | 🔍
+반전 | انقلاب مفاجئ في الأحداث | plot twist | 마지막 장에 큰 반전이 있어요. | في الفصل الأخير مفاجأة كبيرة. | There is a big twist in the last chapter. | 😲
+대사 | حوار الشخصية (في عمل فني) | line, dialogue | 배우들이 무대 뒤에서 대사를 외워요. | يحفظ الممثلون حوارهم خلف المسرح. | The actors learn their lines behind the stage. | 💬
+속편 | جزء ثانٍ من عمل | sequel | 이 소설의 속편이 내년에 나와요. | يصدر الجزء الثاني من هذه الرواية السنة القادمة. | The sequel to this novel comes out next year. | 📗
+묘사해요 | يصف (في الأدب) (묘사하다) | depict, describe (묘사하다) | 작가는 시골 풍경을 아름답게 묘사해요. | يصف الكاتب منظر الريف وصفًا جميلًا. | The author depicts the countryside beautifully. | 🖌️
+상징해요 | يرمز إلى (상징하다) | symbolise (상징하다) | 이 시에서 새는 자유를 상징해요. | يرمز الطائر في هذه القصيدة إلى الحرية. | In this poem the bird symbolises freedom. | 🐦
+* {화자}가 거짓말을 하고 있다는 것을 나중에 알았어요. | عرفت لاحقًا أن الراوي كان يكذب. | I found out later that the narrator was lying.
+* 이 작가의 {단편 소설}은 짧지만 마음에 오래 남아요. | قصص هذا الكاتب قصيرة لكنها تبقى في القلب طويلًا. | This author's short stories are brief but stay with you.
+* {반전}을 미리 말하면 재미가 없어져요. | إذا كشفت المفاجأة مسبقًا ضاعت المتعة. | It spoils the fun if you give away the twist.
+* 소설의 첫 장면은 비 오는 골목을 {묘사해요}. | يصف المشهد الأول من الرواية زقاقًا ممطرًا. | The first scene of the novel depicts an alley in the rain.
+* 이 드라마는 70년대 서울을 {배경}으로 해요. | تدور أحداث هذا المسلسل في سول في السبعينيات. | This drama is set in Seoul in the seventies.
+* 저는 이 {등장인물}의 마음을 잘 알겠어요. | أفهم جيدًا مشاعر هذه الشخصية. | I understand very well how this character feels.
+
+@lesson S1 | 소설 이야기하기 | نتحدث عن رواية | Talking about a novel
+intro | ما الذي نقوله حين يسألنا أحد عن رواية قرأناها؟ عمّ تتحدث، وما الذي أعجبنا، وكل ذلك دون أن نكشف النهاية. | What do we say when someone asks about a novel we've read? What it's about and what we liked, all without giving away the ending.
+sum | الموضوع: 이 소설은 …에 대한 이야기예요. الأثر: 여운이 남아요. وبلا كشف النهاية: 결말은 말 안 할게요. | The subject: 이 소설은 …에 대한 이야기예요. The effect: 여운이 남아요. No spoilers: 결말은 말 안 할게요.
+# 어떤 이야기예요? | عمّ تتحدث القصة؟ | What is the story about?
+rule | الموضوع: 이 소설은 한 가족에 대한 이야기예요. | The subject: 이 소설은 한 가족에 대한 이야기예요.
+rule | المكان والزمان: 부산을 배경으로 해요 = تدور أحداثها في بوسان. | Place and time: 부산을 배경으로 해요 = it is set in Busan.
+rule | نحافظ على المفاجأة: 결말은 말 안 할게요. 직접 읽어 보세요. | Keep the surprise: 결말은 말 안 할게요. 직접 읽어 보세요.
+- 한 가족에 대한 이야기예요. | قصة عن عائلة. | It's a story about a family.
+- 부산을 배경으로 해요. | تدور أحداثها في بوسان. | It is set in Busan.
+- 실제 이야기예요? | هل هي قصة حقيقية؟ | Is it a true story?
+- 결말은 말 안 할게요. | لن أخبرك بالنهاية. | I won't tell you the ending.
+- 직접 읽어 보세요. | اقرأها بنفسك. | Read it for yourself.
+> 이 소설은 바다를 떠난 어부에 대한 이야기예요. | هذه الرواية عن صياد ترك البحر. | This novel is about a fisherman who left the sea.
+> 이야기는 작은 섬마을을 배경으로 해요. | تدور القصة في قرية على جزيرة صغيرة. | The story is set in a village on a small island.
+? 이 책은 두 친구의 우정에 ___ 이야기예요. | 대한 / 따른 / 비한 | «قصة عن»: 에 대한 이야기. | “A story about”: 에 대한 이야기.
+? 이 소설은 19세기 이집트를 ___으로 해요. | 배경 / 결말 / 반전 | المكان والزمان: 배경. | Place and time: 배경.
+? 아직 안 읽으셨어요? 그럼 ___은 말 안 할게요. | 결말 / 제목 / 작가 이름 | لا نكشف النهاية: 결말. | We don't give away the ending: 결말.
+? – 이거 ___ 이야기예요? – 아니요, 작가가 상상해서 썼어요. | 실제 / 짧은 / 슬픈 | الجواب «من الخيال»، فالسؤال عن الحقيقة: 실제. | The answer is “imagined”, so we asked if it was true: 실제.
+? 내용이 궁금하면 ___ 읽어 보세요. | 직접 / 별로 / 전혀 | «بنفسك»: 직접. | “For yourself”: 직접.
+? 이 이야기는 할머니의 어린 시절___ 바탕으로 해요. | 을 / 에 / 이 | «يستند إلى»: 을/를 바탕으로 하다. | “Is based on”: 을/를 바탕으로 하다.
+# 여운이 남아요 | تترك أثرًا في النفس | It stays with you
+rule | 여운 = ما يبقى في النفس بعد النهاية: 여운이 남는 소설. | 여운 = what lingers after the end: 여운이 남는 소설.
+rule | حين لا نستطيع ترك الكتاب: 손에서 놓을 수가 없었어요. | When a book can't be put down: 손에서 놓을 수가 없었어요.
+rule | والنقد بلطف: 앞부분은 좀 지루했지만 뒤로 갈수록 재미있었어요. | Gentle criticism: 앞부분은 좀 지루했지만 뒤로 갈수록 재미있었어요.
+- 여운이 남아요. | يبقى أثرها في النفس. | It stays with you.
+- 손에서 놓을 수가 없었어요. | لم أستطع أن أترك الكتاب. | I couldn't put it down.
+- 주인공에게 공감이 갔어요. | شعرت بما يشعر به البطل. | I could relate to the main character.
+- 문장이 참 아름다워요. | جملها جميلة حقًا. | The sentences are truly beautiful.
+- 제 취향은 아니었어요. | لم تكن من ذوقي. | It wasn't my taste.
+> 뒤로 갈수록 이야기가 점점 재미있어졌어요. | كلما تقدمت القصة ازدادت متعة. | The further it went, the better the story got.
+> 마지막 문장을 읽고 한참 동안 가만히 있었어요. | بعد الجملة الأخيرة بقيت صامتًا وقتًا طويلًا. | After the last sentence I sat still for a long while.
+? 다 읽은 지 한 달이 됐는데 아직도 ___이 남아요. | 여운 / 배경 / 반전 | أثر يبقى بعد القراءة: 여운이 남다. | What lingers after reading: 여운이 남다.
+? 너무 재미있어서 책을 손에서 ___ 수가 없었어요. | 놓을 / 잡을 / 읽을 | لم أستطع ترك الكتاب: 손에서 놓을 수가 없다. | Couldn't put it down: 손에서 놓을 수가 없다.
+? 앞부분은 지루했지만 뒤로 ___ 재미있었어요. | 갈수록 / 가도록 / 가느라고 | «كلما تقدمت»: 갈수록. | “The further it went”: 갈수록.
+? 저도 비슷한 경험이 있어서 주인공에게 ___이 갔어요. | 공감 / 반전 / 결말 | نشعر بما تشعر به الشخصية: 공감이 가다. | Feeling what a character feels: 공감이 가다.
+? 유명한 책이지만 제 ___은 아니었어요. 저는 짧은 글이 더 좋아요. | 취향 / 여운 / 시점 | الذوق الشخصي: 취향. | Personal taste: 취향.
+? 문장이 참 ___ 소리 내어 읽고 싶어요. | 아름다워서 / 아름답어서 / 아름다우서 | ㅂ يتحوّل: 아름다워서. | ㅂ changes: 아름다워서.
+
+@words W2 | الجو والحواس | Atmosphere and the senses
+분위기 | جو، أجواء | atmosphere, mood | 그 카페는 분위기가 참 따뜻해요. | أجواء ذلك المقهى دافئة حقًا. | That café has a really warm atmosphere. | 🕯️
+향기 | رائحة طيبة | fragrance | 창문으로 장미 향기가 들어와요. | تدخل رائحة الورد من النافذة. | The scent of roses comes in through the window. | 🌸
+어둠 | ظلام | darkness | 고양이는 어둠 속에서도 잘 봐요. | ترى القطة جيدًا حتى في الظلام. | Cats see well even in the dark. | 🌑
+안개 | ضباب | fog, mist | 아침 안개 때문에 다리가 안 보여요. | لا يظهر الجسر بسبب ضباب الصباح. | You can't see the bridge for the morning mist. | 🌫️
+그림자 | ظلّ | shadow | 벽에 나무의 그림자가 흔들려요. | يهتزّ ظلّ الشجرة على الجدار. | The shadow of the tree sways on the wall. | 🌳
+메아리 | صدى الصوت | echo | 산에서 소리치면 메아리가 들려요. | إذا صرخت في الجبل سمعت الصدى. | If you shout in the mountains, you hear an echo. | ⛰️
+아늑해요 | دافئ ومريح، حميم (아늑하다) | be cosy, snug (아늑하다) | 촛불을 켜면 작은 방이 아늑해요. | تصير الغرفة الصغيرة حميمة حين نشعل الشموع. | The little room is cosy when we light candles. | 🛋️
+으스스해요 | موحش ومخيف قليلًا (으스스하다) | be eerie (으스스하다) | 밤의 빈 학교는 조금 으스스해요. | المدرسة الفارغة ليلًا موحشة قليلًا. | An empty school at night is a little eerie. | 🏚️
+희미해요 | خافت، باهت (희미하다) | be faint, dim (희미하다) | 골목 끝의 불빛이 아주 희미해요. | الضوء في آخر الزقاق خافت جدًا. | The light at the end of the alley is very faint. | 💡
+따스해요 | دافئ بلطف (따스하다) | be gently warm (따스하다) | 봄 햇살이 엄마 손처럼 따스해요. | شمس الربيع دافئة كيد الأم. | The spring sunshine is as warm as a mother's hand. | 🌤️
+쓸쓸해요 | موحش، يبعث الحزن (쓸쓸하다) | be lonely, forlorn (쓸쓸하다) | 손님이 떠난 집은 쓸쓸해요. | البيت بعد رحيل الضيوف موحش. | A house is forlorn after the guests have gone. | 🍂
+속삭여요 | يهمس (속삭이다) | whisper (속삭이다) | 아이가 엄마의 귀에 비밀을 속삭여요. | يهمس الطفل بسرّ في أذن أمه. | The child whispers a secret in its mother's ear. | 🤫
+* {안개}가 걷히자 산의 모습이 나타났어요. | انقشع الضباب فظهر الجبل. | As the mist lifted, the mountain came into view.
+* 오래된 책에서 나는 {향기}를 좋아해요. | أحب الرائحة التي تفوح من الكتب القديمة. | I love the scent that old books give off.
+* 멀리서 {희미하게} 기차 소리가 들렸어요. | سُمع صوت القطار خافتًا من بعيد. | The sound of a train could be heard faintly in the distance.
+* 그는 아무도 듣지 못하게 작은 소리로 {속삭였어요}. | همس بصوت خافت كي لا يسمعه أحد. | He whispered softly so that nobody would hear.
+* 가을 바닷가는 조금 {쓸쓸하지만} 아름다워요. | شاطئ البحر في الخريف موحش قليلًا لكنه جميل. | The seaside in autumn is a little forlorn but beautiful.
+* 음악이 바뀌자 방의 {분위기}도 달라졌어요. | تغيّرت الموسيقى فتغيّر جو الغرفة. | When the music changed, so did the mood of the room.
+
+@lesson G1 | -(으)ㄴ/는 듯(이)·-(으)ㄹ 듯하다 | «كأنّ» و«يبدو أنّ» | “As if”, “it seems”
+intro | الأدب يعيش على التشبيه: مشى كأنه يطير، وكأن الوقت توقف. نتعلّم 듯이 للتشبيه و 듯하다 للتخمين الهادئ. | Literature lives on comparison: he walked as if flying, as though time had stopped. We learn 듯이 for that, and 듯하다 for a quiet guess.
+sum | التشبيه: 아무 일도 없는 듯이 웃었다. التخمين: 곧 비가 올 듯하다. و 듯 تُكتب بعد فراغ في الحالتين. | Comparison: 아무 일도 없는 듯이 웃었다. Guess: 곧 비가 올 듯하다. In both, 듯 stands after a space.
+# -(으)ㄴ/는 듯(이) | كأنّ | As if
+rule | فعل + 는 듯이 (الآن)، (으)ㄴ 듯이 (تمّ)، (으)ㄹ 듯이 (على وشك): 날아갈 듯이 기뻤다. | Verb + 는 듯이 (now), (으)ㄴ 듯이 (done), (으)ㄹ 듯이 (about to): 날아갈 듯이 기뻤다.
+rule | يمكن حذف 이: 아무것도 모르는 듯 물었다. وكثيرًا ما تسبقها 마치. | 이 may be dropped: 아무것도 모르는 듯 물었다. 마치 often comes before it.
+rule | عبارات ثابتة تلتصق فيها 듯이 بأصل الفعل: 비 오듯이، 물 쓰듯이. | In set phrases 듯이 is written onto the bare stem: 비 오듯이, 물 쓰듯이.
+- 아무 일도 없는 듯이 | كأن شيئًا لم يحدث | as if nothing were wrong
+- 날아갈 듯이 기뻤다. | كدت أطير من الفرح. | I was so happy I could have flown.
+- 마치 꿈을 꾸는 듯했다. | كان الأمر كأنه حلم. | It was as if I were dreaming.
+- 땀이 비 오듯이 흘렀다. | تصبّب العرق كالمطر. | The sweat poured like rain.
+> 그는 모든 것을 아는 듯이 웃었다. | ابتسم كأنه يعرف كل شيء. | He smiled as if he knew everything.
+> 마을은 시간이 멈춘 듯 고요했다. | كانت القرية ساكنة كأن الزمن توقف. | The village was as still as if time had stopped.
+? 지은은 처음 듣___ 듯이 놀란 얼굴을 했다. | 는 / 은 / 을 | كأنها تسمع الآن لأول مرة: 는 듯이. | As if hearing it now for the first time: 는 듯이.
+? 두 사람은 어제 싸운 일을 다 ___ 듯이 함께 웃었다. | 잊은 / 잊고 / 잊어 | أمر تمّ: -(으)ㄴ 듯이. | Something completed: -(으)ㄴ 듯이.
+? 합격 소식을 듣고 날아갈 듯이 ___. | 기뻤다 / 무거웠다 / 슬펐다 | عبارة للفرح الشديد: 날아갈 듯이 기쁘다. | A phrase for great joy: 날아갈 듯이 기쁘다.
+? 하준은 ___ 아무것도 못 들은 듯이 계속 책을 읽었다. | 마치 / 만약 / 비록 | 마치 تسبق التشبيه: 마치 … 듯이. | 마치 opens a comparison: 마치 … 듯이.
+? 돈을 물 ___ 쓰면 금방 없어져요. | 쓰듯이 / 쓴듯이 / 쓸듯이 | عبارة ثابتة على أصل الفعل: 물 쓰듯이. | A set phrase on the bare stem: 물 쓰듯이.
+? 하늘은 금방이라도 비가 ___ 듯이 어두웠다. | 쏟아질 / 쏟아진 / 쏟아지고 | على وشك الحدوث: -(으)ㄹ 듯이. | About to happen: -(으)ㄹ 듯이.
+# -(으)ㄹ 듯하다 | يبدو أنّ، من المحتمل | It seems, probably
+rule | -(으)ㄹ 듯하다 = تخمين هادئ عن المستقبل، أكثر أدبية من -(으)ㄹ 것 같다. | -(으)ㄹ 듯하다 = a quiet guess about what is to come, more bookish than -(으)ㄹ 것 같다.
+rule | للحاضر والماضي: -는 듯하다، -(으)ㄴ 듯하다: 모두 잠든 듯하다. | For the present and the past: -는 듯하다, -(으)ㄴ 듯하다: 모두 잠든 듯하다.
+rule | مع الاسم: 인 듯하다: 저 사람이 주인인 듯해요. ونكتب 듯하다 كلمة واحدة. | With a noun: 인 듯하다: 저 사람이 주인인 듯해요. 듯하다 is one word.
+- 곧 눈이 올 듯해요. | يبدو أن الثلج سينزل قريبًا. | It looks like snow soon.
+- 모두 잠든 듯하다. | يبدو أن الجميع نائمون. | Everyone seems to be asleep.
+- 이 답이 맞는 듯해요. | يبدو أن هذا الجواب صحيح. | This answer seems to be right.
+- 형제인 듯해요. | يبدو أنهما أخوان. | They seem to be brothers.
+> 이번 겨울은 작년보다 추울 듯해요. | يبدو أن هذا الشتاء سيكون أبرد من الماضي. | This winter will probably be colder than the last.
+> 창문이 어두운 걸 보니 아무도 없는 듯했다. | كانت النافذة مظلمة، فبدا أن لا أحد هناك. | The window was dark, so it seemed that nobody was in.
+? 구름이 많네요. 저녁에 비가 ___ 듯해요. | 올 / 온 / 오는 | تخمين عن المساء القادم: -(으)ㄹ 듯하다. | A guess about this evening: -(으)ㄹ 듯하다.
+? 땅이 젖어 있다. 밤에 비가 ___ 듯하다. | 온 / 올 / 오고 | الأرض مبلّلة، إذن أمطرت: 온 듯하다. | The ground is wet, so it rained: 온 듯하다.
+? 옷을 보니 저분이 의사___ 듯해요. | 인 / 은 / 는 | اسم + 인 듯하다. | Noun + 인 듯하다.
+? 방에서 웃음소리가 들린다. 아이들이 아직 안 ___ 듯하다. | 자는 / 잘 / 자고 | يحدث الآن: -는 듯하다. | It is going on now: -는 듯하다.
+? 선생님 얼굴이 어두운 ___ 보니 무슨 일이 있는 듯해요. | 걸 / 데 / 지 | «بما أنني أرى»: -(으)ㄴ 걸 보니. | “Seeing that”: -(으)ㄴ 걸 보니.
+? 하루 종일 전화를 안 받아요. 많이 ___ 듯해요. | 바쁜 / 한가한 / 심심한 | لا يردّ على الهاتف، إذن هو مشغول. | No answer all day, so they must be busy.
+
+@lesson G2 | 이야기 속의 시간 | الزمن في الحكاية | Time in a story
+intro | يكتب الروائي بالماضي عادة، لكنه ينتقل فجأة إلى الحاضر ليقرّب المشهد، ويعود بـ -던 إلى ذكرى قديمة. | A novelist usually writes in the past, but may slip into the present to bring a scene close, and go back to an old memory with -던.
+sum | -았/었다 للسرد، و -ㄴ/는다 لمشهد حيّ أمامنا، و -던 لعادة قديمة أو أمر لم يكتمل. | -았/었다 tells the story, -ㄴ/는다 sets a scene before our eyes, -던 is for an old habit or something left unfinished.
+# -았/었다, -ㄴ/는다 | الماضي والحاضر في السرد | Past and present in telling
+rule | الأحداث المتتابعة بالماضي: 문을 열었다. 아무도 없었다. | Events in a row stand in the past: 문을 열었다. 아무도 없었다.
+rule | الحاضر يقرّب المشهد كأننا نراه: 그가 돌아선다. 나를 본다. | The present brings a scene close, as if we saw it: 그가 돌아선다. 나를 본다.
+rule | والوصف الثابت بالحاضر أيضًا: 마을 뒤에는 산이 있다. | What is always so also stands in the present: 마을 뒤에는 산이 있다.
+- 그는 말없이 떠났다. | رحل دون كلام. | He left without a word.
+- 문이 열린다. | ينفتح الباب. | The door opens.
+- 그날 밤에는 달이 밝았다. | كان القمر مضيئًا تلك الليلة. | The moon was bright that night.
+- 바람이 분다. | تهبّ الريح. | The wind is blowing.
+> 그녀는 편지를 접어 주머니에 넣었다. | طوت الرسالة ووضعتها في جيبها. | She folded the letter and put it in her pocket.
+> 갑자기 불이 꺼진다. 누군가 문을 두드린다. | فجأة ينطفئ الضوء. أحدهم يطرق الباب. | Suddenly the light goes out. Someone knocks at the door.
+? 그날 아침 그는 일찍 집을 ___. 그리고 다시 돌아오지 않았다. | 나섰다 / 나선다 / 나설 것이다 | حدثان متتابعان في الماضي: 나섰다. | Two events in a row in the past: 나섰다.
+? (현재로 쓴 장면) 기차가 들어온다. 사람들이 창밖으로 손을 ___. | 흔든다 / 흔들었다 / 흔들다 | المشهد كله بالحاضر: 흔든다. | The whole scene is in the present: 흔든다.
+? 소년은 돌을 주워 강에 ___. 물이 크게 튀었다. | 던졌다 / 던지다 / 던져라 | سرد بالماضي: 던졌다. و 던지다 في القاموس فقط. | Told in the past: 던졌다. 던지다 belongs in the dictionary.
+? 우리 마을 앞에는 지금도 바다가 ___. 나는 매일 그 바다를 본다. | 있다 / 있었다 / 있어라 | وصف ما زال صحيحًا: الحاضر. | A description that still holds: the present.
+? 소설에서 현재형 “그가 웃는다”는 장면을 ___ 느끼게 한다. | 가깝게 / 멀게 / 길게 | الحاضر يقرّب المشهد. | The present brings the scene close.
+? 바람이 불고 문이 ___. 나는 숨을 멈춘다. | 닫힌다 / 닫는다 / 닫혔었다 | الباب ينغلق وحده الآن: 닫힌다. | The door shuts by itself, now: 닫힌다.
+# -던 | ذكرى وأمر لم يكتمل | Memory and the unfinished
+rule | -던 = كان يتكرّر: 어머니가 부르던 노래 = الأغنية التي كانت أمي تغنيها. | -던 = used to: 어머니가 부르던 노래 = the song my mother used to sing.
+rule | أو أمر لم يكتمل: 마시던 커피 = قهوة بدأنا نشربها ولم تنتهِ. | Or unfinished: 마시던 커피 = coffee one had begun to drink.
+rule | مع الصفات 던 تصف حالًا تغيّر: 조용하던 거리가 시끄러워졌다. | With adjectives it is a state that has changed: 조용하던 거리가 시끄러워졌다.
+- 자주 가던 빵집 | المخبز الذي كنت أتردّد عليه | the bakery I used to go to
+- 읽던 책 | كتاب لم أكمله | the book I was reading
+- 작던 아이가 다 컸다. | كبر الطفل الذي كان صغيرًا. | The child who was so small has grown up.
+- 울던 아이가 웃었다. | ضحك الطفل الذي كان يبكي. | The child who had been crying laughed.
+> 할머니가 끓여 주시던 죽이 생각났다. | تذكرت الحساء الذي كانت جدتي تعدّه لي. | I thought of the porridge my grandmother used to make me.
+> 그는 읽던 신문을 내려놓고 일어났다. | وضع الجريدة التي كان يقرؤها ونهض. | He put down the paper he was reading and stood up.
+? 여기는 어렸을 때 친구들과 매일 ___ 골목이다. | 놀던 / 놀 / 놀을 | عادة قديمة: -던. | An old habit: -던.
+? 전화가 울려서 ___ 밥을 두고 일어났다. | 먹던 / 먹을던 / 먹어던 | أمر لم يكتمل: 먹던 밥. | Something unfinished: 먹던 밥.
+? 조용하던 교실이 갑자기 ___. | 시끄러워졌다 / 조용해졌다 / 조용했다 | تغيّر الحال إلى عكسه. | The state turned into its opposite.
+? 아버지가 젊었을 때 ___ 카메라를 내가 지금 쓴다. | 쓰시던 / 쓰실 / 쓰시고 | كان يستعملها قديمًا: 쓰시던. | He used to use it long ago: 쓰시던.
+? 돌아가신 할머니가 자주 ___ 노래가 라디오에서 나왔다. | 부르시던 / 부르시는 / 부르실 | عادة من الماضي انتهت: 부르시던. | A habit that is over: 부르시던.
+? 맑___ 하늘에 갑자기 검은 구름이 몰려왔다. | 던 / 을 / 아던 | صفة تغيّرت: 맑던 하늘. | A state that has changed: 맑던 하늘.
+
+@lesson R1 | 읽기: 마지막 손님 | قراءة: الزبون الأخير | Reading: The last customer
+intro | قصة قصيرة جدًا كُتبت لهذا الدرس: مكتبة قديمة في ليلتها الأخيرة، وزبون يعيد كتابًا. لاحظ كيف يصنع الكاتب الجو. | A very short story written for this lesson: an old bookshop on its last night, and a customer who brings back a book. Watch how the mood is made.
+sum | كتاب استُعير قبل ثلاثين سنة يعود، ومعه رسالة. والمفاجأة تغيّر معنى الليلة الأخيرة كلها. | A book borrowed thirty years ago comes back, with a letter. The twist changes the meaning of the whole last night.
+# 불이 꺼지기 전에 | قبل أن ينطفئ الضوء | Before the light goes out
+rule | لاحظ الحواس: الضباب والرائحة والصمت، ثم الحاضر في السطر قبل الأخير. | Watch the senses (mist, scent, silence) and the present tense in the last line but one.
+- 서점 문을 닫다 | يغلق المكتبة | to close a bookshop
+- 노인 | رجل مسنّ | old man
+- 돌려주다 | يعيد شيئًا إلى صاحبه | to give back
+- 표지 | غلاف الكتاب | (book) cover
+> 안개가 짙은 저녁이었다. 라나는 삼십 년 된 아버지의 서점을 오늘 닫아야 했다. | كان مساءً كثيف الضباب. وكان على لانا أن تغلق اليوم مكتبة أبيها التي عمرها ثلاثون سنة. | It was a misty evening. Today Lana had to close her father's bookshop, thirty years old.
+> 책 향기가 남은 방은 시간이 멈춘 듯 고요했다. 그때 한 노인이 들어왔다. | كانت الغرفة، وفيها رائحة الكتب، ساكنة كأن الزمن توقف. عندها دخل رجل مسنّ. | The room, scented with books, was as quiet as if time had stopped. An old man came in.
+> 노인은 표지가 낡은 시집을 내밀었다. “이 책을 돌려주러 왔습니다. 너무 늦었지요.” | مدّ ديوان شعر غلافه بالٍ: «جئت لأعيد هذا الكتاب. تأخرت كثيرًا، أليس كذلك؟». | He held out a book of poems with a worn cover. “I've come to return this. I'm very late.”
+> 서점이 문을 연 날, 돈이 없던 그에게 아버지가 빌려준 책이었다. 책 속에는 종이가 있었다. | كان كتابًا أعاره له أبوها يوم افتتاح المكتبة، حين لم يكن معه مال. وفي داخله ورقة. | Her father had lent it to him on opening day, when he had no money. Inside was a paper.
+> 라나가 종이를 편다. 아버지의 글씨다. “책을 돌려주러 오는 사람이 있는 한, 서점은 끝나지 않는다.” | تفتح لانا الورقة. إنه خط أبيها: «ما دام هناك من يعود ليردّ كتابًا، فالمكتبة لا تنتهي». | Lana unfolds it: her father's hand. “As long as someone brings back a book, no shop ends.”
+> 다음 날 아침, 문 앞의 “폐업”이라는 글자가 사라졌다. 그 자리에 새 글이 있었다. “책을 빌려드립니다.” | في الصباح التالي اختفت عبارة «إغلاق نهائي» عن الباب، وحلّ محلها: «نعير الكتب». | Next morning the words “Closing down” were gone. In their place stood: “We lend books.”
+? 이야기의 배경은 안개가 짙은 저녁의 ___이다. | 서점 / 학교 / 병원 | في النص: 아버지의 서점. | In the text: 아버지의 서점.
+? 노인이 서점에 온 이유는 책을 ___ 위해서였다. | 돌려주기 / 사기 / 팔기 | في النص: 이 책을 돌려주러 왔습니다. | In the text: 이 책을 돌려주러 왔습니다.
+? 노인은 그 책을 ___ 빌렸다. | 서점이 문을 연 날 / 어제 / 서점이 문을 닫는 날 | في النص: 서점이 문을 연 날. | In the text: 서점이 문을 연 날.
+? 책 속의 글을 쓴 사람은 ___이다. | 라나의 아버지 / 노인 / 시인 | في النص: 아버지의 글씨다. | In the text: 아버지의 글씨다.
+? 종이를 펴는 장면은 ___으로 쓰였다. | 현재형 / 과거형 / 질문 | في النص: 라나가 종이를 편다. | In the text: 라나가 종이를 편다.
+? 다음 날 라나는 서점을 ___. | 닫지 않기로 했다 / 노인에게 팔았다 / 다른 도시로 옮겼다 | اختفت عبارة الإغلاق وصارت المكتبة تعير الكتب. | The closing notice is gone; the shop now lends books.
+# 말의 뿌리: 설·상·주·시 | جذور الكلمات | Word roots
+rule | 설 = يروي ويشرح: 소설، 전설، 설명. | 설 = tell, explain: 소설, 전설, 설명.
+rule | 상 هنا = يفكر ويتخيّل: 상상، 감상، 예상. و 시 = شعر: 시집، 시인. | 상 here = think, picture: 상상, 감상, 예상. 시 = poem: 시집, 시인.
+= 설 | يروي، يشرح: 소설، 설명 | tell, explain: 소설, 설명
+= 상 | يتخيّل، يفكر: 상상، 예상 | think, picture: 상상, 예상
+= 주 | رئيسي: 주인공، 주제 | main: 주인공, 주제
+= 시 | شعر: 시집، 시인 | poem: 시집, 시인
+- 전설 | أسطورة | legend
+- 상상력 | خيال | imagination
+- 주제 | موضوع | theme, topic
+- 시인 | شاعر | poet
+> 이 호수에는 용에 대한 전설이 있어요. | لهذه البحيرة أسطورة عن تنين. | This lake has a legend about a dragon.
+> 아이들은 상상력이 아주 풍부해요. | خيال الأطفال غني جدًا. | Children have a very rich imagination.
+? 이 바위에는 옛날부터 내려오는 ___이 있어요. | 전설 / 설명서 / 시인 | حكاية متوارثة منذ القدم: 전설. | A tale handed down from old times: 전설.
+? 그는 낮에는 의사이고 밤에는 시를 쓰는 ___이에요. | 시인 / 화가 / 가수 | من يكتب الشعر: 시인. | Someone who writes poems: 시인.
+? 이 소설의 ___는 가족의 사랑이에요. | 주제 / 전설 / 시인 | الموضوع الرئيسي: 주제. | The main theme: 주제.
+? “상상”과 “예상”에 모두 있는 “상”은 ___는 뜻이에요. | 생각한다 / 만든다 / 읽는다 | 상 = يفكر ويتخيّل. | 상 = think, picture.
+? “소설”의 “설”이 있는 말은 “___”이에요. | 설명 / 설탕 / 설날 | 설 = يروي ويشرح: 설명. | 설 = tell, explain: 설명.
+? 눈을 감고 바다를 ___해 보세요. 무슨 소리가 들려요? | 상상 / 측정 / 번역 | صورة في الذهن والعينان مغمضتان: 상상하다. | Picturing with closed eyes: 상상하다.
+
+@lesson Q1 | 55과 복습 | مراجعة الوحدة 55 | Review: unit 55
+intro | مراجعة كلمات الرواية والأجواء، و«كأنّ» و«يبدو أنّ»، وأزمنة السرد. | Review of the words for novels and moods, of “as if” and “it seems”, and of the tenses in a story.
+sum | راجعنا الوحدة 55. التالي: الهجرة والهوية، والجذور والانتماء، وصيغة «رغم». | Unit 55 reviewed. Next: migration and identity, roots and belonging, and “in spite of”.
+words
+# 시간이 멈춘 듯 | كأن الزمن توقف | As if time had stopped
+rule | -는 듯이 تشبيه، و -(으)ㄹ 듯하다 تخمين. و 듯 بعد فراغ. | -는 듯이 compares, -(으)ㄹ 듯하다 guesses. 듯 stands after a space.
+rule | السرد بالماضي، والحاضر يقرّب المشهد، و -던 يعيد الذكرى. | The past tells, the present brings a scene close, -던 calls back a memory.
+- 여운이 남아요. | يبقى أثرها في النفس. | It stays with you.
+- 곧 눈이 올 듯해요. | يبدو أن الثلج سينزل قريبًا. | It looks like snow soon.
+- 자주 가던 빵집 | المخبز الذي كنت أتردّد عليه | the bakery I used to go to
+- 결말은 말 안 할게요. | لن أخبرك بالنهاية. | I won't tell you the ending.
+> 소년은 아무 일도 없는 듯이 집에 돌아왔다. | عاد الصبي إلى البيت كأن شيئًا لم يحدث. | The boy came home as if nothing had happened.
+> 이 소설은 어머니의 시점에서 쓰였어요. | كُتبت هذه الرواية من وجهة نظر الأم. | This novel is written from the mother's point of view.
+? 그는 나를 처음 ___ 듯이 바라봤다. 매일 만나는 사이인데. | 보는 / 보고 / 봐 | تشبيه: -는 듯이. | A comparison: -는 듯이.
+? 하늘이 맑으니 내일도 날씨가 ___ 듯해요. | 좋을 / 좋은 / 좋고 | تخمين عن الغد: -(으)ㄹ 듯하다. | A guess about tomorrow: -(으)ㄹ 듯하다.
+? 누나가 어릴 때 ___ 인형을 조카에게 줬다. | 가지고 놀던 / 가지고 놀 / 가지고 놀고 | عادة قديمة: -던. | An old habit: -던.
+? 이야기를 전하는 사람을 ___라고 한다. | 화자 / 독자 / 기자 | من يروي القصة: 화자. | The one who tells the story: 화자.
+? 범인이 바로 형사였다! 정말 놀라운 ___이다. | 반전 / 배경 / 향기 | مفاجأة تقلب الأحداث: 반전. | A surprise that turns the story: 반전.
+? 도서관이니까 작은 소리로 ___. | 속삭였어요 / 떠들었어요 / 소리쳤어요 | نهمس في المكتبة: 속삭이다. | We whisper in a library: 속삭이다.
+? 이 시에서 봄은 희망을 ___. | 상징해요 / 취재해요 / 측정해요 | يرمز إلى الأمل: 상징하다. | It stands for hope: 상징하다.
+? 아침부터 ___가 짙어서 앞이 잘 안 보였다. | 안개 / 향기 / 메아리 | ما يحجب الرؤية صباحًا: 안개. | What hides the view in the morning: 안개.

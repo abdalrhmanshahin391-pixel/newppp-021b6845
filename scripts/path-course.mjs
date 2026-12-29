@@ -33,7 +33,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
  * `arabicMarks` gives every Arabic text its direction marks. `read` turns a cell of the source into what is
  * kept: { text, title, word, prose }, each called with the cell and the unit's number. `tiles` are the
  * pieces of a sentence to put in order, `orders` its other right orders (null: ask no order of it), and
- * `holds` whether a rule speaks of a word.
+ * `holds` whether a rule speaks of a word. `asked` is a meaning as a question shows it, when the source
+ * says something in it that would give the word away.
  */
 export function makeCourse({
   lang,
@@ -50,6 +51,7 @@ export function makeCourse({
   tiles = (sentence) => sentence.split(" ").filter(Boolean),
   orders = () => [],
   holds,
+  asked = (meaning) => meaning,
 }) {
   const SOURCE = join(root, "supabase", `${name}-course`);
 
@@ -240,10 +242,10 @@ export function makeCourse({
       instruction_ar: "اختر المعنى الصحيح",
       instruction_en: "Choose the right meaning",
       word: row.fr,
-      options: list.map((entry) => entry.ar),
-      options_en: list.map((entry) => entry.en),
-      answer: row.ar,
-      answer_en: row.en,
+      options: list.map((entry) => asked(entry.ar)),
+      options_en: list.map((entry) => asked(entry.en)),
+      answer: asked(row.ar),
+      answer_en: asked(row.en),
       explain_ar: `«${row.fr}» معناها: ${row.ar}`,
       explain_en: `“${row.fr}” means: ${row.en}`,
     };
@@ -319,11 +321,26 @@ export function makeCourse({
   }
 
   const ARABIC_LETTER = /[\u0600-\u06ff]/;
-  // A letter of a language written from left to right: Latin, Armenian with its marks, or Japanese.
-  const LTR = "A-Za-zÀ-ÿœŒ\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff";
+  // A letter of a language written from left to right: Latin, Armenian with its marks, Japanese or Korean.
+  const LTR =
+    "A-Za-zÀ-ÿœŒ\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\u3131-\\u318e\\uac00-\\ud7a3";
   // Japanese with the signs written around it, which would change sides inside an Arabic line.
   const JAPANESE_RUN =
     /[「『（〜…]*[0-9]*[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][[\]0-9\u3001-\u3011\u301c\u3041-\u30ff\u4e00-\u9fff…！（）？：]*/g;
+  // Korean with the signs of its grammar and its sentences: -(으)면, 은/는, ~고, “네.”
+  const KOREAN = "\\u3131-\\u318e\\uac00-\\ud7a3";
+  const KOREAN_RUN = new RegExp(
+    `[-~(“‘]*[0-9]*[${KOREAN}](?:[${KOREAN}0-9 /()~.,!?…“”‘’+-]*[${KOREAN}0-9)~!?…”’-])?`,
+    "g",
+  );
+  /** A run of Korean between two marks; a bracket that is the Arabic sentence's own stays outside. */
+  function koreanRun(run) {
+    let [from, to] = [0, run.length];
+    const open = (text) => text.split("(").length - text.split(")").length;
+    while (open(run.slice(from, to)) > 0 && run[from] === "(") from += 1;
+    while (open(run.slice(from, to)) < 0 && run[to - 1] === ")") to -= 1;
+    return `${run.slice(0, from)}\u200e${run.slice(from, to)}\u200e${run.slice(to)}`;
+  }
   const ANY_LETTER = new RegExp(`[\\u0600-\\u06ff${LTR}]`);
   const HYPHEN_BEFORE = new RegExp(`(^|[^${LTR}0-9_])-(?=[${LTR}])`, "g");
   const HYPHEN_AFTER = new RegExp(`([${LTR}])-(?![${LTR}0-9_])`, "g");
@@ -345,23 +362,26 @@ export function makeCourse({
       .replace(HYPHEN_BEFORE, "$1\u200e-")
       .replace(HYPHEN_AFTER, "$1-\u200e")
       .replace(CLOSING_MARK, "$&\u200e")
-      .replace(JAPANESE_RUN, "\u200e$&\u200e");
+      .replace(JAPANESE_RUN, "\u200e$&\u200e")
+      .replace(KOREAN_RUN, koreanRun);
   }
 
   /**
    * Arabic on the study page, whose blocks read left to right: the line keeps its own direction. Chromium
-   * leaves a first letter that comes from another font (Armenian, Japanese) outside the line, unless a mark is before it.
+   * leaves a first letter that comes from another font (Armenian, Japanese, Korean) outside the line, unless a mark is before it.
    */
   const rightToLeft = (ar) =>
     ARABIC_LETTER.test(ar)
-      ? `\u2067${/^\u200e?[\u0531-\u0587\u3005-\u30ff\u4e00-\u9fff]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
+      ? `\u2067${/^\u200e?[\u0531-\u0587\u3005-\u30ff\u4e00-\u9fff\u3131-\u318e\uac00-\ud7a3]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
       : ar;
 
   /** The example that shows a rule: the one sharing most of the rule's words, each used once. */
   function exampleFor(rule, examples, used) {
     const wordsOf = (value) =>
       new Set(
-        value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff]+/g) ?? [],
+        value
+          .toLowerCase()
+          .match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+/g) ?? [],
       );
     const words = wordsOf(rule);
     const said = { has: (word) => (holds ? holds(rule, word) : words.has(word)) };
