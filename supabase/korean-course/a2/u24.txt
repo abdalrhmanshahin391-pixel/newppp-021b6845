@@ -1,0 +1,214 @@
+@unit 24 | وقت الفراغ والثقافة | Free time and culture
+
+@words W1 | المسرح والمتحف | Theatre and museum
+공연 | عرض فني | performance, show | 오늘 저녁 공연은 7시에 시작해요. | يبدأ عرض هذا المساء في السابعة. | This evening's show starts at seven. | 🎪
+연극 | مسرحية | play (in a theatre) | 주말에 대학로에서 연극을 봤어요. | شاهدت مسرحية في دايهانغنو في نهاية الأسبوع. | I saw a play in Daehangno at the weekend. | 🎭
+뮤지컬 | مسرحية غنائية | musical | 이 뮤지컬은 노래가 정말 좋아요. | أغاني هذه المسرحية الغنائية رائعة. | The songs in this musical are really good. | 🎶
+무대 | خشبة المسرح | stage | 배우들이 무대에서 인사했어요. | حيّا الممثلون الجمهور على الخشبة. | The actors took a bow on the stage. | 🎬
+관객 | جمهور، متفرّج | audience, spectator | 관객이 모두 일어나서 박수를 쳤어요. | وقف الجمهور كله وصفّق. | The whole audience stood up and clapped. | 👏
+전시회 | معرض | exhibition | 이번 달에 사진 전시회가 있어요. | هناك معرض صور هذا الشهر. | There is a photo exhibition this month. | 🖼️
+입장료 | رسم الدخول | admission fee | 학생 입장료는 3,000원이에요. | رسم دخول الطلاب 3000 وون. | Admission for students is 3,000 won. | 🎫
+매진 | نفاد التذاكر | sold out | 토요일 표는 벌써 매진이에요. | نفدت تذاكر السبت. | The tickets for Saturday are already sold out. | 🚫
+안내원 | مرشد، موظف استعلامات | guide, attendant | 안내원이 우리에게 길을 가르쳐 줬어요. | دلّنا موظف الاستعلامات على الطريق. | The attendant showed us the way. | 💁
+탈춤 | رقصة الأقنعة الكورية | Korean mask dance | 안동에서 탈춤을 처음 봤어요. | رأيت رقصة الأقنعة أول مرة في أندونغ. | I saw a mask dance for the first time in Andong. | 💃
+줄 | طابور، صف | queue, line | 매표소 앞에 줄이 아주 길어요. | الطابور طويل جدًا أمام شباك التذاكر. | The queue at the ticket office is very long. | 🧍
+예매해요 | يحجز تذكرة مسبقًا (예매하다) | book a ticket in advance (예매하다) | 저는 항상 인터넷으로 표를 예매해요. | أحجز التذاكر دائمًا عبر الإنترنت. | I always book tickets online. | 💻
+* {줄}이 길어서 한 시간 기다렸어요. | كان الطابور طويلًا فانتظرنا ساعة. | The queue was long, so we waited an hour.
+* 인기가 많으니까 미리 {예매하세요}. | احجز مسبقًا لأن الإقبال كبير. | It's popular, so book in advance.
+* 이 박물관은 {입장료}가 없어요. | لا رسم دخول لهذا المتحف. | This museum has no admission fee.
+* {무대}가 멀어서 배우 얼굴이 잘 안 보였어요. | كانت الخشبة بعيدة فلم أرَ وجوه الممثلين جيدًا. | The stage was far away, so I couldn't see the actors' faces well.
+* 표가 {매진}이에요. 다음 공연을 볼까요? | نفدت التذاكر. هل نشاهد العرض التالي؟ | It's sold out. Shall we see the next show?
+* 친구가 {연극}에 나와서 보러 갔어요. | يمثّل صديقي في مسرحية فذهبت لأشاهدها. | My friend was in a play, so I went to see it.
+
+@lesson S1 | 약속을 정해요 | نحدّد موعدًا | Making arrangements
+intro | نقترح موعدًا، ونسأل عن الوقت والمكان، ونعتذر بلطف حين لا يناسبنا. | We suggest a meeting, ask about time and place, and say no kindly when it doesn't suit us.
+sum | نقترح: 전시회 보러 갈까요? ونسأل: 몇 시가 좋아요? ونعتذر: 미안하지만 그날은 안 돼요. | Suggest: 전시회 보러 갈까요? Ask: 몇 시가 좋아요? Decline: 미안하지만 그날은 안 돼요.
+# 토요일은 어때요? | ما رأيك بالسبت؟ | How about Saturday?
+rule | نقترح بـ -(으)ㄹ까요? أو بـ 어때요?: 토요일은 어때요? | Suggest with -(으)ㄹ까요? or 어때요?: 토요일은 어때요?
+rule | نسأل عمّا يناسب الآخر: 언제가 좋아요? 몇 시가 편해요? | Ask what suits: 언제가 좋아요? 몇 시가 편해요?
+rule | «نلتقي في مكان» مع 에서: 역 앞에서 만나요. | Meeting at a place takes 에서: 역 앞에서 만나요.
+- 이번 주말에 시간 있어요? | هل عندك وقت في عطلة هذا الأسبوع؟ | Are you free this weekend?
+- 토요일은 어때요? | ما رأيك بيوم السبت؟ | How about Saturday?
+- 몇 시가 편해요? | أي ساعة تناسبك؟ | What time suits you?
+- 역 앞에서 만나요. | لنلتقِ أمام المحطة. | Let's meet in front of the station.
+- 표는 제가 예매할게요. | أنا أحجز التذاكر. | I'll book the tickets.
+> 이번 주말에 전시회 보러 갈까요? | هل نذهب إلى المعرض في عطلة هذا الأسبوع؟ | Shall we go and see an exhibition this weekend?
+> 2시에 미술관 앞에서 만나요. | لنلتقِ في الثانية أمام متحف الفنون. | Let's meet at two in front of the art museum.
+? 토요일에 연극 보러 ___? | 갈까요 / 갔어요 / 가지 마세요 | نقترح: -(으)ㄹ까요? | To suggest: -(으)ㄹ까요?
+? – 토요일은 ___? – 좋아요. 시간 있어요. | 어때요 / 뭐예요 / 누구예요 | نسأل عن الرأي: 어때요? | We ask what the other thinks: 어때요?
+? – 몇 시가 편해요? – ___. | 오후 3시가 좋아요 / 역 앞이 좋아요 / 연극이 좋아요 | السؤال عن الساعة. | The question is about the time.
+? 6시에 극장 앞___ 만나요. | 에서 / 을 / 까지 | مكان اللقاء: 에서. | The meeting place: 에서.
+? 표는 제가 ___. 걱정하지 마세요. | 예매할게요 / 예매하세요 / 예매할까요 | وعد مني: -(으)ㄹ게요. | A promise from me: -(으)ㄹ게요.
+? 이번 주말에 ___ 있어요? 같이 영화 봐요. | 시간 / 시계 / 시험 | نسأل عن الفراغ: 시간 있어요? | We ask if someone is free: 시간 있어요?
+# 미안하지만 그날은 안 돼요 | آسف، ذلك اليوم لا يناسبني | Sorry, not that day
+rule | نعتذر ثم نذكر السبب: 미안하지만 그날은 약속이 있어요. | Say sorry, then give the reason: 미안하지만 그날은 약속이 있어요.
+rule | ونقترح بديلًا: 다음 주는 어때요? 일요일로 바꿀까요? | Offer another day: 다음 주는 어때요? 일요일로 바꿀까요?
+rule | التغيير إلى شيء آخر مع (으)로: 일요일로 바꿔요. | Changing to something else takes (으)로: 일요일로 바꿔요.
+- 그날은 안 돼요. | ذلك اليوم لا يناسبني. | I can't that day.
+- 다른 약속이 있어요. | عندي موعد آخر. | I have another appointment.
+- 일요일로 바꿀까요? | هل نغيّره إلى الأحد؟ | Shall we change it to Sunday?
+- 다음에 꼭 같이 가요. | لنذهب معًا حتمًا في المرة القادمة. | Let's really go together next time.
+> 미안하지만 그날은 다른 약속이 있어요. | آسف، عندي موعد آخر في ذلك اليوم. | I'm sorry, I have another appointment that day.
+> 그러면 약속을 일요일로 바꿀까요? | إذن هل نغيّر الموعد إلى الأحد؟ | Then shall we move it to Sunday?
+? 미안하지만 토요일은 ___. 약속이 있어요. | 안 돼요 / 괜찮아요 / 좋아요 | عنده موعد، فلا يناسبه. | He has an appointment, so it doesn't suit.
+? – 금요일은 안 돼요. – 그러면 토요일___ 바꿀까요? | 로 / 를 / 에서 | التغيير إلى: (으)로 바꾸다. | Changing to: (으)로 바꾸다.
+? 그날은 다른 ___이 있어서 못 가요. | 약속 / 무대 / 줄 | موعد آخر: 다른 약속. | Another appointment: 다른 약속.
+? – 내일 어때요? – 내일은 바빠요. ___ 어때요? | 모레는 / 어제는 / 지난주는 | نقترح يومًا قادمًا. | We offer a day to come.
+? – 못 가서 미안해요. – ___. 다음에 같이 가요. | 괜찮아요 / 축하해요 / 잘 먹겠습니다 | نطمئن المعتذر: 괜찮아요. | We reassure: 괜찮아요.
+? 늦으면 미리 ___ 주세요. | 연락해 / 예매해 / 복사해 | نخبر الآخر مسبقًا: 연락하다. | We let the other know: 연락하다.
+
+@words W2 | الأفلام والكتب والآراء | Films, books and opinions
+감독 | مخرج | director | 이 감독의 영화를 다 봤어요. | شاهدت كل أفلام هذا المخرج. | I've seen all this director's films. | 🎥
+주인공 | بطل القصة | main character | 주인공은 작은 섬에 사는 소년이에요. | البطل صبيّ يعيش في جزيرة صغيرة. | The main character is a boy who lives on a small island. | 🦸
+줄거리 | ملخّص القصة، أحداثها | plot, story line | 영화의 줄거리는 간단해요. | قصة الفيلم بسيطة. | The film's plot is simple. | 🧵
+장면 | مشهد | scene | 마지막 장면이 아직도 기억나요. | ما زلت أتذكّر المشهد الأخير. | I still remember the last scene. | 🎞️
+결말 | نهاية القصة | ending | 저는 이 결말이 마음에 안 들어요. | لا تعجبني هذه النهاية. | I don't like this ending. | 🔚
+자막 | ترجمة مكتوبة على الشاشة | subtitles | 한국어 자막으로 영화를 봐요. | أشاهد الأفلام بترجمة مكتوبة بالكورية. | I watch films with Korean subtitles. | 📺
+소설 | رواية | novel | 요즘 한국 소설을 읽고 있어요. | أقرأ رواية كورية هذه الأيام. | I'm reading a Korean novel these days. | 📕
+시집 | ديوان شعر | book of poems | 생일에 예쁜 시집을 받았어요. | تلقّيت ديوان شعر جميلًا في عيد ميلادي. | I got a lovely book of poems for my birthday. | 📜
+인기 | شعبية، رواج | popularity | 이 노래는 요즘 인기가 많아요. | هذه الأغنية رائجة جدًا هذه الأيام. | This song is very popular these days. | 🔥
+추천해요 | يوصي به، ينصح به (추천하다) | recommend (추천하다) | 저는 이 책을 추천해요. | أنصح بهذا الكتاب. | I recommend this book. | 👍
+지루해요 | مملّ (지루하다) | be boring (지루하다) | 그 영화는 너무 길고 지루해요. | ذلك الفيلم طويل جدًا وممل. | That film is too long and boring. | 🥱
+감동적이에요 | مؤثّر (감동적이다) | be moving, touching (감동적이다) | 아버지의 편지가 정말 감동적이에요. | رسالة الأب مؤثرة حقًا. | The father's letter is really moving. | 🥹
+* {주인공}이 고향에 돌아가는 장면이 좋았어요. | أعجبني مشهد عودة البطل إلى بلدته. | I liked the scene where the main character goes home.
+* {자막}이 없어서 반만 이해했어요. | لم تكن هناك ترجمة، ففهمت النصف فقط. | There were no subtitles, so I understood only half.
+* 재미있는 {소설}을 하나 추천해 주세요. | انصحني برواية ممتعة من فضلك. | Please recommend a good novel.
+* 영화가 {지루해서} 중간에 잤어요. | كان الفيلم مملًا فنمت في منتصفه. | The film was boring, so I fell asleep halfway.
+* 이 {감독}은 젊은데 상을 많이 받았어요. | هذا المخرج شاب لكنه نال جوائز كثيرة. | This director is young but has won many prizes.
+* 책을 다 읽었는데 {결말}이 슬펐어요. | أنهيت الكتاب وكانت نهايته حزينة. | I finished the book, and the ending was sad.
+
+@lesson G1 | -(으)ㄴ 후에·-는 동안 | بعد أن، وفي أثناء | After, while
+intro | نرتّب الأحداث: عرفنا «قبل أن» بـ -기 전에، واليوم «بعد أن» و«بينما». | We put events in order. We know “before”, -기 전에; today we add “after” and “while”.
+sum | قبل: 먹기 전에. بعد: 먹은 후에. في أثناء: 먹는 동안. | Before: 먹기 전에. After: 먹은 후에. While: 먹는 동안.
+# 영화를 본 후에 | بعد أن شاهدنا الفيلم | After the film
+rule | جذر الفعل + (으)ㄴ 후에: 본 후에، 먹은 후에. وفي الكلام نقول أيضًا -(으)ㄴ 다음에. | Verb stem + (으)ㄴ 후에: 본 후에, 먹은 후에. In speech also -(으)ㄴ 다음에.
+rule | الصيغة نفسها حتى في المستقبل: 밥을 먹은 후에 갈 거예요. | The form stays the same even about the future: 밥을 먹은 후에 갈 거예요.
+rule | مع الاسم 후에 مباشرة: 수업 후에، 한 시간 후에. | After a noun just 후에: 수업 후에, 한 시간 후에.
+- 밥을 먹은 후에 | بعد أن آكل | after eating
+- 영화를 본 후에 | بعد أن شاهدنا الفيلم | after seeing the film
+- 수업이 끝난 후에 | بعد أن ينتهي الدرس | after class is over
+- 일주일 후에 | بعد أسبوع | a week later
+- 자기 전에 | قبل أن أنام | before going to bed
+> 연극을 본 후에 카페에서 이야기했어요. | تحدّثنا في مقهى بعد أن شاهدنا المسرحية. | After seeing the play we talked in a café.
+> 저는 저녁을 먹은 후에 산책해요. | أتمشّى بعد أن أتعشّى. | I go for a walk after dinner.
+? 영화를 ___ 후에 저녁을 먹었어요. | 본 / 보는 / 볼 | قبل 후에 نضع -(으)ㄴ: 본. | Before 후에 comes -(으)ㄴ: 본.
+? 손을 ___ 후에 식사하세요. | 씻은 / 씻는 / 씻고 | جذر بساكن: 씻은 후에. | A stem in a consonant: 씻은 후에.
+? 내일 수업이 ___ 후에 만나요. | 끝난 / 끝날 / 끝나는 | حتى في المستقبل: 끝난 후에. | Even about the future: 끝난 후에.
+? 회의가 ___ 후에 전화할게요. 지금은 회의 중이에요. | 끝난 / 끝날 / 끝나기 | قبل 후에: 끝난. | Before 후에: 끝난.
+? 책을 읽은 후에 영화를 봤어요. 먼저 한 일은 ___예요. | 독서 / 영화 / 산책 | ما قبل 후에 حدث أولًا: القراءة. | What stands before 후에 came first: reading.
+? 자___ 전에 이를 닦아요. | 기 / ㄴ / 는 | «قبل أن»: -기 전에. | “Before”: -기 전에.
+# 기다리는 동안 | في أثناء الانتظار | While waiting
+rule | فعلان في الوقت نفسه: جذر + 는 동안: 기다리는 동안، 자는 동안. | Two things over the same time: stem + 는 동안: 기다리는 동안, 자는 동안.
+rule | مع اسم المدّة 동안 مباشرة: 방학 동안، 두 시간 동안. | After a noun of time just 동안: 방학 동안, 두 시간 동안.
+rule | قد يكون لكل فعل فاعل آخر: 동생이 자는 동안 저는 청소했어요. | Each verb may have its own subject: 동생이 자는 동안 저는 청소했어요.
+- 버스를 기다리는 동안 | في أثناء انتظار الحافلة | while waiting for the bus
+- 한국에 있는 동안 | خلال وجودي في كوريا | while I'm in Korea
+- 방학 동안 | خلال العطلة | during the holidays
+- 두 시간 동안 | لمدة ساعتين | for two hours
+> 친구를 기다리는 동안 시집을 읽었어요. | قرأت ديوان شعر وأنا أنتظر صديقي. | I read a book of poems while waiting for my friend.
+> 한국에 있는 동안 탈춤을 보고 싶어요. | أريد أن أرى رقصة الأقنعة خلال وجودي في كوريا. | I want to see a mask dance while I'm in Korea.
+? 아기가 ___ 동안 조용히 하세요. | 자는 / 잔 / 자고 | فعل + 는 동안: 자는 동안. | Verb + 는 동안: 자는 동안.
+? 방학 ___ 매일 운동했어요. | 동안 / 은 동안 / 는 동안 | مع الاسم 동안 مباشرة. | After a noun just 동안.
+? 한국에 ___ 동안 전주에 가고 싶어요. | 있는 / 있은 / 있고 | 있다 مع -는: 있는 동안. | 있다 takes -는: 있는 동안.
+? 저는 매일 두 시간 ___ 피아노를 연습해요. | 동안 / 후에 / 전에 | مدّة التدريب كل يوم: 동안. | How long the practice lasts: 동안.
+? 지은 씨가 표를 사는 ___ 저는 물을 샀어요. | 동안 / 후에 / 전에 | بعد -는 تأتي 동안. | After -는 comes 동안.
+? 비행기를 ___ 동안 영화를 두 편 봤어요. | 타고 있는 / 탄 / 타기 | حالة مستمرة: 타고 있는 동안. | Something going on: 타고 있는 동안.
+
+@lesson G2 | -(으)려고 하다·-(으)ㄹ 줄 알다 | أنوي، وأعرف كيف | Intend to, know how to
+intro | نتكلم عن نيّة: «أنوي أن أتعلّم»، وعن مهارة تعلّمناها: «أعرف كيف أعزف». | We talk about an intention, “I'm going to learn”, and about a skill we have learnt, “I know how to play”.
+sum | النيّة: 배우려고 해요. والمهارة: 기타를 칠 줄 알아요، والعكس 칠 줄 몰라요. | Intention: 배우려고 해요. Skill: 기타를 칠 줄 알아요, and the opposite 칠 줄 몰라요.
+# 배우려고 해요 | أنوي أن أتعلّم | I'm planning to learn
+rule | جذر بحركة أو ㄹ + 려고 해요: 가려고 해요، 만들려고 해요. وبساكن + 으려고: 읽으려고. | Stem in a vowel or ㄹ + 려고 해요: 가려고 해요, 만들려고 해요. In a consonant + 으려고: 읽으려고.
+rule | نيّة لم تتحقّق: -(으)려고 했는데: 가려고 했는데 비가 왔어요. | An intention that failed: -(으)려고 했는데: 가려고 했는데 비가 왔어요.
+rule | بلا 하다 تعني «لكي»: 책을 사려고 서점에 갔어요. | Without 하다 it means “in order to”: 책을 사려고 서점에 갔어요.
+- 표를 예매하려고 해요. | أنوي حجز التذاكر. | I'm going to book the tickets.
+- 소설을 읽으려고 해요. | أنوي قراءة رواية. | I'm planning to read a novel.
+- 가려고 했는데 못 갔어요. | نويت الذهاب لكنني لم أستطع. | I meant to go but couldn't.
+- 사진을 찍으려고 왔어요. | جئت لألتقط الصور. | I came to take photos.
+> 방학 동안 한국 소설을 읽으려고 해요. | أنوي قراءة رواية كورية خلال العطلة. | I'm planning to read a Korean novel during the holidays.
+> 연극을 보려고 표를 두 장 샀어요. | اشتريت تذكرتين لأشاهد المسرحية. | I bought two tickets to see the play.
+? 내년에 한국으로 유학을 ___ 해요. | 가려고 / 가으려고 / 가서 | جذر بحركة: 가려고. | A stem in a vowel: 가려고.
+? 오늘 저녁에는 집에서 책을 ___ 해요. | 읽으려고 / 읽려고 / 읽어서 | جذر بساكن: 읽으려고. | A stem in a consonant: 읽으려고.
+? 친구 생일이에요. 케이크를 ___ 해요. | 만들려고 / 만들으려고 / 만드려고 | بعد ㄹ نضع 려고: 만들려고. | After ㄹ comes 려고: 만들려고.
+? 어제 전시회에 가려고 했는데 ___. | 표가 매진이었어요 / 아주 재미있었어요 / 사진을 많이 찍었어요 | النيّة لم تتحقّق. | The plan failed.
+? 꽃을 ___ 시장에 갔어요. | 사려고 / 사니까 / 사는데 | «لكي»: -(으)려고. | “In order to”: -(으)려고.
+? 배가 불러서 오늘은 저녁을 안 먹___ 해요. | 으려고 / 려고 / 을려고 | 먹 ينتهي بساكن: 먹으려고. | 먹 ends in a consonant: 먹으려고.
+# 기타를 칠 줄 알아요 | أعرف العزف على الغيتار | I can play the guitar
+rule | مهارة نتعلّمها: جذر + (으)ㄹ 줄 알다: 운전할 줄 알아요. | A skill we learn: stem + (으)ㄹ 줄 알다: 운전할 줄 알아요.
+rule | والعكس -(으)ㄹ 줄 모르다: 수영할 줄 몰라요. | The opposite: -(으)ㄹ 줄 모르다: 수영할 줄 몰라요.
+rule | الإمكان في موقف معيّن هو -(으)ㄹ 수 있다: 오늘 갈 수 있어요. لا نقول هنا 줄 알다. | Being able in one situation is -(으)ㄹ 수 있다: 오늘 갈 수 있어요. 줄 알다 is not used here.
+- 한글을 읽을 줄 알아요. | أعرف قراءة الحروف الكورية. | I can read 한글.
+- 운전할 줄 알아요? | هل تعرف القيادة؟ | Can you drive?
+- 김밥을 만들 줄 알아요. | أعرف كيف أصنع الكيمباب. | I know how to make kimbap.
+- 수영할 줄 몰라요. | لا أعرف السباحة. | I can't swim.
+> 우리 할머니는 이메일을 보낼 줄 아세요. | جدتي تعرف كيف ترسل بريدًا إلكترونيًا. | My grandmother knows how to send an email.
+> 저는 자전거를 탈 줄 몰라요. | لا أعرف ركوب الدراجة. | I can't ride a bicycle.
+? 저는 어렸을 때 배워서 피아노를 ___ 줄 알아요. | 칠 / 치는 / 치고 | قبل 줄 نضع -(으)ㄹ: 칠 줄. | Before 줄 comes -(으)ㄹ: 칠 줄.
+? 수영을 안 배웠어요. 수영할 줄 ___. | 몰라요 / 알아요 / 없어요 | لم يتعلّم: 줄 몰라요. | He never learnt: 줄 몰라요.
+? 오늘은 바빠서 만날 ___ 없어요. | 수 / 줄 / 때 | إمكان في موقف: -(으)ㄹ 수 없다. | Ability in one situation: -(으)ㄹ 수 없다.
+? 리나 씨는 한글을 ___ 줄 알아요. | 읽을 / 읽 / 읽은 | جذر بساكن: 읽을 줄. | A stem in a consonant: 읽을 줄.
+? – 운전할 줄 ___? – 네, 작년에 배웠어요. | 알아요 / 있어요 / 돼요 | مهارة: -(으)ㄹ 줄 알다. | A skill: -(으)ㄹ 줄 알다.
+? 저는 만두를 ___ 줄 알아요. 어머니께 배웠어요. | 만들 / 만들을 / 만드는 | جذر ينتهي بـ ㄹ: 만들 줄. | A stem in ㄹ: 만들 줄.
+
+@lesson R1 | 옥탑방의 화분 6: 은서의 그림 | أصيص على السطح (6): رسمة أونسو | The flowerpot on the rooftop (6): Eunseo's drawing
+intro | رقم الرجل المسنّ صار لمخبز، لكن بنتًا تتصل أحيانًا وتسأل عن «أصيص جدي». | The old man's number now belongs to a bakery, but sometimes a girl rings and asks about “Grandpa's flowerpot”.
+sum | رسمت طفلة اسمها 은서 الأصيص نفسه قبل سنوات. تعلّمنا الجذور 관 و 미 و 술 و 연. | Years ago a child called 은서 drew the very same pot. We learned the roots 관, 미, 술 and 연.
+# 은서의 그림 | رسمة أونسو | Eunseo's drawing
+rule | لاحظ ترتيب الأحداث في النص: -(으)려고، -는 동안، -(으)ㄴ 후에. | Notice how the text orders events: -(으)려고, -는 동안, -(으)ㄴ 후에.
+- 어린이 | أطفال، طفل | children, child
+- 그림 | رسمة، لوحة | drawing, picture
+- 똑같아요. | مطابق تمامًا. | It's exactly the same.
+- 화가 | رسّام | painter
+> 토요일에 셀마는 ‘어린이 그림 10년’ 전시회를 보려고 지은 씨하고 미술관에 갔어요. | ذهبت سلمى مع جيئون يوم السبت لمشاهدة معرض «عشر سنوات من رسوم الأطفال». | On Saturday Selma and Jieun went to see the exhibition “Ten years of children's drawings”.
+> 지은 씨가 표를 사는 동안 셀마는 먼저 들어갔어요. | بينما كانت جيئون تشتري التذاكر دخلت سلمى أولًا. | While Jieun was buying the tickets, Selma went in first.
+> 그림을 스무 장쯤 본 후에 셀마는 갑자기 멈췄어요. | بعد أن رأت نحو عشرين رسمة توقّفت فجأة. | After looking at about twenty drawings she suddenly stopped.
+> 그림 속에 옥탑방이 있었어요. 문 옆에는 셀마의 화분과 똑같은 화분이 있었어요! | في الرسمة غرفة على السطح، وبجانب الباب أصيص مطابق لأصيصها! | In the drawing was a rooftop room, and by the door a pot exactly like hers!
+> 그림 속의 화분에는 노란 꽃이 있었어요. 그리고 밑에 “은서, 여덟 살”이라고 쓰여 있었어요. | في أصيص الرسمة زهرة صفراء، وتحتها: «أونسو، 8 سنوات». | The pot in the drawing had a yellow flower. Under it was written: “Eunseo, aged eight”.
+> “지은 씨, 이 그림은 7년 전 그림이에요. 은서를 가르친 선생님을 찾아야 해요!” | «يا جيئون، هذه الرسمة من سبع سنوات. علينا أن نجد معلّمة أونسو!» | “Jieun, this drawing is seven years old. We must find the teacher who taught Eunseo!”
+? 셀마는 ___을 보려고 미술관에 갔어요. | 어린이 그림 / 옛날 사진 / 유명한 연극 | معرض رسوم الأطفال. | An exhibition of children's drawings.
+? 지은 씨가 ___ 동안 셀마가 먼저 들어갔어요. | 표를 사는 / 커피를 마시는 / 전화하는 | كانت جيئون تشتري التذاكر. | Jieun was buying the tickets.
+? 그림 속의 화분은 셀마의 화분과 ___. | 똑같아요 / 달라요 / 비슷하지 않아요 | الأصيصان متطابقان. | The two pots are exactly the same.
+? 그림 속의 화분에는 ___이 있었어요. | 노란 꽃 / 빨간 꽃 / 마른 흙 | زهرة صفراء. | A yellow flower.
+? 은서는 ___ 때 이 그림을 그렸어요. | 여덟 살 / 열여덟 살 / 일곱 살 | مكتوب: «ثماني سنوات». | It says “aged eight”.
+? 셀마는 이제 은서의 ___을 찾으려고 해요. | 선생님 / 동생 / 친구 | تريد أن تجد المعلّمة. | She wants to find the teacher.
+# 말의 뿌리: 관·미·술·연 | جذور الكلمات | Word roots
+rule | نجد 관 في آخر أسماء المباني العامة: 박물관، 도서관، 영화관. | 관 ends the names of public buildings: 박물관, 도서관, 영화관.
+rule | كلمة 미술 (فن الرسم) = 미 (جمال) + 술 (مهارة). | 미술 (fine art) = 미 (beauty) + 술 (skill).
+= 관 | مبنى عام: 도서관، 영화관 | public hall: 도서관, 영화관
+= 미 | جمال: 미술، 미인 | beauty: 미술, 미인
+= 술 | فن، مهارة: 기술، 예술 | art, skill: 기술, 예술
+= 연 | أداء أمام جمهور: 공연، 연극 | performing: 공연, 연극
+- 미술관 | متحف فنون | art museum
+- 기술 | تقنية، مهارة عملية | technique, technology
+- 예술 | فن | art
+- 연주 | عزف | playing (an instrument)
+> 어제 피아노 연주를 듣고 감동했어요. | تأثّرت أمس حين سمعت العزف على البيانو. | I was moved by the piano playing yesterday.
+> 체육관에서 배드민턴을 쳤어요. | لعبت كرة الريشة في الصالة الرياضية. | I played badminton in the sports hall.
+? 유명한 화가의 그림을 보려고 ___에 갔어요. | 미술관 / 영화관 / 체육관 | اللوحات في متحف الفنون. | Paintings hang in an art museum.
+? 바이올린 ___가 정말 아름다웠어요. | 연주 / 연극 / 기술 | العزف على آلة: 연주. | Playing an instrument: 연주.
+? 자동차를 고치는 ___을 배우고 있어요. | 기술 / 미술 / 공연 | مهارة عملية: 기술. | A practical skill: 기술.
+? 음악, 미술, 문학은 모두 ___이에요. | 예술 / 기술 / 미술관 | كلها فنون: 예술. | They are all arts: 예술.
+? – “도서관, 영화관”의 “관”은 무슨 뜻이에요? – ‘___’. | 건물 / 사람 / 그림 | 관 = مبنى عام. | 관 = a public building.
+? “공연, 연극, 연주”에 같이 있는 말은 ___이에요. | “연” / “공” / “주” | المقطع المشترك 연. | The shared syllable is 연.
+
+@lesson Q1 | 24과 복습 | مراجعة الوحدة 24 | Review: unit 24
+intro | نراجع المسرح والأفلام، وترتيب الأحداث، والنيّة والمهارة. | We review theatre and films, the order of events, intentions and skills.
+sum | راجعنا الوحدة 24. التالي: نصف شكل الناس وطباعهم، و -아 보이다 (يبدو) و -아지다 (يصبح). | Unit 24 reviewed. Next: describing people's looks and character, -아 보이다 (look) and -아지다 (become).
+words
+# 문화생활 | حياة ثقافية | A cultural life
+rule | قبل -기 전에، بعد -(으)ㄴ 후에، في أثناء -는 동안. | Before -기 전에, after -(으)ㄴ 후에, while -는 동안.
+rule | النيّة -(으)려고 해요، والمهارة -(으)ㄹ 줄 알아요. | Intention -(으)려고 해요, skill -(으)ㄹ 줄 알아요.
+- 표가 매진이에요. | نفدت التذاكر. | It's sold out.
+- 공연이 끝난 후에 | بعد انتهاء العرض | after the show
+- 줄을 서는 동안 | في أثناء الوقوف في الطابور | while queueing
+- 이 영화를 추천해요. | أنصح بهذا الفيلم. | I recommend this film.
+> 공연이 끝난 후에 사진을 찍었어요. | التقطنا الصور بعد انتهاء العرض. | After the show we took photos.
+> 이번 주말에 뮤지컬을 보려고 해요. | أنوي مشاهدة مسرحية غنائية في عطلة هذا الأسبوع. | I'm planning to see a musical this weekend.
+? 연극을 ___ 후에 배우들을 만났어요. | 본 / 보는 / 보기 | قبل 후에: -(으)ㄴ. | Before 후에: -(으)ㄴ.
+? 줄을 ___ 동안 친구하고 이야기했어요. | 서는 / 선 / 서고 | في أثناء: -는 동안. | While: -는 동안.
+? 토요일 표는 ___이에요. 일요일로 바꿀까요? | 매진 / 무대 / 관객 | لا تذاكر: 매진. | No tickets left: 매진.
+? 내일 박물관에 ___ 해요. 표를 예매했어요. | 가려고 / 가서 / 가면 | النيّة: -(으)려고 해요. | An intention: -(으)려고 해요.
+? 저는 기타를 칠 ___ 몰라요. 가르쳐 주세요. | 줄 / 수 / 때 | المهارة: -(으)ㄹ 줄 모르다. | A skill: -(으)ㄹ 줄 모르다.
+? 영화가 너무 길고 ___. 중간에 나왔어요. | 지루했어요 / 감동적이었어요 / 재미있었어요 | خرج في منتصفه لأنه ممل. | He left halfway because it was boring.
+? 이 영화의 ___는 간단해요. 한 소년이 동생을 찾는 이야기예요. | 줄거리 / 입장료 / 자막 | أحداث القصة: 줄거리. | What happens in the story: 줄거리.
+? – 금요일에 만날까요? – 미안하지만 그날은 ___. | 안 돼요 / 돼요 / 좋아요 | اعتذار: 그날은 안 돼요. | Saying no: 그날은 안 돼요.

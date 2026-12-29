@@ -6,9 +6,12 @@
 import { armenianText, soundLine } from "../armenian.ts";
 import { japaneseSoundLine, japaneseText, readPieces } from "../japanese.ts";
 import { JAPANESE_FONTS } from "../japanese-fonts.ts";
+import { koreanSoundLine, koreanText } from "../korean.ts";
+import { KOREAN_FONTS } from "../korean-fonts.ts";
 import { BRAND_NAME, UZYRA_MARK_PATHS, UZYRA_MARK_VIEWBOX } from "../brand.ts";
 import {
   sharesJapaneseLetters,
+  writesKorean,
   spokenLanguage,
   type SpokenLanguage,
 } from "../translate/languages.ts";
@@ -99,11 +102,16 @@ function wordsFor(reader: GuideHtmlOptions["reader"]): Words {
   const language = reader ? spokenLanguage(reader.code) : null;
   if (!reader || !language) return (_, markup) => inline(markup);
   // In a right-to-left line, the taught words and the numbers keep their own order. A Japanese or
-  // Chinese reader's own text is not drawn as Japanese to learn (its font, its readings).
+  // Chinese reader's own text is not drawn as Japanese to learn (its font, its readings), nor a
+  // Korean reader's as Korean.
   const say = (markup: string) =>
     runsHtml(
       parseMarkup(markup),
-      language.rtl ? isolateTaught : sharesJapaneseLetters(language.code) ? written : undefined,
+      language.rtl
+        ? isolateTaught
+        : sharesJapaneseLetters(language.code) || writesKorean(language.code)
+          ? written
+          : undefined,
     );
   return (piece, markup) => {
     const own = reader.own.get(piece);
@@ -126,12 +134,15 @@ export function escapeHtml(value: string): string {
 /** "-ing" and "+s" must never break across two lines. */
 function keepTogether(escaped: string): string {
   return escaped
-    .replace(/(^|[\s(])([-+][A-Za-zԱ-և]{1,6})(?=$|[\s.,;:!?)։՝])/g, '$1<span class="nb">$2</span>')
+    .replace(
+      /(^|[\s(])([-+][A-Za-zԱ-և\uac00-\ud7a3]{1,6})(?=$|[\s.,;:!?)։՝])/g,
+      '$1<span class="nb">$2</span>',
+    )
     .replace(/([+→]) (?=<span class="nb">)/g, "$1&nbsp;");
 }
 
 const LATIN_RUN =
-  /[-+]?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff'’+/-]*)*/g;
+  /[-+]?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e'’+/-]*)*/g;
 
 /**
  * The same in a learner's right-to-left page: from the first taught letter to the last one before
@@ -193,8 +204,29 @@ function japaneseHtml(text: string): string {
   return html + keepTogether(escapeHtml(text.slice(end)));
 }
 
+/** A stretch of Korean with the signs written in and around it: -(으)면, 은/는, “네.” */
+const KOREAN_RUN =
+  /[-~(“‘]*[0-9]*[\uac00-\ud7a3\u3131-\u318e](?:[\uac00-\ud7a3\u3131-\u318e0-9 /()·~.,!?…“”‘’-]*[\uac00-\ud7a3\u3131-\u318e0-9~.!?…”’)])?/g;
+/** An ending (-고, -(으)면, -아요/어요) never breaks after its hyphen. */
+const KOREAN_ENDING =
+  /(^|[\s(/])(-(?:\([\uac00-\ud7a3]\))?[\uac00-\ud7a3\u3131-\u318e]{1,6}(?:\/[\uac00-\ud7a3]{1,6})?)(?![\uac00-\ud7a3/])/g;
+
+/** Korean in its own font, its lines broken between words only. */
+function koreanHtml(text: string): string {
+  let html = "";
+  let end = 0;
+  for (const match of text.matchAll(KOREAN_RUN)) {
+    html += keepTogether(escapeHtml(text.slice(end, match.index)));
+    end = match.index + match[0].length;
+    const run = escapeHtml(match[0]).replace(KOREAN_ENDING, '$1<span class="nb">$2</span>');
+    html += `<span class="ko" lang="ko">${run}</span>`;
+  }
+  return html + keepTogether(escapeHtml(text.slice(end)));
+}
+
 const written = (text: string) => keepTogether(escapeHtml(text));
-const plain = (text: string) => (japaneseText(text) ? japaneseHtml(text) : written(text));
+const plain = (text: string) =>
+  japaneseText(text) ? japaneseHtml(text) : koreanText(text) ? koreanHtml(text) : written(text);
 
 function runsHtml(runs: Run[], write: (text: string) => string = plain): string {
   return runs
@@ -214,14 +246,20 @@ const inline = (input: string) => runsHtml(parseMarkup(input));
 let latinLines = false;
 
 /**
- * How an Armenian text (or a beginner's Japanese one) is said, kept beside it as an attribute: the
+ * How an Armenian or Korean text (or a beginner's Japanese one) is said, kept beside it as an attribute: the
  * stylesheet writes it under the text when the reader asks for it (`data-sounds` on the page), so it is
  * never part of what is selected. An example may go on in another language after a dash; only the
  * language learned is said.
  */
 function sound(value: string): string {
   const text = plainText(value).split(" — ")[0];
-  const said = japaneseText(text) ? (latinLines ? japaneseSoundLine(text) : "") : soundLine(text);
+  const said = japaneseText(text)
+    ? latinLines
+      ? japaneseSoundLine(text)
+      : ""
+    : koreanText(text)
+      ? koreanSoundLine(text)
+      : soundLine(text);
   return said ? ` data-sound="${escapeHtml(said)}"` : "";
 }
 
@@ -486,6 +524,17 @@ html:not([data-sounds]) rt{display:none}
 html[data-sounds] :is(td,.ex,.rule,.intro,.callout,h1,h2,h3):has(ruby){line-height:1.95}
 ${SOUND_CSS}`;
 
+/** Korean guides: its letters in the site's Korean font, no slanting, and the sound lines. */
+const koreanCss = (base: string) =>
+  `${KOREAN_FONTS.map(
+    ({ file, range }) =>
+      `@font-face{font-family:"Noto Sans KR";font-weight:400 700;font-style:normal;src:url("${base}${file}") format("woff2");unicode-range:${range}}`,
+  ).join("")}
+.ko{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;font-style:normal;letter-spacing:0;overflow-wrap:anywhere;word-break:keep-all}
+.head h1,.pill{text-transform:none}
+.ex{font-style:normal}
+${SOUND_CSS}`;
+
 export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions = {}): string {
   const base = options.fontBase ?? "fonts/";
   latinLines = options.latin ?? false;
@@ -510,6 +559,11 @@ export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions
     (options.screen ? SCREEN_CSS : "") +
     // After the screen's own line heights, which leave no room for readings.
     (japaneseText(everything) ? japaneseCss(base) : "") +
+    // A Japanese or Chinese reader's own words stand beside the Korean ones.
+    (koreanText(everything) &&
+    (!japaneseText(everything) || sharesJapaneseLetters(options.reader?.code))
+      ? koreanCss(base)
+      : "") +
     readerCss(options.reader) +
     (options.screen && options.reveal ? REVEAL_CSS : "");
   // Slides, like the pages of a book: printed, each starts a new page; on screen the study page
@@ -619,7 +673,9 @@ html table.grid td.rowlab[dir="rtl"]{text-align:right}
 .usage p:has(>[dir="rtl"]:first-child){direction:rtl}
 .usage p>.ex:not([dir]){direction:ltr;unicode-bidi:isolate}`
     : "";
+  // The reader's own words need no line saying how they sound.
   return `${letters}${rtl}
+html[data-sounds] ${own}[data-sound]::after{content:none}
 [data-wait]{color:transparent!important;background:#eeeef3!important;border-radius:6px;-webkit-user-select:none;user-select:none}
 [data-wait] *{color:transparent!important}`;
 }

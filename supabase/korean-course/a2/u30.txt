@@ -1,0 +1,216 @@
+@unit 30 | الخدمات والإجراءات | Services and paperwork
+
+@words W1 | في البنك والبريد | At the bank and the post office
+통장 | دفتر الحساب البنكي | bank book, account | 오늘 은행에서 통장을 만들었어요. | فتحت حسابًا في البنك اليوم. | I opened an account at the bank today. | 📒
+계좌 | حساب بنكي | bank account | 계좌 번호를 여기에 써 주세요. | اكتب رقم الحساب هنا من فضلك. | Please write your account number here. | 🏦
+현금 | نقود نقدية | cash | 시장에서는 현금이 편해요. | النقود النقدية أسهل في السوق. | Cash is handy at the market. | 💵
+수수료 | عمولة، رسم | fee, commission | 이 카드는 수수료가 없어요. | لا عمولة على هذه البطاقة. | There is no fee with this card. | 💸
+창구 | شبّاك الخدمة | counter, service window | 3번 창구로 가세요. | اذهب إلى الشبّاك رقم 3. | Please go to counter 3. | 🪟
+번호표 | رقم الدور | queue ticket | 먼저 번호표를 뽑으세요. | خذ رقم الدور أولًا. | First take a number. | 🎫
+입금해요 | يودع المال (입금하다) | deposit money (입금하다) | 저는 매달 10만 원을 입금해요. | أودع كل شهر 100 ألف وون. | I pay in 100,000 won every month. | 📥
+송금해요 | يحوّل المال (송금하다) | send money, transfer (송금하다) | 형은 부모님께 돈을 송금해요. | أخي الكبير يحوّل المال إلى والدينا. | My older brother sends money to our parents. | 💱
+우표 | طابع بريد | stamp | 봉투에 우표를 붙이세요. | ألصق طابعًا على المظروف. | Put a stamp on the envelope. | 📮
+엽서 | بطاقة بريدية | postcard | 경주에서 친구한테 엽서를 썼어요. | كتبت لصديقي بطاقة بريدية من غيونغجو. | I wrote my friend a postcard from Gyeongju. | 🏞️
+소포 | طرد بريدي | parcel | 요르단에서 소포가 왔어요. | وصل طرد من الأردن. | A parcel has come from Jordan. | 📦
+우체통 | صندوق البريد | postbox | 한국의 우체통은 빨간색이에요. | صندوق البريد في كوريا أحمر. | Postboxes in Korea are red. | 📫
+* {통장}을 만들려면 여권이 필요해요. | لفتح حساب تحتاج إلى جواز سفر. | You need a passport to open an account.
+* {현금}이 없어서 카드로 냈어요. | لم يكن معي نقد فدفعت بالبطاقة. | I had no cash, so I paid by card.
+* 친구 계좌로 5만 원을 {송금했어요}. | حوّلت 50 ألف وون إلى حساب صديقي. | I transferred 50,000 won to my friend's account.
+* 이 {소포}를 암만으로 보내고 싶어요. | أريد أن أرسل هذا الطرد إلى عمّان. | I'd like to send this parcel to Amman.
+* {번호표}를 뽑고 의자에서 기다리세요. | خذ رقمًا وانتظر على الكرسي. | Take a number and wait on a chair.
+* 외국으로 돈을 보내면 {수수료}가 비싸요. | العمولة غالية إذا أرسلت المال إلى الخارج. | The fee is high if you send money abroad.
+
+@lesson S1 | 주민센터에서 | في مركز خدمات الحيّ | At the community centre
+intro | في كل حيّ كوري مركز خدمات اسمه 주민센터. نأخذ رقمًا، ونشرح ما نريد، ونملأ الاستمارة. | Every neighbourhood in Korea has a community centre, 주민센터. We take a number, explain what we need and fill in the form.
+sum | صرنا نقول: 주소를 바꾸러 왔어요. 무슨 서류가 필요해요? 여기에 서명하세요. | We can say: 주소를 바꾸러 왔어요. 무슨 서류가 필요해요? 여기에 서명하세요.
+# 어떻게 오셨어요? | بماذا أخدمك؟ | How can I help you?
+rule | يسأل الموظف: 어떻게 오셨어요? ومعناها: ماذا تحتاج؟ وليس بأي وسيلة جئت. | The clerk asks 어떻게 오셨어요? It means “what can I do for you?”, not “how did you travel?”
+rule | نجيب بـ -(으)러 왔어요: 주소를 바꾸러 왔어요. أو: 서류가 필요해서 왔어요. | Answer with -(으)러 왔어요: 주소를 바꾸러 왔어요. Or: 서류가 필요해서 왔어요.
+rule | ننتظر دورنا: 45번 손님, 2번 창구로 오세요. | We wait to be called: 45번 손님, 2번 창구로 오세요.
+- 어떻게 오셨어요? | بماذا أخدمك؟ | How can I help you?
+- 주소를 바꾸러 왔어요. | جئت لأغيّر عنواني. | I've come to change my address.
+- 잠시만 기다려 주세요. | انتظر لحظة من فضلك. | Please wait a moment.
+- 다음 손님, 오세요. | التالي، تفضّل. | Next customer, please.
+- 앞에 몇 명 있어요? | كم شخصًا قبلي؟ | How many people are ahead of me?
+> 서류가 한 장 필요해서 왔어요. | جئت لأنني أحتاج إلى ورقة رسمية. | I've come because I need a document.
+> 32번 손님은 1번 창구로 오세요. | صاحب الرقم 32 إلى الشبّاك 1 من فضلك. | Number 32, please come to counter 1.
+? (주민센터에서) – 어떻게 오셨어요? – ___. | 주소를 바꾸러 왔어요 / 버스로 왔어요 / 두 시에 왔어요 | السؤال هنا عن الحاجة لا عن الوسيلة. | Here the question is about what you need.
+? 먼저 ___를 뽑고 기다리세요. | 번호표 / 엽서 / 소포 | نأخذ رقم الدور: 번호표. | We take a number: 번호표.
+? 57번 손님, 4번 창구___ 오세요. | 로 / 을 / 에서 | الاتجاه: -(으)로. | Direction: -(으)로.
+? ___만 기다려 주세요. 금방 해 드릴게요. | 잠시 / 어제 / 자주 | لحظة قصيرة: 잠시만. | A short moment: 잠시만.
+? – 앞에 몇 ___ 있어요? – 다섯 명이요. | 명 / 개 / 권 | نعدّ الناس بـ 명. | We count people with 명.
+? 학교에 내야 해요. 서류가 ___ 왔어요. | 필요해서 / 필요하면 / 필요하러 | نذكر السبب: -아서. | We give the reason: -아서.
+# 여기에 써 주세요 | اكتب هنا من فضلك | Please write it here
+rule | الأوراق التي يطلبونها: 신분증을 보여 주세요. 신청서를 써 주세요. | What they ask for: 신분증을 보여 주세요 (ID). 신청서를 써 주세요 (the form).
+rule | خانات الاستمارة: 이름 (الاسم)، 생년월일 (تاريخ الميلاد)، 주소، 연락처 (رقم الاتصال). | Boxes on a form: 이름 (name), 생년월일 (date of birth), 주소 (address), 연락처 (contact number).
+rule | تاريخ الميلاد من السنة إلى اليوم: 2004년 5월 17일. | Dates go from year to day: 2004년 5월 17일.
+- 생년월일 | تاريخ الميلاد | date of birth
+- 연락처 | رقم للاتصال | contact number
+- 여기에 서명하세요. | وقّع هنا. | Sign here.
+- 언제 받을 수 있어요? | متى أستطيع استلامه؟ | When can I pick it up?
+- 다 됐어요. | انتهى، كل شيء جاهز. | It's all done.
+> 신청서에 이름하고 연락처를 써 주세요. | اكتب الاسم ورقم الاتصال في الاستمارة. | Please write your name and contact number on the form.
+> 새 카드는 언제 받을 수 있어요? | متى أستطيع أن أستلم البطاقة الجديدة؟ | When can I pick up the new card?
+? 생년월일: ___ | 2004년 5월 17일 / 010-1234-5678 / 서울시 마포구 | 생년월일 = تاريخ الميلاد. | 생년월일 = date of birth.
+? ___에 전화번호를 써 주세요. | 연락처 / 생년월일 / 이름 | رقم الهاتف في خانة 연락처. | A phone number goes under 연락처.
+? 글을 다 읽으시고 여기에 ___하세요. | 서명 / 송금 / 요리 | نوقّع في آخر الورقة: 서명. | We sign at the end: 서명.
+? – 언제 ___ 수 있어요? – 다음 주 월요일에 오세요. | 받을 / 받는 / 받은 | قبل 수 있어요 صيغة -(으)ㄹ: 받을. | Before 수 있어요 the -(으)ㄹ form: 받을.
+? – 신분증을 ___ 주세요. – 네, 여기 있어요. | 보여 / 보이고 / 들려 | نُري البطاقة: 보여 주다. | To show the card: 보여 주다.
+? 이제 다 ___. 안녕히 가세요. | 됐어요 / 됬어요 / 되요 | الكلمة 됐어요 = 되었어요. | 됐어요 is short for 되었어요.
+
+@words W2 | الأوراق والدوائر والتصليح | Documents, offices and repairs
+주민센터 | مركز خدمات الحيّ | community service centre | 주민센터는 여섯 시에 문을 닫아요. | يغلق مركز الخدمات في السادسة. | The community centre closes at six. | 🏢
+신분증 | بطاقة هوية | ID card | 신분증을 꼭 가져오세요. | أحضر بطاقة الهوية معك. | Be sure to bring your ID. | 🪪
+서류 | أوراق، وثائق | documents, papers | 필요한 서류가 세 가지예요. | الأوراق المطلوبة ثلاث. | Three documents are needed. | 📑
+신청서 | استمارة طلب | application form | 신청서는 한국어로 써야 해요. | يجب أن تُكتب الاستمارة بالكورية. | The form has to be filled in in Korean. | 📝
+증명서 | شهادة، وثيقة إثبات | certificate | 학교에서 재학 증명서를 받았어요. | أخذت شهادة إثبات دراسة من الجامعة. | I got a certificate of enrolment from my university. | 📜
+외국인등록증 | بطاقة إقامة الأجانب | residence card for foreigners | 외국인등록증은 항상 가지고 다니세요. | احمل بطاقة الإقامة معك دائمًا. | Always carry your residence card. | 🛂
+서명 | توقيع | signature | 여기에 서명이 빠졌어요. | التوقيع ناقص هنا. | The signature is missing here. | ✍️
+도장 | ختم | stamp, seal | 할아버지는 아직도 도장을 쓰세요. | ما زال جدي يستعمل الختم. | My grandfather still uses a seal. | 🔏
+발급 | إصدار (بطاقة، شهادة) | issue (of a card, a certificate) | 카드 발급은 일주일쯤 걸려요. | إصدار البطاقة يحتاج إلى أسبوع تقريبًا. | It takes about a week to issue the card. | 🖨️
+신청해요 | يقدّم طلبًا (신청하다) | apply for (신청하다) | 저는 이번 학기에 장학금을 신청해요. | أتقدّم بطلب منحة هذا الفصل. | I'm applying for a scholarship this term. | 🙋
+제출해요 | يسلّم، يقدّم (أوراقًا) (제출하다) | hand in, submit (제출하다) | 학생들은 금요일까지 숙제를 제출해요. | يسلّم الطلاب الواجب حتى يوم الجمعة. | The students hand in their homework by Friday. | 📤
+수리해요 | يصلّح (수리하다) | repair (수리하다) | 이 가게에서 자전거를 수리해요. | يصلّحون الدراجات في هذا المحل. | They repair bicycles in this shop. | 🔧
+* {서류}를 이메일로 보내도 돼요? | هل يمكنني أن أرسل الأوراق بالبريد الإلكتروني؟ | May I send the documents by email?
+* 비자를 {신청하려고} 사진을 찍었어요. | التقطت صورة لأتقدّم بطلب التأشيرة. | I had my photo taken to apply for a visa.
+* 고장 난 세탁기를 어제 {수리했어요}. | صلّحنا أمس الغسّالة المعطّلة. | We repaired the broken washing machine yesterday.
+* {증명서}는 인터넷으로도 받을 수 있어요. | يمكن الحصول على الشهادة عبر الإنترنت أيضًا. | You can get the certificate online too.
+* {신분증}이 없으면 들어갈 수 없어요. | لا يمكن الدخول بلا بطاقة هوية. | You can't go in without an ID card.
+* 신청서는 내일까지 {제출하세요}. | سلّم الاستمارة حتى الغد. | Hand in the form by tomorrow.
+
+@lesson G1 | -아/어 주시겠어요?·-(으)시겠어요? | طلب وعرض بأدب شديد | Asking and offering very politely
+intro | -아/어 주세요 مؤدبة، لكن الكورية عندها درجة أعلى تناسب الموظف والغريب والأستاذ: السؤال بـ -시겠어요? | -아/어 주세요 is polite, but Korean has one step higher for clerks, strangers and teachers: the question with -시겠어요?
+sum | نطلب: 도와주시겠어요? ونعرض: 커피 드시겠어요? | We ask: 도와주시겠어요? We offer: 커피 드시겠어요?
+# 다시 말해 주시겠어요? | هلّا أعدت من فضلك؟ | Could you say that again?
+rule | -아/어 주시겠어요? = هلّا فعلت من أجلي؟ 문을 열어 주시겠어요? | -아/어 주시겠어요? = could you do it for me? 문을 열어 주시겠어요?
+rule | درجات الطلب: 열어 줘 (لصديق)، 열어 주세요 (مؤدب)، 열어 주시겠어요? (أكثر أدبًا). | Steps of politeness: 열어 줘 (to a friend), 열어 주세요 (polite), 열어 주시겠어요? (more polite).
+rule | نبدأ بـ 죄송하지만 أو 실례지만 (عفوًا، لكن): 죄송하지만 도와주시겠어요? | We open with 죄송하지만 or 실례지만 (excuse me, but): 죄송하지만 도와주시겠어요?
+- 도와주시겠어요? | هلّا ساعدتني؟ | Could you help me?
+- 천천히 말해 주시겠어요? | هلّا تكلمت ببطء؟ | Could you speak slowly?
+- 사진을 찍어 주시겠어요? | هلّا التقطت لنا صورة؟ | Could you take a photo of us?
+- 이것 좀 봐 주시겠어요? | هلّا نظرت إلى هذا؟ | Could you have a look at this?
+> 죄송하지만 다시 한번 설명해 주시겠어요? | عفوًا، هلّا شرحت مرة أخرى؟ | I'm sorry, could you explain once more?
+> 여기에 주소를 써 주시겠어요? | هلّا كتبت العنوان هنا؟ | Could you write the address here?
+? 죄송하지만 문을 ___ 주시겠어요? | 열어 / 열고 / 열으 | قبل 주시겠어요 صيغة -아/어: 열어. | Before 주시겠어요 the -아/어 form: 열어.
+? 잘 못 들었어요. 천천히 말해 ___? | 주시겠어요 / 드시겠어요 / 보겠어요 | نطلب شيئًا لأجلنا: -아/어 주다. | We ask for something for ourselves: -아/어 주다.
+? ___ 길 좀 가르쳐 주시겠어요? | 실례지만 / 그래서 / 축하하지만 | نبدأ الطلب بـ 실례지만. | We open a request with 실례지만.
+? 은행 직원한테: “이 서류를 ___?” | 봐 주시겠어요 / 봐 줘 / 봐라 | مع الموظف نستعمل الصيغة المؤدبة. | With a clerk we use the polite form.
+? – 사진 좀 ___ 주시겠어요? – 네, 웃으세요! | 찍어 / 찍은 / 찍을 | صيغة -아/어: 찍어 주시겠어요? | The -아/어 form: 찍어 주시겠어요?
+? “도와주세요”보다 더 공손한 말은 “___?”예요. | 도와주시겠어요 / 도와줘 / 도와줄래 | السؤال بـ -시겠어요 أكثر أدبًا. | The question with -시겠어요 is more polite.
+# 커피 드시겠어요? | هل تودّ قهوة؟ | Would you like some coffee?
+rule | -(으)시겠어요? = هل تودّ أن؟ نعرض أو نسأل عن رغبة: 여기 앉으시겠어요? | -(으)시겠어요? = would you like to? We offer or ask a wish: 여기 앉으시겠어요?
+rule | الأكل والشرب 드시겠어요? والجواب عن أنفسنا بـ -(으)ㄹ게요 أو 주세요: 저는 차를 마실게요. | For food and drink 드시겠어요? About ourselves we answer -(으)ㄹ게요 or 주세요: 저는 차를 마실게요.
+rule | في المحلات نسمعها كثيرًا: 카드로 하시겠어요? 가져가시겠어요? | You hear it a lot in shops: 카드로 하시겠어요? 가져가시겠어요?
+- 뭐 드시겠어요? | ماذا تودّ أن تأكل أو تشرب؟ | What would you like to have?
+- 여기 앉으시겠어요? | هل تودّ الجلوس هنا؟ | Would you like to sit here?
+- 카드로 하시겠어요? | هل تدفع بالبطاقة؟ | Would you like to pay by card?
+- 한번 입어 보시겠어요? | هل تودّ أن تجرّبه؟ | Would you like to try it on?
+> 드시고 가시겠어요, 가져가시겠어요? | هل تتناوله هنا أم تأخذه معك؟ | Would you like it here or to take away?
+> 손님, 이 신발을 신어 보시겠어요? | هل تودّ أن تجرّب هذا الحذاء؟ | Would you like to try these shoes on?
+? – 뭐 ___? – 저는 비빔밥을 먹을게요. | 드시겠어요 / 앉으시겠어요 / 입으시겠어요 | نسأل عن الطعام باحترام: 드시겠어요? | Asking politely about food: 드시겠어요?
+? 할머니, 자리가 있어요. 여기 ___? | 앉으시겠어요 / 앉을래 / 앉아 | نعرض المقعد على الكبار باحترام. | We offer an older person the seat politely.
+? – 카드로 ___? – 아니요, 현금으로 할게요. | 하시겠어요 / 드시겠어요 / 가시겠어요 | طريقة الدفع: 카드로 하다. | How to pay: 카드로 하다.
+? – 차 드시겠어요? – 네, 저는 녹차를 ___. | 마실게요 / 드실게요 / 드시겠어요 | لا احترام لأنفسنا: 마실게요. | No honorific for ourselves: 마실게요.
+? 이 옷이 잘 어울릴 것 같아요. 한번 입어 ___? | 보시겠어요 / 주시겠어요 / 버리시겠어요 | ندعو إلى التجربة: 입어 보다. | We invite someone to try: 입어 보다.
+? 여기서 ___, 가져가시겠어요? | 드시겠어요 / 주시겠어요 / 오시겠어요 | في المقهى: هنا أم خارجًا؟ | In a café: here or to take away?
+
+@lesson G2 | -아/어 주다·-아/어 드리다 | يفعل شيئًا لأجل أحد | Doing something for someone
+intro | عندما نفعل شيئًا لأجل غيرنا تضيف الكورية فعل العطاء: 주다. ومع الكبار نستعمل أخته المؤدبة 드리다. | When we do something for someone, Korean adds the verb “give”: 주다. With older people we use its polite sister, 드리다.
+sum | لصديق أو لي: 책을 빌려줬어요. للكبار: 가방을 들어 드렸어요. | For a friend or for me: 책을 빌려줬어요. For someone older: 가방을 들어 드렸어요.
+# 친구가 사진을 찍어 줬어요 | صوّرني صديقي | My friend took a photo for me
+rule | -아/어 주다 = يفعله لأجل شخص: 친구가 사진을 찍어 줬어요 (من أجلي). | -아/어 주다 = do it for somebody: 친구가 사진을 찍어 줬어요 (for me).
+rule | الشخص المستفيد مع 한테: 동생한테 책을 읽어 줬어요. | The person who benefits takes 한테: 동생한테 책을 읽어 줬어요.
+rule | بلا 주다 يضيع معنى المساعدة: 문을 열었어요 (فتح)، 문을 열어 줬어요 (فتح لي). | Without 주다 the kindness is lost: 문을 열었어요 (opened), 문을 열어 줬어요 (opened it for me).
+- 가르쳐 줬어요. | علّمني، شرح لي. | He taught me, he showed me.
+- 책을 읽어 줬어요. | قرأ له كتابًا. | She read him a book.
+- 기다려 줘서 고마워요. | شكرًا لأنك انتظرتني. | Thank you for waiting for me.
+- 내가 사 줄게. | سأشتريه لك (لصديق). | I'll buy it for you (to a friend).
+> 민수 씨가 신청서를 같이 써 줬어요. | ساعدني مينسو في كتابة الاستمارة. | Minsu filled in the form with me.
+> 저는 동생한테 자전거를 사 줬어요. | اشتريت دراجة لأخي الصغير. | I bought my little brother a bicycle.
+? 길을 몰랐어요. 어떤 분이 길을 가르쳐 ___. | 주셨어요 / 봤어요 / 버렸어요 | ساعدني شخص: 가르쳐 주다. | Someone helped me: 가르쳐 주다.
+? 동생___ 동화책을 읽어 줬어요. | 한테 / 에서 / 부터 | المستفيد مع 한테. | The one who benefits takes 한테.
+? 어제 기다려 ___ 고마워요. | 줘서 / 주고 / 주면 | سبب الشكر: -아/어서. | The reason for the thanks: -아/어서.
+? “친구가 문을 열어 줬어요.” 친구는 ___ 문을 열었어요. | 저를 위해서 / 저 때문에 화나서 / 혼자 나가려고 | 주다 تدل على فعل لأجل شخص. | 주다 shows it is done for someone.
+? 민수야, 배고프지? 내가 라면을 끓여 ___. | 줄게 / 주셨어 / 드릴게요 | لصديق وبالمستقبل القريب: 줄게. | To a friend, offering: 줄게.
+? 리나 씨가 저한테 한국 노래를 가르쳐 ___. | 줬어요 / 드렸어요 / 받았어요 | لا نستعمل 드리다 عندما نكون نحن المستفيدين. | 드리다 is never used when I am the one helped.
+# 제가 도와드릴게요 | أنا أساعدك | Let me help you
+rule | للكبار والزبائن: -아/어 드리다. 할머니께 책을 읽어 드렸어요. | For older people and customers: -아/어 드리다. 할머니께 책을 읽어 드렸어요.
+rule | نعرض المساعدة: 도와드릴까요? 들어 드릴까요? ونعد بها: 제가 해 드릴게요. | Offer help: 도와드릴까요? 들어 드릴까요? Promise it: 제가 해 드릴게요.
+rule | إذا كان الكبير هو الفاعل نقول 주시다: 선생님이 가르쳐 주셨어요. | If the older person does it for us, use 주시다: 선생님이 가르쳐 주셨어요.
+- 도와드릴까요? | هل أساعدك؟ | Can I help you?
+- 가방을 들어 드릴게요. | سأحمل حقيبتك. | I'll carry your bag for you.
+- 전화해 드리겠습니다. | سنتصل بك. | We will call you.
+- 할머니께 읽어 드렸어요. | قرأتُ لجدتي. | I read to my grandmother.
+> 제가 서류를 한번 봐 드릴게요. | سألقي نظرة على أوراقك. | Let me have a look at your documents.
+> 저는 할아버지께 이메일을 써 드렸어요. | كتبت لجدي بريدًا إلكترونيًا. | I wrote an email for my grandfather.
+? 할머니, 짐이 무겁지요? 제가 들어 ___. | 드릴게요 / 주실게요 / 드세요 | للكبار: -아/어 드리다. | For older people: -아/어 드리다.
+? 선생님이 저한테 추천서를 써 ___. | 주셨어요 / 드렸어요 / 드렸으세요 | المعلّم هو الفاعل: 주시다. | The teacher does it: 주시다.
+? 할아버지___ 신문을 읽어 드렸어요. | 께 / 이 / 를 | للكبار 께 بدل 한테. | For older people 께 instead of 한테.
+? 어서 오세요, 손님. 뭘 ___? | 도와드릴까요 / 도와줄까 / 도와주셨어요 | نعرض المساعدة على زبون: 도와드릴까요? | Offering a customer help: 도와드릴까요?
+? 부모님 휴대폰이 고장 났어요. 그래서 제가 고쳐 ___. | 드렸어요 / 주셨어요 / 받았어요 | أنا ساعدت والديّ: 고쳐 드리다. | I helped my parents: 고쳐 드리다.
+? 친구 지은이한테 펜을 빌려___. | 줬어요 / 드렸어요 / 주셨어요 | لصديقة: 주다 بلا احترام. | For a friend: plain 주다.
+
+@lesson R1 | 옥탑방의 화분 12: 바다로 간 화분 | أصيص على السطح (12): الأصيص يذهب إلى البحر | The flowerpot on the rooftop (12): To the sea
+intro | كتبت أونسو أن جدّها بكى عندما رأى الصورة. اليوم تحمل سلمى الأصيص إلى البحر في القطار. | Eunseo wrote that her grandfather cried when he saw the photo. Today Selma takes the pot to the sea by train.
+sum | عرفنا لماذا بقي الأصيص على السطح. وتعلّمنا الجذور 금 و 은 و 증 و 서. | We know now why the pot stayed on the roof. And we learned the roots 금, 은, 증 and 서.
+# 최 할아버지의 이야기 | قصة الجدّ تشوي | Grandfather Choi's story
+rule | لاحظ 들어 드릴까요 و 써 놓았어요 و 받아 주시겠어요 في النص. | Notice 들어 드릴까요, 써 놓았어요 and 받아 주시겠어요 in the text.
+- 씨앗 | بذور | seeds
+- 심어요 | يزرع | plant
+- 아내 | زوجة | wife
+- 급해요 | مستعجل | be in a hurry, be urgent
+> 토요일에 셀마는 화분을 안고 강릉에 가는 기차를 탔어요. | يوم السبت ركبت سلمى القطار إلى غانغنونغ والأصيص بين ذراعيها. | On Saturday Selma took the train to Gangneung with the pot in her arms.
+> 옆자리 아주머니가 물었어요. “화분이 무겁지요? 제가 들어 드릴까요?” | سألتها السيدة المجاورة: «الأصيص ثقيل، صحيح؟ هل أحمله عنك؟» | The lady beside her asked, “It's heavy, isn't it? Shall I hold it for you?”
+> 바닷가에서 은서하고 최 할아버지가 기다리고 계셨어요. | كانت أونسو والجدّ تشوي ينتظران عند البحر. | Eunseo and Grandfather Choi were waiting by the sea.
+> 할아버지는 연세가 여든이셨어요. “이 씨앗은 아내하고 같이 심었어요.” | كان الجدّ في الثمانين. قال: «زرعت هذه البذور مع زوجتي.» | He was eighty years old. “I planted these seeds with my wife.”
+> “그런데 아내가 갑자기 아파서 그날 밤에 병원으로 갔어요.” | «لكن زوجتي مرضت فجأة، فذهبنا إلى المستشفى في تلك الليلة.» | “But my wife suddenly fell ill, and we went to the hospital that night.”
+> “너무 급해서 화분을 못 가져갔어요. 그래서 메모만 써 놓았어요.” | «كنا مستعجلين فلم نأخذ الأصيص. تركت ورقة فقط.» | “It was so urgent that I couldn't take the pot. I just left a note.”
+> 셀마는 화분을 드렸어요. “할아버지, 이제 받아 주시겠어요?” | قدّمت سلمى الأصيص: «هلّا أخذته الآن يا جدّي؟» | Selma held out the pot. “Will you take it back now, Grandfather?”
+> 할아버지는 조용히 웃으셨어요. “같이 기다려 주시겠어요? 3월에 꽃이 피어요.” | ابتسم الجدّ بهدوء: «هلّا انتظرتِ معي؟ يزهر في آذار.» | He smiled quietly. “Will you wait with me? It flowers in March.”
+? 셀마는 ___를 타고 강릉에 갔어요. | 기차 / 비행기 / 자전거 | ذهبت بالقطار. | She went by train.
+? 옆자리 아주머니는 화분을 ___ 싶어 했어요. | 들어 주고 / 사고 / 버리고 | أرادت أن تساعد سلمى. | She wanted to help Selma.
+? 할아버지는 씨앗을 ___하고 같이 심으셨어요. | 아내 / 손녀 / 친구 | زرعها مع زوجته. | He planted them with his wife.
+? 그날 밤에 두 분은 ___에 가셨어요. | 병원 / 공항 / 시장 | ذهبا إلى المستشفى. | They went to the hospital.
+? 할아버지가 옥탑방에 써 놓은 것은 ___예요. | 메모 / 주소 / 요리법 | ترك ورقة عند الأصيص. | He left a note by the pot.
+? 꽃은 ___에 피어요. | 3월 / 9월 / 12월 | يزهر النبات في آذار. | The plant flowers in March.
+# 말의 뿌리: 금·은·증·서 | جذور: 금 و 은 و 증 و 서 | Word roots: 금·은·증·서
+rule | 은행 (بنك) فيها 은 (فضّة): كانت الفضّة نقودًا قديمًا. و 금 (ذهب) صارت تعني المال أيضًا. | 은행 (bank) holds 은 (silver), once used as money. 금 (gold) came to mean money as well.
+rule | في آخر الكلمة 증 بطاقة تثبت شيئًا، و 서 ورقة مكتوبة: 학생증، 계약서. | At the end of a word 증 is a card that proves something, 서 a written paper: 학생증, 계약서.
+= 금 | ذهب، مال: 현금، 요금 | gold, money: 현금, 요금
+= 은 | فضّة: 은행، 은색 | silver: 은행, 은색
+= 증 | إثبات: 신분증، 학생증 | proof: 신분증, 학생증
+= 서 | كتابة، ورقة: 신청서، 계약서 | document: 신청서, 계약서
+- 요금 | أجرة، رسم الخدمة | fare, charge
+- 은색 | لون فضّي | silver (colour)
+- 학생증 | بطاقة الطالب | student card
+- 계약서 | عقد مكتوب | contract
+> 학생증이 있으면 입장료가 싸요. | رسم الدخول أرخص مع بطاقة الطالب. | Admission is cheaper with a student card.
+> 이번 달부터 버스 요금이 올랐어요. | ارتفعت أجرة الباص منذ هذا الشهر. | Bus fares have gone up from this month.
+? 도서관에서 책을 빌리려면 ___이 필요해요. | 학생증 / 은색 / 요금 | بطاقة تثبت أنك طالب: 학생증. | A card that proves you are a student: 학생증.
+? 방을 빌릴 때 ___를 잘 읽어 보세요. | 계약서 / 엽서 / 우표 | عند الاستئجار نقرأ العقد: 계약서. | When renting we read the contract: 계약서.
+? 전기 ___을 아직 안 냈어요. | 요금 / 은행 / 증명 | رسم الكهرباء: 전기 요금. | The electricity charge: 전기 요금.
+? 저는 ___ 자동차를 좋아해요. | 은색 / 은행 / 현금 | لون السيارة: 은색. | The colour of a car: 은색.
+? “신청서, 계약서”의 “서”는 ___하고 관계가 있어요. | 글을 쓴 종이 / 큰 건물 / 맛있는 음식 | 서 = ورقة مكتوبة. | 서 = a written paper.
+? 카드가 안 돼서 ___으로 냈어요. | 현금 / 학생증 / 은색 | ندفع بالنقد: 현금. | We pay in cash: 현금.
+
+@lesson Q1 | 30과 복습 | مراجعة الوحدة 30 | Review: unit 30
+intro | مراجعة البنك والبريد والأوراق، والطلب بـ -아/어 주시겠어요? والمساعدة بـ 주다 و 드리다. | Review of the bank, the post office and paperwork, asking with -아/어 주시겠어요? and helping with 주다 and 드리다.
+sum | راجعنا الوحدة 30. التالي: المشاعر والصداقة، و 웃기다 و 울리다: يُضحك ويُبكي. | Unit 30 reviewed. Next: feelings and friendship, and 웃기다, 울리다: to make laugh, to make cry.
+words
+# 뭘 도와드릴까요? | بماذا أساعدك؟ | What can I do for you?
+rule | نطلب بأدب شديد: -아/어 주시겠어요? ونعرض: -(으)시겠어요? | Ask very politely: -아/어 주시겠어요? Offer: -(으)시겠어요?
+rule | لصديق أو لي: -아/어 주다. للكبار: -아/어 드리다. | For a friend or for me: -아/어 주다. For someone older: -아/어 드리다.
+- 통장을 만들러 왔어요. | جئت لأفتح حسابًا. | I've come to open an account.
+- 다시 설명해 주시겠어요? | هلّا شرحت مرة أخرى؟ | Could you explain again?
+- 제가 해 드릴게요. | سأفعله لك. | I'll do it for you.
+- 여기에 서명하세요. | وقّع هنا. | Sign here.
+> 이 소포를 부산으로 보내 주시겠어요? | هلّا أرسلت هذا الطرد إلى بوسان؟ | Could you send this parcel to Busan?
+> 제가 할머니의 휴대폰을 고쳐 드렸어요. | أصلحت لجدتي هاتفها. | I repaired my grandmother's phone for her.
+? 은행에서 부모님께 돈을 ___. | 송금했어요 / 수리했어요 / 제출했어요 | تحويل المال: 송금하다. | Sending money: 송금하다.
+? 편지를 보내려면 ___를 붙여야 해요. | 우표 / 도장 / 현금 | على الرسالة طابع: 우표. | A letter needs a stamp: 우표.
+? 실례지만 이름을 ___ 주시겠어요? | 써 / 쓰고 / 쓰는 | صيغة -아/어: 써 주시겠어요? | The -아/어 form: 써 주시겠어요?
+? – 뭐 드시겠어요? – 저는 주스를 ___. | 마실게요 / 드실게요 / 드시겠어요 | عن أنفسنا بلا احترام: 마실게요. | About ourselves, no honorific: 마실게요.
+? 친구가 저한테 우산을 빌려___. | 줬어요 / 드렸어요 / 받았어요 | صديق ساعدني: 빌려주다. | A friend helped me: 빌려주다.
+? 할머니께 약을 사 ___. | 드렸어요 / 줬어요 / 받았어요 | للجدة باحترام: 사 드리다. | For Grandmother, politely: 사 드리다.
+? – 어떻게 오셨어요? – 카드를 ___ 왔어요. | 신청하러 / 신청하면서 / 신청하지만 | هدف المجيء: -(으)러. | The purpose of coming: -(으)러.
+? 자전거가 고장 났어요. 어디에서 ___ 수 있어요? | 수리할 / 입금할 / 서명할 | تصليح الشيء المعطّل: 수리하다. | Mending something broken: 수리하다.

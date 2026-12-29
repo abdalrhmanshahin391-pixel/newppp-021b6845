@@ -1,0 +1,222 @@
+@unit 13 | الطقس والملابس | Weather and clothes
+
+@words W1 | الطقس والفصول | Weather and seasons
+날씨 | طقس | weather | 오늘은 날씨가 좋아요. | الطقس جميل اليوم. | The weather is nice today. | 🌤️
+계절 | فصل من السنة | season | 어느 계절을 좋아해요? | أي فصل تحب؟ | Which season do you like? | 🗓️
+봄 | الربيع | spring | 봄에는 꽃이 많이 피어요. | تتفتّح أزهار كثيرة في الربيع. | In spring many flowers bloom. | 🌸
+여름 | الصيف | summer | 여름에는 바다에 가요. | نذهب إلى البحر في الصيف. | In summer we go to the sea. | 🏖️
+가을 | الخريف | autumn | 저는 가을을 좋아해요. | أحب الخريف. | I like autumn. | 🍁
+겨울 | الشتاء | winter | 한국은 겨울에 눈이 와요. | يتساقط الثلج في كوريا شتاءً. | In Korea it snows in winter. | ⛄
+비 | مطر | rain | 지금 밖에 비가 와요. | المطر ينزل في الخارج الآن. | It is raining outside now. | 🌧️
+바람 | ريح | wind | 오늘은 바람이 많이 불어요. | الريح قوية اليوم. | It is very windy today. | 🌬️
+구름 | غيوم | cloud | 하늘에 구름이 많아요. | في السماء غيوم كثيرة. | There are many clouds in the sky. | ☁️
+맑아요 | صافٍ، صحو (맑다) | be clear, be sunny (맑다) | 오늘은 하늘이 맑아요. | السماء صافية اليوم. | The sky is clear today. | ☀️
+추워요 | بارد (الطقس) (춥다) | be cold (weather) (춥다) | 밖이 아주 추워요. | الجو بارد جدًا في الخارج. | It is very cold outside. | 🥶
+더워요 | حارّ (الطقس) (덥다) | be hot (weather) (덥다) | 암만은 팔월에 더워요. | الجو حار في عمّان في شهر آب. | It is hot in Amman in August. | 🥵
+* 저는 따뜻한 {봄}을 제일 좋아해요. | أحب الربيع الدافئ أكثر من كل شيء. | I like the warm spring best.
+* 오늘은 {날씨}가 조금 흐려요. | الطقس غائم قليلًا اليوم. | The weather is a little cloudy today.
+* 어제는 {비}가 많이 왔어요. | نزل مطر كثير أمس. | It rained a lot yesterday.
+* {겨울}에는 두꺼운 옷을 입어요. | نلبس ثيابًا سميكة في الشتاء. | In winter we wear thick clothes.
+* 밤에 {바람}이 시원해요. | الهواء منعش ليلًا. | At night the wind is cool.
+* {여름}에는 해가 길어요. | النهار طويل في الصيف. | In summer the days are long.
+
+@lesson S1 | 오늘 날씨 | طقس اليوم | Today's weather
+intro | نسأل عن الطقس ونصفه: حر وبرد ومطر وثلج، ثم نقرّر ماذا نلبس. | We ask about the weather and describe it: heat, cold, rain and snow, and then decide what to wear.
+sum | نسأل: 오늘 날씨가 어때요? ونجيب: 추워요. 비가 와요. وننصح: 우산을 가져가세요. | We ask: 오늘 날씨가 어때요? We answer: 추워요. 비가 와요. And we advise: 우산을 가져가세요.
+# 날씨가 어때요? | كيف الطقس؟ | What is the weather like?
+rule | نسأل عن الوصف بـ 어때요?: 날씨가 어때요? ونجيب بصفة: 좋아요، 추워요. | Ask what something is like with 어때요?: 날씨가 어때요? Answer with an adjective: 좋아요, 추워요.
+rule | المطر والثلج «يأتيان» بالكورية: 비가 와요، 눈이 와요. | In Korean rain and snow “come”: 비가 와요, 눈이 와요.
+rule | والريح «تهبّ»: 바람이 불어요. | And the wind “blows”: 바람이 불어요.
+- 날씨가 어때요? | كيف الطقس؟ | What is the weather like?
+- 비가 와요. | ينزل المطر. | It is raining.
+- 눈이 와요. | يتساقط الثلج. | It is snowing.
+- 바람이 불어요. | تهبّ الريح. | It is windy.
+- 따뜻해요. | الجو دافئ. | It is warm.
+- 시원해요. | الجو منعش. | It is cool.
+> 서울은 오늘 날씨가 어때요? | كيف الطقس في سيول اليوم؟ | What is the weather like in Seoul today?
+> 어제는 눈이 많이 왔어요. | تساقط ثلج كثير أمس. | It snowed a lot yesterday.
+? – 오늘 날씨가 ___? – 좋아요. | 어때요 / 누구예요 / 언제예요 | نسأل عن الوصف: 어때요? | We ask what it is like: 어때요?
+? 우산이 있어요? 지금 비가 ___. | 와요 / 추워요 / 불어요 | المطر «يأتي»: 비가 와요. | Rain “comes”: 비가 와요.
+? 바람이 많이 ___. | 불어요 / 와요 / 맑아요 | الريح تهبّ: 바람이 불어요. | The wind blows: 바람이 불어요.
+? 겨울이에요. 밖에 ___이 와요. 하얀색이에요. | 눈 / 바람 / 구름 | شيء أبيض في الشتاء: 눈 (ثلج). | Something white in winter: 눈 (snow).
+? 하늘에 구름이 없어요. 날씨가 ___. | 맑아요 / 흐려요 / 와요 | بلا غيوم: 맑아요. | No clouds: 맑아요.
+? 사십 도예요! 너무 ___. | 더워요 / 추워요 / 시원해요 | أربعون درجة: 더워요. | Forty degrees: 더워요.
+# 뭐 입어요? | ماذا نلبس؟ | What shall we wear?
+rule | للّبس ثلاثة أفعال: 옷을 입어요 للثياب، 신발을 신어요 للقدم، 모자를 써요 للرأس. | Three verbs for wearing: 옷을 입어요 for clothes, 신발을 신어요 for the feet, 모자를 써요 for the head.
+rule | والمظلّة والنظارة أيضًا مع 써요: 우산을 써요، 안경을 써요. | An umbrella and glasses go with 써요 too: 우산을 써요, 안경을 써요.
+rule | والقفازات مع 껴요: 장갑을 껴요. | Gloves go with 껴요: 장갑을 껴요.
+- 코트를 입어요. | ألبس المعطف. | I put on a coat.
+- 신발을 신어요. | ألبس الحذاء. | I put on shoes.
+- 모자를 써요. | ألبس القبعة. | I put on a hat.
+- 우산을 써요. | أفتح المظلّة فوقي. | I use an umbrella.
+- 장갑을 껴요. | ألبس القفازات. | I put on gloves.
+> 추워요. 두꺼운 코트를 입으세요. | الجو بارد. البس معطفًا سميكًا. | It's cold. Wear a thick coat.
+> 비가 와요. 우산을 가져가세요. | ينزل المطر. خذ مظلّة. | It's raining. Take an umbrella.
+? 밖이 추워요. 코트를 ___. | 입으세요 / 신으세요 / 쓰세요 | الثياب مع 입어요: 입으세요. | Clothes go with 입어요: 입으세요.
+? 저는 운동화를 ___. | 신어요 / 입어요 / 써요 | ما نلبسه في القدم: 신어요. | What goes on the feet: 신어요.
+? 할아버지는 모자를 ___. | 써요 / 신어요 / 입어요 | ما نلبسه على الرأس: 써요. | What goes on the head: 써요.
+? 비가 와요. ___을 써요. | 우산 / 신발 / 장갑 | في المطر: 우산을 써요. | In the rain: 우산을 써요.
+? 밖이 추워요. 손에 ___을 껴요. | 장갑 / 양말 / 우산 | لليدين: 장갑을 껴요. | For the hands: 장갑을 껴요.
+? 누르 씨는 안경을 ___. | 써요 / 입어요 / 신어요 | النظارة مع 써요. | Glasses go with 써요.
+
+@words W2 | الملابس | Clothes
+옷 | ثياب، ملابس | clothes | 이 옷은 저한테 커요. | هذه الثياب كبيرة عليّ. | These clothes are too big for me. | 👗
+바지 | بنطال | trousers | 저는 검은색 바지를 샀어요. | اشتريت بنطالًا أسود. | I bought black trousers. | 👖
+치마 | تنّورة | skirt | 지은 씨의 치마가 예뻐요. | تنّورة جيئون جميلة. | Jieun's skirt is pretty. | 💃
+셔츠 | قميص | shirt | 하얀색 셔츠가 두 장 있어요. | عندي قميصان أبيضان. | I have two white shirts. | 👔
+코트 | معطف | coat | 이 코트는 아주 따뜻해요. | هذا المعطف دافئ جدًا. | This coat is very warm. | 🧥
+모자 | قبعة | hat, cap | 여름에는 모자를 써요. | ألبس قبعة في الصيف. | In summer I wear a hat. | 🧢
+신발 | حذاء | shoes | 집 안에서는 신발을 벗어요. | نخلع الحذاء داخل البيت. | We take off our shoes in the house. | 👟
+양말 | جوارب | socks | 양말 한 켤레 주세요. | زوج جوارب من فضلك. | One pair of socks, please. | 🧦
+장갑 | قفازات | gloves | 이 장갑은 작아요. | هذه القفازات صغيرة. | These gloves are small. | 🧤
+목도리 | وشاح | scarf | 추운 날에는 목도리를 해요. | ألبس وشاحًا في الأيام الباردة. | On cold days I wear a scarf. | 🧣
+입어요 | يلبس (ثيابًا) (입다) | wear, put on (clothes) (입다) | 하준 씨는 매일 셔츠를 입어요. | يلبس هاجون قميصًا كل يوم. | Hajun wears a shirt every day. | 👕
+신어요 | يلبس (حذاءً أو جوارب) (신다) | wear, put on (shoes, socks) (신다) | 겨울에는 두꺼운 양말을 신어요. | نلبس جوارب سميكة في الشتاء. | In winter we wear thick socks. | 🥾
+* 저 긴 {치마}는 얼마예요? | كم سعر تلك التنّورة الطويلة؟ | How much is that long skirt?
+* 어제 시장에서 {신발}을 샀어요. | اشتريت حذاءً من السوق أمس. | I bought shoes at the market yesterday.
+* 비가 와요. {우산}을 가져가세요. | ينزل المطر. خذ مظلّة. | It's raining. Take an umbrella.
+* 이 {바지}는 조금 짧아요. | هذا البنطال قصير قليلًا. | These trousers are a little short.
+* 밖이 추워요. {장갑}이 어디 있어요? | الجو بارد في الخارج. أين القفازات؟ | It's cold outside. Where are the gloves?
+* 설날에 예쁜 {옷}을 입어요. | نلبس ثيابًا جميلة في رأس السنة القمرية. | On Lunar New Year's Day we wear pretty clothes.
+
+@lesson G1 | 큰 가방, 예쁜 옷 | الصفة قبل الاسم | Adjectives before a noun
+intro | الصفة بالكورية تأتي قبل الاسم لا بعده، وتأخذ ㄴ في آخرها: 큰 가방 حقيبة كبيرة. | In Korean the adjective stands before the noun, as in English, and takes ㄴ at the end: 큰 가방, a big bag.
+sum | 커요 ← 큰 가방، 작아요 ← 작은 가방، 추워요 ← 추운 날، 재미있어요 ← 재미있는 영화. | 커요 → 큰 가방, 작아요 → 작은 가방, 추워요 → 추운 날, 재미있어요 → 재미있는 영화.
+# 큰 가방, 작은 가방 | حقيبة كبيرة وحقيبة صغيرة | A big bag, a small bag
+rule | بعد حركة نضيف ㄴ إلى الجذع: 크다 ← 큰، 예쁘다 ← 예쁜. | After a vowel add ㄴ to the stem: 크다 → 큰, 예쁘다 → 예쁜.
+rule | بعد حرف ساكن نضيف 은: 작다 ← 작은، 좋다 ← 좋은. | After a consonant add 은: 작다 → 작은, 좋다 → 좋은.
+rule | عكس العربية: الصفة قبل الاسم. «ثوب جميل» = 예쁜 옷. | The order is as in English: “pretty clothes” = 예쁜 옷.
+- 큰 가방 | حقيبة كبيرة | a big bag
+- 작은 방 | غرفة صغيرة | a small room
+- 예쁜 옷 | ثياب جميلة | pretty clothes
+- 좋은 날씨 | طقس جميل | nice weather
+- 비싼 신발 | حذاء غالٍ | expensive shoes
+- 짧은 치마 | تنّورة قصيرة | a short skirt
+> 저는 어제 예쁜 모자를 샀어요. | اشتريت أمس قبعة جميلة. | Yesterday I bought a pretty hat.
+> 우리는 작은 집에 살아요. | نسكن في بيت صغير. | We live in a small house.
+? 저 ___ 가방은 얼마예요? | 큰 / 커요 / 크은 | الجذع 크 + ㄴ: 큰. | Stem 크 + ㄴ: 큰.
+? 지은 씨는 ___ 옷을 입었어요. | 예쁜 / 예뻐요 / 예쁘은 | الجذع 예쁘 + ㄴ: 예쁜. | Stem 예쁘 + ㄴ: 예쁜.
+? 동생은 ___ 방을 좋아해요. | 작은 / 작아요 / 작 | بعد حرف ساكن 은: 작은. | After a consonant 은: 작은.
+? 오늘은 ___ 날씨예요. 하늘이 맑아요. | 좋은 / 좋아요 / 좋 | بعد حرف ساكن 은: 좋은. | After a consonant 은: 좋은.
+? 이 옷은 정말 ___. | 예뻐요 / 예쁜 / 예쁘 | في آخر الجملة 예뻐요 لا 예쁜. | At the end of the sentence 예뻐요, not 예쁜.
+? 백만 원이에요? ___ 신발이에요. | 비싼 / 비싸요 / 싼 | مبلغ كبير، والصفة قبل الاسم: 비싼 신발. | That is a lot, and it stands before the noun: 비싼 신발.
+# 추운 날, 재미있는 영화 | يوم بارد وفيلم ممتع | A cold day, a fun film
+rule | معظم الصفات المنتهية بـ ㅂ تأخذ 운: 춥다 ← 추운، 덥다 ← 더운، 맵다 ← 매운. | Most adjectives in ㅂ take 운: 춥다 → 추운, 덥다 → 더운, 맵다 → 매운.
+rule | الصفات المنتهية بـ 있다 أو 없다 تأخذ 는: 재미있는 영화، 맛있는 빵. | Adjectives in 있다 or 없다 take 는: 재미있는 영화, 맛있는 빵.
+rule | وتسقط ㄹ: 길다 ← 긴، 멀다 ← 먼. | ㄹ drops: 길다 → 긴, 멀다 → 먼.
+- 추운 겨울 | شتاء بارد | a cold winter
+- 더운 여름 | صيف حار | a hot summer
+- 매운 음식 | طعام حار المذاق | spicy food
+- 맛있는 빵 | خبز لذيذ | tasty bread
+- 긴 바지 | بنطال طويل | long trousers
+- 두꺼운 옷 | ثياب سميكة | thick clothes
+> 저는 매운 음식을 좋아해요. | أحب الطعام الحار. | I like spicy food.
+> 어제 재미있는 영화를 봤어요. | شاهدت أمس فيلمًا ممتعًا. | Yesterday I watched a fun film.
+? ___ 겨울에는 코트를 입어요. | 추운 / 춥은 / 추워요 | 춥다 ← 추운: ㅂ تصبح 우. | 춥다 → 추운: ㅂ turns into 우.
+? 이거는 ___ 빵이에요. | 맛있는 / 맛있은 / 맛있어요 | مع 있다 نستعمل 는: 맛있는. | With 있다 use 는: 맛있는.
+? ___ 여름에는 바다에 가요. | 더운 / 덥은 / 더워요 | 덥다 ← 더운. | 덥다 → 더운.
+? 저는 ___ 음식을 못 먹어요. | 매운 / 맵은 / 매워요 | 맵다 ← 매운. | 맵다 → 매운.
+? 저 ___ 치마가 예뻐요. | 긴 / 길은 / 길어요 | تسقط ㄹ من 길다: 긴. | 길다 loses its ㄹ: 긴.
+? ___ 드라마를 봐요. 정말 좋아요. | 재미있는 / 재미있은 / 재미없는 | الدراما أعجبتنا: 재미있는. | We like the series: 재미있는.
+
+@lesson G2 | 보다, 제일 | المقارنة | Comparing
+intro | نقارن بين شيئين بـ 보다، ثم نختار الأفضل من بين الجميع بـ 제일. الصفة نفسها لا تتغيّر. | We compare two things with 보다 and choose the best of all with 제일. The adjective itself does not change.
+sum | 여름이 봄보다 더 더워요 الصيف أحرّ من الربيع. 여름이 제일 더워요 الصيف أحرّ الفصول. | 여름이 봄보다 더 더워요: summer is hotter than spring. 여름이 제일 더워요: summer is the hottest.
+# 겨울이 가을보다 추워요 | الشتاء أبرد من الخريف | Winter is colder than autumn
+rule | 보다 = «من» في المقارنة، وتلتصق بالشيء الثاني: 가을보다 = من الخريف. | 보다 is “than” and is written onto the second thing: 가을보다 = than autumn.
+rule | يمكن إضافة 더 (أكثر) قبل الصفة: 겨울이 더 추워요. | You can add 더 (more) before the adjective: 겨울이 더 추워요.
+rule | نسأل عن اختيار بين اثنين: 뭐가 더 좋아요? | We ask someone to choose: 뭐가 더 좋아요?
+- 버스보다 빨라요. | أسرع من الحافلة. | It is faster than the bus.
+- 이게 더 싸요. | هذا أرخص. | This one is cheaper.
+- 오늘이 어제보다 더워요. | اليوم أحرّ من أمس. | Today is hotter than yesterday.
+- 저보다 두 살 많아요. | أكبر مني بسنتين. | He is two years older than me.
+- 뭐가 더 좋아요? | أيهما أفضل؟ | Which one is better?
+> 지하철이 버스보다 더 빨라요. | المترو أسرع من الحافلة. | The metro is faster than the bus.
+> 저는 커피보다 차를 좋아해요. | أحب الشاي أكثر من القهوة. | I like tea more than coffee.
+? 기차가 자전거___ 빨라요. | 보다 / 까지 / 에서 | للمقارنة: 자전거보다. | To compare: 자전거보다.
+? 겨울이 가을보다 더 ___. | 추워요 / 더워요 / 따뜻해요 | الشتاء أبرد من الخريف: 추워요. | Winter is colder than autumn: 추워요.
+? 이 가방은 만 원, 저 가방은 삼만 원이에요. 이 가방이 더 ___. | 싸요 / 비싸요 / 커요 | عشرة آلاف أقلّ: 싸요. | Ten thousand is less: 싸요.
+? 형은 스무 살, 저는 열여덟 살이에요. 형이 저___ 두 살 많아요. | 보다 / 부터 / 하고 | «أكبر مني»: 저보다. | “Older than me”: 저보다.
+? 사과하고 바나나… 뭐가 ___ 좋아요? | 더 / 전혀 / 보다 | نسأل أيهما أفضل: 더 좋아요? | We ask which is better: 더 좋아요?
+? 서울은 이십 도, 부산은 이십오 도예요. 부산이 서울보다 ___. | 따뜻해요 / 추워요 / 시원해요 | 25 أدفأ من 20 درجة: 따뜻해요. | 25 degrees is warmer than 20: 따뜻해요.
+# 제일 좋아요 | الأفضل | The best of all
+rule | 제일 = «الأكثر»، وتأتي قبل الصفة: 제일 커요 = هو الأكبر. ومثلها 가장. | 제일 means “most” and comes before the adjective: 제일 커요 = it is the biggest. 가장 means the same.
+rule | «من بين» = 중에서: 계절 중에서 봄이 제일 좋아요. | “Of, among” = 중에서: 계절 중에서 봄이 제일 좋아요.
+rule | ومع الفعل أيضًا: 가을을 제일 좋아해요. | It goes with verbs too: 가을을 제일 좋아해요.
+- 제일 커요. | هو الأكبر. | It is the biggest.
+- 제일 싼 옷 | أرخص ثياب | the cheapest clothes
+- 가을을 제일 좋아해요. | أحب الخريف أكثر من غيره. | I like autumn best.
+- 뭐가 제일 맛있어요? | ما ألذّ شيء؟ | What is the tastiest?
+- 우리 반에서 | في صفّنا | in our class
+> 저는 봄을 제일 좋아해요. | أحب الربيع أكثر من غيره. | I like spring best.
+> 우리 반에서 민수 씨가 키가 제일 커요. | مينسو أطول شخص في صفّنا. | Minsu is the tallest in our class.
+? 사계절 중에서 여름이 ___ 더워요. | 제일 / 보다 / 전혀 | الأحرّ بين الجميع: 제일. | The hottest of all: 제일.
+? 봄, 여름, 가을, 겨울… 어느 계절을 ___ 좋아해요? | 제일 / 보다 / 전혀 | نسأل عن المفضّل: 제일. | We ask for the favourite: 제일.
+? 과일 ___ 딸기가 제일 맛있어요. | 중에서 / 까지 / 하고 | «من بين الفواكه»: 과일 중에서. | “Of all fruit”: 과일 중에서.
+? 이 셔츠는 만 원, 저 셔츠는 이만 원, 그 셔츠는 오만 원이에요. 그 셔츠가 제일 ___. | 비싸요 / 싸요 / 작아요 | خمسون ألفًا هو الأعلى سعرًا: 비싸요. | Fifty thousand is the highest price: 비싸요.
+? 한국에서 일월이 제일 ___. 눈도 와요. | 추워요 / 더워요 / 시원해요 | كانون الثاني أبرد شهر في كوريا: 추워요. | January is the coldest month in Korea: 추워요.
+? 저는 가을___ 제일 좋아해요. | 을 / 이 / 에서 | مع 좋아해요 مفعول به: 가을을. | 좋아해요 takes an object: 가을을.
+
+@lesson R1 | 읽기: 한국의 사계절 | نص للقراءة: فصول كوريا الأربعة | Reading: The four seasons in Korea
+intro | سارة تكتب لصديقتها عن الطقس في كوريا وتقارنه بعمّان. | Sara writes to a friend about the weather in Korea and compares it with Amman.
+sum | قارنّا الفصول في كوريا وعمّان، وتعلمنا أربعة جذور: 기، 온، 복، 계. | We compared the seasons in Korea and Amman and learned four roots: 기, 온, 복, 계.
+# 사라의 편지 | رسالة سارة | Sara's letter
+rule | انتبه إلى المقارنة: 암만보다 = من عمّان، و 제일 = الأكثر. | Watch the comparisons: 암만보다 = than Amman, 제일 = most.
+rule | 피다 (يتفتّح) للأزهار: 꽃이 피어요. | 피다 (bloom) is for flowers: 꽃이 피어요.
+- 꽃이 피어요. | تتفتّح الأزهار. | Flowers bloom.
+- 단풍 | أوراق الخريف الملوّنة | autumn leaves
+- 짧아요. | قصير. | It is short.
+- 특히 | خاصةً | especially
+> 한국에는 봄, 여름, 가을, 겨울이 있어요. | في كوريا ربيع وصيف وخريف وشتاء. | Korea has spring, summer, autumn and winter.
+> 봄은 따뜻하고 꽃이 많이 피어요. 그리고 짧아요. | الربيع دافئ وتتفتّح فيه أزهار كثيرة. وهو قصير. | Spring is warm and many flowers bloom. And it is short.
+> 여름은 덥고 비가 많이 와요. 암만은 여름에 비가 안 와요. | الصيف حار وكثير المطر. أما عمّان فلا مطر فيها صيفًا. | Summer is hot and it rains a lot. In Amman it doesn't rain in summer.
+> 가을은 시원해요. 저는 가을을 제일 좋아해요. 단풍이 정말 예뻐요. | الخريف منعش. أحبه أكثر من غيره. ألوان الأشجار جميلة حقًا. | Autumn is cool. I like it best. The autumn leaves are really pretty.
+> 한국의 겨울은 길어요. 서울이 암만보다 더 추워요. | الشتاء في كوريا طويل. سيول أبرد من عمّان. | The Korean winter is long. Seoul is colder than Amman.
+> 어제는 눈이 왔어요. 저는 두꺼운 코트를 입고 장갑을 꼈어요. | تساقط الثلج أمس. لبست معطفًا سميكًا وقفازات. | It snowed yesterday. I wore a thick coat and gloves.
+? 한국의 봄은 따뜻하고 ___. | 짧아요 / 길어요 / 추워요 | قالت سارة عن الربيع: 짧아요. | Sara says about spring: 짧아요.
+? ___은 여름에 비가 안 와요. | 암만 / 서울 / 한국 | لا مطر في عمّان صيفًا. | It doesn't rain in Amman in summer.
+? 사라 씨는 ___을 제일 좋아해요. | 가을 / 봄 / 여름 | تحب الخريف أكثر: 가을. | She likes autumn best: 가을.
+? 가을에는 ___이 예뻐요. | 단풍 / 눈 / 장갑 | أوراق الخريف الملوّنة: 단풍. | The coloured autumn leaves: 단풍.
+? 겨울에는 서울이 암만보다 더 ___. | 추워요 / 더워요 / 따뜻해요 | سيول أبرد من عمّان شتاءً. | Seoul is colder than Amman in winter.
+? 어제 사라 씨는 두꺼운 ___를 입었어요. | 코트 / 치마 / 바지 | لبست معطفًا سميكًا: 코트. | She wore a thick coat: 코트.
+# 말의 뿌리: 기·온·복·계 | جذور الكلمات | Word roots
+rule | جذران معًا يصنعان كلمة: 기 (هواء) + 온 (دفء) = 기온 حرارة الجو. | Two roots make a word: 기 (air) + 온 (warm) = 기온, the air temperature.
+rule | المقطع 복 يعني لباسًا: 한복 لباس كوري، 교복 لباس مدرسي. | 복 means clothing: 한복 Korean dress, 교복 school uniform.
+= 기 | هواء: 공기، 기온 | air: 공기, 기온
+= 온 | دفء، حرارة: 기온، 온도 | warmth: 기온, 온도
+= 복 | لباس: 한복، 교복 | clothing: 한복, 교복
+= 계 | فصل من السنة: 계절، 사계절 | season: 계절, 사계절
+- 공기 | هواء | air
+- 온도 | درجة الحرارة | temperature
+- 교복 | زيّ مدرسي | school uniform
+- 사계절 | الفصول الأربعة | the four seasons
+> 산은 공기가 아주 좋아요. | الهواء نقيّ جدًا في الجبل. | The air is very good in the mountains.
+> 한국 학생들은 학교에서 교복을 입어요. | يلبس التلاميذ في كوريا زيًّا مدرسيًا. | School students in Korea wear a uniform.
+? 방 ___가 이십오 도예요. | 온도 / 공기 / 계절 | خمس وعشرون «درجة»: 온도. | Twenty-five “degrees”: 온도.
+? 창문을 열어요. 오늘은 ___가 맑아요. | 공기 / 온도 / 교복 | نفتح النافذة للهواء: 공기. | We open the window for the air: 공기.
+? 동생은 고등학생이에요. 학교에서 ___을 입어요. | 교복 / 계절 / 기온 | لباس المدرسة: 교복. | What pupils wear: 교복.
+? 봄, 여름, 가을, 겨울은 ___이에요. | 사계절 / 한복 / 기온 | الفصول الأربعة: 사계절. | The four seasons: 사계절.
+? “한복, 교복”의 “복”은 ___이에요. | 옷 / 책 / 물 | 복 = لباس، أي 옷. | 복 = clothing, that is 옷.
+? 설날에 ___을 입어요. 한국 옷이에요. | 한복 / 교복 / 기온 | اللباس الكوري التقليدي: 한복. | Traditional Korean dress: 한복.
+
+@lesson Q1 | 13과 복습 | مراجعة الوحدة 13 | Review: unit 13
+intro | مراجعة الطقس والفصول والملابس، والصفة قبل الاسم، والمقارنة. | Review of weather, seasons, clothes, adjectives before a noun, and comparing.
+sum | راجعنا الوحدة 13. التالي: الجسم والصحة، والنصيحة، وما يجب وما يجوز. | Unit 13 reviewed. Next: body and health, giving advice, and saying what we must and may do.
+words
+# 오늘 뭐 입어요? | ماذا نلبس اليوم؟ | What shall we wear today?
+rule | الصفة قبل الاسم: 큰 가방، 작은 가방، 추운 날، 맛있는 빵. | An adjective before a noun: 큰 가방, 작은 가방, 추운 날, 맛있는 빵.
+rule | المقارنة: 보다 مع الشيء الثاني، و 제일 للأكثر بين الجميع. | Comparing: 보다 on the second thing, 제일 for the most of all.
+- 오늘은 흐리고 추워요. | الجو غائم وبارد اليوم. | It is cloudy and cold today.
+- 따뜻한 옷 | ثياب دافئة | warm clothes
+- 가벼운 신발 | حذاء خفيف | light shoes
+- 어느 계절이 제일 좋아요? | أي فصل يعجبك أكثر؟ | Which season do you like best?
+> 저는 추운 겨울을 안 좋아해요. | لا أحب الشتاء البارد. | I don't like the cold winter.
+> 이 신발이 저 신발보다 가벼워요. | هذا الحذاء أخفّ من ذاك. | These shoes are lighter than those.
+? 내일은 ___ 날이에요. 코트를 입으세요. | 추운 / 춥은 / 더운 | نلبس المعطف في يوم بارد: 추운 날. | We wear a coat on a cold day: 추운 날.
+? 저는 ___ 가방을 샀어요. 책이 많아요. | 큰 / 작은 / 크은 | الكتب كثيرة فالحقيبة كبيرة: 큰. | There are many books, so a big bag: 큰.
+? 여름이 봄___ 더 더워요. | 보다 / 까지 / 부터 | للمقارنة: 봄보다. | To compare: 봄보다.
+? 우리 가족 중에서 형이 키가 ___ 커요. | 제일 / 보다 / 전혀 | الأطول في العائلة: 제일. | The tallest in the family: 제일.
+? 저는 검은색 구두를 ___. | 신어요 / 입어요 / 써요 | الحذاء مع 신어요. | Shoes go with 신어요.
+? 어제 비가 많이 ___. | 왔어요 / 불었어요 / 맑았어요 | المطر «يأتي»: 비가 왔어요. | Rain “comes”: 비가 왔어요.
+? 이거는 아주 ___ 만화예요. | 재미있는 / 재미있은 / 재미있어요 | مع 있다 نستعمل 는: 재미있는. | With 있다 use 는: 재미있는.
+? 하늘에 ___이 많아요. 날씨가 흐려요. | 구름 / 계절 / 양말 | الطقس غائم: 구름. | It is cloudy: 구름.

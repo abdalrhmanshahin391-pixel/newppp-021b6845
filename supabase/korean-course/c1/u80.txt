@@ -1,0 +1,227 @@
+@unit 80 | مراجعة C1 والاختبار | C1 review and test
+
+@words W1 | كلمات دقيقة | Words of fine shade
+선뜻 | بلا تردّد، عن طيب خاطر | readily, without hesitation | 친구가 큰돈을 선뜻 빌려줬어요. | أعارني صديقي مبلغًا كبيرًا دون تردّد. | My friend readily lent me a large sum. | 🤝
+마지못해 | على مضض | reluctantly | 그는 부탁을 마지못해 들어줬어요. | لبّى الطلب على مضض. | He granted the request reluctantly. | 😒
+넌지시 | تلميحًا، بلطف غير مباشر | in a hinting way | 언니가 제 생각을 넌지시 물었어요. | سألتني أختي عن رأيي تلميحًا. | My sister sounded me out with a gentle hint. | 🤫
+대뜸 | رأسًا دون مقدمات | straight off, without preamble | 할머니는 저를 보자 대뜸 밥 먹었냐고 물으셨어요. | ما إن رأتني جدتي حتى سألتني رأسًا هل أكلت. | On seeing me, Grandma asked straight off if I had eaten. | ❗
+애써 | متكلّفًا، بجهد ظاهر | with an effort | 그는 애써 웃었어요. | تكلّف الابتسام. | He forced a smile. | 🙂
+새삼 | من جديد، كأنه أول مرة | anew, all over again | 사진을 보니 새삼 옛날이 그리워요. | حين أرى الصور أشتاق من جديد إلى الماضي. | Looking at the photos I miss the old days all over again. | 🖼️
+하염없이 | بلا انقطاع، ساهمًا | endlessly, lost in thought | 창밖의 눈을 하염없이 바라봤어요. | ظللت أنظر ساهمًا إلى الثلج خارج النافذة. | I gazed on and on at the snow outside. | ❄️
+어렴풋이 | بشكل ضبابي، غير واضح | dimly, vaguely | 어린 시절의 집이 어렴풋이 떠올라요. | يخطر لي بيت الطفولة ضبابيًا. | I dimly recall my childhood home. | 🌫️
+이내 | بعد لحظة، سرعان ما | before long, soon after | 아기는 울다가 이내 잠들었어요. | بكى الرضيع ثم سرعان ما نام. | The baby cried, then soon fell asleep. | 👶
+잔잔해요 | هادئ بلا أمواج (잔잔하다) | be calm, be smooth (잔잔하다) | 새벽 호수는 거울처럼 잔잔해요. | البحيرة عند الفجر هادئة كالمرآة. | At dawn the lake is as smooth as a mirror. | 🌅
+세심해요 | دقيق ومراعٍ للتفاصيل (세심하다) | be attentive, be considerate (세심하다) | 그 간호사는 작은 일에도 세심해요. | تلك الممرضة تنتبه حتى للأمور الصغيرة. | That nurse is attentive even to small things. | 🩺
+담담해요 | رابط الجأش، لا يظهر انفعالًا (담담하다) | be composed, be unruffled (담담하다) | 슬픈 이야기를 하는 목소리가 담담해요. | صوته هادئ وهو يحكي قصة حزينة. | The voice telling the sad story is calm and even. | 😌
+* 그는 어려운 부탁을 {선뜻} 들어주었다. | لبّى طلبًا صعبًا دون تردّد. | He readily did me a difficult favour.
+* 아이는 {마지못해} 방을 치우기 시작했다. | بدأ الطفل يرتّب غرفته على مضض. | The child reluctantly began to tidy the room.
+* 어머니는 떠나는 기차를 {하염없이} 바라보았다. | ظلّت الأم تنظر طويلًا إلى القطار الراحل. | The mother gazed on and on at the departing train.
+* 안개 속으로 산이 {어렴풋이} 보였다. | ظهر الجبل ضبابيًا خلال الضباب. | The mountain could be dimly seen through the fog.
+* 그녀는 {애써} 태연한 척했다. | تكلّفت الهدوء. | She made an effort to seem calm.
+* 소나기는 {이내} 그치고 해가 나왔다. | سرعان ما توقّف المطر وظهرت الشمس. | The shower soon stopped and the sun came out.
+
+@lesson S1 | 한국어와 걸어온 길 | طريقي مع الكورية | My road with Korean
+intro | وصلنا إلى آخر وحدة في الطريق. ننظر إلى الوراء: كيف بدأنا وأين تعثّرنا، ثم ننظر إلى الأمام ونقول ما ننوي فعله باللغة التي صارت لنا. | We have reached the last unit of the road. We look back on how we began and where we stumbled, then look ahead and say what we mean to do with the language that is now ours.
+sum | نقول: 한국어를 배운 지 3년이 되었다، و엊그제 같은데، و어느덧. ونتعهّد: 하루도 빠짐없이، 한 걸음씩. | We can say 한국어를 배운 지 3년이 되었다, 엊그제 같은데 and 어느덧, and promise: 하루도 빠짐없이, 한 걸음씩.
+# 길을 돌아보다 | ننظر إلى الوراء | Looking back
+rule | المدة منذ البداية: -(으)ㄴ 지 …이/가 되다: 한국어를 배운 지 3년이 되었다. | Time since the start: -(으)ㄴ 지 …이/가 되다: 한국어를 배운 지 3년이 되었다.
+rule | -(으)ㄴ 게 엊그제 같은데 = كأنه أمس: 한글을 배운 게 엊그제 같은데. | -(으)ㄴ 게 엊그제 같은데 = it seems like only yesterday: 한글을 배운 게 엊그제 같은데.
+rule | نقارن بين الأمس واليوم: 처음에는 …더니 이제는 …: 어렵더니 이제는 재미있다. | Set then against now: 처음에는 …더니 이제는 …: 어렵더니 이제는 재미있다.
+- 엊그제 같은데 | كأنه كان أمس، و | it seems like yesterday, yet
+- 어느덧 3년이 지났다. | مضت ثلاث سنوات دون أن أشعر. | Three years have gone by before I knew it.
+- 고비를 넘기다 | يجتاز مرحلة صعبة | to get over a critical stage
+- 말문이 트이다 | ينطلق لسانه بالكلام | to begin to speak freely
+> 한국어를 배운 지 3년이 되었다. | مضت ثلاث سنوات على تعلّمي الكورية. | It has been three years since I began learning Korean.
+> 처음에는 어렵더니 이제는 재미있다. | كانت صعبة في البداية، وصارت الآن ممتعة. | At first it was hard, but now it is fun.
+? 한국어를 배운 ___ 벌써 3년이 되었다. | 지 / 때 / 채 | المدة منذ بداية الفعل: -(으)ㄴ 지. | Time since the start: -(으)ㄴ 지.
+? 첫 수업이 ___ 같은데 어느덧 마지막 과이다. | 엊그제 / 모레 / 내년 | كأنه كان أمس: 엊그제 같다. | As if it were yesterday: 엊그제 같다.
+? 처음에는 한마디도 못 ___ 이제는 농담까지 한다. | 하더니 / 하려면 / 하거든 | قارنّا الأمس باليوم: -더니. | Then against now: -더니.
+? 어느 날 갑자기 말문이 ___. 그날부터 말하기가 즐거워졌다. | 트였다 / 막혔다 / 닫혔다 | انطلق لسانه: 말문이 트이다. | Speech came freely: 말문이 트이다.
+? 가장 힘든 ___를 넘기고 나니 공부가 다시 재미있어졌다. | 고비 / 농담 / 잔치 | مرحلة حرجة: 고비를 넘기다. | A critical stage: 고비를 넘기다.
+? ___ 겨울이 가고 봄이 왔다. 시간이 참 빠르다. | 어느덧 / 하필 / 도대체 | مضى الوقت دون أن نشعر: 어느덧. | Time went by unnoticed: 어느덧.
+# 앞으로의 다짐 | ما نعد به أنفسنا | What we promise ourselves
+rule | القرار: -기로 마음먹다: 매일 한 쪽씩 읽기로 마음먹었다. | A resolve: -기로 마음먹다: 매일 한 쪽씩 읽기로 마음먹었다.
+rule | الاستمرار: 하루도 빠짐없이، 한 걸음씩، 꾸준히. | Keeping going: 하루도 빠짐없이, 한 걸음씩, 꾸준히.
+rule | نهاية هي بداية: 끝이 아니라 시작이다. | An end that is a beginning: 끝이 아니라 시작이다.
+- 마음먹다 | يعقد العزم | to make up one's mind
+- 하루도 빠짐없이 | كل يوم دون انقطاع | without missing a day
+- 한 걸음씩 | خطوة خطوة | one step at a time
+- 끝이 아니라 시작이다. | ليست نهاية بل بداية. | It is not an end but a beginning.
+> 매일 소설을 한 쪽씩 읽기로 마음먹었다. | عزمت على قراءة صفحة من رواية كل يوم. | I made up my mind to read one page of a novel a day.
+> 이것은 끝이 아니라 새로운 시작이다. | هذه ليست نهاية بل بداية جديدة. | This is not the end but a new beginning.
+? 올해는 한국어로 일기를 쓰기로 ___. | 마음먹었다 / 잊어버렸다 / 그만두었다 | قرار ثابت: -기로 마음먹다. | A firm resolve: -기로 마음먹다.
+? 비가 오나 눈이 오나 하루도 ___ 연습했다. | 빠짐없이 / 끝없이 / 소리 없이 | دون أن يفوته يوم: 빠짐없이. | Without missing one: 빠짐없이.
+? 한꺼번에 하려고 하지 말고 한 ___씩 나아가자. | 걸음 / 마리 / 켤레 | خطوة خطوة: 한 걸음씩. | Step by step: 한 걸음씩.
+? 시험이 끝났다고 공부가 끝난 것은 아니다. 끝이 아니라 ___이다. | 시작 / 시험 / 방학 | النهاية بداية جديدة. | The end is a new beginning.
+? 자막 없이 영화를 볼 수 있을 ___ 공부하겠다. | 때까지 / 때보다 / 때부터 | نستمر حتى نبلغ الهدف: -(으)ㄹ 때까지. | We go on till we reach the goal: -(으)ㄹ 때까지.
+? 저는 배운 것을 나누며 두 나라 사이의 ___가 되고 싶습니다. | 다리 / 벽 / 거리 | الجسر يصل بين بلدين: 다리. | A bridge joins two countries: 다리.
+
+@words W2 | الإتقان والوساطة بين لغتين | Mastery and mediation
+통역사 | مترجم فوري | interpreter | 회의에 통역사가 두 명 필요해요. | نحتاج مترجمَين فوريَّين في الاجتماع. | We need two interpreters at the meeting. | 🎧
+번역가 | مترجم نصوص | translator | 번역가는 작가의 숨소리까지 옮겨요. | المترجم ينقل حتى أنفاس الكاتب. | A translator carries over even the author's breathing. | 📝
+직역 | ترجمة حرفية | literal translation | 관용구는 직역을 하면 이상해져요. | تصبح التعابير غريبة إذا تُرجمت حرفيًا. | Idioms turn strange in a literal translation. | 📏
+의역 | ترجمة بالمعنى | free translation | 이 부분은 의역이 더 자연스러워요. | الترجمة بالمعنى هنا أنسب. | A free translation sounds more natural here. | 🕊️
+어감 | وقع الكلمة في الأذن والنفس | nuance, the feel of a word | 두 단어는 뜻이 같아도 어감이 달라요. | معنى الكلمتين واحد، لكن وقعهما مختلف. | The two words mean the same but feel different. | 🎨
+어휘력 | غنى المفردات | range of vocabulary | 소설을 많이 읽으면 어휘력이 늘어요. | كثرة قراءة الروايات تزيد مفرداتك. | Reading many novels widens your vocabulary. | 📚
+길잡이 | دليل يرشد إلى الطريق | guide, someone who shows the way | 이 책은 초보자에게 좋은 길잡이예요. | هذا الكتاب دليل جيد للمبتدئين. | This book is a good guide for beginners. | 🧭
+중재자 | وسيط بين طرفين | mediator | 중재자는 어느 편도 들지 않아요. | الوسيط لا ينحاز إلى أي طرف. | A mediator takes neither side. | ⚖️
+능숙해요 | متمرّس، ماهر (능숙하다) | be skilled, be proficient (능숙하다) | 하준 씨는 회의 진행에 능숙해요. | هاجون متمرّس في إدارة الاجتماعات. | Hajun is skilled at running meetings. | 🏅
+유창해요 | طليق اللسان (유창하다) | be fluent (유창하다) | 라나 씨는 한국어가 아주 유창해요. | لانا طليقة جدًا في الكورية. | Lana's Korean is very fluent. | 🗣️
+간추려요 | يلخّص، يستخلص المهم (간추리다) | sum up, pick out the main points (간추리다) | 비서가 긴 보고서를 한 쪽으로 간추려요. | تلخّص السكرتيرة التقرير الطويل في صفحة. | The secretary boils the long report down to one page. | ✂️
+헤아려요 | يتفهّم ما في نفس غيره (헤아리다) | fathom someone's feelings (헤아리다) | 좋은 친구는 말하지 않아도 마음을 헤아려요. | الصديق الجيد يفهم ما في القلب دون كلام. | A good friend senses your feelings without words. | 💞
+* {통역사}는 두 사람의 말을 이어 준다. | يصل المترجم الفوري بين كلام شخصين. | An interpreter links the words of two people.
+* 농담을 {직역하면} 아무도 웃지 않는다. | إذا ترجمتَ النكتة حرفيًا فلن يضحك أحد. | Translate a joke word for word and nobody laughs.
+* 사전에는 나오지 않는 {어감}이 있다. | هناك وقع للكلمات لا يذكره القاموس. | There are shades of meaning no dictionary gives.
+* 상대의 처지를 {헤아리는} 것이 대화의 시작이다. | تفهّم حال الآخر هو بداية الحوار. | Understanding the other's situation is where dialogue begins.
+* 긴 이야기를 세 문장으로 {간추려} 보세요. | لخّص الحكاية الطويلة في ثلاث جمل. | Try to sum up the long story in three sentences.
+* {중재자}가 나서자 두 이웃이 화해했다. | حين تدخّل الوسيط تصالح الجاران. | Once a mediator stepped in, the two neighbours made up.
+
+@lesson G1 | 뉘앙스 정리 | الفروق الدقيقة | Fine shades of meaning
+intro | الكلمتان متقاربتان في القاموس، لكن الكوري لا يستبدل إحداهما بالأخرى. نراجع أزواجًا من الأفعال والصفات والنهايات، ونتعلّم أن نسأل: ما الصورة التي وراء الكلمة؟ | Two words may stand close together in the dictionary, yet a Korean would never swap them. We review pairs of verbs, adjectives and endings and learn to ask what picture lies behind each word.
+sum | 훑어보다 نظرة سريعة، 들여다보다 نظرة إلى الداخل. 기쁘다 لخبر، 즐겁다 لوقت ممتع. و-느라고 لفعل اخترته بنفسك. | 훑어보다 is a quick look, 들여다보다 a look inside. 기쁘다 is for news, 즐겁다 for a good time. -느라고 is for something you chose to do.
+# 보는 방법도 여러 가지 | طرق كثيرة للنظر | Many ways of looking
+rule | 훑어보다 ينظر سريعًا من أول النص إلى آخره: 신문을 훑어보다. | 훑어보다 = run your eye over: 신문을 훑어보다.
+rule | 들여다보다 ينظر إلى داخل الشيء أو عن قرب: 우물을 들여다보다. | 들여다보다 = look into, look closely: 우물을 들여다보다.
+rule | 바라보다 ينظر إلى الشيء مباشرة، وغالبًا من بعيد. و노려보다 يحدّق بغضب. | 바라보다 = look straight at something, often far off; 노려보다 = glare in anger.
+- 훑어보다 | يلقي نظرة سريعة على الكل | to skim, to run one's eye over
+- 들여다보다 | ينظر إلى الداخل | to look into
+- 바라보다 | يتأمّل من بعيد | to gaze at
+- 노려보다 | يحدّق بغضب | to glare at
+- 돌아보다 | يلتفت إلى الوراء | to look back
+> 출근길에 제목만 대충 훑어보았다. | ألقيت نظرة سريعة على العناوين في طريقي إلى العمل. | On the way to work I just skimmed the headlines.
+> 아이가 어항 속을 가만히 들여다본다. | يحدّق الطفل بهدوء داخل حوض السمك. | The child peers quietly into the fish tank.
+? 시간이 없어서 보고서를 대충 ___ 회의에 들어갔다. | 훑어보고 / 노려보고 / 돌아보고 | نظرة سريعة: 훑어보다. | A quick look: 훑어보다.
+? 화가 난 두 사람은 말없이 서로를 ___. | 노려보았다 / 둘러보았다 / 들여다보았다 | نظرة غضب: 노려보다. | A look of anger: 노려보다.
+? 의사가 현미경 속을 ___ 있다. | 들여다보고 / 돌아보고 / 노려보고 | ينظر إلى داخل المجهر: 들여다보다. | Looking into a microscope: 들여다보다.
+? 뒤에서 누가 이름을 불러서 ___. | 돌아보았다 / 훑어보았다 / 들여다보았다 | التفت إلى الخلف: 돌아보다. | Turned to look behind: 돌아보다.
+? 언덕에 앉아 먼바다를 하염없이 ___. | 바라보았다 / 들여다보았다 / 돌아보았다 | تأمّل البعيد طويلًا: 바라보다. | A long gaze into the distance: 바라보다.
+? ‘노려보다’에는 ___ 느낌이 들어 있다. | 화난 / 그리운 / 급한 | فيها غضب. | There is anger in it.
+# 기쁘다와 즐겁다 | سعادتان وسكونان | Two joys, two silences
+rule | 기쁘다 لشعور في القلب من خبر: 합격해서 기쁘다. و즐겁다 لوقت أو نشاط: 즐거운 여행. | 기쁘다 = gladness at some news: 합격해서 기쁘다. 즐겁다 = enjoying a time or activity: 즐거운 여행.
+rule | 조용하다 لا ضجيج، وتُقال عن شخص أيضًا. و고요하다 سكون عميق للطبيعة أو الليل. | 조용하다 = no noise, also of a person. 고요하다 = the deep stillness of nature or night.
+rule | 아깝다 نأسف على ضياع شيء ثمين، و아쉽다 نتمنى لو كان أكثر. | 아깝다 = regret that something of value is wasted; 아쉽다 = wish there had been more.
+- 즐거운 여행 | رحلة ممتعة | an enjoyable trip
+- 기쁜 소식 | خبر سارّ | glad news
+- 고요한 밤 | ليل ساكن | a still night
+- 버리기 아깝다 | خسارة أن نرميه | too good to throw away
+- 헤어지기 아쉽다 | يعزّ علينا أن نفترق | sorry to part so soon
+> 합격했다는 기쁜 소식을 들었다. | سمعت الخبر السارّ بأنني نجحت. | I heard the glad news that I had passed.
+> 벌써 헤어지려니 정말 아쉽다. | يعزّ عليّ أن نفترق بهذه السرعة. | I'm so sorry that we have to part already.
+? 동생이 대학에 붙었다는 ___ 소식이 왔다. | 기쁜 / 아까운 / 고요한 | الخبر يفرح القلب: 기쁘다. | News gladdens the heart: 기쁘다.
+? 이번 여행은 참 ___. 친구들과 매일 웃고 떠들었다. | 즐거웠다 / 기뻤다 / 고요했다 | وقت ممتع: 여행이 즐겁다. | A good time: 여행이 즐겁다.
+? 우리 반에서 가장 ___ 학생은 말이 거의 없는 민수다. | 조용한 / 고요한 / 시끄러운 | عن الأشخاص: 조용하다. | Of people: 조용하다.
+? 멀쩡한 음식을 버리다니 너무 ___. | 아깝다 / 즐겁다 / 고요하다 | ضياع شيء ثمين: 아깝다. | A waste of something good: 아깝다.
+? 한 시간만 더 있다 가면 좋을 텐데, 벌써 가다니 ___. | 아쉽다 / 아깝지 않다 / 기쁘다 | نتمنى لو بقي أكثر: 아쉽다. | We wish for more: 아쉽다.
+? 바람도 멈춘 ___ 산속의 밤, 별빛만 쏟아졌다. | 고요한 / 즐거운 / 기쁜 | سكون الطبيعة العميق: 고요하다. | The deep stillness of nature: 고요하다.
+# 이유와 끝을 말하는 법 | السبب والنهاية | Reasons and endings
+rule | -느라고 لفعل اخترته أنا فضاع شيء آخر: 게임하느라고 못 잤다. | -느라고 = I chose to do it, and something else was lost: 게임하느라고 못 잤다.
+rule | -는 바람에 لسبب مفاجئ ليس بيدي: 버스가 고장 나는 바람에 늦었다. | -는 바람에 = something sudden, beyond my control: 버스가 고장 나는 바람에 늦었다.
+rule | -아 버리다 قد تعني الارتياح: 다 해 버렸다. و-고 말다 نهاية لم نردها: 지고 말았다. | -아 버리다 can bring relief: 다 해 버렸다. -고 말다 = an end we did not want: 지고 말았다.
+- 숙제하느라고 | لانشغالي بالواجب | because I was busy with homework
+- 넘어지는 바람에 | لأنني وقعت فجأة | because I happened to fall
+- 다 해 버렸다. | أنهيته كله، ارتحت! | I've got it all done!
+- 지고 말았다. | خسرنا في النهاية، للأسف. | We ended up losing.
+> 책을 읽느라고 밤을 새웠다. | سهرت الليل وأنا أقرأ. | I stayed up all night reading.
+> 끝까지 애썼지만 지고 말았다. | بذلنا الجهد حتى النهاية لكننا خسرنا. | We tried to the end but lost after all.
+? 갑자기 비가 ___ 소풍이 취소되었다. | 오는 바람에 / 오느라고 / 오려고 | المطر ليس بيدنا: -는 바람에. | Rain is not our choice: -는 바람에.
+? 드라마를 ___ 설거지를 못 했어. | 보느라고 / 볼지언정 / 보는 대로 | فعل اخترته بنفسي: -느라고. | Something I chose to do: -느라고.
+? 마지막 1분에 한 골을 먹고 결국 지고 ___. | 말았다 / 버리자 / 놓았다 | نهاية لم نردها: -고 말다. | An unwanted end: -고 말다.
+? 밀린 일을 다 해 ___. 이제 마음이 가볍다. | 버렸다 / 말았다 / 있었다 | ارتياح بعد الإنجاز: -아 버리다. | Relief at finishing: -아 버리다.
+? ‘-느라고’ 앞의 행동과 뒤의 결과는 보통 ___ 사람의 것이다. | 같은 / 다른 / 모르는 | الفاعل واحد في الجزأين. | Both halves have the same subject.
+? 앞차가 갑자기 ___ 사고가 날 뻔했다. | 서는 바람에 / 서느라고 / 서도록 | مفاجأة سبّبها غيري: -는 바람에. | A surprise caused by another: -는 바람에.
+
+@lesson G2 | 문체 정리 | مراجعة الأساليب | Styles reviewed
+intro | الخبر نفسه يُقال لصديق ولمدير ولقرّاء صحيفة بثلاث صور. نراجع أساليب الكلام الأربعة، ثم ننقل كلام غيرنا بأسلوب يناسب السامع، وهذا عمل الوسيط بين الناس. | The same news sounds different to a friend, to a director and to newspaper readers. We review the four styles, then pass on someone's words in a form that suits the listener: the work of a mediator.
+sum | 했어 للصديق، 했어요 بأدب، 했습니다 رسميًا، 했다 كتابةً. وننقل بـ -다고، -냐고، -자고، -라고 مع مراعاة السامع. | 했어 to a friend, 했어요 politely, 했습니다 formally, 했다 in writing. We report with -다고, -냐고, -자고, -라고, with the listener in mind.
+# 네 가지 말투 | أربعة أساليب | Four styles
+rule | للأصدقاء 끝났어، وبأدب 끝났어요، وفي العروض 끝났습니다، وفي المقالات 끝났다. | To friends 끝났어, politely 끝났어요, in talks 끝났습니다, in articles 끝났다.
+rule | لا نخلط الأساليب في نص واحد: إذا بدأنا بـ -다 أكملنا بها. | Don't mix styles in one text: if you begin with -다, stay with it.
+rule | الكبير فاعلًا: 오셨습니다. والكبير متلقّيًا: 드렸습니다. | An elder who acts: 오셨습니다. An elder who receives: 드렸습니다.
+- 회의가 끝났어. | انتهى الاجتماع (لصديق). | The meeting's over (to a friend).
+- 회의가 끝났습니다. | انتهى الاجتماع (رسميًا). | The meeting is over (formally).
+- 회의가 끝났다. | انتهى الاجتماع (في تقرير). | The meeting ended (in a report).
+- 말투를 맞추다 | يلائم أسلوبه مع السامع | to suit one's tone to the listener
+> 지금부터 발표를 시작하겠습니다. | سأبدأ عرضي الآن. | I shall now begin my presentation.
+> 교수님께 감사 편지를 드렸습니다. | قدّمت إلى الأستاذ رسالة شكر. | I gave the professor a letter of thanks.
+? 신문 기사: “어제 서울에서 한글날 행사가 ___.” | 열렸다 / 열렸어 / 열렸지요 | الخبر الصحفي بأسلوب -다. | A news item uses the -다 style.
+? 회사 발표: “다음으로 올해의 계획을 ___.” | 말씀드리겠습니다 / 말해 줄게 / 말한다 | العرض الرسمي: -습니다. | A formal talk: -습니다.
+? 친한 친구에게: “야, 어제 왜 전화 안 ___?” | 받았어 / 받으셨습니까 / 받았는가 | بين الأصدقاء: 반말. | Among friends: 반말.
+? “선생님, 그 편지는 어제 제가 교장 선생님께 ___.” | 드렸습니다 / 줬다 / 주셨습니다 | أنا أعطيت من أحترمه: 드리다. | I gave it to someone I respect: 드리다.
+? “나는 바다를 좋아한다. 여름마다 부산에 ___.” 같은 문체로 이어 쓰면 이렇다. | 간다 / 가요 / 갑니다 | نحافظ على أسلوب -다. | We stay in the -다 style.
+? 할아버지께서 방금 역에 ___. | 도착하셨습니다 / 도착했어 / 도착해 드렸습니다 | الفاعل كبير السن: -(으)시-. | The subject is an elder: -(으)시-.
+# 말을 전하는 사람 | من ينقل الكلام | The one who passes it on
+rule | ننقل الخبر بـ -다고، والسؤال بـ -냐고، والاقتراح بـ -자고، والأمر بـ -(으)라고. | Report a statement with -다고, a question with -냐고, a proposal with -자고, an order with -(으)라고.
+rule | نلخّص بدل أن نكرّر: 한마디로 말하면، 요컨대. | Sum up instead of repeating: 한마디로 말하면, 요컨대.
+rule | الوسيط يليّن الكلام القاسي: “너무 비싸!” تصير 가격이 조금 부담스럽다고 하십니다. | A mediator softens harsh words: “너무 비싸!” becomes 가격이 조금 부담스럽다고 하십니다.
+- 요컨대 | خلاصة القول | in short
+- 한마디로 말하면 | بكلمة واحدة | to put it in a word
+- 말을 전하다 | ينقل الكلام | to pass on what was said
+- 부드럽게 바꿔 말하다 | يعيد القول بلطف | to put it more gently
+> 선생님께서 내일 다시 오라고 하셨어요. | قال الأستاذ أن آتي غدًا مرة أخرى. | The teacher told me to come again tomorrow.
+> 요컨대 두 분의 뜻은 같습니다. | خلاصة القول أنكما تريدان الشيء نفسه. | In short, you both want the same thing.
+? 소라: “같이 가자.” → 소라가 같이 ___ 했다. | 가자고 / 가냐고 / 간다고 | نقل الاقتراح: -자고. | Reporting a proposal: -자고.
+? 선생님: “조용히 하세요.” → 선생님께서 조용히 ___ 하셨다. | 하라고 / 하자고 / 하냐고 | نقل الأمر: -(으)라고. | Reporting an order: -(으)라고.
+? 기자: “언제 시작합니까?” → 기자가 언제 ___ 물었다. | 시작하냐고 / 시작하라고 / 시작하자고 | نقل السؤال: -냐고. | Reporting a question: -냐고.
+? 길게 말씀드렸지만, ___ 시간이 부족하다는 것입니다. | 요컨대 / 그런데도 / 하필 | خلاصة القول: 요컨대. | Summing up: 요컨대.
+? “이 음식 너무 짜!”를 요리사에게 부드럽게 전하면 “___”이다. | 조금만 덜 짜면 더 좋겠다고 합니다 / 너무 짜서 못 먹겠대 / 왜 이렇게 짜냐고 화냅니다 | الوسيط يليّن الكلام ويحفظ معناه. | A mediator softens the words but keeps the sense.
+? 통역할 때 가장 중요한 것은 말한 사람의 ___을 바르게 전하는 것이다. | 뜻 / 옷 / 이름만 | ننقل المعنى لا الكلمات وحدها. | We carry over the meaning, not just the words.
+
+@lesson Q1 | 80과 복습 | مراجعة الوحدة 80 | Review: unit 80
+intro | مراجعة الكلمات الدقيقة وفروق المعنى وأساليب الكلام. | Review of precise words, shades of meaning and styles of speech.
+sum | راجعنا الوحدة 80. التالي: الاختبار النهائي لمستوى C1، وهو آخر محطة في هذا الطريق. | Unit 80 reviewed. Next: the final test of C1, the last stop on this road.
+words
+# 말의 결을 느끼다 | نحسّ بنسيج الكلام | Feeling the grain of words
+rule | اسأل عن الصورة وراء الكلمة: 선뜻 بابتسامة، 마지못해 بتنهيدة. | Ask what picture lies behind the word: 선뜻 comes with a smile, 마지못해 with a sigh.
+rule | اختر الأسلوب بحسب السامع والموقف. | Choose your style by listener and occasion.
+- 어감을 살리다 | يحافظ على وقع الكلمة | to keep the feel of a word
+- 말을 고르다 | ينتقي كلماته | to choose one's words
+- 마음을 헤아리다 | يتفهّم مشاعر غيره | to understand someone's heart
+- 가슴이 벅차다 | يفيض القلب تأثرًا | to be deeply moved
+> 그는 한참 동안 말을 골랐다. | ظلّ طويلًا ينتقي كلماته. | He took a long time to choose his words.
+> 번역은 두 세계를 잇는 일이다. | الترجمة عمل يصل بين عالمين. | Translation is the work of joining two worlds.
+? 하기 싫었지만 상사의 부탁이라 ___ 맡았다. | 마지못해 / 선뜻 / 어렴풋이 | على مضض: 마지못해. | Against one's will: 마지못해.
+? 모르는 사람인데도 ___ 자리를 양보해 주었다. 참 고마웠다. | 선뜻 / 마지못해 / 하염없이 | دون تردّد: 선뜻. | Without hesitation: 선뜻.
+? 너무 오래전 일이라 그의 얼굴이 ___ 떠오를 뿐이다. | 어렴풋이 / 또렷이 / 대뜸 | ذكرى ضبابية: 어렴풋이. | A dim memory: 어렴풋이.
+? 직접 말하기 어려워서 생일 선물로 갖고 싶은 것을 ___ 알려 주었다. | 넌지시 / 대뜸 / 하염없이 | تلميح لطيف: 넌지시. | A gentle hint: 넌지시.
+? “파김치가 되었다”를 글자 그대로 옮기는 것이 ___이다. | 직역 / 의역 / 어감 | ترجمة حرفية: 직역. | Word for word: 직역.
+? 두 친구가 다투자 유진이 ___로 나서서 양쪽의 말을 들었다. | 중재자 / 길잡이 / 번역가 | وسيط بين طرفين: 중재자. | Someone between two sides: 중재자.
+? 창문을 ___ 바람에 비가 들어왔다. | 열어 놓는 / 열어 놓느라 / 열어 놓자고 | سبب ونتيجة غير مرغوبة: -는 바람에. | A cause with an unwanted result: -는 바람에.
+? 면접에서 “저는 책임감이 ___.”라고 말하는 것이 알맞다. | 강합니다 / 강해 / 강하다 | في المقابلة أسلوب -습니다. | An interview calls for -습니다.
+
+@lesson Q2 | C1 종합 시험 | الاختبار النهائي لمستوى C1 | Final test: C1
+intro | ستة عشر سؤالًا من الوحدات 65 إلى 80: قواعد وعبارات وكلمات. خذ وقتك، واقرأ الجملة كلها قبل أن تختار. | Sixteen questions from units 65 to 80: grammar, expressions and words. Take your time, and read the whole sentence before you choose.
+sum | أنهيت المستوى C1 والطريق كله، من 안녕하세요 إلى النقاش والأدب. 정말 수고하셨습니다! والآن اقرأ وتكلّم واستمتع. | You have finished C1 and the whole road, from 안녕하세요 to debate and literature. 정말 수고하셨습니다! Now read, talk and enjoy it.
+# 문법과 문형 | القواعد والصيغ | Grammar and patterns
+rule | انظر إلى ما قبل الفراغ وما بعده: الاسم والفعل يطلبان صيغًا مختلفة. | Look at what stands before and after the gap: nouns and verbs ask for different patterns.
+rule | انتبه إلى نبرة الجملة: رسمية أم عادية، جادّة أم ساخرة. | Mind the tone: formal or plain, serious or ironic.
+- 나름대로 | على طريقته، بقدر ما يستطيع | in one's own way
+- 아쉽기 그지없다 | مؤسف إلى أقصى حد | regrettable beyond words
+- 물은 고사하고 | ناهيك عن الماء | let alone water
+- 깰세라 | خشية أن يستيقظ | for fear of waking someone
+> 물 없이는 아무도 살 수 없다. | لا أحد يعيش بلا ماء. | Without water nobody can live.
+> 모두 나름대로 최선을 다했다. | بذل كلٌّ أقصى جهده على طريقته. | Everyone did their best in their own way.
+? 초보자___ 한국어를 아주 잘하시네요. | 치고 / 조차 / 마저 | بالقياس إلى ما نتوقّعه من فئته: 치고. | For one of that group: 치고.
+? 아기가 ___ 발소리를 죽이고 걸었다. | 깰세라 / 깨도록 / 깬들 | خشية أن يحدث: -(으)ㄹ세라. | For fear that: -(으)ㄹ세라.
+? 지금 후회___ 무슨 소용이 있겠는가. | 한들 / 하자마자 / 할세라 | حتى لو فعلنا فلا فائدة: -(으)ㄴ들. | Even if we do, it is no use: -(으)ㄴ들.
+? 밥은 ___ 물 한 모금도 못 마셨다. | 고사하고 / 비롯하여 / 말미암아 | ناهيك عن: 은/는 고사하고. | Let alone: 은/는 고사하고.
+? 정직한 대화를 ___ 신뢰를 쌓을 수 있다. | 함으로써 / 할세라 / 할지언정 | الوسيلة: -(으)ㅁ으로써. | The means: -(으)ㅁ으로써.
+? 이 할인은 신규 회원에 ___ 적용됩니다. 기존 회원은 제외됩니다. | 한하여 / 대하여 / 비하여 | للأعضاء الجدد فقط: 에 한하여. | For new members only: 에 한하여.
+? 이번 사고는 부주의에 ___ 것으로 밝혀졌다. | 기인한 / 한한 / 달하는 | يرجع سببه إلى: 에 기인하다. | Has its cause in: 에 기인하다.
+? 배가 ___ 거짓말로 돈을 벌지는 않겠다. | 고플지언정 / 고파서 / 고프려고 | يقبل الأسوأ ولا يتنازل: -(으)ㄹ지언정. | The worse is accepted: -(으)ㄹ지언정.
+# 말과 표현 | الكلمات والعبارات | Words and expressions
+rule | كلمات العبارات الثابتة لا تتغيّر، فتذكّرها كاملة. | The words of set phrases never change: recall them whole.
+rule | إذا احترت بين كلمتين فاسأل: أيهما تناسب الموقف؟ | Torn between two words, ask which one suits the situation.
+- 논점을 벗어나다 | يخرج عن الموضوع | to stray from the point
+- 공감대를 이루다 | يجد أرضية مشتركة | to find common ground
+- 상상력이 풍부하다 | واسع الخيال | to have a rich imagination
+- 판결을 내리다 | يصدر حكمًا | to give a ruling
+> 토론은 끝났지만 질문은 남았다. | انتهى النقاش وبقي السؤال. | The debate ended but the question remained.
+> 말은 사람을 비추는 거울이다. | الكلام مرآة تعكس صاحبها. | Speech is a mirror of the person.
+? 재판에서 증거가 부족하여 피고인은 ___를 선고받았다. | 무죄 / 항소 / 허가 | لا أدلة كافية، إذن براءة: 무죄. | Too little evidence, so not guilty: 무죄.
+? 정치인의 욕심을 웃음으로 비판한 그림이 신문에 실렸다. 이런 것을 ___라고 한다. | 풍자 / 허세 / 독백 | النقد بالضحك: 풍자. | Criticism through laughter: 풍자.
+? 스승은 자기보다 뛰어난 제자를 보고 “___이로다” 하며 웃었다. | 청출어람 / 적반하장 / 오리무중 | التلميذ يفوق معلّمه: 청출어람. | The pupil outdoes the master: 청출어람.
+? 소설의 첫 장면에 나온 열쇠가 결말을 풀어 준다. 그 열쇠는 ___이었다. | 복선 / 조연 / 각본 | تمهيد خفي: 복선. | A hidden preparation: 복선.
+? 아직 완성되지 않은 작품이므로 ‘___완성’이라고 적었다. | 미 / 무 / 재 | لم يكتمل بعد: 미완성. | Not yet complete: 미완성.
+? “세 시간이나 늦고 일찍도 왔네.” 이 말은 ___이다. | 반어 / 칭찬 / 사투리 | يقول العكس: 반어. | It says the opposite: 반어.
+? 두 사람을 만나 보고 그 나라 사람은 다 그렇다고 하는 것은 ___이다. | 성급한 일반화 / 흑백 논리 / 세대 차이 | حكم على الكل من عدد قليل. | Judging all from a few.
+? 긴 세월의 노력 끝에 꿈을 이루니 가슴이 ___. | 벅차다 / 썰렁하다 / 뻔뻔하다 | يفيض القلب تأثرًا: 가슴이 벅차다. | The heart is full: 가슴이 벅차다.

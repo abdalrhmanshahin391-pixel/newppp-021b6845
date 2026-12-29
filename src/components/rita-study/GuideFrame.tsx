@@ -98,7 +98,7 @@ export const GuideFrame = forwardRef<
     title: string;
     /** The free conversation's board, just written: its parts come in one after another. */
     reveal?: boolean;
-    /** Armenian and Japanese: how the words are said shows by them (`data-sounds` on the document). */
+    /** Armenian, Japanese and Korean: how the words are said shows by them (`data-sounds` on the document). */
     sound?: boolean;
     /** Japanese for beginners: the document has Latin letters under its texts too. */
     latin?: boolean;

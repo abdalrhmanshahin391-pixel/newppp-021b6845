@@ -7,6 +7,7 @@ import {
   keepKana,
   plainJapanese,
 } from "../japanese.ts";
+import { koreanText, NOUN_END } from "../korean.ts";
 import { answerLanguageNote, languageName } from "../translate/answer-language.ts";
 import { spokenLanguage, writtenIn } from "../translate/languages.ts";
 import { readModelStream } from "./read-model-stream.ts";
@@ -124,7 +125,9 @@ export function mcqCount(quote: string): number {
 
 /** Lower case, no accents, no punctuation, single spaces: for "is this text in the lesson". */
 export function looseText(text: string): string {
-  return (
+  // Hangul comes apart with the accents, so its syllables are put together again.
+  const whole = (loose: string) => (koreanText(text) ? loose.normalize("NFC") : loose);
+  return whole(
     keepKana(foldJapanese(foldArmenian(text)).normalize("NFKD"))
       .replace(/[̀-ًͯ-ْٰ]/g, "")
       .toLowerCase()
@@ -134,7 +137,7 @@ export function looseText(text: string): string {
         /(?:[^\p{L}\p{N}\p{M}]|(?=\p{M})(?:[\u0600-\u06ff]|[\u08d3-\u08ff]|[\ufe00-\ufe0f]))+/gu,
         " ",
       )
-      .trim()
+      .trim(),
   );
 }
 
@@ -178,9 +181,17 @@ const WORD_ENDINGS: [ending: string, swap: string][] = [
   ["t", ""],
 ];
 
+const KOREAN_END = new RegExp(`^${NOUN_END}$`);
+
 /** The forms a (loose) word may come from: itself and itself without one ending. */
 function wordForms(word: string): Set<string> {
   const forms = new Set([word]);
+  if (koreanText(word)) {
+    // A Korean noun carries its particle: 친구 is in the text as 친구가.
+    for (let end = word.length - 1; end > 0; end -= 1)
+      if (KOREAN_END.test(word.slice(end))) forms.add(word.slice(0, end));
+    return forms;
+  }
   for (const [ending, swap] of WORD_ENDINGS) {
     if (word.length - ending.length < 3 || !word.endsWith(ending)) continue;
     const stem = word.slice(0, -ending.length) + swap;
@@ -565,14 +576,14 @@ export function cleanCards(
     .map(({ card }) => card);
 }
 
-const TAUGHT_SCRIPTS = new Set(["latin", "armenian", "japanese", "han", "arabic"]);
+const TAUGHT_SCRIPTS = new Set(["latin", "armenian", "japanese", "han", "hangul", "arabic"]);
 
-/** More Arabic letters than Latin, Armenian or Japanese ones: an Arabic phrase, not a word of the language learned. */
+/** More Arabic letters than those of a language learned here: an Arabic phrase, not a word of the language learned. */
 export function mostlyArabic(text: string): boolean {
   const arabic = (text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g) ?? []).length;
   const latin = (
     text.match(
-      /[\p{Script=Latin}\p{Script=Armenian}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu,
+      /[\p{Script=Latin}\p{Script=Armenian}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}\p{Script=Hangul}]/gu,
     ) ?? []
   ).length;
   return arabic > latin;
@@ -761,7 +772,7 @@ export function forEnglishLearner(prompt: string): string {
 
 THE LEARNER SPEAKS ENGLISH, NOT ARABIC. This overrides every rule above that says Arabic:
 - Write every meaning (the back), question, "why" and "why_not" in short simple English. Never Arabic, never Jordanian wording.
-- Where a rule says the front is never Arabic, it is also never English when the language being learned is German, French, Spanish, Armenian or Japanese: the front is that language's side, and an English side only tells you the meaning.
+- Where a rule says the front is never Arabic, it is also never English when the language being learned is German, French, Spanish, Armenian, Japanese or Korean: the front is that language's side, and an English side only tells you the meaning.
 - Examples above that show Arabic meanings show the form only; give the meaning in English (Guten Morgen -> Good morning).`;
 }
 
@@ -775,7 +786,7 @@ Return ONLY JSON: {"cards":[{"front":"...","back":"...","note":"..."}]}
 Rules:
 - Aim for ${limit} cards (never more). Choose the ${limit} most useful for a learner: the harder, less common words and the expressions worth knowing. Most texts of this length have ${limit}: count the phrasal verbs, fixed expressions and words used together, not only single hard words. Give fewer only when the text really has fewer worth learning; leave out easy everyday words a learner already knows (book, most, written, things, place). Return {"cards":[]} only when nothing fits.
 - Look for: less common or hard words; phrasal verbs (look after, give up); fixed expressions and idioms (for its own sake, in the long run); words that are used together (take place, make a decision, a subordinate place); in German, nouns with their article and verbs with their preposition.
-- The front is always in the language being learned (English, German, French, Spanish, Armenian or Japanese), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
+- The front is always in the language being learned (English, German, French, Spanish, Armenian, Japanese or Korean), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
 - The front is copied as written in the SELECTED TEXT: one word or a short expression of at most ${TERM_MAX_WORDS} words. Never a whole sentence. A word broken at a line end with a hyphen ("dis- cusses") is one word: write it whole ("discusses").
 - Leave out names of people and places, numbers, and very common little words (the, a, and, is, to, der, und, ist, ich).
 - The back is the meaning it has in THIS text, in short simple Arabic (Jordanian wording is fine), at most 120 characters. When the front is a changed form (a plural, a past, -ing, -s, a conjugated verb), end the back with its dictionary form in brackets, for example "بيناقش (discuss)". No markdown.

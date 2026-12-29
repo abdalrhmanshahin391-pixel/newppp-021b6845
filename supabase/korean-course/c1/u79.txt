@@ -1,0 +1,245 @@
+@unit 79 | النقاش النهائي | The great debate
+
+@words W1 | الحجة والرد | Argument and refutation
+논점 | النقطة المطروحة للنقاش | the point under discussion | 지금 하신 말씀은 논점에서 벗어났어요. | ما قلتَه الآن خارج عن نقطة النقاش. | What you just said is off the point. | 🎯
+논거 | حجة يُبنى عليها الرأي | grounds for an argument | 그 주장은 논거가 약해요. | حجة ذلك الرأي ضعيفة. | That claim rests on weak grounds. | 🧱
+전제 | مقدّمة، افتراض تُبنى عليه الحجة | premise | 전제가 틀리면 결론도 틀려요. | إذا أخطأت المقدّمة أخطأت النتيجة. | If the premise is wrong, so is the conclusion. | 🏗️
+억지 | عناد بلا منطق | unreasonable insistence | 그건 논리가 아니라 억지예요. | هذا عناد وليس منطقًا. | That isn't logic, it's sheer stubbornness. | 😤
+허점 | ثغرة في الحجة | weak point, loophole | 상대의 말에서 허점을 찾았어요. | وجدت ثغرة في كلام الخصم. | I found a weak point in what my opponent said. | 🕳️
+궤변 | سفسطة، كلام يخدع بمظهر منطقي | sophistry | 말은 그럴듯하지만 궤변이에요. | كلام يبدو معقولًا لكنه سفسطة. | It sounds plausible, but it's sophistry. | 🌀
+성급한 일반화 | تعميم متسرّع | hasty generalisation | 두 명만 보고 말하는 것은 성급한 일반화예요. | الحكم من رؤية شخصين فقط تعميم متسرّع. | Judging from only two people is a hasty generalisation. | ⏱️
+흑백 논리 | منطق الأبيض أو الأسود | black-and-white thinking | 찬성 아니면 적이라는 말은 흑백 논리예요. | قول «معي أو عدوّي» منطق أبيض وأسود. | “Agree or you're my enemy” is black-and-white thinking. | 🎹
+말싸움 | مشادّة كلامية | a war of words, a quarrel | 토론은 말싸움이 아니에요. | النقاش ليس مشادّة كلامية. | A debate is not a quarrel. | 🗯️
+파고들어요 | يتعمّق في مسألة (파고들다) | dig into, probe (파고들다) | 기자가 그 문제를 끝까지 파고들어요. | يتعمّق الصحفي في تلك المسألة حتى النهاية. | The reporter digs into the matter to the very end. | ⛏️
+맞받아쳐요 | يردّ على الفور بقوة (맞받아치다) | hit back, retort (맞받아치다) | 유진은 어떤 질문도 재치 있게 맞받아쳐요. | تردّ يوجين على أي سؤال بذكاء وسرعة. | Yujin has a witty comeback to any question. | 🏓
+얼버무려요 | يتهرّب بكلام غامض (얼버무리다) | mumble one's way out (얼버무리다) | 그는 불리한 질문에는 늘 얼버무려요. | يتهرّب دائمًا بكلام غامض من الأسئلة المحرجة. | He always gives a vague reply to awkward questions. | 🌫️
+* 우리는 자꾸 {논점}에서 벗어나고 있습니다. | نبتعد مرارًا عن نقطة النقاش. | We keep drifting away from the point.
+* 그는 상대의 {반론}을 끝까지 들었다. | استمع إلى اعتراض خصمه حتى النهاية. | He heard his opponent's objection out.
+* 자료로 {뒷받침하지} 못하면 그저 느낌일 뿐이다. | الرأي الذي لا تدعمه المعطيات مجرد إحساس. | Unless backed by data, it is only a feeling.
+* 날지 못하는 새는 그 주장의 {반례}이다. | الطائر الذي لا يطير مثال ينقض ذلك القول. | A bird that cannot fly is a counter-example to that claim.
+* 그럴듯한 {궤변}에 속지 마십시오. | لا تنخدعوا بسفسطة تبدو معقولة. | Don't be taken in by plausible sophistry.
+* 듣고 보니 {수긍할} 만한 이야기였다. | حين سمعته وجدته كلامًا يستحق القبول. | Once I heard it, it was reasonable enough to accept.
+
+@lesson S1 | 진짜 토론 | نقاش حقيقي | A real debate
+intro | نقاش سريع لا ينتظرنا فيه أحد. نتعلّم كيف نأخذ الكلمة بأدب، وكيف نعيد الحديث إلى موضوعه، وكيف نكشف ثغرة في الحجة دون أن نهاجم صاحبها. | A fast debate in which nobody waits for us. We learn to take the floor politely, to bring the talk back to the point, and to expose a weak argument without attacking the person.
+sum | نأخذ الكلمة: 잠깐 끼어들어도 되겠습니까? ونعود إلى الموضوع: 논점으로 돌아가서. ونردّ على الحجة لا على صاحبها. | We take the floor: 잠깐 끼어들어도 되겠습니까? We return to the point: 논점으로 돌아가서. We answer the argument, not the person.
+# 말할 기회를 얻다 | نأخذ الكلمة | Taking the floor
+rule | نقاطع بأدب: 말씀 중에 죄송합니다만، 잠깐 끼어들어도 되겠습니까? | Interrupt politely: 말씀 중에 죄송합니다만, 잠깐 끼어들어도 되겠습니까?
+rule | نتأكد من الفهم أولًا: 그러니까 반대하신다는 말씀이신가요? | First check that you understood: 그러니까 반대하신다는 말씀이신가요?
+rule | نعيد النقاش إلى موضوعه: 논점으로 돌아가서 말씀드리겠습니다. | Bring the debate back: 논점으로 돌아가서 말씀드리겠습니다.
+- 말씀 중에 죄송합니다만 | عذرًا على المقاطعة، لكن | sorry to interrupt, but
+- 끝까지 들어 주십시오. | دعني أكمل من فضلك. | Please hear me out.
+- 논점으로 돌아가서 | عودةً إلى صلب الموضوع | returning to the point
+- 한 가지만 짚고 넘어가겠습니다. | سأتوقّف عند نقطة واحدة. | Let me just touch on one thing.
+- 그건 별개의 문제입니다. | تلك مسألة أخرى. | That is a separate matter.
+> 논점으로 돌아가서 말씀드리겠습니다. | أعود إلى صلب الموضوع. | Let me return to the point.
+> 한 가지만 짚고 넘어가겠습니다. | سأتوقّف عند نقطة واحدة فقط. | Let me just touch on one thing.
+? 말씀 ___ 죄송합니다만, 질문이 하나 있습니다. | 중에 / 뒤로 / 까지 | نقاطع أثناء الكلام: 말씀 중에. | We interrupt while someone speaks: 말씀 중에.
+? 잠깐 ___ 되겠습니까? 지금 꼭 드릴 말씀이 있습니다. | 끼어들어도 / 물러나도 / 잊어버려도 | طلب المقاطعة: 끼어들다. | Asking to cut in: 끼어들다.
+? 급식 이야기를 하다가 교복 이야기가 나왔네요. ___으로 돌아갑시다. | 논점 / 허점 / 집 | نعود إلى موضوع النقاش: 논점. | Back to the point: 논점.
+? “그러니까 시험을 없애자는 ___?” 먼저 상대의 뜻을 확인한다. | 말씀이신가요 / 말씀드릴게요 / 말씀입니다 | سؤال للتأكد من الفهم. | A question to check we understood.
+? 값이 비싼 것과 질이 좋은 것은 ___의 문제입니다. 같이 다루면 안 됩니다. | 별개 / 동일 / 최고 | مسألتان منفصلتان: 별개. | Two separate matters: 별개.
+? 제 말이 아직 안 끝났습니다. ___ 들어 주십시오. | 끝까지 / 나중에 / 대충 | لم أكمل كلامي: 끝까지. | I haven't finished: 끝까지.
+# 약점을 짚다 | نكشف الضعف في الحجة | Showing where it is weak
+rule | نسأل عن الدليل: 그렇게 보시는 근거가 무엇입니까? | Ask for evidence: 그렇게 보시는 근거가 무엇입니까?
+rule | نسلّم بجزء ثم نعترض: 그 점은 인정합니다. 다만 비용 문제가 남습니다. | Grant a part, then object: 그 점은 인정합니다. 다만 비용 문제가 남습니다.
+rule | نسمّي الخطأ في الحجة لا في الشخص: 그것은 성급한 일반화입니다. | Name the fault in the argument, not in the person: 그것은 성급한 일반화입니다.
+- 그 점은 인정합니다. | أسلّم بهذه النقطة. | I grant you that point.
+- 근거가 무엇입니까? | ما دليلك؟ | What is your evidence?
+- 사실과 다릅니다. | هذا يخالف الواقع. | That is not in line with the facts.
+- 논리에 비약이 있습니다. | في المنطق قفزة. | There is a leap in the logic.
+- 일리가 있습니다. | في كلامك شيء من الصواب. | You have a point.
+> 그 점은 저도 인정합니다. | أنا أيضًا أسلّم بهذه النقطة. | I, too, grant that point.
+> 그렇게 보시는 근거가 무엇입니까? | ما دليلك على هذا الرأي؟ | What makes you see it that way?
+? 그 점은 인정합니다. ___ 비용을 누가 낼지는 아직 모릅니다. | 다만 / 그래서 / 예를 들면 | نسلّم ثم نستدرك: 다만. | We grant, then limit: 다만.
+? 비가 와서 졌다고요? 상대 팀도 같은 비를 맞았습니다. 논리에 ___이 있습니다. | 비약 / 근거 / 일리 | قفزة لا يبرّرها المنطق: 비약. | A leap the logic does not bear out: 비약.
+? “제가 만난 두 사람이 친절했으니 그 도시 사람은 모두 친절합니다.” 이것은 ___이다. | 성급한 일반화 / 흑백 논리 / 반례 | حكم على الكل من شخصين. | Judging everyone from two people.
+? 토론에서 “당신은 너무 어려서 몰라요”라고 하면 주장 대신 ___을 공격하는 것이다. | 사람 / 근거 / 결론 | هجوم على الشخص لا على الحجة. | It attacks the person, not the argument.
+? 말씀에 ___가 있습니다. 저도 그 생각을 못 했네요. | 일리 / 허점 / 궤변 | كلام فيه صواب: 일리가 있다. | There is truth in it: 일리가 있다.
+? 그 숫자는 작년 것이 아니라 10년 전 것입니다. 그 말씀은 사실과 ___. | 다릅니다 / 같습니다 / 맞습니다 | نصحّح معلومة: 사실과 다르다. | We correct a fact: 사실과 다르다.
+
+@words W2 | فن الإقناع | The art of rhetoric
+웅변 | خطابة بليغة | oratory | 어릴 때 웅변 대회에 나간 적이 있어요. | شاركت في صغري في مسابقة خطابة. | As a child I once took part in a speech contest. | 🎙️
+청중 | جمهور المستمعين | audience (listeners) | 청중이 숨을 죽이고 들었어요. | استمع الجمهور حابسًا أنفاسه. | The audience listened with bated breath. | 👥
+호소력 | قوة التأثير في السامع | power to move people | 그 연설은 호소력이 있어요. | في تلك الخطبة قوة تأثير. | That speech has the power to move people. | 💓
+말솜씨 | مهارة في الكلام | way with words | 지은 씨는 말솜씨가 뛰어나요. | جيئون بارعة في الكلام. | Jieun has a great way with words. | 🗨️
+박력 | قوة وحيوية في الأداء | vigour, punch | 짧지만 박력이 있는 연설이었어요. | كانت خطبة قصيرة لكنها قوية. | It was a short speech, but it had punch. | 💥
+반문 | ردّ على السؤال بسؤال | asking back, a question in return | 그는 대답 대신 반문을 했어요. | ردّ بسؤال بدل أن يجيب. | Instead of answering, he asked a question back. | ↩️
+첫마디 | أول كلمة في الكلام | opening words | 첫마디가 청중의 관심을 끌었어요. | جذبت الكلمة الأولى انتباه الجمهور. | The opening words caught the audience's interest. | 🏁
+핵심 | لبّ الموضوع | the core, the heart of it | 핵심만 간단히 말해 주세요. | قل لي اللبّ فقط باختصار. | Please tell me just the heart of it, briefly. | 🥜
+말꼬리 | ذيل الكلام: كلمة يتمسّك بها الخصم | the tail of someone's words | 그는 토론 때마다 말꼬리를 잡아요. | يتصيّد الكلمات في كل نقاش. | In every debate he quibbles over words. | 🐈
+역설해요 | يشدّد بقوة على رأي (역설하다) | stress strongly (역설하다) | 교장 선생님은 독서의 중요성을 역설해요. | يشدّد مدير المدرسة على أهمية القراءة. | The headteacher strongly stresses the importance of reading. | ☝️
+되풀이해요 | يكرّر (되풀이하다) | repeat (되풀이하다) | 연설가는 중요한 말을 세 번 되풀이해요. | يكرّر الخطيب الكلمة المهمة ثلاث مرات. | The speaker repeats the key words three times. | 🔁
+호소해요 | يناشد، يستعطف (호소하다) | appeal to (호소하다) | 주민들이 시장에게 도움을 호소해요. | يناشد السكان رئيس البلدية المساعدة. | The residents appeal to the mayor for help. | 🙏
+* 훌륭한 연설은 {청중}의 마음을 움직인다. | الخطبة العظيمة تحرّك قلوب الجمهور. | A great speech moves the hearts of the audience.
+* 차분한 {어조}가 큰 소리보다 강하다. | النبرة الهادئة أقوى من الصوت العالي. | A calm tone is stronger than a loud voice.
+* 그 후보는 {말솜씨}만 좋고 내용이 없다. | ذلك المرشّح بارع في الكلام، لكن بلا مضمون. | That candidate has a way with words but no substance.
+* 환경 단체는 물을 아끼자고 {호소했다}. | ناشدت منظمة بيئية الناس أن يقتصدوا في الماء. | An environmental group appealed to people to save water.
+* 말을 줄이면 {핵심}이 더 잘 보인다. | إذا اختصرنا الكلام ظهر لبّه. | Cut the words and the core stands out.
+* 같은 실수를 {되풀이하지} 않는 것이 중요하다. | المهم ألا نكرّر الخطأ نفسه. | What matters is not repeating the same mistake.
+
+@lesson G1 | 물론 -지만·-다손 치더라도·-(으)ㄹ지언정 | التسليم ثم الاعتراض | Granting a point, then objecting
+intro | المناقش القوي يسلّم بما هو صحيح ثم يبني عليه. ثلاث درجات: تسليم عادي بـ 물론، وافتراض جدلي بـ -다손 치더라도، وعزم لا يتراجع بـ -(으)ㄹ지언정. | A strong debater grants what is true and builds on it. Three degrees: plain concession with 물론, supposing for argument's sake with -다손 치더라도, and unbending resolve with -(으)ㄹ지언정.
+sum | 물론 편하지만 = صحيح أنه مريح، لكن. 사실이라손 치더라도 = حتى لو سلّمنا بأنه صحيح. 굶을지언정 = أجوع ولا أفعل. | 물론 편하지만 = true, it is handy, but. 사실이라손 치더라도 = even granting it is true. 굶을지언정 = I would sooner go hungry.
+# 물론 … -지만 | صحيح أن… لكن | Of course… but
+rule | 물론 تسلّم بالنقطة و-지만 تعود إلى رأينا: 물론 비싸지만 오래 쓸 수 있다. | 물론 grants the point, -지만 returns to our own view: 물론 비싸지만 오래 쓸 수 있다.
+rule | الرأي الأهم يأتي بعد -지만، فهو ما يبقى في ذهن السامع. | The point that matters comes after -지만: that is what the listener remembers.
+rule | صيغة أقوى: -(으)ㄴ/는 것은 사실이지만: 편리한 것은 사실이지만. | Stronger: -(으)ㄴ/는 것은 사실이지만: 편리한 것은 사실이지만.
+- 물론 비싸지만 | صحيح أنه غالٍ، لكن | of course it is expensive, but
+- 편리한 것은 사실이지만 | لا شك أنه مريح، لكن | it is certainly convenient, but
+- 그럴 수도 있지만 | قد يكون كذلك، لكن | that may be so, but
+- 맞는 말씀입니다만 | كلامك صحيح، غير أن | you are right, but
+> 물론 힘들지만 해 볼 가치가 있다. | صحيح أنه صعب، لكنه يستحق المحاولة. | Of course it is hard, but it is worth trying.
+> 빠른 것은 사실이지만 안전하지 않다. | لا شك أنه سريع، لكنه غير آمن. | It is certainly fast, but it is not safe.
+? ___ 돈도 중요하지만 건강보다 중요하지는 않습니다. | 물론 / 만약 / 설마 | نسلّم أولًا: 물론. | First we grant the point: 물론.
+? 휴대폰이 편리한 것은 ___ 잃는 것도 있다. | 사실이지만 / 사실이라서 / 사실이거나 | تسليم ثم اعتراض: 사실이지만. | Granting, then objecting: 사실이지만.
+? 물론 실수는 했지만, ___. | 그는 바로 사과했다 / 실수를 했다 / 그것은 실수였다 | بعد -지만 تأتي نقطة جديدة مقابلة. | After -지만 comes a new, contrasting point.
+? “물론 A이지만 B이다.”에서 말하는 사람이 더 강조하는 것은 ___이다. | B / A / 둘 다 아닌 것 | ما بعد -지만 هو الأهم. | What follows -지만 counts most.
+? 맞는 말씀입니다___, 저는 조금 다르게 봅니다. | 만 / 도 / 을 | صيغة مهذّبة: -ㅂ니다만. | The polite form: -ㅂ니다만.
+? 물론 시간이 오래 ___ 결과는 훨씬 좋다. | 걸리지만 / 걸려서 / 걸리려고 | طول الوقت يقابله حسن النتيجة: -지만. | Long time against good result: -지만.
+# -다손 치더라도 | حتى لو سلّمنا بأن | Even granting that
+rule | نفترض جدلًا أن كلام الخصم صحيح ثم نرفض النتيجة: 돈이 많다손 치더라도 행복한 것은 아니다. | Suppose for argument's sake, then reject the conclusion: 돈이 많다손 치더라도 행복한 것은 아니다.
+rule | مع الاسم -(이)라손 치더라도، ومع الفعل -ㄴ/는다손 치더라도: 간다손 치더라도. | With a noun -(이)라손 치더라도, with a verb -ㄴ/는다손 치더라도: 간다손 치더라도.
+rule | أقوى وأكثر رسمية من -다고 해도. | It is stronger and more bookish than -다고 해도.
+- 사실이라손 치더라도 | حتى لو سلّمنا بأنه صحيح | even granting that it is true
+- 돈이 많다손 치더라도 | حتى لو كان كثير المال | even supposing one is rich
+- 늦는다손 치더라도 | حتى لو تأخّر | even supposing he is late
+- 몰랐다손 치더라도 | حتى لو لم يكن يعلم | even if he really did not know
+> 몰랐다손 치더라도 책임은 져야 한다. | حتى لو لم يكن يعلم فعليه أن يتحمّل المسؤولية. | Even granting he did not know, he must take responsibility.
+> 사실이라손 치더라도 증거가 필요하다. | حتى لو كان صحيحًا فنحن بحاجة إلى دليل. | Even granting it is true, we need evidence.
+? 농담___ 치더라도 그 말은 지나쳤다. | 이라손 / 이라서 / 이든지 | مع الاسم: -(이)라손 치더라도. | With a noun: -(이)라손 치더라도.
+? 아무리 바쁘___ 치더라도 전화 한 통은 할 수 있잖아. | 다손 / 라손 / 자손 | مع الصفة: 바쁘다손 치더라도. | With an adjective: 바쁘다손 치더라도.
+? 그 말이 맞다손 ___ 방법에는 문제가 있다. | 치더라도 / 치니까 / 치려고 | العبارة ثابتة: -다손 치더라도. | The set pattern: -다손 치더라도.
+? 지금 출발___ 치더라도 제시간에 도착하기는 어렵다. | 한다손 / 하라손 / 하자손 | مع الفعل: -ㄴ다손 치더라도. | With a verb: -ㄴ다손 치더라도.
+? 실수였다손 치더라도 ___. | 사과는 했어야 한다 / 그래서 용서했다 / 아무 일도 없었다면 | نسلّم بالعذر ونرفض أن يُنهي الأمر. | We grant the excuse but not that it settles things.
+? ‘-다손 치더라도’는 ___ 때 쓴다. | 상대의 말을 가정하고 반대할 / 상대의 말에 모두 찬성할 / 시간을 물어볼 | افتراض جدلي قبل الاعتراض. | A supposition before an objection.
+# -(으)ㄹ지언정 | أفضّل هذا على ذاك | Sooner this than that
+rule | نقبل الأسوأ ولا نتنازل: 굶을지언정 남의 것을 훔치지는 않겠다. | We accept the worse rather than give in: 굶을지언정 남의 것을 훔치지는 않겠다.
+rule | بعدها نفي أو رفض في الغالب: -지 않겠다، -(으)ㄹ 수는 없다. | A refusal usually follows: -지 않겠다, -(으)ㄹ 수는 없다.
+rule | قد تصف حالًا أيضًا: 몸은 약할지언정 마음은 강하다. | It can also describe: 몸은 약할지언정 마음은 강하다.
+- 질지언정 | وإن خسرتُ | even if I should lose
+- 굶을지언정 | وإن جعتُ | though I go hungry
+- 가난할지언정 | وإن كان فقيرًا | poor though one may be
+- 포기하지는 않겠다 | لن أستسلم | I will not give up
+> 질지언정 반칙은 하지 않겠다. | أخسر ولا أغش في اللعب. | I would sooner lose than play foul.
+> 몸은 약할지언정 마음은 강하다. | قد يكون الجسد ضعيفًا، لكن القلب قوي. | The body may be weak, but the heart is strong.
+? 친구를 잃___ 거짓말은 하지 않겠다. | 을지언정 / 으려고 / 거나 | نقبل الخسارة ولا نكذب: -(으)ㄹ지언정. | We accept the loss rather than lie: -(으)ㄹ지언정.
+? 쓰러질지언정 ___. | 멈추지 않겠다 / 멈추고 싶다 / 멈춰서 좋다 | بعدها رفض للتراجع. | A refusal to give in follows.
+? 가난할___ 비굴하게 살지는 않겠다. | 지언정 / 지경 / 뿐더러 | الصيغة: -(으)ㄹ지언정. | The pattern: -(으)ㄹ지언정.
+? 늦___ 안전하게 가겠습니다. | 을지언정 / 을까 봐 / 으려고 | نقبل التأخّر ولا نخاطر: -(으)ㄹ지언정. | We accept being late rather than risk it: -(으)ㄹ지언정.
+? 작은 가게___ 정직하게 장사한다. | 일지언정 / 이려고 / 이든지 | مع الاسم: -일지언정. | With a noun: -일지언정.
+? “굶을지언정 훔치지 않겠다”의 뜻은 ___이다. | 배가 고파도 훔치지 않는다 / 배가 고프면 훔친다 / 배가 고프지 않다 | يقبل الجوع ويرفض السرقة. | Hunger is accepted, stealing is not.
+
+@lesson G2 | 강조와 어순 | التشديد وترتيب الكلمات | Emphasis and word order
+intro | الفعل في آخر الجملة، لكن ما قبله حرّ إلى حد ما، لأن الأدوات تحفظ الأدوار. الخطيب يستغلّ هذه الحرية ليضع الكلمة المهمة حيث تُسمع. | The verb stands last, but what comes before it can move, since the particles keep each role clear. A speaker uses this freedom to put the word that matters where it will be heard.
+sum | نشدّد بتقديم الكلمة، أو بـ -(으)ㄴ 것은 바로 …이다، أو بظروف مثل 결코 و 도대체. وفي الشعارات قد يأتي الفعل أولًا. | We stress by moving a word forward, with -(으)ㄴ 것은 바로 …이다, or with adverbs such as 결코 and 도대체. In slogans the verb may even come first.
+# 앞으로 옮기기 | تقديم الكلمة المهمة | Moving a word forward
+rule | نقدّم المفعول ونضع 은/는: 그 약속은 제가 꼭 지키겠습니다. | Move the object to the front with 은/는: 그 약속은 제가 꼭 지키겠습니다.
+rule | في الشعارات والشعر قد ينقلب الترتيب: 지키자, 우리 바다를! | In slogans and poems the order may turn round: 지키자, 우리 바다를!
+rule | الأداة تتبع كلمتها أينما ذهبت، فلا يضيع المعنى. | The particle moves with its word, so the meaning is never lost.
+- 그 약속은 지키겠습니다. | ذلك الوعد سأفي به. | That promise I will keep.
+- 지키자, 우리 바다를! | لنحمِ بحرنا! (فعل أولًا) | Let us protect our sea!
+- 어순을 바꾸다 | يغيّر ترتيب الكلمات | to change the word order
+- 힘주어 말하다 | يشدّد في كلامه | to say with emphasis
+> 그 문제는 제가 직접 해결하겠습니다. | تلك المشكلة سأحلّها بنفسي. | That problem I will solve myself.
+> 이 말만은 꼭 기억해 주십시오. | هذه الكلمة بالذات أرجو أن تتذكّروها. | These words, at least, please remember.
+? “저는 그 책을 이미 읽었습니다.” 책을 강조하면: “그 ___ 저는 이미 읽었습니다.” | 책은 / 책이 / 책에 | نقدّم المفعول مع 은. | We move the object forward with 은.
+? 구호: “___, 우리의 숲을!” | 지키자 / 우리가 / 숲에서 | في الشعار يأتي الفعل أولًا. | In a slogan the verb comes first.
+? 한국어의 보통 문장에서 동사는 문장의 ___에 온다. | 끝 / 처음 / 가운데 | الفعل في الآخر عادةً. | The verb normally stands last.
+? “동생을 형이 불렀다.”에서 부른 사람은 ___이다. | 형 / 동생 / 두 사람 | الأداة 이 تدل على الفاعل أينما كان. | The particle 이 marks the subject wherever it stands.
+? 어순을 바꿔도 뜻이 통하는 것은 ___가 역할을 알려 주기 때문이다. | 조사 / 숫자 / 띄어쓰기 | الأدوات تحفظ الأدوار. | The particles keep the roles clear.
+? 다른 말은 잊어도 좋습니다. 이 말___ 꼭 기억해 주십시오. | 만은 / 에서는 / 에는 | هذه دون غيرها: 만은. | This one above all: 만은.
+# 바로 …이다 | هو بالذات | That is what it is
+rule | نقسم الجملة: 우리가 잃은 것은 바로 시간이다 بدل 우리는 시간을 잃었다. | Split the sentence: 우리가 잃은 것은 바로 시간이다 instead of 우리는 시간을 잃었다.
+rule | للأشخاص: 이 일을 한 사람은 바로 하준이다. | For people: 이 일을 한 사람은 바로 하준이다.
+rule | السؤال البلاغي لا ينتظر جوابًا: 누가 이것을 모르겠습니까? أي الكل يعرف. | A rhetorical question expects no answer: 누가 이것을 모르겠습니까? Everyone knows it.
+- 바로 그것입니다. | هذا هو بالضبط. | That is exactly it.
+- 필요한 것은 바로 용기다. | ما نحتاجه هو الشجاعة بالذات. | What is needed is courage.
+- 누가 모르겠습니까? | مَن لا يعرف ذلك؟ | Who does not know it?
+- 우리가 바라는 것 | ما نتمناه | what we wish for
+> 우리에게 필요한 것은 바로 대화이다. | ما نحتاج إليه هو الحوار بالذات. | What we need is precisely dialogue.
+> 저를 가르친 사람은 바로 우리 할머니입니다. | مَن علّمتني هي جدتي بالذات. | The one who taught me was my grandmother.
+? 우리에게 부족한 ___ 바로 시간이다. 돈은 충분하다. | 것은 / 것을 / 것에 | التشديد: -(으)ㄴ 것은 바로 …이다. | Emphasis: -(으)ㄴ 것은 바로 …이다.
+? 이 다리를 설계한 ___은 바로 제 누나입니다. | 사람 / 것 / 때 | للأشخاص: -(으)ㄴ 사람은. | For people: -(으)ㄴ 사람은.
+? “깨끗한 물이 중요하지 않다고 누가 말할 수 있겠습니까?” 이 말의 뜻은 ___이다. | 물은 중요하다 / 물은 중요하지 않다 / 누가 말했는지 궁금하다 | سؤال بلاغي معناه عكس ظاهره. | A rhetorical question means the opposite of its wording.
+? 문제는 돈이 아니다. 문제는 ___ 우리의 태도이다. | 바로 / 혹시 / 별로 | نشدّد بـ 바로. | We stress with 바로.
+? “우리는 용기를 잃었다.”를 강조하면 “우리가 잃은 것은 바로 ___이다.” | 용기 / 우리 / 잃음 | الكلمة المهمة تأتي بعد 바로. | The key word comes after 바로.
+? 다음 중 대답을 기대하지 않는 질문은 ‘___’이다. | 누가 평화를 싫어하겠습니까 / 지금 몇 시입니까 / 이름이 무엇입니까 | سؤال بلاغي لا ينتظر جوابًا. | A rhetorical question expects no reply.
+# 결코, 도대체, 하필 | ظروف تشدّد | Adverbs of emphasis
+rule | 결코 (أبدًا) مع النفي دائمًا: 결코 포기하지 않겠다. | 결코 (never) always goes with a negative: 결코 포기하지 않겠다.
+rule | 도대체 (بحق السماء) مع السؤال: 도대체 무슨 말입니까? | 도대체 (on earth) goes with a question: 도대체 무슨 말입니까?
+rule | 하필 = لماذا هذا بالذات من كل شيء! 하필 오늘 비가 온다. | 하필 = of all things, of all days: 하필 오늘 비가 온다.
+- 결코 쉽지 않다. | ليس سهلًا أبدًا. | It is by no means easy.
+- 도대체 왜 그랬어? | لماذا فعلت ذلك بحق السماء؟ | Why on earth did you do that?
+- 하필 오늘 | اليوم بالذات من كل الأيام | today of all days
+- 반드시 필요하다. | ضروري حتمًا. | It is absolutely necessary.
+> 이것은 결코 작은 문제가 아니다. | هذه ليست مشكلة صغيرة أبدًا. | This is by no means a small problem.
+> 도대체 누가 이런 결정을 했습니까? | مَن اتخذ هذا القرار بحق السماء؟ | Who on earth made such a decision?
+? 저는 그 약속을 ___ 잊지 않겠습니다. | 결코 / 도대체 / 하필 | مع النفي: 결코. | With a negative: 결코.
+? ___ 언제까지 기다려야 합니까? | 도대체 / 결코 / 반드시 | مع السؤال المستنكر: 도대체. | With an exasperated question: 도대체.
+? ___ 우산을 안 가져온 날에 비가 온다. | 하필 / 결코 / 도대체 | في هذا اليوم بالذات: 하필. | On this day of all days: 하필.
+? 사람은 물 없이 결코 ___. | 살 수 없다 / 살 수 있다 / 산다 | 결코 تطلب النفي. | 결코 calls for a negative.
+? 이 서류는 ___ 본인이 제출해야 합니다. | 반드시 / 결코 / 도대체 | واجب لا بد منه: 반드시. | An obligation: 반드시.
+? 많은 자리 중에 왜 ___ 내 옆에 앉았을까? | 하필 / 결코 / 반드시 | هذا المكان من بين كل الأماكن: 하필. | Of all the seats: 하필.
+
+@lesson R1 | 읽기: 이기고도 진 토론 | نص للقراءة: نقاش ربحته وخسرته | Reading: The debate I won and lost
+intro | مقال شخصي لطالب كان بطلًا في نادي المناظرة. ماذا يحدث حين يكون الخصم أعزّ صديق؟ | A personal essay by someone who was the champion of the debating club. What happens when the opponent is your dearest friend?
+sum | قرأنا مقالًا عن الفرق بين أن تغلب وأن تفهم، وتعلّمنا أربع عبارات عن الكلام والجدال. | We read an essay on the difference between winning and understanding, and learned four expressions about talk and argument.
+# 결승전이 끝난 밤 | ليلة انتهى النهائي | The night after the final
+rule | -고도 = ومع ذلك: 이기고도 졌다 ربح، ومع ذلك خسر. | -고도 = and yet: 이기고도 졌다, won and yet lost.
+rule | 말꼬리를 잡다 = يتصيّد كلمة صغيرة ليهاجم بها. | 말꼬리를 잡다 = pounce on a small word to attack someone.
+- 결승 | المباراة النهائية | the final
+- 심사 위원 | حَكم في لجنة التحكيم | a judge on the panel
+- 손을 들어 주다 | يعلن فوز أحد (يرفع يده) | to declare someone the winner
+- 다시는 | لن … مرة أخرى أبدًا | never again
+> 대학 시절 나는 토론 동아리에서 한 번도 진 적이 없었다. | في أيام الجامعة لم أخسر قط في نادي المناظرة. | At university I never once lost in the debating club.
+> 상대의 허점을 찾아 맞받아치는 일은 내게 놀이와 같았다. | كان كشف ثغرات الخصم والرد عليها لعبة عندي. | Finding an opponent's weak spots and hitting back was a game to me.
+> 결승에서 만난 상대는 가장 친한 친구였다. 나는 그의 말꼬리까지 잡았다. | كان خصمي في النهائي أعزّ أصدقائي، فتصيّدت حتى كلماته. | In the final I met my best friend. I even pounced on his slips of the tongue.
+> 심사 위원들은 내 손을 들어 주었고 청중은 박수를 보냈다. | أعلنت اللجنة فوزي وصفّق الجمهور. | The judges declared me the winner and the audience applauded.
+> 그날 밤 친구가 말했다. “네 말이 다 맞아. 그런데 이제 너와 말하기가 싫어.” | قال صديقي ليلتها: كلامك كله صحيح، لكني لم أعد أحب الكلام معك. | That night he said, “You're right. But I don't enjoy talking to you any more.”
+> 물론 나는 이겼지만 무엇을 얻었는지 알 수 없었다. | صحيح أنني فزت، لكني لم أعرف ماذا كسبت. | I had won, of course, but I could not tell what I had gained.
+> 그 뒤로 나는 반박하기 전에 먼저 묻는다. “내가 맞게 이해했어?” | منذ ذلك اليوم أسأل قبل أن أعترض: هل فهمتك جيدًا؟ | Since then, before I object, I ask first, “Have I understood you right?”
+> 이 질문 하나가 내가 이긴 어떤 토론보다 많은 것을 가르쳐 주었다. | علّمني هذا السؤال وحده أكثر من أي نقاش ربحته. | This one question has taught me more than any debate I ever won.
+? 글쓴이는 대학 시절 토론을 ___처럼 여겼다. | 놀이 / 벌 / 시험 | 놀이와 같았다 = كانت لعبة عنده. | 놀이와 같았다 = it was like a game.
+? 결승의 상대는 ___였다. | 가장 친한 친구 / 심사 위원 / 처음 보는 사람 | كان أعزّ أصدقائه. | It was his best friend.
+? 친구는 글쓴이의 말이 ___ 인정하면서도 말하기가 싫다고 했다. | 맞다고 / 틀리다고 / 짧다고 | قال الصديق: كلامك كله صحيح. | The friend said, “You're right.”
+? 글쓴이가 토론에서 이기고도 졌다는 말은 ___ 뜻이다. | 친구의 마음을 잃었다는 / 상금을 못 받았다는 / 심사가 잘못됐다는 | ربح النقاش وخسر صديقه. | He won the debate and lost his friend's heart.
+? 지금 글쓴이는 반박하기 전에 먼저 상대의 말을 ___. | 제대로 이해했는지 확인한다 / 녹음한다 / 끊는다 | يسأل: هل فهمتك جيدًا؟ | He asks, “Have I understood you right?”
+? 이 글의 주제로 알맞은 것은 ‘___’이다. | 이기는 것보다 이해하는 것이 중요하다 / 토론은 해로우니 없애야 한다 / 친구와는 동아리를 하지 말자 | الفهم أهم من الغلبة. | Understanding matters more than winning.
+# 사자성어: 말과 다툼 | عبارات رباعية عن الكلام | Expressions about talk
+rule | 갑론을박 = هذا يقول وذاك يردّ: نقاش طويل بلا نهاية. | 갑론을박 = A argues, B refutes: a long debate back and forth.
+rule | 청산유수 = ماء يجري في جبل أخضر: كلام ينساب بلا توقّف: 말솜씨가 청산유수다. | 청산유수 = water flowing through green hills: talk that flows without a stop: 말솜씨가 청산유수다.
+- 갑론을박 | أخذ وردّ لا ينتهي | arguing back and forth
+- 횡설수설 | كلام مشوّش بلا ترتيب | rambling, incoherent talk
+- 청산유수 | كلام ينساب كالماء | speech that flows like water
+- 아전인수 | تفسير كل شيء لمصلحتك | turning everything to one's own advantage
+> 회의에서 세 시간 동안 갑론을박이 이어졌다. | استمر الأخذ والرد في الاجتماع ثلاث ساعات. | At the meeting they argued back and forth for three hours.
+> 발표를 많이 하더니 말솜씨가 청산유수다. | من كثرة العروض صار كلامه ينساب كالماء. | After so many talks his speech flows like water.
+? 너무 긴장해서 무슨 말을 했는지 모르겠다. ___만 한 것 같다. | 횡설수설 / 청산유수 / 청출어람 | كلام مشوّش: 횡설수설. | Muddled talk: 횡설수설.
+? 새 규칙을 두고 찬성과 반대가 맞서 ___을 벌였다. | 갑론을박 / 이심전심 / 용두사미 | أخذ وردّ بين فريقين: 갑론을박. | Two sides arguing: 갑론을박.
+? 같은 통계를 두고 저마다 자기에게 유리하게 해석한다. ___이다. | 아전인수 / 사필귀정 / 이심전심 | كلٌّ يفسّر لمصلحته: 아전인수. | Each reads it to their own advantage: 아전인수.
+? 원고도 없이 한 번도 막히지 않고 말한다. 말솜씨가 그야말로 ___이다. | 청산유수 / 횡설수설 / 갑론을박 | كلام ينساب دون توقّف: 청산유수. | Talk that flows without a stop: 청산유수.
+? 아전인수는 ‘자기 논에 ___을 끌어 댄다’는 뜻이다. | 물 / 불 / 길 | 수 = ماء: كلٌّ يجرّ الماء إلى حقله. | 수 = water: drawing water to one's own field.
+? 술술 말하던 그가 거짓말이 들키자 갑자기 ___하기 시작했다. | 횡설수설 / 갑론을박 / 아전인수 | ارتبك كلامه: 횡설수설하다. | His talk grew muddled: 횡설수설하다.
+
+@lesson Q1 | 79과 복습 | مراجعة الوحدة 79 | Review: unit 79
+intro | مراجعة لغة النقاش: الحجة، والتسليم ثم الاعتراض، والتشديد. | Review of the language of debate: argument, granting and objecting, emphasis.
+sum | راجعنا الوحدة 79. التالي: الوحدة الأخيرة، ومراجعة المستوى C1 كله، ثم الاختبار. | Unit 79 reviewed. Next: the last unit, a review of the whole of C1, and the final test.
+words
+# 말로 겨루기 | مبارزة بالكلام | A contest of words
+rule | سلّم بما هو صحيح ثم اعترض: 물론 …지만. | Grant what is true, then object: 물론 …지만.
+rule | قدّم الكلمة المهمة، أو استعمل: -(으)ㄴ 것은 바로 …이다. | Bring the key word forward, or use -(으)ㄴ 것은 바로 …이다.
+- 말꼬리를 잡다 | يتصيّد الكلمات | to quibble over words
+- 근거를 대다 | يأتي بدليل | to give evidence
+- 핵심을 찌르다 | يصيب اللبّ | to go to the heart of the matter
+- 결론을 내리다 | يصل إلى نتيجة | to reach a conclusion
+> 좋은 토론은 상대를 존중하는 데서 시작된다. | يبدأ النقاش الجيد من احترام الآخر. | Good debate begins with respect for the other side.
+> 근거 없는 주장은 힘이 없다. | الرأي بلا دليل لا قوة له. | A claim without evidence has no force.
+? “모든 새는 날 수 있다.” “펭귄은요?” 펭귄은 이 주장의 ___이다. | 반례 / 전제 / 맺음말 | مثال واحد ينقض القاعدة: 반례. | One example breaks the rule: 반례.
+? “우리 편이 아니면 적이다.” 이런 생각을 ___라고 한다. | 흑백 논리 / 웅변 / 호소력 | لا يرى إلا طرفين: 흑백 논리. | Seeing only two sides: 흑백 논리.
+? 백 번을 ___ 비겁하게 이기지는 않겠다. | 질지언정 / 져서 / 지려고 | يقبل الخسارة ولا يغشّ: -(으)ㄹ지언정. | Sooner lose than win unfairly: -(으)ㄹ지언정.
+? 그 말이 사실이라손 치더라도 ___. | 증거가 있어야 한다 / 그래서 믿는다 / 사실이다 | نسلّم جدلًا ثم نطالب بشيء. | We suppose it is true, then demand something.
+? 저는 여러분의 믿음을 ___ 배신하지 않겠습니다. | 결코 / 도대체 / 하필 | مع النفي: 결코. | With a negative: 결코.
+? 세계를 바꾸는 것은 ___ 작은 행동입니다. | 바로 / 별로 / 도대체 | نشدّد على ما بعدها: 바로. | It stresses what follows: 바로.
+? 통계가 그의 주장을 ___. 그래서 모두 믿게 되었다. | 뒷받침했다 / 맞받아쳤다 / 되풀이했다 | الدليل يدعم الرأي: 뒷받침하다. | Evidence supports a claim: 뒷받침하다.
+? 말은 길었지만 앞뒤가 없어서 아무도 이해하지 못했다. ___이었다. | 횡설수설 / 청산유수 / 갑론을박 | كلام مشوّش: 횡설수설. | Muddled talk: 횡설수설.

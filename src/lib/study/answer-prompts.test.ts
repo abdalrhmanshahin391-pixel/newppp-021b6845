@@ -69,8 +69,8 @@ const EXPECTED = {
   reply: ["5b4d74fca769bb49", "d56f205ff3ff141a"],
   helper: ["6ea0e35fa0c70df8", "292c11bbbe1ea917"],
   ask: ["50a60b3b0bbae403", "57af5d5ba9093080", "af0ec9b708ae8c44"],
-  cards: ["d28837a2423ed17e", "10ee774a2206750a"],
-  mcq: ["10d53b82742e2690", "76fcc6a171569464"],
+  cards: ["ea8aebd516599087", "6fdd0b56a8c9ebc0"],
+  mcq: ["10d53b82742e2690", "eb1c67ecf3d30b43"],
   board: "dd3d455b7b6bca74",
 };
 

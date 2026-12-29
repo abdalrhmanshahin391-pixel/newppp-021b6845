@@ -182,7 +182,7 @@ export function StudyPage({
         : lesson.title
       : lesson.title_ar || lesson.title) || guide.title;
 
-  // Armenian and Japanese lessons: how the words are said.
+  // Armenian, Japanese and Korean lessons: how the words are said.
   const said = useWordSound(lesson.title, lesson.language);
 
   const sections = useMemo(

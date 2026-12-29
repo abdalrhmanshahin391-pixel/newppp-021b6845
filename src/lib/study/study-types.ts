@@ -10,7 +10,7 @@ export type StudyLessonData = {
     topic: string;
     /** The language the lesson teaches ("de", "en", "fr"…). */
     taught: string;
-    /** Set on a French, Spanish, Armenian or Japanese lesson, so Uzywa's written help knows which language it is about. */
+    /** Set on a French, Spanish, Armenian, Japanese or Korean lesson, so Uzywa's written help knows which language it is about. */
     language?: CourseLanguage;
     objectives: { id: string; text: string; text_ar: string }[];
   };

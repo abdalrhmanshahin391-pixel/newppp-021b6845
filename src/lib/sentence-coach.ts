@@ -69,6 +69,7 @@ const UNHEARD: Record<CourseLanguage, string> = {
   es: "- Accents and spelling in Spanish (esta / está, el / él) come from the speech recognition: never correct a difference nobody can hear. A word or form used in Latin America is right too.\n",
   hy: "- The language is Eastern Armenian in today's spelling. Letters that sound alike (ե / է, ո / օ, և / եվ) and the marks ՞ ՛ ՜ come from the speech recognition: never correct a difference nobody can hear.\n",
   ja: "- Kana or kanji, punctuation, and signs said alike in Japanese (は / わ, を / お, へ / え) come from the speech recognition: never correct a difference nobody can hear. Leaving out the subject or a particle is natural in casual speech, not a mistake.\n",
+  ko: "- Spacing between words, punctuation, and spellings said alike in Korean (에 / 의, 돼 / 되, 안 / 않, -ㄹ게요 / -ㄹ께요) come from the speech recognition: never correct a difference nobody can hear. Leaving out the subject or a particle is natural in casual speech, not a mistake.\n",
 };
 
 /**

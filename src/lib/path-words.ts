@@ -8,6 +8,7 @@ import {
   plainJapanese,
   sameJapaneseSentence,
 } from "./japanese.ts";
+import { koreanText, NOUN_END, sameKoreanSentence } from "./korean.ts";
 
 import { mapWords, type Visit } from "./translate/units.ts";
 
@@ -546,7 +547,12 @@ export function gapIn(
       ? [...plainJapanese(word).replace(/\s+/g, "")].map(escape).join("[\\s\\u200b]*")
       : escape(word);
   const inside = `\\p{L}\\p{N}${MARKS}`;
-  const match = new RegExp(`(^|[^${inside}])(${escaped})(?=$|[^${inside}])`, "iu").exec(sentence);
+  const whole = `(^|[^${inside}])(${escaped})(?=$|[^${inside}])`;
+  // Korean writes its particles and «to be» onto the noun: 친구 is the word in 친구가 and 친구예요.
+  const withEnd = `(^|[^${inside}])(${escaped})(?=${NOUN_END}(?:$|[^${inside}]))`;
+  const match =
+    new RegExp(whole, "iu").exec(sentence) ??
+    (koreanText(word) ? new RegExp(withEnd, "iu").exec(sentence) : null);
   if (!match) return null;
   const at = match.index + match[1].length;
   return {
@@ -618,8 +624,9 @@ export function sentenceTiles(
 
 /** A built sentence against the sentence (spacing aside; order, case and punctuation count). */
 export function sameSentence(built: string[], sentence: string): boolean {
-  // A simple Japanese sentence keeps its verb at the end and lets the phrases before it change places.
+  // A simple Japanese or Korean sentence keeps its verb at the end and lets the phrases before it change places.
   if (japaneseText(sentence)) return sameJapaneseSentence(built, sentence);
+  if (koreanText(sentence)) return sameKoreanSentence(built, sentenceWords(sentence));
   return built.join(" ") === sentenceWords(sentence).join(" ");
 }
 

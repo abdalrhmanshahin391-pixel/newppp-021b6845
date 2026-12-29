@@ -72,6 +72,7 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
+import { withoutKorean } from "@/lib/korean";
 import { ReadText, SoundLine, SoundSwitch, useWordSound, WordSounds } from "../WordSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { textLanguage } from "../text-language";
@@ -114,6 +115,10 @@ function useCopy(): Copy {
 
 /** The language and direction of a meaning: the learner's, or English until it is translated. */
 const meaningIn = (text: string) => textLanguage(text, currentSpokenLanguage());
+
+/** A meaning inside a question: a Korean verb's dictionary form beside it would give the word away. */
+const askedMeaning = (word: StopWord): string =>
+  currentSpokenLanguage() === "ko" ? word.meaning : withoutKorean(word.meaning);
 
 function message(error: unknown) {
   return error && typeof error === "object" && "message" in error
@@ -834,14 +839,15 @@ function VoiceButton({
   );
 }
 
-/** Said once, on the first card, where the device has no voice for the language (only Japanese asks). */
-function NoVoiceNote({ t }: { t: Copy }) {
+/** Said once, on the first card, where the device has no voice for the language (Japanese and Korean ask). */
+function NoVoiceNote({ language, t }: { language: string; t: Copy }) {
   if (useContext(Voiced)) return null;
+  const [english, arabic] = language === "ko" ? ["Korean", "كوري"] : ["Japanese", "ياباني"];
   return (
     <p className="pwp-novoice">
       {t(
-        "This device has no Japanese voice. You can add one in its settings, under speech or text-to-speech.",
-        "جهازك ما فيه صوت ياباني. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.",
+        `This device has no ${english} voice. You can add one in its settings, under speech or text-to-speech.`,
+        `جهازك ما فيه صوت ${arabic}. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.`,
       )}
     </p>
   );
@@ -984,7 +990,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
-        {!canGoBack && <NoVoiceNote t={t} />}
+        {!canGoBack && <NoVoiceNote language={language} t={t} />}
         <p className="pwp-meaning" {...meaningIn(word.meaning)}>
           {word.meaning}
         </p>
@@ -1200,7 +1206,11 @@ function Choice({
 
   const meaningOptions = step.type === "meaning";
   const optionText = (i: number) =>
-    meaningOptions ? words[i].meaning : step.type === "blank" ? words[i].word : shown(words[i]);
+    meaningOptions
+      ? askedMeaning(words[i])
+      : step.type === "blank"
+        ? words[i].word
+        : shown(words[i]);
   const right = words[step.word];
 
   return (
@@ -1241,7 +1251,7 @@ function Choice({
               </span>
             )}
             <span className="pwp-meaning-big" {...meaningIn(word.meaning)}>
-              {word.meaning}
+              {askedMeaning(word)}
             </span>
           </div>
         </>
@@ -1295,7 +1305,11 @@ function Choice({
             onNext={onNext}
             answer={
               <span dir="auto">
-                {meaningOptions ? right.meaning : step.type === "blank" ? right.word : shown(right)}
+                {meaningOptions
+                  ? askedMeaning(right)
+                  : step.type === "blank"
+                    ? right.word
+                    : shown(right)}
               </span>
             }
             extra={
@@ -1758,7 +1772,7 @@ function Match({
               onClick={() => pickMeaning(i)}
             >
               {words[i].emoji && <span aria-hidden="true">{words[i].emoji} </span>}
-              {words[i].meaning}
+              {askedMeaning(words[i])}
             </button>
           ))}
         </div>
@@ -1834,7 +1848,7 @@ function Letters({
           </span>
         )}
         <span className="pwp-meaning-big" {...meaningIn(word.meaning)}>
-          {word.meaning}
+          {askedMeaning(word)}
         </span>
         <SayButton word={word} language={language} t={t} />
       </div>

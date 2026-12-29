@@ -5,6 +5,7 @@
  * Pure, tested with node.
  */
 import { JAPANESE, japaneseText } from "../japanese.ts";
+import { koreanText } from "../korean.ts";
 import { hasArabic, type Unit } from "./units.ts";
 import { writtenIn, type SpokenLanguage } from "./languages.ts";
 
@@ -18,6 +19,7 @@ const TAUGHT: Record<string, string> = {
   es: "Spanish",
   hy: "Armenian",
   ja: "Japanese",
+  ko: "Korean",
 };
 export const taughtName = (code: string) => TAUGHT[code] ?? "the language being taught";
 
@@ -150,11 +152,15 @@ const letters = (text: string) =>
 
 /**
  * The words of the taught language inside an Arabic text: everything there that is not Arabic. In
- * Japanese one sign can be a word (の, を).
+ * Japanese and Korean one sign can be a word (の, 이).
  */
 export function taughtWords(ar: string): string[] {
   const words = letters(ar.replace(/[\p{Script=Arabic}\u0600-\u06ff]+/gu, " ")).split(" ");
-  return [...new Set(words.filter((word) => japaneseText(word) || /\p{L}{2,}/u.test(word)))];
+  return [
+    ...new Set(
+      words.filter((word) => japaneseText(word) || koreanText(word) || /\p{L}{2,}/u.test(word)),
+    ),
+  ];
 }
 
 /** The taught words the model was shown: those its English copy keeps, when it had one. */
@@ -175,9 +181,11 @@ const taughtRuns = (copy: string) =>
     .map(letters)
     .join(" ");
 
-/** The word is there on its own ("in" is not found inside "Berlin"; Japanese writes no spaces). */
+/** The word is there on its own ("in" is not found inside "Berlin"; Japanese writes no spaces, and neither
+ * do its readers and the Chinese around a Korean word). */
 function holds(text: string, word: string): boolean {
-  if (japaneseText(word)) return text.replaceAll(" ", "").includes(word.replaceAll(" ", ""));
+  if (japaneseText(word) || koreanText(word))
+    return text.replaceAll(" ", "").includes(word.replaceAll(" ", ""));
   const script = /\p{Script=Latin}/u.test(word) ? "\\p{Script=Latin}" : "\\p{L}";
   const exact = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp(`(?<!${script})${exact}(?!${script})`, "u").test(text);

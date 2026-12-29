@@ -539,6 +539,24 @@ test("Japanese: words and phrases are where the course's unseen signs are", () =
   );
 });
 
+test("Korean: a noun is itself with its particle on it, and a word is cut by syllables", () => {
+  assert.deepEqual(gapIn("제 친구가 와요.", "친구"), {
+    before: "제 ",
+    after: "가 와요.",
+    found: "친구",
+  });
+  assert.equal(gapIn("학생증을 주세요.", "학생"), null, "another word that begins alike");
+  assert.ok(sameWord("안녕하세요.", "안녕하세요") && !sameWord("가요", "가유"));
+  // The same letters as a phone or a Mac may type them, taken apart.
+  assert.ok(sameWord("친구".normalize("NFD"), "친구"));
+  assert.deepEqual([...(letterTiles("도서관", seeded()) ?? [])].sort(), ["관", "도", "서"]);
+  assert.equal(letterTiles("친구", seeded()), null, "two syllables are no puzzle");
+  const sentence = "저는 아침에 커피를 마셔요.";
+  assert.deepEqual(sentenceTiles(sentence, seeded())?.sort(), sentence.split(" ").sort());
+  assert.ok(sameSentence(["저는", "커피를", "아침에", "마셔요."], sentence));
+  assert.ok(!sameSentence(["저는", "마셔요.", "아침에", "커피를"], sentence));
+});
+
 // ---- a stop in the learner's own language ----
 
 const TRANSLATED: Record<string, string> = {

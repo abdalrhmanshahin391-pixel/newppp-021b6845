@@ -236,7 +236,7 @@ export async function speakPhrase(
     }
   }
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  // Armenian and Japanese are said by a voice of their own or not at all.
+  // Armenian, Japanese and Korean are said by a voice of their own or not at all.
   if (needsOwnVoice(tag) && !(await canSay(tag))) return false;
   if (mine !== stops) return false;
   onStart?.();

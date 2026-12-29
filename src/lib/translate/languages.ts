@@ -256,6 +256,10 @@ const NOTES: Record<string, string> = {
 export const sharesJapaneseLetters = (code: string | null | undefined): boolean =>
   /^(?:japanese|han)$/.test(spokenLanguage(code ?? "")?.script ?? "");
 
+/** The same for Korean: its letters are only its own. */
+export const writesKorean = (code: string | null | undefined): boolean =>
+  spokenLanguage(code ?? "")?.script === "hangul";
+
 /** "es" for "es-mx": two forms of one language, so its speakers are not taught it. */
 export const baseCode = (code: string) => code.split("-")[0];
 

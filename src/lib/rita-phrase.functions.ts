@@ -28,7 +28,7 @@ export const explainPhrase = createServerFn({ method: "POST" })
         text: z.string().trim().min(1).max(400),
         context: z.string().trim().max(2400).optional(),
         learner: LearnerCode.optional(),
-        /** Set in a French, Spanish, Armenian or Japanese lesson; German and English need no word about it. */
+        /** Set in a French, Spanish, Armenian, Japanese or Korean lesson; German and English need no word about it. */
         learning: z.enum(COURSE_LANGUAGE_CODES).optional(),
       })
       .parse(data),

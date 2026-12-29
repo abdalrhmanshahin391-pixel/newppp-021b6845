@@ -10,6 +10,7 @@
  */
 import type { GuideContent, Section } from "../guides/guide-content.ts";
 import type { StopSentence, StopWord } from "../path-words.ts";
+import { HANGUL } from "../korean.ts";
 
 /** One text to translate. */
 export type Unit = {
@@ -84,6 +85,16 @@ function docOf(first: readonly Unit[], rest: readonly Unit[]): Doc {
   return { first: once(first), rest: once(rest) };
 }
 
+/** The dictionary form a Korean verb's meaning ends with: «يأكل (먹다)». */
+const FORM = new RegExp(`\\s*\\([^()\\u0600-\\u06ff]*[${HANGUL}][^()\\u0600-\\u06ff]*\\)$`);
+
+/** A meaning passed through `visit`; the dictionary form after it is the lesson's, and stays. */
+function sayMeaning(visit: Visit, ar: string, en: string | undefined, about?: string): string {
+  const form = about ? FORM.exec(ar)?.[0] : undefined;
+  if (!form) return visit(ar, en, about);
+  return `${visit(ar.slice(0, -form.length), en?.replace(FORM, ""), about)}${form}`;
+}
+
 // ---- a study page (a green lesson) -------------------------------------------------------------
 
 const ARABIC_NAME = "العربية";
@@ -150,7 +161,7 @@ export function mapGuide(
       const meaning = visit(split.meaning, at > 0 ? copy!.slice(at + 3) : undefined, split.said);
       return `${split.said} — ${meaning}`;
     }
-    return visit(ar, copy, about && !hasArabic(about) ? about : undefined);
+    return sayMeaning(visit, ar, copy, about && !hasArabic(about) ? about : undefined);
   };
   const same = english && english.sections.length === content.sections.length ? english : null;
   const sectionOf = (index: number): Section => {
@@ -264,7 +275,9 @@ export function mapWords(
   visit: Visit,
 ): { words: StopWord[]; sentences: StopSentence[] } {
   const say = (ar: string, en: string | undefined, about: string) =>
-    hasArabic(ar) ? visit(ar, en?.trim() && !hasArabic(en) ? en.trim() : undefined, about) : ar;
+    hasArabic(ar)
+      ? sayMeaning(visit, ar, en?.trim() && !hasArabic(en) ? en.trim() : undefined, about)
+      : ar;
   return {
     words: words.map((word) => ({
       ...word,
@@ -311,7 +324,7 @@ export function clipsDoc(clips: readonly ClipTexts[]): Doc {
 
 // ---- a quiz's explanations, and a lesson's exercises --------------------------------------------
 
-/** The French, Spanish, Armenian and Japanese quizzes keep an explanation in Arabic, then English under it. */
+/** The French, Spanish, Armenian, Japanese and Korean quizzes keep an explanation in Arabic, then English under it. */
 export function twoLines(text: string): { ar: string; en?: string } {
   const lines = text.split("\n");
   if (lines.length !== 2 || !hasArabic(lines[0]) || hasArabic(lines[1]) || !lines[1].trim())

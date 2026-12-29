@@ -29,7 +29,7 @@ export const CHAT_LINE = "[data-chat-line]";
 
 const CELL_ROLES = new Set<string>(["cell", "label", "rowlabel"]);
 const LETTER = /\p{L}/u;
-const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/;
+const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]/;
 
 type Piece = Pick<GuideSegment, "seg" | "block" | "role" | "lang" | "text">;
 

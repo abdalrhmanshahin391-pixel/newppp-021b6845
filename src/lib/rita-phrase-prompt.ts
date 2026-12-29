@@ -45,7 +45,7 @@ The keys end in _ar for historical reasons, but every value is in ${name}, never
 Never add anything outside the JSON.`;
 }
 
-/** The window in a French, Spanish, Armenian or Japanese lesson: the same rules, about that language. */
+/** The window in a French, Spanish, Armenian, Japanese or Korean lesson: the same rules, about that language. */
 export function phrasePrompt(
   learner: string | undefined,
   learning: CourseLanguage | undefined,

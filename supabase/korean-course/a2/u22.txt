@@ -1,0 +1,215 @@
+@unit 22 | الصحة والحركة | Health and movement
+
+@words W1 | الإصابات والطوارئ | Injuries and emergencies
+다쳐요 | يُصاب، يتأذّى (다치다) | get hurt (다치다) | 조심하지 않으면 손을 다쳐요. | إذا لم تنتبه تتأذّى يدك. | If you aren't careful you hurt your hand. | 🤕
+넘어져요 | يقع على الأرض (넘어지다) | fall over (넘어지다) | 아기는 아직 자주 넘어져요. | ما زال الطفل يقع كثيرًا. | The baby still falls over often. | 🧊
+부러져요 | ينكسر (부러지다) | break, snap (부러지다) | 이 연필은 잘 부러져요. | هذا القلم ينكسر بسهولة. | This pencil breaks easily. | ✏️
+부어요 | يتورّم (붓다) | swell up (붓다) | 오래 서 있으면 다리가 부어요. | تتورّم الساقان من الوقوف طويلًا. | If you stand for long your legs swell up. | 🦵
+조심해요 | ينتبه، يحذر (조심하다) | be careful (조심하다) | 비가 오면 운전할 때 조심해요. | أنتبه عند القيادة إذا أمطرت. | When it rains I'm careful driving. | ⚠️
+피 | دم | blood | 손가락에서 피가 나요. | يسيل الدم من إصبعي. | My finger is bleeding. | 🩸
+상처 | جرح | wound, cut | 상처를 깨끗한 물로 씻었어요. | غسلت الجرح بماء نظيف. | I washed the cut with clean water. | 🩹
+사고 | حادث | accident | 어제 이 길에서 사고가 났어요. | وقع حادث في هذا الشارع أمس. | There was an accident on this road yesterday. | 🚧
+응급실 | قسم الطوارئ | emergency room | 응급실은 1층에 있어요. | قسم الطوارئ في الطابق الأرضي. | The emergency room is on the ground floor. | 🏥
+구급차 | سيارة إسعاف | ambulance | 구급차가 5분 후에 왔어요. | وصلت سيارة الإسعاف بعد خمس دقائق. | The ambulance came after five minutes. | 🚑
+붕대 | ضمادة، شاش | bandage | 간호사가 팔에 붕대를 감았어요. | لفّت الممرّضة ضمادة على ذراعي. | The nurse put a bandage on my arm. | 🧻
+연고 | مرهم | ointment | 상처에 연고를 바르세요. | ضع المرهم على الجرح. | Put some ointment on the cut. | 🧴
+* 축구를 할 때 {넘어졌어요}. | وقعت وأنا ألعب كرة القدم. | I fell over while playing football.
+* 다리가 {부러져서} 한 달 동안 못 걸었어요. | انكسرت ساقي فلم أمشِ شهرًا. | I broke my leg and couldn't walk for a month.
+* {사고}가 나면 119에 전화하세요. | اتصل برقم 119 إذا وقع حادث. | If there is an accident, ring 119.
+* 길이 미끄러우니까 {조심하세요}. | انتبه فالطريق زلق. | Be careful, the road is slippery.
+* {상처}가 깊어서 병원에 갔어요. | كان الجرح عميقًا فذهبت إلى المستشفى. | The cut was deep, so I went to hospital.
+* 발목이 {부었어요}. 얼음이 필요해요. | تورّم كاحلي. أحتاج إلى ثلج. | My ankle is swollen. I need some ice.
+
+@lesson S1 | 어떻게 다쳤어요? | كيف أُصبت؟ | How did you hurt yourself?
+intro | نشرح كيف وقعت الإصابة، ونطلب المساعدة، ونفهم أسئلة الطبيب. | We explain how an injury happened, ask for help and understand the doctor's questions.
+sum | نقول: 넘어져서 다리를 다쳤어요. وفي الطوارئ نتصل بـ 119 ونقول أين نحن. | We say 넘어져서 다리를 다쳤어요. In an emergency we ring 119 and say where we are.
+# 넘어져서 다쳤어요 | وقعت فأُصبت | I fell and got hurt
+rule | العضو المصاب مع 을/를: 다리를 다쳤어요، 손을 다쳤어요. | The part of the body takes 을/를: 다리를 다쳤어요, 손을 다쳤어요.
+rule | السبب مع -아서/어서: 넘어져서 다쳤어요 (وقعت فأُصبت). | The cause takes -아서/어서: 넘어져서 다쳤어요 (I fell and got hurt).
+rule | يسأل الطبيب: 어디를 다쳤어요? 언제부터 아팠어요? | The doctor asks: 어디를 다쳤어요? 언제부터 아팠어요?
+- 어디를 다쳤어요? | أين أُصبت؟ | Where are you hurt?
+- 발목을 다쳤어요. | أُصبت في كاحلي. | I've hurt my ankle.
+- 계단에서 넘어졌어요. | وقعت على الدرج. | I fell on the stairs.
+- 칼에 손을 베었어요. | جرحت يدي بالسكين. | I cut my hand on a knife.
+- 뜨거운 물에 데었어요. | احترقت بماء ساخن. | I burnt myself with hot water.
+> 계단에서 넘어져서 발목을 다쳤어요. | وقعت على الدرج فأُصبت في كاحلي. | I fell on the stairs and hurt my ankle.
+> 요리할 때 칼에 손을 베었어요. | جرحت يدي بالسكين وأنا أطبخ. | I cut my hand with a knife while cooking.
+? 계단에서 넘어져서 다리___ 다쳤어요. | 를 / 에 / 로 | العضو المصاب: 를 다치다. | The part that is hurt: 를 다치다.
+? 얼음 위에서 ___ 팔을 다쳤어요. | 넘어져서 / 넘어지면 / 넘어질 | السبب: 넘어져서. | The cause: 넘어져서.
+? – ___를 다쳤어요? – 무릎을 다쳤어요. | 어디 / 언제 / 누구 | الجواب عضو من الجسم: 어디. | The answer is a part of the body: 어디.
+? 요리할 때 ___에 손을 베었어요. | 칼 / 물 / 우산 | الجرح من السكين: 칼에 베다. | A cut from a knife: 칼에 베다.
+? 뜨거운 커피에 손을 ___. | 데었어요 / 베었어요 / 씻었어요 | الحرق بشيء ساخن: 데다. | A burn from something hot: 데다.
+? – 언제부터 아팠어요? – ___부터요. | 어제저녁 / 계단 / 발목 | السؤال عن الوقت. | The question is about time.
+# 도와주세요! | ساعدوني! | Help!
+rule | رقم الإسعاف والإطفاء في كوريا 119: 119에 전화해 주세요. | The number for ambulances and fire in Korea is 119: 119에 전화해 주세요.
+rule | نقول أين نحن وماذا حدث: 여기는 시청역이에요. 사람이 쓰러졌어요. | Say where you are and what happened: 여기는 시청역이에요. 사람이 쓰러졌어요.
+rule | نطمئن على المصاب: 괜찮으세요? 많이 아프세요? | Ask the person: 괜찮으세요? 많이 아프세요?
+- 도와주세요! | ساعدوني! | Help!
+- 119에 전화해 주세요. | اتصلوا بـ 119 من فضلكم. | Please ring 119.
+- 사람이 쓰러졌어요. | سقط شخص مغشيًّا عليه. | Someone has collapsed.
+- 괜찮으세요? | هل أنت بخير؟ | Are you all right?
+- 움직이지 마세요. | لا تتحرك. | Don't move.
+> 여기 사람이 다쳤으니까 빨리 와 주세요. | هنا شخص مصاب، فتعالوا بسرعة من فضلكم. | Someone is hurt here, so please come quickly.
+> 구급차가 곧 올 거예요. | ستصل سيارة الإسعاف قريبًا. | The ambulance will be here soon.
+? 큰 사고가 났어요. ___에 전화해 주세요. | 119 / 3층 / 연고 | رقم الإسعاف 119. | The ambulance number is 119.
+? 사람이 많이 다쳤어요. ___를 불러 주세요. | 구급차 / 택배 / 붕대 | نطلب سيارة إسعاف. | We call an ambulance.
+? – ___? – 네, 괜찮아요. 고마워요. | 괜찮으세요 / 안녕히 가세요 / 얼마예요 | نطمئن على المصاب: 괜찮으세요? | We ask the person: 괜찮으세요?
+? 다리가 부러졌을 때는 움직이지 ___. | 마세요 / 주세요 / 싶어요 | النهي: -지 마세요. | “Don't”: -지 마세요.
+? 밤에 갑자기 많이 아프면 ___에 가세요. | 응급실 / 놀이터 / 세탁소 | الليل والألم الشديد: الطوارئ. | At night and in great pain: the emergency room.
+? – 지금 어디 계세요? – 여기는 ___이에요. | 시청역 / 구급차 / 다섯 명 | يسألون عن المكان. | They ask about the place.
+
+@words W2 | اللياقة والعادات الصحية | Fitness and healthy habits
+헬스장 | نادٍ رياضي | gym | 퇴근하고 헬스장에 가요. | أذهب إلى النادي الرياضي بعد العمل. | I go to the gym after work. | 🏋️
+스트레칭 | تمارين التمدّد | stretching | 아침마다 스트레칭을 해요. | أتمدّد كل صباح. | I stretch every morning. | 🤸
+산책로 | ممشى للتنزّه | walking path | 강 옆에 예쁜 산책로가 있어요. | بجانب النهر ممشى جميل. | There is a pretty walking path by the river. | 🚶
+줄넘기 | نطّ الحبل | skipping (with a rope) | 동생이 밖에서 줄넘기를 해요. | أخي ينطّ الحبل في الخارج. | My brother is skipping outside. | 🪢
+땀 | عرق | sweat | 운동하면 땀이 많이 나요. | أتعرّق كثيرًا إذا تمرّنت. | I sweat a lot when I exercise. | 💦
+근육 | عضلة، عضلات | muscle | 어제 운동해서 근육이 아파요. | عضلاتي تؤلمني لأنني تمرّنت أمس. | My muscles ache because I exercised yesterday. | 💪
+체력 | لياقة بدنية، قدرة على التحمّل | stamina, fitness | 저는 체력이 약해서 금방 피곤해요. | لياقتي ضعيفة فأتعب بسرعة. | My stamina is poor, so I soon get tired. | 🪫
+힘 | قوة، طاقة | strength, energy | 푹 자면 다시 힘이 나요. | إذا نمت جيدًا عادت إليّ قوتي. | After a good sleep I have energy again. | 🔋
+규칙적으로 | بانتظام | regularly | 규칙적으로 먹고 자는 것이 중요해요. | الأكل والنوم بانتظام مهمّان. | It's important to eat and sleep regularly. | 📅
+꾸준히 | باستمرار، بلا انقطاع | steadily, without giving up | 꾸준히 운동하면 건강에 좋아요. | التمرّن باستمرار مفيد للصحة. | Exercising steadily is good for your health. | 📈
+충분히 | بما يكفي | enough, sufficiently | 매일 물을 충분히 마셔요. | أشرب ما يكفي من الماء كل يوم. | I drink enough water every day. | 🥤
+뛰어요 | يركض، يقفز (뛰다) | run, jump (뛰다) | 아이들이 공원에서 뛰어요. | يركض الأطفال في الحديقة. | The children are running in the park. | 🏞️
+* 저녁마다 {산책로}에서 30분 걸어요. | أمشي نصف ساعة في الممشى كل مساء. | I walk on the path for thirty minutes every evening.
+* 지하철역까지 {뛰어서} 땀이 났어요. | ركضت إلى محطة المترو فتعرّقت. | I ran to the subway station and got sweaty.
+* 피곤하면 집에서 {충분히} 쉬세요. | استرح بما يكفي في البيت إذا كنت متعبًا. | If you're tired, get enough rest at home.
+* 운동 전에 {스트레칭}을 꼭 하세요. | لا تنسَ التمدّد قبل الرياضة. | Be sure to stretch before exercise.
+* 외국어는 {꾸준히} 공부해야 해요. | يجب أن ندرس اللغة الأجنبية باستمرار. | You have to study a foreign language steadily.
+* 매일 수영을 해서 {체력}이 아주 좋아요. | لياقتي ممتازة لأنني أسبح كل يوم. | I swim every day, so I am very fit.
+
+@lesson G1 | -는 게 좋아요 | من الأفضل أن | You'd better…
+intro | ننصح بلطف: «من الأفضل أن ترتاح». نبني النصيحة من الفعل + 는 게 좋아요. | We give gentle advice: “You'd better rest”. It is built from the verb + 는 게 좋아요.
+sum | النصيحة: 쉬는 게 좋아요. والنصيحة بالترك: 뛰지 않는 게 좋아요. والاقتراح: 병원에 가는 게 어때요? | Advice: 쉬는 게 좋아요. Advice not to: 뛰지 않는 게 좋아요. A suggestion: 병원에 가는 게 어때요?
+# 쉬는 게 좋아요 | من الأفضل أن ترتاح | You'd better rest
+rule | جذر الفعل + 는 게 좋아요: 쉬는 게 좋아요، 먹는 게 좋아요. | Verb stem + 는 게 좋아요: 쉬는 게 좋아요, 먹는 게 좋아요.
+rule | كلمة 게 اختصار 것이، فالمعنى الحرفي «الراحة جيدة». | 게 is short for 것이, so word for word it is “resting is good”.
+rule | تسقط ㄹ من الجذر: 만들다 تعطي 만드는 게 좋아요. | A stem loses its ㄹ: 만들다 gives 만드는 게 좋아요.
+- 집에서 쉬는 게 좋아요. | من الأفضل أن ترتاح في البيت. | You'd better rest at home.
+- 병원에 가는 게 좋아요. | من الأفضل أن تذهب إلى المستشفى. | You'd better go to the hospital.
+- 물을 많이 마시는 게 좋아요. | من الأفضل أن تشرب ماء كثيرًا. | It's best to drink a lot of water.
+- 천천히 먹는 게 좋아요. | من الأفضل أن نأكل ببطء. | It's better to eat slowly.
+> 감기에 걸리면 푹 쉬는 게 좋아요. | من الأفضل أن ترتاح جيدًا إذا أصابك الزكام. | If you have a cold, it's best to rest well.
+> 운동 전에 스트레칭을 하는 게 좋아요. | من الأفضل أن تتمدّد قبل الرياضة. | It's best to stretch before exercise.
+? 많이 아프면 병원에 ___ 게 좋아요. | 가는 / 간 / 가고 | جذر الفعل + 는 게: 가는 게. | Verb stem + 는 게: 가는 게.
+? 아침을 꼭 ___ 게 좋아요. | 먹는 / 먹 / 먹으면 | 먹 + 는 게. | 먹 + 는 게.
+? 음식을 직접 ___ 게 좋아요. | 만드는 / 만들는 / 만들어 | تسقط ㄹ: 만드는. | ㄹ drops: 만드는.
+? 목이 아파요. 따뜻한 차를 마시는 ___ 좋아요. | 게 / 때 / 지 | 게 = 것이. | 게 = 것이.
+? 내일 시험이 있으니까 일찍 ___ 게 좋아요. | 자는 / 자서 / 잤는 | 자 + 는 게. | 자 + 는 게.
+? 이가 아파요. ___에 가는 게 좋아요. | 치과 / 우체국 / 놀이터 | ألم الأسنان: طبيب الأسنان. | Toothache: the dentist's.
+# 무리하지 않는 게 좋아요 | الأفضل ألا تُجهد نفسك | Better not overdo it
+rule | النصيحة بالترك: جذر + 지 않는 게 좋아요: 뛰지 않는 게 좋아요. | Advice against something: stem + 지 않는 게 좋아요: 뛰지 않는 게 좋아요.
+rule | والصيغة القصيرة 안: 안 뛰는 게 좋아요. | The short form with 안: 안 뛰는 게 좋아요.
+rule | لنقترح: -는 게 어때요?: 택시를 타는 게 어때요? | To suggest: -는 게 어때요?: 택시를 타는 게 어때요?
+- 무리하지 않는 게 좋아요. | الأفضل ألا تُجهد نفسك. | Better not overdo it.
+- 늦게 자지 않는 게 좋아요. | الأفضل ألا تسهر. | Better not go to bed late.
+- 좀 쉬는 게 어때요? | ما رأيك أن ترتاح قليلًا؟ | How about a little rest?
+- 약을 먹는 게 어때요? | ما رأيك أن تأخذ دواء؟ | How about taking some medicine?
+> 다리가 아프면 뛰지 않는 게 좋아요. | الأفضل ألا تركض إذا كانت ساقك تؤلمك. | If your leg hurts, you'd better not run.
+> 피곤하면 조금 쉬는 게 어때요? | ما رأيك أن ترتاح قليلًا إذا كنت متعبًا؟ | If you're tired, how about a little rest?
+? 발목을 다쳤어요. 오늘은 ___ 게 좋아요. | 뛰지 않는 / 많이 뛰는 / 오래 걷는 | الكاحل مصاب، فالأفضل ألا نركض. | The ankle is hurt, so better not run.
+? 밤에 커피를 마시___ 않는 게 좋아요. | 지 / 고 / 는 | النفي: -지 않는. | The negative: -지 않는.
+? 머리가 아파요? 약을 먹는 게 ___? | 어때요 / 언제예요 / 누구예요 | نقترح: -는 게 어때요? | To suggest: -는 게 어때요?
+? 밤에 잠이 안 와요. 저녁에 커피를 ___ 게 좋아요. | 안 마시는 / 많이 마시는 / 더 마시는 | القهوة تمنع النوم. | Coffee keeps you awake.
+? 비가 많이 와요. 택시를 ___ 게 어때요? | 타는 / 탄 / 타면 | جذر + 는 게 어때요: 타는. | Stem + 는 게 어때요: 타는.
+? 상처가 있으니까 수영하지 ___ 게 좋아요. | 않는 / 안 / 못 | -지 않는 게 좋아요. | -지 않는 게 좋아요.
+
+@lesson G2 | -기 시작하다·쉽다·어렵다 | يبدأ، يسهل، يصعب | Begin, easy, hard
+intro | النهاية -기 تجعل الفعل اسمًا مثل المصدر في العربية. نستعملها مع «بدأ» و«سهل» و«صعب». | The ending -기 turns a verb into a noun, like English “-ing”. We use it with “begin”, “easy” and “hard”.
+sum | 비가 오기 시작했어요 (بدأ المطر)، 읽기 쉬워요 (سهل القراءة)، 읽기 어려워요 (صعب القراءة). | 비가 오기 시작했어요 (it began to rain), 읽기 쉬워요 (easy to read), 읽기 어려워요 (hard to read).
+# 뛰기 시작했어요 | بدأ يركض | Started to run
+rule | جذر الفعل + 기 시작하다: 뛰기 시작했어요 (بدأت أركض). لا يتغيّر الجذر. | Verb stem + 기 시작하다: 뛰기 시작했어요 (I started running). The stem never changes.
+rule | الزمن على 시작하다 وحدها: 오기 시작해요، 오기 시작했어요. | Only 시작하다 shows the time: 오기 시작해요, 오기 시작했어요.
+rule | مع الاسم نقول 을/를 시작하다: 운동을 시작했어요. | With a noun: 을/를 시작하다: 운동을 시작했어요.
+- 비가 오기 시작했어요. | بدأ المطر ينزل. | It started to rain.
+- 요가를 배우기 시작했어요. | بدأت أتعلّم اليوغا. | I started learning yoga.
+- 아기가 걷기 시작했어요. | بدأ الطفل يمشي. | The baby has started walking.
+- 배가 아프기 시작했어요. | بدأ بطني يؤلمني. | My stomach started to hurt.
+> 지난달부터 매일 걷기 시작했어요. | بدأت أمشي كل يوم منذ الشهر الماضي. | Last month I started walking every day.
+> 갑자기 비가 오기 시작했어요. | بدأ المطر فجأة. | Suddenly it started to rain.
+? 갑자기 눈이 ___ 시작했어요. | 오기 / 오는 / 와서 | جذر + 기 시작하다. | Stem + 기 시작하다.
+? 작년부터 한국어를 배우기 ___. | 시작했어요 / 시작할 거예요 / 시작하세요 | «منذ العام الماضي»: ماضٍ. | “Since last year”: past.
+? 저는 어제부터 책을 ___ 시작했어요. | 읽기 / 읽는 / 읽어 | 읽 + 기. | 읽 + 기.
+? 아기가 어제 처음 ___ 시작했어요. | 걷기 / 걸기 / 걸어 | الجذر لا يتغيّر قبل 기: 걷기. | The stem stays the same before 기: 걷기.
+? 지난주부터 운동___ 시작했어요. | 을 / 에 / 이 | الاسم مع 을/를 시작하다. | A noun takes 을/를 시작하다.
+? 영화가 슬퍼서 언니가 ___ 시작했어요. | 울기 / 웃으면 / 울어서 | جذر + 기: 울기. | Stem + 기: 울기.
+# 읽기 쉬워요, 읽기 어려워요 | سهل، صعب | Easy to, hard to
+rule | «سهل أن» = -기 쉽다: 이 책은 읽기 쉬워요. | “Easy to” = -기 쉽다: 이 책은 읽기 쉬워요.
+rule | «صعب أن» = -기 어렵다، و«متعب أن» = -기 힘들다: 일어나기 힘들어요. | “Hard to” = -기 어렵다; when it costs effort, -기 힘들다: 일어나기 힘들어요.
+rule | وتعني -기 쉽다 أيضًا «يحدث كثيرًا»: 겨울에는 감기에 걸리기 쉬워요. | -기 쉽다 also means “it easily happens”: 겨울에는 감기에 걸리기 쉬워요.
+- 읽기 쉬워요. | سهل القراءة. | It's easy to read.
+- 찾기 어려워요. | صعب أن نجده. | It's hard to find.
+- 일어나기 힘들어요. | الاستيقاظ متعب. | It's hard to get up.
+- 넘어지기 쉬워요. | من السهل أن نقع. | It's easy to fall.
+- 쓰기 편해요. | مريح في الاستعمال. | It's handy to use.
+> 겨울 아침에는 일찍 일어나기 힘들어요. | من الصعب الاستيقاظ مبكرًا في صباح الشتاء. | On winter mornings it's hard to get up early.
+> 이 앱은 쓰기 정말 편해요. | هذا التطبيق سهل الاستعمال حقًا. | This app is really handy to use.
+? 이 책은 글자가 커서 ___ 쉬워요. | 읽기 / 읽는 / 읽으면 | جذر + 기 쉽다. | Stem + 기 쉽다.
+? 글씨가 너무 작아서 읽기 ___. | 어려워요 / 쉬워요 / 편해요 | الخط الصغير صعب القراءة. | Small writing is hard to read.
+? 눈이 오면 길에서 ___ 쉬워요. 조심하세요. | 넘어지기 / 넘어져서 / 넘어진 | «يحدث كثيرًا»: -기 쉽다. | “It easily happens”: -기 쉽다.
+? 길이 복잡해서 집을 ___ 어려워요. | 찾기 / 찾은 / 찾아 | 찾 + 기 어렵다. | 찾 + 기 어렵다.
+? 이 신발은 가벼워서 걷기 ___. | 편해요 / 힘들어요 / 어려워요 | الحذاء الخفيف مريح. | Light shoes are comfortable.
+? 어제 늦게 자서 아침에 일어나기 ___. | 힘들었어요 / 쉬웠어요 / 편했어요 | السهر يجعل الاستيقاظ صعبًا. | After a late night it is hard to get up.
+
+@lesson R1 | 옥탑방의 화분 4: 초록 잎 | أصيص على السطح (4): ورقة خضراء | The flowerpot on the rooftop (4): A green shoot
+intro | تحت الأصيص مكتوب: «تتفتّح الزهرة في آذار». جاء الشتاء، والدرج إلى السطح مغطّى بالجليد. | Under the pot it says “It flowers in March”. Winter has come, and the stairs to the roof are icy.
+sum | ظهرت ورقة خضراء صغيرة: الأصيص حيّ! تعلّمنا الجذور 운 و 동 و 건 و 강. | A small green shoot has come up: the pot is alive! We learned the roots 운, 동, 건 and 강.
+# 초록 잎 | ورقة خضراء | A green shoot
+rule | لاحظ -기 시작했어요 و -는 게 좋아요 في النص. | Notice -기 시작했어요 and -는 게 좋아요 in the text.
+- 얼음 | جليد، ثلج | ice
+- 미끄러졌어요. | انزلقتْ. | She slipped.
+- 잎 | ورقة نبات | leaf
+- 깜짝 놀랐어요. | تفاجأتْ كثيرًا. | She was very surprised.
+> 12월이에요. 밤새 눈이 와서 계단이 얼었어요. | نحن في كانون الأول. نزل الثلج طوال الليل فتجمّد الدرج. | It is December. It snowed all night, and the stairs are frozen.
+> 셀마는 학교에 가는 길에 얼음에 미끄러져서 넘어졌어요. 발목이 붓기 시작했어요. | كانت سلمى ذاهبة إلى الجامعة فانزلقت على الجليد، وبدأ كاحلها يتورّم. | On her way to school Selma slipped on the ice and fell. Her ankle began to swell.
+> 지은 씨가 병원에 같이 가 줬어요. 의사가 말했어요. “일주일 동안 걷지 않는 게 좋아요.” | رافقتها جيئون إلى المستشفى. قال الطبيب: «الأفضل ألا تمشي أسبوعًا.» | Jieun went to hospital with her. The doctor said, “Better not walk for a week.”
+> 셀마는 집에서 쉬었어요. 심심해서 화분을 방 안으로 옮겼어요. | ارتاحت سلمى في البيت، ومن الملل أدخلت الأصيص إلى الغرفة. | Selma rested at home. She was bored, so she moved the pot inside.
+> 5일 후 아침, 셀마는 깜짝 놀랐어요. 마른 흙에서 작은 초록 잎이 나왔어요! | بعد خمسة أيام تفاجأت صباحًا: خرجت من التراب ورقة خضراء صغيرة! | Five days later she got a surprise. A small green leaf had come up from the dry earth!
+> 셀마는 전화번호를 찾아야 해요. 이 소식을 할아버지께 꼭 알리고 싶어요. | يجب أن تجد سلمى رقم الهاتف، فهي تريد أن تخبر الرجل المسنّ بهذا الخبر. | Selma must find that phone number. She really wants to tell the old man the news.
+? 계단이 ___ 셀마가 넘어졌어요. | 얼어서 / 좁아서 / 어두워서 | الجليد هو السبب. | The ice is the reason.
+? 셀마는 ___을 다쳤어요. | 발목 / 손 / 팔 | كاحلها تورّم. | Her ankle swelled.
+? 의사: “일주일 동안 ___ 게 좋아요.” | 걷지 않는 / 많이 걷는 / 운동하는 | نصحها ألا تمشي. | He advised her not to walk.
+? ___ 씨가 병원에 같이 갔어요. | 지은 / 하준 / 민수 | جيئون رافقتها. | Jieun went with her.
+? 셀마는 화분을 ___으로 옮겼어요. | 방 안 / 옥상 / 병원 | أدخلته إلى الغرفة. | She moved it into her room.
+? 화분에서 작은 ___이 나왔어요. | 초록 잎 / 빨간 꽃 / 물 | ورقة خضراء صغيرة. | A small green leaf.
+# 말의 뿌리: 운·동·건·강 | جذور الكلمات | Word roots
+rule | كلمة 운동 (رياضة) من مقطعين معناهما الحركة: 운 و 동. | 운동 (exercise) is made of two syllables that both mean moving: 운 and 동.
+rule | انتبه للمتشابه: 동 هنا «حركة» لا «طفل» كما في 동화، و 강 «قوي» غير 강 في كلمة 건강. | Mind the look-alikes: this 동 is “movement”, not the “child” of 동화, and 강 “strong” is not the 강 of 건강.
+= 운 | تحريك، نقل: 운동، 운전 | moving something: 운동, 운전
+= 동 | حركة: 동작، 자동 | movement: 동작, 자동
+= 건 | صحة وقوة: 건강، 보건실 | healthy: 건강, 보건실
+= 강 | قوي: 강하다، 강풍 (ريح شديدة) | strong: 강하다, 강풍 (strong wind)
+- 운전면허 | رخصة قيادة | driving licence
+- 자동문 | باب آلي | automatic door
+- 보건실 | غرفة الصحة في المدرسة | school nurse's room
+- 강한 바람 | ريح قوية | a strong wind
+> 저는 작년에 운전면허를 땄어요. | حصلت على رخصة القيادة العام الماضي. | I got my driving licence last year.
+> 수업 시간에 머리가 아파서 보건실에 갔어요. | آلمني رأسي في الدرس فذهبت إلى غرفة الصحة. | I had a headache in class and went to the nurse's room.
+? 이 문은 ___이에요. 앞에 서면 열려요. | 자동문 / 운동장 / 보건실 | يُفتح وحده: 자동문. | It opens by itself: 자동문.
+? 차를 운전하고 싶으면 ___가 필요해요. | 운전면허 / 운동화 / 자동문 | للقيادة رخصة: 운전면허. | To drive you need a licence: 운전면허.
+? 학교에서 다치면 ___에 가세요. | 보건실 / 운동장 / 교실 | غرفة الصحة: 보건실. | The nurse's room: 보건실.
+? ___ 바람이 불어서 나무가 쓰러졌어요. | 강한 / 약한 / 건강한 | ريح قوية: 강한 바람. | A strong wind: 강한 바람.
+? – “운동, 자동”의 “동”은 무슨 뜻이에요? – ‘___’. | 움직이다 / 아이 / 겨울 | 동 = حركة. | 동 = movement.
+? 매일 걷고 푹 자면 ___에 좋아요. | 건강 / 운전 / 사고 | المشي والنوم مفيدان للصحة. | Walking and sleep are good for the health.
+
+@lesson Q1 | 22과 복습 | مراجعة الوحدة 22 | Review: unit 22
+intro | نراجع الإصابات والرياضة والنصيحة و -기 시작하다. | We review injuries, sport, advice and -기 시작하다.
+sum | راجعنا الوحدة 22. التالي: الشغل والمكتب والهاتف، والتمهيد للكلام بـ -는데. | Unit 22 reviewed. Next: work, the office and the phone, and setting the scene with -는데.
+words
+# 건강하게 살아요 | نعيش بصحة | Living healthily
+rule | النصيحة: -는 게 좋아요. والنصيحة بالترك: -지 않는 게 좋아요. | Advice: -는 게 좋아요. Advice against: -지 않는 게 좋아요.
+rule | مع -기: 뛰기 시작했어요، 읽기 쉬워요، 찾기 어려워요. | With -기: 뛰기 시작했어요, 읽기 쉬워요, 찾기 어려워요.
+- 규칙적으로 자는 게 좋아요. | الأفضل أن تنام بانتظام. | It's best to sleep regularly.
+- 달리기를 시작했어요. | بدأت الجري. | I've taken up running.
+- 넘어지기 쉬우니까 조심하세요. | انتبه، فالوقوع سهل هنا. | Be careful, it's easy to fall here.
+- 계속하기 힘들어요. | يصعب أن أستمر. | It's hard to keep going.
+> 운동을 꾸준히 하기 어려워요. | من الصعب أن أواظب على الرياضة. | It's hard to exercise steadily.
+> 상처에 연고를 바르는 게 좋아요. | الأفضل أن تضع مرهمًا على الجرح. | You'd better put some ointment on the cut.
+? 발목이 부었어요. 집에서 ___ 게 좋아요. | 쉬는 / 뛰는 / 쉰 | نصيحة للمصاب: 쉬는 게 좋아요. | Advice for someone hurt: 쉬는 게 좋아요.
+? 손가락에서 ___가 나요. 붕대 있어요? | 피 / 땀 / 힘 | الضمادة للجرح: 피가 나다. | A bandage is for bleeding: 피가 나다.
+? 지난달부터 헬스장에 ___ 시작했어요. | 다니기 / 다니는 / 다녀서 | جذر + 기 시작하다. | Stem + 기 시작하다.
+? 한국어 발음은 ___ 어려워요. | 배우기 / 배운 / 배우면 | «صعب التعلّم»: 배우기 어렵다. | “Hard to learn”: 배우기 어렵다.
+? 길이 얼어서 ___ 쉬워요. | 넘어지기 / 넘어지는 / 넘어져 | من السهل أن نقع: -기 쉽다. | It's easy to fall: -기 쉽다.
+? 자기 전에 커피를 마시지 ___ 게 좋아요. | 않는 / 안 / 마는 | -지 않는 게 좋아요. | -지 않는 게 좋아요.
+? 한 시간 뛰어서 ___이 많이 났어요. | 땀 / 연고 / 계단 | الركض يسبّب التعرّق: 땀이 나다. | Running makes you sweat: 땀이 나다.
+? – 어떻게 다쳤어요? – 계단에서 ___. | 넘어졌어요 / 넘어지세요 / 넘어질까요 | السؤال بالماضي والجواب كذلك. | The question is in the past, and so is the answer.

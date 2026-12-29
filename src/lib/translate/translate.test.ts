@@ -418,3 +418,25 @@ test("Japanese keeps its words, one sign long or without spaces, and loses its u
   const khmer = "ខ្ញុំ\u200bរៀន";
   assert.equal(readTranslations(JSON.stringify({ 1: khmer }), 1)[0], khmer);
 });
+
+test("Korean: a verb's dictionary form stays beside its meaning, and its words stay in a rule", () => {
+  const eats = stopWord("먹어요", "يأكل (먹다)", "eat (먹다)");
+  const asked = wordsDoc([eats], []).first;
+  assert.deepEqual([asked[0].ar, asked[0].en, asked[0].about], ["يأكل", "eat", "먹어요"]);
+  const done = new Map([[asked[0].id, "खाना"]]);
+  assert.equal(mapWords([eats], [], filledWith(done)).words[0].meaning, "खाना (먹다)");
+  assert.equal(mapWords([eats], [], filledWith(new Map())).words[0].meaning, "eat (먹다)");
+  // The brackets of the meaning itself go with it.
+  const solves = wordsDoc([stopWord("해결해요", "يحلّ (مشكلة) (해결하다)")], []).first[0];
+  assert.equal(solves.ar, "يحلّ (مشكلة)");
+
+  const rule = unit("بعد حرف ساكن: 이에요، وبعد حركة: 예요.", {
+    en: "After a consonant 이에요, after a vowel 예요.",
+  });
+  assert.equal(translationProblem(rule, "व्यंजन के बाद 이에요, स्वर के बाद 예요.", hindi), null);
+  assert.equal(translationProblem(rule, "व्यंजन के बाद 이에요, स्वर के बाद yeyo.", hindi), "words");
+  assert.equal(
+    translationProblem(rule, "辅音后用이에요，元音后用예요。", spokenLanguage("zh")!),
+    null,
+  );
+});

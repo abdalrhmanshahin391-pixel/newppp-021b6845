@@ -1,0 +1,218 @@
+@unit 36 | المشاعر والعلاقات | Feelings and relationships
+
+@words W1 | مشاعر أدقّ | Finer feelings
+속마음 | ما في القلب | one's true feelings | 하준 씨는 속마음을 잘 말하지 않아요. | لا يقول هاجون ما في قلبه بسهولة. | Hajun doesn't often say what he really feels. | 💗
+눈물 | دموع | tears | 영화가 너무 슬퍼서 눈물이 났어요. | كان الفيلم حزينًا جدًا فدمعت عيناي. | The film was so sad that I was in tears. | 😢
+서운해요 | يشعر بالعتب والحزن من قريب (서운하다) | feel hurt by someone close (서운하다) | 친구가 제 생일을 잊어버려서 서운해요. | أنا عاتب لأن صديقي نسي عيد ميلادي. | I feel hurt because my friend forgot my birthday. | 😔
+억울해요 | يشعر أنه مظلوم (억울하다) | feel wronged (억울하다) | 제가 안 했는데 혼나서 억울해요. | أشعر بالظلم لأنهم وبّخوني على ما لم أفعل. | I feel wronged: I was told off for something I didn't do. | 😤
+답답해요 | يضيق صدره (답답하다) | feel frustrated, stifled (답답하다) | 말이 통하지 않으면 정말 답답해요. | يضيق صدري حين لا نفهم بعضنا. | It's really frustrating when we can't understand each other. | 😮‍💨
+당황해요 | يرتبك (당황하다) | be flustered (당황하다) | 갑자기 질문을 받으면 저는 당황해요. | أرتبك إذا سُئلت فجأة. | I get flustered when I'm suddenly asked a question. | 😳
+설레요 | يخفق قلبه شوقًا (설레다) | have a flutter of excitement (설레다) | 여행 가기 전날에는 항상 마음이 설레요. | يخفق قلبي دائمًا في الليلة التي تسبق السفر. | My heart always flutters the day before a trip. | 💓
+뿌듯해요 | يشعر بالفخر والرضا (뿌듯하다) | feel proud and satisfied (뿌듯하다) | 숙제를 다 끝내서 마음이 뿌듯해요. | أنا فخور بنفسي لأنني أنهيت كل واجباتي. | I feel proud because I've finished all my homework. | 😌
+허전해요 | يشعر بالفراغ (허전하다) | feel empty, feel something is missing (허전하다) | 언니가 결혼해서 집이 좀 허전해요. | تزوّجت أختي فصار البيت كأنه فارغ. | The house feels a bit empty since my sister got married. | 🍂
+안심해요 | يطمئنّ (안심하다) | feel relieved (안심하다) | 제 목소리를 들으면 엄마가 안심해요. | تطمئن أمي حين تسمع صوتي. | My mum feels relieved when she hears my voice. | 🤗
+지겨워요 | يكون مملًّا لكثرة تكراره (지겹다) | be tedious, be sick of (지겹다) | 매일 똑같은 음식은 정말 지겨워요. | الطعام نفسه كل يوم مملّ حقًا. | The same food every day is really tedious. | 🥱
+망설여요 | يتردّد (망설이다) | hesitate (망설이다) | 누르는 전화하기 전에 항상 망설여요. | تتردّد نور دائمًا قبل أن تتصل. | Nur always hesitates before making a call. | 🤔
+* 오랜만에 고향 음식을 먹고 {눈물}이 났어요. | أكلت طعام بلدي بعد مدة طويلة فدمعت عيناي. | Eating food from home after so long brought tears to my eyes.
+* 길을 잃었을 때 정말 {당황했어요}. | ارتبكت جدًا حين ضللت الطريق. | I really panicked when I got lost.
+* 저는 {망설이지} 않고 바로 대답했어요. | أجبت فورًا بلا تردّد. | I answered at once, without hesitating.
+* 요르단의 따뜻한 저녁이 {그리울} 때가 있어요. | أشتاق أحيانًا إلى أمسيات الأردن الدافئة. | There are times when I miss Jordan's warm evenings.
+* 제 말을 안 믿어서 {억울했어요}. | شعرت بالظلم لأنهم لم يصدّقوني. | I felt wronged because they didn't believe me.
+* 친한 친구에게만 {속마음}을 이야기해요. | لا أحكي ما في قلبي إلا لصديق مقرّب. | I only share my true feelings with a close friend.
+
+@lesson S1 | 속마음 | نتكلم عمّا في القلب | Saying what we really feel
+intro | صديق نسي موعدنا، وأخت لم تتصل: كيف نقول إننا انزعجنا من غير أن نجرح أحدًا؟ وكيف نردّ على من يفتح لنا قلبه؟ | A friend forgot our date, a sister didn't call: how do we say that we're hurt without hurting back? And how do we answer when someone opens up to us?
+sum | نبدأ بـ 사실은 ونذكر شعورنا لا خطأ الآخر: 좀 서운했어요. ونردّ: 그랬군요. 제가 몰랐어요. | Begin with 사실은 and name your feeling, not the other's fault: 좀 서운했어요. Answer with 그랬군요. 제가 몰랐어요.
+# 사실은 좀 서운했어요 | في الحقيقة عتبتُ عليك | To be honest, I was hurt
+rule | نفتح الكلام بلطف: 사실은 = في الحقيقة: 사실은 좀 서운했어요. | Open gently with 사실은 = to be honest: 사실은 좀 서운했어요.
+rule | كلمة 좀 تخفّف الكلام، و -아서/어서 تذكر السبب: 연락이 없어서 좀 걱정했어요. | 좀 softens what you say, and -아서/어서 gives the reason: 연락이 없어서 좀 걱정했어요.
+rule | نتكلم عن شعورنا نحن: «شعرتُ بالحزن» لا «أنت سيئ». | Talk about your own feeling: “I was sad”, not “you are bad”.
+- 할 말이 있어요. | عندي كلام أقوله لك. | There's something I want to say.
+- 사실은 좀 속상했어요. | في الحقيقة تضايقت قليلًا. | To be honest, I was a bit upset.
+- 연락을 기다렸어요. | انتظرت أن تتصل. | I was waiting to hear from you.
+- 제 마음을 알아주세요. | افهم مشاعري من فضلك. | Please understand how I feel.
+- 화난 거 아니에요. | لست غاضبًا. | I'm not angry.
+> 사실은 어제 전화가 없어서 좀 서운했어요. | في الحقيقة حزنت قليلًا أمس لأنك لم تتصل. | To be honest, I was a bit hurt that you didn't call yesterday.
+> 오래 기다렸는데 연락이 없어서 걱정했어요. | انتظرت طويلًا بلا خبر منك فقلقت. | I waited a long time without any news and was worried.
+? 친구가 약속을 잊어버렸어요. “사실은 좀 ___.” | 서운했어요 / 뿌듯했어요 / 설렜어요 | عتب على صديق: 서운하다. | Hurt by a friend: 서운하다.
+? 민수 씨, 잠깐 시간 있어요? 할 ___이 있어요. | 말 / 밤 / 집 | العبارة: 할 말이 있어요. | The phrase is 할 말이 있어요.
+? 밤늦게까지 연락이 ___ 걱정했어요. | 없어서 / 없으면 / 없지만 | هذا سبب القلق: -어서. | This is the reason for worrying: -어서.
+? 화난 거 ___. 그냥 좀 피곤해요. | 아니에요 / 않아요 / 못해요 | ننفي: 화난 거 아니에요. | We deny it: 화난 거 아니에요.
+? 친구에게 마음을 부드럽게 말할 때는 “___ 좀 속상했어요.”가 좋아요. | 사실은 / 절대로 / 아무도 | نفتح الكلام بلطف: 사실은. | A gentle opening: 사실은.
+? 말하지 않으면 다른 사람은 제 마음을 ___ 못해요. | 알지 / 알고 / 알아서 | النفي: -지 못하다. | The negative pattern: -지 못하다.
+# 그랬군요, 미안해요 | فهمتك، أنا آسف | I see, I'm sorry
+rule | نُظهر أننا نسمع: 그랬군요 = آه، هكذا إذن. | Show that you're listening: 그랬군요 = I see, so that's how it was.
+rule | نتخيّل شعور الآخر بـ -았겠어요/었겠어요: 많이 놀랐겠어요. | Guess the other's feeling with -았겠어요/었겠어요: 많이 놀랐겠어요.
+rule | نعتذر ونعد: 미안해요. 다음부터는 꼭 연락할게요. | Say sorry and promise: 미안해요. 다음부터는 꼭 연락할게요.
+- 그랬군요. | هكذا إذن، فهمت. | I see.
+- 많이 속상했겠어요. | لا بدّ أنك تضايقت كثيرًا. | You must have been very upset.
+- 제가 몰랐어요. | لم أكن أعرف. | I didn't know.
+- 말해 줘서 고마워요. | شكرًا لأنك أخبرتني. | Thank you for telling me.
+- 다음부터는 조심할게요. | سأنتبه من الآن فصاعدًا. | I'll be careful from now on.
+> 솔직하게 말해 줘서 정말 고마워요. | شكرًا لك حقًا لأنك تكلمت بصراحة. | Thank you so much for being honest with me.
+> 미안해요. 다음부터는 꼭 먼저 연락할게요. | آسف. سأتصل أنا أولًا من الآن فصاعدًا. | I'm sorry. From now on I'll be the one to call first.
+? – 지갑을 잃어버렸어요. – 정말요? 많이 ___. | 놀랐겠어요 / 재미있겠어요 / 맛있었겠어요 | نتخيّل شعوره: 놀랐겠어요. | We imagine how it felt: 놀랐겠어요.
+? – 어제 많이 기다렸어요. – 미안해요. 제가 ___. | 늦었어요 / 도와줬어요 / 합격했어요 | نعتذر عن التأخّر. | We say sorry for being late.
+? 솔직하게 말해 ___ 고마워요. | 줘서 / 주러 / 주지만 | سبب الشكر: -아/어 줘서 고마워요. | The reason for thanks: -아/어 줘서 고마워요.
+? 미안해요. 다음부터는 꼭 일찍 ___. | 올게요 / 왔어요 / 오세요 | وعد منّا: -(으)ㄹ게요. | A promise of ours: -(으)ㄹ게요.
+? – 사실은 그때 많이 울었어요. – 아, ___. 저는 몰랐어요. | 그랬군요 / 어서 오세요 / 잘 먹었어요 | نُظهر أننا سمعنا: 그랬군요. | We show that we've heard: 그랬군요.
+? – 화났어요? – 아니요, 하지만 조금 ___. | 속상했어요 / 신났어요 / 즐거웠어요 | بعد «لكن» شعور حزين: 속상하다. | After “but” comes a sad feeling: 속상하다.
+
+@words W2 | الزواج والعائلة | Marriage and family
+부부 | زوجان | married couple | 저 부부는 항상 손을 잡고 걸어요. | يمشي هذان الزوجان دائمًا يدًا بيد. | That couple always walks hand in hand. | 👫
+신혼여행 | شهر العسل | honeymoon | 우리는 신혼여행으로 제주도에 갔어요. | ذهبنا في شهر العسل إلى جيجو. | We went to Jeju for our honeymoon. | 🏝️
+시댁 | بيت أهل الزوج | husband's family (home) | 지은 씨는 추석에 시댁에 가요. | تذهب جيئون في عيد تشوسوك إلى أهل زوجها. | Jieun visits her husband's family at Chuseok. | 🏡
+처가 | بيت أهل الزوجة | wife's family (home) | 형은 주말마다 처가에 들러요. | يمرّ أخي على أهل زوجته كل نهاية أسبوع. | My brother drops in on his wife's family every weekend. | 🚙
+며느리 | كنّة، زوجة الابن | daughter-in-law | 할머니는 며느리를 딸처럼 사랑하세요. | تحبّ جدتي كنّتها كأنها ابنتها. | Grandmother loves her daughter-in-law like a daughter. | 👩
+사위 | صهر، زوج الابنة | son-in-law | 아버지는 사위와 자주 낚시를 가세요. | يذهب أبي كثيرًا مع صهره لصيد السمك. | My father often goes fishing with his son-in-law. | 🎣
+맞벌이 | عمل الزوجين كليهما | both partners working | 우리 부모님은 맞벌이를 하세요. | يعمل أبي وأمي كلاهما. | Both my parents work. | 💼
+잔소리 | تكرار الملاحظات والعتاب | nagging | 엄마의 잔소리는 사랑이에요. | كثرة ملاحظات أمي نوع من الحبّ. | Mum's nagging is a kind of love. | 🗯️
+갈등 | خلاف، توتّر في العلاقة | conflict | 대화로 갈등을 풀 수 있어요. | يمكن حلّ الخلاف بالحوار. | Conflicts can be settled by talking. | 🌩️
+양보해요 | يتنازل لغيره (양보하다) | give way, let others go first (양보하다) | 버스에서 어르신께 자리를 양보해요. | أترك مقعدي في الحافلة لكبار السن. | I give up my seat to older people on the bus. | 💺
+존중해요 | يحترم (رأي غيره) (존중하다) | respect (존중하다) | 우리 가족은 서로의 의견을 존중해요. | يحترم كل واحد في عائلتنا رأي الآخر. | In our family we respect each other's opinions. | 🤝
+의지해요 | يعتمد على أحد في الشدّة (의지하다) | lean on, rely on (의지하다) | 힘들 때 저는 언니에게 의지해요. | أعتمد على أختي الكبرى في الأوقات الصعبة. | I lean on my older sister in hard times. | 🫂
+* 서로 조금씩 {양보하면} 싸울 일이 없어요. | إذا تنازل كل منّا قليلًا فلا داعي للشجار. | If we each give way a little, there's nothing to fight about.
+* {맞벌이} 부부라서 집안일을 나눠서 해요. | نحن زوجان نعمل كلانا فنتقاسم أعمال البيت. | We both work, so we share the housework.
+* 아이의 생각도 {존중해야} 해요. | يجب أن نحترم رأي الطفل أيضًا. | We should respect a child's ideas too.
+* 형은 {신혼여행}에서 찍은 사진을 보여 줬어요. | أراني أخي صورًا التقطها في شهر العسل. | My brother showed me photos from his honeymoon.
+* 아버지의 {잔소리}를 듣기 싫을 때도 있어요. | أحيانًا لا أريد سماع ملاحظات أبي المتكررة. | Sometimes I don't want to hear my father's nagging.
+* 결혼하면 {사위}도 가족이 돼요. | بعد الزواج يصير الصهر أيضًا من العائلة. | After the wedding a son-in-law becomes family too.
+
+@lesson G1 | 덕분에·때문에·탓에 | بفضل، بسبب، من جرّاء | Thanks to, because of
+intro | السبب بالكورية له لون: سبب نشكره عليه، وسبب محايد أو مزعج، وسبب نلومه. اختيار الكلمة يقول للسامع كيف نشعر. | In Korean a cause has a colour: one we are grateful for, one that is neutral or a nuisance, and one we blame. The word you choose tells people how you feel about it.
+sum | نشكر: 선생님 덕분에. نذكر السبب: 비 때문에. نلوم: 더운 날씨 탓에. | Thanks: 선생님 덕분에. A plain cause: 비 때문에. Blame: 더운 날씨 탓에.
+# 선생님 덕분에 | بفضل أستاذي | Thanks to my teacher
+rule | الاسم + 덕분에 = بفضل، والنتيجة جيدة: 선생님 덕분에 합격했어요. | Noun + 덕분에 = thanks to, with a good result: 선생님 덕분에 합격했어요.
+rule | الفعل + -(으)ㄴ 덕분에: 도와주신 덕분에 잘 끝났어요. | Verb + -(으)ㄴ 덕분에: 도와주신 덕분에 잘 끝났어요.
+rule | نردّ على السؤال عن الحال بأدب: 덕분에 잘 지내요. | A polite answer to “how are you?”: 덕분에 잘 지내요.
+- 친구 덕분에 | بفضل صديقي | thanks to my friend
+- 도와준 덕분에 | بفضل مساعدتك | thanks to your help
+- 덕분에 잘 지내요. | أنا بخير، شكرًا لك. | I'm fine, thank you.
+- 덕분에 재미있었어요. | استمتعت بفضلك. | I had a good time thanks to you.
+- 다 부모님 덕분이에요. | الفضل كله لوالديّ. | It's all thanks to my parents.
+> 유진 씨 덕분에 한국어가 많이 늘었어요. | تحسّنت كوريتي كثيرًا بفضل يوجين. | My Korean has improved a lot thanks to Yujin.
+> 미리 준비한 덕분에 시험을 잘 봤어요. | كان امتحاني جيدًا بفضل استعدادي المبكر. | The exam went well because I had prepared early.
+? 선생님 ___ 한국어를 좋아하게 됐어요. 감사합니다. | 덕분에 / 탓에 / 대신에 | سبب نشكره عليه: 덕분에. | A cause we're grateful for: 덕분에.
+? 열심히 연습___ 덕분에 대회에서 1등을 했어요. | 한 / 해 / 하고 | الفعل قبل 덕분에: -(으)ㄴ. | The verb before 덕분에: -(으)ㄴ.
+? – 요즘 어떻게 지내세요? – ___ 잘 지내요. | 덕분에 / 탓에 / 바람에 | ردّ مؤدّب: 덕분에 잘 지내요. | A polite answer: 덕분에 잘 지내요.
+? 친구가 길을 가르쳐 준 덕분에 ___. | 빨리 도착했어요 / 길을 잃었어요 / 늦었어요 | بعد 덕분에 نتيجة جيدة. | A good result follows 덕분에.
+? 제가 합격한 것은 다 어머니 ___. 정말 고마워요. | 덕분이에요 / 탓이에요 / 잔소리예요 | الفضل لأمي: 덕분이에요. | The thanks go to my mother: 덕분이에요.
+? 큰 우산___ 덕분에 옷이 젖지 않았어요. | 을 쓴 / 이 없는 / 을 잃어버린 | المظلّة هي التي حمتنا. | It was the umbrella that kept us dry.
+# 비 때문에, 더위 탓에 | بسبب المطر والحرّ | Because of rain and heat
+rule | الاسم + 때문에 = بسبب، سبب محايد أو سيئ: 비 때문에 늦었어요. | Noun + 때문에 = because of, neutral or bad: 비 때문에 늦었어요.
+rule | 탓에 = سبب نلومه، والنتيجة سيئة دائمًا: 더운 날씨 탓에 잠을 못 잤어요. | 탓에 = the cause we blame, always with a bad result: 더운 날씨 탓에 잠을 못 잤어요.
+rule | مع الفعل: 급하게 먹은 탓에 배가 아파요. واللوم على أحد: 남의 탓을 하다. | With a verb: 급하게 먹은 탓에 배가 아파요. To blame others: 남의 탓을 하다.
+- 눈 때문에 | بسبب الثلج | because of the snow
+- 제 실수 때문에 | بسبب خطئي | because of my mistake
+- 나쁜 날씨 탓에 | من جرّاء الطقس السيئ | owing to the bad weather
+- 늦게 잔 탓에 | لأنني نمت متأخرًا | through going to bed late
+- 남의 탓을 하지 마세요. | لا تَلُم الآخرين. | Don't blame others.
+> 시끄러운 음악 때문에 잠을 못 잤어요. | لم أستطع النوم بسبب الموسيقى الصاخبة. | I couldn't sleep because of the loud music.
+> 어제 늦게 잔 탓에 수업 시간에 졸았어요. | غفوت في الدرس لأنني نمت متأخرًا أمس. | I dozed off in class because I went to bed late.
+? 감기 ___ 학교에 못 갔어요. | 때문에 / 덕분에 / 위해서 | سبب نتيجته سيئة: 때문에. | A cause with a bad result: 때문에.
+? 비가 너무 많이 온 ___ 경기가 취소됐어요. | 탓에 / 덕분에 / 대로 | نلوم المطر: 탓에. | We blame the rain: 탓에.
+? 급하게 ___ 탓에 배가 아파요. | 먹은 / 먹어 / 먹고 | الفعل قبل 탓에: -(으)ㄴ. | The verb before 탓에: -(으)ㄴ.
+? 음식을 짜게 먹은 탓에 ___. | 계속 목이 말랐어요 / 건강해졌어요 / 기분이 좋았어요 | بعد 탓에 نتيجة سيئة. | A bad result follows 탓에.
+? 자기 실수인데 항상 남의 ___을 하는 사람이 있어요. | 탓 / 때문 / 덕분 | يلوم غيره: 남의 탓을 하다. | To blame others: 남의 탓을 하다.
+? 길이 막히는 것은 눈 ___이에요. | 때문 / 덕분 / 대신 | سبب محايد أو سيئ: 때문이에요. | A plain or bad cause: 때문이에요.
+
+@lesson G2 | -느라고·-는 바람에 | انشغلت بكذا، وفجأة حدث كذا | Busy doing, and all of a sudden
+intro | نهايتان للاعتذار اليومي: كنتُ مشغولًا بشيء فلم أفعل الآخر، أو حدث شيء مفاجئ أفسد الخطة. | Two endings for everyday excuses: I was busy with one thing and so missed another, or something sudden spoilt the plan.
+sum | انشغلت: 공부하느라고 전화를 못 받았어요. فجأة: 버스가 늦게 오는 바람에 지각했어요. | Busy with it: 공부하느라고 전화를 못 받았어요. Suddenly: 버스가 늦게 오는 바람에 지각했어요.
+# 공부하느라고 못 잤어요 | لم أنم لأنني كنت أدرس | Too busy studying to sleep
+rule | -느라고 = كنت مشغولًا بهذا ففاتني ذاك أو تعبت: 요리하느라고 전화를 못 받았어요. | -느라고 = busy with this, so I missed that or got tired: 요리하느라고 전화를 못 받았어요.
+rule | الفاعل واحد في الجزأين، والفعل عمل نقوم به لا صفة. | Both halves have the same subject, and the verb is something we do, not a description.
+rule | لا نضع الماضي قبلها: 자느라고 못 들었어요 (وليس 잤느라고). | No past tense before it: 자느라고 못 들었어요 (not 잤느라고).
+- 일하느라고 바빴어요. | كنت مشغولًا بالعمل. | I was busy working.
+- 자느라고 못 들었어요. | كنت نائمًا فلم أسمع. | I was asleep and didn't hear.
+- 이사하느라고 힘들었어요. | تعبت من الانتقال. | Moving house wore me out.
+- 책을 읽느라고 시간 가는 줄 몰랐어요. | لم أشعر بمرور الوقت وأنا أقرأ. | I lost track of time reading.
+- 오시느라고 고생하셨어요. | أهلًا بك، تعبت في الطريق. | Thank you for coming all this way.
+> 저는 시험공부를 하느라고 밤을 새웠어요. | سهرت الليل كله أدرس للامتحان. | I stayed up all night studying for the exam.
+> 요리하느라고 전화를 못 받았어요. | كنت أطبخ فلم أردّ على الهاتف. | I was cooking and couldn't answer the phone.
+? 음악을 듣___ 초인종 소리를 못 들었어요. | 느라고 / 으려고 / 거나 | انشغل بشيء ففاته آخر: -느라고. | Busy with one thing, missed another: -느라고.
+? 어젯밤에 숙제를 ___ 늦게 잤어요. | 하느라고 / 했느라고 / 하느라면 | لا ماضي قبل -느라고. | No past tense before -느라고.
+? 드라마를 보느라고 ___. | 숙제를 못 했어요 / 기분이 맑아요 / 텔레비전이 커요 | بعد -느라고 ما فاتنا أو أتعبنا. | After -느라고 comes what we missed.
+? 발표를 ___ 바빠서 연락을 못 했어요. | 준비하느라고 / 준비했느라고 / 준비하느라면 | العمل الذي شغلنا: -느라고. | The work that kept us busy: -느라고.
+? 멀리서 ___ 고생하셨어요. | 오시느라고 / 오셨느라고 / 오신느라고 | عبارة ترحيب بمن جاء من بعيد. | A welcome for someone who has come far.
+? – 왜 전화를 안 받았어요? – 미안해요. ___ 못 들었어요. | 자느라고 / 자려고 / 자러 | كنت نائمًا فلم أسمع: 자느라고. | I was asleep and didn't hear: 자느라고.
+# 버스를 놓치는 바람에 | فاتتني الحافلة فجأة | Because I missed the bus
+rule | -는 바람에 = سبب مفاجئ أفسد الأمر: 버스를 놓치는 바람에 늦었어요. | -는 바람에 = a sudden cause that spoilt things: 버스를 놓치는 바람에 늦었어요.
+rule | الفعل قبلها دائمًا بـ -는 حتى عن الماضي، والنتيجة تأتي عادةً في الماضي. | The verb before it always takes -는, even about the past, and the result is usually in the past.
+rule | الفاعلان قد يختلفان: 비가 오는 바람에 (제가) 못 갔어요. وهذا لا يصحّ مع -느라고. | The two subjects can differ: 비가 오는 바람에 (제가) 못 갔어요. That is impossible with -느라고.
+- 갑자기 비가 오는 바람에 | لأن المطر نزل فجأة | because it suddenly rained
+- 넘어지는 바람에 | لأنني وقعت | because I fell over
+- 차가 고장 나는 바람에 | لأن السيارة تعطّلت | because the car broke down
+- 늦잠을 자는 바람에 | لأنني نمت أكثر من اللازم | because I overslept
+- 아이가 우는 바람에 | لأن الطفل بكى | because the baby cried
+> 버스를 놓치는 바람에 회의에 늦었어요. | فاتتني الحافلة فتأخرت عن الاجتماع. | I missed the bus and so was late for the meeting.
+> 갑자기 비가 오는 바람에 소풍이 취소됐어요. | نزل المطر فجأة فأُلغيت النزهة. | It suddenly rained and the picnic was cancelled.
+? 갑자기 비가 ___ 옷이 다 젖었어요. | 오는 바람에 / 오느라고 / 오려고 | الفاعلان مختلفان والسبب مفاجئ: -는 바람에. | Two subjects and a sudden cause: -는 바람에.
+? 계단에서 ___ 바람에 다리를 다쳤어요. | 넘어지는 / 넘어진 / 넘어질 | قبل 바람에 تأتي -는 دائمًا. | Before 바람에 always use -는.
+? 컴퓨터가 고장 나는 바람에 ___. | 일을 못 끝냈어요 / 일을 빨리 끝냈어요 / 기분이 좋아졌어요 | النتيجة سيئة وفي الماضي. | The result is bad and in the past.
+? 아침에 늦잠을 자는 ___ 첫 수업을 놓쳤어요. | 바람에 / 덕분에 / 동안에 | سبب مفاجئ ونتيجة سيئة: 바람에. | A sudden cause and a bad result: 바람에.
+? 옆집 아이가 크게 우___ 바람에 잠이 깼어요. | 는 / 느라고 / 던 | النهاية قبل 바람에: -는. | The ending before 바람에 is -는.
+? 지갑을 집에 두고 ___ 바람에 아무것도 못 샀어요. | 오는 / 왔는 / 오고 | -는 مع الجذر حتى عن الماضي: 오는. | -는 on the stem, even about the past: 오는.
+
+@lesson R1 | 오래된 카메라 4: 화난 등대지기 | الكاميرا القديمة 4: حارس المنارة | The old camera 4: The angry keeper
+intro | باب المنارة الأبيض كان أزرق في الصورة القديمة. وبينما يتأمّله كريم وسورا يُسمع صوت خطوات وينفتح الباب. | The white door of the lighthouse was blue in the old photo. As Karim and Sora look at it, they hear footsteps and the door opens.
+sum | غضب حارس المنارة السيد مون وطردهما، لكن يده كانت ترتجف وهو يمسك الصورة. ماذا يخفي؟ | The keeper, Mr Mun, grew angry and sent them away. But his hand shook as he held the photo. What is he hiding?
+# 문 씨의 얼굴 | وجه السيد مون | Mr Mun's face
+rule | اقرأ وانتبه إلى سبب كل شعور. ابحث عن 때문에 و -는 바람에. | Read and notice the cause of each feeling. Look for 때문에 and -는 바람에.
+- 등대지기 | حارس المنارة | lighthouse keeper
+- 떨리다 | يرتجف | to tremble
+- 소리치다 | يصرخ | to shout
+- 돌려주다 | يعيد شيئًا إلى صاحبه | to give back
+> 문을 연 사람은 등대지기 문 씨였다. 머리가 하얀 그는 두 사람을 말없이 바라봤다. | فتح الباب السيد مون حارس المنارة. نظر إليهما صامتًا، وشعره أبيض. | It was Mr Mun, the lighthouse keeper. White-haired, he looked at them without a word.
+> 카림은 인사를 하고 사진을 보여 주었다. “혹시 이 사진을 찍은 사람을 아세요?” | سلّم كريم وأراه الصورة: «هل تعرف من التقط هذه الصورة؟». | Karim greeted him and showed the photo. “Do you happen to know who took this?”
+> 사진을 보자마자 문 씨의 얼굴이 굳었다. 사진을 잡은 손이 조금 떨렸다. | ما إن رأى السيد مون الصورة حتى تجمّد وجهه، وارتجفت يده قليلًا. | As soon as he saw the photo his face went hard. The hand that held it shook a little.
+> “이런 옛날 일 때문에 여기까지 왔습니까? 당장 돌아가세요!” 문 씨가 소리쳤다. | صرخ السيد مون: «جئتما إلى هنا بسبب أمر قديم كهذا؟ ارجعا حالًا!». | “You came all this way because of something so old? Go home at once!” he shouted.
+> 문이 갑자기 닫히는 바람에 카림은 모자를 떨어뜨렸다. 사진은 문 씨의 손에 있었다. | أُغلق الباب فجأة فأسقط كريم قبعته. وبقيت الصورة في يد السيد مون. | The door shut so suddenly that Karim dropped his hat. Mr Mun still had the photo.
+> 잠시 후 문 아래로 사진이 나왔다. 그런데 사진 위에 작은 물방울이 하나 있었다. 눈물이었다. | بعد قليل خرجت الصورة من تحت الباب، وعليها قطرة ماء صغيرة. كانت دمعة. | Soon the photo came out under the door. There was one small drop on it. It was a tear.
+? 문을 연 사람은 ___였다. | 등대지기 / 선생님의 친구 / 시장 아주머니 | في النص: 등대지기 문 씨였다. | In the text: 등대지기 문 씨였다.
+? 사진을 보자마자 문 씨의 ___이 굳었다. | 얼굴 / 발 / 입술 | في النص: 문 씨의 얼굴이 굳었다. | In the text: 문 씨의 얼굴이 굳었다.
+? 문 씨는 두 사람에게 ___고 소리쳤다. | 돌아가라 / 들어오라 / 앉으라 | في النص: 당장 돌아가세요! | In the text: 당장 돌아가세요!
+? 카림은 문이 갑자기 닫히는 바람에 ___를 떨어뜨렸다. | 모자 / 카메라 / 열쇠 | في النص: 모자를 떨어뜨렸다. | In the text: 모자를 떨어뜨렸다.
+? 사진은 ___로 다시 나왔다. | 문 아래 / 창문 위 / 우체통 | في النص: 문 아래로 사진이 나왔다. | In the text: 문 아래로 사진이 나왔다.
+? 사진 위에 있던 물방울은 ___이었다. | 눈물 / 빗물 / 바닷물 | في النص: 눈물이었다. | In the text: 눈물이었다.
+# 말의 뿌리: 결·혼·인·관 | جذور الكلمات | Word roots
+rule | الزواج 결혼: 결 (يربط) + 혼 (زواج) = رباط الزواج. | Marriage is 결혼: 결 (tie) + 혼 (marriage), tying the knot.
+rule | العلاقات بين الناس 인간관계: فيها 인 (إنسان) و 관 (صلة). | Human relations are 인간관계, with 인 (person) and 관 (link).
+= 결 | يربط: 결혼، 연결 | tie: 결혼, 연결
+= 혼 | زواج: 결혼، 신혼 | marriage: 결혼, 신혼
+= 인 | إنسان: 인간، 본인 | person: 인간, 본인
+= 관 | صلة: 관계، 관심 | link: 관계, 관심
+- 연결 | وصل، ربط | connection
+- 신혼 | أول الزواج | early married life
+- 관심 | اهتمام | interest
+- 인간관계 | العلاقات بين الناس | human relationships
+> 저는 한국 역사에 관심이 많아요. | أنا مهتم كثيرًا بتاريخ كوريا. | I'm very interested in Korean history.
+> 인간관계에서는 믿음이 가장 중요해요. | الثقة أهمّ شيء في العلاقات بين الناس. | Trust matters most in human relationships.
+? 요즘 저는 사진에 ___이 생겼어요. | 관심 / 연결 / 신혼 | صرت مهتمًا: 관심이 생기다. | To become interested: 관심이 생기다.
+? 그 부부는 지난달에 결혼했어요. 아직 ___이에요. | 신혼 / 미혼 / 관심 | أول الزواج: 신혼. | Newly married: 신혼.
+? 컴퓨터가 인터넷에 ___되지 않아요. | 연결 / 관계 / 결혼 | الوصل بالشبكة: 연결. | A link to the network: 연결.
+? “신혼”은 ___한 지 얼마 안 된 때예요. | 결혼 / 졸업 / 입학 | 혼 = زواج. | 혼 = marriage.
+? 회사 생활에서는 일만큼 ___가 중요해요. | 인간관계 / 연결 / 신혼 | العلاقات مع الناس: 인간관계. | Getting on with people: 인간관계.
+? “관계”와 “관심”에 모두 있는 글자는 “___”이에요. | 관 / 계 / 심 | الجذر المشترك 관 = صلة. | The shared root is 관, link.
+
+@lesson Q1 | 36과 복습 | مراجعة الوحدة 36 | Review: unit 36
+intro | مراجعة المشاعر الدقيقة وكلمات العائلة، والأسباب: 덕분에، 때문에، 탓에، -느라고، -는 바람에. | Review of finer feelings and family words, and of causes: 덕분에, 때문에, 탓에, -느라고, -는 바람에.
+sum | راجعنا الوحدة 36. التالي: نمط الحياة والصحة، وكيف ننصح ونقول «يجب أن أفعل». | Unit 36 reviewed. Next: lifestyle and health, giving advice and saying “I'd better”.
+words
+# 친구 덕분에 웃었어요 | ضحكت بفضل صديقي | A friend made me laugh
+rule | نتيجة جيدة: 덕분에. نتيجة سيئة: 탓에. و 때문에 لسبب محايد أو سيئ. | Good result: 덕분에. Bad result: 탓에. And 때문에 for a plain or bad cause.
+rule | انشغلنا بعمل: -느라고. حدث شيء مفاجئ: -는 바람에. | We were busy with something: -느라고. Something sudden happened: -는 바람에.
+- 사실은 좀 서운했어요. | في الحقيقة حزنت قليلًا. | To be honest, I was a bit hurt.
+- 덕분에 잘 지내요. | أنا بخير، شكرًا لك. | I'm fine, thank you.
+- 일하느라고 바빴어요. | كنت مشغولًا بالعمل. | I was busy working.
+- 늦잠을 자는 바람에 | لأنني نمت أكثر من اللازم | because I overslept
+> 언니 덕분에 새 도시에 빨리 적응했어요. | تأقلمت بسرعة مع المدينة الجديدة بفضل أختي. | Thanks to my sister I settled quickly in the new city.
+> 길이 막히는 바람에 기차를 놓쳤어요. | فاتني القطار بسبب ازدحام الطريق. | I missed the train because of a traffic jam.
+? 부모님 ___ 유학을 할 수 있었어요. 항상 감사해요. | 덕분에 / 탓에 / 바람에 | نشكر والدينا: 덕분에. | We thank our parents: 덕분에.
+? 갑자기 정전이 ___ 바람에 영화를 끝까지 못 봤어요. | 되는 / 된 / 될 | قبل 바람에 تأتي -는. | Before 바람에 use -는.
+? 이삿짐을 ___ 점심도 못 먹었어요. | 싸느라고 / 쌌느라고 / 싸느라면 | لا ماضي قبل -느라고. | No past tense before -느라고.
+? 제 잘못이 아닌데 모두 저를 의심해요. 정말 ___. | 억울해요 / 설레요 / 뿌듯해요 | شعور المظلوم: 억울하다. | Feeling wronged: 억울하다.
+? 일 년 동안 준비한 공연이 잘 끝나서 ___. | 뿌듯해요 / 허전해요 / 억울해요 | فخر ورضا: 뿌듯하다. | Proud and satisfied: 뿌듯하다.
+? 남편의 부모님이 사시는 집은 ___이에요. | 시댁 / 처갓집 / 신혼집 | أهل الزوج: 시댁. | The husband's family: 시댁.
+? 할머니께 자리를 ___ 드렸어요. | 양보해 / 존중해 / 의지해 | نترك المقعد لغيرنا: 양보하다. | Giving up a seat: 양보하다.
+? 부부가 둘 다 일하는 것을 ___라고 해요. | 맞벌이 / 잔소리 / 며느리 | كلاهما يعمل: 맞벌이. | Both working: 맞벌이.
