@@ -1,0 +1,214 @@
+@unit 50 | الإعلام والمعلومة | Media and information
+
+@words W1 | عمل الصحافة | The work of journalism
+취재해요 | يغطّي الحدث، يجمع مادة صحفية (취재하다) | cover a story, gather news (취재하다) | 기자들이 사고 현장을 직접 취재해요. | يغطّي الصحفيون مكان الحادث بأنفسهم. | Reporters cover the scene of the accident in person. | 🎤
+특파원 | مراسل في الخارج | foreign correspondent | 카이로에 있는 특파원이 소식을 보냈어요. | أرسل المراسل في القاهرة خبرًا. | The correspondent in Cairo sent a report. | 🌍
+편집장 | رئيس التحرير | editor-in-chief | 편집장이 기사를 마지막으로 읽어요. | يقرأ رئيس التحرير المقال قراءة أخيرة. | The editor-in-chief gives the article a last reading. | 🖊️
+독자 | قارئ | reader | 독자가 신문사에 편지를 보냈어요. | أرسل قارئ رسالة إلى الصحيفة. | A reader sent a letter to the newspaper. | 👓
+사설 | افتتاحية، مقال رأي الصحيفة | editorial | 사설은 신문사의 의견을 담은 글이에요. | الافتتاحية نص يحمل رأي الصحيفة. | An editorial is a text that gives the paper's opinion. | 📰
+칼럼 | عمود صحفي | newspaper column | 교수님이 매주 신문에 칼럼을 쓰세요. | يكتب أستاذي عمودًا في الصحيفة كل أسبوع. | My professor writes a column in the paper every week. | ✍️
+인터뷰 | مقابلة صحفية | interview | 가수의 인터뷰가 잡지에 실렸어요. | نُشرت مقابلة المغني في مجلة. | The singer's interview appeared in a magazine. | 🎙️
+여론 | الرأي العام | public opinion | 언론은 여론에 큰 영향을 줘요. | للإعلام تأثير كبير في الرأي العام. | The media have a great influence on public opinion. | 👥
+보도 자료 | بيان صحفي | press release | 회사가 새 제품에 대한 보도 자료를 냈어요. | أصدرت الشركة بيانًا صحفيًا عن منتجها الجديد. | The company put out a press release on its new product. | 📄
+머리기사 | الخبر الرئيسي في الصحيفة | lead story | 우리 도시 이야기가 머리기사로 실렸어요. | نُشرت قصة مدينتنا خبرًا رئيسيًا. | The story of our city was printed as the lead story. | 🗞️
+제보해요 | يبلّغ الصحافة بمعلومة (제보하다) | tip off the press (제보하다) | 시민들이 방송국에 동네 소식을 제보해요. | يبلّغ المواطنون محطة التلفاز بأخبار حيّهم. | Citizens send the TV station tips about their area. | 📞
+발행해요 | يصدر صحيفة أو مجلة (발행하다) | publish, issue (발행하다) | 우리 대학교는 매달 신문을 발행해요. | تصدر جامعتنا صحيفة كل شهر. | Our university publishes a paper every month. | 🖨️
+* 이 기자는 시장 상인들을 일주일 동안 {취재했어요}. | تابع هذا الصحفي تجار السوق أسبوعًا كاملًا. | This reporter spent a week covering the market traders.
+* {독자}가 줄어서 신문사들이 힘들어졌어요. | قلّ القراء فصار وضع الصحف صعبًا. | Newspapers are struggling because readers are fewer.
+* 기자는 {인터뷰} 전에 질문을 꼼꼼하게 준비해요. | يحضّر الصحفي أسئلته بدقة قبل المقابلة. | A journalist prepares the questions carefully before an interview.
+* {여론}이 나빠지자 회사가 계획을 바꿨어요. | ساء الرأي العام فغيّرت الشركة خطتها. | The company changed its plan as soon as public opinion turned.
+* 한 시민이 {제보한} 덕분에 문제가 알려졌어요. | عُرفت المشكلة بفضل بلاغ من أحد المواطنين. | The problem became known thanks to a citizen's tip.
+* 저는 신문을 받으면 {사설}부터 읽어요. | حين تصلني الصحيفة أبدأ بالافتتاحية. | When I get the paper, I read the editorial first.
+
+@lesson S1 | 정보 확인하기 | نتحقّق من المعلومة | Checking information
+intro | قبل أن نصدّق خبرًا أو نشاركه نسأل: من قاله؟ ومتى؟ وما الدليل؟ نتعلّم جملًا تصحّح المعلومة دون أن نجرح أحدًا. | Before we believe or share a piece of news we ask who said it, when, and on what evidence. We learn to put information right without hurting anyone.
+sum | نسأل: 근거가 뭐예요? ونبيّن حدود معرفتنا: 제가 알기로는… ونصحّح بلطف: 사실은 조금 달라요. | Ask 근거가 뭐예요?, show the limits of what you know with 제가 알기로는…, and correct gently: 사실은 조금 달라요.
+# 근거가 뭐예요? | ما الدليل؟ | What is the evidence?
+rule | 근거 = الدليل الذي يستند إليه الكلام: 근거가 있어요، 근거가 없어요. | 근거 is what a claim rests on: 근거가 있어요, 근거가 없어요.
+rule | نتأكد إن كان الأمر صحيحًا بـ -(으)ㄴ/는지 확인하다: 사실인지 확인해 봤어요. | Check whether something is so with -(으)ㄴ/는지 확인하다: 사실인지 확인해 봤어요.
+rule | نسأل عن تاريخ الخبر: 언제 나온 기사예요? فالخبر القديم قد يخدع. | Ask how old it is: 언제 나온 기사예요? Old news can mislead.
+- 근거가 뭐예요? | ما الدليل؟ | What is that based on?
+- 언제 나온 기사예요? | متى نُشر هذا المقال؟ | When did this article come out?
+- 다른 신문에도 나왔어요? | هل نشرته صحف أخرى أيضًا؟ | Was it in other papers too?
+- 사실인지 확인해 봤어요. | تأكدت إن كان ذلك صحيحًا. | I checked whether it was true.
+- 근거 없는 이야기예요. | كلام بلا دليل. | It's a story without any basis.
+> 이 사진이 진짜인지 먼저 확인해 봅시다. | لنتأكد أولًا إن كانت هذه الصورة حقيقية. | Let's first check whether this photo is real.
+> 같은 소식을 다른 신문에서도 찾아봤어요. | بحثت عن الخبر نفسه في صحف أخرى أيضًا. | I looked for the same news in other papers too.
+? 그렇게 말씀하시는 ___가 뭐예요? 자료가 있어요? | 근거 / 독자 / 칼럼 | نسأل عن الدليل: 근거. | We ask for the evidence: 근거.
+? 이 사진이 ___ 확인해 봤어요? 좀 이상해요. | 진짜인지 / 진짜라서 / 진짜이고 | «هل هي» داخل الجملة: 인지. | “Whether it is” inside a sentence: 인지.
+? – 이거 언제 나온 ___예요? – 5년 전 거예요. | 기사 / 기자 / 독자 | نسأل عن تاريخ المقال: 기사. | We ask the date of the article: 기사.
+? 신문사 다섯 군데에 전화했는데 아무도 몰랐어요. ___ 없는 소문이에요. | 근거 / 인터뷰 / 편집장 | لا دليل عليه: 근거 없는 소문. | Nothing supports it: 근거 없는 소문.
+? 한 사이트만 보지 말고 ___ 사이트도 찾아보세요. | 다른 / 같은 / 어느 | نقارن بمصدر آخر: 다른. | We compare with another source: 다른.
+? 그 말이 맞___ 아직 모르겠어요. | 는지 / 아서 / 다고 | مع الفعل: 맞는지. | With the verb 맞다: 맞는지.
+# 사실은 조금 달라요 | الحقيقة مختلفة قليلًا | The facts are a little different
+rule | نبيّن أن معرفتنا محدودة: 제가 알기로는 = حسب ما أعرف. | Show that you may be wrong: 제가 알기로는 = as far as I know.
+rule | نصحّح بلطف: 사실은 조금 달라요 أو 저는 다르게 들었어요. | Correct gently: 사실은 조금 달라요, or 저는 다르게 들었어요.
+rule | إذا أخطأنا نحن نقول: 제가 잘못 알고 있었네요. | When we were wrong ourselves: 제가 잘못 알고 있었네요.
+- 제가 알기로는 | حسب ما أعرف | as far as I know
+- 저는 다르게 들었어요. | سمعت غير ذلك. | I heard it differently.
+- 그건 오래된 정보예요. | تلك معلومة قديمة. | That information is out of date.
+- 제가 잘못 알고 있었네요. | كنت مخطئًا إذن. | So I had it wrong.
+- 알려 주셔서 감사합니다. | شكرًا لأنك أخبرتني. | Thank you for telling me.
+> 제가 알기로는 그 가게가 작년에 문을 닫았어요. | حسب ما أعرف، أغلق ذلك المحل في السنة الماضية. | As far as I know, that shop closed last year.
+> 이 글은 사실과 조금 다른 것 같아요. | يبدو أن هذا النص يختلف قليلًا عن الحقيقة. | This text seems to differ a little from the facts.
+? 제가 ___ 그 박물관은 월요일에 쉬어요. 그래도 전화해 보세요. | 알기로는 / 알아서는 / 아는데도 | «حسب ما أعرف»: 제가 알기로는. | “As far as I know”: 제가 알기로는.
+? 아, 그래요? 제가 ___ 알고 있었네요. 고마워요. | 잘못 / 똑바로 / 미리 | نعترف بالخطأ: 잘못 알다. | Admitting a mistake: 잘못 알다.
+? 그 글은 믿지 마세요. ___ 정보예요. 작년에 규칙이 바뀌었어요. | 오래된 / 새로운 / 정확한 | تغيّر الأمر، فالمعلومة قديمة. | Things changed, so the information is old.
+? 저는 조금 ___ 들었어요. 회의는 3시가 아니라 4시래요. | 다르게 / 똑같이 / 못 | المعلومتان مختلفتان: 다르게. | The two versions differ: 다르게.
+? 틀린 곳을 ___ 주셔서 감사합니다. 바로 고치겠습니다. | 알려 / 알아 / 알고 | نشكر من أخبرنا: 알려 주다. | Thanking someone who told us: 알려 주다.
+? 그 이야기는 사실___ 달라요. 제가 거기에 있었어요. | 과 / 을 / 에서 | «يختلف عن»: 과 다르다. | “Differ from”: 과 다르다.
+
+@words W2 | الشائعات والتلاعب | Rumours and manipulation
+소문 | شائعة | rumour | 이상한 소문이 회사에 퍼졌어요. | انتشرت شائعة غريبة في الشركة. | A strange rumour spread through the company. | 🗣️
+진실 | الحقيقة | truth | 우리는 아직 진실을 몰라요. | ما زلنا لا نعرف الحقيقة. | We still don't know the truth. | 💎
+음모론 | نظرية المؤامرة | conspiracy theory | 인터넷에는 달에 대한 음모론이 많아요. | على الإنترنت نظريات مؤامرة كثيرة عن القمر. | There are many conspiracy theories about the moon online. | 🌑
+합성 사진 | صورة مركّبة | composite photo, photomontage | 이것은 컴퓨터로 만든 합성 사진이에요. | هذه صورة مركّبة صُنعت بالحاسوب. | This is a composite photo made on a computer. | 🖼️
+조작해요 | يزوّر، يتلاعب بـ (조작하다) | fabricate, manipulate (조작하다) | 어떤 회사는 상품 후기를 조작해요. | تزوّر بعض الشركات آراء الزبائن في منتجاتها. | Some companies fabricate product reviews. | 🎭
+왜곡해요 | يحرّف المعنى (왜곡하다) | distort (왜곡하다) | 짧은 제목은 가끔 사실을 왜곡해요. | العناوين القصيرة تحرّف الحقيقة أحيانًا. | Short headlines sometimes distort the facts. | 🌀
+과장해요 | يبالغ (과장하다) | exaggerate (과장하다) | 제 동생은 항상 이야기를 과장해요. | أخي الصغير يبالغ دائمًا في حكاياته. | My little brother always exaggerates his stories. | 🎈
+퍼뜨려요 | ينشر شائعة أو خبرًا (퍼뜨리다) | spread news or rumours (퍼뜨리다) | 누군가가 거짓 소식을 퍼뜨려요. | أحدهم ينشر أخبارًا كاذبة. | Someone is spreading false news. | 📢
+속아요 | ينخدع (속다) | be fooled (속다) | 똑똑한 사람도 가끔 광고에 속아요. | حتى الأذكياء تخدعهم الإعلانات أحيانًا. | Even clever people are sometimes fooled by adverts. | 🐟
+정정해요 | يصحّح خبرًا منشورًا (정정하다) | correct a statement (정정하다) | 신문사는 잘못된 내용을 다음 날 정정해요. | تصحّح الصحيفة المحتوى الخاطئ في اليوم التالي. | The newspaper corrects wrong content the next day. | ✏️
+신뢰해요 | يثق بـ (신뢰하다) | trust (신뢰하다) | 많은 독자가 이 신문을 신뢰해요. | يثق قراء كثيرون بهذه الصحيفة. | Many readers trust this newspaper. | 🤝
+자극적이에요 | مثير ومبالغ فيه (자극적이다) | sensational (자극적이다) | 이 기사는 제목이 너무 자극적이에요. | عنوان هذا المقال مثير أكثر من اللازم. | The headline of this article is too sensational. | 🔥
+* 그 {소문}은 하루 만에 거짓으로 밝혀졌어요. | تبيّن في يوم واحد أن تلك الشائعة كاذبة. | Within a day that rumour turned out to be false.
+* 합성 사진에 {속아서} 친구들에게 보냈어요. | خدعتني صورة مركّبة فأرسلتها إلى أصدقائي. | I was fooled by a composite photo and sent it to my friends.
+* 숫자를 {조작한} 연구가 신문에 나왔어요. | ظهرت في الصحيفة دراسة زُوّرت أرقامها. | A study with fabricated figures appeared in the paper.
+* 기자는 {진실}을 알기 위해 여러 사람을 만났어요. | قابل الصحفي أشخاصًا كثيرين ليعرف الحقيقة. | The reporter met many people to find out the truth.
+* {과장하지} 말고 본 대로만 말해 주세요. | لا تبالغ، قل ما رأيته فقط من فضلك. | Don't exaggerate; please just say what you saw.
+* 확인하지 않은 이야기를 {퍼뜨리면} 안 돼요. | لا يجوز نشر قصة لم نتحقّق منها. | You mustn't spread a story you haven't checked.
+
+@lesson G1 | -(으)ㄴ/는 것으로 알려지다·-(으)로 보이다 | «يُذكر أنّ» و«يبدو أنّ» | “It is reported that”, “it appears”
+intro | لا يقول الصحفي «أنا متأكد»، بل «يُذكر أنّ» و«يبدو أنّ». نتعلّم هاتين الصيغتين ونميّز درجة اليقين في كل منهما. | A journalist does not write “I am sure” but “it is reported that” and “it appears that”. We learn both forms and how certain each one is.
+sum | خبر منقول: 다친 사람은 없는 것으로 알려졌다. استنتاج مما نراه: 원인은 전기 문제로 보인다. | News passed on: 다친 사람은 없는 것으로 알려졌다. A conclusion from the signs: 원인은 전기 문제로 보인다.
+# -(으)ㄴ/는 것으로 알려지다 | يُذكر أنّ، من المعروف أنّ | It is reported that
+rule | فعل حاضر + 는 것으로 알려졌다، وفعل ماضٍ أو صفة + (으)ㄴ: 다친 것으로 알려졌다. | Present verb + 는 것으로 알려졌다; past verb or adjective + (으)ㄴ: 다친 것으로 알려졌다.
+rule | مع الاسم 인: 범인은 두 명인 것으로 알려졌다. ومع 있다 و 없다 نكتب 있는، 없는. | A noun takes 인: 범인은 두 명인 것으로 알려졌다. 있다 and 없다 give 있는, 없는.
+rule | ولشهرة شيء نقول (으)로 알려져 있다: 전주는 비빔밥으로 알려져 있다. | For what a place is known for: (으)로 알려져 있다: 전주는 비빔밥으로 알려져 있다.
+- 다친 사람은 없는 것으로 알려졌다. | ذُكر أنه لا يوجد مصابون. | It is reported that nobody was hurt.
+- 회의가 취소된 것으로 알려졌다. | ذُكر أن الاجتماع أُلغي. | The meeting is reported to have been cancelled.
+- 그 배우는 부산에 사는 것으로 알려졌다. | ذُكر أن ذلك الممثل يسكن في بوسان. | The actor is reported to live in Busan.
+= -(으)ㄹ 것으로 알려지다 | للمستقبل: 열릴 것으로 알려졌다 | for the future: 열릴 것으로 알려졌다
+> 새 다리는 내년에 열릴 것으로 알려졌다. | ذُكر أن الجسر الجديد سيُفتح في السنة القادمة. | The new bridge is reported to be opening next year.
+> 전주는 비빔밥으로 잘 알려져 있다. | جونجو معروفة جدًا بالبيبيمباب. | Jeonju is well known for bibimbap.
+? 어젯밤 사고에서 두 사람이 다___ 것으로 알려졌다. | 친 / 칠 / 치 | حدث في الماضي: 다친. | It happened in the past: 다친.
+? 그 작가는 지금 제주도에 ___ 것으로 알려졌다. | 사는 / 살은 / 살다 | فعل حاضر يحذف ㄹ: 사는. | A present verb that drops ㄹ: 사는.
+? 표는 이미 다 팔린 ___ 알려졌다. | 것으로 / 것을 / 것에서 | قبل 알려지다: 것으로. | Before 알려지다: 것으로.
+? 화재 당시 건물 안에 사람이 ___ 것으로 알려졌다. | 없었던 / 없다 / 없고 | قبل 것 نحتاج صيغة الوصف: 없었던. | 것 needs the describing form before it: 없었던.
+? 안동은 전통 마을___ 잘 알려져 있다. | 로 / 에서 / 를 | مشهور بـ: (으)로 알려져 있다. | Known for: (으)로 알려져 있다.
+? 다음 달에 요금이 ___ 것으로 알려졌다. | 오를 / 오른 / 올랐던 | الشهر القادم = مستقبل: 오를. | Next month is the future: 오를.
+# -(으)로 보이다 | يبدو أنّ | It appears to be
+rule | نستنتج مما نراه: اسم + (으)로 보인다: 이 사진은 합성 사진으로 보인다. | A conclusion from the signs: noun + (으)로 보인다: 이 사진은 합성 사진으로 보인다.
+rule | مع الجملة: -(으)ㄴ/는/(으)ㄹ 것으로 보인다: 비가 더 올 것으로 보인다. | With a clause: -(으)ㄴ/는/(으)ㄹ 것으로 보인다: 비가 더 올 것으로 보인다.
+rule | 알려지다 نقل عن مصدر، و 보이다 رأي مبني على دلائل. | 알려지다 passes on a source; 보이다 is a judgement from the evidence.
+- 원인은 전기 문제로 보인다. | يبدو أن السبب مشكلة كهربائية. | The cause appears to be an electrical fault.
+- 비가 더 올 것으로 보인다. | يبدو أن المطر سيستمر. | More rain appears likely.
+- 시간이 더 필요한 것으로 보인다. | يبدو أننا بحاجة إلى وقت أكثر. | More time seems to be needed.
+- 이 편지는 가짜로 보인다. | تبدو هذه الرسالة مزيّفة. | This letter appears to be a fake.
+> 올겨울은 작년보다 추울 것으로 보인다. | يبدو أن هذا الشتاء سيكون أبرد من الماضي. | This winter looks set to be colder than last year's.
+> 이 그림은 아이가 그린 것으로 보인다. | يبدو أن طفلًا رسم هذه اللوحة. | This picture appears to have been drawn by a child.
+? 창문이 깨져 있다. 누가 창문으로 들어온 것으로 ___. | 보인다 / 보낸다 / 보여 준다 | استنتاج من الدلائل: 것으로 보인다. | A conclusion from the signs: 것으로 보인다.
+? 이 글씨는 어린이의 글씨___ 보인다. | 로 / 를 / 에 | اسم + (으)로 보인다. | Noun + (으)로 보인다.
+? 하늘이 어둡다. 곧 비가 ___ 것으로 보인다. | 올 / 온 / 왔던 | «قريبًا» = مستقبل: 올. | “Soon” is the future: 올.
+? 두 사람은 어제 처음 ___ 것으로 보인다. | 만난 / 만날 / 만나다 | «أمس» = ماضٍ: 만난. | “Yesterday” is the past: 만난.
+? 문이 잠겨 있고 불도 꺼져 있다. 안에 아무도 ___ 것으로 보인다. | 없는 / 없다 / 있는 | الدلائل تقول: لا أحد. ومع 없다 نكتب 없는. | The signs say nobody is there; 없다 gives 없는.
+? 이번 문제의 원인은 부품 고장___ 보인다. | 으로 / 로 / 이 | بعد حرف ساكن: 으로. | After a consonant: 으로.
+
+@lesson G2 | -다고 해서 -는 것은 아니다·-(으)ㄹ 뿐이다 | «ليس معنى ذلك» و«مجرّد» | “That doesn't mean”, “merely”
+intro | خبر مشهور ليس بالضرورة خبرًا صحيحًا. نتعلّم كيف نرفض استنتاجًا سريعًا، وكيف نقول إن الأمر لا يزيد على هذا. | A famous story is not always a true one. We learn to turn down a hasty conclusion and to say that something is only this and nothing more.
+sum | نرفض الاستنتاج: 유명하다고 해서 다 맞는 것은 아니다. ونحصر: 저는 들은 것을 말했을 뿐이에요. | Turn down a conclusion: 유명하다고 해서 다 맞는 것은 아니다. Limit it: 저는 들은 것을 말했을 뿐이에요.
+# -다고 해서 -는 것은 아니다 | ليس معنى هذا أنّ | That doesn't mean that
+rule | سبب لا يكفي + -다고 해서، ثم نتيجة غير صحيحة + 것은 아니다. | A reason that isn't enough + -다고 해서, then the wrong conclusion + 것은 아니다.
+rule | صفة + 다고 해서، فعل + (느)ㄴ다고 해서، اسم + (이)라고 해서. | Adjective + 다고 해서, verb + ㄴ/는다고 해서, noun + (이)라고 해서.
+rule | كثيرًا ما تأتي معها 다، 모두، 항상، 꼭: 비싸다고 해서 다 좋은 것은 아니다. | 다, 모두, 항상 and 꼭 often go with it: 비싸다고 해서 다 좋은 것은 아니다.
+- 비싸다고 해서 다 좋은 것은 아니다. | ليس كل غالٍ جيدًا. | Expensive doesn't always mean good.
+- 책에 있다고 해서 다 맞는 것은 아니다. | ليس كل ما في الكتب صحيحًا. | Not everything in a book is right.
+- 한국 사람이라고 해서 다 김치를 좋아하는 것은 아니다. | ليس كل كوري يحب الكيمتشي. | Not every Korean likes kimchi.
+- 꼭 그런 것은 아니에요. | ليس الأمر كذلك دائمًا. | That's not always so.
+> 조회 수가 높다고 해서 다 사실인 것은 아니다. | كثرة المشاهدات لا تعني أن الخبر صحيح. | Many views don't make a story true.
+> 말이 없다고 해서 화난 것은 아니에요. | صمته لا يعني أنه غاضب. | Being quiet doesn't mean being angry.
+? 유명한 신문___ 해서 실수가 없는 것은 아니다. | 이라고 / 다고 / 는다고 | بعد اسم: (이)라고 해서. | After a noun: (이)라고 해서.
+? 많이 ___고 해서 꼭 성적이 오르는 것은 아니에요. | 공부한다 / 공부하다 / 공부해 | بعد فعل: ㄴ다고 해서. | After a verb: ㄴ다고 해서.
+? 나이가 많다고 해서 모든 것을 아는 것은 ___. | 아니다 / 않다 / 없다 | الصيغة تنتهي بـ 것은 아니다. | The pattern ends in 것은 아니다.
+? 가격이 ___ 해서 품질까지 나쁜 것은 아니에요. | 싸다고 / 싼다고 / 싸라고 | صفة + 다고 해서: 싸다고. | Adjective + 다고 해서: 싸다고.
+? 인터넷에 ___ 해서 다 맞는 것은 아니다. | 나온다고 / 나오다고 / 나오라고 | فعل بعد حركة + ㄴ다고 해서: 나온다고. | A verb after a vowel + ㄴ다고 해서: 나온다고.
+? 한 번 실패했다고 해서 끝난 ___ 아니에요. 다시 해 봐요. | 것은 / 것을 / 것에 | الصيغة: 것은 아니다. | The pattern is 것은 아니다.
+# -(으)ㄹ 뿐이다 | مجرّد، لا أكثر | It is only, merely
+rule | فعل + (으)ㄹ 뿐이다 = لا أفعل إلا هذا: 저는 들은 대로 말할 뿐이에요. | Verb + (으)ㄹ 뿐이다 = do just this and no more: 저는 들은 대로 말할 뿐이에요.
+rule | في الماضي نغيّر الفعل نفسه: 물어봤을 뿐이에요 = سألت فقط. | For the past change the verb itself: 물어봤을 뿐이에요 = I only asked.
+rule | الاسم تلتصق به 뿐: 그것은 소문일 뿐이다. 믿을 사람은 너뿐이야. | With a noun: 그것은 소문일 뿐이다. 뿐 is also written onto a noun: 믿을 사람은 너뿐이야.
+- 그것은 소문일 뿐이다. | تلك مجرّد شائعة. | It is only a rumour.
+- 한번 물어봤을 뿐이에요. | سألت فقط. | I was only asking.
+- 제 의견을 말했을 뿐이에요. | قلت رأيي لا أكثر. | I merely gave my opinion.
+- 남은 것은 시간뿐이다. | لم يبقَ إلا الوقت. | All that is left is time.
+> 저는 들은 이야기를 전했을 뿐이에요. | نقلت ما سمعته لا أكثر. | I only passed on what I heard.
+> 이것은 한 사람의 의견일 뿐입니다. | هذا رأي شخص واحد فقط. | This is only one person's opinion.
+? 화내지 마세요. 저는 그냥 궁금해서 ___ 뿐이에요. | 물어봤을 / 물어봤다 / 물어보는 | الماضي قبل 뿐: -았/었을. | The past before 뿐: -았/었을.
+? 아직 확인된 것은 없어요. 그건 소문___ 뿐이에요. | 일 / 이다 / 인 | اسم + 일 뿐이다. | Noun + 일 뿐이다.
+? – 도와주셔서 감사합니다. – 아니에요. 제 일을 했을 ___이에요. | 뿐 / 만 / 때 | «لم أفعل إلا واجبي»: 했을 뿐이에요. | “I only did my job”: 했을 뿐이에요.
+? 우리는 이제 시험 결과를 ___ 뿐이다. | 기다릴 / 기다린 / 기다려 | فعل + (으)ㄹ 뿐이다. | Verb + (으)ㄹ 뿐이다.
+? 이제 시험까지 남은 시간은 하루___이에요. 서두르세요. | 뿐 / 쯤에 / 밖에 | اسم + 뿐이다: لم يبقَ إلا يوم. | Noun + 뿐이다: only one day is left.
+? 큰 문제가 아니에요. 건전지가 다 ___ 뿐이에요. | 됐을 / 되는 / 되다 | الأمر حدث: 됐을 뿐이에요. | It has already happened: 됐을 뿐이에요.
+
+@lesson R1 | 읽기: 사진 한 장의 거짓말 | قراءة: كذبة صورة واحدة | Reading: The lie in one photo
+intro | مقال قصير عن صورة انتشرت في يوم واحد وصدّقها الآلاف. ماذا فعلت طالبة واحدة قبل أن تضغط زر المشاركة؟ | A short article about a photo that travelled round the internet in a day and was believed by thousands. What did one student do before pressing “share”?
+sum | لم تكن الصورة مزوّرة، لكن عنوانها كان كاذبًا. البحث عن أول نشر للصورة يكشف الحقيقة كثيرًا. | The photo itself was not fake, but its caption was. Finding where a picture was first published often brings out the truth.
+# 3분의 확인 | ثلاث دقائق للتأكد | Three minutes to check
+rule | انتبه إلى ما هو مؤكد في النص وما يُنقل فقط (-다는 글، -(으)로 알려졌다). | Note what is certain in the text and what is only passed on (-다는 글, -(으)로 알려졌다).
+- 물에 잠기다 | يغمره الماء | to be under water
+- 누르다 | يضغط | to press
+- 원래 | في الأصل | originally
+- 촬영하다 | يصوّر | to shoot, to film
+> 지난봄, 물에 잠긴 지하철역 사진이 인터넷에 올라왔다. 서울의 한 역이라는 글도 함께 있었다. | ظهرت في الربيع الماضي صورة لمحطة مترو غمرها الماء، ومعها نص يقول إنها في سول. | Last spring a photo of a flooded metro station appeared online, said to be in Seoul.
+> 사진은 하루 만에 5만 번이나 공유되었다. “무서워서 지하철을 못 타겠다”는 댓글도 많았다. | شوركت خمسين ألف مرة في يوم واحد، وكتب كثيرون: «أخاف أن أركب المترو». | In a day it was shared 50,000 times. Many wrote, “I'm too scared to take the metro.”
+> 대학생 소라 씨는 공유 버튼을 누르기 전에 이상한 점을 발견했다. 벽의 글자가 한글이 아니었다. | قبل أن تضغط الطالبة سورا زر المشاركة لاحظت شيئًا غريبًا: الكتابة على الجدار ليست كورية. | Before pressing “share”, a student, Sora, saw that the writing on the wall wasn't Korean.
+> 소라 씨는 이 사진이 처음 나온 곳을 찾아봤다. 원래는 외국에서 영화를 위해 촬영한 사진이었다. | بحثت سورا عن أول ظهور للصورة، فإذا هي في الأصل صورة التُقطت لفيلم في بلد أجنبي. | She looked for its first appearance: it had been taken abroad, for a film.
+> 사진은 진짜였지만 설명이 거짓이었다. 확인하는 데 3분밖에 안 걸렸다. | كانت الصورة حقيقية لكن وصفها كاذب. ولم يستغرق التأكد إلا ثلاث دقائق. | The photo was real, but the caption was false. Checking took only three minutes.
+> 많은 사람이 공유했다고 해서 사실인 것은 아니다. 소라 씨는 말한다. “저는 한 번 더 봤을 뿐이에요.” | مشاركة الكثيرين لا تجعل الخبر صحيحًا. تقول سورا: «لم أفعل إلا أنني نظرت مرة ثانية». | Many shares don't make a thing true. Sora says, “I only looked a second time.”
+? 사진에는 물에 잠긴 ___이 있었다. | 지하철역 / 도서관 / 공항 | في النص: 물에 잠긴 지하철역 사진. | In the text: 물에 잠긴 지하철역 사진.
+? 소라 씨가 이상하다고 생각한 것은 벽의 ___였다. | 글자 / 크기 / 색깔 | في النص: 벽의 글자가 한글이 아니었다. | In the text: 벽의 글자가 한글이 아니었다.
+? 이 사진은 원래 ___를 위해 찍은 것이었다. | 영화 / 뉴스 / 광고 | في النص: 영화를 위해 촬영한 사진. | In the text: 영화를 위해 촬영한 사진.
+? 거짓이었던 것은 사진의 ___이다. | 설명 / 날씨 / 가격 | في النص: 설명이 거짓이었다. | In the text: 설명이 거짓이었다.
+? 확인하는 데 걸린 시간은 ___이었다. | 3분 / 하루 / 한 달 | في النص: 3분밖에 안 걸렸다. | In the text: 3분밖에 안 걸렸다.
+? 이 글의 중심 생각은 “___”이다. | 공유하기 전에 확인하자 / 지하철을 타지 말자 / 영화를 많이 보자 | الفكرة الرئيسية: تأكّد قبل أن تشارك. | The main idea: check before you share.
+# 말의 뿌리: 사·실·문·독 | جذور الكلمات | Word roots
+rule | 사실: 사 (أمر) + 실 (حقيقي) = أمر حقيقي. و 실 نفسه في 진실 و 현실. | 사실: 사 (matter) + 실 (real) = a real matter. The same 실 is in 진실 and 현실.
+rule | 문 هنا «يسمع»، لا «باب»: 소문 ما يُسمع، 신문 الجديد الذي نسمعه. | 문 is “hear” here, not “door”: 소문 is what one hears, 신문 the new things heard.
+= 사 | أمر، حادثة: 사건، 사고 | matter, event: 사건, 사고
+= 실 | حقيقي، واقع: 사실، 현실 | real: 사실, 현실
+= 문 | يسمع: 소문، 신문 | hear: 소문, 신문
+= 독 | يقرأ: 독자، 독서 | read: 독자, 독서
+- 사건 | حادثة، قضية | incident, case
+- 현실 | الواقع | reality
+- 독서 | القراءة | reading books
+- 신문사 | مؤسسة صحفية | newspaper company
+> 가을은 독서하기에 좋은 계절이에요. | الخريف فصل مناسب للقراءة. | Autumn is a good season for reading.
+> 꿈과 현실은 다를 때가 많아요. | كثيرًا ما يختلف الحلم عن الواقع. | Dreams and reality are often different.
+? 제 취미는 ___예요. 한 달에 책을 네 권쯤 읽어요. | 독서 / 신문 / 사건 | القراءة هواية: 독서. | Reading as a hobby: 독서.
+? 경찰이 어젯밤에 일어난 ___을 조사하고 있어요. | 사건 / 독서 / 현실 | الشرطة تحقّق في حادثة: 사건. | The police look into an incident: 사건.
+? “독자”와 “독서”의 “독”은 ___는 뜻이에요. | 읽는다 / 듣는다 / 만든다 | 독 = يقرأ. | 독 = read.
+? 영화에서는 쉽지만 ___에서는 그렇지 않아요. | 현실 / 소문 / 독서 | عكس السينما هنا الواقع: 현실. | Here the opposite of film is reality: 현실.
+? “소문”과 “신문”에 모두 있는 글자는 “___”이에요. | 문 / 신 / 소 | الجذر المشترك 문 = يسمع. | The shared root is 문, hear.
+? “사실”의 “실”이 있는 다른 말은 “___”이에요. | 진실 / 교실 / 화장실 | في 교실 و 화장실 معنى 실 غرفة، لا حقيقة. | In 교실 and 화장실 the 실 means room, not real.
+
+@lesson Q1 | 50과 복습 | مراجعة الوحدة 50 | Review: unit 50
+intro | مراجعة كلمات الصحافة والشائعات، وصيغ «يُذكر أنّ» و«يبدو أنّ» و«ليس معنى ذلك» و«مجرّد». | Review of the words for journalism and rumours, and of “it is reported”, “it appears”, “that doesn't mean” and “merely”.
+sum | راجعنا الوحدة 50. التالي: الحوار والجدل، وكيف نعترض بأدب ونقنع غيرنا. | Unit 50 reviewed. Next: debate, how to disagree politely and how to persuade.
+words
+# 소문일 뿐이에요 | مجرّد شائعة | It's only a rumour
+rule | نقل عن مصدر: 것으로 알려졌다. استنتاج: 것으로 보인다. | From a source: 것으로 알려졌다. From the signs: 것으로 보인다.
+rule | رفض الاستنتاج: -다고 해서 -는 것은 아니다. الحصر: -(으)ㄹ 뿐이다. | Against a hasty conclusion: -다고 해서 -는 것은 아니다. Only this: -(으)ㄹ 뿐이다.
+- 근거 없는 이야기예요. | كلام بلا دليل. | It's a story without any basis.
+- 제가 알기로는 | حسب ما أعرف | as far as I know
+- 원인은 날씨로 보인다. | يبدو أن السبب هو الطقس. | The cause appears to be the weather.
+- 제 생각을 말했을 뿐이에요. | قلت رأيي فقط. | I only said what I think.
+> 그 소문은 사실이 아닌 것으로 알려졌다. | ذُكر أن تلك الشائعة غير صحيحة. | The rumour is reported to be untrue.
+> 제목이 자극적이라고 해서 내용이 재미있는 것은 아니다. | العنوان المثير لا يعني أن المحتوى ممتع. | A sensational headline doesn't make the content interesting.
+? 경찰에 따르면 사고로 세 명이 ___ 것으로 알려졌다. | 다친 / 다치다 / 다쳐서 | قبل 것 صيغة الوصف: 다친. | 것 needs the describing form: 다친.
+? 불이 다 꺼져 있다. 가게는 벌써 문을 닫은 것으로 ___. | 보인다 / 듣는다 / 보낸다 | استنتاج من الدلائل: 것으로 보인다. | A conclusion from the signs: 것으로 보인다.
+? 비싼 가방___ 해서 꼭 튼튼한 것은 아니에요. | 이라고 / 다고 / 는다고 | بعد اسم: 이라고 해서. | After a noun: 이라고 해서.
+? 저는 사실을 말했을 ___이에요. 과장하지 않았어요. | 뿐 / 밖에 / 만큼 | «لم أقل إلا الحقيقة»: 말했을 뿐이에요. | “I only told the truth”: 말했을 뿐이에요.
+? 신문에서 잘못된 내용을 다음 날 ___. | 정정했어요 / 제보했어요 / 속았어요 | تصحيح خطأ منشور: 정정하다. | Correcting a printed mistake: 정정하다.
+? 신문사의 의견을 담은 글을 ___이라고 해요. | 사설 / 독자 / 특파원 | مقال رأي الصحيفة: 사설. | The paper's own opinion piece: 사설.
+? 광고에 ___ 필요 없는 물건을 샀어요. | 속아서 / 퍼뜨려서 / 취재해서 | خدعنا الإعلان: 광고에 속다. | The advert fooled us: 광고에 속다.
+? 그 글은 믿지 마세요. 아무 ___가 없어요. | 근거 / 독자 / 기자 | لا دليل عليه: 근거가 없다. | There is no evidence: 근거가 없다.

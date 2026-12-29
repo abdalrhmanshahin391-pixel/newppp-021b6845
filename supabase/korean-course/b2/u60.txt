@@ -1,0 +1,214 @@
+@unit 60 | الاقتصاد والمجتمع | Economy and society
+
+@words W1 | الاقتصاد بالأرقام | The economy in figures
+경제 성장 | نموّ اقتصادي | economic growth | 올해는 경제 성장이 조금 느려요. | النموّ الاقتصادي بطيء قليلًا هذا العام. | Economic growth is a little slow this year. | 📈
+수출 | تصدير | exports | 한국은 자동차 수출이 많아요. | تصدّر كوريا كثيرًا من السيارات. | Korea has large car exports. | 🚢
+수입 | استيراد | imports | 이 나라는 밀을 대부분 수입에 의존해요. | يعتمد هذا البلد على الاستيراد في معظم قمحه. | This country depends on imports for most of its wheat. | 📦
+실업률 | نسبة البطالة | unemployment rate | 새 공장 덕분에 실업률이 내려갔어요. | انخفضت نسبة البطالة بفضل المصنع الجديد. | Thanks to the new factory, unemployment fell. | 📉
+세금 | ضريبة | tax | 월급에서 세금을 먼저 내요. | ندفع الضريبة من الراتب أولًا. | Tax is paid from our salary first. | 🧾
+예산 | ميزانية | budget | 올해 교육 예산은 작년보다 많아요. | ميزانية التعليم هذا العام أكبر من العام الماضي. | This year's education budget is bigger than last year's. | 🧮
+중소기업 | شركة صغيرة أو متوسطة | small or medium-sized company | 형은 직원이 서른 명인 중소기업에 다녀요. | يعمل أخي في شركة صغيرة فيها ثلاثون موظفًا. | My older brother works for a small firm with thirty staff. | 🏢
+제조업 | قطاع الصناعة | manufacturing | 이 도시에서는 제조업이 가장 중요해요. | الصناعة أهم قطاع في هذه المدينة. | Manufacturing is what matters most in this city. | 🏭
+통계 | إحصاءات | statistics | 정확한 통계가 있어야 계획을 세워요. | لا نضع خطة إلا بإحصاءات دقيقة. | You need exact statistics to make a plan. | 📊
+비율 | نسبة | ratio, proportion | 우리 회사는 여성 직원의 비율이 높아요. | نسبة الموظفات في شركتنا عالية. | Our company has a high proportion of women. | ➗
+증가해요 | يزداد (증가하다) | increase (증가하다) | 외국인 관광객이 해마다 증가해요. | يزداد السياح الأجانب كل عام. | Foreign tourists increase every year. | ⬆️
+감소해요 | يتناقص (감소하다) | decrease (감소하다) | 겨울에는 아이스크림 판매가 감소해요. | تقلّ مبيعات المثلّجات في الشتاء. | Ice cream sales decrease in winter. | ⬇️
+* 지난달에 과일 {수입}이 크게 늘었어요. | زاد استيراد الفواكه كثيرًا الشهر الماضي. | Fruit imports rose sharply last month.
+* 정부가 내년 {예산}을 발표했습니다. | أعلنت الحكومة ميزانية العام القادم. | The government announced next year's budget.
+* 작은 가게들은 {세금}이 부담스럽다고 해요. | تقول المحلّات الصغيرة إن الضرائب ثقيلة عليها. | Small shops say taxes are a burden.
+* 농촌 인구가 10년 동안 계속 {감소했다}. | تناقص سكان الريف عشر سنوات متواصلة. | The rural population kept falling for ten years.
+* 이 {통계}는 작년에 조사한 것이에요. | جُمعت هذه الإحصاءات العام الماضي. | These statistics were gathered last year.
+* 온라인으로 물건을 사는 사람이 {증가하고} 있다. | يزداد من يشترون عبر الإنترنت. | The number of people shopping online is increasing.
+
+@lesson S1 | 자료 읽기 | نقرأ البيانات | Reading data
+intro | في اختبار التوبيك وفي العمل نشرح الرسوم البيانية. نتعلّم أن نقول ماذا يعرض الرسم، وكيف تغيّرت الأرقام، وبأي سرعة. | In the TOPIK exam and at work we explain graphs. We learn to say what a graph shows, how the figures changed, and how fast.
+sum | نبدأ بـ 그래프를 보면، ونصف التغيّر: 두 배로 늘었다، 절반으로 줄었다، 거의 변화가 없다. | Begin with 그래프를 보면 and describe the change: 두 배로 늘었다, 절반으로 줄었다, 거의 변화가 없다.
+# 그래프를 보면 | إذا نظرنا إلى الرسم | Looking at the graph
+rule | نعرّف الرسم: 이 그래프는 …을 나타냅니다 = هذا الرسم يبيّن… | Say what it shows: 이 그래프는 …을 나타냅니다 = this graph shows…
+rule | 그래프를 보면 …다는 것을 알 수 있습니다 = يتّضح من الرسم أن… | 그래프를 보면 …다는 것을 알 수 있습니다 = the graph tells us that…
+rule | الترتيب: …이 가장 많고, …이 그 뒤를 이었습니다 = الأكثر… يليه… | Ranking: …이 가장 많고, …이 그 뒤를 이었습니다 = most of all…, followed by…
+- 이 그래프는 인구를 나타냅니다. | يبيّن هذا الرسم عدد السكان. | This graph shows the population.
+- 그래프를 보면 | إذا نظرنا إلى الرسم | if we look at the graph
+- 가장 많습니다. | هو الأكثر. | It is the highest.
+- 그 뒤를 이었습니다. | جاء بعده. | It came next.
+> 이 그래프는 지난 5년간의 수출을 나타냅니다. | يبيّن هذا الرسم الصادرات في السنوات الخمس الماضية. | This graph shows exports over the past five years.
+> 버스가 가장 많고 지하철이 그 뒤를 이었습니다. | الحافلة هي الأكثر، ويليها المترو. | The bus came first, followed by the underground.
+? 이 그래프는 한국의 실업률을 ___. | 나타냅니다 / 나타납니다 / 나갑니다 | الرسم يبيّن شيئًا (مفعول به): 나타내다. | The graph shows something (an object): 나타내다.
+? 그래프를 ___ 커피 소비가 늘었다는 것을 알 수 있습니다. | 보면 / 보지만 / 보려고 | إذا نظرنا إلى الرسم: 보면. | If we look at the graph: 보면.
+? 1위는 여행이고, 운동이 그 ___를 이었습니다. | 뒤 / 앞 / 옆 | جاء بعده: 그 뒤를 잇다. | It came next: 그 뒤를 잇다.
+? 표에서 물가가 올랐다는 ___을 알 수 있습니다. | 것 / 수 / 줄 | جملة + 다는 것을 알 수 있다. | A clause + 다는 것을 알 수 있다.
+? 조사 결과: 버스 50%, 지하철 30%, 자전거 20%. ___ 이용하는 사람이 가장 많다. | 버스를 / 지하철을 / 자전거를 | خمسون بالمئة هي الأعلى. | Fifty per cent is the highest.
+? 이 자료는 2024년에 1,000명을 ___ 것입니다. | 조사한 / 수출한 / 감소한 | جمع المعلومات من الناس: 조사하다. | Collecting information from people: 조사하다.
+# 두 배로 늘었습니다 | تضاعف | It doubled
+rule | التغيّر الكبير: 두 배로 늘다 (تضاعف)، 절반으로 줄다 (نقص إلى النصف). | Big changes: 두 배로 늘다 (double), 절반으로 줄다 (halve).
+rule | السرعة: 크게، 빠르게 / 조금씩، 꾸준히. | Speed: 크게, 빠르게 / 조금씩, 꾸준히.
+rule | 에서 …으로 يبيّن البداية والنهاية: 10%에서 15%로 올랐습니다. | 에서 …(으)로 gives the start and the end: 10%에서 15%로 올랐습니다.
+- 두 배로 늘었습니다. | تضاعف. | It doubled.
+- 절반으로 줄었습니다. | نقص إلى النصف. | It fell by half.
+- 거의 변화가 없습니다. | لا تغيّر يُذكر. | There is hardly any change.
+- 꾸준히 오르고 있습니다. | يرتفع باستمرار. | It is rising steadily.
+> 관광객이 3년 만에 두 배로 늘었습니다. | تضاعف السياح في ثلاث سنوات. | Tourist numbers doubled in three years.
+> 실업률은 5%에서 3%로 떨어졌습니다. | انخفضت البطالة من 5٪ إلى 3٪. | Unemployment fell from 5% to 3%.
+? 회원이 100명에서 200명이 됐다. 회원이 ___ 늘었다. | 두 배로 / 절반으로 / 세 배로 | من 100 إلى 200: الضعف. | From 100 to 200: double.
+? 작년 60만 명, 올해 30만 명. 방문객이 ___ 줄었다. | 절반으로 / 두 배로 / 조금도 | من 60 إلى 30: النصف. | From 60 to 30: half.
+? 물가 상승률이 2%___ 4%로 올랐습니다. | 에서 / 에 / 까지 | نقطة البداية: 에서. | The starting point: 에서.
+? 2022년 41%, 2023년 41%, 2024년 42%. ___ 변화가 없다. | 거의 / 크게 / 갑자기 | الأرقام شبه ثابتة: 거의 변화가 없다. | The figures are nearly the same: 거의 변화가 없다.
+? 해마다 1%씩 올랐습니다. 다시 말해 ___ 올랐습니다. | 꾸준히 / 갑자기 / 절반으로 | كل سنة بالقدر نفسه: 꾸준히. | By the same amount every year: 꾸준히.
+? 수입 비율이 30%에서 12%로 크게 ___. | 떨어졌습니다 / 올랐습니다 / 같았습니다 | الرقم الثاني أصغر: 떨어지다. | The second figure is smaller: 떨어지다.
+
+@words W2 | تجارة عادلة ومجتمع أعدل | Fair trade, fairer society
+공정 무역 | تجارة عادلة | fair trade | 이 가게는 공정 무역 초콜릿만 팔아요. | لا يبيع هذا المحلّ إلا شوكولاتة التجارة العادلة. | This shop sells only fair trade chocolate. | 🍫
+생산자 | مُنتِج | producer | 시장에서 생산자를 직접 만날 수 있어요. | يمكن لقاء المنتجين مباشرةً في السوق. | At the market you can meet the producers in person. | 🧑‍🌾
+농가 | أسرة مزارعة، بيت فلّاحين | farm household | 비가 안 와서 농가들이 걱정해요. | المزارعون قلقون لأن المطر لا ينزل. | Farming families are worried because there is no rain. | 🚜
+유통 과정 | مراحل التوزيع | distribution process | 유통 과정이 짧으면 값이 싸져요. | يرخص السعر إذا قصرت مراحل التوزيع. | Prices fall when the distribution process is short. | 🚚
+임금 격차 | تفاوت الأجور | pay gap | 큰 회사와 작은 회사의 임금 격차가 커요. | تفاوت الأجور كبير بين الشركات الكبيرة والصغيرة. | The pay gap between big and small companies is wide. | 💹
+최저 임금 | الحدّ الأدنى للأجور | minimum wage | 내년에는 최저 임금이 조금 올라요. | سيرتفع الحدّ الأدنى للأجور قليلًا العام القادم. | The minimum wage goes up a little next year. | 🪙
+소득 | دخل | income | 두 사람은 소득의 10%를 저축해요. | يدّخر الاثنان عشرة بالمئة من دخلهما. | The two of them save 10% of their income. | 💰
+중산층 | الطبقة الوسطى | middle class | 중산층이 많아야 사회가 튼튼해요. | يقوى المجتمع حين تكبر الطبقة الوسطى. | A society is strong when its middle class is large. | 🏠
+사회적 기업 | مؤسسة اجتماعية | social enterprise | 이 빵집은 어르신들이 일하시는 사회적 기업이에요. | هذا المخبز مؤسسة اجتماعية يعمل فيها كبار السن. | This bakery is a social enterprise where older people work. | 🥖
+원산지 | بلد المنشأ | place of origin | 고기를 살 때는 원산지를 꼭 확인해요. | أتحقق دائمًا من بلد المنشأ حين أشتري اللحم. | When I buy meat I always check where it comes from. | 🏷️
+분배해요 | يوزّع (분배하다) | distribute, share out (분배하다) | 이 조합은 이익을 똑같이 분배해요. | توزّع هذه التعاونية الأرباح بالتساوي. | This cooperative shares out its profits equally. | 🍰
+거래해요 | يتعامل تجاريًا (거래하다) | trade, do business (거래하다) | 우리 회사는 여러 나라와 거래해요. | تتعامل شركتنا مع دول عديدة. | Our company trades with many countries. | 🤝
+* 커피 {농가}가 정당한 값을 받아야 해요. | يجب أن ينال مزارعو القهوة سعرًا عادلًا. | Coffee farmers should get a fair price.
+* {소득}이 늘어도 물가가 오르면 소용없어요. | لا فائدة من زيادة الدخل إذا ارتفعت الأسعار. | A higher income is no use if prices go up.
+* 이익을 직원들에게 공평하게 {분배했습니다}. | وزّعنا الأرباح على الموظفين بعدل. | We shared the profits fairly among the staff.
+* 상자에 {원산지}가 요르단이라고 적혀 있어요. | مكتوب على الصندوق أن بلد المنشأ الأردن. | The box says the place of origin is Jordan.
+* 농부와 직접 {거래하면} 신선한 채소를 살 수 있어요. | إذا تعاملنا مع المزارع مباشرةً اشترينا خضارًا طازجة. | If you deal directly with farmers, you can buy fresh vegetables.
+* {최저 임금}으로 서울에서 살기는 쉽지 않아요. | العيش في سيول بالحدّ الأدنى للأجور ليس سهلًا. | Living in Seoul on the minimum wage isn't easy.
+
+@lesson G1 | 늘다에서 증가로 | من الفعل إلى الاسم | From verbs to nouns
+intro | نقول في الحديث «الأسعار ارتفعت»، ويكتب الصحفي «ارتفاع الأسعار». نتعلّم أن نحوّل الجملة إلى اسم لنفهم العناوين ونكتب التقارير. | In conversation we say “prices went up”; a journalist writes “rise in prices”. We learn to turn a sentence into a noun, to understand headlines and write reports.
+sum | الفعل اليومي وصورته الرسمية: 늘다 ← 증가، 줄다 ← 감소، 오르다 ← 상승. وبعد الاسم: 로 인해. | The everyday verb and its formal noun: 늘다 → 증가, 줄다 → 감소, 오르다 → 상승. After the noun: 로 인해.
+# 물가가 올랐다 → 물가 상승 | ارتفعت الأسعار ← ارتفاعها | Prices rose → price rise
+rule | لكثير من الأفعال اليومية اسم رسمي: 오르다 ← 상승، 내리다 ← 하락. | Many everyday verbs have a formal noun: 오르다 → 상승, 내리다 → 하락.
+rule | في العنوان تختفي الأدوات: 물가가 올랐다 ← 물가 상승. | In a headline the particles go: 물가가 올랐다 → 물가 상승.
+rule | الاسم + 하다 يعيده فعلًا رسميًا: 수출이 증가했다. | The noun + 하다 makes a formal verb again: 수출이 증가했다.
+= 늘다 → 증가 | يزيد ← زيادة | increase
+= 줄다 → 감소 | يقلّ ← تناقص | decrease
+- 물가 상승 | ارتفاع الأسعار | a rise in prices
+- 가격 하락 | انخفاض السعر | a fall in price
+- 인구 감소 | تناقص السكان | a fall in population
+- 수출 증가 | زيادة الصادرات | an increase in exports
+> 올해 상반기 수출이 크게 증가했다. | زادت الصادرات كثيرًا في النصف الأول من العام. | Exports increased sharply in the first half of the year.
+> 물가 상승이 서민의 생활을 힘들게 한다. | ارتفاع الأسعار يصعّب حياة عامة الناس. | Rising prices make life hard for ordinary people.
+? 수출이 늘었다. → 수출 ___ | 증가 / 감소 / 하락 | 늘다 ← 증가. | 늘다 → 증가.
+? 집값이 내렸다. → 집값 ___ | 하락 / 상승 / 증가 | 내리다 ← 하락. | 내리다 → 하락.
+? 기온이 올랐다. → 기온 ___ | 상승 / 감소 / 하락 | 오르다 ← 상승. | 오르다 → 상승.
+? 아이들의 수가 줄었다. → 아이들의 수가 ___. | 감소했다 / 증가했다 / 상승했다 | 줄다 ← 감소하다. | 줄다 → 감소하다.
+? 신문 제목으로 알맞은 것은 “___”이다. | 쌀 가격 상승 / 쌀값이 올랐어요 / 쌀이 비싸네요 | العنوان أسماء بلا نهايات. | A headline is nouns with no endings.
+? 다음 중 뜻이 다른 말은 “___”이다. | 감소 / 증가 / 늘어남 | 증가 و 늘어남 زيادة، و 감소 نقصان. | 증가 and 늘어남 mean more, 감소 means less.
+# 인구 감소로 인해 | بسبب تناقص السكان | Owing to a fall in population
+rule | الاسم + (으)로 인해 = بسبب: 인구 감소로 인해 학교가 문을 닫았다. | Noun + (으)로 인해 = owing to: 인구 감소로 인해 학교가 문을 닫았다.
+rule | قبل اسم آخر: (으)로 인한: 물가 상승으로 인한 어려움. | Before another noun: (으)로 인한: 물가 상승으로 인한 어려움.
+rule | الاسم + 에 따라 = تبعًا لـ: 소득 증가에 따라 소비도 늘었다. | Noun + 에 따라 = along with: 소득 증가에 따라 소비도 늘었다.
+- 인구 감소로 인해 | بسبب تناقص السكان | owing to the fall in population
+- 가격 상승으로 인한 부담 | عبء سبّبه ارتفاع السعر | the burden caused by higher prices
+- 소득 증가에 따라 | تبعًا لزيادة الدخل | as incomes rise
+- 소비 감소의 원인 | سبب تراجع الاستهلاك | the cause of the fall in consumption
+> 원두 가격 상승으로 인해 커피값이 올랐다. | غلت القهوة بسبب ارتفاع سعر البنّ. | Owing to higher bean prices, coffee has gone up.
+> 소득 증가에 따라 여행객도 늘었다. | زاد المسافرون تبعًا لزيادة الدخل. | As incomes rose, so did the number of travellers.
+? 학생 수 감소로 ___ 시골 학교 두 곳이 문을 닫았다. | 인해 / 인한 / 위해 | قبل جملة: (으)로 인해. | Before a clause: (으)로 인해.
+? 농민들의 가장 큰 걱정은 가뭄으로 ___ 피해이다. | 인한 / 인해 / 인하면 | قبل اسم (피해): 인한. | Before a noun (피해): 인한.
+? 기온 상승___ 인해 얼음이 빨리 녹고 있다. | 으로 / 로 / 에 | 상승 ينتهي بحرف ساكن: 으로. | 상승 ends in a consonant: 으로.
+? 인터넷 이용의 증가___ 따라 시장의 모습도 달라졌다. | 에 / 를 / 로 | التعبير: 에 따라. | The phrase: 에 따라.
+? “손님이 줄어서 걱정이다.” = “손님 ___로 걱정이다.” | 감소 / 증가 / 상승 | 줄다 ← 감소. | 줄다 → 감소.
+? 소비 감소___ 원인은 여러 가지이다. | 의 / 를 / 에서 | اسم يصف اسمًا: 의. | One noun describing another: 의.
+
+@lesson G2 | 달하다·차지하다·나타나다 | يبلغ، ويشكّل، وتبيّن أن | Reaches, makes up, was found
+intro | ثلاثة تعابير لا يخلو منها أي تقرير: رقم كبير وصلنا إليه، وحصّة من الكل، ونتيجة أظهرها استطلاع. | Three phrases that no report can do without: a large figure that was reached, a share of the whole, and a finding from a survey.
+sum | رقم كبير: 만 명에 달한다. حصّة: 30%를 차지한다. نتيجة: 많은 것으로 나타났다. | A large figure: 만 명에 달한다. A share: 30%를 차지한다. A finding: 많은 것으로 나타났다.
+# 만 명에 달한다, 절반을 차지한다 | يبلغ، ويشكّل | Reaches, makes up
+rule | 에 달하다 = يبلغ رقمًا نراه كبيرًا: 참가자가 만 명에 달한다. | 에 달하다 = reach a figure we find large: 참가자가 만 명에 달한다.
+rule | 을/를 차지하다 = يشكّل حصّة من الكل: 절반을 차지한다. | 을/를 차지하다 = make up a share of the whole: 절반을 차지한다.
+rule | للرقم الصغير نقول 에 불과하다: 3%에 불과하다. | For a small figure use 에 불과하다: 3%에 불과하다.
+- 백만 원에 달한다 | يبلغ مليون وون | it reaches a million won
+- 절반을 차지한다 | يشكّل النصف | it makes up half
+- 1위를 차지했다 | احتلّ المركز الأول | it took first place
+- 3%에 불과하다 | لا يتجاوز 3٪ | it is a mere 3%
+> 축제를 찾은 사람이 십만 명에 달했다. | بلغ زوّار المهرجان مئة ألف. | Visitors to the festival reached a hundred thousand.
+> 식비가 생활비의 40%를 차지한다. | تشكّل نفقات الطعام 40٪ من مصروف المعيشة. | Food makes up 40% of living costs.
+? 한 달 임대료가 500만 원에 ___. 너무 비싸다. | 달한다 / 불과하다 / 차지한다 | رقم نراه كبيرًا: 에 달하다. | A figure we find large: 에 달하다.
+? 제조업이 전체 수출의 60%___ 차지한다. | 를 / 에 / 로 | الحصّة مفعول به: 를 차지하다. | The share is an object: 를 차지하다.
+? 찬성한 사람은 4%에 ___. 거의 모두가 반대했다. | 불과했다 / 달했다 / 차지했다 | نسبة صغيرة: 에 불과하다. | A tiny figure: 에 불과하다.
+? 이 회사는 직원이 많다. 3만 명___ 달한다. | 에 / 을 / 의 | التعبير: 에 달하다. | The phrase: 에 달하다.
+? 우리 팀은 이번 대회에서 1위를 ___. | 차지했다 / 달했다 / 불과했다 | يحتلّ مركزًا: 차지하다. | Taking a place: 차지하다.
+? 200명 중 100명이 버스를 탄다. 버스 이용자가 ___을 차지한다. | 절반 / 전체 / 최저 | 100 من 200 = النصف. | 100 out of 200 is half.
+# 많은 것으로 나타났다 | تبيّن أن العدد كبير | It was found that
+rule | -(으)ㄴ/는 것으로 나타나다 = أظهرت النتائج أن. أسلوب التقارير. | -(으)ㄴ/는 것으로 나타나다 = results show that. The language of reports.
+rule | قبلها نذكر المصدر: 조사 결과، 설문 조사에 따르면. | The source comes first: 조사 결과, 설문 조사에 따르면.
+rule | فعل حاضر + 는، ماضٍ + (으)ㄴ، صفة + (으)ㄴ، اسم + 인 것으로. | Verb now + 는, past + (으)ㄴ, adjective + (으)ㄴ, noun + 인 것으로.
+- 조사 결과 | نتيجة الاستطلاع، تبيّن من الاستطلاع | the survey found
+- 설문 조사 | استبيان | questionnaire survey
+- 늘어난 것으로 나타났다 | تبيّن أنه زاد | it was found to have increased
+- 응답자 | المجيب عن الاستبيان | respondent
+> 조사 결과 청년의 소득이 줄어든 것으로 나타났다. | أظهر الاستطلاع أن دخل الشباب قد قلّ. | The survey found that young people's incomes had fallen.
+> 응답자의 70%가 만족하는 것으로 나타났다. | تبيّن أن 70٪ من المشاركين راضون. | It was found that 70% of respondents were satisfied.
+? 조사 결과 물가를 걱정하는 사람이 많은 것으로 ___. | 나타났다 / 차지했다 / 달했다 | نتيجة استطلاع: 것으로 나타나다. | A survey finding: 것으로 나타나다.
+? 젊은 층은 요즘 텔레비전을 거의 안 ___ 것으로 나타났다. | 보는 / 봐서 / 보다 | فعل في الحاضر + 는 것. | A present verb + 는 것.
+? 설문 조사에 ___ 학생의 절반이 아침을 안 먹는다고 한다. | 따르면 / 대하면 / 달하면 | المصدر: 에 따르면. | The source: 에 따르면.
+? 가장 큰 고민은 취업___ 것으로 나타났다. | 인 / 은 / 한 | اسم + 인 것으로. | Noun + 인 것으로.
+? 작년보다 실업률이 ___ 것으로 나타났다. | 떨어진 / 떨어지면 / 떨어져서 | ماضٍ + (으)ㄴ 것으로. | Past + (으)ㄴ 것으로.
+? 보고서에 어울리는 문장은 “응답자의 반이 ___”이다. | 찬성한 것으로 나타났다 / 찬성이래, 대박! / 찬성했잖아 | التقرير يحتاج إلى أسلوب مكتوب محايد. | A report needs a neutral written style.
+
+@lesson R1 | 읽기: 5,000원은 어디로 갈까? | قراءة: أين تذهب 5,000 وون؟ | Reading: Where do the 5,000 won go?
+intro | يوجين صاحبة مقهى صغير، علّقت على الجدار جدولًا يشرح أين يذهب ثمن فنجان القهوة. وحدث ما لم يتوقّعه أحد. | Yujin runs a small café. On the wall she hung a table that shows where the price of a cup of coffee goes. What happened next surprised everyone.
+sum | حصّة المزارع قليلة، فاختارت يوجين التجارة العادلة، وزاد زبائنها حين شرحت لهم السبب. | The farmer's share is small, so Yujin chose fair trade, and explaining why brought more customers.
+# 유진 씨의 벽에 붙은 표 | جدول على جدار المقهى | The table on Yujin's wall
+rule | اتبع الأرقام في النص: من يأخذ كم؟ وماذا تغيّر بعد ثلاثة أشهر؟ | Follow the figures in the text: who gets how much, and what changed after three months?
+- 표 | جدول | table, chart
+- 원두 | حبوب البنّ | coffee beans
+- 단골손님 | زبون دائم | regular customer
+- 예상과 달리 | خلافًا للتوقّع | contrary to expectations
+> 유진 씨의 카페 벽에는 표가 하나 붙어 있다. 제목은 ‘5,000원은 어디로 갈까?’이다. | على جدار مقهى يوجين جدول عنوانه: «أين تذهب 5,000 وون؟». | On the wall of Yujin's café hangs a table: “Where do the 5,000 won go?”
+> 표에 따르면 임대료와 월급이 커피값의 60%를 차지한다. 원두 가격은 500원에 불과하다. | يشكّل الإيجار والرواتب 60٪ من السعر. أما البنّ فلا يتجاوز 500 وون. | Rent and wages make up 60% of the price. The beans cost a mere 500 won.
+> “그중에서 농부가 받는 돈은 200원쯤이에요. 그래서 공정 무역 원두로 바꿨어요.” | «لا ينال المزارع منها إلا نحو 200 وون، لهذا انتقلت إلى بنّ التجارة العادلة». | “The farmer gets about 200 of that. So I changed to fair trade beans.”
+> 공정 무역 원두는 조금 비싸다. 유진 씨는 커피값을 300원 올리고, 표 아래에 이유를 적었다. | هذا البنّ أغلى قليلًا. رفعت يوجين السعر 300 وون وكتبت السبب تحت الجدول. | Those beans cost more. Yujin added 300 won and wrote the reason below the table.
+> 친구들은 손님이 줄 것이라고 했다. 그러나 예상과 달리 석 달 뒤 손님은 20% 증가했다. | توقّع أصدقاؤها أن يقلّ الزبائن، لكنهم زادوا 20٪ بعد ثلاثة أشهر. | Friends said she would lose customers. Yet after three months they were up 20%.
+> 단골손님들에게 물어본 결과, 열 명 중 일곱 명이 표를 읽고 다시 온 것으로 나타났다. | سألت الزبائن الدائمين، فتبيّن أن سبعة من عشرة عادوا لأنهم قرؤوا الجدول. | She asked her regulars: seven out of ten had come back after reading the table.
+? 표에서 커피값의 60%를 차지하는 것은 ___이다. | 임대료와 월급 / 원두와 우유 / 세금 | في النص: 임대료와 월급이 60%를 차지한다. | In the text: 임대료와 월급이 60%를 차지한다.
+? 농부는 처음에 커피 한 잔에서 ___쯤 받았다. | 200원 / 500원 / 300원 | في النص: 농부가 받는 돈은 200원쯤. | In the text: 농부가 받는 돈은 200원쯤.
+? 유진 씨는 원두를 바꾸고 커피값을 ___. | 조금 올렸다 / 조금 내렸다 / 그대로 두었다 | في النص: 커피값을 300원 올리고. | In the text: 커피값을 300원 올리고.
+? 유진 씨는 표 아래에 ___를 적었다. | 값을 올린 이유 / 농부의 주소 / 친구의 전화번호 | في النص: 표 아래에 이유를 적었다. | In the text: 표 아래에 이유를 적었다.
+? 석 달 뒤 카페의 손님은 ___. | 늘었다 / 줄었다 / 변화가 없었다 | في النص: 손님은 20% 증가했다. | In the text: 손님은 20% 증가했다.
+? 단골손님 열 명 중 ___이 표를 읽고 다시 왔다. | 일곱 명 / 두 명 / 다섯 명 | في النص: 열 명 중 일곱 명. | In the text: 열 명 중 일곱 명.
+# 말의 뿌리: 산·세·증·감 | جذور الكلمات | Word roots
+rule | 증 و 감 متضادّان: 증가 زيادة، 감소 نقصان. | 증 and 감 are opposites: 증가 is more, 감소 is less.
+rule | 생산 = 생 (يولد) + 산 (يُنتج): نصنع شيئًا جديدًا. | 생산 = 생 (bring to life) + 산 (produce): making something new.
+= 산 | يُنتج: 생산، 농산물 | produce: 생산, 농산물
+= 세 | ضريبة: 세금، 면세 | tax: 세금, 면세
+= 증 | يزيد: 증가، 급증 | grow in number: 증가, 급증
+= 감 | ينقص: 감소، 절감 | lessen: 감소, 절감
+- 농산물 | منتجات زراعية | farm produce
+- 면세 | معفى من الضريبة | tax-free
+- 급증 | زيادة سريعة مفاجئة | a sudden sharp increase
+- 비용 절감 | تخفيض التكاليف | cutting costs
+> 이 시장에서는 신선한 농산물을 싸게 판다. | يبيعون في هذا السوق منتجات زراعية طازجة بسعر رخيص. | This market sells fresh farm produce cheaply.
+> 회사는 비용 절감을 위해 종이를 아낀다. | توفّر الشركة الورق لتخفيض التكاليف. | The company saves paper to cut costs.
+? 쌀, 사과, 배추는 모두 ___이다. | 농산물 / 면세 / 급증 | ما تنتجه الأرض: 농산물. | What the land produces: 농산물.
+? 한 달 사이에 주문이 다섯 배로 ___했다. | 급증 / 감소 / 절감 | زيادة سريعة جدًا: 급증. | A very fast increase: 급증.
+? 전기를 아껴서 비용 ___에 성공했다. | 절감 / 급증 / 생산 | تخفيض المصروف: 절감. | Bringing costs down: 절감.
+? 공항의 ___ 가게에서는 세금이 없어서 물건이 싸다. | 면세 / 농산물 / 절감 | بلا ضريبة: 면세. | Without tax: 면세.
+? “세금”의 “세”와 뜻이 같은 “세”가 있는 말은 “___”이다. | 면세 / 세탁 / 세배 | 면세 = بلا ضريبة. | 면세 = tax-free.
+? “증가”의 반대말은 “___”이다. | 감소 / 생산 / 급증 | الزيادة ضدّها 감소. | The opposite of an increase is 감소.
+
+@lesson Q1 | 60과 복습 | مراجعة الوحدة 60 | Review: unit 60
+intro | مراجعة كلمات الاقتصاد، وقراءة الرسوم البيانية، وتحويل الأفعال إلى أسماء، ولغة التقارير. | Review of economic vocabulary, reading graphs, turning verbs into nouns, and the language of reports.
+sum | راجعنا الوحدة 60. التالي: الفن والجمال، ونقد الأعمال، وكلمات تقلّد الأصوات والحركات. | Unit 60 reviewed. Next: art and beauty, criticism, and words that imitate sounds and movements.
+words
+# 통계로 본 우리 사회 | مجتمعنا بالأرقام | Our society in figures
+rule | في التقارير: 증가، 감소، 상승، 하락، ثم (으)로 인해 أو 에 따라. | In reports: 증가, 감소, 상승, 하락, then (으)로 인해 or 에 따라.
+rule | رقم كبير 에 달하다، صغير 에 불과하다، حصّة 을/를 차지하다. | Large figure 에 달하다, small 에 불과하다, share 을/를 차지하다.
+- 그래프를 보면 | إذا نظرنا إلى الرسم | if we look at the graph
+- 두 배로 늘었습니다. | تضاعف. | It doubled.
+- 물가 상승으로 인해 | بسبب ارتفاع الأسعار | owing to rising prices
+- 조사 결과 | تبيّن من الاستطلاع | the survey found
+> 여성이 전체 직원의 절반을 차지한다. | تشكّل النساء نصف الموظفين. | Women make up half of all staff.
+> 최저 임금 상승에 따라 소득도 늘었다. | زاد الدخل تبعًا لارتفاع الحدّ الأدنى للأجور. | As the minimum wage rose, incomes grew too.
+? 기름값이 내렸다. → 기름값 ___ | 하락 / 상승 / 증가 | 내리다 ← 하락. | 내리다 → 하락.
+? 방문객이 하루에 만 명에 ___. 정말 많다. | 달한다 / 불과하다 / 차지한다 | رقم كبير: 에 달하다. | A large figure: 에 달하다.
+? 조사 결과 직원의 80%가 만족하는 것으로 ___. | 나타났다 / 나타냈다 / 나갔다 | نتيجة استطلاع: 나타나다. | A survey finding: 나타나다.
+? 나라가 국민에게서 받는 돈은 ___이다. | 세금 / 소득 / 용돈 | ما تأخذه الدولة: 세금. | What the state collects: 세금.
+? 다른 나라에 물건을 파는 것을 ___이라고 한다. | 수출 / 수입 / 분배 | البيع إلى الخارج: 수출. | Selling abroad: 수출.
+? 지금 가장 심각한 것은 인구 감소로 ___ 문제이다. | 인한 / 인해 / 인하여 | قبل اسم (문제): 인한. | Before a noun (문제): 인한.
+? 실업률이 6%에서 3%가 됐다. ___ 줄었다. | 절반으로 / 두 배로 / 조금도 | من 6 إلى 3: النصف. | From 6 to 3: half.
+? 농부에게 정당한 값을 주는 거래를 ___이라고 한다. | 공정 무역 / 임금 격차 / 최저 임금 | سعر عادل للمزارع: 공정 무역. | A fair price for the farmer: 공정 무역.

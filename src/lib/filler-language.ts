@@ -16,7 +16,7 @@ export function fillerLanguage(
   },
 ): FillerLanguage {
   if (/[\u0600-\u06ff]/u.test(spoken)) return "ar";
-  // A learner of French, Spanish, Armenian or Japanese speaks it or English, never German ("du", "die").
+  // A learner of French, Spanish, Armenian, Japanese or Korean speaks it or English, never German ("du", "die").
   const course = courseLanguage(call.learning);
   if (course && /\p{L}/u.test(spoken)) return looksEnglish(spoken) ? "en" : course;
   if (/[äöüß]|\b(?:ich|du|der|die|das|nicht|bitte|danke|guten|morgen)\b/iu.test(spoken))

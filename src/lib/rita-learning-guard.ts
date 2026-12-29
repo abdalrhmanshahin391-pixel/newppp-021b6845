@@ -3,6 +3,7 @@
 // or in what Uzywa answered, so an invented or neighbouring word can never slip in.
 import { foldArmenian } from "./armenian.ts";
 import { foldJapanese, holdsJapanese, japaneseText, keepKana, plainJapanese } from "./japanese.ts";
+import { koreanText, NOUN_END } from "./korean.ts";
 import type { LearningItem } from "./rita-learning.ts";
 import { learningKey } from "./rita-learning.ts";
 
@@ -43,6 +44,11 @@ export function appearsIn(term: string, ...texts: string[]): boolean {
   if (!bare) return false;
   // Japanese writes no spaces, so a word is looked for anywhere in it.
   if (japaneseText(bare)) return texts.some((text) => holdsJapanese(fold(text), bare));
+  if (koreanText(term)) {
+    // A Korean noun carries its particle: 친구 is said as 친구가. (`fold` takes the syllables apart.)
+    const word = new RegExp(`(?:^| )${bare.normalize("NFC")}${NOUN_END}(?: |$)`);
+    return texts.some((text) => word.test(fold(text).normalize("NFC")));
+  }
   const haystack = ` ${texts.map(fold).join(" | ")} `;
   return haystack.includes(` ${bare} `);
 }

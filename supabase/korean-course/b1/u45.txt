@@ -1,0 +1,216 @@
+@unit 45 | الثقافة والفن | Culture and art
+
+@words W1 | الرسم والموسيقى | Art and music
+예술가 | فنّان | artist | 이 동네에는 젊은 예술가가 많이 살아요. | يعيش في هذا الحي فنّانون شباب كثيرون. | Many young artists live in this neighbourhood. | 🎨
+화가 | رسّام | painter | 그 화가는 평생 바다만 그렸어요. | لم يرسم ذلك الرسّام طوال حياته إلا البحر. | That painter painted nothing but the sea all his life. | 🖼️
+벽화 | جدارية، رسم على جدار | mural | 골목의 벽화 앞에서 다 같이 사진을 찍었어요. | التقطنا صورة معًا أمام الجدارية في الزقاق. | We all took a photo in front of the mural in the lane. | 🧱
+조각상 | تمثال | statue | 공원 입구에 큰 조각상이 서 있어요. | عند مدخل الحديقة تمثال كبير. | A big statue stands at the entrance to the park. | 🗿
+합창단 | جوقة غناء | choir | 우리 학교 합창단은 서른 명이에요. | جوقة مدرستنا ثلاثون شخصًا. | Our school choir has thirty members. | 🎶
+관람객 | زائر (متحف أو معرض) | visitor (to a museum) | 주말에는 박물관에 관람객이 아주 많아요. | زوّار المتحف كثيرون جدًا في نهاية الأسبوع. | The museum has a great many visitors at weekends. | 🎟️
+작곡가 | ملحّن | composer | 이 노래의 작곡가는 아직 대학생이에요. | ملحّن هذه الأغنية ما زال طالبًا جامعيًا. | The composer of this song is still a student. | 🎼
+지휘자 | قائد الأوركسترا | conductor | 지휘자가 손을 들자 음악이 시작됐어요. | رفع القائد يده فبدأت الموسيقى. | The conductor raised his hands and the music began. | 🤵
+악기 | آلة موسيقية | musical instrument | 가야금은 줄이 있는 전통 악기예요. | الكاياغوم آلة تقليدية ذات أوتار. | The gayageum is a traditional instrument with strings. | 🪕
+연주회 | حفل عزف | recital, concert | 토요일 저녁에 피아노 연주회가 있어요. | هناك حفل عزف على البيانو مساء السبت. | There's a piano recital on Saturday evening. | 🎹
+감상해요 | يتأمّل (عملًا فنيًا) ويتذوّقه (감상하다) | enjoy, appreciate (art) (감상하다) | 저는 미술관에서 그림을 천천히 감상해요. | أتأمّل اللوحات في المتحف على مهل. | I take my time enjoying the pictures in a gallery. | 👀
+연주해요 | يعزف (연주하다) | play (an instrument) (연주하다) | 사라 씨는 바이올린을 아주 잘 연주해요. | تعزف سارة على الكمان ببراعة. | Sara plays the violin very well. | 🎻
+* 학생들이 낡은 담에 {벽화}를 그리고 있어요. | يرسم الطلاب جدارية على سور قديم. | Students are painting a mural on an old wall.
+* {화가}가 되는 것이 어릴 때부터 제 꿈이었어요. | كان حلمي منذ الصغر أن أصير رسّامًا. | Becoming a painter has been my dream since childhood.
+* 연주할 수 있는 {악기}가 있어요? | هل تعزف على آلة ما؟ | Is there an instrument you can play?
+* 지은 씨가 기타를 {연주하는} 동안 모두 조용히 들었어요. | أصغى الجميع بهدوء بينما كانت جيئون تعزف على الغيتار. | Everyone listened quietly while Jieun played the guitar.
+* {관람객}은 작품을 손으로 만지면 안 돼요. | لا يجوز لزوّار المعرض لمس الأعمال. | Visitors must not touch the works.
+* 밤에 조용한 음악을 {감상하면} 마음이 편해져요. | يرتاح قلبي حين أستمع إلى موسيقى هادئة في الليل. | Listening to quiet music at night puts my mind at ease.
+
+@lesson S1 | 작품 추천하기 | نوصي بعمل فنّي | Recommending a work
+intro | خرجنا من المعرض أو أغلقنا الكتاب ونريد أن يعيش أصدقاؤنا التجربة نفسها. نذكر ما أعجبنا ولا نكشف النهاية. | We come out of the exhibition or close the book and want our friends to have the same experience. We say what we liked, and keep the ending to ourselves.
+sum | التوصية: 꼭 한번 보세요. الإعجاب: 가장 마음에 드는 점은…. المضمون: 어떤 내용이에요? | Recommend: 꼭 한번 보세요. Praise: 가장 마음에 드는 점은…. Content: 어떤 내용이에요?
+# 꼭 한번 보세요 | شاهده ولو مرة | You really should see it
+rule | نوصي: 꼭 한번 -아/어 보세요: 꼭 한번 읽어 보세요. | Recommend with 꼭 한번 -아/어 보세요: 꼭 한번 읽어 보세요.
+rule | نقول لمن نوصي به: 음악을 좋아하는 분께 추천하고 싶어요. | Say who it is for: 음악을 좋아하는 분께 추천하고 싶어요.
+rule | نذكر ما أعجبنا: 가장 마음에 드는 점은 색이에요. | Name what you liked best: 가장 마음에 드는 점은 색이에요.
+- 꼭 한번 읽어 보세요. | اقرأه ولو مرة. | You really should read it.
+- 가장 마음에 드는 점은 색이에요. | أكثر ما يعجبني هو الألوان. | What I like best is the colours.
+- 시간 가는 줄 몰랐어요. | لم أشعر بمرور الوقت. | I didn't notice the time passing.
+- 보면 후회하지 않을 거예요. | لن تندم إن شاهدته. | You won't regret seeing it.
+- 여러분께 이 작품을 추천합니다. | أوصيكم بهذا العمل. | I recommend this work to you.
+> 한국 역사에 관심이 있으면 이 책을 읽어 보세요. | إن كنت مهتمًا بتاريخ كوريا فاقرأ هذا الكتاب. | If you're interested in Korean history, read this book.
+> 연주가 너무 좋아서 시간 가는 줄 몰랐어요. | كان العزف رائعًا فلم أشعر بمرور الوقت. | The playing was so good that I lost track of time.
+? 이 전시회는 정말 좋으니까 꼭 한번 가 ___. | 보세요 / 놓으세요 / 버리세요 | نوصي بالتجربة: -아/어 보세요. | Recommending that someone try: -아/어 보세요.
+? 책이 너무 재미있어서 시간 가는 ___ 몰랐어요. | 줄 / 수 / 채 | عبارة ثابتة: 시간 가는 줄 모르다. | A set phrase: 시간 가는 줄 모르다.
+? 이 그림에서 가장 마음에 ___ 점은 따뜻한 색이에요. | 드는 / 나는 / 하는 | يعجبني: 마음에 들다. | To like: 마음에 들다.
+? 음악을 좋아하는 분___ 이 연주회를 추천하고 싶어요. | 께 / 께서 / 에서 | نوصي لشخص باحترام: 께. | Recommending to someone, politely: 께.
+? – 그 영화 어땠어요? – 정말 감동적이었어요. 보면 후회하지 ___. | 않을 거예요 / 못했어요 / 마세요 | نعد السامع بالمستقبل: -지 않을 거예요. | A promise about the future: -지 않을 거예요.
+? 쉬운 말로 쓰여 있어서 외국인도 읽기 ___. | 쉬워요 / 어려워요 / 힘들어요 | لغته سهلة، إذن قراءته سهلة. | Simple words make it easy to read.
+# 어떤 내용이에요? | عمّ يتحدث؟ | What is it about?
+rule | نذكر المكان والزمان: 1980년대 부산이 배경이에요. | Give the place and time: 1980년대 부산이 배경이에요.
+rule | نلخّص في جملة: 한 화가의 삶을 그린 영화예요. (그리다 هنا = يصوّر) | Sum it up in a sentence: 한 화가의 삶을 그린 영화예요. (그리다 here = portray)
+rule | لا نكشف النهاية: 결말은 말하지 않을게요. | Don't give away the ending: 결말은 말하지 않을게요.
+- 어떤 내용이에요? | ما مضمونه؟ | What is it about?
+- 1980년대 부산이 배경이에요. | تجري أحداثه في بوسان في الثمانينيات. | It's set in Busan in the 1980s.
+- 한 화가의 삶을 그린 영화예요. | فيلم يصوّر حياة رسّام. | It's a film about the life of a painter.
+- 결말은 말하지 않을게요. | لن أخبرك بالنهاية. | I won't tell you the ending.
+- 저한테는 조금 어려웠어요. | كان صعبًا قليلًا بالنسبة إليّ. | It was a bit difficult for me.
+> 두 친구가 함께 여행을 떠나는 이야기예요. | قصة صديقين يسافران معًا. | It's a story about two friends who set out on a journey.
+> 내용은 조금 어렵지만 음악이 정말 아름다워요. | المضمون صعب قليلًا لكن الموسيقى جميلة حقًا. | The content is a bit difficult, but the music is really beautiful.
+? – 이 책은 어떤 ___이에요? – 두 친구가 여행하는 이야기예요. | 내용 / 계절 / 물감 | نسأل عن المضمون: 내용. | Asking about the content: 내용.
+? 이 드라마는 옛날 서울이 ___이에요. | 배경 / 관객 / 자막 | مكان الأحداث وزمانها: 배경. | Where and when it is set: 배경.
+? 이것은 유명한 가수의 삶을 ___ 영화예요. | 그린 / 닦은 / 신은 | «يصوّر» حياة شخص: 그리다. | To portray a life: 그리다.
+? 다 말하면 재미없으니까 ___은 말하지 않을게요. | 결말 / 좌석 / 악기 | لا نكشف النهاية: 결말. | We don't give away the ending: 결말.
+? 좀 길___ 배우들의 연기가 좋아서 끝까지 봤어요. | 지만 / 어서 / 으면 | عيب ثم ميزة: -지만. | A weak point, then a strong one: -지만.
+? 주인공이 왜 떠났는지 궁금하면 직접 ___. | 읽어 보세요 / 읽지 마세요 / 읽었어요 | ندعو السامع إلى القراءة. | We invite the listener to read it.
+
+@words W2 | المهرجانات والأدب | Festivals and literature
+축제 | مهرجان | festival | 봄이 되면 여기저기에서 꽃 축제가 열려요. | في الربيع تُقام مهرجانات الزهور هنا وهناك. | In spring there are flower festivals here and there. | 🎉
+불꽃놀이 | ألعاب نارية | fireworks | 우리는 한강에서 불꽃놀이를 봤어요. | شاهدنا الألعاب النارية عند نهر الهان. | We watched the fireworks at the Han River. | 🎆
+행사 | فعالية | event | 한글날에는 여러 가지 행사가 있어요. | في يوم الهانغل فعاليات متنوعة. | There are various events on Hangul Day. | 🎪
+판소리 | البانسوري (غناء قصصي كوري) | pansori (Korean sung storytelling) | 판소리는 노래로 긴 이야기를 들려줘요. | يروي البانسوري قصة طويلة بالغناء. | Pansori tells a long story in song. | 🥁
+사물놀이 | السامولنوري (إيقاع بأربع آلات) | samulnori (Korean percussion quartet) | 사물놀이는 네 가지 악기로 연주해요. | يُعزف السامولنوري بأربع آلات. | Samulnori is played on four instruments. | 🪘
+문학 | أدب | literature | 저는 대학에서 한국 문학을 공부해요. | أدرس الأدب الكوري في الجامعة. | I study Korean literature at university. | 📚
+작가 | كاتب | writer | 제가 좋아하는 작가의 새 책이 나왔어요. | صدر كتاب جديد لكاتبي المفضّل. | A new book by my favourite writer has come out. | ✍️
+시인 | شاعر | poet | 이 시인은 고향에 대한 시를 많이 썼어요. | كتب هذا الشاعر قصائد كثيرة عن بلدته. | This poet wrote many poems about home. | 🪶
+전래 동화 | حكاية شعبية للأطفال | traditional folk tale | 할머니는 밤마다 전래 동화를 들려주셨어요. | كانت جدتي تروي لنا كل ليلة حكاية شعبية. | My grandmother told us folk tales every night. | 🐯
+베스트셀러 | كتاب من الأكثر مبيعًا | bestseller | 이 소설은 작년의 베스트셀러예요. | هذه الرواية من الأكثر مبيعًا العام الماضي. | This novel was a bestseller last year. | 🏆
+출판해요 | ينشر (كتابًا) (출판하다) | publish (출판하다) | 그 회사는 어린이 책을 주로 출판해요. | تنشر تلك الشركة كتب الأطفال غالبًا. | That company mainly publishes children's books. | 🖨️
+즐겨요 | يستمتع بـ (즐기다) | enjoy (즐기다) | 여름밤에는 온 가족이 축제를 즐겨요. | تستمتع العائلة كلها بالمهرجان في ليالي الصيف. | On summer nights the whole family enjoys the festival. | 🥳
+* 비가 와서 {불꽃놀이}가 다음 날로 미뤄졌어요. | أُجّلت الألعاب النارية إلى اليوم التالي بسبب المطر. | The fireworks were put off to the next day because of rain.
+* {작가}와 만나는 행사가 서점에서 열려요. | تُقام في المكتبة فعالية للقاء كاتب. | There's an event at the bookshop where you can meet a writer.
+* 사라 씨는 서른 살에 첫 시집을 {출판했어요}. | نشرت سارة ديوانها الأول في الثلاثين. | Sara published her first book of poems at thirty.
+* {판소리}를 처음 들었을 때 눈물이 났어요. | دمعت عيناي حين سمعت البانسوري أول مرة. | I was moved to tears the first time I heard pansori.
+* 사람들은 노래하고 춤추면서 {축제}를 즐겼어요. | استمتع الناس بالمهرجان وهم يغنّون ويرقصون. | People enjoyed the festival, singing and dancing.
+* 아랍 {문학}이 한국어로도 번역되고 있어요. | الأدب العربي يُترجم إلى الكورية أيضًا. | Arabic literature is being translated into Korean too.
+
+@lesson G1 | 에 대한·에 관한·을 바탕으로 | عن، وبناءً على | About, and based on
+intro | عرفنا 에 대해서 قبل الفعل. لكن كيف نقول «كتاب عن التاريخ» و«فيلم مأخوذ من قصة حقيقية»؟ | We know 에 대해서 before a verb. But how do we say “a book about history” or “a film based on a true story”?
+sum | قبل الاسم: 역사에 대한 책، 바다에 관한 시. مأخوذ من: 실화를 바탕으로 만든 영화. | Before a noun: 역사에 대한 책, 바다에 관한 시. Based on: 실화를 바탕으로 만든 영화.
+# 역사에 대한 책 | كتاب عن التاريخ | A book about history
+rule | قبل اسم نقول 에 대한 أو 에 관한: 역사에 대한 책، 환경에 관한 영화. الثانية أكثر رسمية. | Before a noun: 에 대한 or 에 관한: 역사에 대한 책, 환경에 관한 영화. The second is a little more formal.
+rule | قبل فعل نعود إلى 에 대해서، 에 관해서: 역사에 대해서 이야기해요. | Before a verb we go back to 에 대해서, 에 관해서: 역사에 대해서 이야기해요.
+rule | للشعور نحو شيء، وللجواب عن سؤال، نقول 에 대한 لا 에 관한: 음악에 대한 사랑. | For feelings towards something and answers to a question use 에 대한, not 에 관한: 음악에 대한 사랑.
+- 한국 역사에 대한 책 | كتاب عن تاريخ كوريا | a book about Korean history
+- 환경에 관한 영화 | فيلم عن البيئة | a film about the environment
+- 음악에 대한 사랑 | حبّ الموسيقى | love of music
+- 전통 춤에 관한 전시회 | معرض عن الرقص التقليدي | an exhibition on traditional dance
+- 질문에 대한 대답 | جواب عن السؤال | an answer to the question
+> 이것은 가족의 사랑에 대한 소설이에요. | هذه رواية عن حبّ العائلة. | This is a novel about family love.
+> 한국 음식에 관한 글이 신문에 실렸어요. | نُشر في الجريدة مقال عن الطعام الكوري. | An article about Korean food was printed in the newspaper.
+? 이것은 한국 역사에 ___ 책이에요. | 대한 / 대해서 / 대하고 | قبل الاسم: 에 대한. | Before a noun: 에 대한.
+? 오늘 수업에서는 전통 음악에 ___ 배웠어요. | 대해서 / 대한 / 관한 | قبل الفعل: 에 대해서. | Before a verb: 에 대해서.
+? 박물관에서 전통 옷___ 관한 전시회가 열려요. | 에 / 을 / 의 | الأداة قبل 관한 هي 에. | The particle before 관한 is 에.
+? 이 노래에는 고향___ 그리움이 들어 있어요. | 에 대한 / 을 위한 / 에 대해서 | شعور نحو شيء، قبل اسم: 에 대한. | A feeling towards something, before a noun: 에 대한.
+? “동물에 대한 영화”와 뜻이 비슷한 말은 “동물에 ___ 영화”예요. | 관한 / 위한 / 비한 | 에 대한 و 에 관한 متقاربتان. | 에 대한 and 에 관한 are close in meaning.
+? 제 질문에 ___ 대답을 아직 못 받았어요. | 대한 / 대해서 / 바탕으로 | جواب «عن» السؤال: 질문에 대한 대답. | An answer to a question: 질문에 대한 대답.
+# 실화를 바탕으로 만든 영화 | فيلم من قصة حقيقية | A film from a true story
+rule | 을/를 바탕으로 + فعل = «بناءً على»: 실화를 바탕으로 만들었어요. | 을/를 바탕으로 + verb = “on the basis of”: 실화를 바탕으로 만들었어요.
+rule | قبل اسم نقول 을/를 바탕으로 한: 실화를 바탕으로 한 영화. | Before a noun we say 을/를 바탕으로 한: 실화를 바탕으로 한 영화.
+rule | ليست للفن فقط: 경험을 바탕으로 가르쳐요. | It isn't only for art: 경험을 바탕으로 가르쳐요.
+- 실화를 바탕으로 한 영화 | فيلم مأخوذ من قصة حقيقية | a film based on a true story
+- 전설을 바탕으로 쓴 소설 | رواية كُتبت بناءً على أسطورة | a novel based on a legend
+- 자료를 바탕으로 발표했어요. | قدّمت عرضًا بناءً على مراجع. | I gave a talk based on the material.
+- 제 경험을 바탕으로 말할게요. | سأتكلم من تجربتي. | I'll speak from my own experience.
+> 이 뮤지컬은 전래 동화를 바탕으로 만들었어요. | هذه المسرحية الغنائية مأخوذة من حكاية شعبية. | This musical is based on a folk tale.
+> 작가는 자기 경험을 바탕으로 책을 썼어요. | كتب المؤلّف كتابه بناءً على تجربته. | The writer based the book on personal experience.
+? 이 드라마는 유명한 소설을 ___으로 만들었어요. | 바탕 / 결말 / 장면 | «بناءً على رواية»: 소설을 바탕으로. | “Based on a novel”: 소설을 바탕으로.
+? 실화를 바탕으로 ___ 영화라서 더 감동적이에요. | 한 / 간 / 산 | قبل الاسم: 을/를 바탕으로 한. | Before a noun: 을/를 바탕으로 한.
+? 작가는 어린 시절의 기억___ 바탕으로 이 시를 썼어요. | 을 / 이 / 에 | الأداة قبل 바탕으로 هي 을/를. | The particle before 바탕으로 is 을/를.
+? 조사한 자료를 바탕으로 보고서를 ___. | 썼어요 / 입었어요 / 들었어요 | التقرير يُكتب: 보고서를 쓰다. | A report is written: 보고서를 쓰다.
+? 이 이야기는 실화가 아니에요. 작가가 모두 ___ 거예요. | 상상한 / 조사한 / 경험한 | ليست حقيقية، إذن من الخيال. | It isn't true, so it was imagined.
+? “실화”는 ___ 이야기를 뜻해요. | 정말로 있었던 / 꿈에서 본 / 아이들을 위한 | 실화 = قصة حدثت فعلًا. | 실화 = a story that really happened.
+
+@lesson G2 | -구나·-네·얼마나 -(으)ㄴ지 | الدهشة والإعجاب | Surprise and admiration
+intro | نرى لوحة جميلة فنقول: ما أجملها! في الكورية نغيّر نهاية الفعل، ونختارها حسب من يسمعنا. | We see a beautiful picture and exclaim. In Korean the ending of the verb does it, and we choose it by who is listening.
+sum | بأدب: 예쁘네요! لصديق أو لأنفسنا: 예쁘구나! بمبالغة: 얼마나 예쁜지 몰라요. | Polite: 예쁘네요! To a friend or yourself: 예쁘구나! With emphasis: 얼마나 예쁜지 몰라요.
+# 정말 예쁘네요! | ما أجملها! | How pretty!
+rule | -네(요): دهشة ممّا نراه الآن: 눈이 오네요! 잘 그리시네요! | -네(요): surprise at what we see right now: 눈이 오네요! 잘 그리시네요!
+rule | -구나 لصديق أو لأنفسنا حين نكتشف شيئًا: 예쁘구나! ومع الفعل -는구나: 잘 치는구나! | -구나 to a friend or oneself on finding out: 예쁘구나! With verbs -는구나: 잘 치는구나!
+rule | مع الاسم (이)구나، والماضي -았/었구나. وبأدب -군요، -는군요: 그랬군요. | Nouns take (이)구나, the past -았/었구나. The polite form is -군요, -는군요: 그랬군요.
+- 노래를 정말 잘하시네요! | صوتك جميل جدًا في الغناء! | You sing really well!
+- 벌써 봄이구나! | صرنا في الربيع! | It's spring already!
+- 아, 그랬구나. | آه، هكذا إذن. | Oh, so that's how it was.
+- 이분이 작가시군요! | إذن هذا هو الكاتب! | So this is the writer!
+- 비가 많이 오네요. | المطر غزير! | It's raining hard!
+> 와, 불꽃놀이가 정말 아름답네요! | يا إلهي، ما أجمل الألعاب النارية! | Wow, the fireworks are really beautiful!
+> 너는 그림을 정말 잘 그리는구나! | كم أنت بارع في الرسم! | You really draw well!
+? (박 선생님께) 와, 글씨를 정말 잘 ___! | 쓰시네요 / 쓰는구나 / 쓰네 | لأستاذ: صيغة مهذّبة مع -시-. | To a teacher: the polite form with -시-.
+? (친구에게) 너 피아노를 정말 잘 ___! | 치는구나 / 치구나 / 친구나 | مع الفعل: -는구나. | With a verb: -는구나.
+? (혼잣말) 아, 이 노래가 그렇게 ___! | 오래됐구나 / 오래됐는구나 / 오래된구나 | الماضي: -았/었구나. | The past: -았/었구나.
+? 이것이 바로 그 유명한 조각상___! | 이군요 / 군요 / 는군요 | اسم بعد حرف ساكن: 이군요. | A noun after a consonant: 이군요.
+? 창밖을 보세요. 눈이 ___! 정말 예뻐요. | 오네요 / 올까요 / 옵시다 | دهشة ممّا نراه الآن: -네요. | Surprise at what we see now: -네요.
+? – 저 지난달에 책을 출판했어요. – 아, ___! 축하드려요. | 그러셨군요 / 그러지 마세요 / 그럴 리가 없어요 | خبر جديد علينا: 그러셨군요. | News to us: 그러셨군요.
+# 얼마나 예쁜지 몰라요 | لا تتصوّر كم هي جميلة | You can't imagine how pretty
+rule | 얼마나 …지 몰라요 = «لا تتصوّر كم …»، للمبالغة لا للنفي: 얼마나 예쁜지 몰라요. | 얼마나 …지 몰라요 = “you can't imagine how …”. It stresses, it doesn't deny: 얼마나 예쁜지 몰라요.
+rule | صفة -(으)ㄴ지، فعل و 있다 -는지: 큰지، 많은지، 부르는지، 맛있는지. | Adjectives -(으)ㄴ지, verbs and 있다 -는지: 큰지, 많은지, 부르는지, 맛있는지.
+rule | الماضي -았/었는지: 얼마나 놀랐는지 몰라요. | The past is -았/었는지: 얼마나 놀랐는지 몰라요.
+- 얼마나 맛있는지 몰라요. | لا تتصوّر كم هو لذيذ. | You can't imagine how good it tastes.
+- 얼마나 놀랐는지 몰라요. | لا تتصوّر كم فوجئت. | You can't imagine how surprised I was.
+- 얼마나 빨리 달리는지 몰라요. | لا تتصوّر كم يركض بسرعة. | You can't imagine how fast he runs.
+- 얼마나 보고 싶었는지 몰라요. | لا تتصوّر كم اشتقت إليك. | You can't imagine how much I missed you.
+> 우리 딸이 노래를 얼마나 잘하는지 몰라요. | لا تتصوّر كم تجيد ابنتنا الغناء. | You can't imagine how well our daughter sings.
+> 그 공연이 얼마나 감동적이었는지 몰라요. | لا تتصوّر كم كان العرض مؤثّرًا. | You can't imagine how moving the performance was.
+? 축제에 사람이 얼마나 ___ 몰라요. | 많은지 / 많는지 / 많아지 | صفة بعد حرف ساكن: -은지. | An adjective after a consonant: -은지.
+? 처음 무대에 섰을 때 얼마나 ___ 몰라요. | 떨렸는지 / 떨린지 / 떨릴는지 | الماضي: -었는지. | The past: -었는지.
+? 이 배우가 춤을 얼마나 잘 ___ 몰라요. | 추는지 / 춘지 / 추은지 | مع الفعل: -는지. | With a verb: -는지.
+? “얼마나 재미있는지 몰라요.”는 “___.”라는 뜻이에요. | 정말 재미있어요 / 재미없어요 / 아직 안 봤어요 | مبالغة في المدح لا نفي. | Strong praise, not a denial.
+? – 그 조각상은 얼마나 ___? – 3미터쯤 돼요. | 커요 / 큰지 몰라요 / 크구나 | هنا سؤال حقيقي عن الطول. | Here it's a real question about size.
+? 시험에 합격했을 때 ___ 기뻤는지 몰라요. | 얼마나 / 아무리 / 별로 | نبدأ العبارة بـ 얼마나. | The phrase begins with 얼마나.
+
+@lesson R1 | 오래된 카메라 13: 다섯 번째 사진 | الكاميرا القديمة 13: الصورة الخامسة | The old camera 13: The fifth photo
+intro | رفض كريم أن يبيع الكاميرا لجامع التحف. واقترحت سورا أن يعلّقا الصور الخمس مكبّرة في مهرجان الميناء. | Karim refused to sell the camera to the collector. Sora suggested hanging up big prints of the five photos at the harbour festival.
+sum | الشاب الضاحك هو السيد مون نفسه! ولم يعرف قط أن الصورة موجودة. فأين يونهي اليوم؟ تعلّمنا 작 و 가 و 문 و 예. | The laughing young man is Mr Mun himself! He never knew the photo existed. Where is Yunhui today? We learned 작, 가, 문 and 예.
+# 항구 축제의 밤 | ليلة مهرجان الميناء | The night of the harbour festival
+rule | لاحظ كيف تظهر الدهشة: -군요، 얼마나 …지 몰라. | Notice how surprise is shown: -군요, 얼마나 …지 몰라.
+- 뽑다 | هنا: يطبع صورة | here: to print a photo
+- 움직이다 | يتحرّك | to move
+- 고개를 끄덕이다 | يومئ برأسه موافقًا | to nod
+- 칠하다 | يدهن | to paint
+> 축제 날 저녁, 항구에 등불이 켜졌다. 카림과 소라는 크게 뽑은 사진 다섯 장을 한 줄로 걸었다. | مساء المهرجان أُضيئت الفوانيس في الميناء، وعلّق كريم وسورا الصور الخمس المكبّرة في صف. | Lanterns lit the harbour that evening. Karim and Sora hung up the five big prints.
+> 사람들은 옛날 마을을 보면서 즐거워했다. “이 이발소가 얼마나 그리운지 몰라!” | فرح الناس برؤية البلدة القديمة: «لا تتصوّر كم أشتاق إلى دكان الحلاقة هذا!» | People were happy to see the old town. “You can't think how I miss this barber's!”
+> 그런데 한 사람은 움직이지 않았다. 문 씨가 다섯 번째 사진 앞에 오랫동안 서 있었다. | لكن رجلًا واحدًا لم يتحرّك: وقف السيد مون طويلًا أمام الصورة الخامسة. | But one person did not move. Mr Mun stood for a long time before the fifth photo.
+> 사진이 커지니까 청년 뒤에 있는 문의 색이 잘 보였다. 바다처럼 파란색이었다. | حين كبرت الصورة ظهر بوضوح لون الباب خلف الشاب: أزرق كالبحر. | In the big print the door behind the young man was clear to see. It was blue like the sea.
+> “등대의 문이군요. 그럼 이 청년은….” 문 씨가 고개를 끄덕였다. “스무 살 때의 나예요.” | قال كريم: «إنه باب المنارة! إذن هذا الشاب…». أومأ السيد مون: «أنا، في العشرين». | “It's the lighthouse door! Then this young man …” Mr Mun nodded. “Me, at twenty.”
+> “윤희가 떠난다고 해서 화를 냈어요. 다음 날 문을 하얗게 칠했지요. 이 사진은 처음 봐요.” | «رحلت يونهي فغضبت ودهنت الباب بالأبيض. أرى هذه الصورة أول مرة». | “I was angry that Yunhui was leaving. I painted the door white. I never saw this photo.”
+? 카림과 소라는 사진을 ___에 걸었다. | 항구 / 도서관 / 시장 | في النص: 항구에 등불이 켜졌다. 사진을 걸었다. | In the text: 항구에 등불이 켜졌다. 사진을 걸었다.
+? 문 씨는 ___ 사진 앞에 오래 서 있었다. | 다섯 번째 / 첫 번째 / 세 번째 | في النص: 다섯 번째 사진 앞에. | In the text: 다섯 번째 사진 앞에.
+? 사진 속 청년 뒤에 있는 문은 ___이었다. | 파란색 / 하얀색 / 빨간색 | في النص: 바다처럼 파란색. | In the text: 바다처럼 파란색.
+? 사진 속 청년은 ___ 때의 문 씨다. | 스무 살 / 서른 살 / 열 살 | في النص: 스무 살 때의 나예요. | In the text: 스무 살 때의 나예요.
+? 문 씨가 화를 낸 이유는 윤희가 ___ 때문이다. | 떠난다고 했기 / 늦게 왔기 / 사진을 버렸기 | في النص: 떠난다고 해서 화를 냈어요. | In the text: 떠난다고 해서 화를 냈어요.
+? 문 씨는 이 사진을 전에 ___. | 본 적이 없다 / 자주 봤다 / 직접 찍었다 | في النص: 이 사진은 처음 봐요. | In the text: 이 사진은 처음 봐요.
+# 말의 뿌리: 작·가·문·예 | جذور الكلمات | Word roots
+rule | 작 = يصنع، 가 = صاحب مهنة أو فن: 작가 كاتب، 화가 رسّام. | 작 = make, 가 = a person of an art or trade: 작가 is a writer, 화가 a painter.
+rule | 문 = أدب وثقافة، 예 = فن: 문화 ثقافة، 예술 فن. | 문 = letters and culture, 예 = art: 문화 is culture, 예술 art.
+= 작 | يصنع: 작품، 작곡 | make: 작품, 작곡
+= 가 | صاحب فن أو مهنة: 화가، 소설가 | person of an art or trade: 화가, 소설가
+= 문 | أدب وثقافة: 문학، 문화 | letters, culture: 문학, 문화
+= 예 | فن: 예술، 공예 | art: 예술, 공예
+- 작품 | عمل فني | a work of art
+- 소설가 | روائي | novelist
+- 문화 | ثقافة | culture
+- 공예 | حرفة فنية يدوية | handicraft
+> 이 박물관에는 유리 공예 작품이 많아요. | في هذا المتحف أعمال زجاجية يدوية كثيرة. | This museum has many works of glass craft.
+> 소설가는 매일 아침 다섯 시에 글을 써요. | يكتب الروائي كل صباح في الخامسة. | The novelist writes at five every morning.
+? 소설을 쓰는 사람을 ___라고 해요. | 소설가 / 음악가 / 작곡가 | 소설 + 가 = صاحب هذا الفن. | 소설 + 가 = a person of that art.
+? 이 화가의 ___은 모두 서른 점이에요. | 작품 / 문화 / 작가 | ما يصنعه الفنان: 작품. | What an artist makes: 작품.
+? 외국에서 살면 다른 ___를 배울 수 있어요. | 문화 / 공예 / 화가 | عادات الناس وفنونهم: 문화. | People's customs and arts: 문화.
+? 할머니는 종이로 상자를 만드는 종이 ___를 배우세요. | 공예 / 문학 / 작곡 | فن يدوي: 공예. | An art of the hands: 공예.
+? “화가”와 “소설가”의 “가”는 ___을 뜻해요. | 사람 / 가격 / 가족 | 가 = صاحب فن أو مهنة. | 가 = a person of an art or trade.
+? “작품”과 “작곡”의 “작”은 “___”라는 뜻이에요. | 만들다 / 보다 / 듣다 | 작 = يصنع. | 작 = make.
+
+@lesson Q1 | 45과 복습 | مراجعة الوحدة 45 | Review: unit 45
+intro | مراجعة الرسم والموسيقى والمهرجانات والأدب، و 에 대한 و 에 관한 و 을 바탕으로، وصيغ الدهشة. | Review of art, music, festivals and literature, with 에 대한, 에 관한, 을 바탕으로 and the forms of surprise.
+sum | راجعنا الوحدة 45. التالي: مشاكل السفر، من الأمتعة الضائعة إلى الشرطة والسفارة. | Unit 45 reviewed. Next: trouble on a journey, from lost luggage to the police and the embassy.
+words
+# 얼마나 아름다운지 몰라요 | لا تتصوّر كم هو جميل | How beautiful it is
+rule | قبل الاسم 에 대한، 에 관한. قبل الفعل 에 대해서. | Before a noun 에 대한, 에 관한. Before a verb 에 대해서.
+rule | بأدب -네요، -군요. لصديق -네، -구나. ومع الفعل -는구나. | Polite -네요, -군요. To a friend -네, -구나. With a verb -는구나.
+- 시간 가는 줄 몰랐어요. | لم أشعر بمرور الوقت. | I didn't notice the time passing.
+- 어떤 내용이에요? | ما مضمونه؟ | What is it about?
+- 실화를 바탕으로 한 영화 | فيلم مأخوذ من قصة حقيقية | a film based on a true story
+- 아, 그랬구나. | آه، هكذا إذن. | Oh, so that's how it was.
+> 이 축제는 바다에 관한 전설을 바탕으로 만들어졌어요. | نشأ هذا المهرجان من أسطورة عن البحر. | This festival was created from a legend about the sea.
+> 한복을 입으니까 정말 잘 어울리네요! | كم يليق بك الهانبوك! | The hanbok really suits you!
+? 관객들은 음악이 끝나자 ___에게 큰 박수를 보냈어요. | 지휘자 / 초상화 / 물감 | نصفّق لقائد الأوركسترا: 지휘자. | We applaud the conductor: 지휘자.
+? 저는 옛날 사람들의 생활에 ___ 책을 좋아해요. | 관한 / 관해서 / 대해서 | قبل الاسم: 에 관한. | Before a noun: 에 관한.
+? 이 만화는 작가의 어린 시절을 ___ 그렸어요. | 바탕으로 / 대신해서 / 위한 | «بناءً على»: 을/를 바탕으로. | “Based on”: 을/를 바탕으로.
+? (친구에게) 와, 너 한국어를 정말 ___! | 잘하는구나 / 잘하구나 / 잘한구나 | 잘하다 فعل: -는구나. | 잘하다 is a verb: -는구나.
+? 산 위에서 본 바다가 얼마나 ___ 몰라요. | 넓은지 / 넓는지 / 넓지 | صفة بعد حرف ساكن: -은지. | An adjective after a consonant: -은지.
+? 밤하늘에 ___가 시작되자 아이들이 소리를 질렀어요. | 불꽃놀이 / 전래 동화 / 베스트셀러 | في سماء الليل: ألعاب نارية. | In the night sky: fireworks.
+? 정말 재미있는 소설이에요. 꼭 한번 ___. | 읽어 보세요 / 읽지 마세요 / 읽어 버리세요 | نوصي: -아/어 보세요. | Recommending: -아/어 보세요.
+? – 이 시를 누가 썼어요? – 유명한 ___이 썼어요. | 시인 / 관객 / 승무원 | من يكتب الشعر: 시인. | Who writes poems: 시인.

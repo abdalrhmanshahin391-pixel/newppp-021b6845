@@ -10,11 +10,12 @@ export type ChatSegment =
   | { kind: "foreign"; value: string; strong?: boolean };
 
 const ARABIC_LETTER = /[ؠ-يٮ-ۓەۺ-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-ﻼ]/g;
-// Latin letters, Armenian ones (with the marks written inside its words) and Japanese: all read left to right.
-const LATIN_LETTER = /[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/g;
+// Latin letters, Armenian ones (with the marks written inside its words) Japanese and Korean: all read left to right.
+const LATIN_LETTER =
+  /[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e]/g;
 
 const LATIN_WORD =
-  "[A-Za-z\\u00C0-\\u024F\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff][A-Za-z\\u00C0-\\u024F\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff0-9'\\u2019-]*";
+  "[A-Za-z\\u00C0-\\u024F\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\uac00-\\ud7a3\\u3131-\\u318e][A-Za-z\\u00C0-\\u024F\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\uac00-\\ud7a3\\u3131-\\u318e0-9'\\u2019-]*";
 // Words separated by single spaces form one phrase: "Good morning, again" is
 // two phrases split at the comma, "Guten Morgen" is one. The full stops of
 // Armenian and Japanese stay with their words.
@@ -26,7 +27,7 @@ function count(text: string, pattern: RegExp) {
 
 const ARABIC_WORD = new RegExp(`[^\\s]*${ARABIC_LETTER.source}[^\\s]*`, "g");
 const LATIN_WORDS =
-  /[A-Za-z\u00C0-\u024F\u0531-\u0587\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-z\u00C0-\u024F\u0531-\u0587\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff0-9'\u2019-]*/g;
+  /[A-Za-z\u00C0-\u024F\u0531-\u0587\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-z\u00C0-\u024F\u0531-\u0587\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e0-9'\u2019-]*/g;
 
 /**
  * Reads right-to-left when there are Arabic words and the foreign ones are not

@@ -1,0 +1,214 @@
+@unit 57 | التعليم والمستقبل | Education and the future
+
+@words W1 | النظام المدرسي | The school system
+의무 교육 | تعليم إلزامي | compulsory education | 한국의 의무 교육은 중학교까지예요. | التعليم الإلزامي في كوريا حتى نهاية الإعدادية. | Compulsory education in Korea lasts to the end of middle school. | 🏫
+입시 | امتحانات القبول | entrance exams | 고등학교 3학년 학생들은 입시 준비로 바빠요. | طلاب السنة الثالثة الثانوية مشغولون بالتحضير لامتحانات القبول. | Third-year high school students are busy preparing for entrance exams. | 📝
+수능 시험 | امتحان القبول الجامعي في كوريا | the Korean university entrance exam | 수능 시험은 보통 11월에 있어요. | يكون امتحان القبول الجامعي عادة في تشرين الثاني. | The university entrance exam is usually in November. | 🗓️
+사교육 | دروس خصوصية خارج المدرسة | private tuition | 사교육에 돈을 많이 쓰는 가정이 있어요. | هناك أسر تنفق مالًا كثيرًا على الدروس الخصوصية. | There are families that spend a lot on private tuition. | 💸
+학원 | معهد دروس خاصة | private academy, cram school | 동생은 학교가 끝나면 수학 학원에 가요. | يذهب أخي بعد المدرسة إلى معهد للرياضيات. | After school my brother goes to a maths academy. | 📐
+담임 선생님 | مربّي الصف | homeroom teacher | 담임 선생님이 아침마다 이름을 부르세요. | ينادي مربّي الصف أسماءنا كل صباح. | Our homeroom teacher calls the register every morning. | 🧑‍🏫
+학부모 | وليّ أمر الطالب | parent of a pupil | 오늘 학교에서 학부모 모임이 있어요. | اليوم اجتماع لأولياء الأمور في المدرسة. | There is a parents' meeting at school today. | 👪
+교육 과정 | منهاج تعليمي | curriculum | 새 교육 과정에는 코딩 수업이 들어 있어요. | في المنهاج الجديد حصص برمجة. | The new curriculum includes coding lessons. | 📚
+학력 | مستوى التحصيل، المؤهل الدراسي | educational background | 이 일은 학력보다 경험이 중요해요. | الخبرة في هذا العمل أهم من الشهادة. | For this job experience matters more than your degree. | 🎓
+모둠 활동 | عمل ضمن مجموعات | group work | 모둠 활동을 하면 서로 도울 수 있어요. | في العمل الجماعي يمكننا أن نتعاون. | In group work we can help one another. | 🧩
+진학해요 | ينتقل إلى مرحلة دراسية أعلى (진학하다) | go on to higher education (진학하다) | 사촌은 내년에 대학원에 진학해요. | يلتحق ابن عمّي بالدراسات العليا السنة القادمة. | My cousin is going on to graduate school next year. | ⬆️
+전학해요 | ينتقل إلى مدرسة أخرى (전학하다) | change schools (전학하다) | 짝꿍이 다음 주에 부산으로 전학해요. | ينتقل زميلي في المقعد إلى مدرسة في بوسان الأسبوع القادم. | My desk partner is moving to a school in Busan next week. | 🚌
+* {담임 선생님}께 제 고민을 말씀드렸어요. | حدّثت مربّي صفّي عمّا يقلقني. | I told my homeroom teacher about my worries.
+* 저는 대학교에 {진학하지} 않고 요리를 배웠어요. | لم ألتحق بالجامعة بل تعلمت الطبخ. | Instead of going on to university, I learned cooking.
+* {입시} 때문에 잠을 못 자는 학생이 많아요. | كثير من الطلاب لا ينامون بسبب امتحانات القبول. | Many students lose sleep over entrance exams.
+* {학부모}와 교사가 함께 학교 규칙을 만들었어요. | وضع أولياء الأمور والمعلمون قواعد المدرسة معًا. | Parents and teachers drew up the school rules together.
+* 밤 열 시에도 {학원}의 불이 켜져 있어요. | تبقى أضواء المعهد مضاءة حتى في العاشرة ليلًا. | The lights at the academy are still on at ten at night.
+* {모둠 활동}에서는 모두가 한 가지 역할을 맡아요. | في العمل الجماعي يتولّى كل واحد دورًا. | In group work everyone takes on one role.
+
+@lesson S1 | 생각 발표하기 | نعرض أفكارنا | Presenting your ideas
+intro | عرض قصير أمام الصف: كيف نبدأ، وكيف ننتقل من نقطة إلى أخرى، وكيف نختم ونفتح باب الأسئلة. | A short talk in front of the class: how to begin, how to move from one point to the next, how to close and invite questions.
+sum | البداية: …에 대해 발표하겠습니다. الترتيب: 첫째، 둘째. الختام: 이상으로 발표를 마치겠습니다. | Beginning: …에 대해 발표하겠습니다. Order: 첫째, 둘째. Closing: 이상으로 발표를 마치겠습니다.
+# 발표를 시작하겠습니다 | سأبدأ العرض | I will begin my talk
+rule | نقدّم الموضوع: 저는 학교 급식에 대해 발표하겠습니다. | Name the subject: 저는 학교 급식에 대해 발표하겠습니다.
+rule | نعلن الخطة: 세 가지를 말씀드리겠습니다. 첫째… 둘째… 셋째… | Announce the plan: 세 가지를 말씀드리겠습니다. 첫째… 둘째… 셋째…
+rule | نلفت النظر إلى الصورة: 이 그래프를 봐 주십시오. | Point to a picture: 이 그래프를 봐 주십시오.
+- 발표를 맡은 누르입니다. | أنا نور، ومعي هذا العرض. | I'm Nur, and I'm giving this talk.
+- 세 가지를 말씀드리겠습니다. | سأتحدث عن ثلاث نقاط. | I will speak about three things.
+- 이 그래프를 봐 주십시오. | انظروا إلى هذا الرسم البياني من فضلكم. | Please look at this graph.
+- 첫째, 둘째, 셋째 | أولًا، ثانيًا، ثالثًا | first, second, third
+- 다음으로 넘어가겠습니다. | أنتقل إلى النقطة التالية. | I'll move on to the next point.
+> 저는 학교 도서관에 대해 발표하겠습니다. | سأقدّم عرضًا عن مكتبة المدرسة. | I'm going to talk about the school library.
+> 먼저 이 사진을 봐 주십시오. | انظروا أولًا إلى هذه الصورة من فضلكم. | First, please look at this photo.
+? 안녕하십니까? 오늘 발표를 ___ 하준입니다. | 맡은 / 받은 / 잃은 | المسؤول عن العرض: 발표를 맡다. | The person in charge of the talk: 발표를 맡다.
+? 저는 사교육에 ___ 발표하겠습니다. | 대해 / 따라 / 비해 | الموضوع: 에 대해. | The subject: 에 대해.
+? 이유는 두 가지입니다. 첫째, 돈이 듭니다. ___, 시간이 없습니다. | 둘째 / 셋째 / 드디어 | بعد 첫째 تأتي 둘째. | After 첫째 comes 둘째.
+? 이 부분은 여기까지입니다. 다음으로 ___. | 넘어가겠습니다 / 돌아가셨습니다 / 떨어지겠습니다 | ننتقل إلى التالي: 넘어가다. | Moving on: 넘어가다.
+? 화면의 그래프를 ___ 주십시오. | 봐 / 보여 / 들어 | نطلب من الحضور أن ينظروا: 봐 주십시오. | Asking people to look: 봐 주십시오.
+? 지금부터 세 가지를 ___. | 말씀드리겠습니다 / 말씀하시겠습니다 / 말하셨습니다 | عن كلامنا نحن: 말씀드리다، لا صيغة الاحترام. | Of our own speech: 말씀드리다, not the honorific.
+# 이상으로 마치겠습니다 | بهذا أختم | With that I'll close
+rule | نلخّص: 정리하면 = باختصار. 정리하면 두 가지가 중요합니다. | Sum up with 정리하면: 정리하면 두 가지가 중요합니다.
+rule | نختم: 이상으로 발표를 마치겠습니다. 들어 주셔서 감사합니다. | Close: 이상으로 발표를 마치겠습니다. 들어 주셔서 감사합니다.
+rule | ونفتح الأسئلة: 질문 있으십니까? وإن لم نعرف: 확인해서 알려 드리겠습니다. | Take questions: 질문 있으십니까? If you don't know: 확인해서 알려 드리겠습니다.
+- 정리하면 | باختصار | to sum up
+- 이상으로 발표를 마치겠습니다. | بهذا أختم عرضي. | With that I'll end my talk.
+- 들어 주셔서 감사합니다. | شكرًا لاستماعكم. | Thank you for listening.
+- 질문 있으십니까? | هل لديكم أسئلة؟ | Are there any questions?
+- 확인해서 알려 드리겠습니다. | سأتأكد وأخبركم. | I'll check and let you know.
+> 정리하면 학생에게 더 많은 시간이 필요합니다. | باختصار، يحتاج الطلاب إلى وقت أكثر. | To sum up, students need more time.
+> 끝까지 들어 주셔서 감사합니다. | شكرًا لاستماعكم حتى النهاية. | Thank you for listening to the end.
+? 이상___ 발표를 마치겠습니다. 감사합니다. | 으로 / 에서 / 까지를 | عبارة الختام: 이상으로. | The closing phrase: 이상으로.
+? ___, 가장 중요한 것은 대화입니다. 이제 마치겠습니다. | 정리하면 / 처음 뵙겠습니다 / 반대로 | نلخّص قبل الختام: 정리하면. | Summing up before the end: 정리하면.
+? 긴 시간 동안 ___ 주셔서 감사합니다. 질문 받겠습니다. | 들어 / 말해 / 잊어 | نشكر المستمعين: 들어 주셔서. | Thanking the listeners: 들어 주셔서.
+? 그 숫자는 지금 잘 모르겠습니다. 확인해서 ___ 드리겠습니다. | 알려 / 물어 / 잊어 | نَعِد بالجواب: 알려 드리겠습니다. | Promising an answer: 알려 드리겠습니다.
+? – 질문 ___? – 네, 하나 있습니다. | 있으십니까 / 계십니까 / 있어라 | عن شيء عند شخص محترم: 있으시다، و 계시다 للأشخاص. | For a thing someone has: 있으시다; 계시다 is for people.
+? 이상으로 발표를 ___. | 마치겠습니다 / 시작하겠습니다 / 맡겠습니다 | 이상으로 للختام. | 이상으로 belongs to the ending.
+
+@words W2 | المهارات والمهنة | Skills and vocation
+적성 | ميول وقدرات طبيعية | aptitude | 이 일은 제 적성에 잘 맞아요. | هذا العمل يناسب ميولي وقدراتي. | This work suits my aptitude well. | 🧭
+진로 | المسار الدراسي أو المهني | career path | 선생님과 진로에 대해 이야기했어요. | تحدثت مع معلمي عن مساري المهني. | I talked with my teacher about my career path. | 🛣️
+소질 | موهبة فطرية | natural gift, talent | 우리 딸은 그림에 소질이 있어요. | ابنتنا عندها موهبة في الرسم. | Our daughter has a gift for drawing. | 🎨
+전문가 | خبير، متخصّص | expert | 이 문제는 전문가에게 물어보세요. | اسأل خبيرًا عن هذه المسألة. | Ask an expert about this matter. | 🧑‍🔬
+창의력 | قدرة على الإبداع | creativity | 놀이는 아이의 창의력을 키워 줘요. | اللعب ينمّي إبداع الطفل. | Play develops a child's creativity. | 💡
+사명감 | شعور بالرسالة والواجب | sense of mission | 그 간호사는 사명감이 강해요. | تلك الممرضة عندها شعور قوي بالواجب. | That nurse has a strong sense of mission. | 🏥
+평생 교육 | تعليم مدى الحياة | lifelong learning | 우리 할머니는 평생 교육 센터에 다니세요. | تتردّد جدتي على مركز للتعليم مدى الحياة. | My grandmother goes to a lifelong learning centre. | 👵
+실습 | تدريب عملي | practical training | 졸업하기 전에 병원에서 실습을 해요. | نقوم بتدريب عملي في المستشفى قبل التخرج. | Before graduating we do practical training in a hospital. | 🩺
+발휘해요 | يُظهر قدرته ويستعملها (발휘하다) | show, put to use (an ability) (발휘하다) | 사라 씨는 어려울 때 능력을 발휘해요. | تُظهر سارة قدراتها وقت الشدة. | Sara shows what she can do when things are hard. | 🌟
+길러요 | ينمّي، يربّي (기르다) | develop, raise (기르다) | 저는 매일 뛰면서 체력을 길러요. | أركض كل يوم وأنمّي لياقتي. | I build up my stamina by running every day. | 🌱
+쌓아요 | يراكم (خبرة) (쌓다) | build up (experience) (쌓다) | 동생은 작은 회사에서 경험을 쌓아요. | يكتسب أخي الخبرة في شركة صغيرة. | My brother is building up experience in a small company. | 🧱
+갖춰요 | يمتلك ما يلزم (갖추다) | have, be equipped with (갖추다) | 좋은 의사는 지식과 경험을 모두 갖춰요. | الطبيب الجيد يمتلك المعرفة والخبرة معًا. | A good doctor has both knowledge and experience. | 🧰
+* {적성}에 맞는 직업을 찾는 데 시간이 걸렸어요. | احتجت إلى وقت لأجد مهنة تناسب ميولي. | It took me time to find a job that suits me.
+* 책을 많이 읽으면 생각하는 힘을 {기를} 수 있어요. | كثرة القراءة تنمّي قدرتنا على التفكير. | Reading a lot can develop your power to think.
+* 그 선수는 큰 경기에서 실력을 {발휘했어요}. | أظهر ذلك اللاعب مهارته في مباراة كبيرة. | That player showed his skill in a big match.
+* 한 분야의 {전문가}가 되려면 오래 노력해야 해요. | لتصبح خبيرًا في مجال ما عليك أن تجتهد طويلًا. | To become an expert in a field takes long effort.
+* 저는 아직 {진로}를 정하지 못했어요. | لم أحدّد مساري المهني بعد. | I haven't decided on my career path yet.
+* 필요한 자격을 {갖춘} 사람만 지원할 수 있어요. | لا يتقدّم إلا من يملك المؤهلات المطلوبة. | Only people with the necessary qualifications can apply.
+
+@lesson G1 | -(으)라고 권하다·-도록 하다 | «ينصحه بأن» و«ليكن أن» | “Advise to”, “see to it that”
+intro | المعلم ينصح، والوالدان يشجّعان، والمدير يوصي. نتعلّم كيف ننقل النصيحة، وكيف نقول «احرص على أن». | A teacher advises, parents encourage, a head of school instructs. We learn to pass on advice and to say “make sure that”.
+sum | ننقل النصيحة: 책을 읽으라고 권했다. ونوصي: 일찍 오도록 하세요. ونجعل غيرنا يفعل: 쉬도록 했다. | Pass on advice: 책을 읽으라고 권했다. Instruct: 일찍 오도록 하세요. Let or make someone do: 쉬도록 했다.
+# -(으)라고 권하다 | ينصحه بأن | Advise someone to
+rule | نصيحة منقولة: فعل + (으)라고 + 권하다، 조언하다، 충고하다: 쉬라고 권했다. | Reported advice: verb + (으)라고 + 권하다, 조언하다 or 충고하다: 쉬라고 권했다.
+rule | والنهي: -지 말라고: 무리하지 말라고 했다. ومن ننصحه يأخذ 에게 أو 께. | For “not to”: -지 말라고: 무리하지 말라고 했다. The person advised takes 에게 or 께.
+rule | ومع اقتراح أن نفعل معًا: -자고: 같이 공부하자고 했다. | For a suggestion to do it together: -자고: 같이 공부하자고 했다.
+- 유학을 가라고 권했다. | نصحني بأن أدرس في الخارج. | He advised me to study abroad.
+- 포기하지 말라고 했다. | قال لي ألا أستسلم. | He told me not to give up.
+- 전문가를 만나 보라고 조언했다. | نصحني بأن أقابل خبيرًا. | He advised me to see an expert.
+- 같이 공부하자고 했다. | اقترح أن ندرس معًا. | He suggested we study together.
+> 선생님은 저에게 책을 많이 읽으라고 권하셨어요. | نصحني المعلم بأن أقرأ كثيرًا. | My teacher advised me to read a lot.
+> 의사는 환자에게 무리하지 말라고 했다. | قال الطبيب للمريض ألا يجهد نفسه. | The doctor told the patient not to overdo it.
+? 담임 선생님이 저에게 디자인을 전공하___ 권하셨어요. | 라고 / 다고 / 냐고 | نصيحة منقولة: -(으)라고. | Reported advice: -(으)라고.
+? 부모님은 항상 저에게 남과 비교하지 ___ 하셨어요. | 말라고 / 않다고 / 못하라고 | نهي منقول: -지 말라고. | A reported “don't”: -지 말라고.
+? 친구가 도서관에 같이 ___ 했어요. 그래서 우리 둘이 갔어요. | 가자고 / 가다고 / 가느라고 | ذهبنا معًا: اقتراح بـ -자고. | We went together: a suggestion with -자고.
+? 형은 저___ 자격증을 따라고 조언했어요. | 에게 / 를 / 에서 | من ننصحه: 에게. | The person advised: 에게.
+? 의사 선생님이 물을 많이 ___ 하셨어요. | 마시라고 / 마시다고 / 마시느라고 | تعليمات الطبيب لي: -(으)라고. | The doctor's instruction to me: -(으)라고.
+? 어머니는 창문을 ___ 하셨어요. 방이 너무 더웠어요. | 열라고 / 열으라고 / 여라고 | الفعل المنتهي بـ ㄹ: 열라고. | A stem ending in ㄹ: 열라고.
+# -도록 하다 | احرص على أن، يجعله يفعل | Make sure to, have someone do
+rule | -도록 하세요 = وصية رسمية لطيفة: 내일은 일찍 오도록 하세요. | -도록 하세요 = a mild, formal instruction: 내일은 일찍 오도록 하세요.
+rule | -도록 하겠습니다 = أعد بأن أفعل: 다시는 늦지 않도록 하겠습니다. | -도록 하겠습니다 = I promise to see to it: 다시는 늦지 않도록 하겠습니다.
+rule | ومع شخص آخر: يجعله أو يدعه يفعل: 학생들이 직접 정하도록 했다. | With another person it means to have or let them do: 학생들이 직접 정하도록 했다.
+- 일찍 오도록 하세요. | احرص على أن تأتي مبكرًا. | Be sure to come early.
+- 늦지 않도록 하겠습니다. | سأحرص على ألا أتأخر. | I'll make sure not to be late.
+- 스스로 생각하도록 했다. | جعلهم يفكرون بأنفسهم. | He had them think for themselves.
+- 푹 쉬도록 하세요. | احرص على أن ترتاح جيدًا. | Be sure to get a good rest.
+> 시험 전날에는 일찍 자도록 하세요. | احرص على النوم مبكرًا ليلة الامتحان. | Be sure to go to bed early the night before the exam.
+> 선생님은 학생들이 스스로 답을 찾도록 했다. | جعل المعلم الطلاب يجدون الجواب بأنفسهم. | The teacher had the students find the answer themselves.
+? 죄송합니다. 다음부터는 늦지 ___ 하겠습니다. | 않도록 / 말도록 / 못하고 | وعد بعدم التكرار: -지 않도록 하겠습니다. | Promising it won't recur: -지 않도록 하겠습니다.
+? 약은 식사 후에 드시___ 하세요. | 도록 / 다가 / 느라고 | وصية لطيفة: -도록 하세요. | A mild instruction: -도록 하세요.
+? 선생님은 아이들이 직접 규칙을 만들도록 ___. | 했다 / 됐다 / 있었다 | يجعلهم يفعلون: -도록 하다. | Having them do it: -도록 하다.
+? 자료는 금요일까지 제출하___ 하겠습니다. | 도록 / 자마자 / 거나 | وعد رسمي: -도록 하겠습니다. | A formal promise: -도록 하겠습니다.
+? 부모는 아이___ 스스로 선택하도록 해야 한다. | 가 / 와 / 에서 | الطفل هو الفاعل قبل -도록. | The child is the subject before -도록.
+? 내일 산에 가니까 편한 신발을 ___ 하세요. | 신도록 / 신으도록 / 신어도록 | أصل الفعل + 도록 بلا إضافة: 신도록. | The bare stem + 도록: 신도록.
+
+@lesson G2 | -기 마련이다·-는 법이다 | «لا بد أن» و«هكذا هي الأمور» | “Bound to”, “it's the way of things”
+intro | حكمة الحياة في صيغتين: ما لا بد أن يحدث طبيعيًا، وما هو قانون الأشياء. نستعملهما لنشجّع ولنواسي. | Life's wisdom in two patterns: what is naturally bound to happen, and what is the law of things. We use them to encourage and to console.
+sum | لا بد طبيعيًا: 누구나 실수하기 마련이다. وقانون الأشياء: 노력하면 이루어지는 법이다. | Bound to happen: 누구나 실수하기 마련이다. The way of the world: 노력하면 이루어지는 법이다.
+# -기 마련이다 | لا بد أن، طبيعي أن | Is bound to
+rule | فعل أو صفة + 기 마련이다 = يحدث هذا طبيعيًا للجميع: 시간이 지나면 잊기 마련이다. | Verb or adjective + 기 마련이다 = it naturally happens to all: 시간이 지나면 잊기 마련이다.
+rule | كثيرًا ما تسبقها -(으)면 أو 누구나: 처음에는 누구나 서투르기 마련이에요. | It often follows -(으)면 or 누구나: 처음에는 누구나 서투르기 마련이에요.
+rule | للحقائق العامة، لا لحدث واحد معيّن كلقاء الغد. | It is for general truths, not for one single event such as tomorrow's meeting.
+- 누구나 실수하기 마련이다. | لا بد أن يخطئ كل إنسان. | Everyone is bound to make mistakes.
+- 처음에는 서투르기 마련이에요. | طبيعي أن نكون مبتدئين في الأول. | One is bound to be clumsy at first.
+- 겨울이 가면 봄이 오기 마련이다. | إذا رحل الشتاء جاء الربيع حتمًا. | When winter goes, spring is bound to come.
+- 자주 쓰면 닳기 마련이다. | ما يُستعمل كثيرًا يبلى. | What is used often is bound to wear out.
+> 자주 안 쓰는 말은 잊어버리기 마련이에요. | لا بد أن ننسى الكلمات التي لا نستعملها. | Words you don't often use are bound to be forgotten.
+> 아이들은 넘어지면서 크기 마련이다. | طبيعي أن يكبر الأطفال وهم يقعون. | Children are bound to take falls as they grow.
+? 말이 많으면 실수도 ___ 마련이에요. | 하기 / 하는 / 할 | الصيغة: -기 마련이다. | The pattern: -기 마련이다.
+? 오래된 물건은 고장 나기 ___이에요. | 마련 / 준비 / 때문에 | طبيعي أن يتعطّل القديم: -기 마련이다. | Old things naturally break: -기 마련이다.
+? 처음에는 ___ 긴장하기 마련이니까 걱정하지 마세요. | 누구나 / 아무도 / 누구도 | حقيقة عامة عن الجميع: 누구나. | A general truth about everyone: 누구나.
+? 힘든 시간도 언젠가는 지나가기 마련이에요. 그러니까 ___. | 힘내세요 / 포기하세요 / 우세요 | نواسي: الشدة لا بد أن تمرّ. | Consoling: hard times are bound to pass.
+? 다음 문장 중 맞는 것은 “___”이다. | 사람은 늙기 마련이다 / 나는 어제 늙기 마련이다 / 사람은 늙는 마련이다 | حقيقة عامة، والصيغة -기 마련이다. | A general truth, and the form is -기 마련이다.
+? 연습을 안 하면 실력이 ___ 마련이다. | 줄기 / 늘기 / 줄은 | بلا تدريب تقلّ المهارة: 줄다. | Without practice a skill shrinks: 줄다.
+# -는 법이다 | هكذا هي الأمور | It is the way of things
+rule | -는 법이다 = قانون الأشياء، نبرة حكيمة: 뿌린 대로 거두는 법이다. | -는 법이다 = the law of things, in a wise tone: 뿌린 대로 거두는 법이다.
+rule | فعل + 는، صفة + (으)ㄴ: 급할수록 실수가 많은 법이다. | Verb + 는, adjective + (으)ㄴ: 급할수록 실수가 많은 법이다.
+rule | قريبة جدًا من -기 마련이다، لكنها أقرب إلى المبدأ والنصيحة. | Very close to -기 마련이다, but nearer to a principle or a piece of advice.
+- 뿌린 대로 거두는 법이다. | كما تزرع تحصد. | You reap what you sow.
+- 노력한 만큼 얻는 법이다. | تنال بقدر ما تجتهد. | You gain as much as you put in.
+- 모든 일에는 때가 있는 법이다. | لكل أمر وقته. | There is a time for everything.
+- 기대가 크면 실망도 큰 법이다. | كلما كبر الأمل كبرت الخيبة. | The greater the hope, the greater the letdown.
+> 좋은 약은 입에 쓴 법이에요. | الدواء الجيد مرّ في الفم. | Good medicine tastes bitter.
+> 서두르면 오히려 늦어지는 법이다. | من استعجل تأخّر. | Hurry, and you only end up late.
+? 사랑을 받은 아이가 사랑을 줄 줄 ___ 법이다. | 아는 / 알는 / 알은 | فعل + 는 مع حذف ㄹ: 아는 법이다. | Verb + 는 with ㄹ dropped: 아는 법이다.
+? 여름이 지나면 가을이 오는 ___이다. | 법 / 뿐 / 때문 | قانون الأشياء: -는 법이다. | The law of things: -는 법이다.
+? 기회는 준비한 사람에게 ___ 법이다. | 오는 / 온다 / 오고 | الصيغة: فعل + 는 법이다. | The pattern: verb + 는 법이다.
+? 높이 올라갈수록 바람이 ___ 법이다. | 센 / 세는 / 세다 | صفة + (으)ㄴ 법이다: 센. | Adjective + (으)ㄴ 법이다: 센.
+? 남에게 친절하면 나도 친절을 받___ 법이에요. | 는 / 을 / 기 | فعل + 는 법이다. | Verb + 는 법이다.
+? 말은 쉽지만 행동은 ___ 법이다. | 어려운 / 어렵는 / 쉬운 | «لكن» تدل على العكس، وصفة ㅂ: 어려운. | “But” calls for the opposite; a ㅂ adjective: 어려운.
+
+@lesson R1 | 읽기: 시험이 없는 한 학기 | قراءة: فصل دراسي بلا امتحانات | Reading: A term without exams
+intro | في المدارس الإعدادية الكورية فترة تُسمّى «الفصل الحر»، بلا امتحانات تحريرية عادةً، ويجرّب الطلاب فيها أشياء جديدة. هل تنفع؟ | Korean middle schools have what is called a “free semester”, usually with no written exams and with time to try new things. Does it do any good?
+sum | سمعنا رأي طالب وأم ومعلم. الفصل الحر لا يعطي جوابًا جاهزًا، لكنه يعطي وقتًا للسؤال. | We heard a pupil, a mother and a teacher. The free semester gives no ready answer, but it does give time to ask.
+# 하고 싶은 일을 찾는 시간 | وقت نبحث فيه عمّا نحب | Time to find what you like
+rule | ثلاثة أصوات وثلاثة آراء. اسأل عن كل واحد: هل هو مؤيد أم قلق؟ | Three voices, three opinions. Ask of each one: in favour, or worried?
+- 자유 학기 | الفصل الحر | free semester
+- 지필 시험 | امتحان تحريري | written exam
+- 체험 | تجربة عملية | hands-on experience
+- 불안하다 | يشعر بالقلق | to be uneasy
+> 한국의 중학교에는 “자유 학기”가 있다. 이 기간에는 보통 지필 시험을 보지 않고 체험 활동을 많이 한다. | في الإعداديات الكورية «فصل حر»، لا امتحانات تحريرية فيه عادةً، وتكثر الأنشطة العملية. | Korean middle schools have a “free semester”: no written exams, more hands-on work.
+> 중학생 하준은 방송국과 빵집에서 하루씩 일해 봤다. “빵을 만드는 일이 제 적성에 맞아요.” | جرّب الطالب هاجون العمل يومًا في محطة تلفاز ويومًا في مخبز: «صنع الخبز يناسبني». | Hajun, a pupil, spent a day at a TV station and a day at a bakery: “Baking suits me.”
+> 어머니는 처음에 불안했다. “시험이 없으면 공부를 안 하기 마련이잖아요. 학원에 가라고 했어요.” | كانت أمه قلقة أولًا: «بلا امتحانات لا بد أن يتركوا الدراسة. فقلت له أن يذهب إلى المعهد». | His mother was uneasy: “No exams, no studying. I told him to go to an academy.”
+> 담임 선생님의 생각은 다르다. “학생이 스스로 질문하도록 하는 것도 교육입니다.” | رأي مربّي الصف مختلف: «أن نجعل الطالب يسأل بنفسه تعليم أيضًا». | His homeroom teacher disagrees: “Having pupils ask for themselves is education too.”
+> 한 학기 뒤, 하준은 꿈을 바꿨다. 이제는 빵의 역사를 쓰는 작가가 되고 싶어 한다. | بعد فصل واحد غيّر هاجون حلمه. يريد الآن أن يصير كاتبًا يؤرّخ للخبز. | After one term Hajun's dream changed. Now he wants to write the history of bread.
+> 어머니는 웃으면서 말한다. “꿈은 바뀌는 법이지요. 찾고 있다는 것이 중요해요.” | تقول أمه مبتسمة: «من طبيعة الأحلام أن تتغيّر. المهم أنه يبحث». | His mother smiles: “Dreams change, that's their way. What matters is that he is looking.”
+? 자유 학기에는 ___을 많이 한다. | 체험 활동 / 지필 시험 / 사교육 | في النص: 체험 활동을 많이 한다. | In the text: 체험 활동을 많이 한다.
+? 하준은 ___과 빵집에서 일해 봤다. | 방송국 / 병원 / 은행 | في النص: 방송국과 빵집에서 하루씩. | In the text: 방송국과 빵집에서 하루씩.
+? 어머니가 처음에 불안했던 이유는 아이가 ___고 생각했기 때문이다. | 공부를 안 할 거라 / 빵을 많이 먹을 거라 / 친구가 없을 거라 | في النص: 시험이 없으면 공부를 안 하기 마련이다. | In the text: 시험이 없으면 공부를 안 하기 마련이다.
+? 담임 선생님은 학생이 ___ 것이 중요하다고 생각한다. | 스스로 질문하는 / 학원에 다니는 / 시험을 잘 보는 | في النص: 학생이 스스로 질문하도록 하는 것. | In the text: 학생이 스스로 질문하도록 하는 것.
+? 한 학기 뒤에 하준은 ___가 되고 싶어 한다. | 작가 / 기자 / 요리사 | في النص: 빵의 역사를 쓰는 작가. | In the text: 빵의 역사를 쓰는 작가.
+? 지금 어머니는 하준의 꿈이 바뀐 것을 ___. | 자연스럽게 생각한다 / 창피하게 생각한다 / 모르고 있다 | في النص: 꿈은 바뀌는 법이지요. | In the text: 꿈은 바뀌는 법이지요.
+# 말의 뿌리: 육·능·기·진 | جذور الكلمات | Word roots
+rule | 능 = قدرة: 능력، 가능، 재능. و 기 هنا = مهارة يد: 기술، 특기. | 능 = ability: 능력, 가능, 재능. 기 here = skill: 기술, 특기.
+rule | 진 = يتقدّم: 진로، 진학، 진행. وليست 진 «حقيقي» كما في 사진. | 진 = go forward: 진로, 진학, 진행. It is not the 진 “true” of 사진.
+= 육 | يربّي وينمّي: 교육، 체육 | raise, train: 교육, 체육
+= 능 | قدرة: 능력، 재능 | ability: 능력, 재능
+= 기 | مهارة: 기술، 특기 | skill: 기술, 특기
+= 진 | يتقدّم: 진로، 진학 | go forward: 진로, 진학
+- 체육 | تربية رياضية | physical education
+- 기술 | تقنية، حرفة، مهارة | technique, technology, skill
+- 특기 | ما يبرع فيه المرء | special skill
+- 진행 | سير العمل، إدارة برنامج | progress, running (of an event)
+> 제 특기는 아랍어 서예예요. | مهارتي الخاصة هي الخط العربي. | My special skill is Arabic calligraphy.
+> 월요일에는 체육 수업이 두 시간 있어요. | عندنا يوم الاثنين حصتان للرياضة. | On Mondays we have two hours of physical education.
+? 운동장에서 하는 수업은 ___이에요. | 체육 / 특기 / 기술 | درس الرياضة في الملعب: 체육. | The class on the sports field: 체육.
+? 이력서에 “수영”을 ___로 썼어요. 정말 잘하거든요. | 특기 / 체육 / 진행 | ما نبرع فيه: 특기. | What one is good at: 특기.
+? 행사 ___을 맡은 사람은 민수 씨예요. | 진행 / 체육 / 능력 | إدارة الفعالية: 진행. | Running the event: 진행.
+? 아버지에게서 가구를 만드는 ___을 배웠어요. | 기술 / 체육 / 진로 | حرفة اليد: 기술. | The craft: 기술.
+? “진로”의 “진”은 ___는 뜻이에요. | 앞으로 나아간다 / 참되다 / 가르친다 | 진 = يتقدّم. | 진 = go forward.
+? “능력”과 “재능”에 모두 있는 글자는 “___”이에요. | 능 / 력 / 재 | الجذر المشترك 능 = قدرة. | The shared root is 능, ability.
+
+@lesson Q1 | 57과 복습 | مراجعة الوحدة 57 | Review: unit 57
+intro | مراجعة كلمات المدرسة والمهنة، وتقديم عرض، ونقل النصيحة، وصيغتي «لا بد أن» و«هكذا هي الأمور». | Review of the words for school and vocation, giving a talk, passing on advice, and “bound to” and “the way of things”.
+sum | راجعنا الوحدة 57. التالي: المدن والمساحات، وكيف نقدّم خطة، وأدوات النتيجة مثل 따라서. | Unit 57 reviewed. Next: cities and spaces, presenting a plan, and words for results such as 따라서.
+words
+# 꿈은 바뀌는 법이다 | من طبيعة الأحلام أن تتغيّر | Dreams change
+rule | نصيحة منقولة: -(으)라고 권하다، -지 말라고. وصية: -도록 하세요. | Reported advice: -(으)라고 권하다, -지 말라고. Instruction: -도록 하세요.
+rule | ما لا بد منه: -기 마련이다. وقانون الأشياء: -는 법이다. | What is bound to be: -기 마련이다. The law of things: -는 법이다.
+- 세 가지를 말씀드리겠습니다. | سأتحدث عن ثلاث نقاط. | I will speak about three things.
+- 포기하지 말라고 했다. | قال لي ألا أستسلم. | He told me not to give up.
+- 누구나 실수하기 마련이다. | لا بد أن يخطئ كل إنسان. | Everyone is bound to make mistakes.
+- 이상으로 발표를 마치겠습니다. | بهذا أختم عرضي. | With that I'll end my talk.
+> 교수님은 저에게 대학원에 진학하라고 권하셨어요. | نصحني الأستاذ بأن ألتحق بالدراسات العليا. | My professor advised me to go on to graduate school.
+> 경험이 쌓이면 자신감도 생기기 마련이에요. | إذا تراكمت الخبرة جاءت الثقة حتمًا. | As experience builds up, confidence is bound to follow.
+? 삼촌은 저에게 돈을 아껴 쓰___ 충고하셨어요. | 라고 / 다고 / 냐고 | نصيحة منقولة: -(으)라고. | Reported advice: -(으)라고.
+? 앞으로는 실수하지 ___ 하겠습니다. | 않도록 / 말도록 / 않다고 | وعد: -지 않도록 하겠습니다. | A promise: -지 않도록 하겠습니다.
+? 비가 온 뒤에는 땅이 더 단단해지는 ___이다. | 법 / 뿐 / 때 | قانون الأشياء: -는 법이다. | The law of things: -는 법이다.
+? 혼자 살면 가끔 외롭___ 마련이에요. | 기 / 은 / 는 | الصيغة: -기 마련이다. | The pattern: -기 마련이다.
+? 숫자를 다루는 일은 제 ___에 안 맞아요. 저는 그림이 좋아요. | 적성 / 학원 / 학부모 | العمل لا يناسب ميولي: 적성에 안 맞다. | The work doesn't suit me: 적성에 안 맞다.
+? 학교가 끝난 뒤에 영어 ___에 다녀요. | 학원 / 입시 / 학력 | مكان الدروس الخاصة: 학원. | The place for private lessons: 학원.
+? 방학 때 일을 하면서 경험을 ___. | 쌓았어요 / 발휘했어요 / 진학했어요 | الخبرة تتراكم: 경험을 쌓다. | Experience is built up: 경험을 쌓다.
+? 지금부터 물 절약에 ___ 발표하겠습니다. | 대해 / 비해 / 따라 | موضوع العرض: 에 대해. | The subject of the talk: 에 대해.

@@ -1,0 +1,217 @@
+@unit 25 | الموضة ووصف الناس | Fashion and describing people
+
+@words W1 | الشكل والشعر والوجه | Looks, hair and face
+외모 | المظهر الخارجي | looks, appearance | 외모보다 마음이 더 중요해요. | القلب أهمّ من المظهر. | The heart matters more than looks. | 🪞
+피부 | بشرة، جلد | skin | 겨울에는 피부가 건조해요. | تجفّ البشرة في الشتاء. | In winter the skin is dry. | 🧴
+눈썹 | حاجب | eyebrow | 아기의 눈썹이 아주 진해요. | حاجبا الطفل كثيفان جدًا. | The baby's eyebrows are very dark. | 👁️
+수염 | لحية أو شارب | beard, moustache | 할아버지는 하얀 수염이 있으세요. | لجدي لحية بيضاء. | My grandfather has a white beard. | 🧔
+보조개 | غمّازة | dimple | 소라 씨는 웃으면 보조개가 생겨요. | تظهر لسورا غمّازة إذا ابتسمت. | Sora gets a dimple when she smiles. | ☺️
+주름 | تجعيدة | wrinkle | 할머니의 눈가에 주름이 있어요. | حول عيني جدتي تجاعيد. | My grandmother has wrinkles around her eyes. | 👵
+곱슬머리 | شعر مجعّد | curly hair | 제 동생은 곱슬머리예요. | شعر أخي مجعّد. | My brother has curly hair. | 👩‍🦱
+생머리 | شعر أملس | straight hair | 유진 씨는 긴 생머리예요. | شعر يوجين طويل وأملس. | Yujin has long straight hair. | 💇
+단발머리 | شعر قصير إلى الكتف | bob, chin-length hair | 언니는 단발머리가 정말 예뻐요. | الشعر القصير جميل حقًا على أختي. | Bobbed hair looks really pretty on my sister. | 👩
+파마 | تجعيد الشعر عند الحلّاق | perm | 어머니는 미용실에서 파마를 하셨어요. | جعّدت أمي شعرها عند الحلّاقة. | My mother had a perm at the hairdresser's. | 🌀
+염색해요 | يصبغ شعره (염색하다) | dye (염색하다) | 저는 머리를 갈색으로 염색해요. | أصبغ شعري باللون البنّي. | I dye my hair brown. | 🎨
+닮았어요 | يُشبه (닮다) | look like, resemble (닮다) | 저는 아버지를 많이 닮았어요. | أشبه أبي كثيرًا. | I look a lot like my father. | 👨‍👦
+* 저는 {곱슬머리}인데 동생은 생머리예요. | شعري مجعّد، أما أخي فشعره أملس. | I have curly hair, but my brother's is straight.
+* 아기가 엄마를 꼭 {닮았어요}. | الطفل يشبه أمه تمامًا. | The baby looks just like its mother.
+* 머리를 짧게 자르고 {염색했어요}. | قصصت شعري وصبغته. | I had my hair cut short and dyed it.
+* 삼촌은 {수염}이 있으시고 안경을 쓰셨어요. | لعمّي لحية ويلبس نظّارة. | My uncle has a beard and wears glasses.
+* 웃을 때 {보조개}가 정말 귀여워요. | غمّازتها لطيفة حقًا حين تبتسم. | Her dimples are really cute when she smiles.
+* 햇빛이 강하면 {피부}가 아파요. | تؤلمني بشرتي إذا كانت الشمس قوية. | When the sun is strong my skin hurts.
+
+@lesson S1 | 어떤 사람이에요? | كيف هو؟ | What is he like?
+intro | نصف شخصًا لم يره السامع: طوله وشعره وملابسه، ثم طباعه. | We describe a person whom the listener has not seen: height, hair and clothes, then character.
+sum | للشكل: 키가 크고 머리가 짧아요. وللملابس: 빨간 모자를 쓴 사람. وللطبع: 성격이 밝아요. | Looks: 키가 크고 머리가 짧아요. Clothes: 빨간 모자를 쓴 사람. Character: 성격이 밝아요.
+# 키가 크고 머리가 짧아요 | طويل وقصير الشعر | Tall, with short hair
+rule | نصف العضو مع 이/가: 키가 커요، 눈이 커요، 머리가 짧아요. | The feature takes 이/가: 키가 커요, 눈이 커요, 머리가 짧아요.
+rule | نجمع الصفات بـ -고: 키가 크고 머리가 짧아요. | Features are joined with -고: 키가 크고 머리가 짧아요.
+rule | ما يلبسه الشخص الآن: 모자를 쓴 사람، 안경을 쓴 남자، 치마를 입은 여자. | What someone has on now: 모자를 쓴 사람, 안경을 쓴 남자, 치마를 입은 여자.
+- 어떻게 생겼어요? | كيف شكله؟ | What does he look like?
+- 키가 크고 말랐어요. | طويل ونحيف. | He is tall and thin.
+- 눈이 크고 머리가 길어요. | عيناها واسعتان وشعرها طويل. | She has big eyes and long hair.
+- 안경을 쓴 사람 | الشخص الذي يلبس نظّارة | the person with glasses
+- 파란 셔츠를 입은 남자 | الرجل ذو القميص الأزرق | the man in the blue shirt
+> 제 동생은 키가 크고 머리가 짧아요. | أخي طويل وشعره قصير. | My brother is tall and has short hair.
+> 저기 안경을 쓴 분이 우리 선생님이에요. | ذلك الشخص ذو النظّارة معلّمنا. | The person with glasses over there is our teacher.
+? – 동생은 ___ 생겼어요? – 키가 크고 눈이 커요. | 어떻게 / 언제 / 어디 | نسأل عن الشكل: 어떻게 생겼어요? | To ask about looks: 어떻게 생겼어요?
+? 지은 씨는 머리___ 길어요. | 가 / 를 / 에 | العضو مع 이/가. | The feature takes 이/가.
+? 모자를 ___ 사람이 민수 씨예요. | 쓴 / 입은 / 신은 | القبعة مع 쓰다: 모자를 쓴. | Hats go with 쓰다: 모자를 쓴.
+? 까만 구두를 ___ 여자가 제 언니예요. | 신은 / 쓴 / 입은 | الحذاء مع 신다: 구두를 신은. | Shoes go with 신다: 구두를 신은.
+? 하준 씨는 키가 ___ 머리가 짧아요. | 크고 / 큰 / 크게 | نجمع الصفات بـ -고. | Features are joined with -고.
+? – 어떤 사람이 칼리드 씨예요? – 하얀 셔츠를 ___ 사람이에요. | 입은 / 신은 / 쓴 | القميص مع 입다: 셔츠를 입은. | Shirts go with 입다: 셔츠를 입은.
+# 성격이 어때요? | كيف طبعه؟ | What is his character like?
+rule | نسأل عن الطبع: 성격이 어때요? ونجيب: 성격이 밝아요 (مرح). | Ask about character: 성격이 어때요? Answer: 성격이 밝아요 (cheerful).
+rule | نجمع وصفين متعاكسين بـ -지만 أو -(으)ㄴ데: 조용하지만 재미있어요. | Two sides that pull apart: -지만 or -(으)ㄴ데: 조용하지만 재미있어요.
+rule | نسأل عن الطبع عمومًا: 어떤 사람이에요? والجواب عن الطبع لا عن الشكل. | To ask what someone is like: 어떤 사람이에요? The answer is about character, not looks.
+- 어떤 사람이에요? | أي نوع من الناس هو؟ | What is he like?
+- 성격이 밝아요. | طبعه مرح. | He has a cheerful nature.
+- 마음이 따뜻해요. | طيّب القلب. | She is warm-hearted.
+- 말이 별로 없어요. | قليل الكلام. | He doesn't talk much.
+- 조용하지만 재미있어요. | هادئ لكنه ممتع. | He is quiet but fun.
+> 소라 씨는 성격이 밝고 친절해요. | سورا مرحة ولطيفة. | Sora is cheerful and kind.
+> 하준 씨는 조용하지만 마음이 따뜻해요. | هاجون هادئ لكنه طيّب القلب. | Hajun is quiet but warm-hearted.
+? – 성격이 어때요? – ___. | 밝고 친절해요 / 키가 커요 / 스무 살이에요 | السؤال عن الطبع لا الشكل. | The question is about character, not looks.
+? 지은 씨는 항상 이웃을 도와줘요. 마음이 ___. | 따뜻해요 / 추워요 / 짧아요 | طيّب القلب: 마음이 따뜻하다. | Warm-hearted: 마음이 따뜻하다.
+? 민수 씨는 말이 별로 ___. 조용해요. | 없어요 / 많아요 / 있어요 | قليل الكلام: 말이 별로 없다. | Not talkative: 말이 별로 없다.
+? 누르 씨는 조용하___ 아주 재미있어요. | 지만 / 니까 / 면 | وصفان متعاكسان: -지만. | Two sides that pull apart: -지만.
+? – 새 이웃은 어떤 ___이에요? – 아주 친절해요. | 사람 / 이름 / 시간 | نسأل: 어떤 사람이에요? | We ask 어떤 사람이에요?
+? 소라 씨는 성격이 ___. 항상 웃어요. | 밝아요 / 어두워요 / 나빠요 | من يبتسم دائمًا طبعه مرح. | Someone who always smiles is cheerful.
+
+@words W2 | الطباع وتفاصيل الملابس | Character and clothes details
+성격 | طبع، شخصية | character, personality | 우리는 성격이 많이 달라요. | طباعنا مختلفة كثيرًا. | Our characters are very different. | 🧩
+활발해요 | نشيط واجتماعي (활발하다) | be lively, outgoing (활발하다) | 제 친구는 정말 활발해요. | صديقي نشيط واجتماعي حقًا. | My friend is really lively. | 🤸
+부지런해요 | مجتهد، نشيط في عمله (부지런하다) | be hard-working (부지런하다) | 제 동생은 저보다 부지런해요. | أخي الصغير أنشط مني. | My little brother is more hard-working than me. | 🐝
+게을러요 | كسول (게으르다) | be lazy (게으르다) | 저는 주말에 조금 게을러요. | أكون كسولًا قليلًا في نهاية الأسبوع. | I'm a little lazy at weekends. | 🦥
+솔직해요 | صريح (솔직하다) | be honest, frank (솔직하다) | 유진 씨는 항상 솔직해요. | يوجين صريحة دائمًا. | Yujin is always frank. | 💬
+꼼꼼해요 | دقيق، يهتم بالتفاصيل (꼼꼼하다) | be careful, thorough (꼼꼼하다) | 하준 씨는 일할 때 꼼꼼해요. | هاجون دقيق في عمله. | Hajun is thorough in his work. | 🔍
+유행 | موضة رائجة | fashion, trend | 올해는 긴 치마가 유행이에요. | التنانير الطويلة رائجة هذا العام. | Long skirts are in fashion this year. | 👗
+줄무늬 | خطوط، مقلّم | stripes | 줄무늬 티셔츠가 마음에 들어요. | يعجبني القميص المقلّم. | I like the striped T-shirt. | 🦓
+단추 | زر الملابس | button | 셔츠 단추가 하나 떨어졌어요. | سقط زر من القميص. | A button has come off my shirt. | 🔘
+주머니 | جيب | pocket | 열쇠는 코트 주머니에 있어요. | المفتاح في جيب المعطف. | The key is in the coat pocket. | 🧥
+소매 | كُمّ | sleeve | 여름에는 소매가 짧은 옷을 입어요. | نلبس في الصيف ملابس قصيرة الأكمام. | In summer we wear clothes with short sleeves. | 👕
+어울려요 | يليق به، يناسبه (어울리다) | suit, go well with (어울리다) | 이 색은 리나 씨한테 잘 어울려요. | هذا اللون يليق بلينا. | This colour suits Lina well. | 💚
+* 언니는 성격이 {활발해서} 친구가 많아요. | أختي اجتماعية فأصدقاؤها كثيرون. | My sister is outgoing, so she has many friends.
+* {줄무늬} 셔츠에 까만 바지를 입었어요. | لبس قميصًا مقلّمًا وبنطالًا أسود. | He wore a striped shirt with black trousers.
+* 이 코트는 {주머니}가 커서 편해요. | هذا المعطف مريح لأن جيوبه كبيرة. | This coat is handy because it has big pockets.
+* 모자가 정말 잘 {어울려요}. 어디에서 샀어요? | القبعة تليق بك حقًا. من أين اشتريتها؟ | The hat really suits you. Where did you buy it?
+* {소매}가 너무 길어서 못 입어요. | لا أستطيع لبسه لأن أكمامه طويلة جدًا. | The sleeves are too long, so I can't wear it.
+* 이 옷은 벌써 {유행}이 지났어요. | هذه الملابس لم تعد رائجة. | These clothes are already out of fashion.
+
+@lesson G1 | -아 보이다·처럼 | يبدو، ومثل | Look…, like…
+intro | نصف انطباعنا: «يبدو متعبًا»، ونشبّه شيئًا بشيء: «جميلة مثل الدمية». | We give an impression, “he looks tired”, and compare one thing to another, “pretty as a doll”.
+sum | الانطباع: 피곤해 보여요. والتشبيه: 인형처럼 예뻐요. | An impression: 피곤해 보여요. A comparison: 인형처럼 예뻐요.
+# 피곤해 보여요 | تبدو متعبًا | You look tired
+rule | نأخذ الصفة بصيغة 해요 بلا 요 ونضيف 보여요: 피곤해 보여요، 좋아 보여요. | Take the adjective in its 해요 form without 요 and add 보여요: 피곤해 보여요, 좋아 보여요.
+rule | هذا انطباع من النظر، لا معلومة أكيدة: 비싸 보여요 (يبدو غاليًا). | It is an impression from looking, not a fact: 비싸 보여요 (it looks expensive).
+rule | الماضي والسؤال على 보이다: 피곤해 보였어요. 어려 보여요? | Past and question fall on 보이다: 피곤해 보였어요. 어려 보여요?
+- 피곤해 보여요. | تبدو متعبًا. | You look tired.
+- 젊어 보여요. | يبدو شابًا. | He looks young.
+- 맛있어 보여요. | يبدو لذيذًا. | It looks tasty.
+- 기분이 좋아 보여요. | تبدو مبسوطًا. | You look happy.
+- 비싸 보여요. | يبدو غاليًا. | It looks expensive.
+> 오늘 칼리드 씨가 아주 피곤해 보여요. | يبدو خالد متعبًا جدًا اليوم. | Khalid looks very tired today.
+> 이 케이크는 정말 맛있어 보여요. | تبدو هذه الكعكة لذيذة حقًا. | This cake looks really tasty.
+? 어제 못 잤어요? 많이 ___ 보여요. | 피곤해 / 피곤한 / 피곤하고 | صيغة 해 قبل 보이다: 피곤해. | The 해 form before 보이다: 피곤해.
+? 와, 이 빵 정말 ___ 보여요. 먹고 싶어요. | 맛있어 / 맛있는 / 맛있게는 | صيغة 어 قبل 보이다. | The 어 form before 보이다.
+? 이 가방은 ___ 보이는데 만 원이에요. | 비싸 / 비싼 / 비싸고 | صيغة 아 قبل 보이다: 비싸. | The 아 form before 보이다: 비싸.
+? 할머니는 일흔 살이신데 아주 ___ 보이세요. | 젊어 / 젊은 / 젊고 | صيغة 어: 젊어 보이다. | The 어 form: 젊어 보이다.
+? 유진 씨가 계속 웃어요. 기분이 ___ 보여요. | 좋아 / 나빠 / 슬퍼 | من يبتسم يبدو مسرورًا. | Someone who smiles looks happy.
+? 이 상자는 ___ 보였는데 아주 가벼웠어요. | 무거워 / 가벼워 / 작아 | الانطباع عكس الحقيقة. | The look was the opposite of the truth.
+# 인형처럼 예뻐요 | جميلة مثل الدمية | Pretty as a doll
+rule | الاسم + 처럼 = «مثل»: 눈처럼 하얘요 (أبيض كالثلج). تلتصق بالاسم. | Noun + 처럼 = “like”: 눈처럼 하얘요 (white as snow). It is written onto the noun.
+rule | مع الأفعال أيضًا: 한국 사람처럼 말해요 (يتكلم مثل الكوريين). | With verbs too: 한국 사람처럼 말해요 (he speaks like a Korean).
+rule | قبل اسم نقول 같은: 인형 같은 아기 (طفل كالدمية). | Before a noun say 같은: 인형 같은 아기 (a baby like a doll).
+- 눈처럼 하얘요. | أبيض كالثلج. | It's as white as snow.
+- 가수처럼 노래해요. | يغنّي كالمطربين. | He sings like a professional.
+- 우리는 가족처럼 지내요. | نعيش كعائلة واحدة. | We live like a family.
+- 영화 같은 이야기 | قصة كالأفلام | a story like a film
+> 리나 씨는 한국 사람처럼 말해요. | تتكلم لينا مثل الكوريين. | Lina speaks like a Korean.
+> 두 사람은 친형제처럼 닮았어요. | يتشابهان كأنهما أخوان. | The two look alike, like real brothers.
+? 아기가 인형___ 예뻐요. | 처럼 / 같은 / 보다는 | التشبيه قبل صفة: 처럼. | A comparison before an adjective: 처럼.
+? 제 친구는 가수처럼 ___. | 노래를 잘해요 / 가수예요 / 노래를 못해요 | المطربون يجيدون الغناء. | Singers sing well.
+? 영화 ___ 이야기예요. 정말 재미있어요. | 같은 / 처럼 / 같이는 | قبل اسم نقول 같은. | Before a noun we say 같은.
+? 민수 씨는 물고기처럼 ___을 잘해요. | 수영 / 요리 / 운전 | السمك يسبح: 수영. | Fish swim: 수영.
+? 우리 이웃은 가족___ 친해요. | 처럼 / 같은 / 에서 | قبل صفة: 가족처럼. | Before an adjective: 가족처럼.
+? 겨울이 끝났는데 오늘은 겨울처럼 ___. | 추워요 / 더워요 / 따뜻해요 | الشتاء بارد: 추워요. | Winter is cold: 추워요.
+
+@lesson G2 | -아지다·-게 | يصير، وبشكل… | Become…, -ly
+intro | نهايتان للصفة: واحدة للتغيّر «صار أكبر»، وأخرى لوصف الفعل «يكتب بخطّ جميل». | Two endings for adjectives: one for change, “it got bigger”, and one to describe how we do something, “write neatly”.
+sum | التغيّر: 추워졌어요 (صار الجو باردًا). وكيفية الفعل: 예쁘게 써요. | Change: 추워졌어요 (it got cold). How we do it: 예쁘게 써요.
+# 날씨가 추워졌어요 | صار الجو باردًا | It has got cold
+rule | الصفة بصيغة 해요 بلا 요 + 져요: 커져요، 좋아져요، 따뜻해져요. | The adjective in its 해요 form without 요 + 져요: 커져요, 좋아져요, 따뜻해져요.
+rule | لتغيّر حدث: -아졌어요/어졌어요: 날씨가 추워졌어요. | For a change that has happened: -아졌어요/어졌어요: 날씨가 추워졌어요.
+rule | مع الاسم نقول 이/가 되다: 봄이 됐어요، 의사가 됐어요. | With a noun use 이/가 되다: 봄이 됐어요, 의사가 됐어요.
+- 날씨가 추워졌어요. | صار الجو باردًا. | It has got cold.
+- 머리가 길어졌어요. | طال شعري. | My hair has got longer.
+- 한국어가 재미있어졌어요. | صارت الكورية ممتعة. | Korean has become fun.
+- 얼굴이 빨개졌어요. | احمرّ وجهه. | His face went red.
+- 건강이 좋아졌어요. | تحسّنت صحتي. | My health has improved.
+> 요즘 날씨가 많이 따뜻해졌어요. | دفئ الجو كثيرًا هذه الأيام. | The weather has got much warmer lately.
+> 매일 연습하면 발음이 좋아져요. | يتحسّن نطقك إذا تدرّبت كل يوم. | If you practise every day, your pronunciation gets better.
+? 이제 11월이에요. 날씨가 ___. | 추워졌어요 / 춥어졌어요 / 추운졌어요 | الصيغة من 추워요: 추워졌어요. | The form comes from 추워요: 추워졌어요.
+? 매일 운동해서 건강이 ___. | 좋아졌어요 / 나빠졌어요 / 추워졌어요 | الرياضة تحسّن الصحة. | Exercise improves the health.
+? 동생의 발이 많이 ___. 작년 신발이 작아요. | 커졌어요 / 작아졌어요 / 짧아졌어요 | صار حذاؤه القديم صغيرًا عليه، إذن كبرت قدمه. | Last year's shoes are too small, so his feet have grown.
+? 3월이에요. 이제 봄이 ___. | 됐어요 / 했어요 / 졌어요 | مع الاسم: 이/가 되다. | With a noun: 이/가 되다.
+? 부끄러워서 얼굴이 ___. | 빨개졌어요 / 빨간졌어요 / 빨갛졌어요 | من 빨개요: 빨개졌어요. | From 빨개요: 빨개졌어요.
+? 청소를 해서 방이 ___. | 깨끗해졌어요 / 깨끗했어졌어요 / 깨끗한졌어요 | من 깨끗해요: 깨끗해졌어요. | From 깨끗해요: 깨끗해졌어요.
+# 크게 말해 주세요 | تكلّم بصوت عالٍ | Please speak loudly
+rule | الجذر + 게 يصف كيف يحدث الفعل: 크게 말해요، 짧게 잘라요. | Stem + 게 says how something is done: 크게 말해요, 짧게 잘라요.
+rule | عند الحلّاق أو في المطعم: 짧게 잘라 주세요. 안 맵게 해 주세요. | At the hairdresser's or in a restaurant: 짧게 잘라 주세요. 안 맵게 해 주세요.
+rule | بعض الكلمات لها شكل خاص: 많다 تعطي 많이، 빠르다 تعطي 빨리. | A few have their own form: 많다 gives 많이, 빠르다 gives 빨리.
+- 크게 말해 주세요. | تكلّم بصوت عالٍ من فضلك. | Please speak up.
+- 짧게 잘라 주세요. | قصّه قصيرًا من فضلك. | Please cut it short.
+- 맛있게 드세요. | بالهناء والشفاء. | Enjoy your meal.
+- 재미있게 놀았어요. | لعبنا واستمتعنا. | We had great fun.
+- 안 맵게 해 주세요. | بلا طعم حار من فضلك. | Please don't make it spicy.
+> 머리를 조금 짧게 잘라 주세요. | قصّ شعري قصيرًا قليلًا من فضلك. | Please cut my hair a little shorter.
+> 우리는 주말을 아주 재미있게 보냈어요. | قضينا عطلة ممتعة جدًا. | We had a really good weekend.
+? 잘 안 들려요. 좀 ___ 말해 주세요. | 크게 / 큰 / 크고 | كيف نتكلّم؟ جذر + 게: 크게. | How do we speak? Stem + 게: 크게.
+? 머리를 ___ 잘라 주세요. | 짧게 / 짧은 / 짧아 | كيف نقصّ؟ 짧게. | How do we cut? 짧게.
+? 글씨를 ___ 쓰세요. 읽기 어려워요. | 예쁘게 / 예쁜 / 예뻐서 | كيف نكتب؟ 예쁘게. | How do we write? 예쁘게.
+? 음식이 나왔어요. “___ 드세요.” | 맛있게 / 맛있는 / 맛있고 | العبارة الثابتة: 맛있게 드세요. | The set phrase: 맛있게 드세요.
+? 매운 음식을 못 먹어요. ___ 해 주세요. | 안 맵게 / 아주 맵게 / 더 맵게 | لا يأكل الحار: 안 맵게. | He can't eat spicy food: 안 맵게.
+? 늦었어요. ___ 가요! | 빨리 / 빠른 / 빠르는 | 빠르다 تعطي 빨리. | 빠르다 gives 빨리.
+
+@lesson R1 | 옥탑방의 화분 7: 초록 모자 | أصيص على السطح (7): القبعة الخضراء | The flowerpot on the rooftop (7): The green hat
+intro | في معرض رسوم الأطفال رأت سلمى الأصيص نفسه في رسمة لطفلة اسمها 은서. والآن تبحث عن معلّمتها. | At an exhibition Selma saw the very same pot in a drawing by a child called 은서. Now she looks for her teacher.
+sum | الجد طويل، شعره أبيض وقبعته خضراء دائمًا. تعلّمنا الجذور 색 و 남 و 여 و 성. | The grandfather is tall, with white hair and always a green hat. We learned the roots 색, 남, 여 and 성.
+# 초록 모자 | القبعة الخضراء | The green hat
+rule | لاحظ الوصف في النص: 모자를 쓴 분، 무서워 보였어요، 밝아졌어요. | Notice the describing in the text: 모자를 쓴 분, 무서워 보였어요, 밝아졌어요.
+- 미술 교실 | دورة رسم | art class
+- 항상 | دائمًا | always
+- 공책 | دفتر | notebook
+- 웃음소리 | صوت الضحك | sound of laughter
+> 미술관 직원이 은서의 선생님을 소개해 줬어요. 선생님은 머리가 짧고 안경을 쓴 분이었어요. | عرّفها موظف المتحف على معلّمة أونسو: شعرها قصير وتلبس نظّارة. | The museum staff introduced Eunseo's teacher, a woman with short hair and glasses.
+> 선생님은 그림을 보고 얼굴이 밝아졌어요. “은서요? 물론 기억나요!” | أشرق وجه المعلّمة حين رأت الرسمة: «أونسو؟ طبعًا أتذكّرها!» | When she saw the drawing the teacher's face lit up. “Eunseo? Of course I remember her!”
+> “은서는 조용했지만 할아버지가 오시면 활발해졌어요.” | «كانت أونسو هادئة، لكنها تصير مرحة حين يأتي جدها.» | “Eunseo was quiet, but she became lively when her grandfather came.”
+> “할아버지는 키가 크고 머리가 하얀 분이었어요. 그리고 항상 초록 모자를 쓰셨어요.” | «كان جدها طويلًا أبيض الشعر، ويلبس دائمًا قبعة خضراء.» | “Her grandfather was tall, with white hair. And he always wore a green hat.”
+> “처음에는 조금 무서워 보였는데 아이처럼 크게 웃으셨어요.” | «بدا مخيفًا قليلًا في البداية، لكنه كان يضحك عاليًا كالأطفال.» | “At first he looked a little scary, but he laughed out loud like a child.”
+> 셀마가 주소를 물어봤어요. “옛날 공책을 찾아봐야 해요. 다음 주에 다시 오세요.” | سألت سلمى عن العنوان. «عليّ أن أبحث في دفاتري القديمة. عودي الأسبوع القادم.» | Selma asked for the address. “I must look in my old notebooks. Come back next week.”
+? 은서의 선생님은 ___ 분이에요. | 안경을 쓴 / 수염이 있는 / 머리가 긴 | المعلّمة تلبس نظّارة. | The teacher wears glasses.
+? 선생님은 은서를 ___. | 잘 기억하고 있어요 / 전혀 몰라요 / 어제 만났어요 | قالت: طبعًا أتذكّرها. | She said: of course I remember her.
+? 할아버지가 오시면 은서는 ___. | 활발해졌어요 / 조용해졌어요 / 슬퍼졌어요 | تصير مرحة مع جدها. | She became lively with her grandfather.
+? 은서의 할아버지는 항상 ___를 쓰셨어요. | 초록 모자 / 까만 모자 / 하얀 모자 | قبعة خضراء دائمًا. | Always a green hat.
+? 할아버지는 처음에 조금 ___ 보였어요. | 무서워 / 피곤해 / 어려 | بدا مخيفًا قليلًا. | He looked a little scary.
+? 선생님은 ___에서 주소를 찾으려고 해요. | 옛날 공책 / 인터넷 / 미술관 | ستبحث في دفاترها القديمة. | She will look in her old notebooks.
+# 말의 뿌리: 색·남·여·성 | جذور الكلمات | Word roots
+rule | في أول الكلمة 여 وفي داخلها 녀: 여자، لكن 남녀 (رجال ونساء). | At the start of a word 여, inside it 녀: 여자, but 남녀 (men and women).
+rule | نضع 남 و 여 قبل كلمات كثيرة: 남동생، 여동생، 남학생، 여학생. | 남 and 여 go in front of many words: 남동생, 여동생, 남학생, 여학생.
+= 색 | لون: 색깔، 염색 | colour: 색깔, 염색
+= 남 | رجل، ذكر: 남자، 남동생 | man, male: 남자, 남동생
+= 여 | امرأة، أنثى: 여자، 여동생 | woman, female: 여자, 여동생
+= 성 | طبيعة الشخص: 성격، 개성 | nature: 성격, 개성
+- 색연필 | قلم تلوين | coloured pencil
+- 남녀 | رجال ونساء | men and women
+- 여학생 | طالبة | girl student
+- 개성 | طابع شخصي مميّز | individuality, own style
+> 은서는 색연필로 화분을 그렸어요. | رسمت أونسو الأصيص بأقلام التلوين. | Eunseo drew the pot with coloured pencils.
+> 유진 씨의 옷에는 개성이 있어요. | لملابس يوجين طابع خاص. | Yujin's clothes have a style of their own.
+? 이 스타일은 다른 사람들하고 달라요. 정말 ___이 있어요. | 개성 / 성함 / 색깔 | طابع خاص به: 개성. | A style of one's own: 개성.
+? 그림을 그리려고 ___을 샀어요. | 색연필 / 여학생 / 염색 | للرسم: 색연필. | For drawing: 색연필.
+? 제 동생은 남자예요. 저는 ___이 한 명 있어요. | 남동생 / 여동생 / 여학생 | أخ ذكر أصغر: 남동생. | A younger brother: 남동생.
+? 이 옷은 남자도 여자도 입어요. ___ 모두 좋아해요. | 남녀 / 남자 / 여자 | رجال ونساء معًا: 남녀. | Men and women alike: 남녀.
+? “염색, 색깔”의 “색”은 무슨 뜻이에요? 빨강, 파랑, ___ 같은 것이에요. | 노랑 / 여자 / 성격 | 색 = لون. | 색 = colour.
+? “성격, 개성”의 “성”은 사람의 ___을 말해요. | 마음 / 나이 / 직업 | 성 = طبيعة الشخص. | 성 = a person's nature.
+
+@lesson Q1 | 25과 복습 | مراجعة الوحدة 25 | Review: unit 25
+intro | نراجع وصف الشكل والطبع والملابس، والانطباع والتشبيه والتغيّر. | We review describing looks, character and clothes, giving impressions, comparing and talking about change.
+sum | راجعنا الوحدة 25. التالي: الطبخ والوصفات، وفعلان في وقت واحد بـ -(으)면서. | Unit 25 reviewed. Next: cooking and recipes, and doing two things at once with -(으)면서.
+words
+# 사람을 소개해요 | نصف الناس | Describing people
+rule | الانطباع: 젊어 보여요. والتشبيه: 가족처럼. والتغيّر: 길어졌어요. | An impression: 젊어 보여요. A comparison: 가족처럼. A change: 길어졌어요.
+rule | كيفية الفعل: 짧게 잘라요. وما يلبسه: 모자를 쓴 사람. | How it is done: 짧게 잘라요. What someone wears: 모자를 쓴 사람.
+- 어려 보여요. | يبدو أصغر من عمره. | He looks younger than he is.
+- 성격이 활발해졌어요. | صار طبعه أكثر مرحًا. | He has become more outgoing.
+- 줄무늬 셔츠를 입은 사람 | الشخص ذو القميص المقلّم | the person in the striped shirt
+- 정말 잘 어울려요. | يليق بك حقًا. | It really suits you.
+> 머리를 짧게 잘라서 더 젊어 보여요. | تبدو أصغر بعد أن قصصت شعرك. | You look younger with your hair cut.
+> 제 친구는 배우처럼 멋있어요. | صديقي أنيق كالممثلين. | My friend is as good-looking as an actor.
+? 이 신발은 ___ 보이는데 아주 싸요. | 비싸 / 비싼 / 비싸게는 | صيغة 아 قبل 보이다. | The 아 form before 보이다.
+? 한 달 동안 여행해서 얼굴이 ___. | 까매졌어요 / 까만졌어요 / 까맣졌어요 | من 까매요: 까매졌어요. | From 까매요: 까매졌어요.
+? 두 사람은 가족___ 지내요. | 처럼 / 같은 / 부터 | التشبيه قبل فعل: 처럼. | A comparison before a verb: 처럼.
+? 사진을 ___ 찍어 주세요. | 예쁘게 / 예쁜 / 예뻐요 | كيف نصوّر؟ جذر + 게. | How do we take it? Stem + 게.
+? 형은 매일 새벽 5시에 일어나요. 정말 ___. | 부지런해요 / 게을러요 / 지루해요 | من يستيقظ مبكرًا نشيط. | An early riser is hard-working.
+? 파란색이 하준 씨한테 잘 ___. | 어울려요 / 닮았어요 / 염색해요 | يليق به: 어울리다. | It suits him: 어울리다.
+? 저는 어머니를 많이 ___. 눈이 똑같아요. | 닮았어요 / 어울려요 / 솔직해요 | التشابه في الشكل: 닮다. | Looking alike: 닮다.
+? 셔츠에서 ___가 떨어졌어요. 다시 달아야 해요. | 단추 / 소매 / 주머니 | ما يسقط ونخيطه من جديد: زر. | What falls off and is sewn on again: a button.

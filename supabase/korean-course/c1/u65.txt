@@ -1,0 +1,212 @@
+@unit 65 | اللغة والهوية | Language and identity
+
+@words W1 | لغات تحيا ولغات تموت | Languages that live and die
+옛말 | كلمة قديمة، كلام القدماء | old word, old saying | 할아버지가 쓰시는 옛말은 시처럼 들려요. | الكلمات القديمة التي يستعملها جدّي وقعها كالشعر. | The old words my grandfather uses sound like poetry. | 📜
+소수 언어 | لغة يتكلمها عدد قليل | minority language | 이 산골 마을에는 소수 언어를 쓰는 사람들이 살아요. | يعيش في هذه القرية الجبلية ناس يتكلمون لغة قليلة الانتشار. | People who speak a minority language live in this mountain village. | 🏔️
+언어학자 | عالم لغويّات | linguist | 언어학자는 마을을 돌며 노인들의 말을 기록했어요. | طاف عالم اللغة بالقرية وسجّل كلام المسنّين. | The linguist went round the village recording how old people spoke. | 🎙️
+어휘 | مفردات | vocabulary | 책을 많이 읽으면 어휘가 풍부해져요. | تغتني المفردات بكثرة القراءة. | Reading a lot makes your vocabulary richer. | 📚
+어원 | أصل الكلمة | origin of a word, etymology | 단어의 어원을 알면 오래 기억할 수 있어요. | إذا عرفنا أصل الكلمة تذكّرناها طويلًا. | If you know where a word comes from, you remember it longer. | 🌱
+사용자 | مستعمل (لغة أو شيء) | user | 그 언어의 사용자는 이제 백 명도 안 돼요. | لم يبقَ من مستعملي تلك اللغة حتى مئة شخص. | That language now has fewer than a hundred users. | 🧓
+토박이말 | كلمة أصيلة غير دخيلة | native word | ‘하늘’은 아름다운 토박이말이에요. | كلمة «هانُل» (السماء) كلمة كورية أصيلة جميلة. | “Haneul” (sky) is a beautiful native word. | ☁️
+구전 | رواية شفهية بلا كتابة | oral tradition | 이 자장가는 구전으로 내려온 노래예요. | أغنية النوم هذه وصلت إلينا بالرواية الشفهية. | This lullaby comes down to us by oral tradition. | 🎶
+소멸 | زوال، انقراض | extinction, disappearance | 학자들은 작은 언어들의 소멸을 걱정해요. | يقلق العلماء من زوال اللغات الصغيرة. | Scholars worry about the extinction of small languages. | 🕯️
+사라져요 | يختفي (사라지다) | disappear (사라지다) | 쓰지 않는 말은 조용히 사라져요. | الكلمات التي لا نستعملها تختفي بصمت. | Words that nobody uses quietly disappear. | 🌫️
+되살려요 | يُحيي من جديد (되살리다) | bring back to life (되살리다) | 청년들이 노래로 옛말을 되살려요. | يُحيي الشباب الكلمات القديمة بالأغاني. | Young people bring old words back to life through songs. | 🔥
+전해져요 | ينتقل من جيل إلى جيل (전해지다) | be handed down (전해지다) | 그 이야기는 지금도 입에서 입으로 전해져요. | ما زالت تلك الحكاية تنتقل من فم إلى فم. | That story is still passed on by word of mouth. | 👨‍👧
+* 할머니에게서 {물려받은} 말을 잊고 싶지 않다. | لا أريد أن أنسى الكلام الذي ورثته عن جدّتي. | I don't want to forget the words I inherited from my grandmother.
+* 두 주에 하나씩 언어가 {사라진다는} 주장도 있다. | هناك من يقول إن لغة تختفي كل أسبوعين. | Some claim that a language disappears every two weeks.
+* {모국어}로도 설명하기 힘든 감정이 있다. | ثمة مشاعر يصعب شرحها حتى باللغة الأم. | Some feelings are hard to explain even in one's mother tongue.
+* 한번 사라진 언어를 {되살리기}는 무척 어렵다. | إحياء لغة اختفت أمر بالغ الصعوبة. | It is very hard to bring back a language once it has gone.
+* 젊은 {사용자}가 없으면 언어의 미래도 없다. | لا مستقبل للغة ليس لها متكلمون شباب. | A language without young speakers has no future.
+* 이 사전은 사투리 {어휘}를 만 개쯤 담고 있다. | يضمّ هذا القاموس نحو عشرة آلاف كلمة من اللهجات. | This dictionary holds some ten thousand dialect words.
+
+@lesson S1 | 나와 말 | أنا واللغة | My languages and me
+intro | نحكي سيرتنا مع اللغات: أي لغة للبيت وأي لغة للعمل، ومن نكون حين نتكلم الكورية؟ كلام شخصي بلغة راقية. | We tell the story of our life with languages: which is for home, which for work, and who are we when we speak Korean? Personal talk in refined language.
+sum | نصف مكانة كل لغة: 마음을 담는 그릇. ونصف تغيّرنا: 한국어로 말할 때면 더 조심스러워진다. | We say what each language means to us: 마음을 담는 그릇, and how we change: 한국어로 말할 때면 더 조심스러워진다.
+# 말은 마음을 담는 그릇이다 | اللغة وعاء القلب | Language is a vessel for the heart
+rule | نصف اللغة بصورة: 저에게 아랍어는 집 냄새가 나는 언어예요. | Describe a language with an image: 저에게 아랍어는 집 냄새가 나는 언어예요.
+rule | نوزّع الأدوار: 화가 날 때는 아랍어가 먼저 튀어나와요. | Share out the roles: 화가 날 때는 아랍어가 먼저 튀어나와요.
+rule | نتكلم عن البدايات: 제가 한국어를 처음 접한 것은 …였어요. | Speak of beginnings: 제가 한국어를 처음 접한 것은 …였어요.
+- 처음 접하다 | يتعرّف على شيء أول مرة | to come across for the first time
+- 튀어나오다 | يخرج فجأة (الكلام) | to slip out, to burst out
+- 입에 붙다 | يعتاد عليه اللسان | to come naturally to the tongue
+- 마음을 담다 | يضع قلبه في كلامه | to put one's heart into
+- 말문이 막히다 | ينعقد لسانه | to be lost for words
+> 놀라면 아직도 아랍어가 먼저 튀어나와요. | حين أُفاجأ ما زالت العربية تسبق إلى لساني. | When I'm startled, Arabic still slips out first.
+> 제가 한국어를 처음 접한 것은 노래를 통해서였어요. | تعرّفت على الكورية أول مرة عن طريق الأغاني. | I first came across Korean through songs.
+? 발표 중에 갑자기 질문을 받고 말문이 ___. 아무 말도 못 했다. | 막혔다 / 열렸다 / 트였다 | انعقد لسانه: 말문이 막히다. | Lost for words: 말문이 막히다.
+? 날마다 따라 했더니 이제 그 인사말이 입에 ___. | 붙었다 / 맞았다 / 걸렸다 | اعتاد عليه اللسان: 입에 붙다. | It comes naturally now: 입에 붙다.
+? 뜨거운 냄비를 만지는 순간 모국어가 ___. | 튀어나왔다 / 물려받았다 / 가라앉았다 | خرج الكلام فجأة: 튀어나오다. | The words burst out: 튀어나오다.
+? 제가 이 언어를 처음 ___ 것은 열 살 때였어요. | 접한 / 접힌 / 접어 둔 | تعرّفتُ عليه أول مرة: 접하다. | Meeting something for the first time: 접하다.
+? 짧은 편지였지만 진심을 ___ 썼다. | 담아 / 막아 / 접어 | نضع القلب في الكلام: 담다. | Putting one's heart in: 담다.
+? “저에게 아랍어는 집 냄새가 나는 언어예요.” 이 말은 아랍어가 ___는 뜻이다. | 가족처럼 편안하다 / 배우기 어렵다 / 쓸모가 없다 | رائحة البيت صورة للألفة. | The smell of home stands for closeness.
+# 말이 바뀌면 나도 바뀐다 | أتغيّر حين تتغيّر لغتي | Another language, another me
+rule | -(으)ㄹ 때면 = كلما: 한국어로 말할 때면 목소리가 작아져요. | -(으)ㄹ 때면 = whenever: 한국어로 말할 때면 목소리가 작아져요.
+rule | نصف حالة بين حالتين: 두 언어 사이를 오가다، 어느 쪽에도 속하지 않다. | Being in between: 두 언어 사이를 오가다, 어느 쪽에도 속하지 않다.
+rule | ونرى الوجه الجميل: 세상을 보는 창이 하나 더 생긴 셈이에요. | And the bright side: 세상을 보는 창이 하나 더 생긴 셈이에요.
+- 사이를 오가다 | يتنقّل بين شيئين | to go back and forth between
+- 속하지 않다 | لا ينتمي | not to belong
+- 창이 하나 더 생기다 | تُفتح له نافذة أخرى | to gain one more window
+- 딴사람이 된 것 같다 | كأنه صار شخصًا آخر | to feel like someone else
+> 한국어로 말할 때면 딴사람이 된 것 같아요. | كلما تكلمت الكورية أحسست أنني شخص آخر. | Whenever I speak Korean, I feel like a different person.
+> 세상을 보는 창이 하나 더 생긴 셈이에요. | كأنّ نافذة أخرى على العالم فُتحت لي. | It's as if I'd gained one more window on the world.
+? 존댓말을 쓸 ___ 저절로 자세가 바르게 돼요. | 때면 / 만큼 / 테니 | كلما: -(으)ㄹ 때면. | Whenever: -(으)ㄹ 때면.
+? 통역사는 하루 종일 두 언어 사이를 ___. | 오간다 / 물려준다 / 되살린다 | يتنقّل بين لغتين: 오가다. | Going back and forth between two languages: 오가다.
+? 고향에서는 외국 사람 같고 외국에서는 이방인이다. 어느 쪽에도 ___ 않는 느낌이다. | 속하지 / 속지 / 솟지 | ينتمي = 속하다. | To belong = 속하다.
+? 새 언어를 배우면 세상을 보는 ___이 하나 더 생긴다. | 창 / 짐 / 빚 | صورة النافذة على العالم. | The image of a window on the world.
+? 배운 단어를 매일 하나씩만 외워도 일 년이면 365개를 아는 ___이다. | 셈 / 채 / 척 | -(으)ㄴ/는 셈이다 = كأنه، بحسابٍ ما. | -(으)ㄴ/는 셈이다 = it amounts to.
+? 모국어로는 수다쟁이인데 외국어로는 조용해진다. 마치 ___이 된 것 같다. | 딴사람 / 원어민 / 언어학자 | صار كأنه شخص آخر: 딴사람. | Becoming a different person: 딴사람.
+
+@words W2 | اللهجة واللغتان | Accents and two languages
+억양 | نبرة، لحن الكلام | intonation, accent | 부산 사람은 억양만 들어도 알 수 있어요. | نعرف أهل بوسان من لحن كلامهم وحده. | You can tell Busan people just by their intonation. | 🎼
+사투리 | لهجة محلية | dialect | 아버지는 고향 친구를 만나면 사투리를 쓰세요. | يتكلم أبي باللهجة حين يلقى أصدقاء بلدته. | My father speaks dialect when he meets friends from home. | 🗺️
+표준어 | اللغة المعيارية | standard language | 뉴스에서는 주로 표준어를 써요. | تُستعمل اللغة المعيارية غالبًا في الأخبار. | The news is mostly in the standard language. | 📺
+이중 언어 | ثنائية اللغة | bilingual, two languages | 그 집 아이들은 이중 언어 환경에서 자랐어요. | نشأ أولاد ذلك البيت في بيئة بلغتين. | The children of that family grew up in a bilingual home. | 👧
+말씨 | لهجة، أسلوب في الكلام | manner of speech, accent | 말씨를 들으니 전라도 분이시군요. | من لهجتك أعرف أنك من إقليم جيولا. | From the way you speak, you must be from Jeolla. | 👂
+동시통역 | ترجمة فورية | simultaneous interpreting | 동시통역은 엄청난 집중력이 필요한 일이에요. | الترجمة الفورية عمل يحتاج إلى تركيز هائل. | Simultaneous interpreting takes enormous concentration. | 🎧
+원어민 | ناطق أصلي باللغة | native speaker | 원어민도 맞춤법을 자주 틀려요. | حتى الناطق الأصلي يخطئ كثيرًا في الإملاء. | Even native speakers often misspell words. | 🙋
+말맛 | وقع الكلمة وطعمها | flavour of a word | ‘노랗다’와 ‘누렇다’는 말맛이 달라요. | كلمتا «نوراتا» و«نوروتا» تعنيان «أصفر»، لكن وقعهما مختلف. | “Norata” and “nureota” both mean yellow but feel different. | 🎨
+또렷해요 | يكون واضحًا مميّزًا (또렷하다) | be clear, be distinct (또렷하다) | 라나 씨는 한국어 발음이 아주 또렷해요. | نطق لانا للكورية واضح جدًا. | Lana pronounces Korean very clearly. | 🔔
+서툴러요 | قليل المهارة، غير متقن (서투르다) | be clumsy, be unskilled (서투르다) | 저는 아직 존댓말이 서툴러요. | ما زلت غير متقن للغة الاحترام. | I'm still clumsy with polite language. | 🐣
+알아들어요 | يفهم ما يسمع (알아듣다) | understand (what is heard) (알아듣다) | 아기가 제 말을 다 알아들어요. | يفهم الطفل كل ما أقوله. | The baby understands everything I say. | 👶
+뒤섞여요 | يختلط بعضه ببعض (뒤섞이다) | get mixed up (뒤섞이다) | 피곤하면 두 언어가 머릿속에서 뒤섞여요. | تختلط اللغتان في رأسي حين أتعب. | When I'm tired, the two languages get mixed up in my head. | 🌀
+* 서울에 온 지 오래됐지만 {억양}은 그대로다. | مضى وقت طويل على مجيئه إلى سيول ولهجته كما هي. | It's been years since the move to Seoul, but the accent is still there.
+* 처음에는 {사투리}를 하나도 못 {알아들었다}. | لم أفهم في البداية شيئًا من اللهجة. | At first I didn't understand a word of the dialect.
+* {서투른} 한국어로 쓴 편지가 더 감동적이었다. | كانت الرسالة المكتوبة بكورية غير متقنة أبلغ أثرًا. | The letter in clumsy Korean was all the more touching.
+* 그는 {유창하게} 말하기보다 정확하게 말하려고 한다. | يحرص على الدقة أكثر من الطلاقة. | He tries to speak precisely rather than fluently.
+* 번역할 때 {말맛}까지 살리기는 쉽지 않다. | ليس سهلًا أن تحفظ الترجمة ظلال الكلمة. | In translation it is not easy to keep the feel of a word.
+* {이중 언어}를 쓰는 아이는 상대에 따라 말을 바꾼다. | الطفل ثنائي اللغة يبدّل لغته بحسب من يكلّمه. | A bilingual child switches language depending on the listener.
+
+@lesson G1 | 나름대로·치고(는)·-(으)나마 | بطريقته، وقياسًا إلى، ولو قليلًا | In one's own way, for a, if only
+intro | ثلاثة تعابير تزن الأشياء بميزان عادل: كلٌّ بطريقته، وهذا جيد قياسًا إلى أمثاله، وهذا قليل لكنه أفضل من لا شيء. | Three phrases that weigh things fairly: each in its own way, good for one of its kind, and little but better than nothing.
+sum | بطريقتي: 제 나름대로. قياسًا إلى أمثاله: 처음치고는. ولو قليلًا: 조금이나마. | In my own way: 제 나름대로. For one of its kind: 처음치고는. If only a little: 조금이나마.
+# 제 나름대로 | بطريقتي الخاصة | In my own way
+rule | 나름대로 = بطريقته الخاصة، بقدر ما يستطيع: 저도 제 나름대로 노력했어요. | 나름대로 = in one's own way, as best one can: 저도 제 나름대로 노력했어요.
+rule | 나름의 قبل اسم: 사투리에는 사투리 나름의 멋이 있다. | 나름의 before a noun: 사투리에는 사투리 나름의 멋이 있다.
+rule | فعل + 기 나름이다 = الأمر يتوقّف على كيف نفعله: 생각하기 나름이다. | Verb + 기 나름이다 = it depends on how one does it: 생각하기 나름이다.
+- 제 나름대로 | بطريقتي وبقدر استطاعتي | in my own way
+- 나름의 이유 | سبب خاص به | reasons of one's own
+- 생각하기 나름이다 | يتوقّف على نظرتنا إليه | it depends on how you see it
+- 하기 나름이다 | يتوقّف على ما نفعله | it depends on what you do
+> 아이도 나름대로 이유가 있어서 울었을 거예요. | لا بدّ أن للطفل أيضًا أسبابه حين بكى. | The child must have had reasons of its own for crying.
+> 외국 생활이 즐거운지는 생각하기 나름이다. | متعة الغربة تتوقّف على نظرتنا إليها. | Whether life abroad is fun depends on how you see it.
+? 결과는 아쉽지만 저는 제 ___ 최선을 다했습니다. | 나름대로 / 나름이고 / 나름이면 | بطريقتي وبقدر استطاعتي: 나름대로. | In my own way: 나름대로.
+? 한국어 실력이 느는 속도는 연습하기 ___. | 나름이다 / 마련이다 / 십상이다 | يتوقّف على التدريب: -기 나름이다. | It depends on practice: -기 나름이다.
+? 작은 마을에는 작은 마을 ___ 매력이 있다. | 나름의 / 나름대로를 / 나름이다 | قبل اسم: 나름의. | Before a noun: 나름의.
+? 똑같이 비가 와도 누구는 웃고 누구는 운다. 행복은 ___ 나름이다. | 생각하기 / 생각한 / 생각해서 | الفعل + 기 나름이다. | Verb + 기 나름이다.
+? 학생들은 각자 ___ 방법을 찾아 단어를 외우고 있었다. | 나름대로 / 하필 / 도저히 | كل واحد بطريقته: 각자 나름대로. | Each in their own way: 각자 나름대로.
+? 말없이 떠난 데에는 그 사람 나름의 ___가 있었을 것이다. | 이유 / 억양 / 어휘 | أسباب خاصة به: 나름의 이유. | Reasons of one's own: 나름의 이유.
+# 처음치고는, 조금이나마 | قياسًا إلى، ولو قليلًا | For a first try, if only a little
+rule | اسم + 치고(는) = قياسًا إلى أمثاله، والنتيجة غير متوقّعة: 겨울치고는 따뜻하다. | Noun + 치고(는) = for a …, against what we expect: 겨울치고는 따뜻하다.
+rule | 치고 + نفي = لا استثناء: 부모치고 자식 걱정 안 하는 사람은 없다. | 치고 + a negative = no exception: 부모치고 자식 걱정 안 하는 사람은 없다.
+rule | (이)나마 = ولو، قليل لكنه أفضل من لا شيء: 잠시나마، 짧게나마، 조금이나마. | (이)나마 = if only, little but better than nothing: 잠시나마, 짧게나마, 조금이나마.
+- 겨울치고는 따뜻하다 | دافئ قياسًا إلى الشتاء | it is warm for winter
+- 처음치고는 잘했다 | أحسن قياسًا إلى أول مرة | good for a first try
+- 잠시나마 | ولو للحظة | if only for a moment
+- 조금이나마 도움이 되다 | يفيد ولو قليلًا | to help, if only a little
+> 처음 쓴 글치고는 문장이 꽤 자연스럽네요. | الجمل طبيعية جدًا قياسًا إلى أول نصّ تكتبه. | For a first piece of writing, the sentences are quite natural.
+> 제 경험이 조금이나마 도움이 되면 좋겠습니다. | أتمنى أن تفيدكم تجربتي ولو قليلًا. | I hope my experience helps, if only a little.
+? 외국인___ 사투리를 참 잘 알아듣네요. | 치고 / 에게 / 이나마 | قياسًا إلى أجنبي: 치고. | For a foreigner: 치고.
+? 통화는 짧았지만 ___ 고향에 간 기분이었다. | 잠시나마 / 잠시치고 / 잠시조차 | ولو للحظة: 잠시나마. | If only for a moment: 잠시나마.
+? 가수___ 노래 연습을 안 하는 사람은 없다. | 치고 / 에게 / 만큼 | لا استثناء: 치고 + نفي. | No exception: 치고 + a negative.
+? 이 식당은 서울 한가운데 있는 식당치고는 값이 ___. | 싸다 / 비싸다 / 서울이다 | النتيجة عكس ما نتوقّعه من وسط سيول. | The opposite of what we expect in central Seoul.
+? 직접 못 가서 전화로___ 축하 인사를 전했다. | 나마 / 치고 / 조차 | أقل من المرغوب لكنه أفضل من لا شيء: 나마. | Less than hoped, better than nothing: 나마.
+? 늦게나마 사과한 것은 “늦었지만 ___”는 느낌을 준다. | 안 하는 것보다 낫다 / 할 필요가 없다 / 아주 빨랐다 | (이)나마 = أفضل من لا شيء. | (이)나마 = better than nothing.
+
+@lesson G2 | 사투리: 부산말 | لهجة بوسان | Dialect: the speech of Busan
+intro | في الأفلام والأسواق ستسمع كلام بوسان. نتعلّم أن نتعرّف عليه فقط: التقليد أمام أهله قد يبدو سخرية. | You will hear Busan speech in films and markets. We learn it only to recognise it: imitating it in front of locals can sound like mockery.
+sum | سؤال فيه «ماذا» أو «أين» ينتهي بـ -노، وسؤال نعم أو لا ينتهي بـ -나. و 억수로 = جدًا، 단디 = بعناية. | A question with a question word ends in -노, a yes-no question in -나. 억수로 = very, 단디 = properly.
+# 뭐 하노? 밥 먹었나? | ماذا تفعل؟ هل أكلت؟ | What are you up to? Eaten yet?
+rule | السؤال الذي فيه كلمة استفهام ينتهي بـ -노: 뭐 하노? 어디 가노? | A question with a question word ends in -노: 뭐 하노? 어디 가노?
+rule | سؤال نعم أو لا ينتهي بـ -나: 밥 먹었나? 집에 가나? | A yes-no question ends in -나: 밥 먹었나? 집에 가나?
+rule | مع الاسم 고 و 가: 이게 뭐고? (ما هذا؟) 이거 니 책이가? (هل هذا كتابك؟) | With nouns 고 and 가: 이게 뭐고? (What's this?) 이거 니 책이가? (Is this your book?)
+- 뭐 하노? | ماذا تفعل؟ | What are you doing?
+- 어디 가노? | إلى أين أنت ذاهب؟ | Where are you going?
+- 밥 먹었나? | هل أكلت؟ | Have you eaten?
+- 이게 뭐고? | ما هذا؟ | What's this?
+- 와 이리 춥노? | لماذا الجوّ بارد هكذا؟ | Why is it so cold?
+> 부산 친구가 전화로 “지금 뭐 하노?” 하고 물었다. | سألني صديقي من بوسان على الهاتف: «ماذا تفعل الآن؟» | My friend from Busan asked on the phone: “What are you up to?”
+> 시장 아주머니는 나를 보자마자 “밥 먹었나?” 하셨다. | ما إن رأتني بائعة السوق حتى قالت: «هل أكلت؟» | As soon as she saw me, the woman at the market said: “Eaten yet?”
+? 부산말 “어디 가___?”에는 의문사 ‘어디’가 있다. | 노 / 나 / 가 | مع كلمة استفهام: -노. | With a question word: -노.
+? 부산말 “밥 먹었___?”에는 ‘네’나 ‘아니요’로 대답할 수 있다. | 나 / 노 / 고 | سؤال نعم أو لا: -나. | A yes-no question: -나.
+? “이게 뭐고?”를 표준어로 바꾸면 “이게 ___?”이다. | 뭐야 / 왜 이래 / 네 거야 | 뭐고 = 뭐야 (ما هذا؟). | 뭐고 = 뭐야 (What is it?).
+? “와 이리 늦었노?”의 “와”는 표준어로 “___”이다. | 왜 / 와서 / 우리 | 와 في بوسان = 왜 (لماذا). | 와 in Busan = 왜 (why).
+? “이거 니 책이___?” “네, 제 책이에요.” | 가 / 고 / 노 | اسم في سؤال نعم أو لا: 가. | A noun in a yes-no question: 가.
+? “뭐 하노?”는 화난 말이 아니라 보통 ___ 말이다. | 뭐 하는지 묻는 / 싸움을 거는 / 작별하는 | اللحن قوي لكنه سؤال عادي. | The tune is strong, but it is an ordinary question.
+# 억수로, 단디, 맞나? | كلمات من بوسان | Words from Busan
+rule | 억수로 = جدًا، 쪼매 = قليلًا، 단디 = بعناية وإحكام. | 억수로 = very, 쪼매 = a little, 단디 = carefully, properly.
+rule | 맞나? = حقًا؟ يقولها أهل بوسان ليُظهروا أنهم يصغون. | 맞나? = really? Busan people say it to show that they are listening.
+rule | اللحن يحمل المعنى أيضًا: الكلمة نفسها بنبرة أخرى قد تعني شيئًا آخر. | The tune carries meaning too: the same word at another pitch can mean something else.
+- 억수로 맛있다. | لذيذ جدًا. | It's really delicious.
+- 단디 해라. | افعلها كما يجب. | Do it properly.
+- 쪼매만 기다려라. | انتظر قليلًا. | Wait a little.
+- 맞나? | حقًا؟ | Really?
+- 할매 | جدّة | granny
+> “비 온다, 옷 단디 입고 가라.” 할매가 말씀하셨다. | قالت الجدة: «إنها تمطر، البس جيدًا قبل أن تخرج». | “It's raining. Wrap up properly before you go,” said Granny.
+> 어묵이 억수로 맛있다는 말을 하루에 세 번 들었다. | سمعت ثلاث مرات في يوم أن كعك السمك «أوكسورو» لذيذ. | Three times in one day I heard that the fish cakes were “eoksuro” good.
+? “오늘 억수로 덥네.”를 표준어로 바꾸면 “오늘 ___ 덥네.”이다. | 아주 / 조금 / 안 | 억수로 = جدًا. | 억수로 = very.
+? “계단이 미끄러우니까 ___ 잡아라.” 할매가 말씀하셨다. | 단디 / 쪼매 / 맞나 | بإحكام: 단디. | Firmly, properly: 단디.
+? – 나 다음 달에 결혼한다. – ___? 축하한다! | 맞나 / 단디 / 할매 | «حقًا؟» في بوسان: 맞나? | “Really?” in Busan: 맞나?
+? “쪼매만 더 주이소.”라는 손님은 음식을 ___ 더 원한다. | 조금 / 아주 많이 / 내일 | 쪼매 = قليلًا. | 쪼매 = a little.
+? 부산에 처음 온 외국인에게 가장 알맞은 충고는 “___”이다. | 알아듣되 함부로 흉내 내지 마세요 / 만나는 사람마다 흉내 내세요 / 들리면 화를 내세요 | نفهم اللهجة ولا نقلّدها باستخفاف. | Understand the dialect; don't mimic it lightly.
+? “할매”는 표준어로 “___”이다. | 할머니 / 아주머니 / 며느리 | 할매 = 할머니. | 할매 = 할머니.
+
+@lesson R1 | 읽기: 할머니의 말을 녹음하다 | قراءة: أسجّل كلام جدّتي | Reading: Recording my grandmother's words
+intro | مقال شخصي: سورا حفيدة جدّة من جزيرة جيجو. في كلام الجدّة عبارة تبدو لأهل سيول «لقد خُدعت»، ومعناها شيء آخر تمامًا. | A personal essay: Sora's grandmother is from Jeju Island. One of her phrases sounds to people from Seoul like “you've been fooled”, but it means something quite different.
+sum | في كل كلمة وقتٌ عاشه الناس بها. وتعلّمنا أمثالًا عن الكلام: لطفه وقوته وسرعته. | Every word holds the time people have lived with it. We also learned proverbs about speech: its kindness, its power, its speed.
+# 폭삭 속았수다 | شكرًا على تعبك (بلهجة جيجو) | Thank you for all your hard work
+rule | انتبه لدرجات الفقدان بين الأجيال الثلاثة: من يتكلم، ومن يفهم فقط، ومن لا يفهم. | Notice the loss over three generations: one speaks, one only understands, one doesn't even understand.
+- 수고하다 | يتعب في عمله | to work hard, to take trouble
+- 위기에 놓이다 | يقع في خطر | to be in danger
+- 배를 잡고 웃다 | يضحك ممسكًا بطنه | to split one's sides laughing
+- 밭일 | العمل في الحقل | work in the fields
+> 제주에 사시는 할머니는 이웃이 일을 마치면 “폭삭 속았수다.” 하고 인사하신다. | تعيش جدّتي في جيجو، وإذا أنهى جارها عمله قالت له: «بوكساك سوغاتسودا». | My Jeju grandmother greets neighbours after work with “Poksak sogatsuda”.
+> 서울 사람은 속았다는 말인 줄 알고 놀란다. 사실은 ‘정말 수고하셨습니다’라는 뜻이다. | يظنّها أهل سيول «لقد خُدعت»، ومعناها في الحقيقة: «تعبت كثيرًا، شكرًا لك». | Seoulites hear “you were fooled”. It really means “You've worked so hard, thank you”.
+> 유네스코는 2010년에 제주말을 사라질 위기에 놓인 언어로 분류했다. | صنّفت اليونسكو لغة جيجو عام 2010 لغةً مهدّدة بالزوال. | In 2010 UNESCO classed the language of Jeju as in danger of disappearing.
+> 어머니는 알아듣지만 말하지 못한다. 나는 알아듣지도 못했다. 그래서 녹음을 시작했다. | أمي تفهمها ولا تتكلمها، وأنا لم أكن حتى أفهمها. لهذا بدأت أسجّل. | My mother understands but can't speak it. I couldn't even follow. So I began recording.
+> 내가 서툴게나마 따라 하면 할머니는 배를 잡고 웃으신다. 그 웃음소리도 모두 녹음되어 있다. | أقلّدها ولو بلا إتقان فتضحك من قلبها. وضحكاتها كلها في التسجيل. | When I repeat it, however clumsily, she laughs till it hurts. That is on tape too.
+> 말이 사라지면 그 말로 살아온 시간도 사라진다. 어제 밭일을 마친 할머니께 내가 먼저 인사했다. | إذا اختفت لغة اختفى العمر الذي عيش بها. أمس أنهت جدّتي عمل الحقل فسبقتها أنا بالتحية. | When words die, so do the lives lived in them. Yesterday, after her work, I spoke first.
+? “폭삭 속았수다”의 진짜 뜻은 “___”이다. | 정말 수고하셨습니다 / 거짓말을 들었습니다 / 안녕히 주무세요 | في النص: ‘정말 수고하셨습니다’라는 뜻. | In the text: ‘정말 수고하셨습니다’라는 뜻.
+? 제주말을 알아듣지만 말하지는 못하는 사람은 ___이다. | 어머니 / 할머니 / 이웃 | في النص: 어머니는 알아듣지만 말하지 못한다. | In the text: 어머니는 알아듣지만 말하지 못한다.
+? 유네스코는 제주말이 ___고 보았다. | 사라질 위험이 있다 / 배우기 쉽다 / 가장 오래되었다 | في النص: 사라질 위기에 놓인 언어. | In the text: 사라질 위기에 놓인 언어.
+? 글쓴이가 녹음을 시작한 이유는 ___이다. | 말이 사라지는 것이 아쉬워서 / 방송에 나가고 싶어서 / 숙제를 해야 해서 | الجيل الثالث لم يعد يفهم، فبدأت التسجيل. | The third generation no longer understood, so she began.
+? 글쓴이가 제주말을 따라 하면 할머니는 ___. | 크게 웃으신다 / 화를 내신다 / 말을 고쳐 주신다 | في النص: 배를 잡고 웃으신다. | In the text: 배를 잡고 웃으신다.
+? 마지막에 글쓴이가 할머니께 한 인사는 아마 “___”일 것이다. | 폭삭 속았수다 / 새해 복 많이 받으세요 / 처음 뵙겠습니다 | بعد انتهاء العمل: تحية جيجو نفسها. | After work is done: that same Jeju greeting.
+# 말에 관한 속담 | أمثال عن الكلام | Proverbs about speech
+rule | 냥 وحدة نقد قديمة: ألف 냥 مبلغ ضخم، وكلمة طيبة تساويه. | 냥 is an old unit of money: a thousand 냥 is a fortune, and a kind word is worth as much.
+rule | 리 مقياس قديم للمسافة، نحو 400 متر. و 천 리 = بعيد جدًا. | 리 is an old measure of about 400 metres, so 천 리 = very far.
+rule | نستشهد بالمثل هكذا: “…”라는 속담이 있다، أو …다더니. | Quote a proverb like this: “…”라는 속담이 있다, or with …다더니.
+- 가는 말이 고와야 오는 말이 곱다 | الكلمة الطيبة تجلب مثلها | Speak kindly and you'll be spoken to kindly
+- 말 한마디에 천 냥 빚도 갚는다 | كلمة واحدة طيبة قد تقضي دينًا كبيرًا | One kind word can pay off a great debt
+- 발 없는 말이 천 리 간다 | الكلام بلا أرجل لكنه يصل بعيدًا | Words have no feet but travel far
+- 낮말은 새가 듣고 밤말은 쥐가 듣는다 | للجدران آذان | Walls have ears
+> 발 없는 말이 천 리 간다더니 벌써 소문이 났네. | صدق المثل: الكلام يسافر بلا أرجل، فقد انتشر الخبر. | Words travel without feet, they say, and word is already out.
+> 말 한마디로 천 냥 빚도 갚는다는데 먼저 사과해 봐. | يقال إن كلمة طيبة تقضي دينًا، فابدأ أنت بالاعتذار. | They say one word can clear a debt, so try saying sorry first.
+? 점원에게 친절하게 말했더니 점원도 웃으며 대답했다. “가는 말이 고와야 ___.” | 오는 말이 곱다 / 천 리 간다 / 쥐가 듣는다 | الكلمة الطيبة تجلب مثلها. | A kind word brings a kind word.
+? 민수에게만 말했는데 다음 날 회사 전체가 알고 있었다. “___ 없는 말이 천 리 간다.” | 발 / 입 / 귀 | الكلام بلا أرجل: 발 없는 말. | Words without feet: 발 없는 말.
+? 아무도 없는 것 같아도 남의 흉을 보지 마. “낮말은 새가 듣고 밤말은 ___가 듣는다.” | 쥐 / 고양이 / 친구 | في الليل تسمع الفأرة: 쥐. | At night it is the mouse that hears: 쥐.
+? 진심 어린 사과 한마디로 큰 문제가 풀렸다. 이럴 때는 “___”라고 한다. | 말 한마디에 천 냥 빚도 갚는다 / 낮말은 새가 듣고 밤말은 쥐가 듣는다 / 발 없는 말이 천 리 간다 | قوة الكلمة الطيبة. | The power of a kind word.
+? 말을 조심하라는 뜻의 속담은 “___”이다. | 낮말은 새가 듣고 밤말은 쥐가 듣는다 / 천 리 길도 한 걸음부터 / 티끌 모아 태산 | للجدران آذان، فانتبه لكلامك. | Walls have ears, so mind your words.
+? “천 냥 빚도 갚는다”에서 “천 냥”은 ___을 뜻한다. | 아주 큰돈 / 짧은 거리 / 적은 돈 | 냥 وحدة نقد قديمة، والألف منها ثروة. | 냥 is an old unit of money; a thousand was a fortune.
+
+@lesson Q1 | 65과 복습 | مراجعة الوحدة 65 | Review: unit 65
+intro | مراجعة كلمات اللغة والهوية، و 나름대로 و 치고(는) و (이)나마، ولهجة بوسان، وأمثال الكلام. | Review of words about language and identity, 나름대로, 치고(는) and (이)나마, Busan speech, and proverbs about words.
+sum | راجعنا الوحدة 65. التالي: الذاكرة والتاريخ، والشهادات، وآثار اللغة القديمة. | Unit 65 reviewed. Next: memory and history, testimony, and traces of the old language.
+words
+# 말 속에 사는 사람들 | ناس يعيشون في لغاتهم | People who live in their words
+rule | بطريقته: 나름대로. قياسًا إلى أمثاله: 치고(는). ولو قليلًا: (이)나마. | In one's own way: 나름대로. For one of its kind: 치고(는). If only a little: (이)나마.
+rule | لهجة بوسان: -노 مع كلمة استفهام، و -나 لسؤال نعم أو لا. | Busan speech: -노 with a question word, -나 for a yes-no question.
+- 생각하기 나름이다 | يتوقّف على نظرتنا إليه | it depends on how you see it
+- 말문이 막히다 | ينعقد لسانه | to be lost for words
+- 잠시나마 | ولو للحظة | if only for a moment
+- 억수로 맛있다. | لذيذ جدًا (بلهجة بوسان). | It's really delicious (Busan speech).
+> 언어를 잃으면 기억도 함께 사라진다. | إذا فقدنا لغة ضاعت معها الذاكرة. | When we lose a language, memory goes with it.
+> 사투리에는 표준어에 없는 따뜻함이 있다. | في اللهجة دفء لا تجده في اللغة المعيارية. | Dialect has a warmth that the standard language lacks.
+? 마지막으로 쓰던 사람이 세상을 떠나자 그 언어는 영영 ___. | 사라졌다 / 되살렸다 / 유창했다 | لم يبقَ من يتكلمها: 사라지다. | Nobody left to speak it: 사라지다.
+? 초보자___ 발음이 아주 정확하시네요. | 치고 / 에게 / 부터 | قياسًا إلى مبتدئ: 치고. | For a beginner: 치고.
+? 두 단어는 뜻이 같지만 ___이 달라서 바꿔 쓰면 어색하다. | 말맛 / 어원 / 구전 | وقع الكلمة وطعمها: 말맛. | The feel of a word: 말맛.
+? 멀리서___ 응원하겠습니다. 힘내세요! | 나마 / 치고 / 마저 | ولو من بعيد: 나마. | If only from afar: 나마.
+? 부산 친구: “니 지금 어디 있___?” | 노 / 나 / 가 | فيها 어디، إذن -노. | It has 어디, so -노.
+? 두 언어를 모두 모국어처럼 쓰는 환경을 ___ 환경이라고 한다. | 이중 언어 / 소수 언어 / 토박이말 | لغتان معًا: 이중 언어. | Two languages together: 이중 언어.
+? 저도 제 ___ 방법을 찾아봤지만 쉽지 않았어요. | 나름대로 / 치고는 / 덕분에 | بطريقتي وبقدر استطاعتي: 나름대로. | In my own way: 나름대로.
+? 소문이 하루 만에 온 동네에 퍼졌다. “발 없는 말이 ___.” | 천 리 간다 / 곱다 / 빚을 갚는다 | الكلام يصل بعيدًا. | Words travel far.

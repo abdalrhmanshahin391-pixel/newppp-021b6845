@@ -1,0 +1,245 @@
+@unit 74 | العدالة والقانون | Justice and the law
+
+@words W1 | في قاعة المحكمة | In the courtroom
+재판 | محاكمة | trial | 재판이 오전 10시에 시작돼요. | تبدأ المحاكمة في العاشرة صباحًا. | The trial starts at ten in the morning. | ⚖️
+법정 | قاعة المحكمة | courtroom | 법정에서는 휴대폰을 꺼야 해요. | يجب إطفاء الهاتف في قاعة المحكمة. | You must switch your phone off in the courtroom. | 🏛️
+판사 | قاضٍ | judge | 판사가 양쪽의 이야기를 조용히 들어요. | يستمع القاضي بهدوء إلى الطرفين. | The judge listens quietly to both sides. | 👩‍⚖️
+검사 | مدّعٍ عام | prosecutor | 검사가 사건을 자세히 설명했어요. | شرح المدّعي العام القضية بالتفصيل. | The prosecutor explained the case in detail. | 📋
+변호인 | محامي الدفاع | defence counsel | 변호인은 피고인의 편에서 말해요. | يتكلم محامي الدفاع باسم المتهم. | The defence counsel speaks for the accused. | 💼
+피고인 | المتهم في محاكمة | the accused | 피고인에게는 말하지 않을 권리가 있어요. | للمتهم حق الصمت. | The accused has the right to remain silent. | 🧍
+증인 | شاهد | witness | 증인이 그날 본 것을 말했어요. | روى الشاهد ما رآه في ذلك اليوم. | The witness told what they had seen that day. | 👀
+배심원 | محلَّف | juror | 배심원은 시민 중에서 뽑아요. | يُختار المحلّفون من بين المواطنين. | Jurors are chosen from among the citizens. | 👥
+판결 | حكم المحكمة | court ruling | 판결은 다음 주에 나와요. | يصدر الحكم الأسبوع القادم. | The ruling comes out next week. | 🔨
+무죄 | براءة | not guilty, innocence | 법원은 그 사람에게 무죄를 선고했어요. | حكمت المحكمة ببراءة ذلك الشخص. | The court found that person not guilty. | 🕊️
+유죄 | إدانة، ثبوت التهمة | guilt, guilty | 유죄를 증명하는 것은 검사의 일이에요. | إثبات الإدانة من عمل المدّعي العام. | Proving guilt is the prosecutor's job. | 🔒
+항소해요 | يستأنف الحكم (항소하다) | appeal against a ruling (항소하다) | 판결을 받아들일 수 없어서 항소해요. | يستأنف لأنه لا يستطيع قبول الحكم. | They appeal because they cannot accept the ruling. | 📤
+* 증인은 그날 본 것을 {사실대로} 말했다. | قال الشاهد ما رآه ذلك اليوم كما حدث. | The witness told truthfully what they saw that day.
+* 변호인은 증거가 {부족하다고} 주장했다. | قال محامي الدفاع إن الأدلة غير كافية. | The defence claimed that the evidence was insufficient.
+* 판사가 판결문을 천천히 {읽어} 내려갔다. | قرأ القاضي نص الحكم ببطء. | The judge read slowly through the ruling.
+* 배심원들은 세 시간 동안 {의논했다}. | تشاور المحلّفون ثلاث ساعات. | The jurors deliberated for three hours.
+* 피고인은 끝까지 자신이 {무죄}라고 말했다. | ظلّ المتهم يقول إنه بريء حتى النهاية. | The accused said to the end that they were innocent.
+* 양쪽 모두 판결에 {만족하지} 않았다. | لم يرضَ أيّ من الطرفين بالحكم. | Neither side was satisfied with the ruling.
+
+@lesson S1 | 사건 변호하기 | الدفاع في قضية | Defending a case
+intro | قضية متخيَّلة: كريم متهم بأنه أخذ دراجة شخص آخر، لكنه يقول إنه أخطأ لأن دراجته تشبهها. نتعلّم كيف نعرض الوقائع وندافع عنه بلغة المحكمة. | An invented case: Karim is accused of taking someone's bicycle, but he says it was a mistake, because his own looks the same. We learn to set out the facts and defend him in the language of the court.
+sum | نعرض القضية: 이 사건의 쟁점은… 입니다. وندافع: 고의가 아니었습니다. ونطلب: 참작해 주시기 바랍니다. | We set out the case: 이 사건의 쟁점은… 입니다. We defend: 고의가 아니었습니다. We ask: 참작해 주시기 바랍니다.
+# 사건을 정리하다 | نعرض الوقائع | Setting out the facts
+rule | نخاطب القاضي: 존경하는 재판장님. ثم نحدّد نقطة الخلاف: 이 사건의 쟁점은 고의입니다. | Address the judge: 존경하는 재판장님. Then name the point at issue: 이 사건의 쟁점은 고의입니다.
+rule | نفرّق بين الواقعة والرأي: 피고인이 자전거를 가져간 것은 사실입니다. | Keep fact and opinion apart: 피고인이 자전거를 가져간 것은 사실입니다.
+rule | نعترف ثم نعترض: -(으)ㄴ 것은 사실이지만 …: 가져간 것은 사실이지만 훔친 것은 아닙니다. | Admit, then object: 가져간 것은 사실이지만 훔친 것은 아닙니다.
+- 존경하는 재판장님 | سيدي القاضي المحترم | Your Honour
+- 사건의 쟁점 | نقطة الخلاف في القضية | the point at issue in the case
+- 고의가 아니었습니다. | لم يكن ذلك متعمَّدًا. | It was not intentional.
+- 피고인에게 유리한 증거 | دليل في صالح المتهم | evidence in favour of the accused
+- 앞뒤가 맞지 않습니다. | الكلام متناقض. | It does not add up.
+> 이 사건의 쟁점은 고의입니다. | نقطة الخلاف في هذه القضية هي النيّة. | The point at issue in this case is intent.
+> 증인의 말은 앞뒤가 맞지 않습니다. | كلام الشاهد متناقض. | The witness's account does not add up.
+? 피고인은 자기 자전거인 줄 알았습니다. 즉, ___가 아니었습니다. | 고의 / 실수 / 사고 | ظنّها دراجته، فلم يتعمّد: 고의 = القصد. | He thought it was his own, so it was not on purpose: 고의 = intent.
+? 자전거를 가져간 것은 ___이지만 훔친 것은 아닙니다. | 사실 / 거짓 / 쟁점 | نعترف بالواقعة أولًا: 사실이지만. | First we admit the fact: 사실이지만.
+? 증인은 처음에는 밤이라고, 나중에는 낮이라고 했습니다. 앞뒤가 ___. | 맞지 않습니다 / 잘 맞습니다 / 똑같습니다 | الكلام تغيّر، فهو متناقض. | The story changed, so it does not add up.
+? 존경하는 ___, 변론을 시작하겠습니다. | 재판장님 / 피고인 / 증인 | نخاطب القاضي بـ 재판장님. | We address the judge as 재판장님.
+? 이 사진은 피고인에게 ___ 증거입니다. 사진 속의 두 자전거는 똑같이 생겼습니다. | 유리한 / 불리한 / 무관한 | الشبه يفسّر الخطأ، فالدليل لصالحه: 유리한. | The likeness explains the mistake, so it helps him: 유리한.
+? 이 사건의 ___은 하나입니다. 피고인이 일부러 그랬는가 하는 점입니다. | 쟁점 / 벌금 / 법정 | السؤال الذي تدور حوله القضية: 쟁점. | The question the case turns on: 쟁점.
+# 변호하고 요청하다 | ندافع ونطلب | Defending and requesting
+rule | نستعمل الشك لصالح المتهم: 유죄라고 단정하기 어렵습니다. | Use doubt in favour of the accused: 유죄라고 단정하기 어렵습니다.
+rule | نذكر الظروف المخفِّفة بـ -(으)ㄴ/는 점을 참작하다: 반성하고 있는 점을 참작해 주십시오. | Name mitigating facts with -(으)ㄴ/는 점을 참작하다: 반성하고 있는 점을 참작해 주십시오.
+rule | نختم بطلب واضح: 무죄를 선고해 주시기 바랍니다. | Close with a clear request: 무죄를 선고해 주시기 바랍니다.
+- 깊이 반성하고 있습니다. | إنه نادم ندمًا شديدًا. | He deeply regrets it.
+- 피해를 모두 보상했습니다. | عوّض الضرر كله. | He has made good all the damage.
+- 전과가 없습니다. | ليست له سوابق. | He has no previous convictions.
+- 유죄라고 단정하기 어렵습니다. | يصعب الجزم بأنه مذنب. | It is hard to say for certain that he is guilty.
+- 이상으로 변론을 마치겠습니다. | بهذا أختم مرافعتي. | That concludes my defence.
+> 피고인은 깊이 반성하고 있습니다. | المتهم نادم ندمًا شديدًا. | The accused deeply regrets it.
+> 피고인에게 무죄를 선고해 주십시오. | احكموا ببراءة المتهم. | Please find the accused not guilty.
+? 피고인이 자전거를 바로 돌려준 점을 ___ 주시기 바랍니다. | 참작해 / 단정해 / 항소해 | نطلب أخذ الظرف في الحسبان: 참작하다. | We ask that this be taken into account: 참작하다.
+? 증거가 부족하므로 유죄라고 ___ 어렵습니다. | 단정하기 / 반성하기 / 보상하기 | الجزم = 단정하다. | To state for certain = 단정하다.
+? 이번이 처음입니다. 피고인은 ___가 없습니다. | 전과 / 증거 / 고의 | لم يُدَن من قبل: 전과가 없다. | No earlier conviction: 전과가 없다.
+? 부서진 자물쇠 값도 냈습니다. 피해를 모두 ___. | 보상했습니다 / 주장했습니다 / 의심했습니다 | دفع الثمن، أي عوّض: 보상하다. | He paid for it, so he made it good: 보상하다.
+? 이상으로 변론을 ___. | 마치겠습니다 / 시작하겠습니다 / 미루겠습니다 | 이상으로 عبارة الختام. | 이상으로 is the closing phrase.
+? 변호인: “피고인은 훔칠 뜻이 없었습니다. ___를 선고해 주십시오.” | 무죄 / 유죄 / 벌금 | الدفاع يطلب البراءة. | The defence asks for a verdict of not guilty.
+
+@words W2 | القوانين والدوائر | Laws and public offices
+법률 | قانون | law, act | 이 법률은 세입자를 보호해요. | يحمي هذا القانون المستأجرين. | This law protects tenants. | 📜
+조항 | بند، مادة | clause | 계약서의 마지막 조항을 꼭 읽어 보세요. | اقرأ البند الأخير من العقد بالتأكيد. | Be sure to read the last clause of the contract. | 📑
+조례 | لائحة محلية تصدرها المدينة | local ordinance | 조례는 시나 도에서 만드는 규칙이에요. | اللائحة المحلية قاعدة تضعها المدينة أو المقاطعة. | An ordinance is a rule made by a city or province. | 🏙️
+벌금 | غرامة تحكم بها المحكمة | fine imposed by a court | 법원이 회사에 벌금을 선고했어요. | حكمت المحكمة على الشركة بغرامة. | The court fined the company. | 💸
+과태료 | غرامة إدارية | administrative fine | 쓰레기를 함부로 버리면 과태료를 내요. | من يرمي القمامة في غير مكانها يدفع غرامة إدارية. | You pay a fine if you dump rubbish carelessly. | 🚯
+민원 | طلب أو شكوى إلى دائرة حكومية | request or complaint to a public office | 요즘은 인터넷으로도 민원을 신청할 수 있어요. | يمكن اليوم تقديم الطلبات الرسمية عبر الإنترنت أيضًا. | These days you can also file a request online. | 🗂️
+구청 | دائرة الحيّ الإدارية | district office | 구청에서 여권을 신청했어요. | قدّمت طلب جواز السفر في دائرة الحيّ. | I applied for a passport at the district office. | 🏢
+허가 | إذن رسمي | official permission | 이 건물을 고치려면 허가가 필요해요. | يلزم إذن رسمي لترميم هذا المبنى. | You need a permit to alter this building. | ✅
+공고 | إعلان رسمي | official notice | 시청 앞에 새 공고가 붙었어요. | عُلّق إعلان رسمي جديد أمام البلدية. | A new official notice was put up at the city hall. | 📢
+단속해요 | يضبط المخالفات (단속하다) | crack down on offences (단속하다) | 경찰이 불법 주차를 단속해요. | تضبط الشرطة مخالفات الوقوف. | The police crack down on illegal parking. | 🚓
+시행해요 | يطبّق نظامًا أو قانونًا (시행하다) | put into effect (시행하다) | 시는 다음 달부터 새 제도를 시행해요. | تطبّق المدينة النظام الجديد من الشهر القادم. | The city puts the new system into effect next month. | 🗓️
+유효해요 | ساري المفعول (유효하다) | be valid (유효하다) | 이 증명서는 석 달 동안 유효해요. | هذه الشهادة سارية ثلاثة أشهر. | This certificate is valid for three months. | 🕒
+* 새 법률은 내년 1월부터 {시행된다}. | يُطبَّق القانون الجديد من كانون الثاني القادم. | The new law takes effect next January.
+* 이 구역에서 담배를 피우면 {과태료}를 낸다. | من يدخّن في هذه المنطقة يدفع غرامة. | Anyone who smokes in this area pays a fine.
+* {허가} 없이 길에 간판을 세울 수 없다. | لا يجوز وضع لافتة في الطريق دون إذن. | You may not put up a sign in the street without a permit.
+* 이 할인권은 이달 말까지만 {유효하다}. | قسيمة الخصم هذه سارية حتى آخر الشهر فقط. | This voucher is valid only until the end of the month.
+* 주민들은 소음 때문에 구청에 {민원}을 넣었다. | قدّم السكان شكوى إلى دائرة الحيّ بسبب الضجيج. | The residents complained to the district office about the noise.
+* 계약서의 작은 {조항}이 큰 문제가 되었다. | صار بند صغير في العقد مشكلة كبيرة. | A small clause in the contract became a big problem.
+
+@lesson G1 | 관공서의 한국어 | كورية الدوائر الرسمية | The Korean of public offices
+intro | لغة الاستمارات والإعلانات الرسمية لها كلماتها: أكثرها كلمات قصيرة من أصل صيني. من يعرف عشرين منها يملأ أي استمارة بثقة. | Forms and official notices have words of their own, mostly short Sino-Korean ones. Know twenty of them and you can fill in any form with confidence.
+sum | عرفنا كلمات الاستمارات (성명، 기재، 지참)، وجمل الإعلانات (-(으)시기 바랍니다، 금합니다)، وكيف نقولها بكلمات سهلة. | We know the words on forms (성명, 기재, 지참), the sentences of notices (-(으)시기 바랍니다, 금합니다), and how to say them in plain words.
+# 서식에 나오는 말 | كلمات الاستمارات | The words on forms
+rule | في الاستمارة كلمات رسمية لأشياء يومية: 성명 = 이름، 연락처 = رقم نتواصل به. | Forms use formal words for everyday things: 성명 = 이름, 연락처 = a number to reach you.
+rule | 기재하다 = يكتب في استمارة، 지참하다 = يُحضر معه: 신분증을 지참하십시오. | 기재하다 = write on a form, 지참하다 = bring along: 신분증을 지참하십시오.
+rule | 본인 هو صاحب الطلب نفسه، و해당 ما ينطبق عليك: 해당 사항에 표시하십시오. | 본인 is the applicant in person; 해당 is what applies to you: 해당 사항에 표시하십시오.
+- 성명 | الاسم (رسميًا) | name (formal)
+- 본인 | صاحب العلاقة نفسه | the person in question
+- 기재하다 | يكتب في استمارة | to write on a form
+- 지참하다 | يُحضر معه | to bring along
+- 해당 사항 | ما ينطبق على الشخص | what applies to you
+- 구비 서류 | الأوراق المطلوبة | the documents required
+> 해당 사항에 모두 표시해 주십시오. | ضع إشارة على كل ما ينطبق عليك. | Please tick everything that applies.
+> 신분증을 지참하고 방문해 주십시오. | تفضّل بالحضور ومعك هويتك. | Please bring your ID when you come.
+? 신청서에 주소를 정확하게 ___ 주십시오. | 기재해 / 지참해 / 수령해 | نكتب في الاستمارة: 기재하다. | We write on a form: 기재하다.
+? 방문하실 때 신분증을 꼭 ___ 바랍니다. | 지참하시기 / 기재하시기 / 해당하시기 | نُحضر الهوية معنا: 지참하다. | We bring our ID along: 지참하다.
+? ‘성명’은 쉬운 말로 ___이다. | 이름 / 직업 / 고향 | 성명 هو الاسم. | 성명 is the name.
+? ___만 신청할 수 있습니다. 가족이 대신 신청할 수 없습니다. | 본인 / 대리인 / 누구나 | لا أحد ينوب عنه، إذن صاحب العلاقة نفسه: 본인. | Nobody may stand in, so the person themselves: 본인.
+? 학생이면 ‘학생’에 표시하십시오. 즉, ___ 사항에 표시하십시오. | 해당 / 구비 / 성명 | ما ينطبق عليك: 해당 사항. | What applies to you: 해당 사항.
+? ___ 서류: 신분증 사본, 사진 1장, 신청서 | 구비 / 본인 / 연락 | قائمة الأوراق المطلوبة: 구비 서류. | The list of papers needed: 구비 서류.
+# 안내문의 문장 | جمل الإعلانات | Sentences in notices
+rule | الطلب الرسمي: -(으)시기 바랍니다: 잠시 기다려 주시기 바랍니다. | The formal request: -(으)시기 바랍니다: 잠시 기다려 주시기 바랍니다.
+rule | المنع: 을/를 금합니다: 출입을 금합니다. وعلى اللافتات القصيرة: 출입 금지. | A ban: 을/를 금합니다: 출입을 금합니다. On short signs: 출입 금지.
+rule | الإعلان القصير ينتهي باسم أو بـ -(으)ㅁ: 접수 마감، 주차를 금함. | A short notice ends in a noun or in -(으)ㅁ: 접수 마감, 주차를 금함.
+- 협조해 주시기 바랍니다. | نرجو تعاونكم. | We ask for your cooperation.
+- 출입을 금합니다. | الدخول ممنوع. | No entry.
+- 접수가 마감되었습니다. | أُغلق باب التقديم. | Applications are closed.
+- 양해해 주시기 바랍니다. | نرجو تفهّمكم. | We ask for your understanding.
+> 주민 여러분의 협조를 바랍니다. | نرجو تعاون السكان جميعًا. | We ask all residents to cooperate.
+> 관계자 외 출입을 금합니다. | الدخول ممنوع لغير العاملين. | No entry except for staff.
+? 번호표를 뽑고 잠시 기다려 주시기 ___. | 바랍니다 / 금합니다 / 좋습니다 | الطلب الرسمي: -시기 바랍니다. | The formal request: -시기 바랍니다.
+? 소방차가 지나는 길입니다. 이곳에 주차를 ___. | 금합니다 / 권합니다 / 환영합니다 | طريق سيارة الإطفاء، فالوقوف ممنوع. | It is the fire engine's way, so parking is banned.
+? 짧은 안내문: “관계자 외 출입을 ___.” | 금함 / 금하기 / 금하는 | الإعلان القصير ينتهي بـ -(으)ㅁ. | A short notice ends in -(으)ㅁ.
+? 접수는 18시에 ___. 그 이후에는 신청할 수 없습니다. | 마감됩니다 / 시작됩니다 / 허가됩니다 | بعدها لا تقديم، إذن يُغلق: 마감되다. | Nothing after that, so it closes: 마감되다.
+? 공사로 불편을 드려 죄송합니다. 널리 ___ 바랍니다. | 양해해 주시기 / 기재해 주시기 / 단속해 주시기 | بعد الاعتذار نطلب التفهّم: 양해. | After an apology we ask for understanding: 양해.
+? 점심시간에는 민원을 처리할 ___ 없습니다. | 수 / 줄 / 만 | عدم الإمكان: -(으)ㄹ 수 없다. | Not possible: -(으)ㄹ 수 없다.
+# 쉬운 말로 바꾸면 | لو قلناها بكلمات أسهل | In plainer words
+rule | كلمات زمن رسمية: 금일 = 오늘، 익일 = 다음 날. انتبه: 금일 ليس 금요일! | Formal words for time: 금일 = 오늘, 익일 = 다음 날. Careful: 금일 is not 금요일!
+rule | 상기 = ما كُتب أعلاه: 상기 금액. و수령하다 = 받다. | 상기 = written above: 상기 금액. 수령하다 = 받다.
+- 금일 | اليوم (رسميًا) | today (formal)
+- 익일 | اليوم التالي (رسميًا) | the following day (formal)
+- 상기 금액 | المبلغ المذكور أعلاه | the amount stated above
+- 수령하다 | يستلم | to receive, to collect
+> 금일 업무는 모두 끝났습니다. | انتهى عمل اليوم كله. | Today's business is finished.
+> 증명서는 창구에서 수령하십시오. | استلم الشهادة من الشبّاك. | Please collect the certificate at the counter.
+? “금일 휴업.” 이 가게는 ___ 문을 열지 않는다. | 오늘 / 금요일에 / 내일 | 금일 = 오늘 وليس الجمعة. | 금일 = 오늘, not Friday.
+? 금요일에 보낸 물건이 “익일 배송”이면 ___에 도착한다. | 토요일 / 금요일 / 월요일 | 익일 = اليوم التالي. | 익일 = the next day.
+? “서류를 수령하다”는 “서류를 ___”라는 뜻이다. | 받다 / 보내다 / 버리다 | 수령하다 = 받다. | 수령하다 = 받다.
+? “상기 금액”은 ___ 적은 금액이다. | 위에 / 옆에 / 따로 | 상 = فوق. | 상 = above.
+? 누구나 이해하도록 ‘익일’을 ‘___’로 고쳤다. | 다음 날 / 오늘 / 지난날 | 익일 بكلمات أسهل: 다음 날. | 익일 in plain words: 다음 날.
+? ‘지참하십시오’를 쉽게 말하면 “꼭 ___”이다. | 가지고 오세요 / 적어 주세요 / 놓고 가세요 | 지참 = أن يحمله معه. | 지참 = carrying it with you.
+
+@lesson G2 | 에 의거하여·에 한하여·-(으)ㄹ 시 | استنادًا إلى، حصرًا، في حال | On the basis of, only for, in case of
+intro | ثلاث صيغ رسمية نقرؤها في القوانين والعقود وشروط الاستعمال. في الكلام اليومي نقول بدلًا منها 에 따라 و 만 و -(으)면. | Three formal patterns that we read in laws, contracts and terms of use. In everyday speech we say 에 따라, 만 and -(으)면 instead.
+sum | 법률에 의거하여 = استنادًا إلى القانون، 회원에 한하여 = للأعضاء فقط، 위반 시 = في حال المخالفة. | 법률에 의거하여 = under the law, 회원에 한하여 = for members only, 위반 시 = in case of violation.
+# 에 의거하여 | استنادًا إلى | On the basis of
+rule | الاسم + 에 의거하여 = استنادًا إلى نص رسمي: 이 법률에 의거하여 처리합니다. | Noun + 에 의거하여 = on the basis of an official text: 이 법률에 의거하여 처리합니다.
+rule | قبلها قانون أو مادة أو قاعدة: 제5조에 의거하여. وفي الكلام: 규칙에 따라. | Before it stands a law, article or rule: 제5조에 의거하여. In speech: 규칙에 따라.
+rule | قبل الاسم: 에 의거한: 규정에 의거한 결정. | Before a noun: 에 의거한: 규정에 의거한 결정.
+- 법률에 의거하여 | استنادًا إلى القانون | on the basis of the law
+- 제5조에 의거하여 | استنادًا إلى المادة 5 | under Article 5
+- 계약서에 의거한 요구 | طلب مستند إلى العقد | a demand based on the contract
+- 규칙에 따라 | حسب القواعد (في الكلام) | according to the rules (everyday)
+> 모든 신청은 규정에 의거하여 처리합니다. | نعالج كل الطلبات استنادًا إلى الأنظمة. | All applications are handled under the regulations.
+> 이것은 조례에 의거한 결정입니다. | هذا قرار مستند إلى اللائحة المحلية. | This is a decision based on the ordinance.
+? 시는 조례에 ___ 과태료를 부과했다. | 의거하여 / 비하여 / 대하여 | الغرامة تستند إلى اللائحة: 에 의거하여. | The fine rests on the ordinance: 에 의거하여.
+? 위원회는 규정에 ___ 결정을 내렸다. | 의거한 / 의거하여서는 / 의거하기 | قبل الاسم 결정: 의거한. | Before the noun 결정: 의거한.
+? 제12조___ 의거하여 계약을 끝낼 수 있다. | 에 / 를 / 에서 | الصيغة تأخذ الأداة 에. | The pattern takes the particle 에.
+? 친구에게 편하게 말할 때는 “규칙에 ___ 하자”가 자연스럽다. | 따라 / 의거하여 / 한하여 | في الكلام العادي: 에 따라. | In ordinary speech: 에 따라.
+? 다음 중 ‘에 의거하여’ 앞에 가장 잘 어울리는 말은 ‘___’이다. | 법률 / 기분 / 날씨 | قبلها نص رسمي مثل القانون. | An official text such as a law comes before it.
+? 회사는 계약서에 의거하여 ___. | 돈을 돌려주었다 / 비가 많이 왔다 / 기분이 좋아졌다 | العقد أساس لفعل رسمي كإعادة المال. | A contract is the ground for an official act such as a refund.
+# 에 한하여 | حصرًا، فقط لـ | Only for, limited to
+rule | الاسم + 에 한하여 (أو 에 한해) = هذا فقط ولا غيره: 회원에 한하여 무료입니다. | Noun + 에 한하여 (or 에 한해) = this and no other: 회원에 한하여 무료입니다.
+rule | نحدّد به الأشخاص أو العدد أو المدة: 선착순 50명에 한해، 1인 1회에 한해. | It limits people, numbers or time: 선착순 50명에 한해, 1인 1회에 한해.
+rule | لا تخلطه بـ 에 대하여 (عن) ولا بـ 에 비하여 (بالمقارنة مع). | Don't mix it up with 에 대하여 (about) or 에 비하여 (compared with).
+- 회원에 한하여 | للأعضاء فقط | for members only
+- 선착순 50명에 한해 | لأول خمسين شخصًا فقط | for the first fifty people only
+- 1인 1회에 한해 | مرة واحدة لكل شخص | once per person only
+- 필요한 경우에 한하여 | عند الضرورة فقط | only when necessary
+> 이 서비스는 회원에 한하여 무료입니다. | هذه الخدمة مجانية للأعضاء فقط. | This service is free for members only.
+> 교환은 일주일 이내에 한해 가능합니다. | الاستبدال ممكن خلال أسبوع فقط. | Exchanges are possible within one week only.
+? 학생이 아니면 할인을 받을 수 없다. 할인은 학생에 ___ 적용된다. | 한하여 / 관하여 / 비하여 | للطلاب دون غيرهم: 에 한하여. | For students and no one else: 에 한하여.
+? 선착순 100명에 ___ 선물을 드립니다. 101번째 손님은 받을 수 없습니다. | 한해 / 대해 / 의해 | العدد محدود: 에 한해. | The number is limited: 에 한해.
+? 이 자료에 ___ 질문이 있으면 말씀해 주십시오. | 대해 / 한해 / 비해 | سؤال عن المادة: 에 대해. | A question about the material: 에 대해.
+? “1인 1회에 한해 참여 가능”이면 한 사람이 ___ 참여할 수 있다. | 한 번만 / 여러 번 / 매일 | مرة واحدة لا أكثر. | Once and no more.
+? “비 오는 날에 한해 우산을 빌려드립니다.” 맑은 날에는 우산을 빌릴 수 ___. | 없다 / 있다 / 한다 | في الأيام الماطرة فقط، فلا إعارة في الصحو. | On rainy days only, so not on fine days.
+? 응급 환자___ 한하여 밤에도 진료합니다. | 에 / 를 / 와 | الأداة قبل 한하여 هي 에. | The particle before 한하여 is 에.
+# 위반 시, 늦을 시 | في حال | In case of
+rule | الاسم + 시 (بفراغ) = عند، في حال: 위반 시، 분실 시. | Noun + 시 (with a space) = in case of: 위반 시, 분실 시.
+rule | مع الفعل -(으)ㄹ 시: 늦을 시، 신청할 시. وفي الكلام نقول -(으)면. | With a verb -(으)ㄹ 시: 늦을 시, 신청할 시. In speech we say -(으)면.
+- 위반 시 | في حال المخالفة | in case of violation
+- 분실 시 | في حال الضياع | in case of loss
+- 화재 발생 시 | في حال وقوع حريق | in case of fire
+- 기한을 넘길 시 | في حال تجاوز المهلة | if the deadline is passed
+> 화재 발생 시 계단을 이용하십시오. | في حال الحريق استعمل الدرج. | In case of fire, use the stairs.
+> 위반 시 과태료가 부과됩니다. | في حال المخالفة تُفرض غرامة. | Violations will be fined.
+? 카드 분실 ___ 즉시 신고하십시오. | 시 / 만 / 씩 | الاسم + 시 = في حال. | Noun + 시 = in case of.
+? 마감 시간에 ___ 시 접수할 수 없습니다. | 늦을 / 늦는 / 늦고 | قبل 시 تأتي -(으)ㄹ. | Before 시 comes -(으)ㄹ.
+? “비가 올 시 행사는 취소됩니다.”를 편하게 말하면 “비가 ___ 행사는 취소돼요.” | 오면 / 와서 / 오려고 | في الكلام: -(으)면. | In speech: -(으)면.
+? 화재 ___ 시 승강기를 타지 마십시오. | 발생 / 발생하는 / 발생하고 | اسم مباشرة قبل 시: 발생 시. | A bare noun before 시: 발생 시.
+? 허위로 기재할 시 허가가 ___. | 취소됩니다 / 축하됩니다 / 시작됩니다 | من يكتب كذبًا يخسر الإذن. | Whoever writes falsehoods loses the permit.
+? 계약 위반 시 ___. | 보증금을 돌려드리지 않습니다 / 날씨가 맑습니다 / 어제 이사했습니다 | بعد 시 تأتي نتيجة عامة تحددها القاعدة. | After 시 comes the consequence that the rule lays down.
+
+@lesson R1 | 읽기: 냄새 맡은 값 | نص للقراءة: محاكمة ثمن الرائحة | Reading: The price of a smell
+intro | حكاية قديمة نرويها بكلماتنا: هل يحق للبائع أن يطلب ثمن الرائحة؟ في بلاد كثيرة حكاية تشبهها. راقب كيف يحكم القاضي. | An old tale in our own words: may a shopkeeper ask money for a smell? Many countries know a story like it. Watch how the judge decides.
+sum | قرأنا حكاية عن حكم ذكي، وتعلّمنا أربع عبارات رباعية عن العدل. | We read a tale about a clever ruling and learned four four-syllable expressions about justice.
+# 냄새에도 값이 있을까? | هل للرائحة ثمن؟ | Does a smell have a price?
+rule | في الحكايات يتكلم الحاكم من الأعلى: -아라 للأمر و -느냐 للسؤال: 들었느냐? | In old tales the magistrate speaks from above: -아라 to command, -느냐 to ask: 들었느냐?
+rule | -(으)니 تعطي سبب الحكم: 치렀으니 끝났다 = دُفع فانتهى الأمر. | -(으)니 gives the reason for the ruling: 치렀으니 끝났다 = it is paid, so it is over.
+- 나그네 | مسافر عابر سبيل | a wayfarer
+- 원님 | حاكم البلدة قديمًا | the town magistrate of old
+- 엽전 | نقود معدنية قديمة | old brass coins
+- 값을 치르다 | يدفع الثمن | to pay the price
+> 옛날 어느 장터에 욕심 많기로 소문난 떡집 주인이 있었다. | كان في سوق قديمًا بائع كعك أرزّ معروف بطمعه. | Long ago, a market had a rice-cake seller known for his greed.
+> 어느 날 가난한 나그네가 가게 앞에 서서 한참 동안 떡 냄새를 맡았다. | ذات يوم وقف مسافر فقير أمام الدكان يشمّ رائحة الكعك طويلًا. | One day a poor wayfarer stood there a long time, smelling the rice cakes.
+> 주인이 뛰어나와 소리쳤다. “냄새를 맡았으면 값을 내야지!” | خرج البائع يصيح: شممت الرائحة فادفع ثمنها! | The owner ran out, shouting, “You smelled it, so pay for it!”
+> 나그네가 돈이 없다고 하자, 주인은 그를 원님에게 끌고 갔다. | قال المسافر إنه لا يملك مالًا، فجرّه البائع إلى الحاكم. | The man said he had no money, so the owner dragged him to the magistrate.
+> 원님은 잠시 생각하더니 나그네에게 엽전 몇 닢을 빌려주었다. | فكّر الحاكم قليلًا ثم أعار المسافر بضع قطع نقدية. | The magistrate thought a little, then lent the wayfarer a few coins.
+> “이 돈을 주머니에 넣고 흔들어 보아라.” 짤랑짤랑 소리가 났다. | «ضع هذه النقود في كيسك وهزّه». فرنّت النقود. | “Put this money in your pouch and shake it.” The coins jingled.
+> 원님이 주인에게 물었다. “돈 소리를 잘 들었느냐?” “예, 들었습니다.” | سأل الحاكم البائع: هل سمعت صوت المال جيدًا؟ قال: نعم، سمعته. | He asked the owner, “Did you hear the money well?” “Yes, I did.”
+> “그럼 됐다. 냄새 맡은 값을 소리로 치렀으니 이 재판은 끝났다.” | «إذن كفى. دُفع ثمن الرائحة صوتًا، وانتهت المحاكمة». | “Good. The smell has been paid for with a sound. The trial is over.”
+? 떡집 주인이 화를 낸 것은 나그네가 ___ 때문이다. | 냄새만 맡고 사지 않았기 / 떡을 훔쳤기 / 떡을 버렸기 | شمّ الرائحة ولم يشترِ. | He only smelled and bought nothing.
+? 떡집 주인은 ___ 사람으로 알려져 있었다. | 욕심이 많은 / 인심이 좋은 / 말이 없는 | 욕심 많기로 소문난 = معروف بالطمع. | 욕심 많기로 소문난 = known for greed.
+? 나그네는 ___ 때문에 돈을 내지 못했다. | 가진 돈이 없었기 / 떡이 맛없었기 / 주머니가 없었기 | قال إنه لا يملك مالًا. | He said he had no money.
+? 원님이 나그네에게 돈을 빌려준 것은 ___ 위해서였다. | 소리를 내기 / 떡을 사기 / 벌금을 내기 | أراد أن يرنّ المال فقط. | He only wanted the money to jingle.
+? 결국 떡집 주인은 냄새 맡은 값으로 ___를 받았다. | 돈 소리 / 엽전 세 개 / 떡 한 접시 | ثمن الرائحة صوت المال. | The price of a smell is the sound of money.
+? 이 이야기에서 원님의 판결은 ___. | 재치 있다 / 욕심스럽다 / 불공평하다 | حكم ذكي يردّ على الطمع. | A witty ruling that answers greed.
+# 사자성어: 옳고 그름 | عبارات رباعية: الحق والباطل | Four-syllable sayings: right and wrong
+rule | 사자성어 عبارة من أربعة مقاطع، لكل مقطع معنى، ونستعملها كاسم واحد: 시시비비를 가리다. | A 사자성어 has four syllables, each with a meaning, used like one noun: 시시비비를 가리다.
+rule | مع 이다 تصف الموقف كله: 이거야말로 적반하장이다. | With 이다 it sums up the whole situation: 이거야말로 적반하장이다.
+- 시시비비 | الصواب والخطأ في قضية | the rights and wrongs of a matter
+- 적반하장 | المخطئ يغضب ممّن لم يخطئ | the guilty party blames the innocent
+- 사필귀정 | كل أمر يعود في النهاية إلى الحق | right wins in the end
+- 공명정대 | عدل ونزاهة بلا انحياز | complete fairness and openness
+> 재판에서 시시비비를 가려야 한다. | يجب تمييز الصواب من الخطأ في المحكمة. | The rights and wrongs must be settled in court.
+> 결국 진실이 밝혀졌으니 사필귀정이다. | ظهرت الحقيقة أخيرًا، فالحق يعود إلى أهله. | The truth came out at last: right wins in the end.
+? 잘못한 사람이 오히려 큰소리를 친다. 정말 ___이다. | 적반하장 / 사필귀정 / 공명정대 | المخطئ هو الذي يصرخ: 적반하장. | The one at fault does the shouting: 적반하장.
+? 10년 만에 그의 무죄가 밝혀졌다. ___이라는 말이 맞았다. | 사필귀정 / 적반하장 / 횡설수설 | عاد الحق بعد سنوات: 사필귀정. | Justice came after years: 사필귀정.
+? 두 사람은 끝까지 ___를 가리기로 하고 법원에 갔다. | 시시비비 / 공명정대 / 사필귀정 | نقول 시시비비를 가리다. | The set phrase is 시시비비를 가리다.
+? 심판은 어느 편도 들지 않고 ___하게 경기를 이끌었다. | 공명정대 / 적반하장 / 시시비비 | بلا انحياز، ومع -하게: 공명정대하게. | Without taking sides, and with -하게: 공명정대하게.
+? 내 발을 밟고 나에게 화를 내다니 ___도 유분수지. | 적반하장 / 시시비비 / 공명정대 | عبارة ثابتة لمن يخطئ ويغضب: 적반하장도 유분수지. | A set phrase for the guilty who get angry: 적반하장도 유분수지.
+? 냄새 맡은 값을 달라던 떡집 주인은 결국 한 푼도 받지 못했다. ___이다. | 사필귀정 / 공명정대 / 시시비비 | انتهى الأمر إلى ما هو حق. | Things ended as they rightly should.
+
+@lesson Q1 | 74과 복습 | مراجعة الوحدة 74 | Review: unit 74
+intro | مراجعة كلمات المحكمة ولغة الدوائر الرسمية وصيغها. | Review of the words of the courtroom and the language and patterns of public offices.
+sum | راجعنا الوحدة 74. التالي: الضحك والسخرية، والتعابير الطريفة، واللعب بالكلمات. | Unit 74 reviewed. Next: laughter and satire, amusing idioms and plays on words.
+words
+# 법과 말 | القانون ولغته | The law and its language
+rule | نستند إلى نص: 에 의거하여. ونحصر: 에 한하여. ونضع شرطًا: 시. | We rest on a text: 에 의거하여. We limit: 에 한하여. We set a condition: 시.
+rule | لغة الدوائر رسمية: 금일، 기재، 지참. وفي الكلام: 오늘، 쓰다، 가져오다. | Offices write 금일, 기재, 지참. In speech: 오늘, 쓰다, 가져오다.
+- 재판을 받다 | يُحاكَم | to stand trial
+- 허가를 받다 | يحصل على إذن رسمي | to obtain a permit
+- 민원을 넣다 | يقدّم شكوى رسمية | to file a complaint
+- 시시비비를 가리다 | يميّز الصواب من الخطأ | to settle who is right
+> 판사는 양쪽의 말을 끝까지 들었다. | استمع القاضي إلى الطرفين حتى النهاية. | The judge heard both sides out.
+> 증인은 법정에서 사실대로 말해야 한다. | على الشاهد أن يقول الحقيقة في المحكمة. | A witness must tell the truth in court.
+? 1심 판결에 불만이 있는 피고인은 ___ 수 있다. | 항소할 / 단속할 / 시행할 | الاعتراض على الحكم: 항소하다. | To challenge a ruling: 항소하다.
+? 피고인의 편에서 변론하는 사람은 ___이다. | 변호인 / 검사 / 배심원 | من يدافع عن المتهم: 변호인. | The one who speaks for the accused: 변호인.
+? 본 행사는 사전 신청자에 ___ 입장할 수 있습니다. 현장 신청은 받지 않습니다. | 한하여 / 대하여 / 비하여 | لمن سجّل مسبقًا فقط: 에 한하여. | Only for those who signed up: 에 한하여.
+? 이 규칙을 ___ 시 회원 자격을 잃을 수 있습니다. | 위반할 / 위반하는 / 위반한 | -(으)ㄹ 시 = في حال. | -(으)ㄹ 시 = in case.
+? 신청서에 연락처를 ___ 주시기 바랍니다. | 기재해 / 지참해 / 금해 | الكتابة في استمارة: 기재하다. | Writing on a form: 기재하다.
+? “금일은 17시까지 접수합니다.” 접수는 ___ 다섯 시에 끝난다. | 오늘 / 금요일 / 다음 날 | 금일 = 오늘. | 금일 = 오늘.
+? 새치기를 한 사람이 도리어 화를 냈다. 이런 것을 ___이라고 한다. | 적반하장 / 사필귀정 / 공명정대 | المخطئ يغضب: 적반하장. | The guilty one gets angry: 적반하장.
+? 이 증명서는 3개월 동안 ___. 그 후에는 새로 발급받아야 한다. | 유효하다 / 무료이다 / 불가능하다 | ساري المفعول مدة محددة: 유효하다. | In force for a set time: 유효하다.

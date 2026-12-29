@@ -111,7 +111,7 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
 
 // A run of Latin-script words with the punctuation that belongs to it ("Is he…?", "isn't / aren't").
 const LATIN_RUN =
-  /-?(?:[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff0-9'’…?!.,։、。？！/ -]*[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff0-9'’…?!.։。？！]|[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff])/g;
+  /-?(?:[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e][A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e0-9'’…?!.,։、。？！/ -]*[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e0-9'’…?!.։。？！]|[A-Za-zÀ-ɏԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u3131-\u318e])/g;
 
 /**
  * An Arabic title with English inside it ("السؤال: Is he…? Are you…?"), kept in reading order:

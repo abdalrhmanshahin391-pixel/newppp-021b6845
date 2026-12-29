@@ -1,6 +1,7 @@
 import { ARMENIAN_TITLES_EN } from "./path-titles-armenian.ts";
 import { FRENCH_TITLES_EN } from "./path-titles-french.ts";
 import { JAPANESE_TITLES_EN } from "./path-titles-japanese.ts";
+import { KOREAN_TITLES_EN } from "./path-titles-korean.ts";
 import { SPANISH_TITLES_EN } from "./path-titles-spanish.ts";
 
 const TITLES: Record<string, Record<string, string>> = {
@@ -8,11 +9,12 @@ const TITLES: Record<string, Record<string, string>> = {
   es: SPANISH_TITLES_EN,
   hy: ARMENIAN_TITLES_EN,
   ja: JAPANESE_TITLES_EN,
+  ko: KOREAN_TITLES_EN,
 };
 
 /**
  * The title of a path unit or stop as this learner reads it: English for someone who learns French,
- * Spanish, Armenian or Japanese through English. Every other language's titles, and a title not listed, show as written.
+ * Spanish, Armenian, Japanese or Korean through English. Every other language's titles, and a title not listed, show as written.
  */
 export function pathTitleFor(
   title: string,
@@ -24,8 +26,8 @@ export function pathTitleFor(
 }
 
 /**
- * A quiz answer's explanation as this learner reads it. The stops of the French, Spanish, Armenian
- * and Japanese courses keep two lines, Arabic then English; anything written another way shows whole.
+ * A quiz answer's explanation as this learner reads it. The stops of the French, Spanish, Armenian,
+ * Japanese and Korean courses keep two lines, Arabic then English; anything written another way shows whole.
  */
 export function explanationFor(
   explanation: string | null | undefined,

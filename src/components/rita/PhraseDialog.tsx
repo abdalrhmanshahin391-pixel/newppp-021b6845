@@ -63,7 +63,7 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French, Spanish, Armenian or Japanese lesson: the meaning is asked for that language, and the browser says it (Armenian: the site's voice). */
+  /** Set in a French, Spanish, Armenian, Japanese or Korean lesson: the meaning is asked for that language, and the browser says it (Armenian: the site's voice). */
   learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
@@ -158,7 +158,7 @@ export function PhraseDialog({
     };
   }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
-  // In a French, Spanish, Armenian or Japanese lesson the browser's voice can say a phrase before (or without) its meaning.
+  // In a French, Spanish, Armenian, Japanese or Korean lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
   // Without a voice of the language on the device, trying again would not help.
   const noVoice =
@@ -169,7 +169,9 @@ export function PhraseDialog({
         )
       : course === "ja"
         ? lt("هالجهاز ما فيه صوت ياباني.", "This device has no Japanese voice.")
-        : null;
+        : course === "ko"
+          ? lt("هالجهاز ما فيه صوت كوري.", "This device has no Korean voice.")
+          : null;
   const lang =
     course || explanation?.lang === "en"
       ? "en"

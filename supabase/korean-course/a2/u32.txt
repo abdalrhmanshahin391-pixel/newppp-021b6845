@@ -1,0 +1,213 @@
+@unit 32 | مراجعة A2 والاختبار | A2 review and test
+
+@words W1 | أخبار وكلمات مجرّدة | News and abstract words
+소식 | خبر، أخبار شخص | news (of someone) | 오랜만에 친구 소식을 들었어요. | سمعت أخبار صديقي بعد وقت طويل. | I had news of my friend after a long time. | 📬
+경험 | تجربة، خبرة | experience | 혼자 여행한 것은 좋은 경험이었어요. | كان السفر وحدي تجربة جميلة. | Travelling alone was a good experience. | 🧭
+기회 | فرصة | chance, opportunity | 한국어를 말할 기회가 많아요. | عندي فرص كثيرة للتكلم بالكورية. | I have many chances to speak Korean. | 🍀
+방법 | طريقة | way, method | 단어를 외우는 좋은 방법이 있어요. | هناك طريقة جيدة لحفظ الكلمات. | There is a good way to memorise words. | 🛠️
+결과 | نتيجة | result | 시험 결과가 내일 나와요. | تظهر نتيجة الامتحان غدًا. | The exam results come out tomorrow. | 📊
+의미 | معنى، مغزى | meaning | 이 그림은 무슨 의미가 있어요? | ما معنى هذه اللوحة؟ | What does this picture mean? | 💡
+차이 | فرق | difference | 두 단어의 차이를 모르겠어요. | لا أعرف الفرق بين الكلمتين. | I don't know the difference between the two words. | ⚖️
+관계 | علاقة، صلة | relation, relationship | 음식과 건강은 관계가 깊어요. | بين الطعام والصحة علاقة قوية. | Food and health are closely related. | 🔗
+상황 | وضع، موقف | situation | 지금 상황을 천천히 설명해 주세요. | اشرح لي الوضع الآن ببطء من فضلك. | Please explain the situation to me slowly. | 🚦
+변화 | تغيّر، تغيير | change | 요즘 날씨 변화가 아주 심해요. | تغيّر الطقس كبير هذه الأيام. | The weather changes a lot these days. | 🔄
+사회 | مجتمع | society | 우리는 사회에서 많은 것을 배워요. | نتعلّم أشياء كثيرة من المجتمع. | We learn many things from society. | 👥
+이유 | سبب | reason | 늦은 이유를 말해 주세요. | أخبرني بسبب تأخّرك من فضلك. | Please tell me the reason you're late. | ❔
+* 고향에서 좋은 {소식}이 왔어요. | وصل خبر جميل من بلدي. | Good news came from home.
+* 한국에서 일한 {경험}이 있어요? | هل عندك تجربة في العمل في كوريا؟ | Do you have experience of working in Korea?
+* 이 {기회}를 놓치지 마세요. | لا تفوّت هذه الفرصة. | Don't miss this chance.
+* 한국어를 배우는 {이유}가 뭐예요? | ما سبب تعلّمك الكورية؟ | What is your reason for learning Korean?
+* 언니와 저는 성격 {차이}가 커요. | الفرق بين طبعي وطبع أختي كبير. | My older sister and I are very different in character.
+* 이 문제를 푸는 {방법}을 가르쳐 주세요. | علّمني طريقة حلّ هذا السؤال من فضلك. | Please show me how to solve this problem.
+
+@lesson S1 | 제 이야기 | قصتي | My story
+intro | نحكي قصتنا كاملة: منذ متى نتعلّم، وماذا كان صعبًا، وماذا نريد أن نفعل بعد ذلك. | We tell our whole story: how long we have been learning, what was hard, and what we want to do next.
+sum | صرنا نقول: 한국어를 배운 지 일 년이 됐어요. 앞으로 통역사가 되고 싶어요. | We can say: 한국어를 배운 지 일 년이 됐어요. 앞으로 통역사가 되고 싶어요.
+# 배운 지 일 년이 됐어요 | أتعلّم منذ سنة | I've been learning for a year
+rule | -(으)ㄴ 지 + مدة + 됐어요 = مرّ على ذلك كذا: 한국에 온 지 석 달이 됐어요. | -(으)ㄴ 지 + time + 됐어요 = it has been so long since: 한국에 온 지 석 달이 됐어요.
+rule | نقارن الماضي بالآن: 처음에는 어려웠어요. 그런데 지금은 재미있어요. | Compare then and now: 처음에는 어려웠어요. 그런데 지금은 재미있어요.
+rule | نشرح السبب: 한국 드라마를 좋아해서 시작했어요. | Give the reason: 한국 드라마를 좋아해서 시작했어요.
+- 배운 지 일 년이 됐어요. | أتعلّم منذ سنة. | I've been learning for a year.
+- 처음에는 힘들었어요. | كان الأمر صعبًا في البداية. | It was hard at first.
+- 지금은 많이 익숙해졌어요. | تعوّدت عليه كثيرًا الآن. | I'm quite used to it now.
+- 왜 시작했어요? | لماذا بدأت؟ | Why did you start?
+- 점점 재미있어져요. | يصير ممتعًا أكثر فأكثر. | It's getting more and more fun.
+> 한국어를 배운 지 여섯 달이 됐어요. | مرّت ستة أشهر منذ بدأت أتعلّم الكورية. | It's been six months since I started learning Korean.
+> 처음에는 한국 음식이 너무 매웠어요. | كان الطعام الكوري حارًّا جدًا عليّ في البداية. | At first Korean food was too spicy for me.
+? 서울에 ___ 지 일 년이 됐어요. | 온 / 오는 / 와서 | قبل 지 صيغة -(으)ㄴ: 온 지. | Before 지 the -(으)ㄴ form: 온 지.
+? 한국어를 배운 ___ 두 달이 됐어요. | 지 / 것 / 때 | المدة منذ حدث: -(으)ㄴ 지. | Time since something: -(으)ㄴ 지.
+? 처음에는 어려웠어요. 그런데 ___ 쉬워요. | 지금은 / 어제는 / 옛날에는 | نقارن البداية بالآن: 지금은. | Comparing the start with now: 지금은.
+? – 왜 한국어를 ___? – 한국 노래를 좋아해서요. | 시작했어요 / 끝났어요 / 잊어버렸어요 | نسأل عن سبب البداية: 시작하다. | Asking why someone started: 시작하다.
+? 매일 연습하니까 점점 쉬워___. | 져요 / 봐요 / 놓아요 | يصير: -아/어지다. | To become: -아/어지다.
+? 요르단을 떠난 지 벌써 2년이 ___. | 됐어요 / 있어요 / 했어요 | المدة مع 되다: 2년이 됐어요. | Length of time with 되다: 2년이 됐어요.
+# 앞으로 뭘 하고 싶어요? | ماذا تريد أن تفعل لاحقًا؟ | What do you want to do next?
+rule | نتكلم عن المستقبل بـ -(으)려고 해요 و -고 싶어요 و -(으)ㄹ 거예요. | About the future we use -(으)려고 해요, -고 싶어요 and -(으)ㄹ 거예요.
+rule | المهنة التي نحلم بها: 이/가 되고 싶어요: 통역사가 되고 싶어요. | The job we dream of: 이/가 되고 싶어요: 통역사가 되고 싶어요.
+rule | نذكر الهدف والطريق إليه: 한국에서 일하려면 한국어를 더 배워야 해요. | We give the goal and the way there: 한국에서 일하려면 한국어를 더 배워야 해요.
+- 앞으로 | من الآن فصاعدًا | from now on, in the future
+- 통역사가 되고 싶어요. | أريد أن أصير مترجمًا فوريًا. | I want to be an interpreter.
+- 대학원에 가려고 해요. | أنوي أن أكمل الدراسات العليا. | I'm planning to go to graduate school.
+- 열심히 할 거예요. | سأجتهد. | I'm going to work hard.
+> 저는 졸업한 후에 한국 회사에서 일하고 싶어요. | أريد أن أعمل في شركة كورية بعد التخرّج. | After graduating I want to work in a Korean company.
+> 내년에는 전주에서 한 달 살려고 해요. | أنوي أن أعيش شهرًا في جونجو السنة القادمة. | Next year I'm planning to live in Jeonju for a month.
+? 저는 의사___ 되고 싶어요. | 가 / 를 / 에 | مع 되다 نضع 이/가: 의사가. | With 되다 use 이/가: 의사가.
+? 다음 달에 한국어 시험을 ___ 해요. | 보려고 / 보면서 / 봤다가 | النيّة: -(으)려고 하다. | A plan: -(으)려고 하다.
+? 한국에서 일하___ 한국어를 잘해야 해요. | 려면 / 자마자 / 면서 | شرط للهدف: -(으)려면. | What a goal takes: -(으)려면.
+? ___ 더 열심히 공부할 거예요. | 앞으로 / 아까 / 지난주에 | المستقبل: 앞으로. | The future: 앞으로.
+? 내년에 유학을 ___ 거예요. | 갈 / 가고 / 가서 | عن السنة القادمة: 갈 거예요. | About next year: 갈 거예요.
+? 저는 꿈이 두 개 있어요. 선생님도 되고 싶고 작가도 ___ 싶어요. | 되고 / 돼서 / 되러 | الرغبة: -고 싶어요. | A wish: -고 싶어요.
+
+@words W2 | أحلام وتقدّم | Dreams and progress
+꿈 | حلم | dream | 제 꿈은 통역사예요. | حلمي أن أكون مترجمًا فوريًا. | My dream is to be an interpreter. | 🌠
+목표 | هدف | goal | 올해 목표는 책 열 권 읽기예요. | هدفي هذه السنة قراءة عشرة كتب. | My goal this year is to read ten books. | 🎯
+노력 | جهد، اجتهاد | effort | 노력 없이는 잘할 수 없어요. | لا يمكن أن ننجح بلا جهد. | You can't do well without effort. | 💪
+성공 | نجاح | success | 실패는 성공의 어머니예요. | الفشل أمّ النجاح (مثل). | Failure is the mother of success. | 🏆
+실력 | مستوى، قدرة | ability, skill | 요즘 한국어 실력이 좋아졌어요. | تحسّن مستواي في الكورية مؤخّرًا. | My Korean has got better lately. | 📈
+발전 | تطوّر، تقدّم | development, progress | 기술의 발전은 정말 빨라요. | تطوّر التقنية سريع جدًا. | Technology develops really fast. | 🚀
+자신감 | ثقة بالنفس | self-confidence | 연습을 많이 해서 자신감이 생겼어요. | تدرّبت كثيرًا فصارت عندي ثقة بنفسي. | I practised a lot and gained confidence. | 😎
+미래 | مستقبل | future | 우리는 미래에 대한 이야기를 했어요. | تحدّثنا عن المستقبل. | We talked about the future. | 🔮
+앞으로 | من الآن فصاعدًا | from now on | 앞으로 매일 일기를 쓸 거예요. | سأكتب يومياتي كل يوم من الآن. | From now on I'll keep a diary every day. | ⏩
+이뤄요 | يحقّق (이루다) | achieve (이루다) | 열심히 하는 사람은 꿈을 이뤄요. | من يجتهد يحقّق حلمه. | People who work hard achieve their dreams. | 🌈
+늘어요 | يزداد، يتحسّن (늘다) | increase, improve (늘다) | 매일 말하면 한국어가 빨리 늘어요. | إذا تكلمت كل يوم تحسّنت كوريتك بسرعة. | If you speak every day, your Korean improves fast. | 🌱
+계속해요 | يستمرّ، يواصل (계속하다) | continue, keep on (계속하다) | 바쁜데도 저는 운동을 계속해요. | أواصل الرياضة مع أنني مشغول. | I keep exercising even though I'm busy. | 🏃
+* 저는 {목표}를 종이에 써 놓았어요. | كتبت هدفي على ورقة. | I've written my goal down on paper.
+* 실수해도 {자신감}을 가지고 말하세요. | تكلّم بثقة حتى لو أخطأت. | Speak with confidence even if you make mistakes.
+* 드디어 어릴 때의 {꿈}을 이뤘어요. | حقّقت أخيرًا حلم طفولتي. | At last I achieved my childhood dream.
+* 이제 아는 단어가 많이 {늘었어요}. | ازدادت الكلمات التي أعرفها كثيرًا. | I know a lot more words now.
+* 부모님은 제 {노력}을 칭찬해 주셨어요. | مدح والداي اجتهادي. | My parents praised my effort.
+* 졸업한 후에도 공부를 {계속하고} 싶어요. | أريد أن أواصل الدراسة بعد التخرّج أيضًا. | I want to go on studying after I graduate.
+
+@lesson G1 | 불규칙 동사 정리 | الأفعال الشاذّة كلها | Irregular verbs, all together
+intro | مرّت بنا أفعال كثيرة يتغيّر جذرها. نجمعها هنا في خمس عائلات صغيرة: ㅂ و ㄷ و 르 و ㅡ و ㅅ. | We have met many verbs whose stem changes. Here they are in five small families: ㅂ, ㄷ, 르, ㅡ and ㅅ.
+sum | قبل حركة: 춥다 ← 추워요، 듣다 ← 들어요، 모르다 ← 몰라요، 쓰다 ← 써요، 낫다 ← 나아요. | Before a vowel: 춥다 → 추워요, 듣다 → 들어요, 모르다 → 몰라요, 쓰다 → 써요, 낫다 → 나아요.
+# ㅂ·ㄷ: 추워요, 들어요 | عائلتا ㅂ و ㄷ | The ㅂ and ㄷ families
+rule | ㅂ تصير 우 قبل حركة: 춥다 ← 추워요، 추운، 추우면. و 돕다 تصير 도와요. | ㅂ turns into 우 before a vowel: 춥다 → 추워요, 추운, 추우면. 돕다 becomes 도와요.
+rule | ㄷ تصير ㄹ قبل حركة: 듣다 ← 들어요، 걷다 ← 걸으면. وقبل حرف ساكن تبقى: 듣고. | ㄷ turns into ㄹ before a vowel: 듣다 → 들어요, 걷다 → 걸으면. Before a consonant it stays: 듣고.
+rule | أفعال منتظمة لا تتغيّر: 입다 ← 입어요، 좁다 ← 좁아요، 받다 ← 받아요، 닫다 ← 닫아요. | Regular ones don't change: 입다 → 입어요, 좁다 → 좁아요, 받다 → 받아요, 닫다 → 닫아요.
+- 가벼워요 | خفيف (가볍다) | be light (가볍다)
+- 도와요 | يساعد (돕다) | help (돕다)
+- 걸어요 | يمشي (걷다) | walk (걷다)
+- 물어요 | يسأل (묻다) | ask (묻다)
+- 좁아요 | ضيّق (좁다) | be narrow (좁다)
+> 날씨가 추우면 따뜻한 차를 마셔요. | أشرب شايًا دافئًا إذا كان الطقس باردًا. | When it's cold I drink hot tea.
+> 모르는 단어를 친구한테 물어봤어요. | سألت صديقي عن كلمة لا أعرفها. | I asked a friend about a word I didn't know.
+? 이 가방은 아주 ___. | 가벼워요 / 가볍어요 / 가벼어요 | ㅂ ← 우: 가볍다 ← 가벼워요. | ㅂ → 우: 가볍다 → 가벼워요.
+? 음악을 ___ 기분이 좋아져요. | 들으면 / 듣으면 / 듣면 | ㄷ ← ㄹ قبل حركة: 들으면. | ㄷ → ㄹ before a vowel: 들으면.
+? 저는 저녁마다 동생의 숙제를 ___. | 도와요 / 돕아요 / 도워요 | 돕다 لها حالة خاصة: تأخذ 와: 도와요. | 돕다 is special and takes 와: 도와요.
+? 오늘은 까만 옷을 ___. | 입어요 / 이워요 / 입워요 | 입다 منتظمة: 입어요. | 입다 is regular: 입어요.
+? 공원에서 한 시간 동안 ___. | 걸었어요 / 걷었어요 / 걸렸어요 | 걷다 ← 걸었어요 (مشى). | 걷다 → 걸었어요 (walked).
+? 저는 버스에서 음악을 ___ 시작했어요. | 듣기 / 들기 / 들으기 | قبل حرف ساكن تبقى ㄷ: 듣기. | Before a consonant ㄷ stays: 듣기.
+# 르·ㅡ·ㅅ: 몰라요, 써요, 나아요 | عائلات 르 و ㅡ و ㅅ | The 르, ㅡ and ㅅ families
+rule | 르 تصير ㄹ مضاعفة: 모르다 ← 몰라요، 빠르다 ← 빨라요، 부르다 ← 불러요. | 르 becomes a double ㄹ: 모르다 → 몰라요, 빠르다 → 빨라요, 부르다 → 불러요.
+rule | ㅡ تسقط قبل حركة: 쓰다 ← 써요، 바쁘다 ← 바빠요، 예쁘다 ← 예뻐요. | ㅡ drops out before a vowel: 쓰다 → 써요, 바쁘다 → 바빠요, 예쁘다 → 예뻐요.
+rule | ㅅ تسقط قبل حركة: 낫다 ← 나아요، 짓다 ← 지어요. و 웃다 و 씻다 منتظمتان: 웃어요، 씻어요. | ㅅ drops out before a vowel: 낫다 → 나아요, 짓다 → 지어요. 웃다 and 씻다 are regular: 웃어요, 씻어요.
+- 빨라요 | سريع (빠르다) | be fast (빠르다)
+- 불러요 | يغنّي، ينادي (부르다) | sing, call (부르다)
+- 배가 고파요 | جائع (고프다) | be hungry (고프다)
+- 나아요 | يشفى (낫다) | get well (낫다)
+- 지어요 | يبني (짓다) | build (짓다)
+> 비행기가 기차보다 더 빨라요. | الطائرة أسرع من القطار. | Planes are faster than trains.
+> 약을 먹으니까 감기가 다 나았어요. | تناولت الدواء فشُفيت من الزكام. | I took the medicine and my cold is gone.
+? 저는 그 사람 이름을 ___. | 몰라요 / 모라요 / 모르아요 | 르 ← ㄹ مضاعفة: 몰라요. | 르 → double ㄹ: 몰라요.
+? 요즘 일이 많아서 너무 ___. | 바빠요 / 바쁘아요 / 바뻐요 | ㅡ تسقط، وقبلها ㅏ: 바빠요. | ㅡ drops and the vowel before it is ㅏ: 바빠요.
+? 아이들이 큰 소리로 노래를 ___. | 불러요 / 부러요 / 부르어요 | 부르다 ← 불러요. | 부르다 → 불러요.
+? 푹 쉬면 빨리 ___. | 나아요 / 낫아요 / 나와요 | ㅅ تسقط: 낫다 ← 나아요 (يشفى). | ㅅ drops: 낫다 → 나아요 (get well).
+? 동생은 언제나 밝게 ___. | 웃어요 / 우어요 / 웃아요 | 웃다 منتظمة: 웃어요. | 웃다 is regular: 웃어요.
+? 우리 회사는 새 건물을 ___. | 지었어요 / 짓었어요 / 지웠어요 | 짓다 ← 지었어요 (بنى)، أما 지웠어요 فمسح. | 짓다 → 지었어요 (built); 지웠어요 means erased.
+
+@lesson G2 | -다고 해요 | يقول إنّ | He says that
+intro | ننقل كلام غيرنا بلا علامات اقتباس. نهاية الفعل تخبرنا: هل كان خبرًا أم سؤالًا أم اقتراحًا أم أمرًا؟ | We pass on what someone said without quotation marks. The ending tells us whether it was a statement, a question, a suggestion or a command.
+sum | خبر: 온다고 해요. سؤال: 오냐고 해요. اقتراح: 가자고 해요. أمر: 오라고 해요. | Statement: 온다고 해요. Question: 오냐고 해요. Suggestion: 가자고 해요. Command: 오라고 해요.
+# 내일 온다고 해요 | يقول إنه سيأتي غدًا | He says he's coming tomorrow
+rule | الفعل: -ㄴ다고 بعد حركة، -는다고 بعد حرف ساكن: 간다고 해요، 먹는다고 해요. | Verbs: -ㄴ다고 after a vowel, -는다고 after a consonant: 간다고 해요, 먹는다고 해요.
+rule | الصفة -다고: 바쁘다고 해요. والماضي -았/었다고: 갔다고 해요. | Adjectives take -다고: 바쁘다고 해요. The past takes -았/었다고: 갔다고 해요.
+rule | الاسم (이)라고: 학생이라고 해요، 의사라고 해요. وللتعريف بالاسم: 저는 리나라고 해요. | Nouns take (이)라고: 학생이라고 해요, 의사라고 해요. Also for your name: 저는 리나라고 해요.
+- 내일 온다고 해요. | يقول إنه سيأتي غدًا. | He says he's coming tomorrow.
+- 매일 책을 읽는다고 해요. | يقول إنه يقرأ كل يوم. | He says he reads every day.
+- 많이 바쁘다고 해요. | يقول إنه مشغول جدًا. | He says he's very busy.
+- 벌써 갔다고 해요. | يقولون إنه ذهب. | They say he has already gone.
+- 학생이라고 해요. | يقول إنه طالب. | He says he's a student.
+> 뉴스에서 내일 눈이 온다고 해요. | يقولون في الأخبار إن الثلج سينزل غدًا. | The news says it will snow tomorrow.
+> 사라 씨는 한국 생활이 재미있다고 해요. | تقول سارة إن الحياة في كوريا ممتعة. | Sara says that life in Korea is fun.
+? 리나: “저는 매운 음식을 좋아해요.” 리나 씨는 매운 음식을 ___ 해요. | 좋아한다고 / 좋아하냐고 / 좋아하자고 | تنقل خبرًا، والفعل بعد حركة: -ㄴ다고. | A statement, a verb after a vowel: -ㄴ다고.
+? 오마르: “오늘은 바빠요.” 오마르 씨는 오늘 ___ 해요. | 바쁘다고 / 바쁜다고 / 바빠다고 | الصفة: -다고. | An adjective: -다고.
+? 사라: “제 동생은 대학생이에요.” 사라 씨는 동생이 대학생___ 해요. | 이라고 / 라고 / 는다고 | الاسم بعد حرف ساكن: 이라고. | A noun after a consonant: 이라고.
+? 지은: “지금 점심을 먹어요.” 지은 씨는 지금 점심을 ___ 해요. | 먹는다고 / 먹다고 / 먹은다고 | الفعل بعد حرف ساكن: -는다고. | A verb after a consonant: -는다고.
+? 민수: “어제 집에 있었어요.” 민수 씨는 어제 집에 ___ 해요. | 있었다고 / 있으라고 / 있자고 | الخبر في الماضي: -었다고. | A statement about the past: -었다고.
+? 안녕하세요. 저는 칼리드___ 합니다. | 라고 / 이라고 / 다고 | الاسم بعد حركة: 라고. | A name after a vowel: 라고.
+# 가냐고, 가자고, 가라고 | سؤال واقتراح وأمر | Asking, suggesting, telling
+rule | السؤال -냐고: “어디 가요?” ← 어디 가냐고 물었어요. | A question takes -냐고: “어디 가요?” → 어디 가냐고 물었어요.
+rule | الاقتراح -자고: “같이 가요!” ← 같이 가자고 했어요. | A suggestion takes -자고: “같이 가요!” → 같이 가자고 했어요.
+rule | الأمر -(으)라고: “앉으세요.” ← 앉으라고 했어요. والنهي -지 말라고: 가지 말라고 했어요. | A command takes -(으)라고: “앉으세요.” → 앉으라고 했어요. “Don't”: 가지 말라고 했어요.
+- 어디 가냐고 물었어요. | سأل: إلى أين تذهب؟ | He asked where I was going.
+- 같이 가자고 했어요. | اقترح أن نذهب معًا. | He suggested going together.
+- 기다리라고 했어요. | قال لي أن أنتظر. | He told me to wait.
+- 걱정하지 말라고 했어요. | قال لي ألّا أقلق. | He told me not to worry.
+> 친구가 주말에 영화를 보자고 했어요. | اقترح صديقي أن نشاهد فيلمًا في نهاية الأسبوع. | My friend suggested seeing a film at the weekend.
+> 의사가 물을 많이 마시라고 했어요. | قال لي الطبيب أن أشرب ماء كثيرًا. | The doctor told me to drink a lot of water.
+? 지은: “어디에 가요?” 지은 씨가 어디에 ___ 물었어요. | 가냐고 / 가자고 / 간다고 | تنقل سؤالًا: -냐고. | Passing on a question: -냐고.
+? 민수: “같이 점심을 먹읍시다!” 민수 씨가 같이 점심을 ___ 했어요. | 먹자고 / 먹냐고 / 먹으라고 | تنقل اقتراحًا: -자고. | Passing on a suggestion: -자고.
+? 선생님: “숙제를 꼭 하세요.” 선생님이 숙제를 꼭 ___ 하셨어요. | 하라고 / 하자고 / 하냐고 | تنقل أمرًا: -(으)라고. | Passing on a command: -(으)라고.
+? 어머니: “늦지 마.” 어머니가 늦지 ___ 하셨어요. | 말라고 / 않다고 / 말자고 | تنقل نهيًا: -지 말라고. | Passing on “don't”: -지 말라고.
+? 사라: “시간이 있어요?” 사라 씨가 저한테 시간이 ___ 물었어요. | 있냐고 / 있자고 / 있다고 | مع 물었어요 ننقل سؤالًا: -냐고. | With 물었어요 we pass on a question: -냐고.
+? 의사: “약을 드세요.” 의사가 저한테 약을 ___ 했어요. | 먹으라고 / 먹라고 / 먹는라고 | بعد حرف ساكن: -으라고. | After a consonant: -으라고.
+
+@lesson Q1 | 32과 복습 | مراجعة الوحدة 32 | Review: unit 32
+intro | مراجعة الكلمات المجرّدة والأحلام، والأفعال الشاذّة، ونقل الكلام بـ -다고 해요. | Review of abstract words and dreams, irregular verbs and reported speech with -다고 해요.
+sum | راجعنا الوحدة 32. التالي: الاختبار النهائي للمستوى A2. بالتوفيق! | Unit 32 reviewed. Next: the final test of level A2. Good luck!
+words
+# 여기까지 왔어요 | وصلنا إلى هنا | We've come this far
+rule | العائلات الشاذّة: 추워요، 들어요، 몰라요، 바빠요، 나아요. | The irregular families: 추워요, 들어요, 몰라요, 바빠요, 나아요.
+rule | نقل الكلام: -다고 (خبر)، -냐고 (سؤال)، -자고 (اقتراح)، -(으)라고 (أمر). | Reported speech: -다고 (statement), -냐고 (question), -자고 (suggestion), -(으)라고 (command).
+- 배운 지 일 년이 됐어요. | أتعلّم منذ سنة. | I've been learning for a year.
+- 앞으로도 계속할 거예요. | سأواصل في المستقبل أيضًا. | I'm going to keep going.
+- 실력이 늘었어요. | تحسّن مستواي. | My level has improved.
+- 재미있다고 해요. | يقولون إنه ممتع. | They say it's fun.
+> 선생님이 제 발음이 좋다고 하셨어요. | قال المعلّم إن نطقي جيد. | The teacher said my pronunciation is good.
+> 저는 새로운 경험을 하고 싶어요. | أريد أن أعيش تجربة جديدة. | I want to have a new experience.
+? 매일 연습하면 한국어 실력이 ___. | 늘어요 / 놓쳐요 / 닫혀요 | المستوى يتحسّن: 늘다. | Your level improves: 늘다.
+? 제 ___는 한국 대학교에 들어가는 거예요. | 목표 / 결과 / 차이 | ما أريد الوصول إليه: 목표. | What I want to reach: 목표.
+? 할머니는 귀가 안 좋아서 잘 못 ___. | 들으세요 / 듣으세요 / 듣세요 | ㄷ ← ㄹ قبل حركة: 들으세요. | ㄷ → ㄹ before a vowel: 들으세요.
+? 저는 한국 노래를 잘 ___. | 불러요 / 부러요 / 부르요 | 부르다 ← 불러요. | 부르다 → 불러요.
+? 하준: “내일 만나요!” 하준 씨가 내일 ___ 했어요. | 만나자고 / 만났다고 / 만나냐고 | تنقل اقتراحًا: -자고. | Passing on a suggestion: -자고.
+? 라나: “저는 요리사예요.” 라나 씨는 요리사___ 해요. | 라고 / 이라고 / 다고 | الاسم بعد حركة: 라고. | A noun after a vowel: 라고.
+? 서울에 ___ 지 벌써 3년이 됐어요. | 산 / 사는 / 살고 | قبل 지 صيغة -(으)ㄴ: 살다 ← 산. | Before 지 the -(으)ㄴ form: 살다 → 산.
+? 좋은 ___니까 놓치지 마세요. | 기회 / 이유 / 상황 | ما لا نريد أن يفوتنا: 기회. | What we don't want to miss: 기회.
+
+@lesson Q2 | A2 종합 시험 | الاختبار النهائي للمستوى A2 | Final test: level A2
+intro | ستة عشر سؤالًا من كل وحدات A2: القواعد أولًا ثم الكلمات والمواقف. خذ وقتك واقرأ الجملة كلها. | Sixteen questions from all the units of A2: grammar first, then words and situations. Take your time and read the whole sentence.
+sum | انتهى المستوى A2! صرت تحكي عن حياتك وتنقل كلام غيرك. التالي: B1 وقصة «오래된 카메라». | Level A2 is done! You can talk about your life and pass on what others say. Next: B1 and the story «오래된 카메라».
+# 문법 시험 | اختبار القواعد | Grammar test
+rule | اقرأ الجملة كلها قبل أن تختار: السبب والزمن والشخص تدلّك على الجواب. | Read the whole sentence before you choose: reason, time and person point to the answer.
+rule | انتبه لما قبل الفراغ وما بعده: قبل 때 نضع -(으)ㄹ، وقبل 후에 نضع -(으)ㄴ. | Look at what stands beside the gap: -(으)ㄹ before 때, -(으)ㄴ before 후에.
+- 어렸을 때 | عندما كنت صغيرًا | when I was little
+- 비가 올 것 같아요. | أظن أنها ستمطر. | I think it's going to rain.
+- 표를 사 놓았어요. | اشتريت التذاكر وهي جاهزة. | I've got the tickets ready.
+- 도와주시겠어요? | هلّا ساعدتني؟ | Could you help me?
+> 어렸을 때 저는 이르비드에서 살았어요. | عشت في إربد عندما كنت صغيرًا. | When I was little I lived in Irbid.
+> 수업이 끝나자마자 도서관에 갔어요. | ذهبت إلى المكتبة فور انتهاء الدرس. | I went to the library as soon as class was over.
+? 제가 어제 ___ 영화는 아주 재미있었어요. | 본 / 볼 / 보는 | فعل ماضٍ قبل الاسم: -(으)ㄴ. | A past verb before a noun: -(으)ㄴ.
+? 밥을 ___ 후에 약을 드세요. | 먹은 / 먹는 / 먹을 | قبل 후에 صيغة -(으)ㄴ. | Before 후에 the -(으)ㄴ form.
+? 할아버지는 지금 방에서 ___. | 주무세요 / 자세요 / 자요 | للكبار 주무시다 بدل 자다. | For older people 주무시다 instead of 자다.
+? 길이 막히___ 지하철을 탑시다. | 니까 / 어서 / 는데도 | مع الاقتراح -ㅂ시다 نذكر السبب بـ -(으)니까. | With a suggestion (-ㅂ시다) the reason takes -(으)니까.
+? 창문이 열려 ___. 좀 닫아 주세요. | 있어요 / 봐요 / 놓아요 | حال النافذة الآن: 열려 있다. | How the window is now: 열려 있다.
+? 숙제를 ___ 잠이 들었어요. 아직 다 못 했어요. | 하다가 / 하려고 / 하도록 | توقّف الواجب في منتصفه: -다가. | The homework was broken off: -다가.
+? 방에 아무도 ___. | 없어요 / 있어요 / 많아요 | مع 아무도 فعل منفي. | 아무도 goes with a negative verb.
+? 약을 ___ 아직도 머리가 아파요. | 먹었는데도 / 먹어서 / 먹으려면 | نتيجة غير متوقّعة: -는데도. | An unexpected result: -는데도.
+# 말하기와 어휘 시험 | اختبار الكلمات والمواقف | Words and situations test
+rule | تخيّل المكان: في البيت؟ في المكتب؟ في المطار؟ المكان يحدّد الكلمة. | Picture the place: at home, in an office, at the airport? The place decides the word.
+rule | انتبه لمن نتكلم معه: لصديق 반말، ولغيره كلام مؤدب. | Mind who is spoken to: 반말 for a friend, polite speech for others.
+- 어떻게 오셨어요? | بماذا أخدمك؟ | How can I help you?
+- 무슨 일 있어요? | ما الأمر؟ | What's the matter?
+- 새해 복 많이 받으세요. | كل عام وأنتم بخير (رأس السنة) | Happy New Year.
+- 얼마나 남았어요? | كم بقي؟ | How much further is it?
+> 여권하고 탑승권을 보여 주세요. | أرني الجواز وبطاقة الصعود من فضلك. | Please show me your passport and boarding pass.
+> 새 이웃하고 금방 친해졌어요. | صرت صديقًا لجاري الجديد بسرعة. | I soon became friends with my new neighbour.
+? 설날에는 어른들께 “새해 복 많이 ___.” 하고 인사해요. | 받으세요 / 드세요 / 가세요 | تحية رأس السنة: 새해 복 많이 받으세요. | The New Year greeting: 새해 복 많이 받으세요.
+? 비행기를 타기 전에 ___에서 기다려요. | 탑승구 / 주민센터 / 계곡 | قبل ركوب الطائرة: 탑승구. | Before boarding: 탑승구.
+? 다리를 다쳤어요. 지금 ___ 안 돼요. | 뛰면 / 쉬면 / 자면 | الساق مصابة فالركض ممنوع. | The leg is hurt, so no running.
+? 국이 너무 싱거워요. ___을 좀 넣을까요? | 소금 / 얼음 / 우유 | ينقصه الملح: 소금. | It needs salt: 소금.
+? 휴대폰 배터리가 없어요. ___를 좀 빌려주세요. | 충전기 / 번호표 / 프라이팬 | لشحن البطارية: 충전기. | To charge the battery: 충전기.
+? – 뭘 도와드릴까요? – 통장을 ___ 왔어요. | 만들러 / 만들면서 / 만들다가 | هدف المجيء: -(으)러. | The purpose of coming: -(으)러.
+? 친구한테 거짓말을 했어요. 먼저 ___ 게 좋아요. | 사과하는 / 이사하는 / 환전하는 | بعد الخطأ نعتذر: 사과하다. | After doing wrong we apologise: 사과하다.
+? 민수야, 오늘 저녁에 뭐 ___? | 해 / 하세요 / 하십니까 | مع صديق 반말: 해? | To a friend, 반말: 해?
