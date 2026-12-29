@@ -8,6 +8,7 @@
 //  - a service page opened by its address shows the locked page, never the service;
 //  - a subscriber opens everything with no note; while the answer loads, a service page shows
 //    neither the service nor the note;
+//  - a call that ends because the free minutes (given once) are used up says so and offers the plans;
 //  - the note closes with Esc, "Not now" and a tap outside; no sideways scroll, no page errors.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
 import assert from "node:assert/strict";
@@ -33,6 +34,7 @@ return {loading:false,locked:true,data:{access:false,admin:false,paid:false}};}`
   // One book is bought: "b0000000-…-1" opens without a subscription, every other book does not.
   "@/hooks/useBookStore": `export function useBoughtBooks(on){return {loading:false,has:(id)=>on&&id==='b0000000-0000-4000-8000-000000000001'};}`,
   "@/components/SiteHeader": `export function SiteHeader(){return <header style={{height:56,borderBottom:'1px solid #e6e5ee',display:'flex',alignItems:'center',padding:'0 20px',fontWeight:800}}>Uzywa</header>;}`,
+  "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({data:{unlimited:false,limitSeconds:600,remainingSeconds:0,period:window.__access==='daily'?'2026-12-28':'lifetime',resetsAt:null}});`,
   "@/components/language/useUiLanguage": `export const useUiLanguage=()=>window.__lang==='ar'?'ar':'en';`,
 };
 
@@ -40,6 +42,7 @@ const entry = `
 import React from 'react';import {createRoot} from 'react-dom/client';
 import {Link} from '@tanstack/react-router';
 import {ServiceGate,ServiceUpgradeDialog,useServiceOpen} from './src/components/plan/ServiceLock';
+import {VoiceTimeOver} from './src/components/rita/VoiceTimeOver';
 const CARDS=[
   ['/rita-live','Free conversation','المحادثة الحرة'],
   ['/rita-study','Path lesson','درس المسار'],
@@ -66,6 +69,7 @@ function Page(){
   return <>
     <ServiceGate>{window.__path==='/learn'?<Learn/>:<main data-service-content style={{padding:40}}>The service itself</main>}</ServiceGate>
     <ServiceUpgradeDialog/>
+    {window.__path==='/time-over'&&<VoiceTimeOver open arabic={window.__lang==='ar'} onDone={()=>{window.__done=true;}} onPlans={()=>{}}/>}
   </>;
 }
 createRoot(document.getElementById('app')).render(<Page/>);
@@ -111,6 +115,8 @@ for (const name of await readdir(resolve(root, "src/components/plan"))) {
   const text = await readFile(resolve(root, "src/components/plan", name), "utf8");
   for (const token of text.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
 }
+const timeOver = await readFile(resolve(root, "src/components/rita/VoiceTimeOver.tsx"), "utf8");
+for (const token of timeOver.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
 // The note's own stylesheet (service-lock.css), bundled by esbuild next to the script.
 const ownCss = result.outputFiles.find((f) => f.path.endsWith(".css"))?.text ?? "";
 const css = compiler.build([...tokens]) + ownCss + `body{margin:0;background:#fff;color:#121117}`;
@@ -289,6 +295,32 @@ try {
       assert.equal(await waiting.locator(LOCKED_PAGE).count(), 0, `${tag}: no note while loading`);
       await waiting.close();
       checks += 2;
+
+      // A call that ends because the free minutes are used up: they do not come back, extra hours
+      // are not offered (they need a plan), books and lessons stay open. A plan's daily time does.
+      const over = await open("path=/time-over&access=once");
+      const dialog = over.getByRole("alertdialog");
+      await dialog.waitFor({ state: "visible", timeout: 3000 });
+      const words = await dialog.innerText();
+      assert.match(
+        words,
+        lang === "ar" ? /خلصت دقائقك المجانية/ : /Your free minutes are used up/,
+        `${tag}: the free minutes are used up`,
+      );
+      assert.match(words, lang === "ar" ? /بتضل مفتوحة إلك/ : /stay open for you/);
+      assert.doesNotMatch(words, /midnight|1st|extra call time|12 بالليل|أول الشهر|ساعات إضافية/);
+      assert.equal(await dialog.locator('a[href="/pricing"]').count(), 1);
+      assert.equal(await sideways(over), false, `${tag}: no sideways scroll when time is over`);
+      await shot(over, `${tag}-free-minutes-over`);
+      await over.close();
+      const daily = await open("path=/time-over&access=daily");
+      assert.match(
+        await daily.getByRole("alertdialog").innerText(),
+        lang === "ar" ? /12 بالليل/ : /midnight/,
+        `${tag}: a plan's time comes back`,
+      );
+      await daily.close();
+      checks += 6;
 
       assert.deepEqual(errors, [], `${tag}: page errors`);
       await context.close();

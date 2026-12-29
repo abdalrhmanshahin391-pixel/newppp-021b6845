@@ -1,4 +1,5 @@
-// The subscribers-only rule in the browser (see src/lib/service-access.ts). A learner without a
+// The services' lock in the browser (see src/lib/service-access.ts). While the services are open to
+// every account (plans.services_open) it never shows. Switched off, a learner without a
 // subscription sees every service and lesson; opening one shows a warm note from Emith that points
 // to the plans instead. The server refuses the same requests on its own, so this is the polite half.
 import { useEffect, useRef, useSyncExternalStore, type ReactNode } from "react";

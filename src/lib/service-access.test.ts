@@ -80,6 +80,25 @@ test("only admins, proven paid plans and running offers have access", () => {
   assert.equal(planIsPaid(undefined), false);
 });
 
+test("a plan with open services lets everyone on it in, and nobody counts as paying for it", () => {
+  const open = { price_cents: 0, services_open: true };
+  assert.deepEqual(serviceAccessOf({ admin: false, provenPlan: open, runningOffer: false }), {
+    access: true,
+    admin: false,
+    paid: false,
+  });
+  // Switched off, or a database without the setting yet: the older rule, subscribers only.
+  for (const services_open of [false, null, undefined])
+    assert.equal(
+      serviceAccessOf({
+        admin: false,
+        provenPlan: { price_cents: 0, services_open },
+        runningOffer: false,
+      }).access,
+      false,
+    );
+});
+
 test("a refusal is recognised by its code", () => {
   assert.equal(isServiceLockedError(new Error(SERVICE_LOCKED_TEXT)), true);
   assert.equal(isServiceLockedError(new Error("lesson_subscription_required: x")), true);

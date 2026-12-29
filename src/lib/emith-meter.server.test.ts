@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { GROQ_REQUESTS_UNAVAILABLE_TEXT, GROQ_REQUESTS_USED_TEXT } from "./groq-requests.server.ts";
+import { FREE_REQUESTS_USED_TEXT } from "./groq-requests.ts";
 import { startEmithMeter, usageFromStreamText } from "./emith-meter.server.ts";
 
 type Call = { name: string; args?: Record<string, unknown> };
@@ -48,6 +49,12 @@ test("used up: the same message as before, nothing asked", async () => {
   const { supabase } = learner([{ error: { message: "groq_requests_used" } }]);
   const meter = await startEmithMeter({ supabase, userId: "u" }, "coach");
   assert.deepEqual(meter, { ok: false, reason: "used", message: GROQ_REQUESTS_USED_TEXT });
+});
+
+test("the free plan's requests used up: its own message, with the way to a plan", async () => {
+  const { supabase } = learner([{ error: { message: "groq_requests_used", details: "lifetime" } }]);
+  const meter = await startEmithMeter({ supabase, userId: "u" }, "coach");
+  assert.deepEqual(meter, { ok: false, reason: "used", message: FREE_REQUESTS_USED_TEXT });
 });
 
 test("too many at once: wait the seconds the database says", async () => {

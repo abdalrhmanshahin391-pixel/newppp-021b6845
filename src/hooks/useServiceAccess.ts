@@ -15,7 +15,7 @@ async function readAccess(userId: string): Promise<ServiceAccess> {
 export type ServiceAccessState = {
   /** Still finding out (signed in, answer not here yet). */
   loading: boolean;
-  /** Signed in, and the services are closed to this account (no subscription). */
+  /** Signed in, and the services are closed to this account (see service-access.ts). */
   locked: boolean;
   data: ServiceAccess | null;
 };

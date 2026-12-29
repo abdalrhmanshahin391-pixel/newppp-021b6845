@@ -1,7 +1,7 @@
 import { useCallback, useContext } from "react";
 import { QueryClientContext, type QueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import type { GroqRequestStatus } from "@/lib/groq-requests";
+import { givenOnce, type GroqRequestStatus } from "@/lib/groq-requests";
 
 /**
  * `useServerFn` for a server function that takes Emith requests (takeGroqRequestFor): when the call
@@ -28,9 +28,16 @@ export function useEmithServerFn<T extends (...deps: Array<any>) => Promise<any>
         )
         .then(async (outcome) => {
           const alerts = await import("@/lib/emith-alerts");
-          if (alerts.isEmithUsedUp(outcome)) alerts.alertEmithUsedUp();
           // Every learner's key ("emith-requests", id); also one not shown right now.
-          await queryClient?.invalidateQueries({ queryKey: ["emith-requests"], refetchType: "all" });
+          const counted = queryClient?.invalidateQueries({
+            queryKey: ["emith-requests"],
+            refetchType: "all",
+          });
+          if (alerts.isEmithUsedUp(outcome))
+            alerts.alertEmithUsedUp(
+              alerts.isFreeUsedUp(outcome) || givenOnce(latestStatus(queryClient)),
+            );
+          await counted;
           alerts.alertEmithLow(latestStatus(queryClient));
         })
         .catch(() => undefined);

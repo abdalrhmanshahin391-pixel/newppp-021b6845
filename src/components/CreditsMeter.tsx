@@ -10,7 +10,7 @@ import { useEmithAdminTest } from "@/hooks/useEmithAdminTest";
 import { AdminEmithReport, AdminEmithSwitch } from "@/components/AdminEmithTest";
 import { useDismiss } from "@/components/header/useDismiss";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "@/components/header/MenuGroup";
-import { boughtLeft, groqRequestLevel, totalLeft } from "@/lib/groq-requests";
+import { boughtLeft, givenOnce, groqRequestLevel, totalLeft } from "@/lib/groq-requests";
 import { isPaidPlan } from "@/lib/emith-packs";
 import {
   allowanceWords,
@@ -30,8 +30,8 @@ const EMITH_WAVE = "/media/home/emith/emith-wave.webp";
  * unclear): the books page's black with Emith, the plan's name, and two meters, call time and Emith
  * requests, each with one line on extras and when it comes back. The chip always says something:
  * the call time left, the Emith requests left on a plan without calls, or "Plan". Top-up buttons
- * show only to learners who may buy them (the server decides, see useUsageOffers); a free plan gets
- * an invitation to the plans instead. `inline` shows the card in the flow (the phone menu).
+ * show only to learners who may buy them (the server decides, see useUsageOffers); a free plan sees
+ * its free minutes and requests (given once) and the way to the plans instead. `inline` shows the card in the flow (the phone menu).
  * An admin also has a button beside the chip: no limit, or a test of 500 Emith requests (Dec 24
  * 2026); the chip then counts those and the card says what the last request took and cost.
  */
@@ -89,12 +89,19 @@ export function CreditsMeter({
   const ownLeft = Math.max(0, callLeft - bought);
   const call = meter(callLeft, limit);
   const daily = row?.free_talk_period === "daily" || vd?.period?.length === 10;
+  const callsOnce = vd?.period === "lifetime";
 
   // Emith requests: this month's own on the bar, bought ones apart.
   const status = requests.data;
   const capped = !!status && !status.unlimited && status.limit !== null && status.left !== null;
   const emithLevel = groqRequestLevel(status);
   const emithBought = boughtLeft(status);
+  // The free start: minutes and requests given once. What the free card says about them.
+  const emithOnce = givenOnce(status) && capped && status.limit! > 0;
+  const freeCalls = callsOnce && !unlimitedCalls && limit > 0;
+  const freeStart = freeCalls || emithOnce;
+  const freeOver =
+    freeStart && (!freeCalls || call.level === "out") && (!emithOnce || emithLevel === "out");
 
   const chip = chipView(
     {
@@ -125,6 +132,7 @@ export function CreditsMeter({
         ? tr("Running low", "قرّب يخلص")
         : null;
   const talkSeconds = Number(row?.free_talk_seconds ?? 0) || 0;
+  const onceNote = tr("Free, once per account", "مجانًا، مرة لكل حساب");
   const includes = [
     talkSeconds > 0
       ? tr(
@@ -163,7 +171,9 @@ export function CreditsMeter({
             : call.level === "out"
               ? tr(`Back on ${date(vd.resetsAt)}`, `برجع ${date(vd.resetsAt)}`)
               : tr(`Renews ${date(vd.resetsAt)}`, `بيتجدد ${date(vd.resetsAt)}`)
-          : null,
+          : freeCalls
+            ? onceNote
+            : null,
       ]}
     />
   ) : null;
@@ -190,7 +200,9 @@ export function CreditsMeter({
             ? emithLevel === "out"
               ? tr(`Back on ${date(status.resetsAt)}`, `بترجع ${date(status.resetsAt)}`)
               : tr(`Renews ${date(status.resetsAt)}`, `بتتجدد ${date(status.resetsAt)}`)
-            : null,
+            : emithOnce
+              ? onceNote
+              : null,
         ]}
       >
         {admin && status.test && (
@@ -282,10 +294,19 @@ export function CreditsMeter({
       </div>
       <p className="uz-usage-kicker">{tr("Free plan", "الخطة المجانية")}</p>
       <p className="uz-usage-title">
-        {tr("Talk with Uzywa and get more from Emith", "احكِ مع Uzywa وخذ أكثر من Emith")}
+        {!freeStart
+          ? tr("Talk with Uzywa and get more from Emith", "احكِ مع Uzywa وخذ أكثر من Emith")
+          : freeOver
+            ? tr("Your free start is used up", "خلصت بدايتك المجانية")
+            : tr("Lessons, books and games are open", "الدروس والكتب والألعاب مفتوحة إلك")}
       </p>
       <p className="uz-usage-sub">
-        {from
+        {freeStart
+          ? tr(
+              `${freeOver ? "Books and lessons stay open. " : ""}With a plan, calls and Emith requests renew.${from ? ` Plans start at ${from} a month.` : ""}`,
+              `${freeOver ? "الكتب والدروس بتضل مفتوحة. " : ""}مع الخطة بيصير عندك وقت مكالمات وطلبات Emith بتتجدد.${from ? ` الخطط بتبدأ من ${from} بالشهر.` : ""}`,
+            )
+          : from
           ? tr(
               `Calls and more Emith requests come with a plan. Plans start at ${from} a month.`,
               `المكالمات وطلبات Emith أكثر بتيجي مع الخطة. الخطط بتبدأ من ${from} بالشهر.`,

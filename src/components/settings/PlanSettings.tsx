@@ -12,7 +12,7 @@ import type { SettingsData } from "./settings-data";
 import { useVoiceTime } from "@/hooks/useVoiceTime";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { useEmithTopUp } from "@/hooks/useUsageOffers";
-import { boughtLeft, groqRequestLevel } from "@/lib/groq-requests";
+import { boughtLeft, givenOnce, groqRequestLevel } from "@/lib/groq-requests";
 import { packFeeParts, packPrice } from "@/lib/emith-packs";
 import { voiceTimeLabel } from "@/lib/free-talk-time";
 import { hoursWords } from "@/lib/call-time-packs";
@@ -51,6 +51,7 @@ export function PlanSettings({
   const extra = plan as typeof plan & {
     currency?: string | null;
     max_emith_requests?: number | null;
+    emith_period?: "monthly" | "lifetime" | null;
   };
   const free = plan.price_cents === 0;
   const lifetime = plan.billing_kind === "lifetime";
@@ -94,7 +95,10 @@ export function PlanSettings({
   if (typeof extra.max_emith_requests === "number")
     figures.push({
       value: number(extra.max_emith_requests),
-      label: t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
+      label:
+        extra.emith_period === "lifetime"
+          ? t(lang, "Emith requests to try", "طلب من Emith للتجربة")
+          : t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
     });
   return (
     <>
@@ -182,7 +186,9 @@ export function PlanSettings({
       <EmithTopUpRow lang={lang} />
       <SettingsRow label={t(lang, "Allowances", "رصيد الخدمات")}>
         <Link to="/settings" search={{ section: "usage" }} className="settings-text-link">
-          {t(lang, "See what is left this month", "شوف شو ضايل هالشهر")}
+          {extra.emith_period === "lifetime"
+            ? t(lang, "See what is left", "شوف شو ضايل")
+            : t(lang, "See what is left this month", "شوف شو ضايل هالشهر")}
         </Link>
       </SettingsRow>
       {data.offer_name && (
@@ -301,6 +307,9 @@ function PlanAllowances({
           {voice.data?.resetsAt &&
             !noTime &&
             ` · ${t(lang, "Renews", "يتجدد")} ${settingsDate(voice.data.resetsAt, lang)}`}
+          {voice.data?.period === "lifetime" &&
+            !noTime &&
+            ` · ${t(lang, "Free, once per account", "مجانًا، مرة لكل حساب")}`}
           {extraTime > 0 &&
             ` · ${t(lang, `${hoursWords(extraTime)} of extra time`, `${arabicHours(extraTime)} وقت إضافي`)}`}
         </p>
@@ -335,7 +344,9 @@ function PlanAllowances({
         {capped && (
           <p className="settings-hint">
             {t(lang, `${format(r.used ?? 0)} used`, `${format(r.used ?? 0)} مستخدم`)} ·{" "}
-            {t(lang, `${format(r.limit!)} a month`, `${format(r.limit!)} بالشهر`)}
+            {givenOnce(r)
+              ? t(lang, `${format(r.limit!)} free, once`, `${format(r.limit!)} مجانًا، مرة وحدة`)
+              : t(lang, `${format(r.limit!)} a month`, `${format(r.limit!)} بالشهر`)}
             {boughtLeft(r) > 0 &&
               ` · ${t(lang, `${format(boughtLeft(r))} from top-ups`, `${format(boughtLeft(r))} مشحونة`)}`}
             {r.resetsAt && ` · ${t(lang, "Renews", "بتتجدد")} ${settingsDate(r.resetsAt, lang)}`}
@@ -373,7 +384,9 @@ function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
       )}
     >
       <p>
-        {t(lang, `${format(r.left)} left this month`, `${format(r.left)} باقية هالشهر`)}
+        {givenOnce(r)
+          ? t(lang, `${format(r.left)} free ones left`, `${format(r.left)} مجانية باقية`)
+          : t(lang, `${format(r.left)} left this month`, `${format(r.left)} باقية هالشهر`)}
         {bought > 0 &&
           ` · ${t(lang, `${format(bought)} from top-ups`, `${format(bought)} مشحونة`)}`}
       </p>

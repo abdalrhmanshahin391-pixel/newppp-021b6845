@@ -18,6 +18,10 @@ export const EMITH_TOOL_NAMES: Record<string, { ar: string; en: string }> = {
     en: "Explanations, cards and questions in a conversation",
   },
   call_board: { ar: "لوح بالمكالمة", en: "Board in a call" },
+  phrase: { ar: "معنى كلمة (بدون خطة)", en: "Meaning of a word (no plan)" },
+  speech_check: { ar: "سماع جملة مسجّلة (بدون خطة)", en: "A recorded sentence (no plan)" },
+  lecture: { ar: "أسئلة محاضرة (بدون خطة)", en: "Lecture questions (no plan)" },
+  card_import: { ar: "بطاقات من ملف (بدون خطة)", en: "Cards from a file (no plan)" },
 };
 
 export function emithToolName(tool: string, lang: "ar" | "en" = "ar"): string {

@@ -402,7 +402,7 @@ function RootComponent() {
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <NavigationBar />
           <AppScope>
-            {/* Service pages are for subscribers; everyone else sees a note pointing to the plans. */}
+            {/* While the services are for subscribers only, others see a note pointing to the plans. */}
             <ServiceGate>
               <Outlet />
             </ServiceGate>

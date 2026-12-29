@@ -255,7 +255,12 @@ function listenClip(opts: {
           headers: { Authorization: headers.Authorization },
           body: form,
         });
-        if (!response.ok) throw new Error(String(response.status));
+        if (!response.ok) {
+          const refusal = await response.json().catch(() => null);
+          const alerts = await import("@/lib/emith-alerts");
+          if (alerts.isEmithUsedUp(refusal)) alerts.alertEmithUsedUp(alerts.isFreeUsedUp(refusal));
+          throw new Error(String(response.status));
+        }
         const json = (await response.json()) as { text?: string };
         opts.onHeard(String(json.text ?? ""));
         opts.onEnd("ended");

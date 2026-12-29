@@ -159,8 +159,8 @@ export const EMITH_TIPS: EmithTip[] = [
     id: "requests",
     topic: { en: "Emith", ar: "إيمث" },
     text: {
-      en: "Every explanation, board and card Emith makes uses an Emith request. See what's left this month in Settings, under Plan.",
-      ar: "كل شرح ولوح وبطاقة بتعملها إيمث بتاخذ طلب من طلبات إيمث. بتشوف شو ضايلك هالشهر بالإعدادات، تحت الخطة.",
+      en: "Every explanation, board and card Emith makes uses an Emith request. See what's left in Settings, under Plan.",
+      ar: "كل شرح ولوح وبطاقة بتعملها إيمث بتاخذ طلب من طلبات إيمث. بتشوف شو ضايلك بالإعدادات، تحت الخطة.",
     },
     pose: "laptop",
     action: {

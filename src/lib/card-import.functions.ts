@@ -108,13 +108,21 @@ ${pageNote}`;
       userParts.push({ text: `Make flashcards from this text:\n\n${data.text}` });
     }
 
-    const raw = await callGeminiJSON({
-      pool,
-      systemPrompt,
-      userParts,
-      timeoutMs: 120_000,
-      generationConfig: { temperature: 0.2, maxOutputTokens: 16384 },
-    });
+    // Without a plan the cards take Emith requests (a subscriber: as before).
+    const { startPlanlessMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startPlanlessMeter({ supabase, userId }, "card_import");
+    if (!meter.ok) throw new Error(meter.message);
+    const raw = await meter.run(
+      () =>
+        callGeminiJSON({
+          pool,
+          systemPrompt,
+          userParts,
+          timeoutMs: 120_000,
+          generationConfig: { temperature: 0.2, maxOutputTokens: 16384 },
+        }),
+      (answer) => Boolean(answer),
+    );
 
     let parsed: { cards?: DraftCard[] } = {};
     try {

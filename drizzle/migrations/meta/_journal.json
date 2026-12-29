@@ -631,6 +631,13 @@
       "when": 1798020140000,
       "tag": "0089_books_korean_library",
       "breakpoints": true
+    },
+    {
+      "idx": 90,
+      "version": "7",
+      "when": 1798020150000,
+      "tag": "0090_free_start_for_everyone",
+      "breakpoints": true
     }
   ]
 }
