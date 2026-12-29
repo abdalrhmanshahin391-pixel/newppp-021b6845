@@ -58,6 +58,11 @@ test("a word is written in Latin letters the way it is heard", () => {
     ["붙여요", "buchyeoyo"],
     // Said otherwise than written.
     ["서울역", "seoullyeok"],
+    ["기차역", "gichayeok"],
+    ["열여섯", "yeollyeoseot"],
+    ["열일곱", "yeorilgop"],
+    ["스물여덟", "seumullyeodeol"],
+    ["서른일곱", "seoreunnilgop"],
     ["십육", "simnyuk"],
     ["생산량", "saengsannyang"],
     ["맛없어요", "madeopseoyo"],
