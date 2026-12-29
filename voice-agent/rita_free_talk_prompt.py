@@ -60,6 +60,9 @@ TEACHES = {
     "de": "للألماني",
     "fr": "للفرنسي",
     "es": "للإسباني",
+    "ja": "للياباني",
+    "ko": "للكوري",
+    "hy": "للأرمني",
     "it": "للإيطالي",
     "tr": "للتركي",
 }
@@ -171,16 +174,17 @@ LISTENING = """Listening:
 
 
 def course_lines(course: CourseLanguage | None) -> tuple[str, str]:
-    """French or Spanish only: (a line for "How to answer", a line for the marking), each starting
+    """A course language only: (a line for "How to answer", a line for the marking), each starting
     on a new line; empty for every other language, whose prompt stays as it was."""
 
     if course is None:
         return "", ""
+    letters = course.name if course.letters else "Latin"
     care = f"""
 {course.care}
-- What a word or phrase means: say it aloud in one short sentence, with the {course.name} word in Latin
+- What a word or phrase means: say it aloud in one short sentence, with the {course.name} word in {letters}
   letters. Say that you wrote something only when [[SHEET]] and the board come right after it.
-- A {course.name} sentence keeps its own marks: end its question with ? and never with the Arabic ؟."""
+- A {course.name} sentence keeps its own marks: end its question with {course.question} and never with the Arabic ؟."""
     marking = f"""
 {course.marking}
 - One mark at most, as the very first thing; after it, never say the same reply again."""

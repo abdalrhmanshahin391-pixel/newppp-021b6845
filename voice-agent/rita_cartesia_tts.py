@@ -11,6 +11,7 @@ import asyncio
 import base64
 import json
 import os
+import re
 import time
 from collections.abc import AsyncGenerator
 from typing import ClassVar
@@ -19,14 +20,18 @@ from loguru import logger
 from websockets.asyncio.client import connect as websocket_connect
 from websockets.protocol import State
 
-from pipecat.frames.frames import Frame, TTSAudioRawFrame, TTSStoppedFrame
-from pipecat.processors.frame_processor import FrameProcessorSetup
+from pipecat.frames.frames import Frame, TTSAudioRawFrame, TTSStoppedFrame, TTSTextFrame
+from pipecat.processors.frame_processor import FrameDirection, FrameProcessorSetup
 from pipecat.services.cartesia.tts import CartesiaTTSService, CartesiaTTSSettings
 from pipecat.services.tts_service import TextAggregationMode
 
+from rita_course_language_base import CourseLanguage
 from rita_latency import RitaLatencyRecorder
 from rita_leading_silence import LeadingSilenceTrimmer
 from rita_connection_retry import open_with_retry
+
+
+_ARABIC_LETTER = re.compile("[\u0621-\u064a]")
 
 
 class RitaCartesiaTTSService(CartesiaTTSService):
@@ -38,7 +43,7 @@ class RitaCartesiaTTSService(CartesiaTTSService):
     # Cartesia accepts base language tags over its current WebSocket API. The
     # conversation state chooses the tag before Groq begins each response.
     _LANGUAGE_CODES: ClassVar[dict[str, str]] = {
-        code: code for code in ("ar", "de", "en", "fr", "es")
+        code: code for code in ("ar", "de", "en", "fr", "es", "ja", "ko")
     }
 
     def __init__(
@@ -53,6 +58,7 @@ class RitaCartesiaTTSService(CartesiaTTSService):
         trim_max_hold_ms: int = 250,
         trim_rms_floor: float = 32.0,
         trim_peak_floor: int = 128,
+        course: CourseLanguage | None = None,
         **kwargs,
     ):
         super().__init__(
@@ -72,6 +78,10 @@ class RitaCartesiaTTSService(CartesiaTTSService):
         )
         self._latency_recorder = latency_recorder
         self._rita_language = "ar"
+        #: the language being learned, when it has its own letters: an answer is then said in the
+        #: language its first word is written in (`_language_of`)
+        self._course = course if course is not None and course.letters is not None else None
+        self._context_language: tuple[str, str] = ("", "")
         self._rita_max_buffer_delay_ms = max_buffer_delay_ms
         self._trim_leading_silence = trim_leading_silence
         self._trim_preroll_ms = trim_preroll_ms
@@ -93,14 +103,61 @@ class RitaCartesiaTTSService(CartesiaTTSService):
 
         self._rita_language = self._LANGUAGE_CODES.get(language, "ar")
 
+    def _language_of(self, context_id: str, text: str) -> str:
+        """The language one answer is said in, chosen at its first piece and kept to its end.
+
+        It is the language of the turn. A Japanese or Korean learner can get an Arabic answer while
+        the turn still counts as Japanese ("in Arabic, please"), and Arabic read as Japanese is not
+        understood: there the letters of the answer's first word decide between the two.
+        """
+
+        if self._course is None:
+            return self._rita_language
+        known, language = self._context_language
+        if known == context_id and language:
+            return language
+        language = self._rita_language
+        if _ARABIC_LETTER.search(text):
+            language = "ar"
+        elif language != "ar" and self._course.letters.search(text):
+            language = self._LANGUAGE_CODES.get(self._course.code, language)
+        self._context_language = (context_id, language)
+        return language
+
     def _build_msg(self, *args, **kwargs):
         """Pin each Cartesia context to Uzywa's stable response language."""
 
         message = json.loads(super()._build_msg(*args, **kwargs))
-        message["language"] = self._rita_language
+        message["language"] = self._language_of(
+            str(message.get("context_id") or ""), str(message.get("transcript") or "")
+        )
         if self._rita_max_buffer_delay_ms is not None:
             message["max_buffer_delay_ms"] = self._rita_max_buffer_delay_ms
         return json.dumps(message)
+
+    def _process_word_timestamps_for_language(
+        self, words: list[str], starts: list[float]
+    ) -> list[tuple[str, float]]:
+        """Japanese comes back sign by sign (今, 日, は): the signs of one message are one piece.
+
+        Pipecat reads the language from its own settings, which this class never changes. Korean
+        words keep their spaces: only signs that came alone are put together."""
+
+        language = self._context_language[1] if self._course else ""
+        if language not in ("ja", "ko") or not words or not starts:
+            return list(zip(words, starts))
+        alone = all(len(word.strip()) <= 1 for word in words)
+        if language == "ja" or alone:
+            return [("".join(words), starts[0])]
+        return list(zip(words, starts))
+
+    async def push_frame(
+        self, frame: Frame, direction: FrameDirection = FrameDirection.DOWNSTREAM
+    ):
+        # Spoken Japanese pieces go into the chat without a space between them.
+        if self._context_language[1] == "ja" and isinstance(frame, TTSTextFrame):
+            frame.includes_inter_frame_spaces = True
+        await super().push_frame(frame, direction)
 
     async def setup(self, setup: FrameProcessorSetup):
         await super().setup(setup)

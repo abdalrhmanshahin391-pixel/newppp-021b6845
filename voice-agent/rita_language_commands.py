@@ -17,7 +17,7 @@ from rita_dialogue_acts import normalize
 
 
 class LanguageCommand(NamedTuple):
-    language: str  # ar | en | de | fr | es
+    language: str  # ar | en | de | fr | es | ja | ko | hy
     dialect: str  # ar-JO | standard | en-GB
     #: the order was to explain in a language; how-to-say questions may still carry it
     explain: bool = False
@@ -36,9 +36,10 @@ _AR_ENGLISH = r"(?:انجليز|انكليز)(?:ي|يه)?"
 _AR_GERMAN = r"(?:ال)?ماني(?:ه)?"
 _AR_FRENCH = r"(?:فرنسي(?:ه)?|فرنساوي)"
 _AR_SPANISH = r"(?:ا?سباني(?:ه|ولي)?|سبانش)"
+_AR_OTHERS = {"ja": r"ياباني(?:ه)?", "ko": r"كوري(?:ه)?", "hy": r"ارمني(?:ه)?"}
 _AR_ARABIC = r"(?:عربي\s+فصيح|عرب(?:ي|يه)|فصحي|اردني(?:ه)?)"
 
-_EN_LANG = r"(english|german|arabic|deutsch|french|spanish)"
+_EN_LANG = r"(english|german|arabic|deutsch|french|spanish|japanese|korean|armenian)"
 _EN_LEAD = (
     r"(?:^|[.!?,;]\s*|\b(?:please|pls|can you|could you|would you|will you|let'?s|you can|you could|"
     r"you should|you must|i want you to|i'?d like you to|i would like you to)\s+(?:please\s+)?)"
@@ -46,7 +47,7 @@ _EN_LEAD = (
 _DE_LEAD = r"(?:^|[.!?,;]\s*|\b(?:bitte|kannst du|könntest du|kannst|könnte)\s+)"
 
 _EN_NAMES = {"english": "en", "german": "de", "deutsch": "de", "arabic": "ar",
-             "french": "fr", "spanish": "es"}
+             "french": "fr", "spanish": "es", "japanese": "ja", "korean": "ko", "armenian": "hy"}
 _DE_NAMES = {"deutsch": "de", "englisch": "en", "arabisch": "ar"}
 
 #: "Parle français", "Explique en arabe", "Tu peux parler en anglais ?", "Háblame en inglés",
@@ -69,6 +70,26 @@ _ES_ORDER = re.compile(
     rf"[^.?!]{{0,30}}?\b(?P<name>{'|'.join(_ES_NAMES)})\b"
 )
 
+#: 「英語で話してください」「アラビア語で説明して」: the language, で, and a verb asked for.
+_JA_NAMES = {"日本語": "ja", "英語": "en", "アラビア語": "ar"}
+_JA_ORDER = re.compile(
+    rf"(?P<name>{'|'.join(_JA_NAMES)})で(?:もっと|少し|ゆっくり)?"
+    r"(?:(?P<explain>説明して)|話して|答えて|しゃべって|言って)"
+)
+#: "영어로 말해 주세요", "아랍어로 설명해 줘"
+_KO_NAMES = {"한국어": "ko", "영어": "en", "아랍어": "ar"}
+_KO_ORDER = re.compile(
+    rf"(?P<name>{'|'.join(_KO_NAMES)})로\s+(?:좀\s+|천천히\s+)?"
+    r"(?:(?P<explain>설명해)|말해|말씀해|대답해|얘기해|이야기해)"
+)
+#: «Խոսիր հայերեն», «Բացատրիր արաբերեն»
+_HY_NAMES = {"հայերեն": "hy", "անգլերեն": "en", "արաբերեն": "ar"}
+_HY_ORDER = re.compile(
+    rf"(?:(?P<explain>բացատրի?ր|բացատրեք)|խոսի?ր|խոսեք|պատասխանի?ր|պատասխանեք)\s+"
+    rf"(?:ինձ\s+|ինձ հետ\s+)?(?P<name>{'|'.join(_HY_NAMES)})"
+)
+
+
 def _from_arabic(stem: str) -> LanguageCommand:
     if re.fullmatch(_AR_ENGLISH, stem):
         return LanguageCommand("en", "en-GB")
@@ -78,6 +99,9 @@ def _from_arabic(stem: str) -> LanguageCommand:
         return LanguageCommand("fr", "standard")
     if re.fullmatch(_AR_SPANISH, stem):
         return LanguageCommand("es", "standard")
+    for code, name in _AR_OTHERS.items():
+        if re.fullmatch(name, stem):
+            return LanguageCommand(code, "standard")
     if stem.startswith("فصح") or "فصيح" in stem:
         return LanguageCommand("ar", "standard")
     return LanguageCommand("ar", "ar-JO")
@@ -91,7 +115,10 @@ def detect_language_command(text: str, *, how_to_say: bool = False) -> LanguageC
     """
 
     arabic = normalize(text)
-    lang = f"({_AR_ENGLISH}|{_AR_GERMAN}|{_AR_FRENCH}|{_AR_SPANISH}|{_AR_ARABIC})"
+    lang = (
+        f"({_AR_ENGLISH}|{_AR_GERMAN}|{_AR_FRENCH}|{_AR_SPANISH}|"
+        f"{'|'.join(_AR_OTHERS.values())}|{_AR_ARABIC})"
+    )
     explain = re.search(rf"(?:^|\s){_EXPLAIN}{_ME}{_BY}{lang}\b", arabic)
     if explain:
         return _from_arabic(explain.group(1))._replace(explain=True)
@@ -135,6 +162,11 @@ def detect_language_command(text: str, *, how_to_say: bool = False) -> LanguageC
                 continue
             code = names[order.group("name")]
             return LanguageCommand(code, _dialect(code), explain=explains)
+    for pattern, names in ((_JA_ORDER, _JA_NAMES), (_KO_ORDER, _KO_NAMES), (_HY_ORDER, _HY_NAMES)):
+        order = pattern.search(english)
+        if order and (order.group("explain") or not how_to_say):
+            code = names[order.group("name")]
+            return LanguageCommand(code, _dialect(code), explain=bool(order.group("explain")))
     return None
 
 

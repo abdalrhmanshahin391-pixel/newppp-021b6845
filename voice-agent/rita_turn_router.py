@@ -78,6 +78,9 @@ ACKS = {
     "de": ("Okay.",),
     "fr": ("D'accord.",),
     "es": ("Vale.",),
+    "ja": ("わかりました。",),
+    "ko": ("알겠어요.",),
+    "hy": ("Լավ։",),
 }
 
 # After this many unanswered "which one?" questions, stop asking and let the model pick.

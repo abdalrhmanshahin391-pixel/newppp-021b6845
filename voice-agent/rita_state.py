@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass, field
 from enum import StrEnum
 
-from rita_course_languages import spoken_course_language
+from rita_course_languages import course_language, spoken_course_language
 from rita_dialect import LANGUAGE_NAMES, asks_how_to_say, how_to_say_directive
 from rita_dialogue_acts import Act, Awaiting, classify, normalize, parse_last_question, tokens
 from rita_language_commands import detect_language_command
@@ -72,6 +72,7 @@ HARM_QUESTION = re.compile(r"ت[ؤأا]ذ[يى]|[إا]يذاء|تضر|تختف[�
 WORD_QUESTION = re.compile(
     r"(?:شو يعني|شو معنى|يعني شو|معنى كلمة|كيف بقول|كيف أقول|كيف اقول|كيف بحكي|كيف بنقول|كيف بتقول|"
     r"بالانجليزي|بالإنجليزي|بالالماني|بالألماني|بالفرنسي|بالاسباني|بالإسباني|"
+    r"بالياباني|بالكوري|بالارمني|بالأرمني|"
     r"how (?:do|can) (?:i|you) say|what does|what is .+ in|wie sagt man|was bedeutet|"
     r"comment (?:on )?(?:dit|dire)|que veut dire|c[oó]mo se dice|qu[eé] significa)"
 )
@@ -128,7 +129,7 @@ _TASK_SURVIVES = frozenset(
 _QUOTED = re.compile(r"[\"“«]([^\"”»“«]{3,80})[\"”»]")
 _ARABIC_LEARNING_REQUEST = re.compile(
     r"(?:شو|ما|إيش|ايش)\s+معنى|(?:ترجم|ترجمة|يعني|معنى|كلمة|كلمات|بالألماني|بالالماني|بالإنجليزي|بالانجليزي|"
-    r"بالفرنسي|بالإسباني|بالاسباني)"
+    r"بالفرنسي|بالإسباني|بالاسباني|بالياباني|بالكوري|بالأرمني|بالارمني)"
 )
 
 
@@ -137,20 +138,23 @@ def infer_turn_language(text: str, learning: str | None = None) -> str:
 
     `learning` is the language being learned. A learner of French or Spanish speaks that or English
     in Latin letters (never German, whose "du" and "ist" would mislead), so their lines are told
-    apart by rita_course_languages.py; every other call is read as before.
+    apart by rita_course_languages.py; every other call is read as before. Japanese, Korean and
+    Armenian have their own letters, which count like Latin ones beside Arabic.
     """
 
     text = _THINKING_SOUNDS.sub(" ", text)
     arabic = len(_ARABIC.findall(text))
     latin = len(_LATIN.findall(text))
+    course = course_language(learning)
+    own = len(course.letters.findall(text)) if course and course.letters else 0
     # Arabic function words wrapped around a German/English learning target are
     # still an Arabic turn. Requiring twice as many Arabic characters made
     # short questions such as "شو معنى Guten Morgen بالألماني؟" drift languages.
-    if arabic >= 4 and (arabic >= latin or _ARABIC_LEARNING_REQUEST.search(text)):
+    if arabic >= 4 and (arabic >= latin + own or _ARABIC_LEARNING_REQUEST.search(text)):
         return "ar"
-    course = None if arabic >= 4 else spoken_course_language(text, learning)
-    if course:
-        return course
+    spoken = None if arabic >= 4 and not own else spoken_course_language(text, learning)
+    if spoken:
+        return spoken
     if latin >= 4 and _GERMAN_MARKERS.search(text):
         return "de"
     if latin >= 4:

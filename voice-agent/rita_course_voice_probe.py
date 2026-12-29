@@ -1,4 +1,4 @@
-"""Say French and Spanish with Uzywa's voice and write down what a call's recogniser hears back.
+"""Say French, Spanish, Japanese and Korean with Uzywa's voice and write down what a call's recogniser hears back.
 
 The flag that opens the voice for a language must not go on before both halves of a call hold up in
 it: the voice speaks it clearly, and the recogniser, listening for Arabic, that language and English
@@ -15,6 +15,8 @@ import re
 import unicodedata
 from difflib import SequenceMatcher
 from typing import Any
+
+from rita_course_language_base import JAPANESE_LETTER
 
 #: The share of the words that must come back (a homophone or a dropped "ne" is not a bad voice).
 MIN_MATCH = 0.8
@@ -36,15 +38,29 @@ LINES: tuple[tuple[str, str, str], ...] = (
     ("es", "es", "Ayer comí una pizza con mis amigos."),
     ("es", "es", "Te he escrito la regla en la pizarra."),
     ("es", "ar", 'بتقول: "La cuenta, por favor."'),
+    ("ja", "ja", "こんにちは！今日は何を話しましょうか？"),
+    ("ja", "ja", "すごいですね！病院でどんな仕事をしていますか？"),
+    ("ja", "ja", "昨日、友達と一緒に映画を見ました。"),
+    ("ja", "ja", "右にルールを書きました。"),
+    ("ja", "ar", 'بتقول: "お会計をお願いします。"'),
+    ("ko", "ko", "안녕하세요! 오늘은 무슨 이야기를 할까요?"),
+    ("ko", "ko", "와, 대단하네요! 병원에서 무슨 일을 해요?"),
+    ("ko", "ko", "어제 친구하고 같이 영화를 봤어요."),
+    ("ko", "ko", "오른쪽에 규칙을 썼어요."),
+    ("ko", "ar", 'بتقول: "계산서 좀 주세요."'),
 )
+
+#: Japanese has no spaces, and where Korean puts them varies: both are compared letter by letter.
+_BY_LETTER = re.compile(rf"{JAPANESE_LETTER.pattern}|[\uac00-\ud7a3]|[^\W\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+")
 
 
 def bare_words(text: str) -> list[str]:
-    """Lower-case words without accents or marks, so spelling alone never fails a line."""
+    """Lower-case words without accents or marks, so spelling alone never fails a line. A Japanese
+    or Korean line is taken letter by letter."""
 
     folded = unicodedata.normalize("NFKD", text.casefold())
     folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
-    return re.findall(r"\w+", folded)
+    return _BY_LETTER.findall(unicodedata.normalize("NFC", folded))
 
 
 def match(said: str, heard: str) -> float:

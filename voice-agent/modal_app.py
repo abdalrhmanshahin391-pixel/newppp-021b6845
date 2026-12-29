@@ -354,8 +354,8 @@ def content_probe() -> None:
 
 
 @app.function(secrets=secrets, timeout=240, region="eu")
-async def diagnose_course_voice(only: str = "fr,es") -> dict[str, Any]:
-    """Say fixed French and Spanish lines with Uzywa's voice and write down what is heard back."""
+async def diagnose_course_voice(only: str = "fr,es,ja,ko") -> dict[str, Any]:
+    """Say fixed lines of the course languages with Uzywa's voice and write down what is heard back."""
 
     from rita_course_voice_probe import run_probe
 
@@ -368,8 +368,8 @@ async def diagnose_course_voice(only: str = "fr,es") -> dict[str, Any]:
 
 
 @app.local_entrypoint()
-def course_voice(only: str = "fr,es") -> None:
-    """Uzywa's French and Spanish voice, heard back by the recogniser of a real call."""
+def course_voice(only: str = "fr,es,ja,ko") -> None:
+    """Uzywa's voice in the course languages, heard back by the recogniser of a real call."""
 
     from rita_course_voice_probe import print_result
 
@@ -382,7 +382,7 @@ def course_voice(only: str = "fr,es") -> None:
 def talk_probe(runs: int = 2, only: str = "") -> None:
     """Play the free conversations in Modal and fail the command when any reply is too long.
 
-    `only`: the languages taught, comma separated ("fr,es"); empty plays every conversation."""
+    `only`: the languages taught, comma separated ("ja,ko"); empty plays every conversation."""
 
     from rita_talk_probe import print_result
 

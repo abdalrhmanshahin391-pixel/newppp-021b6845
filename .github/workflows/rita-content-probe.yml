@@ -14,7 +14,8 @@ name: Rita content probe
 # Task "study-helpers" asks the lesson wheel's quick helpers (the gist, a real-life dialogue, a
 # pattern to say about yourself, the section's summary) once each on real lesson selections, with
 # the site's own requests (scripts/study-helpers-probe.ts), and shows every answer and its tokens.
-# Task "course-voice" checks a call in French and Spanish: Uzywa's voice says fixed lines and a call's
+# Task "course-voice" checks a call in French, Spanish, Japanese and Korean (or those
+# named in "only"): Uzywa's voice says fixed lines and a call's
 # recogniser writes them down, then whole free conversations are played with the real model. A failed
 # check fails the run.
 # Run it on a branch to measure a prompt change before merging; it never fails on a low score.
@@ -25,7 +26,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "probe (content and talk probes), talk-eval (learners' conversations), voice-lines, study-helpers or course-voice (French and Spanish calls)"
+        description: "probe (content and talk probes), talk-eval (learners' conversations), voice-lines, study-helpers or course-voice (calls in the course languages)"
         type: choice
         options:
           - probe
@@ -35,7 +36,7 @@ on:
           - course-voice
         default: probe
       only:
-        description: "voice-lines only: actions to record, comma separated (empty = all)"
+        description: "voice-lines: actions to record; course-voice: languages (ja,ko), comma separated (empty = all)"
         type: string
         default: ""
       model:
@@ -231,6 +232,7 @@ jobs:
     env:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      LANGUAGES: ${{ inputs.only || 'fr,es,ja,ko' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -238,10 +240,10 @@ jobs:
           python-version: "3.12"
       - name: Install Modal CLI
         run: python -m pip install --disable-pip-version-check modal
-      - name: Hear Uzywa's voice in both languages inside Modal
+      - name: Hear Uzywa's voice in these languages inside Modal
         working-directory: voice-agent
-        run: modal run modal_app.py::course_voice
-      - name: Hold the French and Spanish conversations inside Modal
+        run: modal run modal_app.py::course_voice --only "$LANGUAGES"
+      - name: Hold the conversations in these languages inside Modal
         if: always()
         working-directory: voice-agent
-        run: modal run modal_app.py::talk_probe --runs 4 --only fr,es
+        run: modal run modal_app.py::talk_probe --runs 4 --only "$LANGUAGES"

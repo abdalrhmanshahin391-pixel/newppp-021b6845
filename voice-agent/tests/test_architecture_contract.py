@@ -69,7 +69,8 @@ def test_cartesia_keeps_token_streaming_and_context_cancellation_contract():
     assert "text_aggregation_mode=TextAggregationMode.TOKEN" in source
     assert 'cartesia_version="2026-08-14"' in source
     assert "def set_turn_language" in source
-    assert 'message["language"] = self._rita_language' in source
+    assert 'message["language"] = self._language_of(' in source
+    assert "return self._rita_language" in source
     assert 'message["max_buffer_delay_ms"] = self._rita_max_buffer_delay_ms' in source
     assert "max_buffer_delay_ms: int | None = 50" in source
     assert 'os.getenv("RITA_CARTESIA_MAX_BUFFER_DELAY_MS", "50")' in bot

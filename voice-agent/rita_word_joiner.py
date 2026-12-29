@@ -11,6 +11,8 @@ piece of waiting (tens of milliseconds) and the rest of the stream is unchanged.
 
 from __future__ import annotations
 
+import re
+
 from loguru import logger
 from pipecat.frames.frames import (
     Frame,
@@ -22,7 +24,11 @@ from pipecat.frames.frames import (
 from pipecat.processors.frame_processor import FrameDirection, FrameProcessor
 
 # Punctuation that ends a word: nothing can still be glued to it.
-_WORD_ENDS = ".!?؟،,;:؛…)]\"”»'’"
+_WORD_ENDS = ".!?؟،,;:؛…)]\"”»'’。、！？」』։"
+# Japanese has no spaces: a word written in kanji or katakana starts after the hiragana that closes
+# the one before (昨日は|友達と|映画を).
+_HIRAGANA = re.compile(r"[\u3041-\u309f]")
+_KANJI_OR_KATAKANA = re.compile(r"[\u3005-\u3007\u30a1-\u30ff\u4e00-\u9fff]")
 # A word longer than this (a URL, a long compound) is released anyway so a reply can never stall.
 MAX_HELD_CHARS = 24
 
@@ -40,11 +46,16 @@ def split_at_word_boundary(text: str, *, elision: bool = False) -> tuple[str, st
             return False
         return char.isspace() or char in _WORD_ENDS
 
+    def starts_japanese_word(at: int) -> bool:
+        return bool(_KANJI_OR_KATAKANA.match(text[at]) and _HIRAGANA.match(text[at - 1]))
+
     if not text or ends(len(text) - 1):
         return text, ""
     start = len(text)
     while start > 0 and not ends(start - 1):
         start -= 1
+        if start > 0 and starts_japanese_word(start):
+            break
     held = text[start:]
     if len(held) > MAX_HELD_CHARS:
         return text, ""

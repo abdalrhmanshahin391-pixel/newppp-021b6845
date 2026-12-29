@@ -62,6 +62,7 @@ Uzywa: عادي، هاي بتلخبط الكل. خلّينا نشوف مثال �
 
 LANGUAGE_NAMES = {
     "ar": "Arabic", "en": "English", "de": "German", "fr": "French", "es": "Spanish",
+    "ja": "Japanese", "ko": "Korean", "hy": "Armenian",
 }
 
 
@@ -85,13 +86,17 @@ _HOW_TO_SAY = re.compile(
     # talking verb only counts when a language is named after it ("شو أحكي بالإنجليزي").
     rf"(?:(?:كيف|شلون)\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?{_TALK_VERB})"
     r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?قول|بقول|بنقول|نقول|انطق|اكتب))"
-    r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?حكي|بحكي|بنحكي|نحكي)\b(?=.*\bب(?:ال)?(?:ال)?(?:انجليز|انكليز|ماني|عرب|فرنس|ا?سبان)))"
+    r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?حكي|بحكي|بنحكي|نحكي)\b(?=.*\bب(?:ال)?(?:ال)?(?:انجليز|انكليز|ماني|عرب|فرنس|ا?سبان|يابان|كوري|ارمن)))"
     r"|(?:how\s+(?:do|can|would|should)\s+(?:i|you|we)\s+(?:say|write|tell)|how\s+to\s+say|how\s+do\s+you\s+say)"
-    r"|(?:what\s+(?:is|s)\s+.{1,60}\s+in\s+(?:english|german|arabic|french|spanish))"
+    r"|(?:what\s+(?:is|s)\s+.{1,60}\s+in\s+(?:english|german|arabic|french|spanish|japanese|korean|armenian))"
     r"|(?:wie\s+(?:sagt\s+man|heisst))"
     # "comment on dit X", "comment dire X"; "cómo se dice X", "cómo digo X" (accents are folded)
     r"|(?:coment\s+(?:(?:on|tu|je|vous)\s+)?(?:dit|dis|dites|dire)\b)"
     r"|(?:como\s+(?:se\s+dice|digo|puedo\s+decir)\b)"
+    # 「Xは日本語で何と言いますか」, "X는 한국어로 뭐예요?", «ինչպես ասել X»
+    rf"|(?:{normalize('何と言')}|{normalize('なんと言')}|{normalize('何て言')}|{normalize('なんて言')})"
+    rf"|(?:{normalize('어로 뭐')}|{normalize('어떻게 말해')})"
+    rf"|(?:{normalize('ինչպես')}\s+(?:{normalize('ասել')}|{normalize('կասեմ')}|{normalize('են ասում')}))"
 )
 
 
@@ -109,6 +114,7 @@ _GREETING_WORDS = frozenset(
         "مرحبا", "مرحبتين", "اهلا", "اهلين", "هلا", "هلا والله", "هاي", "السلام", "عليكم", "صباح",
         "مساء", "الخير", "النور", "يوزيوا", "uzywa", "يوزرا", "uzyra", "ريتا", "يا", "وسهلا", "hello", "hi", "hey", "hallo", "rita",
         "bonjour", "salut", "hola",
+        "こんにちは", "こんばんは", "おはよう", "おはようございます", "안녕", "안녕하세요", "բարև", "ձեզ", "ողջույն",
     )
     for w in w.split()
 )
@@ -135,6 +141,18 @@ GREETINGS = {
     "es": (
         "¡Hola! ¿Qué tal? ¿De qué hablamos hoy?",
         "¡Hola! Qué bien oírte. ¿Qué practicamos hoy?",
+    ),
+    "ja": (
+        "こんにちは！お元気ですか？今日は何を話しましょうか？",
+        "こんにちは！声が聞けてうれしいです。今日は何を練習しましょうか？",
+    ),
+    "ko": (
+        "안녕하세요! 잘 지냈어요? 오늘은 무슨 이야기를 할까요?",
+        "안녕하세요! 반가워요. 오늘은 뭘 연습할까요?",
+    ),
+    "hy": (
+        "Բարև։ Ինչպե՞ս ես։ Ինչի՞ մասին խոսենք այսօր։",
+        "Բարև։ Ուրախ եմ քեզ լսել։ Ի՞նչ պարապենք այսօր։",
     ),
 }
 

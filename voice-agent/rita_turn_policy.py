@@ -37,6 +37,7 @@ from pipecat.frames.frames import (
 )
 from pipecat.turns.user_stop import TurnAnalyzerUserTurnStopStrategy
 
+from rita_course_language_base import common_marks, spoken_words
 from rita_completeness import (
     Ending,
     ending_of,
@@ -83,7 +84,7 @@ HOLDING_ENDINGS = frozenset({Ending.HANGING, Ending.THINKING})
 def adaptive_unpunctuated_secs(text: str, configured: float) -> float:
     """Keep short complete turns fast; give only long clauses extra continuation room."""
 
-    word_count = len((text or "").split())
+    word_count = spoken_words(text)
     if word_count <= 5:
         return min(configured, 0.45)
     if word_count <= 10:
@@ -99,10 +100,10 @@ def bounded_wait_secs(text: str, quick_secs: float, period_secs: float, thinking
     shown that they search for words. `period_secs` <= 0 means the quick wait for everything.
     """
 
-    cleaned = (text or "").strip()
+    cleaned = common_marks(text).strip()
     if period_secs <= 0 or cleaned.endswith(("?", "؟", "!")):
         return quick_secs
-    if len(cleaned.split()) < 2:
+    if spoken_words(cleaned) < 2:
         return quick_secs
     wait = max(quick_secs, period_secs)
     if thinking_sounds >= SLOW_SPEAKER_THINKING_SOUNDS:
@@ -258,7 +259,7 @@ class RitaBoundedTurnStopStrategy(TurnAnalyzerUserTurnStopStrategy):
         **kwargs,
     ):
         super().__init__(turn_analyzer=turn_analyzer, **kwargs)
-        #: the language being learned: French and Spanish sentences hang on their own words
+        #: the language being learned: a course language's sentences hang on their own words
         self._learning = learning
         self._bounded_secs = bounded_secs
         self._unpunctuated_secs = unpunctuated_secs
