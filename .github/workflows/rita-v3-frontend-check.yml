@@ -122,6 +122,10 @@ on:
       - "scripts/japanese-books/**"
       - "supabase/japanese-books/**"
       - "drizzle/migrations/0083_books_japanese_library.sql"
+      - "scripts/build-korean-books-sql.*"
+      - "scripts/korean-books/**"
+      - "supabase/korean-books/**"
+      - "drizzle/migrations/0089_books_korean_library.sql"
       - "scripts/build-german-medical-books-sql.*"
       - "scripts/german-medical-books/**"
       - "supabase/german-medical-books/**"
@@ -195,6 +199,7 @@ jobs:
           node --test src/lib/books-armenian.test.ts
           node --test src/lib/books-japanese.test.ts
           node --test src/lib/book-japanese.test.ts
+          node --test src/lib/books-korean.test.ts
           node --test src/lib/books-german-medical.test.ts
           node --test src/lib/books-german-vocab.test.ts
           node --test src/lib/book-store.test.ts

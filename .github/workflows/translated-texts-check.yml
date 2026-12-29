@@ -21,7 +21,7 @@ on:
       - "src/routes/admin.emith-usage.tsx"
       - "supabase/migrations/20261228170000_translated_texts.sql"
       - "supabase/tests/translated-texts/**"
-      - "drizzle/migrations/0089_translated_texts.sql"
+      - "drizzle/migrations/0090_translated_texts.sql"
       - "scripts/test-translated-texts-db.sh"
       - "scripts/check-learner-languages.mjs"
       - ".github/workflows/translated-texts-check.yml"
@@ -57,7 +57,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: The two copies of the migration are the same
-        run: cmp supabase/migrations/20261228170000_translated_texts.sql drizzle/migrations/0089_translated_texts.sql
+        run: cmp supabase/migrations/20261228170000_translated_texts.sql drizzle/migrations/0090_translated_texts.sql
       - run: bash scripts/test-translated-texts-db.sh
       - name: Rules
         run: |

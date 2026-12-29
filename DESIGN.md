@@ -1469,6 +1469,12 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   school hand whose letters look as a learner writes them, B1 and B2 in Noto Serif JP (all OFL,
   `scripts/japanese-books/fonts`, embedded). Every kanji word has its reading over it in small hiragana at
   half the size, in every level. No italic and no word cut with a hyphen: neither exists in Japanese.
+- **Korean story shelf** (`supabase/korean-books/`, 30 books, A1 to B2, the Korean twin of the ones above):
+  18 new stories by Uzywa and 12 old tales and classics told again, with covers drawn the same way
+  (`scripts/korean-books/build_covers.py`, titles in Noto Sans KR Bold). A1 and A2 are set in Gowun Batang,
+  a soft face close to Korean school books, larger than the other shelves because a syllable packs its
+  letters into one square; B1 and B2 in Noto Serif KR (all OFL, `scripts/korean-books/fonts`, embedded). Lines
+  break only at spaces, so a word is never cut. No italic: Korean has none.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers
