@@ -1,0 +1,218 @@
+@unit 42 | البيئة | The environment
+
+@words W1 | المناخ والتلوّث | Climate and pollution
+환경 | البيئة | environment | 환경을 지키는 일은 작은 습관에서 시작돼요. | حماية البيئة تبدأ من عادات صغيرة. | Protecting the environment begins with small habits. | 🌿
+기후 | المناخ | climate | 제주도는 기후가 따뜻해서 귤이 잘 자라요. | مناخ جيجو دافئ فينمو فيها اليوسفي جيدًا. | Jeju has a warm climate, so tangerines grow well there. | 🌤️
+지구 | كوكب الأرض | the Earth | 지구는 우리 모두의 집이에요. | كوكب الأرض بيتنا جميعًا. | The Earth is home to all of us. | 🌍
+온난화 | ارتفاع حرارة الأرض | global warming | 온난화 때문에 여름이 점점 길어지고 있어요. | يطول الصيف شيئًا فشيئًا بسبب ارتفاع حرارة الأرض. | Summers are getting longer and longer because of global warming. | 🌡️
+대기 오염 | تلوّث الهواء | air pollution | 큰 도시일수록 대기 오염이 심해요. | كلما كبرت المدينة اشتدّ تلوّث الهواء. | The bigger the city, the worse the air pollution. | 🏭
+미세 먼지 | الغبار الدقيق في الهواء | fine dust | 오늘은 미세 먼지가 많으니까 마스크를 쓰세요. | الغبار الدقيق كثير اليوم فالبس كمامة. | There's a lot of fine dust today, so wear a mask. | 😷
+매연 | دخان العوادم والمصانع | exhaust fumes | 오래된 버스에서 매연이 많이 나와요. | يخرج دخان كثير من الحافلات القديمة. | A lot of fumes come out of old buses. | 🚌
+가뭄 | جفاف | drought | 가뭄이 길어서 농부들이 걱정하고 있어요. | طال الجفاف والمزارعون قلقون. | The drought has gone on long and the farmers are worried. | 🏜️
+홍수 | فيضان | flood | 지난여름에 홍수로 길이 물에 잠겼어요. | غمرت المياه الطريق بسبب الفيضان في الصيف الماضي. | Last summer the road was under water because of a flood. | 🌊
+폭염 | موجة حرّ شديدة | heatwave | 폭염이 계속되면 낮에는 밖에 나가지 마세요. | إذا استمرّت موجة الحرّ فلا تخرج في النهار. | If the heatwave goes on, don't go out in the daytime. | 🥵
+오염돼요 | يتلوّث (오염되다) | become polluted (오염되다) | 쓰레기를 함부로 버리면 강이 오염돼요. | يتلوّث النهر إذا رمينا القمامة في أي مكان. | Rivers become polluted if we dump rubbish carelessly. | 🛢️
+녹아요 | يذوب (녹다) | melt (녹다) | 날씨가 따뜻해지면 눈이 녹아요. | يذوب الثلج حين يدفأ الجو. | The snow melts when the weather gets warmer. | ⛄
+* 북극의 얼음이 빠르게 {녹고} 있어요. | يذوب جليد القطب الشمالي بسرعة. | The Arctic ice is melting fast.
+* {미세 먼지}가 심한 날에는 창문을 닫아 두세요. | أبقِ النوافذ مغلقة في أيام الغبار الدقيق الشديد. | Keep the windows closed on days with a lot of fine dust.
+* 우리 마을은 작년에 {가뭄}으로 물이 부족했어요. | نقص الماء في قريتنا العام الماضي بسبب الجفاف. | Last year our village was short of water because of the drought.
+* 공장이 생긴 후에 강물이 {오염됐어요}. | تلوّث ماء النهر بعد إنشاء المصنع. | The river became polluted after the factory was built.
+* {기후}가 변하면 농사도 달라져요. | إذا تغيّر المناخ تغيّرت الزراعة أيضًا. | When the climate changes, farming changes too.
+* 이번 주에는 {폭염} 때문에 수업이 일찍 끝나요. | تنتهي الدروس مبكرًا هذا الأسبوع بسبب موجة الحرّ. | Classes finish early this week because of the heatwave.
+
+@lesson S1 | 해결 방법 찾기 | البحث عن حلّ | Looking for a solution
+intro | نسمّي المشكلة ونذكر سببها، ثم نقترح حلًّا بلطف. بهذه الخطوات نتكلم عن البيئة أو عن أي مشكلة أخرى. | We name a problem, give its cause, and then gently suggest a way out. These steps work for the environment and for any other problem.
+sum | المشكلة: 가장 큰 문제는 쓰레기예요. السبب: 때문에. الاقتراح: 걸어서 가는 건 어떨까요? | The problem: 가장 큰 문제는 쓰레기예요. The cause: 때문에. The suggestion: 걸어서 가는 건 어떨까요?
+# 가장 큰 문제는 쓰레기예요 | أكبر مشكلة هي القمامة | The biggest problem is rubbish
+rule | نسمّي المشكلة: 가장 큰 문제는 쓰레기예요. ومع صفة أو فعل: 문제는 물이 부족한 거예요. | Name the problem: 가장 큰 문제는 쓰레기예요. With a verb or adjective: 문제는 물이 부족한 거예요.
+rule | السبب: اسم + 때문에: 자동차 매연 때문에 공기가 나빠요. | The cause: noun + 때문에: 자동차 매연 때문에 공기가 나빠요.
+rule | نقول إن الأمر يزداد: 점점 -아/어지고 있어요: 점점 심해지고 있어요. | Say that it is growing: 점점 -아/어지고 있어요: 점점 심해지고 있어요.
+- 점점 심해지고 있어요. | يزداد الأمر سوءًا شيئًا فشيئًا. | It's getting worse and worse.
+- 플라스틱을 너무 많이 써요. | نستعمل بلاستيكًا أكثر من اللازم. | We use too much plastic.
+- 이대로 두면 안 돼요. | لا يجوز أن نترك الأمر هكذا. | We can't leave it like this.
+- 남의 일이 아니에요. | الأمر يعنينا نحن أيضًا. | It concerns us too.
+- 원인이 뭘까요? | ما السبب يا ترى؟ | What might be the cause?
+> 우리 동네의 가장 큰 문제는 쓰레기예요. | أكبر مشكلة في حيّنا هي القمامة. | The biggest problem in our neighbourhood is rubbish.
+> 자동차가 늘어서 공기가 점점 나빠지고 있어요. | ازدادت السيارات فالهواء يسوء شيئًا فشيئًا. | There are more cars, so the air is getting worse and worse.
+? 이 도시의 가장 큰 ___는 대기 오염이에요. | 문제 / 텀블러 / 취미 | نسمّي المشكلة: 가장 큰 문제는 …. | Naming the problem: 가장 큰 문제는 ….
+? 자동차 매연 ___ 공기가 나빠졌어요. | 때문에 / 덕분에 / 동안에 | سبب نتيجته سيئة: 때문에، لا 덕분에. | A cause with a bad result: 때문에, not 덕분에.
+? 여름이 해마다 조금씩 더 ___ 있어요. | 더워지고 / 더우고 / 더운 | تغيّر يجري الآن: -아/어지고 있다. | A change going on now: -아/어지고 있다.
+? 쓰레기를 이대로 ___ 안 돼요. 모두 함께 줄여야 해요. | 두면 / 두러 / 두지만 | «لا يجوز»: -(으)면 안 되다. | “We mustn't”: -(으)면 안 되다.
+? 비가 석 달 동안 한 번도 안 왔어요. ___ 때문에 물이 부족해요. | 가뭄 / 홍수 / 매연 | غياب المطر طويلًا: 가뭄. | A long time without rain: 가뭄.
+? 환경 문제는 남의 일이 ___. 바로 우리 일이에요. | 아니에요 / 없어요 / 못해요 | ننفي الاسم: 이/가 아니에요. | Saying what a noun is not: 이/가 아니에요.
+# 이렇게 하는 건 어떨까요? | ما رأيك أن نفعل هكذا؟ | How about doing it this way?
+rule | نقترح بلطف: -는 건 어떨까요?: 걸어서 가는 건 어떨까요? | A gentle suggestion: -는 건 어떨까요?: 걸어서 가는 건 어떨까요?
+rule | نذكر الفائدة: -(으)면 -(으)ㄹ 수 있어요: 불을 끄면 에너지를 아낄 수 있어요. | Give the benefit: -(으)면 -(으)ㄹ 수 있어요: 불을 끄면 에너지를 아낄 수 있어요.
+rule | نبدأ بخطوة صغيرة: 작은 것부터 시작해요. | Begin with a small step: 작은 것부터 시작해요.
+- 같이 방법을 찾아봐요. | لنبحث عن طريقة معًا. | Let's look for a way together.
+- 일회용 컵을 안 쓰면 돼요. | يكفي ألّا نستعمل الأكواب التي تُرمى. | We just need to stop using throwaway cups.
+- 작은 것부터 시작해요. | لنبدأ بالأشياء الصغيرة. | Let's start with small things.
+- 좋은 생각이에요. | فكرة جيدة. | That's a good idea.
+- 효과가 있을 거예요. | سيكون لذلك أثر. | It will have an effect.
+> 카페에 텀블러를 가져가는 건 어떨까요? | ما رأيك أن نأخذ أكوابنا معنا إلى المقهى؟ | How about taking our own cups to the café?
+> 가까운 곳은 걸어서 가는 게 좋겠어요. | الأفضل أن نذهب إلى الأماكن القريبة مشيًا. | It would be better to walk to places nearby.
+? 비닐봉지를 너무 많이 써요. 장바구니를 ___ 건 어떨까요? | 가져가는 / 가져가고 / 가져가서 | نقترح: -는 건 어떨까요? | Suggesting: -는 건 어떨까요?
+? 에어컨을 조금만 틀면 전기를 아낄 ___ 있어요. | 수 / 줄 / 지 | الإمكان: -(으)ㄹ 수 있다. | Being able to: -(으)ㄹ 수 있다.
+? – 차가 너무 많아서 공기가 나빠요. – 그럼 ___을 이용하는 건 어때요? | 대중교통 / 면세점 / 놀이공원 | بدل السيارة: المواصلات العامة. | Instead of the car: public transport.
+? 한 번에 다 바꿀 수는 없어요. 작은 것___ 시작해요. | 부터 / 까지 / 처럼 | نقطة البداية: 부터. | The starting point: 부터.
+? 유리병은 그냥 버리지 말고 ___. | 재활용하세요 / 지각하세요 / 졸업하세요 | الزجاج يُعاد تدويره: 재활용하다. | Glass can be recycled: 재활용하다.
+? – 이번 주말에 다 같이 해변을 청소합시다. – 좋은 ___이에요! | 생각 / 매연 / 가뭄 | نوافق على اقتراح: 좋은 생각이에요. | Agreeing to a suggestion: 좋은 생각이에요.
+
+@words W2 | الحلول والطاقة والحيوانات | Solutions, energy and animals
+재활용 | إعادة التدوير | recycling | 이 병은 재활용이 돼요. | يمكن تدوير هذه الزجاجة. | This bottle can be recycled. | ♻️
+에너지 | طاقة | energy | 불을 끄면 에너지를 아낄 수 있어요. | نوفّر الطاقة إذا أطفأنا الضوء. | We can save energy by turning off the light. | ⚡
+태양광 | ضوء الشمس (لتوليد الكهرباء) | solar power, sunlight | 우리 학교는 태양광으로 전기를 만들어요. | تولّد مدرستنا الكهرباء من ضوء الشمس. | Our school makes electricity from sunlight. | 🌞
+풍력 | طاقة الرياح | wind power | 바람이 많은 제주도에서는 풍력을 많이 이용해요. | في جيجو الكثيرة الرياح تُستعمل طاقة الرياح كثيرًا. | On windy Jeju they use a lot of wind power. | 💨
+전기차 | سيارة كهربائية | electric car | 전기차는 매연이 안 나와서 공기에 좋아요. | السيارة الكهربائية لا تُخرج دخانًا فهي أفضل للهواء. | Electric cars give off no fumes, so they are better for the air. | 🚙
+텀블러 | كوب نحمله معنا ونعيد استعماله | reusable cup | 카페에 텀블러를 가져가면 커피가 조금 싸요. | القهوة أرخص قليلًا إذا أخذت كوبك إلى المقهى. | Coffee is a little cheaper if you bring your own cup to the café. | 🥤
+장바구니 | حقيبة التسوّق | shopping bag | 시장에 갈 때 장바구니를 꼭 가져가요. | آخذ حقيبة التسوّق دائمًا حين أذهب إلى السوق. | I always take a shopping bag to the market. | 🧺
+멸종 위기 | خطر الانقراض | danger of extinction | 멸종 위기의 동물이 해마다 늘고 있어요. | تزداد كل سنة الحيوانات المهدّدة بالانقراض. | Every year more animals are in danger of extinction. | 🦏
+북극곰 | دبّ قطبي | polar bear | 북극곰은 얼음 위에서 먹이를 찾아요. | يبحث الدب القطبي عن طعامه فوق الجليد. | Polar bears look for food on the ice. | 🧊
+야생 동물 | حيوانات برّية | wild animals | 산에서 야생 동물에게 먹이를 주지 마세요. | لا تطعموا الحيوانات البرّية في الجبل. | Don't feed the wild animals on the mountain. | 🦊
+해결해요 | يحلّ (مشكلة) (해결하다) | solve (해결하다) | 우리는 문제가 생기면 함께 해결해요. | إذا ظهرت مشكلة نحلّها معًا. | When a problem comes up, we solve it together. | 🧩
+실천해요 | يطبّق عمليًا (실천하다) | put into practice (실천하다) | 누르 씨는 말한 것을 바로 실천해요. | تطبّق نور ما تقوله فورًا. | Nur puts what she says into practice right away. | ✅
+* 종이와 유리를 나눠서 {재활용}을 해요. | نفصل الورق عن الزجاج ونعيد تدويرهما. | We sort paper and glass and recycle them.
+* 여름에는 에어컨이 {에너지}를 많이 써요. | يستهلك المكيّف طاقة كثيرة في الصيف. | In summer the air conditioner uses a lot of energy.
+* 비닐봉지를 받지 않으려고 {장바구니}를 샀어요. | اشتريت حقيبة تسوّق حتى لا آخذ أكياس البلاستيك. | I bought a shopping bag so as not to take plastic bags.
+* 환경 문제를 {해결하려면} 모두의 노력이 필요해요. | حلّ مشاكل البيئة يحتاج إلى جهد الجميع. | Solving environmental problems takes everybody's effort.
+* 작은 일부터 하나씩 {실천해} 봅시다. | لنجرّب التطبيق بدءًا من الأشياء الصغيرة. | Let's try putting it into practice, one small thing at a time.
+* 숲이 없어지면 {야생 동물}도 살 수 없어요. | إذا اختفت الغابات فلن تعيش الحيوانات البرّية أيضًا. | If the forests disappear, wild animals can't live either.
+
+@lesson G1 | -(으)ㄹ지도 모르다·-(으)ㄹ 리가 없다 | ربما، ومستحيل، وأكيد | Might, can't be, must be
+intro | ثلاث درجات: ربما يحدث، لا يمكن أن يحدث، أكيد. لا نحتاج إلى كلمة إضافية لأن نهاية الفعل تقول كل شيء. | Three degrees: it might be so, it can't be so, it's certainly so. No extra word is needed: the end of the verb says it all.
+sum | ربما: 비가 올지도 몰라요. مستحيل: 그럴 리가 없어요. أكيد: 비가 온 게 틀림없어요. | Perhaps: 비가 올지도 몰라요. Impossible: 그럴 리가 없어요. Certain: 비가 온 게 틀림없어요.
+# 비가 올지도 몰라요 | ربما تمطر | It might rain
+rule | -(으)ㄹ지도 모르다 = «ربما»، شيء لا نستبعده: 늦을지도 몰라요. | -(으)ㄹ지도 모르다 = “might”, something we don't rule out: 늦을지도 몰라요.
+rule | بعد حركة -ㄹ지도، بعد حرف ساكن -을지도: 갈지도، 먹을지도. تُكتب 지도 متصلة. | After a vowel -ㄹ지도, after a consonant -을지도: 갈지도, 먹을지도. 지도 is written onto the verb.
+rule | الماضي -았/었을지도: 벌써 갔을지도 몰라요. والاسم 일지도: 사실일지도 몰라요. | The past is -았/었을지도: 벌써 갔을지도 몰라요. Nouns take 일지도: 사실일지도 몰라요.
+- 길이 막힐지도 몰라요. | ربما يكون الطريق مزدحمًا. | There might be a traffic jam.
+- 벌써 끝났을지도 몰라요. | ربما انتهى من قبل. | It might be over already.
+- 그 말이 사실일지도 몰라요. | قد يكون هذا الكلام صحيحًا. | What they say might be true.
+- 제가 틀렸을지도 몰라요. | ربما أكون مخطئًا. | I might be wrong.
+- 자리가 없을지도 몰라요. | قد لا يكون هناك مكان. | There might not be any seats.
+> 내일은 미세 먼지가 심할지도 몰라요. | قد يشتدّ الغبار الدقيق غدًا. | There might be a lot of fine dust tomorrow.
+> 북극곰은 언젠가 사라질지도 모른다. | قد تختفي الدببة القطبية يومًا ما. | Polar bears might disappear one day.
+? 하늘이 흐려요. 비가 ___ 몰라요. 우산을 가져가세요. | 올지도 / 오지도 / 와지도 | احتمال: -(으)ㄹ지도 모르다. | A possibility: -(으)ㄹ지도 모르다.
+? 그 식당은 인기가 많아서 자리가 ___ 몰라요. 전화해 보세요. | 없을지도 / 없지도 / 없는도 | بعد حرف ساكن: -을지도. | After a consonant: -을지도.
+? 카림 씨가 전화를 안 받아요. 벌써 ___ 몰라요. | 잠들었을지도 / 잠들을지도 / 잠들지도 | شيء ربما حدث: -었을지도. | Something that may already have happened: -었을지도.
+? 저기 서 있는 분이 우리 새 선생님___ 몰라요. | 일지도 / 을지도 / 할지도 | مع الاسم: 일지도. | With a noun: 일지도.
+? – 지금 출발하면 늦을까요? – 네, 길이 막혀서 ___. | 늦을지도 몰라요 / 늦은 적이 없어요 / 늦지 않을 거예요 | نعم + زحام، إذن التأخّر ممكن. | Yes + a jam, so being late is possible.
+? 이 버섯은 먹지 마세요. ___ 몰라요. | 위험할지도 / 위험하지도 / 위험해지도 | صفة بعد حركة: -ㄹ지도. | An adjective after a vowel: -ㄹ지도.
+# 그럴 리가 없어요 | لا يمكن أن يكون ذلك | That can't be
+rule | -(으)ㄹ 리가 없다 = «لا يُعقل أن»: 민수 씨가 늦을 리가 없어요. تُكتب 리 منفصلة. | -(으)ㄹ 리가 없다 = “it can't be that”: 민수 씨가 늦을 리가 없어요. 리 stands apart.
+rule | -(으)ㄴ/는 게 틀림없다 = «أكيد أن»: 비가 온 게 틀림없어요. | -(으)ㄴ/는 게 틀림없다 = “it is certain that”: 비가 온 게 틀림없어요.
+rule | والظرف 틀림없이 «بلا شك» مع المستقبل: 틀림없이 올 거예요. | The adverb 틀림없이 “without fail” goes with the future: 틀림없이 올 거예요.
+- 그럴 리가 없어요. | لا يمكن أن يكون ذلك. | That can't be.
+- 벌써 도착했을 리가 없어요. | لا يُعقل أنه وصل. | They can't have arrived already.
+- 거짓말일 리가 없어요. | لا يمكن أن يكون كذبًا. | It can't be a lie.
+- 틀림없이 성공할 거예요. | ستنجح بلا شك. | You'll succeed without a doubt.
+- 뭔가 있는 게 틀림없어요. | هناك شيء ما بالتأكيد. | There must be something.
+> 부지런한 하준 씨가 늦을 리가 없어요. | هاجون مجتهد ولا يمكن أن يتأخّر. | Hajun is so diligent that he can't be late.
+> 길이 젖은 걸 보니까 비가 온 게 틀림없어요. | الطريق مبلّل، فلا شك أنها أمطرت. | The road is wet, so it must have rained.
+? – 리나 씨가 거짓말을 했대요. – 그럴 ___가 없어요. 정말 솔직한 사람이에요. | 리 / 수 / 지 | «لا يُعقل»: -(으)ㄹ 리가 없다. | “It can't be”: -(으)ㄹ 리가 없다.
+? 8월의 사막에 눈이 이렇게 많이 올 ___. 이 사진은 가짜일 거예요. | 리가 없어요 / 때가 됐어요 / 것 같아요 | ثلج في صحراء في آب؟ لا يُعقل. | Snow in the desert in August? It can't be.
+? 문이 잠겨 있고 불도 다 꺼져 있어요. 집에 아무도 없는 ___ 틀림없어요. | 게 / 리가 / 지도 | «أكيد أن»: -는 게 틀림없다. | “It is certain that”: -는 게 틀림없다.
+? 민수 씨는 약속을 꼭 지키는 사람이에요. ___ 올 거예요. | 틀림없이 / 하마터면 / 전혀 | «بلا شك» مع المستقبل: 틀림없이. | “Without fail” with the future: 틀림없이.
+? 방금 점심을 많이 먹었으니까 벌써 배가 ___ 리가 없어요. | 고플 / 고픈 / 고프는 | قبل 리 نضع -(으)ㄹ. | Before 리 we need -(으)ㄹ.
+? 이건 제 책이 ___. 여기 제 이름이 있어요. | 틀림없어요 / 부족해요 / 심해요 | الاسم دليل، فالأمر أكيد. | The name is proof, so it's certain.
+
+@lesson G2 | -아 가다·-아 오다 | التغيّر عبر الزمن | Change through time
+intro | الفعلان «ذهب» و«جاء» يصيران ساعة: -아 가다 يمضي من الآن إلى الأمام، و -아 오다 يأتي من الماضي إلى الآن. | The verbs “go” and “come” turn into a clock: -아 가다 moves on from now, and -아 오다 comes from the past up to now.
+sum | إلى الأمام: 사라져 가요، 다 돼 가요. من الماضي إلى الآن: 지금까지 지켜 왔어요. | Forward: 사라져 가요, 다 돼 가요. From the past until now: 지금까지 지켜 왔어요.
+# 숲이 사라져 가요 | الغابات في طريقها إلى الاختفاء | The forests are disappearing
+rule | -아/어 가다: تغيّر أو عمل يمضي إلى الأمام: 숲이 사라져 가요. | -아/어 가다: a change or an action moving on: 숲이 사라져 가요.
+rule | مع 다 أو 거의: أوشك أن ينتهي: 거의 다 읽어 가요. | With 다 or 거의: nearly finished: 거의 다 읽어 가요.
+rule | مع 앞으로 نتكلم عن المستقبل: 앞으로도 지켜 갑시다. | With 앞으로 we look to the future: 앞으로도 지켜 갑시다.
+- 점점 사라져 가요. | يختفي شيئًا فشيئًا. | It is gradually disappearing.
+- 일이 거의 끝나 가요. | العمل على وشك الانتهاء. | The work is almost finished.
+- 밥이 다 돼 가요. | الأرز على وشك أن يجهز. | The rice is almost ready.
+- 아버지를 닮아 가요. | يصير أشبه بأبيه مع الوقت. | He is growing more like his father.
+- 시간이 다 돼 가요. | الوقت يوشك أن ينتهي. | Time is nearly up.
+> 제 한국어 실력이 조금씩 늘어 가요. | مستواي في الكورية يتحسّن قليلًا قليلًا. | My Korean is improving little by little.
+> 벌써 여름 방학이 다 끝나 가요. | عطلة الصيف تكاد تنتهي. | The summer holidays are nearly over already.
+? 두꺼운 책인데 이제 거의 다 ___ 가요. 열 쪽만 남았어요. | 읽어 / 읽은 / 읽는 | أوشك أن ينتهي: 다 -아/어 가다. | Nearly finished: 다 -아/어 가다.
+? 얼음이 녹아서 북극곰이 살 곳이 점점 없어져 ___. | 가요 / 봐요 / 줘요 | تغيّر يمضي إلى الأمام: -아/어 가다. | A change moving on: -아/어 가다.
+? – 저녁 준비는 아직 멀었어요? – 아니요, 거의 다 ___. | 돼 가요 / 돼 봐요 / 돼 줘요 | «يكاد يجهز»: 다 돼 가다. | “Almost ready”: 다 돼 가다.
+? 앞으로도 이 마을의 전통을 함께 지켜 ___. | 갑시다 / 왔습니다 / 봤습니다 | 앞으로 تدلّ على المستقبل: -아/어 가다. | 앞으로 points to the future: -아/어 가다.
+? 아이는 자랄수록 할아버지를 ___ 가요. | 닮아 / 닮은 / 닮을 | الفعل قبل 가다 بصيغة -아/어. | The verb before 가다 stands in -아/어.
+? 시험 시간이 다 돼 ___ 아직 두 문제나 남았어요. | 가는데 / 주는데 / 보는데 | الوقت يوشك أن ينتهي: 다 돼 가다. | Time is nearly up: 다 돼 가다.
+# 오래 지켜 왔어요 | حافظنا عليه زمنًا طويلًا | We have kept it up for long
+rule | -아/어 오다: من الماضي حتى الآن، غالبًا مع 지금까지 أو 동안: 10년 동안 해 왔어요. | -아/어 오다: from the past until now, often with 지금까지 or 동안: 10년 동안 해 왔어요.
+rule | قارن: 지금까지 잘해 왔어요. 앞으로도 잘해 갈 거예요. | Compare: 지금까지 잘해 왔어요. 앞으로도 잘해 갈 거예요.
+rule | ويُقال لما يقترب منّا: 날이 밝아 와요 (يطلع الصباح). | It is also said of what draws near to us: 날이 밝아 와요 (day is breaking).
+- 지금까지 잘해 왔어요. | أحسنت العمل حتى الآن. | You've done well so far.
+- 이 일을 오래 해 왔어요. | أعمل في هذا منذ زمن طويل. | I've been doing this work for a long time.
+- 10년 동안 모아 왔어요. | أجمعها منذ عشر سنوات. | I've been collecting them for ten years.
+- 옛날부터 전해 오는 이야기 | حكاية تُروى منذ القديم | a story handed down from old times
+- 날이 밝아 와요. | يطلع الصباح. | Day is breaking.
+> 마을 사람들은 이 숲을 함께 지켜 왔어요. | حافظ أهل القرية معًا على هذه الغابة حتى الآن. | The villagers have looked after this forest together until today.
+> 저는 5년 동안 한국어를 공부해 왔어요. | أدرس الكورية منذ خمس سنوات. | I have been studying Korean for five years.
+? 할머니는 40년 동안 이 가게를 해 ___. | 오셨어요 / 가실 거예요 / 보세요 | من الماضي حتى الآن: -아/어 오다. | From the past until now: -아/어 오다.
+? 지금까지 잘해 왔으니까 앞으로도 잘해 ___ 거예요. | 갈 / 온 / 간 | 앞으로 = المستقبل: -아/어 갈 거예요. | 앞으로 = the future: -아/어 갈 거예요.
+? 새벽 5시예요. 창밖이 조금씩 밝아 ___. | 와요 / 놓아요 / 버려요 | الصباح يقترب منّا: 밝아 오다. | The morning comes towards us: 밝아 오다.
+? 이것은 옛날부터 전해 ___ 이야기예요. | 오는 / 보는 / 두는 | وصلت إلينا من الماضي: 전해 오다. | It has come down to us: 전해 오다.
+? 카림 씨는 열 살 때부터 지금___ 우표를 모아 왔어요. | 까지 / 부터 / 에서 | نهاية المدة: 지금까지. | The end of the period: 지금까지.
+? 그 단체는 20년 동안 바다거북을 ___ 왔어요. | 보호해 / 보호한 / 보호할 | الفعل قبل 오다 بصيغة -아/어. | The verb before 오다 stands in -아/어.
+
+@lesson R1 | 오래된 카메라 10: 폭풍우의 밤 | الكاميرا القديمة 10: ليلة العاصفة | The old camera 10: The stormy night
+intro | عرف كريم وسورا أن يونهي تشاجرت مع صديق مقرّب ثم رحلت على سفينة. لكن الغيوم السوداء وصلت إلى بارامهانغ. | Karim and Sora learned that Yunhui quarrelled with a close friend and left on a ship. But now the black clouds have reached Baramhang.
+sum | دخل الماء المتجر، لكن الجيران أنقذوا الصور. ومن كان الرجل صاحب المصباح؟ تعلّمنا الجذور 환 و 경 و 오 و 재. | Water came into the shop, but the neighbours saved the photos. And who was the man with the lamp? We learned the roots 환, 경, 오 and 재.
+# 물이 들어온 가게 | الماء في المتجر | Water in the shop
+rule | لاحظ أفعال العاصفة: 쏟아지다، 들어오다، 잠기다. | Notice the verbs of the storm: 쏟아지다, 들어오다, 잠기다.
+- 쏟아지다 | ينهمر | to pour down
+- 양동이 | دلو | bucket
+- 젖다 | يبتلّ | to get wet
+- 등불 | مصباح، فانوس | lamp, lantern
+> 밤이 되자 비가 쏟아졌다. 바닷물이 골목까지 올라와서 카림의 가게 안으로 들어왔다. | حلّ الليل فانهمر المطر، وصعد ماء البحر إلى الزقاق ودخل متجر كريم. | Night fell and the rain poured down. The sea rose up the lane and into Karim's shop.
+> 카림은 카메라를 높은 선반에 올렸다. 그런데 사진 상자가 물에 떠서 문 쪽으로 흘러갔다. | رفع كريم الكاميرا إلى رفّ عالٍ، لكن صندوق الصور طفا نحو الباب. | Karim put the camera on a high shelf. But the box of photos floated off to the door.
+> 그때 강 아주머니와 이웃들이 양동이를 들고 뛰어왔다. “혼자서는 안 돼요! 같이 합시다!” | عندها جاءت السيدة كانغ والجيران يركضون بالدلاء: «لن تقدر وحدك! لنعمل معًا!» | Then Mrs Kang and the neighbours ran up with buckets. “Not alone! Together!”
+> 모두 두 시간 동안 물을 퍼냈다. 소라는 젖은 책과 부품을 위층으로 옮겼다. | ظلّ الجميع يخرجون الماء ساعتين، ونقلت سورا الكتب والقطع المبتلّة إلى الطابق العلوي. | For two hours they bailed out water. Sora carried the wet books and parts upstairs.
+> 그런데 사진 상자가 보이지 않았다. “바다로 떠내려갔을지도 몰라요.” 카림의 목소리가 떨렸다. | لكن صندوق الصور لم يظهر. قال كريم بصوت مرتجف: «ربما جرفه الماء إلى البحر». | But the box was gone. “It may have drifted out to sea.” Karim's voice shook.
+> 그 순간 등불을 든 노인이 들어왔다. 그는 상자를 말없이 내려놓고 빗속으로 사라졌다. 문 씨였다. | في تلك اللحظة دخل عجوز يحمل فانوسًا، فوضع الصندوق بصمت واختفى في المطر. كان السيد مون. | Just then an old man came in with a lamp, put the box down and vanished. It was Mr Mun.
+? 바닷물이 ___ 안으로 들어왔다. | 카림의 가게 / 도서관 / 등대 | في النص: 카림의 가게 안으로 들어왔다. | In the text: 카림의 가게 안으로 들어왔다.
+? 카림은 카메라를 ___에 올렸다. | 높은 선반 / 책상 / 배 | في النص: 카메라를 높은 선반에 올렸다. | In the text: 카메라를 높은 선반에 올렸다.
+? 이웃들은 ___를 들고 도와주러 왔다. | 양동이 / 카메라 / 지도 | في النص: 양동이를 들고 뛰어왔다. | In the text: 양동이를 들고 뛰어왔다.
+? 소라는 젖은 책을 ___ 옮겼다. | 위층으로 / 시장으로 / 항구로 | في النص: 위층으로 옮겼다. | In the text: 위층으로 옮겼다.
+? 카림은 사진 상자가 ___ 걱정했다. | 바다로 떠내려갔을까 봐 / 너무 무거울까 봐 / 너무 비쌀까 봐 | في النص: 바다로 떠내려갔을지도 몰라요. | In the text: 바다로 떠내려갔을지도 몰라요.
+? 상자를 가지고 온 사람은 ___였다. | 문 씨 / 강 아주머니 / 소라 | في النص: 문 씨였다. | In the text: 문 씨였다.
+# 말의 뿌리: 환·경·오·재 | جذور الكلمات | Word roots
+rule | 환 = إحاطة ودوران، 경 = حدود المكان: 환경 = ما يحيط بنا. | 환 = going round, 경 = bounds of a place: 환경 is what lies around us.
+rule | 재 قبل الكلمة = «من جديد»: 재활용 إعادة الاستعمال، 재발급 إصدار جديد. | 재 before a word = “again”: 재활용 is recycling, 재발급 a new issue.
+= 환 | إحاطة ودوران: 환경، 순환 | going round: 환경, 순환
+= 경 | حدود المكان: 환경، 국경 | bounds of a place: 환경, 국경
+= 오 | وسخ: 오염، 오물 | dirt: 오염, 오물
+= 재 | من جديد: 재활용، 재시험 | again: 재활용, 재시험
+- 국경 | حدود الدولة | border of a country
+- 오염 | تلوّث | pollution
+- 재시험 | امتحان إعادة | resit exam
+- 순환 버스 | حافلة تدور في خط دائري | circular bus
+> 두 나라의 국경에는 높은 산이 있어요. | على حدود البلدين جبال عالية. | There are high mountains on the border between the two countries.
+> 시험에 떨어진 학생은 재시험을 봐야 해요. | على الطالب الراسب أن يعيد الامتحان. | Students who fail have to take the exam again.
+? 기차를 타고 ___을 넘어서 이웃 나라에 갔어요. | 국경 / 오염 / 재시험 | الخط بين بلدين: 국경. | The line between two countries: 국경.
+? “재활용”의 “재”는 “___”라는 뜻이에요. | 다시 / 먼저 / 조금 | 재 = من جديد. | 재 = again.
+? 공장의 물 때문에 강의 ___이 심해졌어요. | 오염 / 국경 / 환경 | ماء المصنع يلوّث النهر: 오염. | The factory's water pollutes the river: 오염.
+? 공부를 안 해서 시험을 못 봤어요. 다음 주에 ___을 봐야 해요. | 재시험 / 재활용 / 순환 | امتحان من جديد: 재시험. | An exam once more: 재시험.
+? 우리 주위에 있는 물, 공기, 땅을 모두 ___이라고 해요. | 환경 / 국경 / 오염 | ما يحيط بنا: 환경. | What lies around us: 환경.
+? “오염”과 “오물”에 모두 있는 글자는 “___”예요. | 오 / 염 / 물 | الجذر المشترك 오 = وسخ. | The shared root is 오, dirt.
+
+@lesson Q1 | 42과 복습 | مراجعة الوحدة 42 | Review: unit 42
+intro | مراجعة المناخ والتلوّث والحلول، ودرجات اليقين الثلاث، والتغيّر عبر الزمن مع -아 가다 و -아 오다. | Review of climate, pollution and solutions, the three degrees of certainty, and change through time with -아 가다 and -아 오다.
+sum | راجعنا الوحدة 42. التالي: المجتمع والتضامن، وكيف نطلب ونساعد بأدب. | Unit 42 reviewed. Next: society and solidarity, and how to ask and help politely.
+words
+# 지구를 지켜 가요 | نواصل حماية الأرض | Let's go on protecting the Earth
+rule | ربما: -(으)ㄹ지도 모르다. مستحيل: -(으)ㄹ 리가 없다. أكيد: -는 게 틀림없다. | Perhaps: -(으)ㄹ지도 모르다. Impossible: -(으)ㄹ 리가 없다. Certain: -는 게 틀림없다.
+rule | حتى الآن: -아/어 왔어요. من الآن: -아/어 갈 거예요. | Until now: -아/어 왔어요. From now on: -아/어 갈 거예요.
+- 이대로 두면 안 돼요. | لا يجوز أن نترك الأمر هكذا. | We can't leave it like this.
+- 그럴 리가 없어요. | لا يمكن أن يكون ذلك. | That can't be.
+- 거의 다 돼 가요. | يكاد ينتهي. | It's almost done.
+- 작은 것부터 시작해요. | لنبدأ بالأشياء الصغيرة. | Let's start with small things.
+> 빙하가 다 녹으면 바다가 높아질지도 몰라요. | إذا ذاب الجليد كله فقد يرتفع البحر. | If all the glaciers melt, the sea might rise.
+> 우리는 지금까지 이 강을 깨끗하게 지켜 왔어요. | حافظنا على هذا النهر نظيفًا حتى الآن. | We have kept this river clean until now.
+? 기온이 38도가 넘는 ___이 일주일째 계속되고 있어요. | 폭염 / 가을 / 재활용 | حرّ شديد مستمر: 폭염. | Great heat that goes on: 폭염.
+? 이 동물은 전 세계에 백 마리밖에 없어요. ___예요. | 멸종 위기 / 장바구니 / 미세 먼지 | يكاد ينقرض: 멸종 위기. | Almost extinct: 멸종 위기.
+? 전화를 안 받네요. 지금 회의 중___ 몰라요. | 일지도 / 을지도 / 하지도 | مع الاسم: 일지도 모르다. | With a noun: 일지도 모르다.
+? 제가 직접 문을 잠갔어요. 문이 열려 있을 ___가 없어요. | 리 / 수 / 지도 | «لا يُعقل»: -(으)ㄹ 리가 없다. | “It can't be”: -(으)ㄹ 리가 없다.
+? 이 회사는 30년 동안 좋은 제품을 만들어 ___. | 왔어요 / 갈까요 / 보세요 | من الماضي حتى الآن: -아/어 오다. | From the past until now: -아/어 오다.
+? 공사가 거의 다 끝나 ___. 다음 주면 새 집에 들어갈 수 있어요. | 가요 / 봐요 / 줘요 | أوشك أن ينتهي: 다 -아/어 가다. | Nearly finished: 다 -아/어 가다.
+? 바람으로 전기를 만드는 것을 ___ 발전이라고 해요. | 풍력 / 태양광 / 매연 | كهرباء من الريح: 풍력. | Electricity from wind: 풍력.
+? 말만 하지 말고 오늘부터 ___. | 실천합시다 / 오염됩시다 / 녹읍시다 | من الكلام إلى الفعل: 실천하다. | From words to deeds: 실천하다.

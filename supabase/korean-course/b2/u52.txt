@@ -1,0 +1,213 @@
+@unit 52 | الندم والاختيارات | Regrets and choices
+
+@words W1 | القرارات والقدر | Decisions and fate
+선택 | اختيار | choice | 이번 선택은 제 인생을 바꿨어요. | غيّر هذا الاختيار حياتي. | This choice changed my life. | 🔘
+결정 | قرار | decision | 중요한 결정은 천천히 하세요. | خذ قراراتك المهمة على مهل. | Take your time over important decisions. | ✅
+갈림길 | مفترق طرق | crossroads, fork in the road | 졸업 후에 저는 갈림길에 섰어요. | بعد التخرج وقفت عند مفترق طرق. | After graduating I stood at a crossroads. | 🛤️
+운명 | قدر، مصير | fate, destiny | 두 사람은 이 만남이 운명이라고 믿어요. | يؤمن الاثنان بأن هذا اللقاء قدر. | The two of them believe that this meeting was fate. | 🌠
+우연 | صدفة | chance, coincidence | 그것은 우연이 아니라 노력의 결과예요. | ليس ذلك صدفة بل نتيجة جهد. | That is not chance but the result of effort. | 🎲
+고민 | حيرة، همّ يشغل البال | worry, something one is torn over | 요즘 진로에 대한 고민이 많아요. | تشغلني كثيرًا هذه الأيام حيرتي بشأن مستقبلي المهني. | I'm worrying a lot these days about my career. | 💭
+직감 | حدس | intuition, gut feeling | 저는 중요한 순간에 직감을 믿어요. | أثق بحدسي في اللحظات المهمة. | I trust my intuition at important moments. | 🔮
+결단력 | حزم، قدرة على الحسم | decisiveness | 우리 어머니는 결단력이 있으세요. | أمي حازمة في قراراتها. | My mother is a decisive person. | 💪
+신중해요 | حذر، متأنٍّ (신중하다) | careful, prudent (신중하다) | 민수 씨는 돈 문제에 아주 신중해요. | مينسو متأنٍّ جدًا في أمور المال. | Minsu is very careful about money matters. | 🐢
+좌우해요 | يتحكّم في، يحدّد (좌우하다) | determine, decide the course of (좌우하다) | 작은 습관이 건강을 좌우해요. | العادات الصغيرة تحدّد صحتنا. | Small habits determine our health. | 🎚️
+감수해요 | يتحمّل راضيًا (감수하다) | put up with, accept (감수하다) | 꿈을 위해서 어려움을 감수해요. | أتحمّل الصعوبات من أجل حلمي. | I accept hardship for the sake of my dream. | 🧗
+되돌려요 | يعيد إلى الوراء (되돌리다) | turn back, undo (되돌리다) | 잘못 고친 문장을 처음으로 되돌려요. | أعيد الجملة التي عدّلتها خطأً إلى أصلها. | I turn the wrongly corrected sentence back to the original. | ⏪
+* 둘 중에서 {선택}을 해야 해서 힘들었어요. | كان عليّ أن أختار بين اثنين، وكان ذلك صعبًا. | It was hard because I had to choose between the two.
+* {우연히} 옛날 친구를 기차에서 만났어요. | التقيت صديقًا قديمًا في القطار بالصدفة. | I met an old friend on the train by chance.
+* 이미 {결정}을 내렸으니까 걱정하지 마세요. | لقد اتخذت القرار، فلا تقلق. | I've already made the decision, so don't worry.
+* 저는 밤새 {고민하다가} 유학을 가기로 했어요. | فكرت طوال الليل ثم قررت أن أدرس في الخارج. | After agonising all night I decided to study abroad.
+* 첫인상이 면접의 결과를 {좌우할} 수 있어요. | قد يحدّد الانطباع الأول نتيجة المقابلة. | The first impression can decide the outcome of an interview.
+* 말은 한 번 하면 {되돌릴} 수 없어요. | الكلمة إذا قيلت لا يمكن استردادها. | Once spoken, words can't be taken back.
+
+@lesson S1 | 그때 그랬더라면 | لو أنني فعلت ذلك وقتها | If only I had back then
+intro | نتحدث عن مفترق طرق في حياتنا: ماذا اخترنا؟ وماذا كان سيحدث لو اخترنا غيره؟ ونواسي صديقًا نادمًا. | We talk about a crossroads in our lives: what did we choose, and what would have happened otherwise? And we comfort a friend who has regrets.
+sum | نتخيّل ماضيًا آخر: 그때 갔더라면 달라졌을 거예요. ونواسي: 이미 지난 일이에요. | Imagine another past: 그때 갔더라면 달라졌을 거예요. Comfort someone: 이미 지난 일이에요.
+# 그때 갔더라면 | لو ذهبت وقتها | If I had gone then
+rule | -았/었더라면 = لو أن شيئًا حدث في الماضي، لكنه لم يحدث: 일찍 갔더라면. | -았/었더라면 = if something had happened, though it didn't: 일찍 갔더라면.
+rule | والنتيجة المتخيّلة: -았/었을 거예요 أو -았/었을 텐데요. | The imagined result takes -았/었을 거예요 or -았/었을 텐데요.
+rule | في الكلام اليومي نقول أيضًا -았/었으면: 버스를 탔으면 안 늦었을 거예요. | In everyday speech -았/었으면 also works: 버스를 탔으면 안 늦었을 거예요.
+- 조금만 일찍 갔더라면 | لو ذهبت أبكر قليلًا | if I had gone just a little earlier
+- 기차를 놓치지 않았을 거예요. | لما فاتني القطار. | I wouldn't have missed the train.
+- 그때 알았더라면 좋았을 텐데요. | ليتني عرفت ذلك وقتها. | It would have been good to know then.
+- 다른 길을 선택했더라면 | لو اخترت طريقًا آخر | if I had chosen another path
+> 지도를 봤더라면 길을 잃지 않았을 거예요. | لو نظرت إلى الخريطة لما ضللت الطريق. | If I had looked at the map, I wouldn't have got lost.
+> 그때 한국에 왔더라면 인생이 달라졌을 거예요. | لو جئت إلى كوريا وقتها لتغيّرت حياتي. | If I had come to Korea then, my life would have been different.
+? 우산을 ___ 비를 맞지 않았을 거예요. | 가져왔더라면 / 가져오더라면 / 가져왔더니 | تخيّل ماضٍ لم يحدث: -았/었더라면. | Imagining a past that didn't happen: -았/었더라면.
+? 조금만 일찍 출발했더라면 기차를 ___. | 탔을 거예요 / 탈 거예요 / 타요 | نتيجة متخيّلة في الماضي: -았/었을 거예요. | An imagined result in the past: -았/었을 거예요.
+? “그날 못 만났더라면 친구가 되지 않았을 거예요.” 두 사람은 그날 ___. | 만났다 / 못 만났다 / 만날 것이다 | «لو لم نلتقِ» تعني أننا التقينا. | “If we hadn't met” means that they did meet.
+? 미리 연습했더라면 더 잘했을 ___요. | 텐데 / 뿐 / 정도 | تمنٍّ مع أسف: -았/었을 텐데요. | A wish with regret: -았/었을 텐데요.
+? 그 소식을 일찍 ___ 저도 갔을 거예요. | 들었으면 / 들으면 / 들었지만 | خيال عن الماضي في الكلام اليومي: -았/었으면. | Imagining the past in everyday speech: -았/었으면.
+? 전공을 바꾸지 않았___ 지금 의사가 됐을 거예요. | 더라면 / 더니 / 던 | -았/었더라면 تصف ما لم يحدث. | -았/었더라면 tells what did not happen.
+# 이미 지난 일이에요 | ما مضى قد مضى | It's all in the past
+rule | نواسي من يندم: 너무 자책하지 마세요. 이미 지난 일이에요. | Comfort someone who has regrets: 너무 자책하지 마세요. 이미 지난 일이에요.
+rule | نذكّره بأنه بذل جهده: 그때는 그게 최선이었어요. | Remind them that they did what they could: 그때는 그게 최선이었어요.
+rule | ونفتح بابًا جديدًا: 지금이라도 늦지 않았어요. | Then open a new door: 지금이라도 늦지 않았어요.
+- 이미 지난 일이에요. | ما مضى قد مضى. | It's in the past now.
+- 그때는 그게 최선이었어요. | كان ذلك أفضل ما يمكنك وقتها. | It was the best you could do then.
+- 지금이라도 늦지 않았어요. | لم يفت الأوان بعد. | It's still not too late.
+- 누구나 실수할 수 있어요. | كل إنسان قد يخطئ. | Anyone can make a mistake.
+- 다음에는 잘될 거예요. | ستنجح في المرة القادمة. | It'll go well next time.
+> 너무 걱정하지 마세요. 누구나 실수할 수 있어요. | لا تقلق كثيرًا. كل إنسان قد يخطئ. | Don't worry too much. Anyone can make a mistake.
+> 지금이라도 전화해 보는 게 어때요? | ما رأيك أن تتصل به ولو الآن؟ | How about calling even now?
+? – 그때 왜 그렇게 말했을까요? – 이미 ___ 일이에요. 잊으세요. | 지난 / 지날 / 지나는 | أمر مضى: 지난 일. | Something past: 지난 일.
+? 지금___ 늦지 않았어요. 다시 시작해 보세요. | 이라도 / 조차 / 은커녕 | «ولو الآن»: 지금이라도. | “Even now”: 지금이라도.
+? 그때는 아무도 몰랐어요. 그게 ___이었어요. | 최선 / 최악 / 고집 | أفضل ما يمكن: 최선. | The best one could do: 최선.
+? 너무 자책하지 ___. 하준 씨 잘못이 아니에요. | 마세요 / 않으세요 / 못하세요 | نهي بلطف: -지 마세요. | Telling someone gently not to: -지 마세요.
+? 이번에는 떨어졌지만 다음에는 꼭 ___ 거예요. | 붙을 / 붙은 / 떨어질 | مواساة: ستنجح في المرة القادمة. | Comforting: you will pass next time.
+? ___ 실수할 수 있어요. 저도 그랬어요. | 누구나 / 아무도 / 누가 | «كل إنسان»: 누구나. و 아무도 تحتاج نفيًا. | “Anyone”: 누구나. 아무도 needs a negative.
+
+@words W2 | الندم والفرصة الثانية | Regret and second chances
+후회해요 | يندم (후회하다) | regret (후회하다) | 저는 그날 한 말을 지금도 후회해요. | ما زلت أندم على ما قلته ذلك اليوم. | I still regret what I said that day. | 😔
+미련 | تعلّق بما فات | lingering attachment | 그 일에는 이제 미련이 없어요. | لم أعد متعلقًا بذلك العمل. | I have no lingering attachment to that job now. | 🎐
+아쉬워요 | مؤسف، يترك حسرة خفيفة (아쉽다) | be a pity, leave one wanting more (아쉽다) | 여행이 벌써 끝나서 아쉬워요. | من المؤسف أن الرحلة انتهت بسرعة. | It's a pity the trip is over already. | 🥺
+잘못 | خطأ، ذنب | fault, wrong | 이번 일은 제 잘못이에요. | ما حدث هذه المرة خطئي أنا. | This time it is my fault. | 🙇
+반성해요 | يراجع نفسه ويعترف بتقصيره (반성하다) | reflect on one's faults (반성하다) | 칼리드 씨는 자기 행동을 반성해요. | يراجع خالد نفسه على تصرفه. | Khalid is reflecting on what he did wrong. | 🪞
+깨달아요 | يدرك (깨닫다) | realise (깨닫다) | 우리는 나중에 가족의 소중함을 깨달아요. | ندرك قيمة العائلة فيما بعد. | We realise later how precious family is. | 💡
+만회해요 | يعوّض ما فات (만회하다) | make up for, recover (만회하다) | 한국 팀이 후반전에 점수를 만회해요. | يعوّض الفريق الكوري النقاط في الشوط الثاني. | The Korean team makes up the points in the second half. | 📈
+재도전 | محاولة ثانية | another attempt | 이번이 마지막 재도전이에요. | هذه آخر محاولة جديدة لي. | This is my last new attempt. | 🔁
+교훈 | عبرة، درس مستفاد | lesson, moral | 실패에서 큰 교훈을 얻었어요. | تعلمت من الفشل درسًا كبيرًا. | I learned a great lesson from failure. | 📜
+시행착오 | محاولة وخطأ | trial and error | 많은 시행착오 끝에 성공했어요. | نجحت بعد محاولات وأخطاء كثيرة. | I succeeded after much trial and error. | 🧪
+뒤늦게 | متأخرًا، بعد فوات الوقت | belatedly | 저는 뒤늦게 피아노를 시작했어요. | بدأت تعلّم البيانو متأخرًا. | I took up the piano late in life. | ⌛
+자책해요 | يلوم نفسه (자책하다) | blame oneself (자책하다) | 수비수가 경기에서 진 뒤에 자책해요. | يلوم المدافع نفسه بعد خسارة المباراة. | The defender blames himself after losing the match. | 😞
+* 공부를 안 한 것을 많이 {후회했어요}. | ندمت كثيرًا لأنني لم أدرس. | I deeply regretted not having studied.
+* {시행착오}를 겪으면서 조금씩 배우고 있어요. | أتعلّم شيئًا فشيئًا من المحاولة والخطأ. | I'm learning little by little through trial and error.
+* 저는 {뒤늦게} 그 말의 뜻을 이해했어요. | فهمت معنى ذلك الكلام متأخرًا. | I understood the meaning of those words too late.
+* 이 이야기에는 중요한 {교훈}이 담겨 있어요. | في هذه القصة عبرة مهمة. | There is an important lesson in this story.
+* 마지막 문제를 틀려서 정말 {아쉬웠어요}. | كان مؤسفًا حقًا أنني أخطأت في السؤال الأخير. | It was a real pity that I got the last question wrong.
+* 친구가 떠난 후에 제 {잘못}을 깨달았어요. | أدركت خطئي بعد أن رحل صديقي. | I realised my mistake after my friend had left.
+
+@lesson G1 | -(으)ㄹ걸 그랬다·-았/었어야 했다 | «ليتني فعلت» و«كان يجب أن» | “I wish I had”, “I should have”
+intro | للندم في الكورية صيغتان: واحدة نقولها لأنفسنا بحسرة خفيفة، وأخرى تقول إن الواجب لم يُنفّذ. | Korean has two ways of regretting: one we say to ourselves with a light sigh, the other says that something necessary was left undone.
+sum | حسرة: 일찍 올걸 그랬어요. وواجب فات: 미리 예약했어야 했어요. والنهي: -지 말걸، -지 말았어야 했다. | A sigh: 일찍 올걸 그랬어요. A missed duty: 미리 예약했어야 했어요. For “not”: -지 말걸, -지 말았어야 했다.
+# -(으)ㄹ걸 그랬다 | ليتني فعلت | I wish I had
+rule | فعل + (으)ㄹ걸 그랬어요 = ليتني فعلت: 우산을 가져올걸 그랬어요. | Verb + (으)ㄹ걸 그랬어요 = I wish I had: 우산을 가져올걸 그랬어요.
+rule | للندم على فعل حدث: -지 말걸 그랬어요 = ليتني لم أفعل: 말하지 말걸 그랬어요. | For something you did do: -지 말걸 그랬어요: 말하지 말걸 그랬어요 = I wish I hadn't said it.
+rule | عن أفعالنا نحن فقط. ومع النفس نكتفي بـ -(으)ㄹ걸: 더 잘걸… | Only for what we did or didn't do ourselves. Alone we just say -(으)ㄹ걸: 더 잘걸…
+- 우산을 가져올걸 그랬어요. | ليتني أحضرت المظلة. | I wish I had brought an umbrella.
+- 조금 더 기다릴걸 그랬어요. | ليتني انتظرت قليلًا. | I wish I had waited a bit longer.
+- 말하지 말걸 그랬어요. | ليتني لم أقل ذلك. | I wish I hadn't said it.
+- 택시를 탈걸… | ليتني ركبت تاكسي… | I should have taken a taxi…
+> 이렇게 추울 줄 알았으면 코트를 입을걸 그랬어요. | لو عرفت أن الجو بارد هكذا للبست معطفي. | Had I known it was so cold, I'd have worn my coat.
+> 그 신발을 사지 말걸 그랬어요. | ليتني لم أشترِ ذلك الحذاء. | I wish I hadn't bought those shoes.
+? 배가 너무 고파요. 아침을 ___ 그랬어요. | 먹을걸 / 먹은걸 / 먹는걸 | ندم على ما لم نفعل: -(으)ㄹ걸 그랬다. | Regret at what we didn't do: -(으)ㄹ걸 그랬다.
+? 배가 아파요. 아이스크림을 많이 먹지 ___ 그랬어요. | 말걸 / 않을걸 / 못할걸 | ندم على ما فعلنا: -지 말걸 그랬다. | Regret at what we did: -지 말걸 그랬다.
+? 표가 다 팔렸네요. 어제 ___ 그랬어요. | 예매할걸 / 예매하지 말걸 / 예매한걸 | لم نحجز أمس فندمنا: 예매할걸. | We didn't book yesterday, hence the regret: 예매할걸.
+? 길이 많이 막히네요. 지하철을 ___ 그랬어요. | 탈걸 / 타지 말걸 / 탄걸 | الأفضل كان المترو: 탈걸. | The metro would have been better: 탈걸.
+? 친구가 화났어요. 그런 농담은 하지 ___ 그랬어요. | 말걸 / 말게 / 말고 | -지 말걸 그랬다 = ليتني لم أفعل. | -지 말걸 그랬다 = I wish I hadn't.
+? 음악 소리가 정말 좋아요. 더 앞자리에 앉___ 그랬어요. | 을걸 / 걸 / 은걸 | بعد حرف ساكن: 을걸. | After a consonant: 을걸.
+# -았/었어야 했다 | كان يجب أن | Should have
+rule | فعل بصيغة الماضي + 어야 했다: 가다 ← 갔어야 했다 = كان يجب أن أذهب ولم أذهب. | Past stem + 어야 했다: 가다 → 갔어야 했다 = I should have gone, but didn't.
+rule | والنفي: -지 말았어야 했다: 그 말을 하지 말았어야 했다. | The negative: -지 말았어야 했다: 그 말을 하지 말았어야 했다.
+rule | تصلح لنا ولغيرنا، وهي أقوى من -(으)ㄹ걸 그랬다. | It works for others as well as for us, and is stronger than -(으)ㄹ걸 그랬다.
+- 미리 말했어야 했어요. | كان يجب أن أخبرك مسبقًا. | I should have told you beforehand.
+- 더 조심했어야 했어요. | كان يجب أن أكون أكثر حذرًا. | I should have been more careful.
+- 의사 말을 들었어야 했어요. | كان يجب أن أسمع كلام الطبيب. | I should have listened to the doctor.
+- 화를 내지 말았어야 했어요. | كان يجب ألا أغضب. | I shouldn't have got angry.
+> 우리는 표를 미리 예매했어야 했어요. | كان يجب أن نحجز التذاكر مسبقًا. | We should have booked the tickets in advance.
+> 그 회사는 문제를 숨기지 말았어야 했다. | كان يجب على تلك الشركة ألا تخفي المشكلة. | That company should not have hidden the problem.
+? 비행기를 놓쳤어요. 더 일찍 ___ 했어요. | 출발했어야 / 출발해서 / 출발하면 | واجب فات: -았/었어야 했다. | Something necessary left undone: -았/었어야 했다.
+? 계약서를 꼼꼼히 ___ 했는데 그냥 서명했어요. | 읽었어야 / 읽었어도 / 읽으려면 | كان يجب ولم أفعل: 읽었어야 했는데. | I should have but didn't: 읽었어야 했는데.
+? 그 비밀을 말하지 ___ 했어요. 정말 미안해요. | 말았어야 / 않아서 / 못했으면 | النفي: -지 말았어야 했다. | The negative: -지 말았어야 했다.
+? 라나 씨는 다친 다리로 뛰___ 했어요. 지금은 걷지도 못해요. | 지 말았어야 / 었어야 / 기 전에 | الركض كان خطأ: 뛰지 말았어야 했다. | Running was the mistake: 뛰지 말았어야 했다.
+? 어제가 어머니 생신이었는데 잊어버렸어요. 전화를 ___ 했어요. | 드렸어야 / 드려도 / 드리지 말았어야 | نسيت الاتصال وكان واجبًا: 드렸어야 했다. | The call was due but forgotten: 드렸어야 했다.
+? 시험 전에 더 많이 ___ 했어요. 점수가 너무 낮아요. | 공부했어야 / 공부하지 말았어야 / 공부하면서 | العلامة منخفضة، فكان يجب أن أدرس أكثر. | The mark is low, so more study was needed.
+
+@lesson G2 | -(으)ㄹ 수밖에 없다·-지 않을 수 없다 | لا خيار آخر | No other choice
+intro | أحيانًا لا نختار، بل تختار لنا الظروف. نتعلّم كيف نقول «لا مفرّ من» و«لا أملك إلا أن». | Sometimes we don't choose: circumstances do. We learn to say “there is nothing for it but to” and “I can't help doing”.
+sum | لا خيار: 기다릴 수밖에 없었다. ولا أستطيع ألا أفعل: 웃지 않을 수 없었다. | No option: 기다릴 수밖에 없었다. I couldn't help it: 웃지 않을 수 없었다.
+# -(으)ㄹ 수밖에 없다 | لا خيار إلا أن | Have no choice but to
+rule | 수 (طريقة) + 밖에 (إلا) + 없다 = لا طريقة إلا هذه: 걸어갈 수밖에 없다. | 수 (a way) + 밖에 (except) + 없다 = no way except this: 걸어갈 수밖에 없다.
+rule | نكتب 수밖에 كلمة واحدة، وقبلها فراغ: 갈 수밖에 없다. | 수밖에 is one word with a space before it: 갈 수밖에 없다.
+rule | ومع الصفات = من الطبيعي أن: 매일 연습하니까 잘할 수밖에 없다. | It can also mean “is bound to”: 매일 연습하니까 잘할 수밖에 없다.
+- 기다릴 수밖에 없어요. | لا خيار إلا الانتظار. | There's nothing to do but wait.
+- 걸어갈 수밖에 없었어요. | لم يكن أمامي إلا أن أمشي. | I had no choice but to walk.
+- 포기할 수밖에 없었어요. | اضطررت إلى التخلّي عن الأمر. | I had to give up.
+- 비쌀 수밖에 없어요. | من الطبيعي أن يكون غاليًا. | It's bound to be expensive.
+> 버스가 끊겨서 택시를 탈 수밖에 없었어요. | انتهت الباصات فاضطررت إلى ركوب تاكسي. | The buses had stopped, so I had to take a taxi.
+> 손으로 만드니까 비쌀 수밖에 없어요. | يُصنع باليد، فمن الطبيعي أن يكون غاليًا. | It's made by hand, so it's bound to be expensive.
+? 엘리베이터가 고장 나서 계단으로 ___ 없었어요. | 올라갈 수밖에 / 올라갈 뿐이 / 올라간 만큼 | لم يبقَ إلا الدرج: -(으)ㄹ 수밖에 없다. | Only the stairs were left: -(으)ㄹ 수밖에 없다.
+? 아무도 도와주지 않아서 혼자 ___ 수밖에 없었어요. | 할 / 한 / 하는 | قبل 수밖에: -(으)ㄹ. | Before 수밖에: -(으)ㄹ.
+? 비가 너무 많이 와서 소풍을 취소할 수밖에 ___. | 없었어요 / 있었어요 / 아니었어요 | بعد 밖에 يأتي النفي: 없다. | 밖에 is followed by a negative: 없다.
+? 잠을 두 시간밖에 못 잤으니까 ___ 수밖에 없어요. | 피곤할 / 피곤한 / 건강할 | نتيجة طبيعية لقلة النوم: 피곤할 수밖에 없다. | The natural result of no sleep: 피곤할 수밖에 없다.
+? 지갑을 집에 두고 와서 친구에게 돈을 ___ 수밖에 없었어요. | 빌릴 / 빌려줄 / 벌 | لا مال معي، فاستلفت: 빌리다. | No money on me, so I borrowed: 빌리다.
+? 표가 없어서 서서 ___ 없었어요. | 갈 수밖에 / 가기밖에 / 가는 밖에 | الصيغة: -(으)ㄹ 수밖에 없다. | The pattern: -(으)ㄹ 수밖에 없다.
+# -지 않을 수 없다 | لا أستطيع إلا أن | Can't help doing
+rule | نفيان = تأكيد: 웃지 않을 수 없었다 = لم أستطع أن أمنع نفسي من الضحك. | Two negatives make a strong yes: 웃지 않을 수 없었다 = I couldn't help laughing.
+rule | نستعملها مع شعور أو واجب قوي، وأكثرها في الكتابة: 놀라지 않을 수 없다. | It goes with a strong feeling or duty, mostly in writing: 놀라지 않을 수 없다.
+rule | مع 안: 안 갈 수 없다 = يجب أن أذهب. | With 안: 안 갈 수 없다 = I simply have to go.
+- 웃지 않을 수 없었다. | لم أتمالك نفسي من الضحك. | I couldn't help laughing.
+- 놀라지 않을 수 없었다. | لم يكن ممكنًا ألا أندهش. | I couldn't but be surprised.
+- 걱정하지 않을 수 없어요. | لا أستطيع إلا أن أقلق. | I can't help worrying.
+- 안 갈 수 없는 자리예요. | مناسبة لا يمكنني أن أغيب عنها. | It's an occasion I can't miss.
+> 그 이야기를 듣고 울지 않을 수 없었어요. | سمعت القصة فلم أتمالك نفسي من البكاء. | Hearing that story, I couldn't help crying.
+> 친구의 결혼식이라서 안 갈 수 없어요. | إنه عرس صديقي فلا يمكنني ألا أذهب. | It's my friend's wedding, so I can't not go.
+? 아이의 말이 너무 재미있어서 웃___ 수 없었어요. | 지 않을 / 지 못할 / 을 | لم أتمالك نفسي من الضحك: -지 않을 수 없다. | Couldn't help laughing: -지 않을 수 없다.
+? 밤 12시가 넘었는데 딸이 안 와요. 걱정하지 ___ 없어요. | 않을 수 / 않는 / 말 수 | -지 않을 수 없다 = لا بد أن. | -지 않을 수 없다 = can't help.
+? “가지 않을 수 없었다”는 “___”는 뜻이다. | 꼭 가야 했다 / 갈 수 없었다 / 가고 싶지 않았다 | نفيان = تأكيد: ذهب لأنه لا بد. | Two negatives make a yes: he had to go.
+? 그의 노력에 감동하지 않을 수 ___. | 없었다 / 있었다 / 않았다 | تنتهي الصيغة بـ 없다. | The pattern ends in 없다.
+? 부장님이 부르셔서 안 ___ 없었어요. | 갈 수 / 가는 / 가야 | 안 갈 수 없다 = يجب أن أذهب. | 안 갈 수 없다 = I have to go.
+? 이 사진을 보고 고향을 생각하___ 수 없었다. | 지 않을 / 기 않을 / 고 않을 | بعد الفعل: -지 않을 수 없다. | After the verb: -지 않을 수 없다.
+
+@lesson R1 | 읽기: 두 번째 봄 | قراءة: الربيع الثاني | Reading: A second spring
+intro | صورة قلمية لبائعة زهور عمرها ثمانٍ وستون سنة، تركت حلمًا قبل نصف قرن ثم عادت إليه. | A portrait of a flower seller aged sixty-eight, who gave up a dream half a century ago and has now gone back to it.
+sum | لم تُرجع العمة سون الزمن، لكنها بدأت من جديد. وتقول إن الندم يصير درسًا حين نتحرّك. | She couldn't turn back time, but she began again. Regret, she says, turns into a lesson once we move.
+# 예순여덟 살의 신입생 | طالبة جديدة عمرها ٦٨ | A new student at sixty-eight
+rule | في النص ندم على الماضي (-(으)ㄹ걸، -았/었더라면) ثم قرار جديد. ابحث عنهما. | The text has regret for the past (-(으)ㄹ걸, -았/었더라면) and then a new decision. Look for both.
+- 형편 | ظروف المعيشة | (family) circumstances
+- 신입생 | طالب جديد | new student
+- 원서 | طلب التحاق | application form
+- 손녀 | حفيدة | granddaughter
+> 꽃집을 하는 김순자 씨는 올해 예순여덟 살이다. 그리고 대학교 1학년 신입생이다. | كيم سونجا صاحبة محل زهور، عمرها ٦٨ سنة، وهي طالبة في السنة الجامعية الأولى. | Kim Sunja, who runs a flower shop, is sixty-eight, and she is a first-year at university.
+> 고등학교를 졸업했을 때 집안 형편이 어려웠다. 동생이 셋이어서 일을 할 수밖에 없었다. | حين أنهت الثانوية كانت ظروف أسرتها صعبة، ولها ثلاثة إخوة، فاضطرت إلى العمل. | When she left school, money was short. With three younger siblings, she had to work.
+> “그때 공부했더라면 어땠을까, 자주 생각했어요. 원서라도 내 볼걸 그랬어요.” | «كثيرًا ما فكرت: ماذا لو درست وقتها؟ ليتني قدّمت الطلب على الأقل». | “I often wondered: what if I had studied then? I wish I had at least applied.”
+> 어느 날 손녀가 물었다. “할머니는 꿈이 뭐예요?” 그 질문에 대답하지 않을 수 없었다. | ذات يوم سألتها حفيدتها: «ما حلمك يا جدتي؟». لم تستطع أن تترك السؤال بلا جواب. | One day her granddaughter asked, “What's your dream, Grandma?” She had to answer that.
+> 두 번 떨어지고 세 번째에 합격했다. 지금은 아침에 강의를 듣고 오후에 꽃을 판다. | رسبت مرتين ونجحت في الثالثة. تحضر الآن المحاضرات صباحًا وتبيع الزهور بعد الظهر. | She failed twice, then passed. Now it's lectures by morning, flowers by afternoon.
+> “시간을 되돌릴 수는 없어요. 하지만 봄은 해마다 다시 오잖아요.” | «لا يمكن أن نعيد الزمن. لكن الربيع يعود كل سنة، أليس كذلك؟». | “We can't turn back time. But spring comes back every year, doesn't it?”
+? 김순자 씨의 직업은 ___이다. | 꽃집 주인 / 대학 교수 / 간호사 | في النص: 꽃집을 하는 김순자 씨. | In the text: 꽃집을 하는 김순자 씨.
+? 젊었을 때 대학에 못 간 이유는 ___ 때문이다. | 집안 형편 / 나쁜 성적 / 건강 문제 | في النص: 집안 형편이 어려웠다. | In the text: 집안 형편이 어려웠다.
+? 꿈이 무엇인지 물은 사람은 ___이다. | 손녀 / 동생 / 교수 | في النص: 어느 날 손녀가 물었다. | In the text: 어느 날 손녀가 물었다.
+? 김순자 씨는 대학 시험에 ___ 떨어졌다. | 두 번 / 한 번 / 세 번 | في النص: 두 번 떨어지고 세 번째에 합격했다. | In the text: 두 번 떨어지고 세 번째에 합격했다.
+? 요즘 오후에는 ___. | 꽃을 판다 / 강의를 듣는다 / 손녀를 가르친다 | في النص: 오후에 꽃을 판다. | In the text: 오후에 꽃을 판다.
+? “봄은 해마다 다시 온다”는 말은 “___”는 뜻이다. | 언제든지 새로 시작할 수 있다 / 봄에 꽃이 비싸다 / 시간을 되돌릴 수 있다 | الربيع هنا صورة للبداية الجديدة. | Spring here is an image of a new beginning.
+# 말의 뿌리: 결·정·선·운 | جذور الكلمات | Word roots
+rule | 결정: 결 (يحسم) + 정 (يثبّت) = قرار ثابت. و 결 نفسه في 해결 و 결단력. | 결정: 결 (settle) + 정 (fix) = a decision. The same 결 is in 해결 and 결단력.
+rule | 운 هنا «حظ، قدر»: 운명، 행운، 불운. وفي 운동 معناه «يحرّك». | 운 is “luck, fate” here: 운명, 행운, 불운. In 운동 it means “move”.
+= 결 | يحسم: 결정، 해결 | settle, decide: 결정, 해결
+= 정 | يثبّت، يحدّد: 결정، 예정 | fix, set: 결정, 예정
+= 선 | يختار: 선택، 선거 | choose: 선택, 선거
+= 운 | حظ، قدر: 운명، 행운 | luck, fate: 운명, 행운
+- 해결 | حلّ مشكلة | solving, solution
+- 예정 | مقرّر، متوقّع حدوثه | what is planned or scheduled
+- 행운 | حظ سعيد | good luck
+- 선거 | انتخابات | election
+> 회의는 3시에 끝날 예정이에요. | من المقرّر أن ينتهي الاجتماع الساعة الثالثة. | The meeting is due to end at 3.
+> 내일 시험을 잘 보세요. 행운을 빌어요. | أتمنى لك التوفيق في امتحان الغد. | Do well in tomorrow's exam. I wish you luck.
+? 비행기는 오후 2시에 도착할 ___이에요. | 예정 / 해결 / 선거 | أمر مقرّر: 예정. | Something scheduled: 예정.
+? 문제가 잘 ___돼서 다행이에요. | 해결 / 행운 / 예정 | حُلّت المشكلة: 해결되다. | The problem was solved: 해결되다.
+? 네 잎 클로버는 ___을 가져온다고 해요. | 행운 / 선거 / 결정 | رمز الحظ السعيد: 행운. | A sign of good luck: 행운.
+? 학생 회장 ___가 다음 주에 있어요. 누구를 뽑을 거예요? | 선거 / 예정 / 행운 | سننتخب رئيسًا: 선거. | We'll elect a president: 선거.
+? “선택”과 “선거”의 “선”은 ___는 뜻이에요. | 고른다 / 가르친다 / 앞에 있다 | 선 هنا = يختار، لا «قبل» كما في 선배. | 선 is “choose” here, not “before” as in 선배.
+? “운명”의 “운”이 같은 뜻으로 있는 말은 “___”이에요. | 행운 / 운동 / 운전 | في 운동 و 운전 معناه «يحرّك». | In 운동 and 운전 it means “move”.
+
+@lesson Q1 | 52과 복습 | مراجعة الوحدة 52 | Review: unit 52
+intro | مراجعة كلمات القرار والندم، وصيغ «ليتني» و«كان يجب» و«لو أنني» و«لا خيار إلا». | Review of the words for decisions and regret, and of “I wish I had”, “should have”, “if I had” and “no choice but”.
+sum | راجعنا الوحدة 52. التالي: القوانين والحقوق، والشرط القوي «ما دام». | Unit 52 reviewed. Next: laws and rights, and the strong condition “as long as”.
+words
+# 후회하지 않는 선택 | اختيار بلا ندم | A choice without regrets
+rule | ندم: -(으)ㄹ걸 그랬다، -았/었어야 했다. خيال: -았/었더라면. | Regret: -(으)ㄹ걸 그랬다, -았/었어야 했다. Imagining: -았/었더라면.
+rule | لا خيار: -(으)ㄹ 수밖에 없다، -지 않을 수 없다. | No choice: -(으)ㄹ 수밖에 없다, -지 않을 수 없다.
+- 이미 지난 일이에요. | ما مضى قد مضى. | It's in the past now.
+- 미리 말할걸 그랬어요. | ليتني أخبرتك مسبقًا. | I wish I had told you beforehand.
+- 더 조심했어야 했어요. | كان يجب أن أكون أكثر حذرًا. | I should have been more careful.
+- 받아들일 수밖에 없어요. | لا خيار إلا القبول. | I have no choice but to accept it.
+> 그때 용기를 냈더라면 결과가 달라졌을 거예요. | لو تشجّعت وقتها لاختلفت النتيجة. | If I had been brave then, the result would have been different.
+> 저는 그 제안을 거절할 수밖에 없었어요. | لم يكن أمامي إلا أن أرفض ذلك العرض. | I had no choice but to turn down that offer.
+? 감기에 걸렸어요. 어제 따뜻하게 ___ 그랬어요. | 입을걸 / 입지 말걸 / 입은걸 | ليتني لبست ثيابًا دافئة: 입을걸. | I wish I had dressed warmly: 입을걸.
+? 어제 그 말을 하지 ___ 했어요. 친구가 울었어요. | 말았어야 / 않아서 / 못하게 | ندم على فعل حدث: -지 말았어야 했다. | Regret at something done: -지 말았어야 했다.
+? 일찍 일어났___ 아침을 먹었을 거예요. | 더라면 / 더니 / 는데도 | تخيّل ماضٍ آخر: -았/었더라면. | Imagining another past: -았/었더라면.
+? 눈 때문에 길이 막혀서 집에 있을 ___ 없었어요. | 수밖에 / 만큼 / 뿐이 | لا خيار إلا البقاء: 수밖에 없다. | No choice but to stay: 수밖에 없다.
+? 계획한 만남이 아니라 정말 ___이었어요. | 우연 / 직감 / 결정 | لم يكن مخططًا له: 우연. | It wasn't planned: 우연.
+? 실패했지만 거기에서 중요한 ___을 얻었어요. | 교훈 / 미련 / 갈림길 | نستفيد من الفشل عبرة: 교훈을 얻다. | We learn from failure: 교훈을 얻다.
+? 돌아보니 제 행동이 부끄러워요. 깊이 ___ 있어요. | 반성하고 / 만회하고 / 좌우하고 | نراجع أنفسنا على خطأ: 반성하다. | Looking hard at one's own fault: 반성하다.
+? 그 영화의 마지막 장면을 보고 울지 않을 수 ___. | 없었어요 / 있었어요 / 못했어요 | تنتهي الصيغة بـ 없다. | The pattern ends in 없다.

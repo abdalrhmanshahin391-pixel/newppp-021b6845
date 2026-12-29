@@ -1,0 +1,216 @@
+@unit 66 | الذاكرة والتاريخ | Memory and history
+
+@words W1 | كلمات التاريخ | Words of history
+왕조 | سلالة حاكمة | dynasty | 조선은 500년 넘게 이어진 왕조예요. | جوسون سلالة دامت أكثر من خمسمئة عام. | Joseon was a dynasty that lasted more than 500 years. | 👑
+고대 | العصور القديمة | antiquity, ancient times | 고대부터 사람들은 별을 보고 길을 찾았어요. | منذ العصور القديمة يهتدي الناس بالنجوم. | Since ancient times people have found their way by the stars. | 🏛️
+유물 | قطعة أثرية | artefact, relic | 박물관에서 신라 시대의 유물을 봤어요. | رأيت في المتحف قطعًا أثرية من عصر شيلا. | I saw relics of the Silla period in the museum. | 🏺
+사료 | مصدر تاريخي مكتوب | historical source | 이 편지는 당시의 생활을 보여 주는 사료예요. | هذه الرسالة مصدر تاريخي يُرينا حياة ذلك الزمن. | This letter is a source that shows the life of that time. | 📜
+후손 | سليل، أحفاد | descendant | 그 학자의 후손이 고향에 도서관을 세웠어요. | أسّس سليل ذلك العالِم مكتبة في بلدته. | A descendant of that scholar founded a library in the hometown. | 🌱
+전성기 | العصر الذهبي، الذروة | heyday, golden age | 신라는 8세기에 전성기를 맞았어요. | بلغت شيلا عصرها الذهبي في القرن الثامن. | Silla reached its golden age in the eighth century. | 🌟
+문명 | حضارة | civilisation | 큰 강 옆에서 여러 문명이 시작됐어요. | بدأت حضارات عدّة بجانب الأنهار الكبيرة. | Several civilisations began beside great rivers. | 🏞️
+발굴해요 | ينقّب عن الآثار ويستخرجها (발굴하다) | excavate (발굴하다) | 학자들이 땅속에서 옛 그릇을 발굴해요. | يستخرج العلماء أواني قديمة من تحت الأرض. | Scholars excavate old bowls from the ground. | ⛏️
+복원해요 | يرمّم ويعيد إلى الأصل (복원하다) | restore to the original (복원하다) | 전문가들이 무너진 성벽을 복원해요. | يرمّم الخبراء سور القلعة المنهار. | Experts restore the fortress wall that collapsed. | 🧱
+번성해요 | يزدهر (번성하다) | flourish, prosper (번성하다) | 무역이 늘면 항구 도시가 번성해요. | إذا زادت التجارة ازدهرت مدن الموانئ. | When trade grows, port cities flourish. | ⛵
+멸망해요 | يزول، يسقط (دولة) (멸망하다) | fall, perish (멸망하다) | 아무리 강한 나라도 언젠가는 멸망해요. | حتى أقوى الدول تزول يومًا ما. | However strong a state is, one day it falls. | 🏚️
+유래해요 | يعود أصله إلى (유래하다) | originate, derive (유래하다) | 이 마을 이름은 옛 전설에서 유래해요. | يعود اسم هذه القرية إلى أسطورة قديمة. | The name of this village comes from an old legend. | 🌊
+* 박물관에 전시된 {유물}은 대부분 이 마을에서 나왔다. | معظم القطع الأثرية المعروضة في المتحف خرجت من هذه القرية. | Most of the relics on show in the museum came from this village.
+* 도시는 무역으로 큰돈을 벌며 {전성기}를 맞았다. | كسبت المدينة مالًا كثيرًا من التجارة وبلغت عصرها الذهبي. | The city grew rich on trade and reached its heyday.
+* 무너진 다리가 옛 사진 덕분에 {복원되었다}. | رُمّم الجسر المنهار بفضل صور قديمة. | The collapsed bridge was restored thanks to old photographs.
+* 바닷가의 작은 마을은 무역으로 {번성하기} 시작했다. | بدأت القرية الساحلية الصغيرة تزدهر بالتجارة. | The small seaside village began to flourish through trade.
+* 역사가는 여러 {사료}를 비교해 사실을 확인한다. | يقارن المؤرخ بين مصادر عدّة ليتأكد من الحقيقة. | A historian compares several sources to establish the facts.
+* 이 말이 어디에서 {유래했는지} 아직 확실하지 않다. | ليس مؤكدًا بعد من أين جاءت هذه الكلمة. | It is not yet certain where this word comes from.
+
+@lesson S1 | 역사 이야기하기 | نروي التاريخ | Telling history
+intro | نتعلّم كيف نحدّد زمن الحدث بدقة أو على وجه التقريب، وكيف نفرّق بين ما تثبته الوثائق وما يُروى فقط. | We learn to say when something happened, exactly or roughly, and to keep apart what records prove and what is only told.
+sum | الزمن: 때는 1443년، 1900년경، 당시에는. والمصدر: 기록에 따르면. والرواية: -다고 전해진다، -다는 설이 있다. | Time: 때는 1443년, 1900년경, 당시에는. Source: 기록에 따르면. Tradition: -다고 전해진다, -다는 설이 있다.
+# 때는 1443년 | تحديد الزمن | Setting the time
+rule | نفتح الحكاية بالزمن: 때는 1443년… و«حوالي» = 경 أو 무렵: 1900년경، 해 질 무렵. | Open a story with its time: 때는 1443년… “About” is 경 or 무렵: 1900년경, 해 질 무렵.
+rule | 당시 = في ذلك الوقت: 당시 사람들، 당시에는. | 당시 = at that time: 당시 사람들, 당시에는.
+rule | القرن 세기: 15세기 초. والعقد 년대: 1920년대 = العشرينيات. | A century is 세기: 15세기 초. A decade is 년대: 1920년대 = the 1920s.
+- 15세기 초 | أوائل القرن الخامس عشر | the early fifteenth century
+- 1920년대 후반 | أواخر عشرينيات القرن العشرين | the late 1920s
+- 기원전 3세기 | القرن الثالث قبل الميلاد | the third century BC
+- 해 질 무렵 | قرابة الغروب | around sunset
+- 그로부터 10년 뒤 | بعد ذلك بعشر سنوات | ten years after that
+> 세종은 1443년에 한글을 만들었다. | ابتكر الملك سيجونغ الهانغل عام 1443. | King Sejong created Hangul in 1443.
+> 당시에는 종이가 매우 귀했다. | كان الورق في ذلك الوقت نادرًا جدًا. | Paper was very precious at that time.
+? 그 다리는 1900년___ 지어진 것으로 보인다. | 경에 / 당시를 / 뒤를 | «حوالي سنة كذا»: 년경에. | “Around the year …”: 년경에.
+? 1446년은 ___에 속한다. | 15세기 / 14세기 / 16세기 | من 1401 إلى 1500 هو القرن الخامس عشر. | 1401 to 1500 is the fifteenth century.
+? 지금은 흔하지만 ___ 유리가 아주 귀했다. | 당시에는 / 앞으로는 / 요즘에는 | مقابلة بين الآن والماضي: 당시에는. | Now against then: 당시에는.
+? 할아버지는 1970___에 이 시장에서 장사를 시작하셨다. | 년대 / 세기 / 무렵 | السبعينيات: 1970년대. | The 1970s: 1970년대.
+? 1896년에 학교가 생겼다. 그로부터 4년 ___인 1900년에 도서관도 문을 열었다. | 뒤 / 전 / 당시 | 1900 بعد 1896 بأربع سنوات: 뒤. | 1900 is four years after 1896: 뒤.
+? ___ 1443년, 세종이 새 글자를 만들었다. | 때는 / 때를 / 때에게 | بداية ثابتة للحكاية: 때는 + الزمن. | A set opening for a story: 때는 + the date.
+# 그렇게 전해진다 | هكذا يُروى | So the story goes
+rule | عندنا وثيقة: 기록에 따르면 … -다고 한다. | We have a document: 기록에 따르면 … -다고 한다.
+rule | حكاية تناقلها الناس: -다고 전해진다. | A story handed down: -다고 전해진다.
+rule | رأي لم يثبت بعد: -다는 설이 있다. و설 = فرضية، رواية. | A theory not proven yet: -다는 설이 있다. 설 = theory, version.
+- 기록에 따르면 | بحسب السجلات | according to the records
+- 입에서 입으로 전해지다 | يتناقله الناس شفويًا | to be passed on by word of mouth
+- 여러 가지 설이 있다 | هناك روايات مختلفة | there are various theories
+- 확실한 근거는 없다 | لا دليل مؤكدًا | there is no firm evidence
+- 역사에 이름을 남기다 | يخلّد اسمه في التاريخ | to leave one's name in history
+> 이 우물은 천 년이 넘었다고 전해진다. | يُروى أن عمر هذه البئر أكثر من ألف عام. | This well is said to be over a thousand years old.
+> 이름의 유래에 대해서는 여러 설이 있다. | هناك روايات مختلفة عن أصل الاسم. | There are various theories about the origin of the name.
+? 이 바위에는 옛날에 용이 살았다고 ___. | 전해진다 / 발굴된다 / 복원된다 | حكاية قديمة يتناقلها الناس: 전해진다. | An old tale handed down: 전해진다.
+? 기록___ 따르면 성벽은 2년 만에 완성되었다. | 에 / 을 / 과 | «بحسب» = 에 따르면. | “According to” is 에 따르면.
+? 이 탑을 누가 세웠는지에 대해서는 여러 ___이 있다. | 설 / 유적 / 발굴 | روايات مختلفة لم تثبت: 여러 설. | Various unproven versions: 여러 설.
+? 글자를 모르던 사람들 사이에서 옛이야기는 ___ 전해졌다. | 입에서 입으로 / 책에서 책으로 / 눈에서 눈으로 | بلا كتابة تنتقل الحكاية شفويًا: 입에서 입으로. | Without writing a tale travels by word of mouth: 입에서 입으로.
+? 재미있는 이야기이지만 확실한 ___는 없다. 전설일 뿐이다. | 근거 / 왕조 / 세기 | أسطورة بلا دليل: 근거가 없다. | A legend without evidence: 근거가 없다.
+? 그는 평생 옛 노래를 모아 역사에 이름을 ___. | 남겼다 / 잊었다 / 빌렸다 | العبارة الثابتة: 이름을 남기다. | The set phrase: 이름을 남기다.
+
+@words W2 | الذاكرة والشهادة | Memory and testimony
+증언 | شهادة (ما يقوله شاهد) | testimony | 그 사건에 대해 이웃들의 증언을 들었어요. | سمعنا شهادات الجيران عن تلك الحادثة. | We heard the neighbours' testimony about the incident. | 🗣️
+구술 | رواية شفوية | oral account | 할머니의 구술을 그대로 글로 옮겼어요. | نقلت رواية جدتي الشفوية كما هي إلى الكتابة. | I wrote down my grandmother's oral account word for word. | 🎙️
+회고록 | مذكّرات شخصية | memoir | 은퇴한 의사가 회고록을 출판했어요. | نشر طبيب متقاعد مذكّراته. | A retired doctor published a memoir. | 📖
+기념비 | نصب تذكاري | monument, memorial stone | 광장 한가운데에 기념비가 서 있어요. | في وسط الساحة نصب تذكاري. | A monument stands in the middle of the square. | 🗿
+망각 | النسيان | oblivion | 기록은 중요한 일을 망각에서 지켜 줘요. | التدوين يحمي الأمور المهمة من النسيان. | Records protect important things from oblivion. | 🌫️
+흔적 | أثر باقٍ | trace | 벽에 옛 글씨의 흔적이 남아 있어요. | بقي على الجدار أثر كتابة قديمة. | A trace of old writing remains on the wall. | 👣
+생생해요 | واضح وحيّ كأنه الآن (생생하다) | be vivid (생생하다) | 그날의 기억은 아직도 생생해요. | ذكرى ذلك اليوم ما زالت حيّة. | The memory of that day is still vivid. | 🎞️
+아련해요 | بعيد وغائم وعذب (ذكرى) (아련하다) | be faint, hazy (아련하다) | 어린 시절의 추억은 꿈처럼 아련해요. | ذكريات الطفولة غائمة كالحلم. | Childhood memories are hazy like a dream. | 💭
+되새겨요 | يتأمل المعنى مرة بعد مرة (되새기다) | reflect on again (되새기다) | 힘들 때마다 아버지의 말씀을 되새겨요. | كلما تعبتُ أتأمل كلام أبي من جديد. | Whenever things are hard I think again of my father's words. | 🔁
+회상해요 | يستعيد ذكرى (회상하다) | recall, look back on (회상하다) | 배우가 인터뷰에서 첫 무대를 회상해요. | يستعيد الممثل في المقابلة ذكرى أول عرض له. | The actor recalls his first stage in the interview. | 🎭
+간직해요 | يحتفظ به بعناية (간직하다) | keep, treasure (간직하다) | 어머니의 편지를 서랍 속에 소중히 간직해요. | أحتفظ برسائل أمي بعناية في الدرج. | I treasure my mother's letters in a drawer. | 💌
+잊혀요 | يُنسى (잊히다) | be forgotten (잊히다) | 기록하지 않은 일은 쉽게 잊혀요. | ما لا يُدوَّن يُنسى بسهولة. | What isn't written down is easily forgotten. | 🍂
+* 두 사람의 {증언}이 서로 달라서 조사가 길어졌다. | اختلفت شهادتا الشخصين فطال التحقيق. | The two testimonies differed, so the inquiry took longer.
+* 골목마다 옛 시장의 {흔적}이 남아 있었다. | كان أثر السوق القديم باقيًا في كل زقاق. | Traces of the old market remained in every alley.
+* 그 노래를 들으면 고향의 여름이 {생생하게} 떠오른다. | حين أسمع تلك الأغنية يعود إليّ صيف بلدي حيًّا. | When I hear that song, the summer of home comes back vividly.
+* 이름 없는 일꾼들의 수고는 너무 쉽게 {잊혔다}. | نُسي تعب العمال المجهولين بسهولة كبيرة. | The labour of the nameless workers was forgotten all too easily.
+* 그 말의 뜻을 {되새기며} 천천히 집으로 걸었다. | مشيت ببطء إلى البيت وأنا أتأمل معنى ذلك الكلام. | I walked home slowly, turning over the meaning of those words.
+* 어른들의 {구술}을 모아 마을의 역사를 썼다. | جمعت الروايات الشفوية للكبار وكتبت تاريخ القرية. | I gathered the elders' oral accounts and wrote the village's history.
+
+@lesson G1 | 비롯하여·이르기까지·이래로 | في مقدّمتها، من… حتى، منذ أن | Including, from … to, ever since
+intro | ثلاثة تراكيب للكتابة التاريخية: نبدأ بأهم مثال، ونرسم المدى من طرف إلى طرف، ونقول ما استمر منذ حدث معيّن. | Three patterns for writing about history: name the chief example first, draw a range from end to end, and say what has gone on since an event.
+sum | 페트라를 비롯한 유적지، و아이에서 노인에 이르기까지، و문을 연 이래로. كلها أقرب إلى الكتابة. | 페트라를 비롯한 유적지, 아이에서 노인에 이르기까지, 문을 연 이래로. All three belong mainly to writing.
+# 페트라를 비롯하여 | البتراء وغيرها | Petra and others
+rule | 을/를 비롯하여 = «وفي مقدّمتها»: نذكر أهم مثال ثم المجموعة: 경주를 비롯하여 여러 도시. | 을/를 비롯하여 = “including, first of all”: the chief example, then the group: 경주를 비롯하여 여러 도시.
+rule | صفةً قبل الاسم: 페트라를 비롯한 유적지. | Before a noun, as an adjective: 페트라를 비롯한 유적지.
+rule | A에서 B에 이르기까지 = من A حتى B، بلا استثناء: 아이에서 노인에 이르기까지. | A에서 B에 이르기까지 = from A right through to B: 아이에서 노인에 이르기까지.
+- 서울을 비롯한 대도시 | سيول وغيرها من المدن الكبرى | Seoul and other big cities
+- 교장 선생님을 비롯하여 | وفي مقدّمتهم مدير المدرسة | the head teacher first of all
+- 옷에서 음식에 이르기까지 | من اللباس حتى الطعام | from clothes to food
+- 고대에서 현대에 이르는 역사 | التاريخ من القديم إلى الحديث | history from ancient to modern times
+- 머리부터 발끝까지 | من الرأس إلى أخمص القدم | from head to toe
+> 페트라를 비롯한 유적지에 관광객이 몰린다. | يتدفّق السيّاح على المواقع الأثرية وفي مقدّمتها البتراء. | Tourists flock to Petra and other historical sites.
+> 아이에서 노인에 이르기까지 모두 그 노래를 안다. | الجميع يعرف تلك الأغنية من الأطفال إلى المسنّين. | Everyone from children to old people knows that song.
+? 박 선생님___ 비롯하여 모든 교사가 한자리에 모였다. | 을 / 이 / 에게 | 비롯하여 تأخذ أداة المفعول: 을/를. | 비롯하여 takes the object particle: 을/를.
+? 의상에서 음악___ 이르기까지 감독이 모두 직접 골랐다. | 에 / 을 / 의 | نهاية المدى: B에 이르기까지. | The end of the range: B에 이르기까지.
+? 안내문은 한국어를 ___ 네 언어로 쓰여 있다. | 비롯하여 / 이르기까지 / 이래로 | بعد 를 نذكر المثال الأول: 비롯하여. | After 를 we name the first example: 비롯하여.
+? 집 구하기에서 은행 일___ 선배가 전부 도와주었다. | 에 이르기까지 / 을 비롯하여 / 인 이래로 | «من» سبقت بـ 에서، فالطرف الآخر: 에 이르기까지. | The range opened with 에서, so it closes with 에 이르기까지.
+? 전시회에서 고대___ 현대에 이르는 그릇을 볼 수 있다. | 에서 / 에게 / 처럼 | بداية المدى: A에서. | The start of the range: A에서.
+? 맞는 문장은 “___”이다. | 김치를 비롯한 발효 음식이 인기다 / 김치에 비롯한 발효 음식이 인기다 / 김치가 비롯한 발효 음식이 인기다 | الأداة الصحيحة قبل 비롯한 هي 를. | The right particle before 비롯한 is 를.
+# 문을 연 이래로 | منذ أن افتُتح | Ever since it opened
+rule | الفعل + -(으)ㄴ 이래(로) = منذ أن … وحتى الآن: 문을 연 이래로. | Verb + -(으)ㄴ 이래(로) = ever since … until now: 문을 연 이래로.
+rule | بعد الاسم مباشرة: 개교 이래 = منذ تأسيس المدرسة. | Straight after a noun: 개교 이래 = since the school was founded.
+rule | للكتابة خصوصًا. في الكلام نقول غالبًا: -(으)ㄴ 후로. | Mostly for writing. In speech we usually say -(으)ㄴ 후로.
+- 문을 연 이래로 | منذ أن افتُتح | ever since it opened
+- 개교 이래 처음으로 | لأول مرة منذ تأسيس المدرسة | for the first time since the school was founded
+- 유사 이래 | منذ بدء التاريخ | since the dawn of history
+- 관측을 시작한 이래 | منذ بدء الرصد | since records began (weather)
+- 그날 이후로 | منذ ذلك اليوم | since that day
+> 그는 입학한 이래 한 번도 지각하지 않았다. | لم يتأخر ولا مرة منذ دخل المدرسة. | He has not been late once since he entered the school.
+> 올여름은 관측을 시작한 이래 가장 더웠다. | كان هذا الصيف الأشد حرًّا منذ بدء الرصد. | This summer was the hottest since records began.
+? 이 식당은 1970년에 문을 ___ 이래 한 번도 이사하지 않았다. | 연 / 여는 / 열 | قبل 이래 صيغة الماضي: 연. | Before 이래 stands the past form: 연.
+? 올해는 개교 ___ 가장 많은 학생이 입학했다. | 이래 / 까지 / 동안 | منذ التأسيس حتى الآن: 개교 이래. | From the founding until now: 개교 이래.
+? 도서관이 생긴 이래로 마을 아이들의 생활이 ___. | 크게 달라졌다 / 크게 달라질까 / 크게 달라지자 | بعد 이래로 نخبر عمّا حدث منذ ذلك الحين. | After 이래로 we state what has happened since.
+? 한국에 온 이래로 매일 일기를 ___. | 쓰고 있다 / 쓸 뻔했다 / 쓰려던 참이다 | عادة مستمرة منذ ذلك الوقت: 쓰고 있다. | A habit going on since then: 쓰고 있다.
+? 친구에게 말할 때는 “졸업한 이래로”보다 “졸업한 ___”가 자연스럽다. | 후로 / 채로 / 대로 | في الكلام: -(으)ㄴ 후로. | In speech: -(으)ㄴ 후로.
+? 인류가 글자를 ___ 이래 수많은 기록이 쌓였다. | 발명한 / 발명하는 / 발명할 | -(으)ㄴ 이래: الصيغة الماضية فقط. | -(으)ㄴ 이래: only the past form.
+
+@lesson G2 | 옛말의 흔적 | آثار اللغة القديمة | Traces of old Korean
+intro | في الشعر والمسلسلات التاريخية وعلى الحجارة نرى نهايات قديمة. لا نستعملها في كلامنا، لكننا نتعلّم أن نفهمها. | In poems, historical dramas and on old stones we meet old endings. We don't use them ourselves; we learn to recognise them.
+sum | -노라 = أُعلن، -(으)리라 = سأفعل حتمًا، -(으)ㄹ지어다 = أمر مهيب، -도다 = تعجّب. نفهمها فقط. | -노라 = I declare, -(으)리라 = I surely shall, -(으)ㄹ지어다 = a solemn command, -도다 = an exclamation. For recognition only.
+# 왔노라, 보았노라 | إعلان ووعد | Declaring and vowing
+rule | -노라: المتكلم يعلن بوقار: 나는 떠나노라 = 나는 떠난다. | -노라: the speaker declares solemnly: 나는 떠나노라 = 나는 떠난다.
+rule | -(으)리라: عزم أو توقّع: 꼭 돌아오리라 = 꼭 돌아오겠다. | -(으)리라: resolve or expectation: 꼭 돌아오리라 = 꼭 돌아오겠다.
+rule | في رسالة إلى صديق تبدو هذه الصيغ مزاحًا. | In a message to a friend these forms sound like a joke.
+- 왔노라, 보았노라, 이겼노라. | جئتُ، رأيتُ، انتصرتُ. | I came, I saw, I conquered.
+- 나는 이제 떠나노라. | إني راحل الآن. | I now depart.
+- 반드시 돌아오리라. | سأعود حتمًا. | I shall surely return.
+- 봄은 다시 오리라. | سيأتي الربيع من جديد. | Spring shall come again.
+> 그대의 이름을 영원히 잊지 않으리라. | لن أنسى اسمك إلى الأبد. | I shall never forget your name.
+> 나는 반드시 이 땅에 돌아오리라. | سأعود حتمًا إلى هذه الأرض. | I shall surely return to this land.
+? “나는 이 약속을 지키노라”를 요즘 말로 하면 “이 약속을 ___”이다. | 지킨다 / 지켜라 / 지키니 | -노라 إعلان في الحاضر: 지킨다. | -노라 declares in the present: 지킨다.
+? “꼭 성공하리라”는 말하는 사람의 ___를 나타낸다. | 의지 / 후회 / 피로 | -(으)리라 مع المتكلم = عزم. | -(으)리라 about oneself = resolve.
+? 사극에서 왕이 말한다. “내가 직접 백성을 만나___.” | 리라 / 거든요 / 잖아 | ملك في مسلسل تاريخي يعلن عزمه: 만나리라. | A king in a period drama states his resolve: 만나리라.
+? 옛 시에 이런 말이 있었다. “겨울이 길어도 꽃은 다시 ___.” | 피리라 / 필걸요 / 피잖아요 | أسلوب الشعر القديم للتوقع: 피리라. | The old poetic way to foretell: 피리라.
+? “왔노라, 보았노라, 이겼노라”의 ‘-노라’는 ___ 때 쓴다. | 엄숙하게 선언할 / 친구에게 부탁할 / 조용히 질문할 | -노라 إعلان مهيب. | -노라 is a solemn declaration.
+? 친구에게 문자를 보낼 때는 “나 먼저 ___”라고 쓰는 것이 자연스럽다. | 간다 / 가노라 / 가도다 | مع الأصدقاء نستعمل لغة اليوم: 간다. | With friends use today's language: 간다.
+# 서로 도울지어다 | أمر وتعجّب | Commanding and marvelling
+rule | -(으)ㄹ지어다 = أمر مهيب للجميع: 서로 도울지어다 = 서로 도와라. | -(으)ㄹ지어다 = a solemn command to all: 서로 도울지어다 = 서로 도와라.
+rule | -도다 = تعجّب قديم، واليوم -구나: 아름답도다! | -도다 = an old exclamation, today -구나: 아름답도다!
+rule | 그대 = أنت، 벗 = صديق، في الشعر والأغاني. | 그대 = you, 벗 = friend, in poems and songs.
+- 이웃을 도울지어다. | أعينوا الجيران. | Help thy neighbour.
+- 서두르지 말지어다. | لا تتعجّلوا. | Make no haste.
+- 참으로 아름답도다! | ما أجمله حقًا! | How beautiful it is indeed!
+- 그대 | أنت (في الشعر) | thou, you (in poems)
+- 벗 | صديق (كلمة أدبية) | friend (literary)
+> 산도 물도 참으로 아름답도다! | ما أجمل الجبل والماء! | How beautiful are the hills and the waters!
+> 젊은이여, 꿈을 크게 가질지어다. | أيها الشباب، ليكن حلمكم كبيرًا. | Young people, let your dreams be great.
+? 돌에 새겨진 “이웃을 도울지어다”는 “이웃을 ___”라는 뜻이다. | 도와라 / 도왔다 / 돕느냐 | -(으)ㄹ지어다 أمر قديم: 도와라. | -(으)ㄹ지어다 is an old command: 도와라.
+? “달이 밝도다!”를 요즘 말로 하면 “달이 ___!”이다. | 밝구나 / 밝아라 / 밝히자 | -도다 تعجّب = -구나. | -도다 is an exclamation = -구나.
+? 시에 나오는 ‘벗’은 ___라는 뜻이다. | 친구 / 바다 / 나무 | 벗 كلمة أدبية للصديق. | 벗 is a literary word for a friend.
+? 옛 시와 노래에서는 상대방을 ‘___’라고 부르기도 한다. | 그대 / 저희 / 이래 | 그대 = أنت في الشعر. | 그대 = you in poetry.
+? 요즘 대화에서 자연스러운 말은 “___”이다. | 같이 가자 / 같이 갈지어다 / 같이 가노라 | الدعوة العادية اليوم: -자. | The normal way to suggest today: -자.
+? 옛 책에 “남의 말을 함부로 하지 말___”라고 적혀 있었다. | 지어다 / 도다 / 노라 | النهي القديم: -지 말지어다. | The old prohibition: -지 말지어다.
+
+@lesson R1 | 읽기: 우물의 나이 | قراءة: عمر البئر | Reading: How old is the well?
+intro | قصة قصيرة: تسجّل نور ذكريات قريتها، فتجد وثيقة باردة وخمس شهادات متناقضة. من قال الحقيقة؟ | A micro-story: Nur records her village's memories and finds one cold document and five testimonies that clash. Who told the truth?
+sum | الوثيقة تعطي السنة والعمق، والذاكرة تعطي الناس. وتعلّمنا أمثالًا عن الزمن والأثر الذي نتركه. | The document gives the year and the depth, memory gives the people. We also learned sayings about time and what we leave behind.
+# 우물의 나이 | عمر البئر | How old is the well?
+rule | لاحظ كيف تنتقل نور من سؤال «من يكذب؟» إلى فهم أعمق. | Watch how Nur moves from the question “Who is lying?” to a deeper understanding.
+rule | 파다 = يحفر، والماضي مع الاحترام 파셨다. و온 마을 = القرية كلها. | 파다 = to dig, with respect 파셨다. 온 마을 = the whole village.
+- 우물을 파다 | يحفر بئرًا | to dig a well
+- 서류 | أوراق رسمية | papers, documents
+- 깊이 12미터 | عمقه اثنا عشر مترًا | twelve metres deep
+- 깨닫다 | يدرك | to realise
+> 누르는 할머니의 이야기를 녹음해 마을의 역사를 쓰기로 했다. | قررت نور أن تسجّل حكايات جدتها وتكتب تاريخ القرية. | Nur decided to record her grandmother and write the village's history.
+> 할머니가 말씀하셨다. “저 우물은 우리 아버지가 파셨지.” | قالت الجدة: «تلك البئر حفرها أبي». | Her grandmother said: “That well? My father dug it.”
+> 시청 서류에는 “1932년, 깊이 12미터”라고만 적혀 있었다. | أما أوراق البلدية ففيها فقط: «1932، العمق 12 مترًا». | The town's papers said only: “1932, depth 12 metres.”
+> 옆집 할아버지는 고개를 저으셨다. “아니야, 우리 할아버지가 파셨어.” | هزّ الجار العجوز رأسه: «لا، بل جدّي هو من حفرها». | The old neighbour shook his head: “No, it was my grandfather.”
+> 다섯 집의 증언을 모으자 우물을 판 사람은 다섯 명이 되었다. | جمعت شهادات خمسة بيوت، فصار حافرو البئر خمسة. | Five houses gave testimony, and the well now had five diggers.
+> 누르는 처음에 누가 거짓말을 하는지 찾으려고 했다. | حاولت نور في البداية أن تعرف من يكذب. | At first Nur tried to find out who was lying.
+> 그러다가 깨달았다. 12미터나 되는 우물은 혼자 팔 수 없다. | ثم أدركت: بئر بعمق 12 مترًا لا يحفرها رجل وحده. | Then she realised: nobody digs a twelve-metre well alone.
+> 그래서 마지막 줄에 이렇게 썼다. “이 우물은 온 마을이 팠다.” | فكتبت في السطر الأخير: «هذه البئر حفرتها القرية كلها». | So her last line was: “The whole village dug this well.”
+? 시청 서류에 적혀 있지 않은 것은 ___이다. | 우물을 판 사람 / 우물이 생긴 해 / 우물의 깊이 | في الأوراق السنة والعمق فقط. | The papers give only the year and the depth.
+? 할머니의 말씀에 따르면 우물은 ___가 팠다. | 할머니의 아버지 / 할머니의 할아버지 / 옆집 할아버지 | قالت: 우리 아버지가 파셨지. | She said: 우리 아버지가 파셨지.
+? 누르는 모두 ___ 집의 증언을 들었다. | 다섯 / 두 / 열두 | 다섯 집의 증언. | 다섯 집의 증언 = five houses.
+? 처음에 누르는 증언 가운데 ___이 있다고 생각했다. | 거짓말 / 농담 / 비밀 | حاولت أن تعرف من يكذب. | She tried to find out who was lying.
+? 누르의 생각이 바뀐 것은 우물이 ___ 때문이다. | 아주 깊기 / 너무 얕기 / 최근에 생겼기 | عمق 12 مترًا لا يحفره واحد. | One person can't dig twelve metres.
+? 결국 다섯 집의 말은 ___. | 모두 사실일 수 있었다 / 모두 거짓이었다 / 서류와 똑같았다 | القرية كلها حفرت، فكل عائلة على حق. | The whole village dug, so every family was right.
+# 시간에 대한 옛말 | أقوال عن الزمن | Sayings about time
+rule | العبارة الرباعية 사자성어 أربعة مقاطع ثابتة تلخّص فكرة كاملة. | A 사자성어 is a fixed four-syllable expression that sums up a whole idea.
+rule | نقول 격세지감을 느끼다، ونقول عن المثل: “…”라는 말이 있다. | We say 격세지감을 느끼다, and we quote a proverb with “…”라는 말이 있다.
+- 격세지감 | الشعور بأن الزمن تغيّر كثيرًا | the feeling that times have changed completely
+- 온고지신 | نتعلّم من القديم لنعرف الجديد | learning the new by studying the old
+- 십 년이면 강산도 변한다 | في عشر سنين يتغيّر حتى الجبل والنهر | in ten years even hills and rivers change
+- 호랑이는 죽어서 가죽을 남기고 사람은 죽어서 이름을 남긴다 | للنمر بعد موته جلده، وللإنسان اسمه الطيب | a tiger leaves its skin, a person leaves a name
+> 옛 동네에 와 보니 격세지감이 느껴진다. | حين جئت إلى الحي القديم شعرت كم تغيّر الزمن. | Coming back to the old neighbourhood, I feel how times have changed.
+> 온고지신의 마음으로 옛 요리책을 다시 읽었다. | أعدت قراءة كتاب طبخ قديم لأتعلّم منه الجديد. | I reread an old cookbook to learn something new from the past.
+? 편지로 소식을 전하던 때를 생각하면 ___을 느낀다. | 격세지감 / 온고지신 / 우물 | شعور بتغيّر الزمن: 격세지감. | Feeling how times have changed: 격세지감.
+? 옛 건축에서 새 기술의 답을 찾았으니, 이것이 바로 ___이다. | 온고지신 / 격세지감 / 망각 | من القديم إلى الجديد: 온고지신. | From the old to the new: 온고지신.
+? “십 년이면 ___도 변한다더니, 논이었던 곳에 지하철역이 생겼네요.” | 강산 / 호랑이 / 이름 | المثل: 십 년이면 강산도 변한다. | The proverb: 십 년이면 강산도 변한다.
+? 호랑이는 죽어서 가죽을 남기고 사람은 죽어서 ___을 남긴다. | 이름 / 가죽 / 강산 | ما يبقى من الإنسان اسمه. | What remains of a person is the name.
+? 돈보다 좋은 평판을 남기고 싶은 사람에게 어울리는 말은 “___”이다. | 사람은 죽어서 이름을 남긴다 / 십 년이면 강산도 변한다 / 서두르지 말지어다 | السمعة الطيبة = الاسم الذي يبقى. | A good reputation is the name that remains.
+? 격세지감은 주로 “격세지감을 ___”라고 쓴다. | 느끼다 / 먹다 / 서다 | الفعل الذي يصاحبها: 느끼다. | The verb that goes with it: 느끼다.
+
+@lesson Q1 | 66과 복습 | مراجعة الوحدة 66 | Review: unit 66
+intro | مراجعة كلمات التاريخ والذاكرة، والتراكيب الثلاثة، وآثار اللغة القديمة. | Review of the words of history and memory, the three patterns and the traces of old Korean.
+sum | راجعنا الوحدة 66. التالي: السلطة والسياسة، وتحليل خطاب، وجمل بلا فاعل. | Unit 66 reviewed. Next: power and politics, analysing a speech, and sentences without an agent.
+words
+# 기억과 기록 | الذاكرة والتدوين | Memory and record
+rule | 을/를 비롯하여 للمثال الأول، و에서 …에 이르기까지 للمدى، و-(으)ㄴ 이래로 للزمن. | 을/를 비롯하여 for the chief example, 에서 …에 이르기까지 for a range, -(으)ㄴ 이래로 for time.
+rule | وثيقة: 기록에 따르면. رواية: -다고 전해진다. | A document: 기록에 따르면. A tradition: -다고 전해진다.
+- 기록으로 남기다 | يوثّق كتابةً | to put on record
+- 기억을 더듬다 | يحاول أن يتذكّر | to search one's memory
+- 역사적인 순간 | لحظة تاريخية | a historic moment
+- 과거를 돌아보다 | ينظر إلى الماضي | to look back on the past
+> 노인은 기억을 더듬으며 천천히 이야기했다. | تكلّم الشيخ ببطء وهو يحاول أن يتذكّر. | The old man spoke slowly, searching his memory.
+> 과거를 돌아보지 않으면 같은 실수를 한다. | من لا ينظر إلى ماضيه يكرر أخطاءه. | If we don't look back on the past, we make the same mistakes.
+? 학자들은 바닷속에서 옛 배를 ___. | 발굴했다 / 멸망했다 / 유래했다 | استخراج الآثار: 발굴하다. | Bringing relics to light: 발굴하다.
+? 불에 탄 건물을 옛 모습 그대로 ___. | 복원했다 / 번성했다 / 회상했다 | إعادة الأصل: 복원하다. | Bringing back the original: 복원하다.
+? 경주___ 비롯한 옛 도시를 여행했다. | 를 / 에 / 와 | 을/를 비롯한. | 을/를 비롯한.
+? 대학에 ___ 이래로 줄곧 기숙사에서 살고 있다. | 입학한 / 입학할 / 입학하는 | -(으)ㄴ 이래로 = منذ أن. | -(으)ㄴ 이래로 = ever since.
+? 첫 출근 날의 긴장이 아직도 ___ 떠오른다. | 생생하게 / 번성하게 / 드물게 | ذكرى واضحة كأنها الآن: 생생하게. | A memory as clear as now: 생생하게.
+? 이 연못에는 하늘에서 내려온 사람이 살았다고 ___. | 전해진다 / 간직한다 / 발굴한다 | حكاية متوارثة: 전해진다. | A tale handed down: 전해진다.
+? “나는 끝까지 싸우리라”의 ‘-리라’는 ___를 나타낸다. | 의지 / 후회 / 비교 | عزم المتكلم. | The speaker's resolve.
+? 20년 만에 고향에 가니 ___을 느꼈다. 논이 모두 아파트로 바뀌었다. | 격세지감 / 온고지신 / 회고록 | الشعور بتغيّر الزمن: 격세지감. | Feeling how times have changed: 격세지감.

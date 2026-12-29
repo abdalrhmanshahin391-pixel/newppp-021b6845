@@ -10,7 +10,7 @@
 설레요 | يخفق قلبه شوقًا (설레다) | have a flutter of excitement (설레다) | 여행 가기 전날에는 항상 마음이 설레요. | يخفق قلبي دائمًا في الليلة التي تسبق السفر. | My heart always flutters the day before a trip. | 💓
 뿌듯해요 | يشعر بالفخر والرضا (뿌듯하다) | feel proud and satisfied (뿌듯하다) | 숙제를 다 끝내서 마음이 뿌듯해요. | أنا فخور بنفسي لأنني أنهيت كل واجباتي. | I feel proud because I've finished all my homework. | 😌
 허전해요 | يشعر بالفراغ (허전하다) | feel empty, feel something is missing (허전하다) | 언니가 결혼해서 집이 좀 허전해요. | تزوّجت أختي فصار البيت كأنه فارغ. | The house feels a bit empty since my sister got married. | 🍂
-안심해요 | يطمئنّ (안심하다) | feel relieved (안심하다) | 제 목소리를 들으면 어머니가 안심해요. | تطمئن أمي حين تسمع صوتي. | My mother feels relieved when she hears my voice. | 🤗
+안심해요 | يطمئنّ (안심하다) | feel relieved (안심하다) | 제 목소리를 들으면 엄마가 안심해요. | تطمئن أمي حين تسمع صوتي. | My mum feels relieved when she hears my voice. | 🤗
 지겨워요 | يكون مملًّا لكثرة تكراره (지겹다) | be tedious, be sick of (지겹다) | 매일 똑같은 음식은 정말 지겨워요. | الطعام نفسه كل يوم مملّ حقًا. | The same food every day is really tedious. | 🥱
 망설여요 | يتردّد (망설이다) | hesitate (망설이다) | 누르는 전화하기 전에 항상 망설여요. | تتردّد نور دائمًا قبل أن تتصل. | Nur always hesitates before making a call. | 🤔
 * 오랜만에 고향 음식을 먹고 {눈물}이 났어요. | أكلت طعام بلدي بعد مدة طويلة فدمعت عيناي. | Eating food from home after so long brought tears to my eyes.
@@ -113,20 +113,20 @@ rule | مع الفعل: 급하게 먹은 탓에 배가 아파요. واللوم �
 ? 비가 너무 많이 온 ___ 경기가 취소됐어요. | 탓에 / 덕분에 / 대로 | نلوم المطر: 탓에. | We blame the rain: 탓에.
 ? 급하게 ___ 탓에 배가 아파요. | 먹은 / 먹어 / 먹고 | الفعل قبل 탓에: -(으)ㄴ. | The verb before 탓에: -(으)ㄴ.
 ? 음식을 짜게 먹은 탓에 ___. | 계속 목이 말랐어요 / 건강해졌어요 / 기분이 좋았어요 | بعد 탓에 نتيجة سيئة. | A bad result follows 탓에.
-? 자기 실수인데 항상 남의 ___을 하는 사람이 있어요. | 탓 / 말 / 덕분 | يلوم غيره: 남의 탓을 하다. | To blame others: 남의 탓을 하다.
+? 자기 실수인데 항상 남의 ___을 하는 사람이 있어요. | 탓 / 때문 / 덕분 | يلوم غيره: 남의 탓을 하다. | To blame others: 남의 탓을 하다.
 ? 길이 막히는 것은 눈 ___이에요. | 때문 / 덕분 / 대신 | سبب محايد أو سيئ: 때문이에요. | A plain or bad cause: 때문이에요.
 
 @lesson G2 | -느라고·-는 바람에 | انشغلت بكذا، وفجأة حدث كذا | Busy doing, and all of a sudden
 intro | نهايتان للاعتذار اليومي: كنتُ مشغولًا بشيء فلم أفعل الآخر، أو حدث شيء مفاجئ أفسد الخطة. | Two endings for everyday excuses: I was busy with one thing and so missed another, or something sudden spoilt the plan.
 sum | انشغلت: 공부하느라고 전화를 못 받았어요. فجأة: 버스가 늦게 오는 바람에 지각했어요. | Busy with it: 공부하느라고 전화를 못 받았어요. Suddenly: 버스가 늦게 오는 바람에 지각했어요.
 # 공부하느라고 못 잤어요 | لم أنم لأنني كنت أدرس | Too busy studying to sleep
-rule | -느라고 = كنت مشغولًا بهذا ففاتني ذاك: 요리하느라고 전화를 못 받았어요. | -느라고 = I was busy with this, so I missed that: 요리하느라고 전화를 못 받았어요.
+rule | -느라고 = كنت مشغولًا بهذا ففاتني ذاك أو تعبت: 요리하느라고 전화를 못 받았어요. | -느라고 = busy with this, so I missed that or got tired: 요리하느라고 전화를 못 받았어요.
 rule | الفاعل واحد في الجزأين، والفعل عمل نقوم به لا صفة. | Both halves have the same subject, and the verb is something we do, not a description.
 rule | لا نضع الماضي قبلها: 자느라고 못 들었어요 (وليس 잤느라고). | No past tense before it: 자느라고 못 들었어요 (not 잤느라고).
 - 일하느라고 바빴어요. | كنت مشغولًا بالعمل. | I was busy working.
 - 자느라고 못 들었어요. | كنت نائمًا فلم أسمع. | I was asleep and didn't hear.
 - 이사하느라고 힘들었어요. | تعبت من الانتقال. | Moving house wore me out.
-- 책을 읽느라고 시간을 잊었어요. | نسيت الوقت وأنا أقرأ. | I lost track of time reading.
+- 책을 읽느라고 시간 가는 줄 몰랐어요. | لم أشعر بمرور الوقت وأنا أقرأ. | I lost track of time reading.
 - 오시느라고 고생하셨어요. | أهلًا بك، تعبت في الطريق. | Thank you for coming all this way.
 > 저는 시험공부를 하느라고 밤을 새웠어요. | سهرت الليل كله أدرس للامتحان. | I stayed up all night studying for the exam.
 > 요리하느라고 전화를 못 받았어요. | كنت أطبخ فلم أردّ على الهاتف. | I was cooking and couldn't answer the phone.
@@ -138,7 +138,7 @@ rule | لا نضع الماضي قبلها: 자느라고 못 들었어요 (ول�
 ? – 왜 전화를 안 받았어요? – 미안해요. ___ 못 들었어요. | 자느라고 / 자려고 / 자러 | كنت نائمًا فلم أسمع: 자느라고. | I was asleep and didn't hear: 자느라고.
 # 버스를 놓치는 바람에 | فاتتني الحافلة فجأة | Because I missed the bus
 rule | -는 바람에 = سبب مفاجئ أفسد الأمر: 버스를 놓치는 바람에 늦었어요. | -는 바람에 = a sudden cause that spoilt things: 버스를 놓치는 바람에 늦었어요.
-rule | الفعل قبلها دائمًا بـ -는 حتى عن الماضي، والنتيجة في الماضي. | The verb before it always takes -는, even about the past, and the result is in the past.
+rule | الفعل قبلها دائمًا بـ -는 حتى عن الماضي، والنتيجة تأتي عادةً في الماضي. | The verb before it always takes -는, even about the past, and the result is usually in the past.
 rule | الفاعلان قد يختلفان: 비가 오는 바람에 (제가) 못 갔어요. وهذا لا يصحّ مع -느라고. | The two subjects can differ: 비가 오는 바람에 (제가) 못 갔어요. That is impossible with -느라고.
 - 갑자기 비가 오는 바람에 | لأن المطر نزل فجأة | because it suddenly rained
 - 넘어지는 바람에 | لأنني وقعت | because I fell over
@@ -192,7 +192,7 @@ rule | العلاقات بين الناس 인간관계: فيها 인 (إنسان
 ? 그 부부는 지난달에 결혼했어요. 아직 ___이에요. | 신혼 / 미혼 / 관심 | أول الزواج: 신혼. | Newly married: 신혼.
 ? 컴퓨터가 인터넷에 ___되지 않아요. | 연결 / 관계 / 결혼 | الوصل بالشبكة: 연결. | A link to the network: 연결.
 ? “신혼”은 ___한 지 얼마 안 된 때예요. | 결혼 / 졸업 / 입학 | 혼 = زواج. | 혼 = marriage.
-? 친구와 잘 지내려면 ___가 중요해요. | 인간관계 / 연결 / 신혼 | العلاقات مع الناس: 인간관계. | Getting on with people: 인간관계.
+? 회사 생활에서는 일만큼 ___가 중요해요. | 인간관계 / 연결 / 신혼 | العلاقات مع الناس: 인간관계. | Getting on with people: 인간관계.
 ? “관계”와 “관심”에 모두 있는 글자는 “___”이에요. | 관 / 계 / 심 | الجذر المشترك 관 = صلة. | The shared root is 관, link.
 
 @lesson Q1 | 36과 복습 | مراجعة الوحدة 36 | Review: unit 36

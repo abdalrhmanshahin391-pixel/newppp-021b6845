@@ -10,12 +10,12 @@
 입장료 | رسم الدخول | admission fee | 학생 입장료는 3,000원이에요. | رسم دخول الطلاب 3000 وون. | Admission for students is 3,000 won. | 🎫
 매진 | نفاد التذاكر | sold out | 토요일 표는 벌써 매진이에요. | نفدت تذاكر السبت. | The tickets for Saturday are already sold out. | 🚫
 안내원 | مرشد، موظف استعلامات | guide, attendant | 안내원이 우리에게 길을 가르쳐 줬어요. | دلّنا موظف الاستعلامات على الطريق. | The attendant showed us the way. | 💁
-탈춤 | رقصة الأقنعة الكورية | Korean mask dance | 안동에서 탈춤을 처음 봤어요. | رأيت رقصة الأقنعة أول مرة في أندونغ. | I saw a mask dance for the first time in Andong. | 👺
+탈춤 | رقصة الأقنعة الكورية | Korean mask dance | 안동에서 탈춤을 처음 봤어요. | رأيت رقصة الأقنعة أول مرة في أندونغ. | I saw a mask dance for the first time in Andong. | 💃
 줄 | طابور، صف | queue, line | 매표소 앞에 줄이 아주 길어요. | الطابور طويل جدًا أمام شباك التذاكر. | The queue at the ticket office is very long. | 🧍
 예매해요 | يحجز تذكرة مسبقًا (예매하다) | book a ticket in advance (예매하다) | 저는 항상 인터넷으로 표를 예매해요. | أحجز التذاكر دائمًا عبر الإنترنت. | I always book tickets online. | 💻
 * {줄}이 길어서 한 시간 기다렸어요. | كان الطابور طويلًا فانتظرنا ساعة. | The queue was long, so we waited an hour.
 * 인기가 많으니까 미리 {예매하세요}. | احجز مسبقًا لأن الإقبال كبير. | It's popular, so book in advance.
-* 이 박물관의 {입장료}는 무료예요. | دخول المتحف مجاني. | Admission to the museum is free.
+* 이 박물관은 {입장료}가 없어요. | لا رسم دخول لهذا المتحف. | This museum has no admission fee.
 * {무대}가 멀어서 배우 얼굴이 잘 안 보였어요. | كانت الخشبة بعيدة فلم أرَ وجوه الممثلين جيدًا. | The stage was far away, so I couldn't see the actors' faces well.
 * 표가 {매진}이에요. 다음 공연을 볼까요? | نفدت التذاكر. هل نشاهد العرض التالي؟ | It's sold out. Shall we see the next show?
 * 친구가 {연극}에 나와서 보러 갔어요. | يمثّل صديقي في مسرحية فذهبت لأشاهدها. | My friend was in a play, so I went to see it.
@@ -94,7 +94,7 @@ rule | مع الاسم 후에 مباشرة: 수업 후에، 한 시간 후에. |
 ? 영화를 ___ 후에 저녁을 먹었어요. | 본 / 보는 / 볼 | قبل 후에 نضع -(으)ㄴ: 본. | Before 후에 comes -(으)ㄴ: 본.
 ? 손을 ___ 후에 식사하세요. | 씻은 / 씻는 / 씻고 | جذر بساكن: 씻은 후에. | A stem in a consonant: 씻은 후에.
 ? 내일 수업이 ___ 후에 만나요. | 끝난 / 끝날 / 끝나는 | حتى في المستقبل: 끝난 후에. | Even about the future: 끝난 후에.
-? 회의 ___ 후에 전화할게요. 지금은 회의 중이에요. | 끝난 / 끝날 / 끝나기 | قبل 후에: 끝난. | Before 후에: 끝난.
+? 회의가 ___ 후에 전화할게요. 지금은 회의 중이에요. | 끝난 / 끝날 / 끝나기 | قبل 후에: 끝난. | Before 후에: 끝난.
 ? 책을 읽은 후에 영화를 봤어요. 먼저 한 일은 ___예요. | 독서 / 영화 / 산책 | ما قبل 후에 حدث أولًا: القراءة. | What stands before 후에 came first: reading.
 ? 자___ 전에 이를 닦아요. | 기 / ㄴ / 는 | «قبل أن»: -기 전에. | “Before”: -기 전에.
 # 기다리는 동안 | في أثناء الانتظار | While waiting
@@ -110,7 +110,7 @@ rule | قد يكون لكل فعل فاعل آخر: 동생이 자는 동안 저�
 ? 아기가 ___ 동안 조용히 하세요. | 자는 / 잔 / 자고 | فعل + 는 동안: 자는 동안. | Verb + 는 동안: 자는 동안.
 ? 방학 ___ 매일 운동했어요. | 동안 / 은 동안 / 는 동안 | مع الاسم 동안 مباشرة. | After a noun just 동안.
 ? 한국에 ___ 동안 전주에 가고 싶어요. | 있는 / 있은 / 있고 | 있다 مع -는: 있는 동안. | 있다 takes -는: 있는 동안.
-? 두 시간 ___ 줄을 섰어요. | 동안 / 후에 / 전에 | مدّة الوقوف في الطابور: 동안. | How long we queued: 동안.
+? 저는 매일 두 시간 ___ 피아노를 연습해요. | 동안 / 후에 / 전에 | مدّة التدريب كل يوم: 동안. | How long the practice lasts: 동안.
 ? 지은 씨가 표를 사는 ___ 저는 물을 샀어요. | 동안 / 후에 / 전에 | بعد -는 تأتي 동안. | After -는 comes 동안.
 ? 비행기를 ___ 동안 영화를 두 편 봤어요. | 타고 있는 / 탄 / 타기 | حالة مستمرة: 타고 있는 동안. | Something going on: 타고 있는 동안.
 
@@ -145,7 +145,7 @@ rule | الإمكان في موقف معيّن هو -(으)ㄹ 수 있다: 오늘
 > 저는 자전거를 탈 줄 몰라요. | لا أعرف ركوب الدراجة. | I can't ride a bicycle.
 ? 저는 어렸을 때 배워서 피아노를 ___ 줄 알아요. | 칠 / 치는 / 치고 | قبل 줄 نضع -(으)ㄹ: 칠 줄. | Before 줄 comes -(으)ㄹ: 칠 줄.
 ? 수영을 안 배웠어요. 수영할 줄 ___. | 몰라요 / 알아요 / 없어요 | لم يتعلّم: 줄 몰라요. | He never learnt: 줄 몰라요.
-? 오늘은 바빠서 만날 ___ 없어요. | 수 / 줄 / 것 | إمكان في موقف: -(으)ㄹ 수 없다. | Ability in one situation: -(으)ㄹ 수 없다.
+? 오늘은 바빠서 만날 ___ 없어요. | 수 / 줄 / 때 | إمكان في موقف: -(으)ㄹ 수 없다. | Ability in one situation: -(으)ㄹ 수 없다.
 ? 리나 씨는 한글을 ___ 줄 알아요. | 읽을 / 읽 / 읽은 | جذر بساكن: 읽을 줄. | A stem in a consonant: 읽을 줄.
 ? – 운전할 줄 ___? – 네, 작년에 배웠어요. | 알아요 / 있어요 / 돼요 | مهارة: -(으)ㄹ 줄 알다. | A skill: -(으)ㄹ 줄 알다.
 ? 저는 만두를 ___ 줄 알아요. 어머니께 배웠어요. | 만들 / 만들을 / 만드는 | جذر ينتهي بـ ㄹ: 만들 줄. | A stem in ㄹ: 만들 줄.
@@ -159,7 +159,7 @@ rule | لاحظ ترتيب الأحداث في النص: -(으)려고، -는 동
 - 그림 | رسمة، لوحة | drawing, picture
 - 똑같아요. | مطابق تمامًا. | It's exactly the same.
 - 화가 | رسّام | painter
-> 토요일에 셀마는 지은 씨하고 미술관에 갔어요. ‘어린이 그림 10년’ 전시회를 보려고 갔어요. | ذهبت سلمى مع جيئون يوم السبت لمشاهدة معرض «عشر سنوات من رسوم الأطفال». | On Saturday Selma and Jieun went to see the exhibition “Ten years of children's drawings”.
+> 토요일에 셀마는 ‘어린이 그림 10년’ 전시회를 보려고 지은 씨하고 미술관에 갔어요. | ذهبت سلمى مع جيئون يوم السبت لمشاهدة معرض «عشر سنوات من رسوم الأطفال». | On Saturday Selma and Jieun went to see the exhibition “Ten years of children's drawings”.
 > 지은 씨가 표를 사는 동안 셀마는 먼저 들어갔어요. | بينما كانت جيئون تشتري التذاكر دخلت سلمى أولًا. | While Jieun was buying the tickets, Selma went in first.
 > 그림을 스무 장쯤 본 후에 셀마는 갑자기 멈췄어요. | بعد أن رأت نحو عشرين رسمة توقّفت فجأة. | After looking at about twenty drawings she suddenly stopped.
 > 그림 속에 옥탑방이 있었어요. 문 옆에는 셀마의 화분과 똑같은 화분이 있었어요! | في الرسمة غرفة على السطح، وبجانب الباب أصيص مطابق لأصيصها! | In the drawing was a rooftop room, and by the door a pot exactly like hers!

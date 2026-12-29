@@ -1,0 +1,243 @@
+@unit 76 | التعليم ونقل المعرفة | Teaching and passing on knowledge
+
+@words W1 | فن التعليم | The art of teaching
+교수법 | طريقة تدريس | teaching method | 좋은 교수법은 학생마다 달라요. | طريقة التدريس الجيدة تختلف من طالب إلى آخر. | A good teaching method differs from student to student. | 🧑‍🏫
+학습자 | متعلّم | learner | 이 교재는 학습자가 스스로 답을 찾게 해요. | هذا الكتاب يجعل المتعلّم يجد الجواب بنفسه. | This textbook lets the learner find the answer alone. | 📖
+눈높이 | مستوى الفهم (حرفيًا: ارتفاع العين) | someone's level (literally: eye level) | 아이의 눈높이에 맞춰 설명해 주세요. | اشرح بما يناسب مستوى الطفل. | Please explain it at the child's level. | 👀
+본보기 | قدوة، مثال يُحتذى | example to follow | 부모의 행동이 가장 좋은 본보기예요. | سلوك الوالدين أفضل قدوة. | What parents do is the best example. | 🌟
+칭찬 | مدح، ثناء | praise | 칭찬을 들으면 더 열심히 하게 돼요. | المدح يجعلنا نجتهد أكثر. | Praise makes you try harder. | 👏
+꾸중 | توبيخ | scolding | 숙제를 안 해서 꾸중을 들었어요. | وُبّخت لأنني لم أحلّ الواجب. | I was scolded for not doing my homework. | 😟
+주입식 교육 | تعليم قائم على التلقين | rote teaching, cramming | 많은 교사가 주입식 교육을 비판해요. | ينتقد كثير من المعلمين التعليم التلقيني. | Many teachers criticise rote teaching. | 🧠
+참관 수업 | حصة يحضرها الأهل أو معلّمون آخرون | open class for observers | 내일 학교에서 참관 수업이 열려요. | غدًا حصة مفتوحة للأهل في المدرسة. | Tomorrow the school holds an open class. | 🏫
+인내심 | صبر، طول بال | patience | 아이를 가르치려면 인내심이 필요해요. | تعليم الأطفال يحتاج إلى صبر. | You need patience to teach children. | ⏳
+이끌어요 | يقود، يوجّه (이끌다) | lead, guide (이끌다) | 좋은 교사는 질문으로 수업을 이끌어요. | المعلم الجيد يقود الدرس بالأسئلة. | A good teacher leads the class with questions. | 🧭
+북돋아요 | يشجّع، يرفع المعنويات (북돋다) | encourage, boost (북돋다) | 선생님의 한마디가 자신감을 북돋아요. | كلمة من المعلم ترفع الثقة بالنفس. | One word from a teacher boosts your confidence. | 🌱
+타일러요 | ينصح بلطف ويعيد إلى الصواب (타이르다) | reason gently with someone (타이르다) | 할머니는 화내지 않고 조용히 타일러요. | جدتي لا تغضب، بل تنصح بهدوء. | Grandma does not get angry; she reasons gently. | 👵
+* 설명은 {학습자}의 수준에 맞아야 한다. | يجب أن يناسب الشرح مستوى المتعلّم. | Explanations must suit the learner's level.
+* 선생님은 {꾸중} 대신 질문을 하셨다. | سأل المعلم بدل أن يوبّخ. | Instead of scolding, the teacher asked a question.
+* 작은 {칭찬}이 아이의 하루를 바꾼다. | مدح صغير يغيّر يوم الطفل. | A little praise changes a child's day.
+* 그는 끝까지 {인내심}을 잃지 않았다. | لم يفقد صبره حتى النهاية. | They never lost patience.
+* 토론이 {주입식} 교육을 조금씩 대신하고 있다. | يحلّ النقاش شيئًا فشيئًا محل التعليم التلقيني. | Discussion is slowly replacing rote teaching.
+* 형은 동생에게 {본보기}가 되고 싶어 한다. | يريد الأخ الأكبر أن يكون قدوة لأخيه. | The older brother wants to be an example to the younger.
+
+@lesson S1 | 학교를 논하다 | نناقش أمر المدرسة | Discussing school
+intro | ندوة عن المدرسة: ما مشكلتها وما الحل؟ نتعلّم كيف نحدّد أصل المشكلة، وكيف نقترح بديلًا دون أن نهدم كل شيء. | A panel on school: what is wrong with it, and what could be done? We learn to put a finger on the root of a problem and to offer an alternative without tearing everything down.
+sum | نحدّد المشكلة: 문제는 …는 데 있다. ونقترح: …는 방향으로 바뀌어야 한다. ونتدرّج: 단계적으로. | We locate the problem: 문제는 …는 데 있다. We propose: …는 방향으로 바뀌어야 한다. We go step by step: 단계적으로.
+# 문제를 짚다 | نضع إصبعنا على المشكلة | Naming the problem
+rule | 문제는 -(으)ㄴ/는 데(에) 있다 = المشكلة تكمن في: 문제는 시험만 보는 데 있다. | 문제는 -(으)ㄴ/는 데(에) 있다 = the problem lies in: 문제는 시험만 보는 데 있다.
+rule | -다 보니 = لأننا ظللنا نفعل: 점수만 따지다 보니 질문이 사라졌다. | -다 보니 = through doing it all the time: 점수만 따지다 보니 질문이 사라졌다.
+rule | نخفّف النقد بـ 자체: 시험 자체가 나쁜 것은 아니다. | Soften criticism with 자체: 시험 자체가 나쁜 것은 아니다.
+- 점수만 따지다 | لا يهتم إلا بالعلامات | to care only about marks
+- 근본적인 원인 | السبب الجذري | the root cause
+- 시험 자체가 나쁜 것은 아니다. | الامتحان في ذاته ليس سيئًا. | Exams as such are not bad.
+- 획일적인 교육 | تعليم على قالب واحد | one-size-fits-all education
+- 뒤처지는 학생 | طالب يتخلّف عن غيره | a pupil who falls behind
+> 문제는 시험만 중시하는 데 있다. | المشكلة تكمن في الاهتمام بالامتحان وحده. | The problem lies in valuing only exams.
+> 외우기만 하다 보니 질문이 사라졌다. | من كثرة الحفظ اختفت الأسئلة. | With all that memorising, questions vanished.
+? 근본적인 문제는 모든 학생을 똑같이 가르치는 ___ 있다. | 데 / 것 / 줄 | الصيغة: -는 데 있다. | The pattern: -는 데 있다.
+? 점수만 ___ 보니 배우는 즐거움을 잊었다. | 따지다 / 따지고 / 따져서 | التكرار يقود إلى نتيجة: -다 보니. | Repetition leads to a result: -다 보니.
+? 시험 ___가 나쁜 것은 아니다. 시험만 보는 것이 문제다. | 자체 / 대신 / 이외 | الشيء في ذاته: 자체. | The thing as such: 자체.
+? 학생마다 다른데 모두 똑같이 가르친다. 이것이 ___ 교육이다. | 획일적인 / 창의적인 / 개별적인 | قالب واحد للجميع: 획일적. | One mould for all: 획일적.
+? 수업이 너무 빨라서 ___ 학생이 늘고 있다. | 뒤처지는 / 앞서가는 / 이끄는 | السرعة تجعل بعضهم يتخلّف: 뒤처지다. | The pace leaves some behind: 뒤처지다.
+? 겉으로 보이는 문제보다 ___ 원인을 찾아야 한다. | 근본적인 / 일시적인 / 우연한 | نبحث عن الجذر: 근본적인 원인. | We look for the root: 근본적인 원인.
+# 대안을 내놓다 | نقترح بديلًا | Offering an alternative
+rule | نقترح اتجاهًا: -는 방향으로 바뀌어야 한다: 질문을 늘리는 방향으로 바뀌어야 한다. | Propose a direction: 질문을 늘리는 방향으로 바뀌어야 한다.
+rule | نتدرّج: 단계적으로، 우선: 우선 한 반에서 시작해 볼 수 있다. | Go gradually: 단계적으로, 우선: 우선 한 반에서 시작해 볼 수 있다.
+rule | نعترف بالصعوبة: 쉽지는 않겠지만 시도해 볼 만하다. | Admit the difficulty: 쉽지는 않겠지만 시도해 볼 만하다.
+- 대안을 내놓다 | يقدّم بديلًا | to put forward an alternative
+- 단계적으로 | بالتدريج، على مراحل | step by step
+- 시도해 볼 만하다. | الأمر يستحق المحاولة. | It is worth trying.
+- 현장의 목소리 | رأي من يعملون في الميدان | the voice of those on the ground
+> 학교는 단계적으로 바뀌어야 한다. | يجب أن تتغيّر المدرسة بالتدريج. | Schools must change step by step.
+> 현장의 목소리를 먼저 들어야 한다. | يجب أن نسمع أولًا من يعملون في الميدان. | We must first hear those who do the work.
+? 비판만 하지 말고 ___을 내놓아 주십시오. | 대안 / 불만 / 점수 | بعد النقد نحتاج بديلًا: 대안. | After criticism we need an alternative: 대안.
+? 하루아침에 바꿀 수는 없으니 ___ 바꿔 가야 한다. | 단계적으로 / 한꺼번에 / 갑자기 | ليس دفعة واحدة، بل بالتدريج. | Not overnight, so step by step.
+? 수업은 학생이 더 많이 말하는 ___으로 바뀌어야 한다. | 방향 / 원인 / 점수 | نقترح اتجاهًا: -는 방향으로. | We propose a direction: -는 방향으로.
+? 쉽지는 않겠지만 한번 시도해 볼 ___. | 만하다 / 뻔하다 / 뿐이다 | يستحق المحاولة: -(으)ㄹ 만하다. | Worth trying: -(으)ㄹ 만하다.
+? 교사들의 의견, 즉 ___의 목소리를 들어야 한다. | 현장 / 방송 / 미래 | المعلمون هم أهل الميدان: 현장. | Teachers are the people on the ground: 현장.
+? ___ 한 반에서 시작하고, 결과가 좋으면 전교로 넓히자. | 우선 / 결국 / 드디어 | نبدأ بخطوة أولى: 우선. | We begin with a first step: 우선.
+
+@words W2 | المعرفة والثقافة | Knowledge and culture
+지식 | معرفة، معلومات | knowledge | 지식은 나눌수록 커져요. | المعرفة تكبر كلما تقاسمناها. | Knowledge grows the more we share it. | 📚
+교양 | ثقافة عامة | general education, culture | 교양을 쌓으려고 역사책을 읽어요. | يقرأ كتب التاريخ ليزيد ثقافته. | They read history books to broaden their mind. | 🎻
+고전 | عمل كلاسيكي خالد | classic (a work) | 고전은 시대가 바뀌어도 계속 읽혀요. | تظل الأعمال الكلاسيكية تُقرأ وإن تغيّر الزمن. | Classics are read on even when times change. | 🏺
+백과사전 | موسوعة | encyclopedia | 어릴 때 백과사전을 매일 펼쳐 봤어요. | كنت أفتح الموسوعة كل يوم في صغري. | As a child I opened the encyclopedia every day. | 📗
+장인 | حِرفيّ ماهر | master craftsman | 이 그릇은 장인이 손으로 만들었어요. | صنع هذا الإناء حِرفيّ ماهر بيده. | A master craftsman made this bowl by hand. | 🛠️
+스승 | معلّم مُربٍّ له فضل | mentor, master | 그분은 제 인생의 스승이에요. | هو معلّم حياتي. | That person is the mentor of my life. | 🙇
+제자 | تلميذ يتعلّم على يد معلّم | disciple, pupil | 제자가 스승의 기술을 이어받았어요. | ورث التلميذ صنعة معلّمه. | The pupil took over the master's craft. | 🧑‍🎓
+비법 | سرّ الصنعة | secret method | 할머니만의 비법이 있어요. | لجدتي سرّها الخاص. | Grandma has a secret method of her own. | 🤫
+서당 | كُتّاب، مدرسة القرية قديمًا | village school of old times | 옛날 아이들은 서당에서 글을 배웠어요. | كان أطفال الماضي يتعلّمون القراءة في الكُتّاب. | Children long ago learned to read at the village school. | 🏚️
+전수해요 | ينقل صنعة أو علمًا (전수하다) | hand down a skill (전수하다) | 그 요리사는 젊은 사람들에게 기술을 전수해요. | ينقل ذلك الطاهي مهارته إلى الشباب. | That chef hands down the craft to young people. | 🤲
+물려줘요 | يورّث، يترك لمن بعده (물려주다) | pass on, leave to (물려주다) | 어머니가 딸에게 요리책을 물려줘요. | تورّث الأم ابنتها كتاب الطبخ. | The mother passes her cookbook on to her daughter. | 🎁
+터득해요 | يتقن الشيء بالتجربة (터득하다) | learn through practice (터득하다) | 오래 하다 보면 요령을 스스로 터득해요. | مع طول الممارسة يكتشف المرء السرّ بنفسه. | If you do it long enough, you work out the knack yourself. | 🧩
+* {지식}과 지혜는 같은 것이 아니다. | المعرفة والحكمة ليستا شيئًا واحدًا. | Knowledge and wisdom are not the same thing.
+* {장인}은 하루도 연습을 쉬지 않는다. | الحِرفيّ الماهر لا يترك التمرين يومًا واحدًا. | A master craftsman never rests from practice for a day.
+* 좋은 {스승}은 답보다 질문을 준다. | المعلم الجيد يعطي أسئلة أكثر من الأجوبة. | A good mentor gives questions rather than answers.
+* 그 집은 삼대째 {비법}을 지켜 왔다. | تحافظ تلك العائلة على سرّ الصنعة منذ ثلاثة أجيال. | That family has kept its secret for three generations.
+* 그는 책 없이 기술을 {터득했다}. | أتقن الصنعة دون كتاب. | He mastered the skill without a book.
+* 우리는 다음 세대에 무엇을 {물려줄까}? | ماذا سنورّث الجيل القادم؟ | What shall we pass on to the next generation?
+
+@lesson G1 | 한자어와 고유어 | الكلمات الصينية الأصل والأصيلة | Sino-Korean and native words
+intro | للشيء الواحد في الكورية كلمتان غالبًا: كلمة أصيلة قريبة من القلب، وكلمة من أصل صيني أكثر رسمية ودقة. اختيار إحداهما يغيّر نبرة الجملة كلها. | Korean often has two words for one thing: a native word close to the heart and a Sino-Korean one that is more formal and exact. Which one you choose changes the tone of the whole sentence.
+sum | نقول 나이 في الكلام و 연령 في الاستمارة. وفعل أصيل واحد مثل 고치다 يقابله 수리하다، 치료하다، 수정하다، 개선하다. | We say 나이 in speech and 연령 on a form. One native verb such as 고치다 matches 수리하다, 치료하다, 수정하다 and 개선하다.
+# 같은 뜻, 다른 느낌 | المعنى واحد والنبرة تختلف | Same meaning, different tone
+rule | الكلمة الأصيلة للكلام اليومي، والصينية الأصل للكتابة الرسمية: 나이 / 연령، 이 / 치아. | The native word is for daily talk, the Sino-Korean one for formal writing: 나이 / 연령, 이 / 치아.
+rule | أحيانًا تكون الصينية الأصل أكثر احترامًا: 나이 للصديق، 연세 للكبير. | Sometimes the Sino-Korean word is the respectful one: 나이 for a friend, 연세 for an elder.
+rule | لا نخلط النبرتين: مع الطفل نقول 이 닦자 وليس 치아. | Don't mix the tones: to a child we say 이 닦자, not 치아.
+- 연령 | العمر (في الاستمارات) | age (on forms)
+- 연세 | عمر شخص كبير (باحترام) | an elder's age (respectful)
+- 치아 | الأسنان (في العيادة) | teeth (medical)
+- 주택 | مسكن (رسميًا) | housing, dwelling (formal)
+- 언어 | لغة (بمعنى علمي) | language (scholarly)
+> 할아버지는 올해 연세가 여든이세요. | عمر جدي هذا العام ثمانون. | Grandfather is eighty this year.
+> 이 놀이 기구에는 연령 제한이 있습니다. | لهذه اللعبة حدّ للعمر. | There is an age limit for this ride.
+? 할머니, 올해 ___가 어떻게 되세요? | 연세 / 연령 / 세대 | للكبار: 연세가 어떻게 되세요? | To elders: 연세가 어떻게 되세요?
+? 안내문: “이용 가능 ___: 만 12세 이상” | 연령 / 연세 / 살 | في النص الرسمي: 연령. | In an official text: 연령.
+? 엄마가 세 살 아이에게: “자기 전에 ___ 닦자.” | 이 / 치아 / 구강 | مع الطفل الكلمة الأصيلة: 이. | With a child the native word: 이.
+? 정부는 내년에 공공 ___ 2만 채를 짓는다고 발표했다. | 주택 / 집안 / 살림 | في الأخبار الرسمية: 공공 주택. | In official news: 공공 주택.
+? 친구에게 “우리 ___에 놀러 와”라고 하지, ‘주택’이라고 하지 않는다. | 집 / 건물 / 언어 | بين الأصدقاء الكلمة الأصيلة: 집. | Among friends the native word: 집.
+? 인간의 ___ 능력을 연구하는 학문이 언어학이다. | 언어 / 말씀 / 이야기 | في العلم: 언어، ومنها 언어학. | In scholarship: 언어, as in 언어학.
+# 고치다의 네 얼굴 | أربعة وجوه لفعل 고치다 | Four faces of 고치다
+rule | 고치다 فعل أصيل واسع، والكلمات الصينية الأصل تقسمه: للآلة 수리하다، للمرض 치료하다. | 고치다 is a broad native verb; Sino-Korean words divide it up: 수리하다 for machines, 치료하다 for illness.
+rule | للنص 수정하다، وللنظام أو الظروف 개선하다. | 수정하다 for a text, 개선하다 for a system or conditions.
+- 자전거를 수리하다 | يصلح دراجة | to repair a bicycle
+- 병을 치료하다 | يعالج مرضًا | to treat an illness
+- 원고를 수정하다 | يصحّح مسوّدة | to revise a manuscript
+- 환경을 개선하다 | يحسّن الظروف | to improve conditions
+- 버릇을 고치다 | يتخلّص من عادة سيئة | to break a habit
+> 편집자가 원고를 세 번 수정했다. | صحّح المحرّر المسوّدة ثلاث مرات. | The editor revised the manuscript three times.
+> 우리는 근무 환경을 개선해야 한다. | يجب أن نحسّن ظروف العمل. | We must improve working conditions.
+? 의사는 최신 기술로 환자를 ___. | 치료했다 / 수리했다 / 수정했다 | للمرضى: 치료하다. | For patients: 치료하다.
+? 보고서에 틀린 숫자가 있어서 급히 ___. | 수정했다 / 수리했다 / 치료했다 | للنصوص والأرقام: 수정하다. | For texts and figures: 수정하다.
+? 고장 난 엘리베이터를 ___ 중입니다. 계단을 이용해 주십시오. | 수리 / 치료 / 개선 | للآلات: 수리. | For machines: 수리.
+? 시는 낡은 교통 체계를 ___ 위해 예산을 늘렸다. | 개선하기 / 치료하기 / 수선하기 | للنظام: 개선하다. | For a system: 개선하다.
+? 손톱을 깨무는 버릇은 꼭 ___ 한다. | 고쳐야 / 수리해야 / 수선해야 | للعادات الفعل الأصيل: 버릇을 고치다. | For habits the native verb: 버릇을 고치다.
+? 기계에도, 병에도, 글에도 쓸 수 있는 넓은 동사는 ‘___’이다. | 고치다 / 수리하다 / 수정하다 | الفعل الأصيل يغطي الكل. | The native verb covers them all.
+# 숫자와 함께 | مع الأعداد | With numbers
+rule | العدد الأصيل مع كلمة أصيلة: 스무 살، 세 사람. والصيني مع الصينية: 20세، 3인. | Native numbers go with native words: 스무 살, 세 사람. Sino-Korean ones with Sino-Korean words: 20세, 3인.
+rule | للأشهر: 여섯 달 في الكلام و 6개월 في الكتابة. | For months: 여섯 달 in speech, 6개월 (육 개월) in writing.
+- 스무 살 | عشرون سنة (في الكلام) | twenty years old (spoken)
+- 이십 세 | عشرون سنة (في الكتابة) | twenty years old (written)
+- 여섯 달 | ستة أشهر (في الكلام) | six months (spoken)
+- 육 개월 | ستة أشهر (في الكتابة) | six months (written)
+> 한국에 온 지 여섯 달이 지났다. | مضت ستة أشهر على مجيئي إلى كوريا. | Six months have passed since I came to Korea.
+> 회비는 육 개월마다 냅니다. | تُدفع رسوم الاشتراك كل ستة أشهر. | The membership fee is paid every six months.
+? 우리 막내는 올해 열두 ___이 됐어요. | 살 / 세 / 인 | العدد الأصيل 열두 مع 살. | Native 열두 goes with 살.
+? “만 십팔 ___ 이상 관람 가능”이라고 적혀 있다. | 세 / 살 / 달 | العدد الصيني 십팔 مع 세. | Sino-Korean 십팔 goes with 세.
+? 계약 기간은 십이 ___이다. | 개월 / 달 / 살 | 십이 مع 개월، و열두 مع 달. | 십이 goes with 개월, 열두 with 달.
+? 아기가 태어난 지 석 ___이 지났다. | 달 / 개월 / 년 | 석 عدد أصيل مع 달: 석 달. | 석 is native and goes with 달: 석 달.
+? 점심 먹으러 세 ___이 왔어요. | 사람 / 인 / 세 | في الكلام: 세 사람. | In speech: 세 사람.
+? 메뉴판의 ‘2인분’은 ___ 먹을 수 있는 양이다. | 두 사람이 / 두 시간 동안 / 두 달 동안 | 2인분 = لشخصين. | 2인분 = for two people.
+
+@lesson G2 | 비·불·무·미·재·초 | سوابق ولواحق | Prefixes and suffixes
+intro | مقطع واحد في أول الكلمة أو آخرها يصنع كلمة جديدة: 가능 ممكن، 불가능 مستحيل، 가능성 إمكانية. من يعرف عشرة مقاطع يفهم مئات الكلمات. | One syllable at the front or the end makes a new word: 가능 possible, 불가능 impossible, 가능성 possibility. Know ten of them and you understand hundreds of words.
+sum | للنفي 비، 불(부)، 무، 미. و재 = مرة أخرى، 초 = فوق العادة. وفي الآخر -성 = صفة الشيء، -화 = تحويل. | To negate: 비, 불 (부), 무, 미. 재 = again, 초 = beyond. At the end -성 = quality, -화 = turning into.
+# 비·불·무·미 | أربع طرق للنفي | Four ways to negate
+rule | 무 = لا يوجد: 무관심، 무료. و미 = لم يتم بعد: 미완성، 미성년자. | 무 = without: 무관심, 무료. 미 = not yet: 미완성, 미성년자.
+rule | 비 = ليس من هذا النوع: 비공식، 비현실적. و불 = ليس كذلك: 불가능، 불공평. | 비 = not of that kind: 비공식, 비현실적. 불 = un-: 불가능, 불공평.
+rule | قبل ㄷ و ㅈ تصير 불 في كلمات كثيرة 부: 부정확، 부주의، 부도덕. | Before ㄷ and ㅈ, 불 becomes 부 in many words: 부정확, 부주의, 부도덕.
+- 무관심 | عدم اهتمام | indifference
+- 미완성 | غير مكتمل | unfinished
+- 비공식 | غير رسمي | unofficial
+- 불공평 | عدم إنصاف | unfairness
+- 부주의 | قلة انتباه | carelessness
+> 이 소설은 미완성으로 남았다. | بقيت هذه الرواية غير مكتملة. | This novel was left unfinished.
+> 부주의가 큰 사고를 불렀다. | قلة الانتباه سبّبت حادثًا كبيرًا. | Carelessness caused a serious accident.
+? 작곡가가 끝내지 못한 곡을 ‘___완성 교향곡’이라고 한다. | 미 / 무 / 비 | لم يكتمل بعد: 미완성. | Not yet complete: 미완성.
+? 이웃에 대한 ___관심이 외로운 사람을 더 외롭게 한다. | 무 / 미 / 불 | لا يوجد اهتمام: 무관심. | No interest at all: 무관심.
+? 아직 발표되지 않은 ___공식 자료입니다. | 비 / 불 / 무 | ليس رسميًا: 비공식. | Not official: 비공식.
+? 같은 일을 하고 돈을 적게 받는 것은 ___공평하다. | 불 / 미 / 재 | ليس منصفًا: 불공평. | Not fair: 불공평.
+? ‘정확’의 반대말은 ‘___’이다. | 부정확 / 비정확 / 미정확 | قبل ㅈ نقول 부 بدل 불: 부정확. | Before ㅈ 불 turns into 부: 부정확.
+? 만 18세의 학생은 아직 성년이 아니다. 즉, ___성년자이다. | 미 / 비 / 불 | لم يبلغ بعد: 미성년자. | Not yet of age: 미성년자.
+# 재·초 | مرة أخرى، وفوق العادة | Again, and beyond
+rule | 재 = مرة أخرى: 재활용، 재시험، 재발급. | 재 = again: 재활용, 재시험, 재발급.
+rule | 초 = يتجاوز العادي: 초고속، 초미세 먼지، 초능력. | 초 = beyond the ordinary: 초고속, 초미세 먼지, 초능력.
+- 재활용 | إعادة تدوير | recycling
+- 재시험 | إعادة امتحان | a resit
+- 초고속 인터넷 | إنترنت فائق السرعة | high-speed internet
+- 초능력 | قدرة خارقة | superpower
+> 낮은 점수를 받아서 재시험을 봤다. | حصلت على علامة متدنّية فأعدت الامتحان. | I got a low mark and took a resit.
+> 유리병은 재활용이 가능하다. | يمكن إعادة تدوير الزجاجات. | Glass bottles can be recycled.
+? 카드를 잃어버려서 ___발급을 신청했다. | 재 / 초 / 미 | إصدار من جديد: 재발급. | Issued again: 재발급.
+? 하늘을 나는 ___능력을 가진 주인공이 나온다. | 초 / 재 / 무 | قدرة تفوق البشر: 초능력. | An ability beyond humans: 초능력.
+? 플라스틱을 버리지 말고 ___하세요. | 재활용 / 재시험 / 초고속 | نستعمله من جديد: 재활용. | We use it again: 재활용.
+? ‘초고속’은 ___ 빠르다는 뜻이다. | 아주 / 조금 / 다시 | 초 = أكثر من العادي بكثير. | 초 = far more than ordinary.
+? 문을 닫았던 가게가 다음 달에 ___개장한다. | 재 / 불 / 초 | يفتح مرة أخرى: 재개장. | It opens again: 재개장.
+? 회의를 다시 시작하는 것을 회의 ___라고 한다. | 재개 / 초과 / 무시 | 재 = مرة أخرى: 재개 استئناف. | 재 = again: 재개, resumption.
+# -성·-화 | لاحقتان تصنعان أسماء | Two suffixes that make nouns
+rule | -성 = صفة الشيء: 중요성 أهمية، 창의성 إبداع، 가능성 إمكانية. | -성 = the quality: 중요성 importance, 창의성 creativity, 가능성 possibility.
+rule | -화 = يصير كذلك، ومعها 되다 أو 하다: 고령화، 세계화، 자동화되다. | -화 = becoming so, with 되다 or 하다: 고령화, 세계화, 자동화되다.
+- 창의성 | إبداع | creativity
+- 중요성 | أهمية | importance
+- 고령화 | ازدياد نسبة كبار السن | the ageing of society
+- 전문화되다 | يصير متخصّصًا | to become specialised
+> 교육의 중요성은 아무리 강조해도 지나치지 않다. | مهما شدّدنا على أهمية التعليم فلن نبالغ. | The importance of education cannot be stressed enough.
+> 공장이 빠르게 자동화되고 있다. | تتحوّل المصانع سريعًا إلى الأتمتة. | Factories are quickly being automated.
+? 새로운 생각을 해내는 힘, 즉 창의___을 길러야 한다. | 성 / 화 / 자 | صفة: 창의성. | A quality: 창의성.
+? 노인 인구가 늘어나는 고령___는 많은 나라의 문제다. | 화 / 성 / 감 | تحوّل: 고령화. | A process of change: 고령화.
+? 환경 보호의 중요___을 다시 깨달았다. | 성 / 화 / 식 | أهمية الشيء: 중요성. | The importance of something: 중요성.
+? 지식이 점점 더 전문화___ 있다. | 되고 / 이고 / 보고 | التحوّل من نفسه: -화되다. | It becomes so: -화되다.
+? ‘세계화’는 세계가 하나처럼 ___ 것을 말한다. | 되어 가는 / 없어지는 / 멈추는 | -화 تعني الصيرورة. | -화 means becoming.
+? 약의 안전___을 확인하기 위해 여러 번 실험했다. | 성 / 화 / 적 | صفة السلامة: 안전성. | The quality of being safe: 안전성.
+
+@lesson R1 | 읽기: 물이 알려 준다 | نص للقراءة: الماء يخبرك | Reading: The water will tell you
+intro | صورة لحِرفيّ مسنّ يصنع الورق التقليدي 한지 ولا يشرح لتلميذه شيئًا. أهو معلم سيئ أم معلم عظيم؟ | A portrait of an old craftsman who makes traditional paper, 한지, and explains nothing to his pupil. Is he a bad teacher or a great one?
+sum | قرأنا نصًا عن معرفة لا تنتقل بالكلام، وتعلّمنا أربع عبارات عن التعلّم. | We read about knowledge that words cannot pass on, and learned four sayings about learning.
+# 스승과 제자 | المعلم وتلميذه | Master and pupil
+rule | يتكلم المعلم المسنّ مع تلميذ بالغ بـ 자네 و -(으)ㄹ 걸세، وهي لهجة كبار السن. | An old master speaks to a grown pupil with 자네 and -(으)ㄹ 걸세, the speech of older men.
+rule | -기만 하다 = لا يفعل غير ذلك: 적기만 하다 يكتب ولا يفعل شيئًا آخر. | -기만 하다 = do nothing else: 적기만 하다, only take notes.
+- 번번이 | في كل مرة | every single time
+- 문득 | فجأة خطر له | all of a sudden
+- 질기다 | متين لا يتمزّق | tough, hard to tear
+- 진작 | منذ وقت أبكر | earlier, long before now
+> 전주의 한 골목에서 한지를 만드는 노인은 제자에게 거의 말을 하지 않는다. | في زقاق بجونجو يصنع مسنٌّ ورق الهانجي، ولا يكاد يكلّم تلميذه. | In an alley in Jeonju an old man makes hanji and hardly speaks to his pupil.
+> 제자가 “얼마나 저어야 합니까?” 하고 물으면 “물이 알려 준다”고만 한다. | إذا سأله: كم أحرّك الماء؟ قال فقط: الماء يخبرك. | When asked how long to stir, he only says, “The water will tell you.”
+> 대학에서 모든 것을 책으로 배운 제자에게 그 대답은 답답하기만 했다. | كان هذا الجواب مزعجًا لتلميذ تعلّم كل شيء في الجامعة من الكتب. | To a pupil who had learned all from books, that answer was maddening.
+> 그는 공책에 물의 온도와 시간을 적었다. 그러나 종이는 번번이 찢어졌다. | كتب في دفتره حرارة الماء والوقت، لكن الورق كان يتمزّق كل مرة. | He noted the water's temperature and the time. Yet the paper always tore.
+> 2년째 되던 겨울, 그는 문득 손끝에서 물의 무게가 달라지는 것을 느꼈다. | في الشتاء الثاني أحسّ فجأة بوزن الماء يتغيّر عند أطراف أصابعه. | In the second winter he suddenly felt the weight of the water change.
+> 그날 뜬 종이는 얇고도 질겼다. 노인은 종이를 햇빛에 비춰 보고 웃었다. | كان ورق ذلك اليوم رقيقًا ومتينًا. رفعه المسنّ إلى الضوء وابتسم. | That day's paper was thin yet tough. The old man held it up and smiled.
+> “왜 진작 말씀해 주시지 않았습니까?” “말했으면 자네는 적기만 했을 걸세.” | «لِمَ لم تخبرني من قبل؟» «لو أخبرتك لاكتفيت بالكتابة». | “Why didn't you tell me sooner?” “You would only have written it down.”
+> 말로 전할 수 있는 지식이 있고, 기다려야만 전해지는 지식이 있다. | هناك معرفة تنقلها الكلمات، ومعرفة لا تنتقل إلا بالصبر. | Some knowledge can be told, and some is passed on only by waiting.
+? 제자가 처음에 답답했던 것은 스승이 ___ 때문이다. | 자세히 설명해 주지 않았기 / 화를 자주 냈기 / 돈을 주지 않았기 | كان يقول فقط: الماء يخبرك. | He would only say that the water would tell.
+? 제자는 물의 온도와 시간을 ___ 방법으로 배우려고 했다. | 기록하는 / 느끼는 / 물려주는 | كان يكتب كل شيء في دفتره. | He wrote everything in a notebook.
+? 처음 만든 종이는 ___. | 자꾸 찢어졌다 / 아주 질겼다 / 비싸게 팔렸다 | 번번이 찢어졌다 = تمزّق كل مرة. | 번번이 찢어졌다 = it tore every time.
+? 2년째 겨울에 제자는 물의 변화를 ___으로 알게 되었다. | 손끝 / 책 / 공책 | أحسّ به بأطراف أصابعه. | He felt it in his fingertips.
+? 스승이 미리 말하지 않은 것은 제자가 ___ 바랐기 때문이다. | 스스로 터득하기를 / 포기하기를 / 대학에 가기를 | أراد أن يكتشف بنفسه. | He wanted him to find it out for himself.
+? 이 글에서 말하는 ‘기다려야만 전해지는 지식’은 ___ 얻는 지식이다. | 경험으로 / 사전에서 / 시험으로 | معرفة تأتي من التجربة الطويلة. | Knowledge that comes from long experience.
+# 배움에 대한 말 | عبارات عن التعلّم | Sayings about learning
+rule | 청출어람 = الأزرق يخرج من النيلة ويفوقها زرقة: تلميذ يتفوّق على معلّمه. | 청출어람 = the blue that comes from the indigo plant and is bluer than it: a pupil who outdoes the master.
+rule | 기역 أول حرف في 한글 ويشبه المنجل، ومنه: 낫 놓고 기역 자도 모른다. | 기역 is the first letter of 한글 and looks like a sickle (낫), hence: 낫 놓고 기역 자도 모른다.
+- 청출어람 | التلميذ يفوق معلّمه | the pupil outdoes the master
+- 대기만성 | العظيم ينضج متأخرًا | great talents mature late
+- 낫 놓고 기역 자도 모른다 | أمّي لا يعرف حتى الألف | not to know A from B
+- 서당 개 삼 년이면 풍월을 읊는다 | طول المعاشرة يعلّم | You pick things up by being around them
+> 스승은 제자의 작품을 보고 청출어람이라며 기뻐했다. | رأى المعلم عمل تلميذه ففرح وقال: لقد فاقني. | Seeing the pupil's work, the master rejoiced that he had been outdone.
+> 그는 쉰 살에 첫 소설을 낸 대기만성의 작가다. | هو كاتب نضج متأخرًا، نشر روايته الأولى في الخمسين. | He is a late-blooming writer whose first novel came out at fifty.
+? 제자의 그림이 스승의 그림보다 낫다. 이것이 ___이다. | 청출어람 / 대기만성 / 자화자찬 | التلميذ تفوّق على معلّمه. | The pupil has outdone the master.
+? 젊을 때는 알려지지 않았지만 예순에 큰 화가가 되었다. ___이라는 말이 어울린다. | 대기만성 / 청출어람 / 적반하장 | نجاح متأخر كبير: 대기만성. | Great success late in life: 대기만성.
+? 서당 개 삼 년이면 풍월을 ___. | 읊는다 / 듣는다 / 모른다 | كلمات المثل ثابتة: 읊는다. | The proverb is fixed: 읊는다.
+? 식당에서 3년 일하더니 요리를 배운 적도 없는데 잘한다. ___더니 정말이다. | 서당 개 삼 년이면 풍월을 읊는다 / 낫 놓고 기역 자도 모른다 / 빈 수레가 요란하다 | تعلّم من طول المعاشرة. | It was learned just by being around it.
+? 글을 전혀 읽지 못하는 사람을 두고 “낫 놓고 ___ 자도 모른다”고 한다. | 기역 / 미음 / 이응 | المنجل يشبه الحرف ㄱ. | A sickle looks like the letter ㄱ.
+? “아이가 늦된다고 걱정 마세요. ___이라고 하잖아요.” | 대기만성 / 시시비비 / 박장대소 | نطمئن الأهل: العظيم ينضج متأخرًا. | We reassure the parents: great talents mature late.
+
+@lesson Q1 | 76과 복습 | مراجعة الوحدة 76 | Review: unit 76
+intro | مراجعة كلمات التعليم والمعرفة، والكلمات الصينية الأصل، والسوابق واللواحق. | Review of the words of teaching and knowledge, Sino-Korean words, prefixes and suffixes.
+sum | راجعنا الوحدة 76. التالي: الأجيال ولغة الشباب، وكلمات الإنجليزية التي صارت كورية. | Unit 76 reviewed. Next: generations, the way young people talk, and English words turned Korean.
+words
+# 배우고 전하고 | نتعلّم وننقل | Learning and passing on
+rule | الكلمة الأصيلة للكلام، والصينية الأصل للكتابة: 나이 / 연령. | The native word for speech, the Sino-Korean one for writing: 나이 / 연령.
+rule | 무 = بلا، 미 = لم يتم بعد، 재 = مرة أخرى، -성 = صفة، -화 = تحوّل. | 무 = without, 미 = not yet, 재 = again, -성 = quality, -화 = becoming.
+- 칭찬을 아끼지 않다 | يمدح بسخاء | to be generous with praise
+- 교양을 쌓다 | يوسّع ثقافته | to broaden one's culture
+- 기술을 전수하다 | ينقل صنعة إلى غيره | to hand down a skill
+- 눈높이에 맞추다 | يناسب مستوى السامع | to suit someone's level
+> 가르치는 사람도 가르치면서 배운다. | من يعلّم يتعلّم هو أيضًا وهو يعلّم. | Those who teach also learn by teaching.
+> 고전은 오늘의 독자에게도 말을 건다. | الأعمال الكلاسيكية تخاطب قارئ اليوم أيضًا. | The classics speak to today's readers too.
+? 외우게만 하고 질문을 받지 않는 교육을 ___ 교육이라고 한다. | 주입식 / 토론식 / 놀이식 | حفظ بلا أسئلة: 주입식. | Memorising without questions: 주입식.
+? 할머니는 김치를 담그는 ___을 며느리에게만 알려 주셨다. | 비법 / 꾸중 / 서당 | سرّ الصنعة: 비법. | The secret of the craft: 비법.
+? 아이에게 “책 읽어라” 하기 전에 부모가 먼저 읽어 ___가 되어야 한다. | 본보기 / 눈높이 / 제자 | قدوة: 본보기. | An example to follow: 본보기.
+? 서류에 틀린 주소가 있어 ___이 필요합니다. | 수정 / 수리 / 치료 | تصحيح نص: 수정. | Correcting a text: 수정.
+? 입장료가 없다. 즉, ___료이다. | 무 / 미 / 비 | بلا أجرة: 무료. | Without charge: 무료.
+? 아직 결정되지 않은 일은 ‘___정’이라고 한다. | 미 / 무 / 재 | لم يُقرَّر بعد: 미정. | Not yet decided: 미정.
+? 할아버지께는 “___가 어떻게 되세요?”라고 여쭙는다. | 연세 / 연령 / 치아 | باحترام للكبار: 연세. | Respectfully to elders: 연세.
+? 스승보다 뛰어난 제자가 나왔을 때 ___이라고 한다. | 청출어람 / 대기만성 / 자화자찬 | التلميذ يفوق المعلم: 청출어람. | The pupil outdoes the master: 청출어람.

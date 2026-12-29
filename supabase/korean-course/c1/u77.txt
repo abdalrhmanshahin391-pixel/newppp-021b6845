@@ -1,0 +1,246 @@
+@unit 77 | الشباب والمجتمع | Young people and society
+
+@words W1 | أجيال | Generations
+세대 | جيل | generation | 우리 세대는 편지보다 문자에 익숙해요. | جيلنا معتاد على الرسائل النصية أكثر من الخطابات. | Our generation is more used to texts than to letters. | 👪
+기성세대 | الجيل الأكبر صاحب النفوذ | the established older generation | 기성세대도 한때는 젊었어요. | الجيل الأكبر كان شابًا يومًا ما. | The older generation was young once too. | 👴
+신세대 | الجيل الجديد | the new generation | 이 노래는 신세대의 마음을 잘 표현해요. | تعبّر هذه الأغنية جيدًا عن قلب الجيل الجديد. | This song expresses well how the new generation feels. | 🎧
+젊은이 | شاب، شابة | young person | 많은 젊은이가 도시로 떠나요. | كثير من الشباب يرحلون إلى المدينة. | Many young people leave for the city. | 🧑
+청소년 | مراهق، يافع | teenager, youth | 이 도서관에는 청소년을 위한 방이 있어요. | في هذه المكتبة غرفة لليافعين. | This library has a room for teenagers. | 🧒
+사춘기 | سن المراهقة | puberty, the difficult teens | 우리 아들은 지금 사춘기예요. | ابننا الآن في سن المراهقة. | Our son is going through puberty. | 🌪️
+또래 | أقران، من العمر نفسه | people of one's own age | 아이들은 또래와 놀면서 많이 배워요. | يتعلّم الأطفال كثيرًا وهم يلعبون مع أقرانهم. | Children learn a lot by playing with others their age. | 👫
+세대 차이 | فجوة بين الأجيال | generation gap | 아버지와 이야기하면 세대 차이를 느껴요. | أشعر بفجوة الأجيال حين أتحدّث مع أبي. | Talking to my father I feel the generation gap. | 🌉
+취업난 | صعوبة إيجاد عمل | job shortage | 요즘 취업난 때문에 걱정이 많아요. | القلق كثير هذه الأيام بسبب صعوبة إيجاد عمل. | There is much worry these days about how hard it is to find work. | 📉
+공감대 | أرضية مشتركة من الشعور | common ground, shared feeling | 음악 덕분에 두 세대 사이에 공감대가 생겼어요. | نشأ بين الجيلين شعور مشترك بفضل الموسيقى. | Thanks to music the two generations found common ground. | 🤝
+독립해요 | يستقلّ بحياته (독립하다) | become independent, move out (독립하다) | 언니는 다음 달에 독립해요. | تستقلّ أختي بسكنها الشهر القادم. | My sister is moving out next month. | 🔑
+반항해요 | يتمرّد (반항하다) | rebel (반항하다) | 동생이 요즘 부모님께 자꾸 반항해요. | أخي الصغير يتمرّد على والديّ كثيرًا هذه الأيام. | My little brother keeps rebelling against our parents lately. | 😠
+* 어른들도 {사춘기}를 겪었다는 것을 잊지 말자. | لا ننسَ أن الكبار أيضًا مرّوا بسن المراهقة. | Let's not forget that adults went through puberty too.
+* 기성세대와 {젊은이}가 한자리에 모였다. | اجتمع الجيل الأكبر والشباب في مكان واحد. | The older generation and the young came together in one place.
+* 부모에게서 {독립하려면} 먼저 돈이 필요하다. | من يريد الاستقلال عن والديه يحتاج أولًا إلى المال. | To become independent of your parents you first need money.
+* {세대} 차이는 대화로 줄일 수 있다. | يمكن تقليص فجوة الأجيال بالحوار. | The generation gap can be narrowed by talking.
+* {또래}보다 어른과 말이 더 잘 통한다. | يتفاهم مع الكبار أكثر من أقرانه. | They get on better with adults than with people their own age.
+* 두 사람은 금세 {공감대}를 찾았다. | سرعان ما وجد الاثنان أرضية مشتركة. | The two soon found common ground.
+
+@lesson S1 | 젊은이처럼 말하기 | الكلام كالشباب | Talking like young people
+intro | كلمات نسمعها كل يوم في الشارع والمسلسلات ولا نجدها في كتب التعليم. نفهمها أولًا، ثم نعرف مع من تُقال ومع من لا تُقال. | Words you hear every day in the street and in dramas but not in textbooks. First we understand them, then we learn with whom to use them and with whom not to.
+sum | نفهم 대박 و헐 و인정، ونعرف 소확행 و워라밸. نقولها مع الأصدقاء، لا في مقابلة عمل ولا مع كبار السن. | We understand 대박, 헐 and 인정, and know 소확행 and 워라밸. They are for friends, not for job interviews or elders.
+# 대박, 헐, 인정 | ردود قصيرة | Short reactions
+rule | 대박 للخبر الرائع المدهش، و헐 للدهشة أو الصدمة: 헐, 진짜야? | 대박 greets amazing news, 헐 shows surprise or shock: 헐, 진짜야?
+rule | 인정 = أوافقك تمامًا (حرفيًا: اعتراف). 완전 قبل الصفة = جدًا: 완전 맛있어. | 인정 = I totally agree (literally: acknowledged). 완전 before an adjective = very: 완전 맛있어.
+rule | هذه الكلمات للأصدقاء فقط. للأستاذ نقول: 정말요? 놀랍네요. | These words are for friends only. To a teacher say: 정말요? 놀랍네요.
+- 대박! | رائع! مدهش! | Awesome!
+- 헐, 진짜야? | يا إلهي، حقًا؟ | Whoa, really?
+- 인정! | معك حق تمامًا! | So true!
+- 완전 재미있어. | ممتع جدًا. | It's totally fun.
+- 노잼이야. | مملّ، لا متعة فيه. | It's no fun at all.
+> 헐, 벌써 열두 시야? | يا إلهي، صارت الثانية عشرة؟ | Whoa, is it twelve already?
+> 이 집 떡볶이 완전 맛있어. | التوكبوكي هنا لذيذ جدًا. | The tteokbokki here is totally delicious.
+? “나 장학금 받았어!” “___! 축하해!” | 대박 / 노잼 / 별로 | خبر رائع: 대박! | Great news: 대박!
+? “비 오는 날엔 라면이지.” “___! 나도 그렇게 생각해.” | 인정 / 거짓말 / 설마 | يوافق تمامًا: 인정! | Full agreement: 인정!
+? 그 영화 보지 마. 완전 ___이야. 보다가 잤어. | 노잼 / 대박 / 인정 | نام من الملل: 노잼. | So boring it sent them to sleep: 노잼.
+? “민수가 회사를 그만뒀대.” “___, 진짜? 전혀 몰랐어.” | 헐 / 자 / 글쎄 | دهشة: 헐. | Surprise: 헐.
+? 교수님이 상을 받으셨다. 학생은 “___”라고 말하는 것이 좋다. | 축하드립니다 / 헐, 대박 / 완전 인정 | مع الأستاذ لغة مهذّبة. | Polite language with a professor.
+? “이 카페 케이크, ___ 맛있어. 꼭 먹어 봐!” | 완전 / 노잼 / 전혀 | قبل الصفة بمعنى جدًا: 완전. | Before an adjective, “very”: 완전.
+# 줄임말 | كلمات مختصرة | Shortened words
+rule | يأخذ الشباب أول مقطع من كل كلمة: 소확행 = 소소하지만 확실한 행복. | Young people take the first syllable of each word: 소확행 = 소소하지만 확실한 행복.
+rule | وقد يكون الأصل إنجليزيًا: 워라밸 = 워크 라이프 밸런스، 셀카 = 셀프 카메라. | The source may be English: 워라밸 = 워크 라이프 밸런스, 셀카 = 셀프 카메라.
+rule | إذا لم تفهم كلمة فاسأل: 그게 무슨 말의 줄임말이야? | When you don't understand one, ask: 그게 무슨 말의 줄임말이야?
+- 소확행 | سعادة صغيرة لكنها أكيدة | a small but certain happiness
+- 워라밸 | التوازن بين العمل والحياة | work-life balance
+- 셀카 | صورة ذاتية، سيلفي | a selfie
+- 남친, 여친 | حبيب، حبيبة | boyfriend, girlfriend
+- 아아 | قهوة أمريكانو مثلّجة | an iced americano
+> 자기 전에 책 읽는 게 내 소확행이야. | القراءة قبل النوم سعادتي الصغيرة. | Reading before bed is my little happiness.
+> 월급보다 워라밸이 더 중요해. | التوازن بين العمل والحياة أهم من الراتب. | Work-life balance matters more than pay.
+? 매일 밤 아홉 시까지 일해. 이 회사는 ___이 안 좋아. | 워라밸 / 소확행 / 먹방 | العمل يأكل الحياة: 워라밸. | Work eats up life: 워라밸.
+? 퇴근길에 붕어빵 하나 사 먹는 게 요즘 내 ___이야. | 소확행 / 줄임말 / 취업난 | سعادة صغيرة: 소확행. | A small happiness: 소확행.
+? 휴대폰을 들고 자기 얼굴을 찍는 사진이 ___이다. | 셀카 / 아아 / 여친 | صورة الذات: 셀카. | A photo of oneself: 셀카.
+? 카페에서 친구가 “난 ___ 한 잔!”이라고 했다. 얼음이 든 커피가 나왔다. | 아아 / 남친 / 셀카 | 아이스 아메리카노 ← 아아. | 아이스 아메리카노 → 아아.
+? 줄임말은 보통 각 단어의 ___ 글자로 만든다. | 첫 / 끝 / 긴 | نأخذ أول مقطع من كل كلمة. | It takes the first syllable of each word.
+? 처음 듣는 말이네. 무슨 말의 ___이야? | 줄임말 / 반대말 / 거짓말 | نسأل عن أصل الاختصار. | We ask what it is short for.
+
+@words W2 | لغة الشارع والموضة | Slang and trends
+신조어 | كلمة جديدة ظهرت حديثًا | newly coined word | 매년 수많은 신조어가 생겨요. | تظهر كل سنة كلمات جديدة كثيرة. | Countless new words appear every year. | 🆕
+줄임말 | كلمة مختصرة | shortened word | ‘셀카’는 ‘셀프 카메라’의 줄임말이에요. | كلمة 셀카 اختصار لـ 셀프 카메라. | 셀카 is short for 셀프 카메라. | ✂️
+유행어 | عبارة رائجة | catchphrase | 그 배우의 대사가 유행어가 되었어요. | صارت جملة ذلك الممثل عبارة رائجة. | That actor's line became a catchphrase. | 💬
+꼰대 | كبير متسلّط لا يسمع غيره (عامية) | bossy, preachy older person (slang) | 저는 나이 들어도 꼰대는 되고 싶지 않아요. | لا أريد أن أصير متسلّطًا وإن كبرت. | Even when I'm old I don't want to become a preachy old bore. | 👆
+대세 | الاتجاه السائد، نجم المرحلة | the big trend | 요즘은 작은 결혼식이 대세예요. | حفلات الزفاف الصغيرة هي السائدة اليوم. | Small weddings are the trend these days. | 📈
+덕후 | مولع بشيء إلى حد الهوس (عامية) | superfan, geek (slang) | 제 동생은 기차 덕후예요. | أخي الصغير مهووس بالقطارات. | My little brother is a real train geek. | 🚂
+인증샷 | صورة تثبت أنك كنت هناك | photo to prove you were there | 정상에서 인증샷을 찍었어요. | التقطنا على القمة صورة تثبت وصولنا. | We took a photo at the summit to prove it. | 📸
+혼밥 | الأكل وحدك (عامية) | eating alone (slang) | 요즘은 식당에서 혼밥을 해도 편해요. | صار الأكل وحدك في المطعم مريحًا اليوم. | These days it feels fine to eat alone in a restaurant. | 🍜
+먹방 | فيديو لشخص يأكل | video of someone eating | 배고플 때 먹방을 보면 더 배고파요. | مشاهدة فيديوهات الأكل وأنت جائع تزيدك جوعًا. | Watching eating videos when hungry makes you hungrier. | 🍗
+꿀팁 | نصيحة ذهبية (عامية) | really useful tip (slang) | 선배가 이사 꿀팁을 알려 줬어요. | أعطاني زميلي الأقدم نصائح ذهبية للانتقال. | An older student gave me some great tips for moving. | 🍯
+가성비 | القيمة مقابل السعر | value for money | 이 식당은 가성비가 좋아요. | هذا المطعم يعطيك قيمة جيدة مقابل السعر. | This restaurant is good value for money. | 💰
+열광해요 | يتحمّس بشدة (열광하다) | go wild with enthusiasm (열광하다) | 팬들이 새 노래에 열광해요. | يتحمّس المعجبون بشدة للأغنية الجديدة. | The fans are going wild over the new song. | 🙌
+* 새로 생긴 말을 {신조어}라고 한다. | الكلمة التي ظهرت حديثًا تسمّى 신조어. | A word that has newly appeared is called a 신조어.
+* 그 {유행어}는 일 년도 못 갔다. | لم تدم تلك العبارة الرائجة سنة واحدة. | That catchphrase didn't last even a year.
+* {가성비}만 따지다가 품질을 놓쳤다. | نظر إلى السعر وحده فخسر الجودة. | Looking only for a bargain, they missed out on quality.
+* 자기 생각만 옳다고 하면 {꼰대} 소리를 듣는다. | من يظن رأيه وحده صوابًا يسمّونه متسلّطًا. | Insist that only you are right, and people will call you a bossy old bore.
+* 여행지마다 {인증샷}을 남기는 사람이 많다. | كثيرون يلتقطون صورة إثبات في كل مكان يزورونه. | Many people leave a proof photo at every place they visit.
+* 관객들은 한 시간 내내 {열광했다}. | ظل الجمهور متحمّسًا ساعة كاملة. | The audience went wild for a whole hour.
+
+@lesson G1 | -잖아·-거든·근데 | نهايات الكلام الحيّ | The short forms of lively speech
+intro | في الحديث الحيّ نهايتان لا تكاد تخلو منهما جملة: -잖아 لما يعرفه السامع، و-거든 لما لا يعرفه. ومعهما الكلمات المدمجة: 근데، 이건، 뭘. | Lively talk is full of two endings: -잖아 for what the listener already knows and -거든 for what they don't. With them come the squeezed forms 근데, 이건 and 뭘.
+sum | 비 오잖아 = المطر ينزل كما ترى. 비가 왔거든 = لأن المطر نزل (وأنت لا تعرف). و그런데 تصير 근데. | 비 오잖아 = it's raining, as you know. 비가 왔거든 = you see, it rained (news to you). And 그런데 becomes 근데.
+# -잖아(요) | كما تعرف | As you know
+rule | -잖아(요) = أنت تعرف هذا، أليس كذلك؟ 오늘 일요일이잖아. | -잖아(요) = you know this, don't you? 오늘 일요일이잖아.
+rule | نذكّر بها أو نلوم: 내가 말했잖아! | It reminds or reproaches: 내가 말했잖아!
+rule | تُكتب 잖 دائمًا، ومع الاسم -(이)잖아: 친구잖아، 학생이잖아. | It is always spelled 잖; with a noun -(이)잖아: 친구잖아, 학생이잖아.
+- 내가 말했잖아! | قلت لك! | I told you so!
+- 우리 친구잖아. | نحن أصدقاء، أليس كذلك؟ | We're friends, aren't we?
+- 오늘 쉬는 날이잖아요. | اليوم عطلة كما تعلم. | Today is a day off, you know.
+- 알잖아. | أنت تعرف. | You know that.
+> 조심하라고 내가 말했잖아. | قلت لك أن تنتبه! | I told you to be careful!
+> 괜찮아, 우리는 친구잖아. | لا بأس، نحن أصدقاء. | It's all right, we're friends, after all.
+? “왜 문이 닫혔지?” “오늘 일요일___.” | 이잖아 / 잖아 / 이거나 | بعد حرف ساكن في الاسم: 이잖아. | After a noun ending in a consonant: 이잖아.
+? 우산 가져가라고 아까 ___! 또 젖었네. | 말했잖아 / 말할까 / 말하자 | تذكير فيه لوم: -잖아. | A reminder with reproach: -잖아.
+? “생일 선물 뭐가 좋을까?” “리나는 책을 좋아하___. 너도 알면서.” | 잖아 / 라고 / 려고 | السامع يعرف: -잖아. | The listener knows it: -잖아.
+? 다음 중 맞춤법이 맞는 것은 ‘___’이다. | 했잖아 / 했쟎아 / 했자나 | تُكتب دائمًا 잖. | It is always spelled 잖.
+? ‘-잖아’는 듣는 사람이 이미 ___ 일을 말할 때 쓴다. | 아는 / 모르는 / 잊은 | لما يعرفه السامع. | For what the listener already knows.
+? 힘들면 말해. 우리는 가족___. | 이잖아 / 인지 / 이라도 | تذكير بما هو معروف: 가족이잖아. | A reminder of what is known: 가족이잖아.
+# -거든(요) | لأن... وأنت لا تعرف | You see
+rule | -거든(요) تعطي سببًا لا يعرفه السامع: 못 가. 약속이 있거든. | -거든(요) gives a reason the listener does not know: 못 가. 약속이 있거든.
+rule | تأتي الجملة أولًا ثم السبب: 먼저 갈게. 바쁘거든. | The statement comes first, then the reason: 먼저 갈게. 바쁘거든.
+rule | وتفتح حكاية أيضًا: 어제 시장에 갔거든. 근데… | It also opens a story: 어제 시장에 갔거든. 근데…
+- 약속이 있거든. | عندي موعد (ولهذا...). | You see, I have an appointment.
+- 내일 시험이거든요. | عندي امتحان غدًا (لو تعلم). | It's just that I have an exam tomorrow.
+- 어제 시장에 갔거든. | ذهبت أمس إلى السوق، و... | So yesterday I went to the market…
+- 비밀이거든. | إنه سر (لذلك لا أقول). | It's a secret, you see.
+> 먼저 갈게. 내일 시험이거든. | سأذهب قبلكم، فعندي امتحان غدًا. | I'll go ahead. I have an exam tomorrow, you see.
+> 못 먹어요. 우유 알레르기가 있거든요. | لا أستطيع أكله، فعندي حساسية من الحليب. | I can't eat it. I'm allergic to milk, you see.
+? “왜 이렇게 피곤해 보여?” “어제 한숨도 못 잤___.” | 거든 / 자 / 을래 | سبب لا يعرفه السائل: -거든. | A reason the asker doesn't know: -거든.
+? ‘-거든’은 듣는 사람이 ___ 이유를 알려 줄 때 쓴다. | 모르는 / 이미 아는 / 싫어하는 | لما لا يعرفه السامع. | For what the listener doesn't know.
+? “같이 갈래?” “미안, 못 가. ___.” | 약속이 있거든 / 약속이 있자 / 약속이 있어라 | نشرح السبب بعد الجملة: -거든. | We explain afterwards: -거든.
+? “네 비밀번호가 뭐야?” “말 못 해. ___.” | 비밀이거든 / 비밀이구나 / 비밀일까 | نعلّل الرفض: -거든. | We give the reason for refusing: -거든.
+? 어제 길에서 유진이를 만났___. 근데 나를 못 알아보더라. | 거든 / 을까 / 어라 | تفتح الحكاية: -거든. | It opens the story: -거든.
+? 저는 매운 걸 못 먹어요. 어릴 때부터 위가 약하___. | 거든요 / 자고요 / 려고요 | سبب جديد على السامع، ومع الأدب: -거든요. | A reason new to the listener, politely: -거든요.
+# 근데, 이건, 뭘 | كلمات مدمجة | Squeezed words
+rule | في الكلام تندمج الكلمات: 그런데 تصير 근데، 그러면 تصير 그럼. | In speech words are squeezed: 그런데 becomes 근데, 그러면 becomes 그럼.
+rule | ومع الأدوات: 이것은 = 이건، 나는 = 난، 무엇을 = 뭘. | With particles too: 이것은 = 이건, 나는 = 난, 무엇을 = 뭘.
+rule | في الكتابة الرسمية نعيدها كاملة. | In formal writing we spell them out in full.
+- 근데 | لكن، على فكرة (그런데) | but, by the way (그런데)
+- 이건 | هذا (이것은) | this (이것은)
+- 뭘 | ماذا، مفعولًا به (무엇을) | what, as an object (무엇을)
+- 걔 | ذلك الشخص، بين الأصدقاء (그 아이) | he, she, among friends (그 아이)
+- 그럼 | إذن (그러면) | then, in that case (그러면)
+> 근데 넌 어제 뭘 했어? | على فكرة، ماذا فعلتَ أمس؟ | By the way, what did you do yesterday?
+> 이건 내가 만든 거야. | هذا أنا صنعته. | I made this one.
+? ‘이것은’을 짧게 말하면 ‘___’이다. | 이건 / 이걸 / 이게 | 이것 + 은 = 이건. | 이것 + 은 = 이건.
+? 배고프다. 우리 ___ 먹을까? | 뭘 / 뭔 / 뭐가 | المفعول به: 무엇을 = 뭘. | The object: 무엇을 = 뭘.
+? 보고서에서는 ‘근데’ 대신 ‘___’를 써야 한다. | 그런데 / 그럼 / 걔 | الشكل الكامل في الكتابة: 그런데. | The full form in writing: 그런데.
+? 시간이 없다고? ___ 내일 만나자. | 그럼 / 걔 / 뭘 | إذن: 그러면 = 그럼. | In that case: 그러면 = 그럼.
+? 유진이 알지? ___ 다음 주에 이사한대. | 걔 / 이건 / 뭘 | نتحدث عن شخص صديق: 걔. | About a friend: 걔.
+? 난 커피 마실게. ___ 뭐 마실래? | 넌 / 널 / 네게 | الموضوع: 너는 = 넌. | The topic: 너는 = 넌.
+
+@lesson G2 | 외래어와 콩글리시 | كلمات أجنبية وكونغليش | Loanwords and Konglish
+intro | في الكورية كلمات إنجليزية الأصل صار لها معنى آخر، فمن يطلب 사이다 لا يأتيه عصير تفاح. نتعرّف إليها، ثم نرى كلمات أصيلة وُضعت بدلًا من الأجنبية. | Some English words have taken on another life in Korean: ask for 사이다 and you won't get apple cider. We meet them, then look at native words made to replace foreign ones.
+sum | 노트북 = حاسوب محمول، 핸들 = مقود، 서비스 = هدية من المحل. وللإنترنت كلمات أصيلة: 누리집، 댓글. | 노트북 = laptop, 핸들 = steering wheel, 서비스 = something on the house. And there are native words: 누리집, 댓글.
+# 뜻이 달라진 영어 | إنجليزية بمعنى آخر | English with a new meaning
+rule | الكلمة من الإنجليزية لكن المعنى كوري: 노트북 حاسوب محمول، لا دفتر. | The word is English, the meaning Korean: 노트북 is a laptop, not a notebook.
+rule | 서비스 في المطعم = شيء مجاني من المحل: 이건 서비스예요. | 서비스 in a restaurant = something free, on the house: 이건 서비스예요.
+rule | 사이다 مشروب غازي بطعم الليمون، و핸들 مقود السيارة. | 사이다 is a lemon-flavoured fizzy drink, 핸들 is a steering wheel.
+- 노트북 | حاسوب محمول | laptop
+- 핸들 | مقود السيارة | steering wheel
+- 서비스 | هدية مجانية من المحل | something on the house
+- 아이쇼핑 | تفرّج على الواجهات دون شراء | window shopping
+- 커닝 | غش في الامتحان | cheating in an exam
+> 이 과일은 서비스로 드리는 거예요. | هذه الفاكهة هدية من المحل. | This fruit is on the house.
+> 돈이 없어서 아이쇼핑만 했어요. | لم يكن معي مال فاكتفيت بالتفرّج. | I had no money, so I only went window shopping.
+? 카페에서 ___을 켜고 보고서를 썼다. | 노트북 / 핸들 / 커닝 | نكتب التقرير على الحاسوب المحمول: 노트북. | We write a report on a laptop: 노트북.
+? 운전할 때는 두 손으로 ___을 잡으세요. | 핸들 / 노트북 / 커닝 | مقود السيارة: 핸들. | The steering wheel: 핸들.
+? 식당 주인이 “이건 ___예요” 하며 과일을 그냥 주셨다. | 서비스 / 사이다 / 아이쇼핑 | شيء مجاني من المحل: 서비스. | Something free: 서비스.
+? 시험 시간에 친구의 답을 보면 ___이다. | 커닝 / 핸들 / 아이쇼핑 | الغش في الامتحان: 커닝. | Cheating in an exam: 커닝.
+? 한국에서 ‘사이다’는 ___이다. | 탄산음료 / 사과 주스 / 따뜻한 차 | مشروب غازي، لا عصير تفاح. | A fizzy drink, not apple juice.
+? 백화점에서 구경만 하고 아무것도 사지 않는 것을 ___이라고 한다. | 아이쇼핑 / 서비스 / 핸들 | تفرّج بلا شراء: 아이쇼핑. | Looking without buying: 아이쇼핑.
+# 짧아진 외래어 | كلمات أجنبية قُصّت | Loanwords cut short
+rule | تُقصّ الكلمة الطويلة: 에어컨디셔너 = 에어컨، 리모트 컨트롤 = 리모컨. | Long words are cut: 에어컨디셔너 = 에어컨, 리모트 컨트롤 = 리모컨.
+rule | وتلتصق بكلمة كورية: 소개팅 = 소개 + 미팅، موعد تعارف يرتّبه صديق. | They also join Korean words: 소개팅 = 소개 + 미팅, a date arranged by friends.
+rule | تُكتب بحسب قواعد ثابتة: 파이팅، 주스، 커피숍. | Their spelling follows fixed rules: 파이팅, 주스, 커피숍.
+- 소개팅 | موعد تعارف يرتّبه صديق | a date arranged by friends
+- 파이팅! | هيا! بالتوفيق! | You can do it!
+- 디카 | آلة تصوير رقمية | digital camera
+- 알바 | عمل جزئي | part-time job
+> 내일 면접이지? 파이팅! | المقابلة غدًا، أليس كذلك؟ بالتوفيق! | Your interview is tomorrow, right? You can do it!
+> 주말에는 편의점에서 알바를 해. | أعمل في نهاية الأسبوع في متجر صغير. | At weekends I work part-time in a convenience store.
+? 시합 전에 선수들이 손을 모으고 “___!” 하고 외쳤다. | 파이팅 / 서비스 / 미팅 | هتاف التشجيع: 파이팅! | The cheer of encouragement: 파이팅!
+? 친구가 좋은 사람이 있다며 ___을 시켜 주었다. | 소개팅 / 알바 / 디카 | موعد تعارف: 소개팅. | A date set up by a friend: 소개팅.
+? ‘알바’는 ‘___’의 줄임말이다. | 아르바이트 / 아이스크림 / 알림판 | أصلها ألماني: 아르바이트. | It comes from German: 아르바이트.
+? 맞춤법에 맞는 것은 ‘___’이다. | 주스 / 쥬스 / 쥬쓰 | القاعدة: 주스. | The rule says 주스.
+? ‘에어컨’은 원래 말보다 ___. | 짧다 / 길다 / 어렵다 | قُصّ آخر الكلمة الطويلة. | The end of the long word was cut off.
+? 편의점 ___ 끝나고 집에 오면 밤 11시야. | 알바 / 셀카 / 파이팅 | عمل جزئي: 알바. | Part-time work: 알바.
+# 우리말로 바꾼 말 | كلمات أصيلة بديلة | Native replacements
+rule | توضع كلمات أصيلة بدل الأجنبية: 홈페이지 = 누리집، 네티즌 = 누리꾼. | Native words are made to replace foreign ones: 홈페이지 = 누리집, 네티즌 = 누리꾼.
+rule | بعضها نجح تمامًا: 댓글 حلّت محل 리플. وبعضها يبقى في النصوص الرسمية. | Some have won completely: 댓글 took the place of 리플. Others live mostly in official texts.
+- 누리집 | موقع إلكتروني | website
+- 누리꾼 | مستخدم الإنترنت | internet user
+- 갓길 | كتف الطريق السريع | hard shoulder of a motorway
+- 나들목 | مخرج أو مدخل طريق سريع | motorway junction
+> 자세한 내용은 누리집을 참고하세요. | للتفاصيل راجع الموقع الإلكتروني. | For details please see the website.
+> 많은 누리꾼이 그 글에 댓글을 달았다. | علّق كثير من مستخدمي الإنترنت على المقال. | Many internet users commented on that post.
+? 구청 안내문: “신청서는 구청 ___에서 내려받을 수 있습니다.” | 누리집 / 누리꾼 / 갓길 | موقع إلكتروني: 누리집. | A website: 누리집.
+? ‘네티즌’을 우리말로 바꾸면 ‘___’이다. | 누리꾼 / 누리집 / 나들목 | -꾼 لاحقة تدل على شخص. | -꾼 is an ending for people.
+? 고속 도로에서 차가 고장 나면 ___에 세워야 한다. | 갓길 / 골목 / 누리집 | كتف الطريق: 갓길. | The hard shoulder: 갓길.
+? ‘리플’ 대신 이제 모두가 ‘___’이라고 한다. | 댓글 / 답장 / 편지글 | كلمة أصيلة نجحت: 댓글. | A native word that won: 댓글.
+? 서울로 들어가려면 다음 ___에서 고속 도로를 나가세요. | 나들목 / 누리집 / 갓길 | مخرج الطريق السريع: 나들목. | The motorway exit: 나들목.
+? ‘누리집’ 같은 말은 특히 ___ 글에서 자주 볼 수 있다. | 공식적인 / 은밀한 / 농담하는 | نراها كثيرًا في النصوص الرسمية. | They are common in official texts.
+
+@lesson R1 | 읽기: 할아버지의 공책 | نص للقراءة: دفتر الجدّ | Reading: Grandfather's notebook
+intro | جدّ يحمل دفترًا صغيرًا ليكتب كلمات حفيدته. حكاية قصيرة عن كلمات جديدة وعن فجوة يمكن عبورها. | A grandfather carries a small notebook to write down his granddaughter's words. A short tale about new words and a gap that can be crossed.
+sum | قرأنا حكاية عن جيلين يتعلّم كل منهما لغة الآخر، وأربع عبارات عن العمر والتفاهم. | We read about two generations learning each other's language, and four sayings about age and understanding.
+# 손녀의 말, 할아버지의 말 | كلام الحفيدة وكلام الجدّ | Her words and his
+rule | الجدّ يحكي بـ -단다 و -었지: نهايتان دافئتان لمن يروي للأصغر منه. | The grandfather uses -단다 and -었지, warm endings for telling things to someone younger.
+rule | -(으)ㄴ 줄 알다 = ظنّ خطأً: 이름인 줄 아셨다. | -(으)ㄴ 줄 알다 = think wrongly that: 이름인 줄 아셨다.
+- 손녀 | حفيدة | granddaughter
+- 확실한 행복 | سعادة أكيدة | a certain happiness
+- 고개를 끄덕이다 | يهزّ رأسه موافقًا | to nod
+- 못 알아듣다 | لا يفهم ما يُقال | to fail to understand
+> 할아버지는 요즘 작은 공책을 들고 다니신다. 손녀의 말을 적기 위해서다. | يحمل الجدّ هذه الأيام دفترًا صغيرًا ليكتب فيه كلمات حفيدته. | Grandfather carries a small notebook now, to note his granddaughter's words.
+> 첫 장에는 ‘대박: 큰 박이 아님. 아주 좋다는 뜻’이라고 적혀 있다. | في أول صفحة: «대박 ليست قرعة كبيرة، بل تعني رائع جدًا». | Page one says: “대박: not a big gourd. It means very good.”
+> 지난주에는 ‘소확행’이라는 말을 듣고 여행사 이름인 줄 아셨다고 한다. | وفي الأسبوع الماضي سمع كلمة 소확행 فظنها اسم مكتب سياحة. | Last week he heard 소확행 and took it for the name of a travel agency.
+> 손녀가 웃으며 가르쳐 드렸다. “소소하지만 확실한 행복이라는 뜻이에요.” | ضحكت الحفيدة وشرحت له: معناها سعادة صغيرة لكنها أكيدة. | She laughed and explained: “It means a small but certain happiness.”
+> 할아버지는 고개를 끄덕이시더니 옛날이야기를 하나 들려주셨다. | هزّ الجدّ رأسه ثم حكى لها حكاية من الماضي. | Grandfather nodded, then told her a story from the old days.
+> “우리 때도 어른들은 우리 말을 못 알아들었단다. 그게 재미있었지.” | «في أيامنا أيضًا لم يكن الكبار يفهمون كلامنا، وكان ذلك ممتعًا». | “In my day too, adults couldn't follow our talk. That was the fun of it.”
+> 며칠 뒤 손녀에게 문자가 왔다. “너와 먹는 붕어빵, 내 소확행.” | بعد أيام وصلتها رسالة: أكل كعك السمكة معك سعادتي الصغيرة. | Days later a text came: “Fish-shaped buns with you: my little happiness.”
+> 그날 손녀도 작은 공책을 샀다. 이번에는 할아버지의 말을 적기 위해서다. | في ذلك اليوم اشترت الحفيدة دفترًا أيضًا، لتكتب فيه كلام جدّها. | That day she bought a notebook too, this time for Grandfather's words.
+? 할아버지가 공책을 들고 다니시는 것은 ___ 위해서다. | 손녀의 말을 배우기 / 편지를 쓰기 / 돈을 계산하기 | يكتب كلمات حفيدته ليفهمها. | He notes her words so as to understand them.
+? 할아버지는 ‘소확행’을 ___ 이름으로 잘못 알았다. | 여행사 / 음식 / 사람 | ظنها اسم مكتب سياحة. | He took it for a travel agency.
+? 할아버지가 젊었을 때 어른들은 젊은이의 말을 ___. | 이해하지 못했다 / 공책에 적었다 / 모두 따라 했다 | 못 알아들었단다 = لم يفهموا. | 못 알아들었단다 = they couldn't follow it.
+? 할아버지의 문자를 보면 새로 배운 말을 ___ 것을 알 수 있다. | 알맞게 쓰신 / 잊으신 / 싫어하시는 | استعمل 소확행 استعمالًا صحيحًا. | He used 소확행 just right.
+? 할아버지의 소확행은 ___이다. | 손녀와 함께 먹는 붕어빵 / 혼자 가는 여행 / 새 휴대폰 | كما جاء في رسالته. | As his text message says.
+? 마지막에 손녀도 공책을 산 것은 ___ 때문이다. | 할아버지의 말도 배우고 싶었기 / 숙제가 있었기 / 할아버지가 시키셨기 | تريد هي أيضًا أن تتعلّم لغة جدّها. | She wants to learn his language too.
+# 나이와 마음에 대한 말 | عن العمر والتفاهم | On age and understanding
+rule | 동고동락 = 고 تعب و락 فرح معًا، ونقول: 동고동락하다. | 동고동락 = 고 hardship and 락 joy together; the verb is 동고동락하다.
+rule | 올챙이 شرغوف (صغير الضفدع)، ومنه المثل عمّن نسي بدايته. | 올챙이 is a tadpole, hence the proverb about those who forget how they began.
+- 동고동락 | مشاركة التعب والفرح معًا | sharing hardships and joys
+- 세 살 버릇 여든까지 간다 | من شبّ على شيء شاب عليه | Habits formed at three last till eighty
+- 젊어서 고생은 사서도 한다 | تعب الشباب كنز يستحق أن يُشترى | Hardship in youth is worth paying for
+- 개구리 올챙이 적 생각 못 한다 | من نجح نسي أيام ضعفه | People forget their humble beginnings
+> 우리는 기숙사에서 3년 동안 동고동락했다. | تقاسمنا الحلو والمرّ ثلاث سنوات في السكن. | For three years we shared joys and hardships in the dormitory.
+> 세 살 버릇 여든까지 간다는 말이 맞다. | صحيح أن من شبّ على شيء شاب عليه. | It is true that early habits last a lifetime.
+? 힘들 때도 기쁠 때도 40년을 함께한 부부이다. 평생 ___한 사이이다. | 동고동락 / 적반하장 / 자화자찬 | معًا في التعب والفرح: 동고동락. | Together in hardship and joy: 동고동락.
+? 어릴 때부터 정리하는 습관을 길러야 한다. ___ 살 버릇 여든까지 간다. | 세 / 열 / 스무 | كلمات المثل ثابتة: 세 살 버릇. | The words of the proverb: 세 살 버릇.
+? 배낭 하나로 고생하며 여행한 삼촌이 말했다. “젊어서 고생은 ___도 한다잖아.” | 사서 / 팔아서 / 빌려서 | كأننا نشتري التعب: 사서도 한다. | As if we bought it: 사서도 한다.
+? 신입 때 실수만 하던 과장이 신입을 비웃는다. 개구리 ___ 적 생각 못 한다. | 올챙이 / 병아리 / 강아지 | الضفدع كان شرغوفًا: 올챙이. | A frog was once a tadpole: 올챙이.
+? 여든이 된 지금도 새벽에 일어나신다. “어릴 때 버릇이지. ___고 하잖니.” | 세 살 버릇 여든까지 간다 / 개구리 올챙이 적 생각 못 한다 / 빈 수레가 요란하다 | عادة الصغر تبقى حتى الكبر. | A childhood habit lasts into old age.
+? 성공한 뒤 어려운 후배들을 무시하는 사람에게 “___”라고 한다. | 개구리 올챙이 적 생각 못 한다 / 젊어서 고생은 사서도 한다 / 웃는 얼굴에 침 못 뱉는다 | نسي كيف كانت بدايته. | He has forgotten how he himself began.
+
+@lesson Q1 | 77과 복습 | مراجعة الوحدة 77 | Review: unit 77
+intro | مراجعة كلمات الأجيال ولغة الشباب والنهايتين -잖아 و-거든. | Review of generations, the language of the young, and the endings -잖아 and -거든.
+sum | راجعنا الوحدة 77. التالي: فن السرد والخيال، ومن يروي الحكاية، وما لا يُقال. | Unit 77 reviewed. Next: narration and imagination, who tells the story, and what is left unsaid.
+words
+# 세대와 말 | الأجيال والكلام | Generations and speech
+rule | السامع يعرف: -잖아. السامع لا يعرف: -거든. | The listener knows: -잖아. The listener doesn't: -거든.
+rule | الكلمات المختصرة للأصدقاء، وفي الكتابة نستعمل الشكل الكامل. | Short forms are for friends; in writing we use the full ones.
+- 말이 통하다 | يتفاهم مع أحد | to be on the same wavelength
+- 세대 차이를 느끼다 | يشعر بفجوة الأجيال | to feel the generation gap
+- 유행을 따르다 | يتبع الموضة | to follow the fashion
+- 가성비가 좋다 | يستحق ثمنه وأكثر | to be good value
+> 말은 세대에 따라 조금씩 달라진다. | يتغيّر الكلام قليلًا من جيل إلى جيل. | Language changes a little with each generation.
+> 근데 그 말은 무슨 뜻이야? | لكن ما معنى تلك الكلمة؟ | But what does that word mean?
+? “왜 안 먹어?” “방금 점심을 먹었___. 넌 몰랐지?” | 거든 / 잖아 / 구나 | السامع لا يعرف: -거든. | The listener didn't know: -거든.
+? “지갑 또 두고 왔어.” “아이고, 그래서 내가 꼭 확인하라고 했___!” | 잖아 / 거든요 / 을까 | تذكير بما قيل: -잖아. | A reminder of what was said: -잖아.
+? 공손한 이메일에는 ‘근데’보다 ‘___’가 알맞다. | 그런데 / 걔 / 헐 | الشكل الكامل في الكتابة المهذّبة. | The full form in polite writing.
+? 부모와 자식의 생각이 다른 것은 흔히 ___ 때문이다. | 세대 차이 / 인증샷 / 가성비 | فجوة الأجيال: 세대 차이. | The generation gap: 세대 차이.
+? 값이 싼데 맛도 좋다. ___가 아주 좋은 식당이다. | 가성비 / 유행어 / 공감대 | قيمة جيدة مقابل السعر: 가성비. | Good value for the price: 가성비.
+? “라떼는 말이야…” 하며 자기 말만 하는 상사를 젊은 사람들은 ___라고 부른다. | 꼰대 / 덕후 / 또래 | كبير لا يسمع غيره: 꼰대. | An older person who only preaches: 꼰대.
+? 식당에서 혼자 밥을 먹는 것을 ___이라고 한다. | 혼밥 / 먹방 / 꿀팁 | 혼자 + 밥 = 혼밥. | 혼자 + 밥 = 혼밥.
+? 힘든 일도 기쁜 일도 함께 겪는 것을 ___이라고 한다. | 동고동락 / 자화자찬 / 아이쇼핑 | تقاسم التعب والفرح: 동고동락. | Sharing hardships and joys: 동고동락.

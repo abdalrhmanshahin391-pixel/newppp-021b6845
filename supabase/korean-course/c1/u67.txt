@@ -1,0 +1,215 @@
+@unit 67 | السلطة والسياسة | Power and politics
+
+@words W1 | كلمات السياسة | Words of politics
+유권자 | ناخب | voter | 유권자는 후보들의 말을 꼼꼼히 비교해요. | يقارن الناخبون كلام المرشحين بدقة. | Voters compare carefully what the candidates say. | 🗳️
+정당 | حزب سياسي | political party | 두 정당이 같은 법에 찬성했어요. | أيّد حزبان القانون نفسه. | Two parties supported the same law. | 🤝
+공약 | وعد انتخابي | campaign promise | 후보는 공원을 늘리겠다는 공약을 했어요. | وعد المرشح في حملته بزيادة الحدائق. | The candidate made a campaign promise of more parks. | 📝
+의회 | برلمان، مجلس نيابي | parliament, council | 새 법은 다음 달에 의회를 통과할 거예요. | سيمرّ القانون الجديد في البرلمان الشهر القادم. | The new law will pass parliament next month. | 🏛️
+유세 | جولة انتخابية وخطبها | campaigning, stump speeches | 시장 앞에서 유세가 시작됐어요. | بدأت الخطب الانتخابية أمام السوق. | The campaign speeches began in front of the market. | 📢
+연설 | خطاب، خطبة | speech | 그 연설은 5분밖에 안 걸렸어요. | لم يستغرق ذلك الخطاب سوى خمس دقائق. | That speech took only five minutes. | 🎤
+개혁 | إصلاح | reform | 교육 제도의 개혁이 필요해요. | نظام التعليم يحتاج إلى إصلاح. | The education system needs reform. | 🔧
+지지율 | نسبة التأييد | approval rating | 석 달 사이에 지지율이 크게 떨어졌어요. | انخفضت نسبة التأييد كثيرًا في ثلاثة أشهر. | The approval rating fell sharply within three months. | 📉
+선출해요 | ينتخب، يختار بالتصويت (선출하다) | elect (선출하다) | 학생들이 투표로 대표를 선출해요. | ينتخب الطلاب ممثلهم بالتصويت. | The students elect their representative by vote. | ✅
+집권해요 | يتولّى الحكم (집권하다) | come to power (집권하다) | 선거에서 이긴 정당이 집권해요. | الحزب الفائز في الانتخابات يتولّى الحكم. | The party that wins the election comes to power. | 🪑
+위임해요 | يفوّض إلى غيره (위임하다) | delegate (위임하다) | 바쁜 시장은 몇 가지 일을 직원에게 위임해요. | رئيس البلدية المشغول يفوّض بعض الأعمال إلى موظف. | The busy mayor delegates some tasks to the staff. | 📂
+타협해요 | يتوصّل إلى حلّ وسط (타협하다) | compromise (타협하다) | 의견이 달라도 서로 조금씩 타협해요. | مع اختلاف الآراء يتنازل كل طرف قليلًا. | Even with different opinions, both sides compromise a little. | ⚖️
+* 후보마다 비슷한 {공약}을 내세워 고르기 어려웠다. | قدّم كل المرشحين وعودًا متشابهة فصعب الاختيار. | Every candidate made similar promises, so it was hard to choose.
+* {유권자}의 절반 가까이가 투표하지 않았다. | قرابة نصف الناخبين لم يصوّتوا. | Nearly half the voters did not vote.
+* 회의는 길었지만 결국 양쪽이 {타협했다}. | طال الاجتماع، لكن الطرفين توصّلا أخيرًا إلى حلّ وسط. | The meeting was long, but in the end both sides compromised.
+* 대표를 {선출하는} 방법부터 다시 정해야 한다. | يجب أولًا أن نعيد تحديد طريقة انتخاب الممثل. | We must first decide again how to elect the representative.
+* 그의 {연설}은 짧고 쉬운 말로 가득했다. | كان خطابه مليئًا بكلمات قصيرة وسهلة. | His speech was full of short, simple words.
+* {개혁}을 말하기는 쉽지만 실천하기는 어렵다. | الكلام عن الإصلاح سهل، وتنفيذه صعب. | It is easy to talk of reform but hard to carry it out.
+
+@lesson S1 | 연설 분석하기 | نحلّل خطابًا | Analysing a speech
+intro | الخطاب الجيد يقنعنا بما يقول وبكيف يقوله. نتعلّم أدواته الثلاث، ثم نكشف الكلمات الناعمة التي تخفي خبرًا صعبًا. | A good speech persuades by what it says and how it says it. We learn its three tools, then uncover the soft words that hide hard news.
+sum | الأدوات: التكرار 반복، التقابل 대비، السؤال البلاغي. ونسأل دائمًا: من هو «نحن» في كلام الخطيب؟ | The tools: repetition 반복, contrast 대비, the rhetorical question. And always ask who “we” is in the speaker's words.
+# 연설의 세 가지 도구 | أدوات الخطيب الثلاث | The speaker's three tools
+rule | 반복 التكرار: نعيد بداية الجملة نفسها فتثبت في الذاكرة. | 반복, repetition: the same opening again and again sticks in the memory.
+rule | 대비 التقابل: نضع ضدّين جنبًا إلى جنب: 어제의 약속, 오늘의 침묵. | 대비, contrast: two opposites side by side: 어제의 약속, 오늘의 침묵.
+rule | السؤال البلاغي لا ينتظر جوابًا: 누가 이것을 원하겠습니까? = لا أحد يريده. | A rhetorical question waits for no answer: 누가 이것을 원하겠습니까? = nobody wants it.
+- 청중의 마음을 움직이다 | يحرّك قلوب المستمعين | to move the audience
+- 핵심을 짚다 | يضع إصبعه على الجوهر | to put one's finger on the point
+- 감정에 호소하다 | يخاطب العاطفة | to appeal to emotion
+- 말을 아끼다 | يقتصد في الكلام | to be sparing with words
+- 근거를 대다 | يقدّم دليلًا | to give evidence
+> 짧은 문장의 반복은 청중의 마음을 움직인다. | تكرار الجمل القصيرة يحرّك قلوب المستمعين. | Repeating short sentences moves the audience.
+> 그 연설은 감정에만 호소하고 근거는 대지 않았다. | خاطب ذلك الخطاب العاطفة فقط ولم يقدّم دليلًا. | The speech appealed only to emotion and gave no evidence.
+? “우리는 걷겠습니다. 우리는 묻겠습니다. 우리는 바꾸겠습니다.” 여기에 쓰인 방법은 ___이다. | 반복 / 농담 / 통계 | بداية واحدة تتكرر: 우리는. | The same opening returns: 우리는.
+? “말은 넘치고 행동은 모자랍니다.” 이 문장은 말과 행동의 ___를 보여 준다. | 대비 / 유래 / 순서 | ضدّان متقابلان: 대비. | Two opposites set side by side: 대비.
+? “누가 더러운 물을 마시고 싶겠습니까?”의 실제 뜻은 “___”이다. | 아무도 마시고 싶지 않다 / 누가 마시는지 알려 달라 / 모두 물을 마셔야 한다 | سؤال بلاغي معناه النفي. | A rhetorical question that means “nobody”.
+? 숫자도 자료도 없이 눈물만 보였으니, 감정에 ___ 연설이었다. | 호소한 / 위임한 / 선출한 | العبارة: 감정에 호소하다. | The phrase: 감정에 호소하다.
+? “예산이 줄었다는 ___를 대 주십시오.” 기자가 자료를 요구했다. | 근거 / 무대 / 대비 | الدليل: 근거를 대다. | Evidence: 근거를 대다.
+? 그는 긴 설명 없이 한마디로 핵심을 ___. | 짚었다 / 흘렸다 / 접었다 | العبارة: 핵심을 짚다. | The phrase: 핵심을 짚다.
+# 부드러운 말 뒤에 | خلف الكلمات الناعمة | Behind the soft words
+rule | عبارات ناعمة لخبر صعب: 요금 현실화 معناها غالبًا رفع الأسعار. | Soft words for hard news: 요금 현실화 (“making fares realistic”) usually means raising them.
+rule | نسأل عن 우리: من يدخل في «نحن» ومن يبقى خارجها؟ | Ask about 우리: who is inside this “we”, and who is left out?
+rule | «검토하겠습니다» وعد بالدراسة، لا بالتنفيذ. | “검토하겠습니다” promises to look into it, not to do it.
+- 요금 현실화 | رفع الأجرة (بعبارة ناعمة) | a fare rise, put softly
+- 인력 조정 | تقليص الموظفين (بعبارة ناعمة) | staff cuts, put softly
+- 검토해 보겠습니다. | سندرس الأمر. | We will look into it.
+- 유감스럽게 생각합니다. | نأسف لما حدث (بلا اعتذار صريح). | We find it regrettable.
+- 돌려 말하다 | يلمّح ولا يصرّح | to say it in a roundabout way
+> 회사는 인력 조정이라는 말로 해고를 숨겼다. | أخفت الشركة تسريح الموظفين خلف عبارة «تعديل القوى العاملة». | The company hid the dismissals behind the words “staff adjustment”.
+> 돌려 말하지 말고 분명하게 대답해 주십시오. | لا تلمّح، وأجب بوضوح من فضلك. | Please don't talk around it; answer clearly.
+? “버스 요금을 현실화하겠습니다.”는 대개 요금을 ___ 뜻이다. | 올리겠다는 / 없애겠다는 / 돌려주겠다는 | عبارة ناعمة لرفع السعر. | A soft way to say the price goes up.
+? “검토해 보겠습니다.”라는 말만으로는 시장이 그 일을 ___ 알 수 없다. | 정말 할지 / 정말 하려고 / 정말 해서 | وعد بالدراسة لا بالتنفيذ. | A promise to study it, not to act.
+? 책임자는 사과하지 않고 “유감스럽게 ___.”라고만 했다. | 생각합니다 / 감사합니다 / 반갑습니다 | العبارة الرسمية: 유감스럽게 생각합니다. | The official phrase: 유감스럽게 생각합니다.
+? 분명하게 말하지 않고 다른 말로 넌지시 말하는 것을 “___ 말하다”라고 한다. | 돌려 / 크게 / 바로 | التلميح: 돌려 말하다. | Hinting: 돌려 말하다.
+? 회사가 ‘인력 조정’을 발표하자 직원들은 ___ 걱정했다. | 일자리를 잃을까 봐 / 월급이 오를까 봐 / 휴가가 길어질까 봐 | المعنى الحقيقي: تقليص الموظفين. | What it really means is staff cuts.
+? 연설에서 “우리”라는 말을 들으면 그 말에 ___ 포함되는지 물어야 한다. | 누가 / 언제 / 얼마나 | السؤال المهم: من هو «نحن»؟ | The key question: who is “we”?
+
+@words W2 | السلطة والاحتجاج | Power and protest
+권력 | سلطة | power | 권력은 나눌수록 안전해요. | السلطة أكثر أمانًا كلما وُزّعت. | Power is safer the more it is shared. | 👑
+권위 | هيبة، مكانة | authority, prestige | 그 교수는 이 분야에서 권위를 인정받았어요. | اعتُرف بمكانة ذلك الأستاذ في هذا المجال. | That professor is a recognised authority in this field. | 🎓
+민심 | رأي الناس ومزاجهم | public feeling | 물가가 오르면서 민심이 나빠졌어요. | ساء مزاج الناس مع ارتفاع الأسعار. | As prices rose, the public mood turned bad. | 🌊
+시위 | مظاهرة | demonstration | 광장에서 평화로운 시위가 열렸어요. | أقيمت مظاهرة سلمية في الساحة. | A peaceful demonstration was held in the square. | 🪧
+청원 | عريضة، طلب جماعي | petition | 주민들이 횡단보도를 만들어 달라는 청원을 냈어요. | قدّم السكان عريضة لإنشاء ممرّ مشاة. | The residents submitted a petition for a pedestrian crossing. | 📜
+부패 | فساد | corruption | 기자들이 공무원의 부패를 밝혀냈어요. | كشف الصحفيون فساد موظفين حكوميين. | Journalists uncovered corruption among officials. | 🕳️
+검열 | رقابة على النشر | censorship | 그 시절에는 신문도 검열을 받았어요. | في ذلك الزمن كانت الصحف أيضًا تخضع للرقابة. | In those days newspapers too went through censorship. | ✂️
+견제해요 | يوازن سلطة غيره ويحدّ منها (견제하다) | keep in check (견제하다) | 의회는 정부의 힘을 견제해요. | يحدّ البرلمان من قوة الحكومة. | Parliament keeps the government's power in check. | ⚖️
+감시해요 | يراقب (감시하다) | watch, monitor (감시하다) | 시민 단체가 예산 사용을 감시해요. | تراقب جمعيات المواطنين إنفاق الميزانية. | Citizens' groups monitor how the budget is spent. | 👀
+남용해요 | يسيء استعمال شيء (남용하다) | abuse, misuse (남용하다) | 힘이 있는 사람이 가끔 권한을 남용해요. | أحيانًا يسيء صاحب القوة استعمال صلاحياته. | People with power sometimes abuse their authority. | ⚠️
+저항해요 | يقاوم (저항하다) | resist (저항하다) | 주민들은 부당한 결정에 끝까지 저항해요. | يقاوم السكان القرار الظالم حتى النهاية. | The residents resist the unfair decision to the end. | ✊
+침묵해요 | يصمت، يلزم الصمت (침묵하다) | stay silent (침묵하다) | 모두 문제를 알지만 침묵해요. | الجميع يعرف المشكلة لكنهم صامتون. | Everyone knows the problem but stays silent. | 🤐
+* {권력}을 가진 사람일수록 비판을 들어야 한다. | كلما زادت سلطة الإنسان وجب أن يسمع النقد أكثر. | The more power a person has, the more they must listen to criticism.
+* 시민들의 {청원} 덕분에 오래된 도서관이 살아남았다. | بفضل عريضة المواطنين نجت المكتبة القديمة. | Thanks to the citizens' petition the old library survived.
+* 정치인은 {민심}을 읽지 못하면 선거에서 진다. | السياسي الذي لا يقرأ مزاج الناس يخسر الانتخابات. | A politician who cannot read the public mood loses elections.
+* 언론이 {침묵하면} 잘못은 더 커진다. | إذا صمت الإعلام كبر الخطأ. | If the press stays silent, wrongs grow bigger.
+* 권한을 {남용한} 공무원이 자리에서 물러났다. | تنحّى الموظف الذي أساء استعمال صلاحياته. | The official who abused his authority stepped down.
+* 세 기관이 서로를 {견제하도록} 법으로 정했다. | حدّد القانون أن توازن المؤسسات الثلاث بعضها بعضًا. | The law makes the three institutions keep each other in check.
+
+@lesson G1 | -다시피·-는 경향이 있다 | كما تعلمون، يميل إلى | As you know; tends to
+intro | نتعلّم كيف يستند المتحدث إلى ما يعرفه الجميع، وكيف يصف سلوكًا متكررًا من غير أن يعمّم. | We learn how a speaker leans on what everyone knows, and how to describe a pattern without claiming that it is always so.
+sum | 아시다시피 = كما تعلمون. 살다시피 하다 = يكاد يعيش. -는 경향이 있다 = يميل إلى، ولا يعني «دائمًا». | 아시다시피 = as you know. 살다시피 하다 = to practically live there. -는 경향이 있다 = tends to, not “always”.
+# 아시다시피 | كما تعلمون | As you know
+rule | -다시피 مع أفعال المعرفة والرؤية = «كما»: 아시다시피، 보시다시피. | -다시피 with verbs of knowing and seeing = “as”: 아시다시피, 보시다시피.
+rule | مع أفعال أخرى + 하다 = «يكاد»: 매일 도서관에서 살다시피 한다. | With other verbs + 하다 = “practically”: 매일 도서관에서 살다시피 한다.
+rule | انتبه: «كما تعلمون» قد تخفي ما لا نعرفه! اسأل عن الدليل. | Careful: “as you know” may hide something you don't know. Ask for the evidence.
+- 아시다시피 | كما تعلمون | as you know
+- 보시다시피 | كما ترون | as you can see
+- 앞에서 말했다시피 | كما قلنا سابقًا | as was said earlier
+- 울다시피 부탁하다 | يرجو وهو يكاد يبكي | to beg, almost in tears
+- 도서관에서 살다시피 하다 | يكاد يسكن في المكتبة | to practically live in the library
+> 아시다시피 올해 예산은 작년보다 적습니다. | كما تعلمون، ميزانية هذا العام أقل من العام الماضي. | As you know, this year's budget is smaller than last year's.
+> 후보는 한 달 동안 시장에서 살다시피 했다. | كاد المرشح يسكن في السوق طوال شهر. | For a month the candidate practically lived at the market.
+? 여러분도 ___ 이 문제는 어제오늘의 일이 아닙니다. | 아시다시피 / 아시더라도 / 아시려면 | «كما تعلمون»: 아시다시피. | “As you know”: 아시다시피.
+? 지금 화면에서 ___ 물 사용량이 계속 늘고 있습니다. | 보시다시피 / 보실지라도 / 보시거나 | نشير إلى ما يراه الجميع: 보시다시피. | Pointing at what all can see: 보시다시피.
+? 버스를 놓칠까 봐 거의 ___ 걸었다. | 뛰다시피 / 뛰더라도 / 뛰려고 | «أكاد أركض»: 뛰다시피. | “Almost running”: 뛰다시피.
+? 선거가 가까워지자 직원들은 사무실에서 ___ 했다. | 살다시피 / 살기는커녕 / 살자마자 | يكادون يسكنون هناك: 살다시피 하다. | They practically lived there: 살다시피 하다.
+? 앞에서 ___ 이 자료는 작년에 조사한 것입니다. | 말씀드렸다시피 / 말씀드리다가 / 말씀드리도록 | «كما ذكرتُ سابقًا»: 말씀드렸다시피. | “As I mentioned earlier”: 말씀드렸다시피.
+? 배가 아파서 이틀을 굶다시피 ___. | 했다 / 갔다 / 됐다 | التركيب ينتهي بـ 하다: -다시피 하다. | The pattern ends in 하다: -다시피 하다.
+# 말이 길어지는 경향이 있다 | يميل كلامه إلى الطول | Speeches tend to get longer
+rule | الفعل + -는 경향이 있다: 숨기는 경향이 있다. والصفة + -(으)ㄴ: 높은 경향이 있다. | Verb + -는 경향이 있다: 숨기는 경향이 있다. Adjective + -(으)ㄴ: 높은 경향이 있다.
+rule | معناه «غالبًا»، لا «دائمًا». فلا نضع معه 반드시 أو 항상. | It means “often”, not “always”, so don't put 반드시 or 항상 with it.
+rule | نقوّيه أو نضعفه: 경향이 강하다، 경향이 뚜렷하다. | Make it stronger: 경향이 강하다, 경향이 뚜렷하다.
+- 문제를 숨기는 경향이 있다 | يميل إلى إخفاء المشكلات | to tend to hide problems
+- 투표율이 낮은 경향이 있다 | تميل نسبة التصويت إلى الانخفاض | turnout tends to be low
+- 그런 경향이 뚜렷하다 | هذا الميل واضح | that tendency is clear
+- 예외도 있다 | هناك استثناءات أيضًا | there are exceptions too
+> 비가 오면 투표율이 떨어지는 경향이 있다. | تميل نسبة التصويت إلى الانخفاض عندما تمطر. | Turnout tends to drop when it rains.
+> 젊은 유권자는 정보를 인터넷에서 찾는 경향이 강하다. | يميل الناخبون الشباب بقوة إلى البحث عن المعلومات في الإنترنت. | Young voters have a strong tendency to look for information online.
+? 권력을 오래 가진 사람은 비판을 ___ 경향이 있다. | 싫어하는 / 싫은데 / 싫어해서 | قبل 경향 صيغة تصف الاسم: 싫어하는. | Before 경향 stands the noun-modifying form: 싫어하는.
+? 큰 도시는 집값이 ___ 경향이 있다. | 높은 / 높는 / 높아서 | الصفة: -(으)ㄴ 경향이 있다. | An adjective: -(으)ㄴ 경향이 있다.
+? “선거 전에는 공약이 많아지는 경향이 있다.”와 뜻이 가장 가까운 것은 “선거 전에는 공약이 ___ 많아진다.”이다. | 대체로 / 절대 / 한 번 | 경향 = غالبًا: 대체로. | 경향 = on the whole: 대체로.
+? 나이가 들수록 일찍 일어나는 경향이 있지만 물론 ___도 있다. | 예외 / 권위 / 유세 | ميل عام، ومعه استثناءات. | A tendency allows exceptions.
+? 최근 5년간 자료를 보면 그런 경향이 ___. | 뚜렷하다 / 선출하다 / 침묵하다 | نقول عن الميل: 뚜렷하다. | Of a tendency we say 뚜렷하다.
+? 사람들은 자기 생각과 같은 뉴스만 ___ 경향이 있다. | 믿는 / 믿은 / 믿고 | عادة متكررة: الفعل + -는. | A repeated habit: verb + -는.
+
+@lesson G2 | 주체 없는 문장 | جمل بلا فاعل | Sentences without an agent
+intro | «يُطلب من المواطنين الصبر»: من يطلب؟ في لغة الأخبار والسياسة كثيرًا ما يختفي الفاعل. نتعلّم فهم هذه الجمل وكتابتها. | “Patience is required of citizens”: required by whom? News and politics often hide the one who acts. We learn to read and write such sentences.
+sum | 요구되다، 이루어지다، -(으)로 여겨지다، -다는 지적이 나오다: كلها تخفي الفاعل. والقارئ الذكي يسأل: 누가? | 요구되다, 이루어지다, -(으)로 여겨지다, -다는 지적이 나오다 all hide the agent. A good reader asks: 누가?
+# 인내가 요구된다 | يُطلب الصبر | Patience is required
+rule | 하다 تصبح 되다 فيختفي الفاعل: 요구하다 ← 요구되다، 결정하다 ← 결정되다. | 하다 becomes 되다 and the agent disappears: 요구하다 → 요구되다, 결정하다 → 결정되다.
+rule | 이루어지다 = يتحقق، يجري: 합의가 이루어졌다 = تم الاتفاق. | 이루어지다 = to come about, be carried out: 합의가 이루어졌다 = agreement was reached.
+rule | المفعول يصبح فاعلًا نحويًا: 정책을 결정했다 ← 정책이 결정되었다. | The object becomes the subject: 정책을 결정했다 → 정책이 결정되었다.
+- 신중한 태도가 요구된다. | المطلوب موقف حذر. | A careful attitude is called for.
+- 합의가 이루어졌다. | تم التوصل إلى اتفاق. | An agreement was reached.
+- 회의가 연기되었다. | أُجّل الاجتماع. | The meeting was postponed.
+- 의견이 받아들여졌다. | قُبل الرأي. | The opinion was accepted.
+- 약속이 지켜지지 않았다. | لم يُوفَ بالوعد. | The promise was not kept.
+> 시장에게는 더 큰 책임감이 요구된다. | يُطلب من رئيس البلدية حسّ أكبر بالمسؤولية. | A greater sense of responsibility is required of the mayor.
+> 두 정당 사이에 합의가 이루어졌다. | تم الاتفاق بين الحزبين. | An agreement was reached between the two parties.
+? 시민의 의견이 정책에 ___. | 반영되었다 / 반영했다 / 반영시켰다 | الرأي لا يفعل، بل يُؤخذ به: 반영되다. | The opinion doesn't act, it is taken up: 반영되다.
+? 공무원에게는 높은 도덕성이 ___. | 요구된다 / 요구한다 / 요구하자 | «يُطلب» بلا فاعل: 요구된다. | “Is required”, no agent: 요구된다.
+? 오랜 대화 끝에 마침내 합의가 ___. | 이루어졌다 / 이루었다 / 이룰까 | مع أداة الفاعل 가: 합의가 이루어지다. | With the subject particle 가: 합의가 이루어지다.
+? “정부가 계획을 취소했다.”에서 주체를 숨기면 “계획이 ___.”가 된다. | 취소되었다 / 취소했다 / 취소하였다 | 하다 ← 되다. | 하다 → 되다.
+? “실수가 있었습니다.”라는 말에는 ___ 실수했는지가 빠져 있다. | 누가 / 언제나 / 아무도 | الجملة تخفي الفاعل. | The sentence hides who did it.
+? 선거 때의 약속은 끝내 ___ 않았다. | 지켜지지 / 지키어 / 지켜서 | الوعد لم يُوفَ به: 지켜지지 않다. | The promise wasn't kept: 지켜지지 않다.
+# 당연하게 여겨진다 | يُعَدّ أمرًا طبيعيًا | It is taken for granted
+rule | -(으)로 여겨지다 = يُعَدّ، يُعتبر: 상식으로 여겨진다. ومع الصفة -게: 당연하게 여겨진다. | -(으)로 여겨지다 = to be regarded as: 상식으로 여겨진다. With an adjective -게: 당연하게 여겨진다.
+rule | -다는 지적이 나온다 = «يُنتقد بأن…»، من غير ذكر الناقد. | -다는 지적이 나온다 = “critics say that…”, without saying which critics.
+rule | القارئ الناقد يعيد الفاعل: 누가 그렇게 여기는가? | A critical reader puts the agent back: 누가 그렇게 여기는가?
+- 상식으로 여겨지다 | يُعَدّ من البديهيات | to be considered common sense
+- 당연하게 여겨지다 | يُعَدّ أمرًا طبيعيًا | to be taken for granted
+- 너무 늦었다는 지적이 나온다 | هناك من يرى أنه تأخر كثيرًا | critics say it comes too late
+- 걱정하는 목소리가 높다 | أصوات القلق مرتفعة | many voice concern
+> 그 제도는 오랫동안 당연하게 여겨졌다. | عُدّ ذلك النظام طبيعيًا مدة طويلة. | For a long time that system was taken for granted.
+> 설명이 부족하다는 지적이 곳곳에서 나온다. | تتردد في كل مكان ملاحظة أن الشرح غير كافٍ. | From all sides comes the criticism that the explanation falls short.
+? 그는 가장 유력한 후보___ 여겨진다. | 로 / 를 / 에서 | -(으)로 여겨지다. | -(으)로 여겨지다.
+? 한때는 여자가 투표하지 않는 것이 ___ 여겨졌다. | 당연하게 / 당연한 / 당연해서 | قبل 여겨지다 مع الصفة: -게. | An adjective before 여겨지다 takes -게.
+? 새 정책이 너무 복잡하다는 ___이 나온다. | 지적 / 투표율 / 집권 | نقد بلا اسم صاحبه: 지적이 나오다. | Criticism with no name attached: 지적이 나오다.
+? “이 법은 불필요한 것으로 여겨진다.” 이 문장을 읽고 해야 할 질문은 “___ 그렇게 여기는가?”이다. | 누가 / 몇 시에 / 얼마에 | الفاعل مخفي فنسأل عنه. | The agent is hidden, so we ask for it.
+? 물가를 걱정하는 목소리가 ___. | 높다 / 맛있다 / 무겁다 | العبارة: 목소리가 높다. | The phrase: 목소리가 높다.
+? 뉴스에서 “대책이 늦었다는 지적이 ___.”라고 했다. | 나온다 / 산다 / 마신다 | العبارة الثابتة: 지적이 나오다. | The set phrase: 지적이 나오다.
+
+@lesson R1 | 읽기: 등받이 없는 의자 | قراءة: كرسي بلا مسند | Reading: The chair without a back
+intro | حكاية رمزية قصيرة عن جزيرة صغيرة ومختارها الجديد. لماذا كان كرسي المختار غير مريح؟ | A short fable about a small island and its new headman. Why was the headman's chair so uncomfortable?
+sum | فهمنا الحكاية: الكرسي المريح يطيل الكلام ويُفرغ القاعة. وتعلّمنا أمثالًا عن السلطة والقدوة. | We understood the fable: a comfortable chair makes long speeches and empty rooms. And we learned sayings about power and example.
+# 등받이 없는 의자 | كرسي بلا مسند | The chair without a back
+rule | 이장 = مختار القرية، و서기 = كاتبها. لاحظ جواب الكاتب المهذّب والذكي. | 이장 = village head, 서기 = clerk. Notice the clerk's answer, polite and sharp.
+rule | -게 되다 يصف تغيّرًا لم يخطط له أحد: 나오지 않게 되었다. | -게 되다 shows a change nobody planned: 나오지 않게 되었다.
+- 등받이 | مسند الظهر | back of a chair
+- 목수 | نجّار | carpenter
+- 고개를 끄덕이다 | يومئ برأسه موافقًا | to nod
+- 제자리 | المكان المعتاد لشيء | its proper place
+> 어느 섬마을에는 이장의 의자에 등받이가 없었다. | في قرية على جزيرة كان كرسي المختار بلا مسند. | In an island village, the headman's chair had no back.
+> 새로 뽑힌 이장이 물었다. “왜 이렇게 불편한 의자를 쓰지요?” | سأل المختار الجديد: «لماذا نستعمل كرسيًا متعبًا كهذا؟» | The new headman asked: “Why do we use such an uncomfortable chair?”
+> 서기가 대답했다. “편하면 오래 앉아 계시게 되니까요.” | أجاب الكاتب: «لأنه إن كان مريحًا طال جلوسكم». | The clerk replied: “Because a comfortable one makes you stay long.”
+> 이장은 웃고 나서 목수에게 푹신한 의자를 주문했다. | ضحك المختار، ثم طلب من النجّار كرسيًا وثيرًا. | The headman laughed, then ordered a soft chair from the carpenter.
+> 의자가 편해지자 회의는 길어졌고, 이장의 말은 더 길어졌다. | صار الكرسي مريحًا فطالت الاجتماعات، وطال كلام المختار أكثر. | With the soft chair meetings grew long, and his speeches longer still.
+> 사람들은 고개를 끄덕였지만, 하나둘 회의에 나오지 않게 되었다. | كان الناس يومئون برؤوسهم، لكنهم أخذوا يغيبون واحدًا بعد آخر. | People nodded, but one by one they stopped coming.
+> 어느 날 빈 회의실에서 이장은 자기 목소리만 울리는 것을 들었다. | وذات يوم سمع المختار في القاعة الخالية صدى صوته وحده. | One day, in the empty hall, he heard only his own voice echoing.
+> 다음 날 아침, 옛 의자가 다시 제자리에 놓여 있었다. | وفي صباح اليوم التالي كان الكرسي القديم في مكانه. | The next morning the old chair was back in its place.
+? 옛 의자에 등받이가 없었던 까닭은 이장이 ___ 때문이다. | 오래 앉아 있지 못하게 하기 / 돈을 아끼게 하기 / 목수를 싫어하기 | الكرسي المتعب يقصّر الجلوس. | An uncomfortable chair keeps the sitting short.
+? 새 의자가 온 뒤로 회의는 ___. | 길어졌다 / 짧아졌다 / 없어졌다 | 회의는 길어졌고. | 회의는 길어졌고.
+? 사람들은 불만을 말하는 대신에 ___. | 회의에 나오지 않았다 / 이장에게 소리쳤다 / 새 이장을 뽑았다 | غابوا واحدًا بعد آخر بلا كلام. | They stopped coming, one by one, without a word.
+? 이장이 자기 잘못을 깨달은 곳은 ___이다. | 빈 회의실 / 목수의 가게 / 바닷가 | سمع صدى صوته في القاعة الخالية. | He heard his own echo in the empty hall.
+? 마지막 장면에서 옛 의자가 돌아온 것은 이장이 ___는 뜻이다. | 마음을 바꾸었다 / 섬을 떠났다 / 의자를 팔았다 | أعاد الكرسي لأنه فهم الدرس. | He brought it back because he had understood.
+? 이 이야기에서 편한 의자는 ___을 상징한다. | 오래 누리고 싶은 권력 / 가난한 생활 / 정직한 노동 | الكرسي المريح رمز لسلطة لا يريد صاحبها تركها. | The soft chair stands for power one doesn't want to leave.
+# 권력에 대한 옛말 | أقوال عن السلطة | Sayings about power
+rule | 윗물 = من هم فوق، و아랫물 = من هم تحت: القدوة تبدأ من الأعلى. | 윗물 = those above, 아랫물 = those below: example starts at the top.
+rule | نقول 솔선수범하다: يكون قدوة بفعله. | We say 솔선수범하다: to lead by example.
+- 윗물이 맑아야 아랫물이 맑다 | إن صلح الكبار صلح من بعدهم | the water below is clear only if it is clear above
+- 권불십년 | لا سلطة تدوم عشر سنين | no power lasts ten years
+- 솔선수범 | أن يبدأ المرء بنفسه قدوةً لغيره | leading by example
+- 사공이 많으면 배가 산으로 간다 | كثرة الربابنة تصعد بالسفينة إلى الجبل | too many boatmen take the boat up a mountain
+> 사장이 솔선수범하여 매일 아침 복도를 청소한다. | المدير قدوة: ينظّف الممرّ بنفسه كل صباح. | The boss leads by example and cleans the corridor every morning.
+> 권불십년이라는 말처럼 그의 시대도 곧 끝났다. | وكما يقال لا سلطة تدوم، انتهى عهده هو أيضًا سريعًا. | As they say, no power lasts, and his days too were soon over.
+? 부장은 늘 늦으면서 직원에게 일찍 오라고 한다. 이럴 때 “___”라고 말한다. | 윗물이 맑아야 아랫물이 맑다 / 십 년이면 강산도 변한다 / 권불십년이다 | القدوة تبدأ من الرئيس. | Good example has to start with the boss.
+? 모두 지시만 해서 일이 엉망이 되었다. ___이 많으면 배가 산으로 간다더니. | 사공 / 손님 / 주인 | المثل: 사공이 많으면 배가 산으로 간다. | The proverb: 사공이 많으면 배가 산으로 간다.
+? 영원할 것 같던 왕의 힘도 사라졌다. 역시 ___이다. | 권불십년 / 솔선수범 / 온고지신 | السلطة لا تدوم: 권불십년. | Power doesn't last: 권불십년.
+? 반장이 먼저 쓰레기를 주우며 ___을 보였다. | 솔선수범 / 권불십년 / 격세지감 | بدأ بنفسه: 솔선수범. | He began with himself: 솔선수범.
+? “사공이 많으면 배가 산으로 간다”에서 배가 산으로 가는 것은 일이 ___는 뜻이다. | 엉뚱하게 된다 / 빨리 끝난다 / 아주 잘된다 | السفينة لا تصعد الجبال: الأمر يفسد. | Boats don't climb mountains: things go wrong.
+? 윗물이 ___ 아랫물이 맑다. | 맑아야 / 맑아도 / 맑으나 | الشرط الضروري: -아야. | The necessary condition: -아야.
+
+@lesson Q1 | 67과 복습 | مراجعة الوحدة 67 | Review: unit 67
+intro | مراجعة كلمات السياسة والسلطة، وأدوات الخطاب، والجمل التي تخفي الفاعل. | Review of the words of politics and power, the tools of a speech, and sentences that hide the agent.
+sum | راجعنا الوحدة 67. التالي: الفلسفة والحياة، وكيف نعرّف فكرة مجرّدة. | Unit 67 reviewed. Next: philosophy and life, and how to define an abstract idea.
+words
+# 누가 말하는가 | من يتكلم؟ | Who is speaking?
+rule | اسأل كل خطاب: من يتكلم؟ وما دليله؟ ومن هو 우리؟ | Ask every speech: who speaks, on what evidence, and who is 우리?
+rule | 아시다시피 للمعروف، و-는 경향이 있다 للغالب، و-(으)로 여겨지다 للرأي الشائع. | 아시다시피 for what is known, -는 경향이 있다 for what is usual, -(으)로 여겨지다 for a common view.
+- 책임을 지다 | يتحمّل المسؤولية | to take responsibility
+- 말을 바꾸다 | يغيّر كلامه | to go back on one's words
+- 귀를 기울이다 | يصغي باهتمام | to listen closely
+- 표를 얻다 | يكسب الأصوات | to win votes
+> 좋은 정치인은 작은 목소리에도 귀를 기울인다. | السياسي الجيد يصغي حتى إلى الأصوات الخافتة. | A good politician listens closely even to quiet voices.
+> 그 후보는 선거가 끝나자 말을 바꾸었다. | غيّر ذلك المرشح كلامه بعد انتهاء الانتخابات. | Once the election was over, the candidate went back on his words.
+? 아이들을 위한 도서관을 짓겠다는 ___을 지킨 시장은 다시 뽑혔다. | 공약 / 검열 / 부패 | وعد الحملة: 공약. | A campaign promise: 공약.
+? 신문은 정부를 ___ 역할을 한다. | 감시하는 / 유래하는 / 번성하는 | دور الصحافة: المراقبة. | The role of the press: keeping watch.
+? 자기 가족에게 이익을 주려고 권한을 ___. | 남용했다 / 선출했다 / 침묵했다 | سوء استعمال الصلاحية: 남용하다. | Misusing authority: 남용하다.
+? 여러분도 아시___ 우리 학교는 올해 50주년을 맞았습니다. | 다시피 / 더라도 / 자마자 | كما تعلمون: 아시다시피. | As you know: 아시다시피.
+? 선거철에는 모두 친절해지는 ___이 있다. | 경향 / 정당 / 지지율 | -는 경향이 있다 = يميل إلى. | -는 경향이 있다 = tends to.
+? 공사 계획이 갑자기 ___. 누가 결정했는지는 아무도 모른다. | 변경되었다 / 변경했다 / 변경하자 | الفاعل مجهول: 되다. | The agent is unknown: 되다.
+? 회의에 늦지 않는 것은 기본 예의로 ___. | 여겨진다 / 저항한다 / 집권한다 | يُعَدّ: -(으)로 여겨지다. | Is regarded as: -(으)로 여겨지다.
+? 대표가 먼저 규칙을 지켜야 한다. 윗물이 맑아야 ___이 맑다. | 아랫물 / 바닷물 / 우물 | المثل: 윗물이 맑아야 아랫물이 맑다. | The proverb: 윗물이 맑아야 아랫물이 맑다.

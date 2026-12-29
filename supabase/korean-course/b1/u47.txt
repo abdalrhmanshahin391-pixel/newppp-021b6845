@@ -1,0 +1,215 @@
+@unit 47 | عادات وثقافات | Customs and cultures
+
+@words W1 | العادات والآداب | Customs and manners
+관습 | عُرف متوارث | custom, tradition | 결혼식의 관습은 나라마다 달라요. | أعراف الزواج تختلف من بلد إلى آخر. | Wedding customs differ from country to country. | 💍
+예절 | آداب السلوك | manners, etiquette | 아이들은 집에서 식사 예절을 배워요. | يتعلّم الأطفال آداب المائدة في البيت. | Children learn table manners at home. | 🍽️
+높임말 | كلام الاحترام (مع الكبار والغرباء) | polite, respectful speech | 처음 만난 사람에게는 높임말을 써요. | نستعمل كلام الاحترام مع من نلقاه أول مرة. | We use respectful speech with people we meet for the first time. | 🎩
+반말 | الكلام غير الرسمي بين الأصدقاء | casual speech | 친한 친구끼리는 반말로 이야기해요. | يتكلم الأصدقاء المقرّبون بلا رسميات. | Close friends talk to each other in casual speech. | 👬
+악수 | مصافحة | handshake | 두 사람은 웃으면서 악수를 했어요. | تصافح الاثنان وهما يبتسمان. | The two of them smiled and shook hands. | 🤝
+손짓 | إشارة باليد | hand gesture | 말이 안 통할 때는 손짓으로 설명해요. | حين لا يفهم أحدنا كلام الآخر نشرح بإشارات اليد. | When words don't work, we explain with our hands. | 🙌
+첫인상 | الانطباع الأول | first impression | 하준 씨의 첫인상은 조금 차가웠어요. | كان الانطباع الأول عن هاجون باردًا قليلًا. | My first impression of Hajun was a little cold. | 🧊
+호칭 | لقب ننادي به شخصًا | form of address | 회사에서는 어떤 호칭을 써야 해요? | بأي لقب ننادي الناس في الشركة؟ | What form of address should I use at the office? | 🏷️
+배려해요 | يراعي (غيره) (배려하다) | be considerate of (배려하다) | 이 동네 사람들은 이웃을 많이 배려해요. | أهل هذا الحي يراعون جيرانهم كثيرًا. | People here are very considerate of their neighbours. | 💺
+벗어요 | يخلع (벗다) | take off (벗다) | 한국에서는 집에 들어갈 때 신발을 벗어요. | في كوريا نخلع الحذاء حين ندخل البيت. | In Korea you take off your shoes when you enter a home. | 👞
+숙여요 | يحني (رأسه) (숙이다) | bow, lower (숙이다) | 저는 인사할 때 고개를 살짝 숙여요. | أحني رأسي قليلًا حين أسلّم. | I bow my head slightly when I greet someone. | 🙇
+권해요 | يعرض (على ضيف)، ينصح بـ (권하다) | offer, urge (권하다) | 아랍 사람들은 손님에게 커피를 자꾸 권해요. | يعرض العرب القهوة على ضيوفهم مرة بعد مرة. | Arabs keep offering their guests coffee. | ☕
+* 신발을 {벗고} 들어가는 식당도 있어요. | هناك مطاعم نخلع فيها الحذاء قبل الدخول. | There are also restaurants where you take off your shoes.
+* 어른께는 두 손으로 물건을 드리는 것이 {예절}이에요. | من الأدب أن نقدّم الشيء للكبير بكلتا اليدين. | It is good manners to hand things to elders with both hands.
+* 같은 {손짓}도 나라마다 뜻이 달라요. | الإشارة نفسها يختلف معناها من بلد إلى آخر. | The same hand gesture means different things in different countries.
+* 이제 우리 서로 {반말}을 하기로 했어요. | اتفقنا أن نتكلم الآن بلا رسميات. | We've agreed to use casual speech with each other now.
+* 옆 사람을 {배려해서} 작은 소리로 통화했어요. | تكلمت في الهاتف بصوت منخفض مراعاةً لمن بجانبي. | I spoke softly on the phone out of consideration for the person next to me.
+* {첫인상}만 보고 사람을 판단하지 마세요. | لا تحكم على الناس من الانطباع الأول فقط. | Don't judge people by the first impression alone.
+
+@lesson S1 | 습관 비교하기 | نقارن بين العادات | Comparing habits
+intro | «عندنا نتعشّى متأخّرين، وأنتم؟» المقارنة بين العادات أجمل باب للحديث، ما دمنا نسأل ولا نحكم. | “We have dinner late. What about you?” Comparing habits is the loveliest way into a conversation, as long as we ask and don't judge.
+sum | عندنا: 우리나라에서는 보통…. الاعتياد: 이제는 익숙해졌어요. السؤال: 이렇게 해도 돼요? | With us: 우리나라에서는 보통…. Getting used to it: 이제는 익숙해졌어요. Asking: 이렇게 해도 돼요?
+# 우리나라에서는 보통… | في بلدنا عادةً… | In my country we usually …
+rule | نصف العادة بـ 보통 أو -는 편이에요: 우리나라에서는 보통 저녁을 늦게 먹어요. | Describe a habit with 보통 or -는 편이에요: 우리나라에서는 보통 저녁을 늦게 먹어요.
+rule | نقول ما شعرنا به: 처음에는 신기했어요. 이제는 익숙해졌어요. | Say how it felt: 처음에는 신기했어요. 이제는 익숙해졌어요.
+rule | لا نعمّم على الجميع: 사람마다 다르지만…. | Don't speak for everyone: 사람마다 다르지만….
+- 우리나라에서는 저녁을 늦게 먹어요. | في بلدنا نتعشّى متأخّرين. | In my country we have dinner late.
+- 처음에는 신기했어요. | بدا لي ذلك غريبًا ومثيرًا في البداية. | At first it seemed curious to me.
+- 이제는 익숙해졌어요. | صرت معتادًا على ذلك. | I'm used to it now.
+- 그 점은 우리하고 비슷하네요. | هذه النقطة تشبه ما عندنا. | That's similar to what we do.
+- 사람마다 다르지만…. | يختلف الأمر من شخص إلى آخر لكن…. | It varies from person to person, but ….
+> 우리나라에서는 손님에게 먼저 커피를 드려요. | في بلدنا نقدّم القهوة للضيف أولًا. | In my country we first serve a guest coffee.
+> 지하철이 조용해서 처음에는 조금 놀랐어요. | فاجأني في البداية هدوء المترو قليلًا. | At first I was a little surprised at how quiet the underground was.
+? – 요르단 사람들은 저녁을 언제 먹어요? – ___ 밤 8시나 9시에 먹어요. | 보통 / 하마터면 / 전혀 | نصف العادة: 보통. | Describing a habit: 보통.
+? 처음에는 낯설었지만 이제는 ___. | 익숙해졌어요 / 더 낯설어요 / 처음 봤어요 | عكس الغرابة: 익숙해지다. | The opposite of strange: 익숙해지다.
+? – 한국에서는 집에서 신발을 벗어요. – 우리 집도 그래요. 그 점은 ___. | 비슷하네요 / 반대네요 / 다르네요 | العادة نفسها عندنا: 비슷하다. | We have the same habit: 비슷하다.
+? 인사하는 방법은 나라___ 다른 것 같아요. | 마다 / 씩 / 조차 | «كل بلد» له طريقته: 마다. | “Every country” has its way: 마다.
+? 우리 가족은 저녁을 늦게 먹는 ___이에요. | 편 / 덕분 / 바람 | نصف ميلًا عامًا: -는 편이다. | A general tendency: -는 편이다.
+? 식당에서 물이 무료라서 처음에는 ___. | 신기했어요 / 깨졌어요 / 매웠어요 | شيء جديد يثير الفضول: 신기하다. | Something new and curious: 신기하다.
+# 이렇게 해도 돼요? | هل يجوز أن أفعل هكذا؟ | Is it all right to do this?
+rule | نسأل قبل أن نخطئ: 신발을 신고 들어가도 돼요? | Ask before you go wrong: 신발을 신고 들어가도 돼요?
+rule | 실례 = تصرّف غير لائق: 어른보다 먼저 먹으면 실례예요. | 실례 = bad manners: 어른보다 먼저 먹으면 실례예요.
+rule | إن أخطأنا نقول: 몰라서 그랬어요. 죄송해요. | If we got it wrong: 몰라서 그랬어요. 죄송해요.
+- 이렇게 해도 돼요? | هل يجوز أن أفعل هكذا؟ | Is it all right to do this?
+- 그러면 실례예요. | هذا تصرّف غير لائق. | That would be bad manners.
+- 몰라서 그랬어요. | فعلت ذلك لأنني لم أكن أعرف. | I did it because I didn't know.
+- 어른이 먼저 드세요. | يبدأ الكبار بالأكل أولًا. | Older people start eating first.
+- 천천히 배우면 돼요. | لا بأس، ستتعلّم مع الوقت. | You can learn it little by little.
+> 어른께 드릴 때는 두 손으로 드리세요. | حين تقدّم شيئًا لكبير فاستعمل كلتا يديك. | Use both hands when you give something to an elder.
+> 한국 예절을 잘 몰라서 실수했어요. | أخطأت لأنني لا أعرف الآداب الكورية جيدًا. | I made a mistake because I don't know Korean manners well.
+? – 방에서 신발을 ___ 돼요? – 아니요, 벗고 들어오세요. | 신어도 / 신어서 / 신으니까 | نستأذن: -아/어도 돼요? | Asking permission: -아/어도 돼요?
+? 한국에서는 어른보다 먼저 먹으면 ___예요. | 실례 / 배려 / 악수 | تصرّف غير لائق: 실례. | Bad manners: 실례.
+? 죄송해요. ___ 그랬어요. 다음부터 조심할게요. | 몰라서 / 알아서 / 좋아서 | عذرنا أننا لم نكن نعرف. | Our excuse is that we didn't know.
+? 어른께 선물을 드릴 때는 두 ___으로 드리세요. | 손 / 눈 / 번 | من الأدب استعمال اليدين: 두 손으로. | Good manners: 두 손으로.
+? 할아버지께서 먼저 ___ 후에 우리도 먹기 시작했어요. | 드신 / 드실 / 드시는 | قبل 후에 صيغة -(으)ㄴ. | Before 후에 the -(으)ㄴ form.
+? – 부장님을 이름으로 불러도 돼요? – 아니요, ‘부장님’이라고 ___. | 부르세요 / 벗으세요 / 숙이세요 | ننادي المدير بلقبه: 부르다. | We call a boss by the title: 부르다.
+
+@words W2 | الأحكام المسبقة وثقافة الطعام | Prejudice and food culture
+고정 관념 | فكرة نمطية | stereotype | 나이에 대한 고정 관념을 버려야 해요. | يجب أن نتخلّص من الأفكار النمطية عن العمر. | We should give up stereotypes about age. | 🧠
+편견 | حكم مسبق | prejudice | 여행을 많이 하면 편견이 줄어들어요. | تقلّ الأحكام المسبقة إذا سافرنا كثيرًا. | Prejudice shrinks when you travel a lot. | 🕶️
+문화 충격 | صدمة ثقافية | culture shock | 유학 첫 달에는 문화 충격을 많이 받았어요. | عشت صدمة ثقافية كبيرة في أول شهر من الدراسة في الخارج. | In my first month abroad I had a lot of culture shock. | 😲
+공통점 | شيء مشترك | thing in common | 두 나라의 음식에는 공통점이 많아요. | بين طعام البلدين أشياء مشتركة كثيرة. | The food of the two countries has a lot in common. | 🔗
+다양성 | تنوّع | diversity | 이 도시의 매력은 문화의 다양성이에요. | سحر هذه المدينة في تنوّع ثقافاتها. | The charm of this city is the diversity of its cultures. | 🌈
+입맛 | الذوق في الطعام | taste (in food) | 이 국은 제 입맛에 딱 맞아요. | هذا الحساء يوافق ذوقي تمامًا. | This soup is just to my taste. | 😋
+반찬 | أطباق جانبية | side dishes | 한국 식당에서는 반찬이 무료로 나와요. | تُقدَّم الأطباق الجانبية مجانًا في المطاعم الكورية. | In Korean restaurants side dishes come free. | 🥬
+젓가락 | عودا الأكل | chopsticks | 한국의 젓가락은 보통 쇠로 만들어요. | تُصنع عيدان الأكل الكورية عادةً من المعدن. | Korean chopsticks are usually made of metal. | 🥢
+발효 음식 | طعام مخمّر | fermented food | 김치와 된장은 발효 음식이에요. | الكيمتشي ومعجون الصويا طعام مخمّر. | Kimchi and soybean paste are fermented foods. | 🫙
+향신료 | توابل | spices | 요르단 음식에는 향신료가 많이 들어가요. | تدخل توابل كثيرة في الطعام الأردني. | A lot of spices go into Jordanian food. | 🌶️
+익숙해요 | معتاد على، مألوف (익숙하다) | be used to, familiar (익숙하다) | 저는 이제 한국 생활에 익숙해요. | أنا الآن معتاد على الحياة في كوريا. | I'm used to life in Korea now. | 🏠
+어색해요 | محرج، غير طبيعي (어색하다) | be awkward (어색하다) | 처음 만나면 누구나 조금 어색해요. | يشعر كل إنسان ببعض الحرج في أول لقاء. | Everyone feels a bit awkward at a first meeting. | 😅
+* 카림 씨는 {젓가락}으로 콩도 잘 집어요. | يلتقط كريم حتى الحبوب بعيدان الأكل بمهارة. | Karim can even pick up beans with chopsticks.
+* 매운 음식에 {익숙해지면} 더 맛있게 먹을 수 있어요. | إذا اعتدت الطعام الحار استمتعت به أكثر. | Once you get used to spicy food, you enjoy it more.
+* 우리 둘의 {공통점}은 여행을 좋아하는 거예요. | ما يجمعنا أننا نحب السفر. | What the two of us have in common is that we like travelling.
+* 할머니가 만들어 주신 {반찬}이 제일 맛있어요. | ألذّ الأطباق الجانبية ما تعدّه جدتي. | The side dishes my grandmother makes are the best.
+* 외국인에 대한 {편견} 때문에 속상할 때가 있어요. | أحزن أحيانًا بسبب الأحكام المسبقة على الأجانب. | Sometimes I'm upset by prejudice against foreigners.
+* 높임말만 쓰다가 반말을 하니까 {어색했어요}. | تعوّدت على كلام الاحترام فشعرت بالحرج حين تكلمت بلا رسميات. | I had only used respectful speech, so casual speech felt awkward.
+
+@lesson G1 | 에 비해·와/과 달리·반면에 | مقارنةً بـ، وبخلاف، وفي المقابل | Compared with, unlike, whereas
+intro | لا يكفي أن نقول «أكبر» و«أصغر». نتعلّم كيف نضع بلدين أو شخصين جنبًا إلى جنب ونُظهر الفرق بينهما. | “Bigger” and “smaller” aren't enough. We learn to put two countries or two people side by side and show the difference.
+sum | مقارنةً بـ: 작년에 비해. بخلاف: 언니와 달리. وفي المقابل: 편리한 반면에 비싸요. | Compared with: 작년에 비해. Unlike: 언니와 달리. Whereas: 편리한 반면에 비싸요.
+# 작년에 비해, 생각과 달리 | مقارنةً بالعام الماضي، وبخلاف ما ظننت | Compared with, unlike
+rule | 에 비해(서) = «مقارنةً بـ»: 작년에 비해 따뜻해요. | 에 비해(서) = “compared with”: 작년에 비해 따뜻해요.
+rule | وتعني أيضًا «بالنسبة إلى ما ننتظره»: 값에 비해 품질이 좋아요. | It can also mean “considering”: 값에 비해 품질이 좋아요.
+rule | 와/과 달리 = «بخلاف»: 언니와 달리 저는 조용해요. 생각과 달리 쉬웠어요. | 와/과 달리 = “unlike”: 언니와 달리 저는 조용해요. 생각과 달리 쉬웠어요.
+- 작년에 비해 값이 올랐어요. | ارتفع السعر مقارنةً بالعام الماضي. | The price has gone up compared with last year.
+- 나이에 비해 젊어 보여요. | يبدو أصغر من عمره. | He looks young for his age.
+- 생각과 달리 쉬웠어요. | كان سهلًا بخلاف ما ظننت. | It was easy, contrary to what I'd thought.
+- 형과 달리 저는 키가 작아요. | أنا قصير بخلاف أخي. | Unlike my brother, I'm short.
+> 서울에 비해 암만은 비가 적게 와요. | المطر في عمّان قليل مقارنةً بسيول. | It rains little in Amman compared with Seoul.
+> 활발한 언니와 달리 저는 조용한 편이에요. | أنا هادئة بخلاف أختي النشيطة. | Unlike my lively sister, I'm rather quiet.
+? 부산에 ___ 서울은 겨울이 더 추워요. | 비해 / 대해 / 위해 | «مقارنةً بـ»: 에 비해. | “Compared with”: 에 비해.
+? 이 가방은 값에 비해 아주 ___. 정말 잘 샀어요. | 튼튼해요 / 약해요 / 불편해요 | صفقة جيدة، إذن الحقيبة متينة. | A good buy, so the bag is sturdy.
+? 언니___ 달리 저는 요리를 못해요. | 와 / 과 / 에 | بعد حركة: 와 달리. | After a vowel: 와 달리.
+? 걱정과 ___ 시험이 아주 쉬웠어요. | 달리 / 비해 / 대해 | «بخلاف» ما خفنا منه: 과 달리. | “Contrary to” our worry: 과 달리.
+? 할아버지는 연세___ 비해 아주 건강하세요. | 에 / 와 / 를 | الأداة قبل 비해 هي 에. | The particle before 비해 is 에.
+? “소문과 달리 그 식당은 맛있었어요.” 소문은 “___.”였어요. | 맛이 없다 / 맛이 좋다 / 맛이 최고다 | الواقع عكس الشائعة: 과 달리. | The truth is the opposite of the rumour: 과 달리.
+# 편리한 반면에 비싸요 | مريح لكنه في المقابل غالٍ | Handy, but on the other hand dear
+rule | -(으)ㄴ/는 반면에 = «في المقابل»، يجمع وجهين مختلفين: 편리한 반면에 비싸요. | -(으)ㄴ/는 반면에 = “whereas, on the other hand”: 편리한 반면에 비싸요.
+rule | صفة -(으)ㄴ 반면에، وفعل -는 반면에: 형은 잘하는 반면에 저는 못해요. | Adjectives -(으)ㄴ 반면에, verbs -는 반면에: 형은 잘하는 반면에 저는 못해요.
+rule | وتبدأ جملة جديدة وحدها: 도시는 편리하다. 반면에 공기가 나쁘다. | It can also open a new sentence: 도시는 편리하다. 반면에 공기가 나쁘다.
+- 값이 싼 반면에 약해요. | رخيص لكنه ضعيف. | It's cheap, but on the other hand weak.
+- 여름은 더운 반면에 겨울은 추워요. | الصيف حارّ والشتاء في المقابل بارد. | The summer is hot, whereas the winter is cold.
+- 월급이 많은 반면에 일이 힘들어요. | الراتب كبير لكن العمل متعب. | The pay is good, but the work is hard.
+- 반면에 저는 조용한 곳이 좋아요. | أما أنا فأحبّ الأماكن الهادئة. | I, on the other hand, like quiet places.
+> 도시는 편리한 반면에 공기가 나빠요. | المدينة مريحة لكن هواءها في المقابل سيئ. | The city is convenient, but on the other hand the air is bad.
+> 형은 말이 많은 반면에 동생은 조용해요. | الأخ الأكبر كثير الكلام، والأصغر في المقابل هادئ. | The older brother talks a lot, whereas the younger one is quiet.
+? 이 일은 월급이 많은 ___ 아주 힘들어요. | 반면에 / 김에 / 채로 | وجهان مختلفان: -(으)ㄴ 반면에. | Two different sides: -(으)ㄴ 반면에.
+? 시골은 ___ 반면에 교통이 불편해요. | 조용한 / 조용하는 / 조용할 | مع الصفة: -(으)ㄴ 반면에. | With an adjective: -(으)ㄴ 반면에.
+? 형은 매운 음식을 잘 ___ 반면에 저는 전혀 못 먹어요. | 먹는 / 먹을 / 먹고 | مع الفعل: -는 반면에. | With a verb: -는 반면에.
+? 한국의 여름에는 비가 많이 온다. ___ 요르단의 여름에는 거의 안 온다. | 반면에 / 그래서 / 왜냐하면 | حالتان متقابلتان: 반면에. | Two opposite cases: 반면에.
+? 인터넷 쇼핑은 편리한 반면에 ___. | 물건을 직접 볼 수 없어요 / 집에서 할 수 있어요 / 시간을 아낄 수 있어요 | بعد الميزة يأتي عيب. | After a plus comes a drawback.
+? 이 집은 방이 많이 ___ 반면에 마당이 없어요. | 있는 / 있은 / 있을 | مع 있다: 있는 반면에. | With 있다: 있는 반면에.
+
+@lesson G2 | -(으)ㅁ·-기·-적·-화 | كيف تُبنى الكلمات | Building words
+intro | أربع نهايات صغيرة تفتح لنا مئات الكلمات: من يضحك إلى ضحكة، ومن ثقافة إلى ثقافي، ومن عالم إلى عولمة. | Four little endings that open up hundreds of words: from “to laugh” to “laughter”, from “culture” to “cultural”, from “world” to “globalisation”.
+sum | من فعل إلى اسم: 웃음، 말하기. من اسم إلى صفة: 문화적인. تحوّل: 세계화. | From verb to noun: 웃음, 말하기. From noun to adjective: 문화적인. Turning into: 세계화.
+# 만남과 말하기 | لقاء وكلام | A meeting and speaking
+rule | -기 تسمّي العمل نفسه: 말하기، 듣기، 달리기، 걷기. | -기 names the activity: 말하기, 듣기, 달리기, 걷기.
+rule | -(으)ㅁ تعطي شيئًا أو شعورًا: «만남 ← 만나다»، «웃음 ← 웃다»، «도움 ← 돕다». | -(으)ㅁ gives a thing or a feeling: «만나다 → 만남», «웃다 → 웃음», «돕다 → 도움».
+rule | في الملاحظات القصيرة تنهي الجملة: 오늘 쉼، 회의 있음. | In short notes it closes the sentence: 오늘 쉼, 회의 있음.
+- 기쁨과 슬픔 | الفرح والحزن | joy and sorrow
+- 첫 만남 | اللقاء الأول | the first meeting
+- 듣기 시험 | امتحان استماع | listening test
+- 오늘 수업 없음 | لا دروس اليوم | no classes today
+> 친구들의 도움으로 어려움을 이겨 냈어요. | تغلّبت على الصعوبات بمساعدة أصدقائي. | With my friends' help I got through the difficulties.
+> 저는 듣기보다 말하기가 더 어려워요. | الكلام أصعب عليّ من الاستماع. | I find speaking harder than listening.
+? 여러분의 ___에 감사드립니다. | 도움 / 돕음 / 돕기 | «도움 ← 돕다». | «돕다 → 도움».
+? “기쁘다”에서 나온 말은 “___”이에요. | 기쁨 / 기쁘음 / 기뿜 | بعد حركة: ㅁ. | After a vowel: ㅁ.
+? 이 시험에는 듣기와 ___가 있어요. | 말하기 / 말함 / 말해 | اسم المهارة: -기. | The name of a skill: -기.
+? 우리의 첫 ___은 10년 전이었어요. | 만남 / 만나음 / 만난 | «만남 ← 만나다». | «만나다 → 만남».
+? “오늘은 가게를 쉽니다.”를 짧게 쓰면 “오늘 ___”이에요. | 쉼 / 쉬음 / 쉴 | في الملاحظات القصيرة: -(으)ㅁ. | In short notes: -(으)ㅁ.
+? 매일 아침 ___를 30분 하면 건강에 좋아요. | 걷기 / 걷음 / 걷는 | اسم الرياضة: -기. | The name of an activity: -기.
+# 문화적인 차이, 세계화 | فرق ثقافي، وعولمة | Cultural, globalisation
+rule | 적 + 인 قبل اسم: 문화적인 차이، 전통적인 집. | 적 + 인 before a noun: 문화적인 차이, 전통적인 집.
+rule | 적 + 으로 قبل فعل أو جملة: 개인적으로 저는 반대예요. | 적 + 으로 before a verb or a sentence: 개인적으로 저는 반대예요.
+rule | 화 = «يصير كذا»: 세계화 عولمة، 자동화 أتمتة، 현대화 تحديث. | 화 = “becoming”: 세계화 globalisation, 자동화 automation, 현대화 modernisation.
+- 전통적인 집 | بيت تقليدي | a traditional house
+- 개인적으로 | من رأيي الشخصي | personally
+- 문화적인 차이 | فرق ثقافي | a cultural difference
+- 음식의 세계화 | انتشار الطعام في العالم | food going global
+- 공장 자동화 | أتمتة المصانع | factory automation
+> 한옥은 한국의 전통적인 집이에요. | الهانوك بيت كوري تقليدي. | A hanok is a traditional Korean house.
+> 개인적으로 저는 작은 도시가 더 좋아요. | أنا شخصيًا أفضّل المدن الصغيرة. | Personally, I prefer small cities.
+? 이 마을에는 ___ 건물이 많이 남아 있어요. | 전통적인 / 전통적으로 / 전통화 | قبل الاسم: 적인. | Before a noun: 적인.
+? ___ 저는 이 그림이 제일 마음에 들어요. | 개인적으로 / 개인적인 / 개인화 | قبل الجملة: 적으로. | Before a sentence: 적으로.
+? 사람 대신 로봇이 만들어요. 이것을 공장의 ___라고 해요. | 자동화 / 세계화 / 현금화 | العمل يصير آليًّا: 자동화. | Work becomes automatic: 자동화.
+? 여러 나라가 점점 더 가까워지는 것을 ___라고 해요. | 세계화 / 자동화 / 도시화 | العالم يتقارب: 세계화. | The world draws together: 세계화.
+? 두 사람 사이에는 문화___ 차이가 있어요. | 적인 / 적으로 / 화로 | قبل الاسم 차이: 적인. | Before the noun 차이: 적인.
+? “현대화”는 “현대적으로 ___”라는 뜻이에요. | 바뀌다 / 먹다 / 자다 | 화 = يتحوّل إلى. | 화 = turning into.
+
+@lesson R1 | 오래된 카메라 15: 파란 문 | الكاميرا القديمة 15: الباب الأزرق | The old camera 15: The blue door
+intro | الحلقة الأخيرة. وجد كريم يونهي في بوسان، ومعها نصف الورقة الممزّقة. والنصف الآخر عند كريم: «الصورة الخامسة…». | The last episode. Karim found Yunhui in Busan, with one half of the torn paper. Karim has the other: “The fifth photo is …”
+sum | اكتملت الجملة وعاد الباب أزرق. انتهت قصة «الكاميرا القديمة». تعلّمنا الجذور 습 و 관 و 예 و 풍. | The sentence is complete and the door is blue again. That is the end of “The old camera”. We learned the roots 습, 관, 예 and 풍.
+# 다시 파란색으로 | أزرق من جديد | Blue once more
+rule | يتكلم الصديقان القديمان بـ 반말: 네가، 내가، 미안해. | The two old friends speak 반말: 네가, 내가, 미안해.
+- 조각 | قطعة | piece
+- 완성되다 | يكتمل | to be completed
+- 파랗게 칠하다 | يدهن بالأزرق | to paint blue
+- 필름을 넣다 | يضع الفيلم | to put in a film
+> 토요일 오후, 윤희가 딸과 함께 바람항에 돌아왔다. 40년 만이었다. 등대 앞에 문 씨가 서 있었다. | عادت يونهي مع ابنتها إلى البلدة بعد أربعين سنة، والسيد مون واقف أمام المنارة. | On Saturday Yunhui came back with her daughter after forty years. Mr Mun stood waiting.
+> “문이 하얘졌네.” 윤희가 먼저 웃었다. “네가 떠난 후에 내가 칠했어. 그때는 미안했어.” | ابتسمت يونهي أولًا: «صار الباب أبيض». قال: «دهنته بعد رحيلك. آسف على ما حدث يومها». | “The door is white now.” Yunhui smiled first. “I did it after you left. I'm sorry.”
+> 윤희와 카림이 종이 조각을 꺼냈다. 두 조각을 붙이자 문장이 완성됐다. “다섯 번째 사진은 네 거야.” | أخرج يونهي وكريم قطعتي الورقة، فاكتملت الجملة: «الصورة الخامسة لك». | Yunhui and Karim put their pieces of paper together. “The fifth photo is yours.”
+> “떠나는 날 주려고 했는데 다퉈서 못 줬어.” 문 씨는 사진을 받고 오랫동안 바다를 바라봤다. | «أردت أن أعطيك إياها لكننا تشاجرنا». أخذ السيد مون الصورة ونظر طويلًا إلى البحر. | “I meant to give it to you, but we quarrelled.” Mr Mun took it and gazed at the sea.
+> 다음 날 모두 함께 등대의 문을 다시 파랗게 칠했다. 강 아주머니와 이웃들도 붓을 들고 왔다. | في اليوم التالي دهن الجميع الباب بالأزرق، وجاءت السيدة كانغ والجيران بالفُرَش. | Next day they all painted the door blue again. Mrs Kang and the neighbours came too.
+> “이 카메라는 이제 카림 씨 거예요.” 카림은 새 필름을 넣고 웃었다. “자, 여섯 번째 사진입니다!” | «هذه الكاميرا لك الآن». وضع كريم فيلمًا جديدًا وابتسم: «هيا، الصورة السادسة!» | “This camera is yours now.” Karim put in a new film and smiled. “Ready? Photo number six!”
+? 윤희는 ___ 만에 바람항에 돌아왔다. | 40년 / 4년 / 14년 | في النص: 40년 만이었다. | In the text: 40년 만이었다.
+? 등대의 문을 하얗게 칠한 사람은 ___였다. | 문 씨 / 강 아주머니 / 소라 | في النص: 네가 떠난 후에 내가 칠했어. | In the text: 네가 떠난 후에 내가 칠했어.
+? 종이에는 “다섯 번째 사진은 ___.”라고 쓰여 있었다. | 네 거야 / 내 거야 / 비밀이야 | الجملة الكاملة: 네 거야. | The whole sentence: 네 거야.
+? 윤희가 사진을 못 준 이유는 문 씨와 ___ 때문이다. | 다퉜기 / 같이 떠났기 / 약속을 잊었기 | في النص: 다퉈서 못 줬어. | In the text: 다퉈서 못 줬어.
+? 다음 날 사람들은 문을 ___ 칠했다. | 파랗게 / 하얗게 / 빨갛게 | في النص: 다시 파랗게 칠했다. | In the text: 다시 파랗게 칠했다.
+? 카메라는 이제 ___의 것이다. | 카림 / 수집가 / 윤희의 딸 | في النص: 이제 카림 씨 거예요. | In the text: 이제 카림 씨 거예요.
+# 말의 뿌리: 습·관·예·풍 | جذور الكلمات | Word roots
+rule | 습 = يتمرّن حتى يعتاد، 관 = ما اعتدناه: 습관 عادة. | 습 = practise until it sticks, 관 = what we are used to: 습관 is a habit.
+rule | 예 = أدب واحترام، 풍 = ما يميّز مكانًا: 예절 آداب، 풍습 عادات بلد. | 예 = courtesy, 풍 = the ways of a place: 예절 is manners, 풍습 the customs of a place.
+= 습 | يتمرّن: 습관، 연습 | practise: 습관, 연습
+= 관 | ما اعتدناه: 습관، 관습 | habit: 습관, 관습
+= 예 | أدب واحترام: 예절، 예의 | courtesy: 예절, 예의
+= 풍 | عادات مكان: 풍습، 풍속 | ways of a place: 풍습, 풍속
+- 습관 | عادة شخصية | habit
+- 학습 | تعلّم | learning
+- 예의 | أدب، تهذيب | politeness
+- 풍습 | عادات الناس في بلد | customs of a people
+> 설날에 떡국을 먹는 것은 한국의 풍습이에요. | أكل حساء الأرز في رأس السنة من عادات الكوريين. | Eating rice cake soup at New Year is a Korean custom.
+> 매일 일찍 일어나는 습관을 만들고 싶어요. | أريد أن أتعوّد على الاستيقاظ مبكرًا كل يوم. | I want to get into the habit of getting up early every day.
+? 그 사람은 어른에게 인사도 안 해요. ___가 없어요. | 예의 / 학교 / 휴가 | من لا يسلّم على الكبار تنقصه 예의. | Not greeting elders shows a lack of 예의.
+? 추석에 송편을 만드는 것은 한국의 오래된 ___이에요. | 풍습 / 연습 / 학습 | عادة شعب كامل: 풍습. | A custom of a whole people: 풍습.
+? 이 앱은 외국어 ___에 큰 도움이 돼요. | 학습 / 풍습 / 예절 | تعلّم: 학습. | Learning: 학습.
+? 저는 매일 자기 전에 책을 읽는 ___이 있어요. | 습관 / 풍습 / 학습 | عادة شخص واحد: 습관. | One person's habit: 습관.
+? 노래를 잘하려면 매일 ___을 해야 해요. | 연습 / 관습 / 풍습 | التكرار حتى الإتقان: 연습. | Repeating until you can do it: 연습.
+? “예절”과 “예의”에 모두 있는 글자는 “___”예요. | 예 / 절 / 의 | الجذر المشترك 예 = أدب. | The shared root is 예, courtesy.
+
+@lesson Q1 | 47과 복습 | مراجعة الوحدة 47 | Review: unit 47
+intro | مراجعة العادات والآداب، والمقارنة بـ 에 비해 و 와/과 달리 و 반면에، وبناء الكلمات بـ -(으)ㅁ و -기 و -적 و -화. | Review of customs and manners, comparing with 에 비해, 와/과 달리 and 반면에, and building words with -(으)ㅁ, -기, -적 and -화.
+sum | راجعنا الوحدة 47. التالي: الوحدة الأخيرة من B1 ثم الاختبار النهائي للمستوى! | Unit 47 reviewed. Next: the last unit of B1, and then the final test of the level!
+words
+# 다르지만 비슷해요 | مختلفون لكن متشابهون | Different, yet alike
+rule | مقارنةً بـ 에 비해، بخلاف 와/과 달리، في المقابل -(으)ㄴ/는 반면에. | Compared with 에 비해, unlike 와/과 달리, whereas -(으)ㄴ/는 반면에.
+rule | قبل الاسم 적인، قبل الجملة 적으로: 전통적인 음식، 개인적으로. | Before a noun 적인, before a sentence 적으로: 전통적인 음식, 개인적으로.
+- 이제는 익숙해졌어요. | صرت معتادًا على ذلك. | I'm used to it now.
+- 이렇게 해도 돼요? | هل يجوز أن أفعل هكذا؟ | Is it all right to do this?
+- 생각과 달리 쉬웠어요. | كان سهلًا بخلاف ما ظننت. | It was easy, contrary to what I'd thought.
+- 몰라서 그랬어요. | فعلت ذلك لأنني لم أكن أعرف. | I did it because I didn't know.
+> 저는 한국에서 문화 충격을 거의 안 받았어요. | لم أعش صدمة ثقافية تُذكر في كوريا. | I had hardly any culture shock in Korea.
+> 옛날에 비해 외국 음식점이 많아졌어요. | كثرت المطاعم الأجنبية مقارنةً بالماضي. | There are more foreign restaurants than there used to be.
+? 친구 집에 들어갈 때 현관에서 신발을 ___. | 벗었어요 / 권했어요 / 숙였어요 | عند المدخل نخلع الحذاء: 벗다. | At the entrance we take off our shoes: 벗다.
+? 할머니께는 ___을 쓰고 동생에게는 반말을 써요. | 높임말 / 거짓말 / 혼잣말 | كلام الاحترام للكبار: 높임말. | Respectful speech for elders: 높임말.
+? 작년에 ___ 올해는 눈이 많이 왔어요. | 비해 / 대해 / 위해 | «مقارنةً بـ»: 에 비해. | “Compared with”: 에 비해.
+? 소문___ 달리 그분은 아주 친절했어요. | 과 / 와 / 에 | بعد حرف ساكن: 과 달리. | After a consonant: 과 달리.
+? 기차는 빠른 ___ 표가 비싸요. | 반면에 / 김에 / 채로 | ميزة وعيب: -(으)ㄴ 반면에. | A plus and a drawback: -(으)ㄴ 반면에.
+? 아이의 밝은 ___이 온 집을 따뜻하게 해요. | 웃음 / 웃기 / 웃는 | «웃음 ← 웃다». | «웃다 → 웃음».
+? 결혼식에서 신랑과 신부가 ___ 옷을 입었어요. | 전통적인 / 전통적으로 / 전통화 | قبل الاسم: 적인. | Before a noun: 적인.
+? 잘 모르면서 나쁘게 생각하는 것을 ___이라고 해요. | 편견 / 공통점 / 반찬 | حكم قبل المعرفة: 편견. | Judging before knowing: 편견.

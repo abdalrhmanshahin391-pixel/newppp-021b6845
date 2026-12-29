@@ -6,7 +6,7 @@
 이집트 | مصر | Egypt | 카림 씨는 이집트에서 왔어요. | كريم من مصر. | Karim is from Egypt. | 🐫
 일본 | اليابان | Japan | 제 친구는 일본에서 왔어요. | صديقي من اليابان. | My friend is from Japan. | 🗾
 중국 | الصين | China | 중국은 큰 나라예요. | الصين بلد كبير. | China is a big country. | 🐼
-미국 | الولايات المتحدة، أمريكا | the United States | 선생님은 미국에서 왔어요. | المعلّم من أمريكا. | The teacher is from the United States. | 🗽
+미국 | الولايات المتحدة، أمريكا | the United States | 그 사람은 미국에서 왔어요. | ذلك الشخص من أمريكا. | That person is from the United States. | 🗽
 사람 | شخص، إنسان | person | 민수 씨는 한국 사람이에요. | مينسو كوري. | Minsu is Korean. | 🧑
 외국인 | أجنبي، أجنبية | foreigner | 저는 외국인이에요. | أنا أجنبي. | I'm a foreigner. | 🧳
 한국어 | اللغة الكورية | the Korean language | 저는 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean. | 📘
@@ -15,7 +15,7 @@
 고향 | مسقط الرأس، بلدة الأهل | home town | 제 고향은 암만이에요. | مسقط رأسي عمّان. | My home town is Amman. | 🏡
 * 저는 {요르단} 사람이에요. | أنا أردني. | I'm Jordanian.
 * 지은 씨 {고향}은 부산이에요. | مسقط رأس جيئون بوسان. | Jieun's home town is Busan.
-* 우리 선생님은 {한국} 사람이에요. | معلّمنا كوري. | Our teacher is Korean.
+* 우리 선생님은 {한국} 분이에요. | معلّمنا كوري. | Our teacher is Korean.
 * 사라 씨, {영어}를 해요? | هل تتكلّمين الإنجليزية يا سارة؟ | Do you speak English, Sara?
 * 저는 {외국인}이에요. 천천히 말해 주세요. | أنا أجنبي. تكلّم ببطء من فضلك. | I'm a foreigner. Please speak slowly.
 * 제 친구는 {이집트}에서 왔어요. | صديقي من مصر. | My friend is from Egypt.
@@ -48,7 +48,7 @@ rule | لنقول إننا نتكلّم لغة: 한국어를 조금 해요. | To
 - 요르단 사람이에요. | أنا أردني. | I'm Jordanian.
 - 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean.
 - 아랍어를 해요? | هل تتكلّم العربية؟ | Do you speak Arabic?
-- 네, 잘 해요. | نعم، أتكلّمها جيدًا. | Yes, I speak it well.
+- 네, 잘해요. | نعم، أتكلّمها جيدًا. | Yes, I speak it well.
 > 오마르 씨는 요르단 사람이에요. | عمر أردني. | Omar is Jordanian.
 > 저는 한국어를 조금 해요. | أتكلّم الكورية قليلًا. | I speak a little Korean.
 ? – ___ 나라 사람이에요? – 한국 사람이에요. | 어느 / 이름 / 저는 | نسأل عن الجنسية: 어느 나라 사람이에요? | We ask about nationality: 어느 나라 사람이에요?
@@ -88,7 +88,7 @@ rule | ㅇ صامت في أول المقطع: 아. وفي آخره صوت ng: �
 = ㅂ | b أو p خفيفة = ب: 바 | b, or a soft p: 바
 = ㅅ | s = س: 사 | s as in “see”: 사
 = ㅇ | صامت في الأول، ng في الآخر: 아، 앙 | silent first, ng as in “song” last: 아, 앙
-= ㅈ | j = كالجيم الشامية تقريبًا: 자 | j, a little softer than in “jam”: 자
+= ㅈ | j أو ch خفيفة، قريبة من ج: 자 | j, or a soft ch: 자
 = ㅎ | h = هـ: 하 | h as in “hat”: 하
 - 바다 | بحر | sea
 - 모자 | قبعة | hat
@@ -152,10 +152,10 @@ rule | الفعل 이에요/예요 يأتي في آخر الجملة ويلتص�
 = 는 | بعد حركة: 저는 | after a vowel: 저는
 = 은 | بعد حرف ساكن: 이름은 | after a consonant: 이름은
 > 제 친구는 일본 사람이에요. | صديقي ياباني. | My friend is Japanese.
-> 우리 선생님은 부산에서 왔어요. | معلّمنا من بوسان. | Our teacher is from Busan.
+> 우리 선생님은 부산 분이에요. | معلّمنا من بوسان. | Our teacher is from Busan.
 ? 제 이름___ 사라예요. | 은 / 는 / 를 | آخر 이름 حرف ساكن: 은. | 이름 ends in a consonant: 은.
 ? 민수 씨___ 한국 사람이에요. | 는 / 은 / 을 | آخر 씨 حركة: 는. | 씨 ends in a vowel: 는.
-? 우리 선생님___ 미국에서 왔어요. | 은 / 는 / 를 | آخر 선생님 حرف ساكن: 은. | 선생님 ends in a consonant: 은.
+? 우리 선생님___ 미국 분이에요. | 은 / 는 / 를 | آخر 선생님 حرف ساكن: 은. | 선생님 ends in a consonant: 은.
 ? 제 고향은 암만___. | 이에요 / 예요 / 에서 | آخر 암만 حرف ساكن: 이에요. | 암만 ends in a consonant: 이에요.
 ? 제 친구___ 외국인이에요. | 는 / 은 / 을 | آخر 친구 حركة: 는. | 친구 ends in a vowel: 는.
 ? 여기는 우리 학교___. | 예요 / 이에요 / 는 | آخر 학교 حركة: 예요. | 학교 ends in a vowel: 예요.
@@ -173,7 +173,7 @@ rule | انتبه: 아니요 = لا (جواب)، و 아니에요 = ليس (فع�
 > 이거는 제 전화번호가 아니에요. | هذا ليس رقم هاتفي. | This is not my phone number.
 ? 저는 한국 사람___ 아니에요. 요르단 사람이에요. | 이 / 가 / 는 | بعد حرف ساكن: 이 아니에요. | After a consonant: 이 아니에요.
 ? 사라 씨는 의사___ 아니에요. 학생이에요. | 가 / 이 / 를 | بعد حركة: 가 아니에요. | After a vowel: 가 아니에요.
-? – 학생이에요? – ___, 학생이 아니에요. | 아니요 / 네 / 아니에요 | الجواب «لا»: 아니요. | The answer “no”: 아니요.
+? – 학생이에요? – ___, 학생이 아니에요. | 아니요 / 네 / 맞아요 | الجواب «لا»: 아니요. | The answer “no”: 아니요.
 ? 저는 선생님이 ___. 학생이에요. | 아니에요 / 아니요 / 이에요 | «ليس» في آخر الجملة: 아니에요. | “Is not” at the end: 아니에요.
 ? 오마르 씨는 이집트 사람이 아니에요. 요르단 ___이에요. | 사람 / 고향 / 이름 | الجنسية: 요르단 사람. | Nationality: 요르단 사람.
 ? 이거는 나무___ 아니에요. | 가 / 이 / 을 | آخر 나무 حركة: 가. | 나무 ends in a vowel: 가.

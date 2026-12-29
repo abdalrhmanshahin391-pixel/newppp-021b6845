@@ -1,0 +1,217 @@
+@unit 43 | المجتمع والتضامن | Society and solidarity
+
+@words W1 | المجتمع وعدم المساواة | Society and inequality
+공동체 | جماعة يساند بعضها بعضًا | community | 작은 마을은 서로 돕는 공동체예요. | القرية الصغيرة جماعة يساعد بعضها بعضًا. | A small village is a community whose people help each other. | 🏘️
+빈곤 | فقر | poverty | 빈곤 때문에 학교에 못 가는 아이들이 있어요. | هناك أطفال لا يذهبون إلى المدرسة بسبب الفقر. | There are children who can't go to school because of poverty. | 🪙
+불평등 | عدم المساواة | inequality | 교육의 불평등을 줄이는 것이 중요해요. | من المهم تقليل عدم المساواة في التعليم. | It is important to reduce inequality in education. | ⚖️
+차별 | تمييز (ضد أحد) | discrimination | 나이 때문에 차별을 받으면 안 돼요. | لا يجوز أن يُميَّز ضد أحد بسبب عمره. | Nobody should face discrimination because of their age. | 🚫
+빈부 격차 | الفجوة بين الأغنياء والفقراء | gap between rich and poor | 이 도시는 빈부 격차가 점점 커지고 있어요. | تكبر الفجوة بين الأغنياء والفقراء في هذه المدينة. | The gap between rich and poor is growing in this city. | 📊
+복지 | الرعاية الاجتماعية | social welfare | 이 나라는 노인 복지가 잘되어 있어요. | رعاية كبار السن في هذا البلد جيدة. | This country has good welfare for older people. | 🏛️
+노숙인 | شخص بلا مأوى | homeless person | 겨울에는 노숙인에게 따뜻한 옷이 필요해요. | يحتاج من لا مأوى له إلى ملابس دافئة في الشتاء. | In winter homeless people need warm clothes. | 🧣
+장애인 | شخص ذو إعاقة | person with a disability | 이 버스는 장애인도 쉽게 탈 수 있어요. | يستطيع ذوو الإعاقة أيضًا ركوب هذه الحافلة بسهولة. | People with disabilities can also get on this bus easily. | ♿
+독거노인 | مسنّ يعيش وحده | older person living alone | 우리 동네에는 독거노인이 많이 살아요. | يعيش في حيّنا مسنّون كثيرون وحدهم. | Many older people live alone in our neighbourhood. | 👵
+다문화 가정 | أسرة من ثقافات مختلفة | multicultural family | 저는 다문화 가정에서 자랐어요. | نشأت في أسرة متعددة الثقافات. | I grew up in a multicultural family. | 🏡
+겪어요 | يمرّ بـ (أمر صعب)، يعاني (겪다) | go through, suffer (겪다) | 외국에 처음 가면 누구나 어려움을 겪어요. | كل من يذهب إلى بلد أجنبي أول مرة يمرّ بصعوبات. | Everyone goes through difficulties when they first go abroad. | 🌧️
+공평해요 | عادل، منصف (공평하다) | be fair (공평하다) | 케이크를 똑같이 나누면 공평해요. | من العدل أن نقسم الكعكة بالتساوي. | It's fair if we divide the cake equally. | 🍰
+* 아무도 {차별}을 받지 않는 사회를 만들고 싶어요. | أودّ أن نبني مجتمعًا لا يُميَّز فيه ضد أحد. | I want to build a society where nobody is discriminated against.
+* 일자리가 줄어들면 {빈곤}이 더 심해져요. | يشتدّ الفقر إذا قلّت الوظائف. | Poverty gets worse when there are fewer jobs.
+* 이웃끼리 인사도 안 하면 {공동체}가 약해져요. | تضعف الجماعة إذا لم يسلّم الجيران بعضهم على بعض. | A community grows weak if neighbours don't even greet each other.
+* 그 가족은 작년에 힘든 일을 {겪었어요}. | مرّت تلك العائلة بأمر صعب العام الماضي. | That family went through a hard time last year.
+* 학생들은 그 규칙이 {공평하지} 않다고 말했어요. | قال الطلاب إن تلك القاعدة غير عادلة. | The students said that the rule wasn't fair.
+* 우리는 {독거노인}에게 도시락을 배달해 드려요. | نوصل علب الطعام إلى المسنّين الذين يعيشون وحدهم. | We deliver packed meals to older people who live alone.
+
+@lesson S1 | 부탁하고 돕기 | نطلب المساعدة ونقدّمها | Asking for help and giving it
+intro | رجل مسنّ يحمل كيسًا ثقيلًا، وزميلة لا تفهم الاستمارة: كيف نعرض المساعدة من دون إحراج؟ وكيف نطلبها نحن؟ | An old man with a heavy bag, a colleague lost in a form: how do we offer help without embarrassing anyone, and how do we ask for it ourselves?
+sum | نعرض: 제가 도와드릴까요? نطلب: 부탁이 하나 있는데요. نشكر: 도와주셔서 감사합니다. | Offer: 제가 도와드릴까요? Ask: 부탁이 하나 있는데요. Thank: 도와주셔서 감사합니다.
+# 제가 도와드릴까요? | هل أساعدك؟ | Shall I help you?
+rule | نعرض المساعدة على كبير أو غريب: -아/어 드릴까요?: 들어 드릴까요? | Offer help to an elder or a stranger with -아/어 드릴까요?: 들어 드릴까요?
+rule | القبول: 네, 부탁드려요. والرفض بلطف: 괜찮아요. 혼자 할 수 있어요. | Accepting: 네, 부탁드려요. Declining kindly: 괜찮아요. 혼자 할 수 있어요.
+rule | نشكر بـ -아/어서: 도와주셔서 감사합니다، ولا نقول 도와주시니까 감사합니다. | Give thanks with -아/어서: 도와주셔서 감사합니다, never 도와주시니까 감사합니다.
+- 무거워 보이는데 들어 드릴까요? | يبدو ثقيلًا، هل أحمله عنك؟ | That looks heavy; shall I carry it?
+- 네, 부탁드려요. | نعم، من فضلك. | Yes, please.
+- 괜찮아요. 혼자 할 수 있어요. | لا داعي، أستطيع وحدي. | It's all right, I can manage.
+- 별말씀을요. | العفو، لا شكر على واجب. | Don't mention it.
+- 언제든지 말씀하세요. | قل لي في أي وقت. | Just tell me any time.
+> 할머니, 짐이 무거워 보이는데 제가 들어 드릴까요? | يا جدّة، يبدو حملك ثقيلًا، هل أحمله عنك؟ | Your bags look heavy, ma'am. Shall I carry them for you?
+> 바쁘신데 도와주셔서 감사합니다. | شكرًا لأنك ساعدتني رغم انشغالك. | Thank you for helping me when you're busy.
+? 어르신, 길을 찾으세요? 제가 안내해 ___? | 드릴까요 / 주실까요 / 받을까요 | نعرض المساعدة على كبير: -아/어 드릴까요? | Offering help to an elder: -아/어 드릴까요?
+? 도와___ 감사합니다. 덕분에 빨리 끝났어요. | 주셔서 / 주시니까 / 주시면 | الشكر مع -아/어서، لا مع -(으)니까. | Thanks go with -아/어서, not -(으)니까.
+? – 문을 열어 드릴까요? – 네, ___. | 부탁드려요 / 별말씀을요 / 처음 뵙겠습니다 | نقبل المساعدة: 네, 부탁드려요. | Accepting help: 네, 부탁드려요.
+? – 정말 고맙습니다. – ___. 언제든지 말씀하세요. | 별말씀을요 / 잘 먹겠습니다 / 어서 오세요 | جواب الشكر: 별말씀을요. | Answering thanks: 별말씀을요.
+? – 도와드릴까요? – ___. 혼자 할 수 있어요. | 괜찮아요 / 부탁드려요 / 큰일 났어요 | نرفض بلطف: 괜찮아요. | Declining kindly: 괜찮아요.
+? 상자가 아주 무거워 ___ 같이 들까요? | 보이는데 / 보여도 / 보이려면 | نمهّد للعرض بـ -는데. | We lead up to an offer with -는데.
+# 부탁이 하나 있는데요 | لي طلب عندك | I have a favour to ask
+rule | نمهّد للطلب: 부탁이 하나 있는데요. أو 혹시 시간 있으세요? | Prepare the way: 부탁이 하나 있는데요, or 혹시 시간 있으세요?
+rule | نطلب: 좀 도와주시겠어요? وكلمة 좀 تخفّف الطلب. | Ask: 좀 도와주시겠어요? The word 좀 makes it softer.
+rule | إن لم نستطع: 도와드리고 싶은데 오늘은 어려워요. | If you can't: 도와드리고 싶은데 오늘은 어려워요.
+- 부탁이 하나 있는데요. | لي طلب عندك. | I have a favour to ask.
+- 혹시 시간 있으세요? | هل عندك وقت؟ | Do you happen to have a moment?
+- 이 신청서 좀 봐 주시겠어요? | هلّا نظرت في هذه الاستمارة؟ | Could you look at this form for me?
+- 도와드리고 싶은데 오늘은 어려워요. | أودّ مساعدتك لكن اليوم صعب. | I'd like to help, but today is difficult.
+- 큰 도움이 됐어요. | أفادني ذلك كثيرًا. | That was a great help.
+> 부탁이 하나 있는데 잠깐 시간 있으세요? | لي طلب عندك، هل عندك لحظة؟ | I have a favour to ask. Do you have a moment?
+> 덕분에 일이 빨리 끝났어요. | بفضلك انتهى العمل بسرعة. | Thanks to you the work was done quickly.
+? 저, ___이 하나 있는데요. 이것 좀 번역해 주시겠어요? | 부탁 / 차별 / 불평등 | نمهّد للطلب: 부탁이 있는데요. | Leading up to a request: 부탁이 있는데요.
+? ___ 내일 시간 있으세요? 이사를 도와주실 수 있어요? | 혹시 / 벌써 / 하마터면 | نسأل بلطف: 혹시. | Asking gently: 혹시.
+? 도와드리고 싶은데 오늘은 좀 ___. 일이 너무 많아요. | 어려워요 / 쉬워요 / 재미있어요 | نعتذر بلطف: 좀 어려워요. | A kind refusal: 좀 어려워요.
+? 이 서류를 잘 모르겠어요. 좀 설명해 ___? | 주시겠어요 / 드리겠어요 / 받겠어요 | نطلب أن يفعل لنا: -아/어 주시겠어요? | Asking someone to do it for us: -아/어 주시겠어요?
+? 유진 씨가 도와준 ___에 행사가 잘 끝났어요. | 덕분 / 탓 / 바람 | نتيجة جيدة بفضل شخص: 덕분에. | A good result thanks to someone: 덕분에.
+? 알려 주신 방법이 큰 ___이 됐어요. 감사합니다. | 도움 / 차별 / 한숨 | «أفادني كثيرًا»: 큰 도움이 됐어요. | “A great help”: 큰 도움이 됐어요.
+
+@words W2 | الجمعيات ومساعدة الجيران | Charities and helping neighbours
+자원봉사자 | متطوّع | volunteer | 축제에서 일할 자원봉사자를 찾고 있어요. | نبحث عن متطوّعين للعمل في المهرجان. | We are looking for volunteers to work at the festival. | 🙋
+시민 단체 | منظمة أهلية | civic group, NGO | 이 시민 단체는 강을 지키는 일을 해요. | تعمل هذه المنظمة الأهلية على حماية النهر. | This civic group works to protect the river. | 📣
+기부 | تبرّع | donation | 작은 기부가 큰 힘이 돼요. | التبرّع الصغير يصير قوة كبيرة. | A small donation becomes a big help. | 💝
+모금함 | صندوق التبرّعات | collection box | 가게 앞에 모금함이 놓여 있어요. | هناك صندوق تبرّعات أمام المتجر. | There is a collection box in front of the shop. | 🗳️
+후원 | دعم بالمال | sponsorship, support | 이 학교는 여러 회사의 후원을 받아요. | تتلقّى هذه المدرسة دعمًا من عدة شركات. | This school is supported by several companies. | 🤲
+무료 급식소 | مطعم خيري مجاني | soup kitchen | 저는 토요일에 무료 급식소에서 일해요. | أعمل يوم السبت في مطعم خيري مجاني. | On Saturdays I work in a soup kitchen. | 🍲
+헌혈 | التبرّع بالدم | blood donation | 헌혈은 생명을 살리는 일이에요. | التبرّع بالدم عمل ينقذ الأرواح. | Giving blood saves lives. | 🩸
+나눔 | مشاركة ما عندنا مع غيرنا | sharing with others | 나눔은 생각보다 어렵지 않아요. | مشاركة ما عندنا أسهل ممّا نظنّ. | Sharing with others isn't as hard as you think. | 🤝
+상담 | استشارة | counselling, advice | 고민이 있는 학생은 무료로 상담을 받을 수 있어요. | يستطيع الطالب الذي عنده مشكلة أن يحصل على استشارة مجانية. | Students with worries can get free counselling. | 🗣️
+격려해요 | يشجّع (격려하다) | encourage (격려하다) | 우리는 힘든 친구를 따뜻한 말로 격려해요. | نشجّع الصديق المتعب بكلام دافئ. | We encourage a friend in trouble with warm words. | 💪
+참여해요 | يشارك (참여하다) | take part (참여하다) | 많은 학생이 봉사 활동에 참여해요. | يشارك طلاب كثيرون في العمل التطوّعي. | Many students take part in volunteer work. | 🙌
+캠페인 | حملة توعية | campaign | 학생들이 물을 아끼는 캠페인을 시작했어요. | بدأ الطلاب حملة لتوفير الماء. | The students have started a campaign to save water. | 📢
+* 저는 대학생 때 {자원봉사자}로 일한 적이 있어요. | عملت متطوّعًا حين كنت طالبًا جامعيًا. | I once worked as a volunteer when I was a student.
+* 안 입는 옷을 모아서 {기부}를 했어요. | جمعت الملابس التي لا ألبسها وتبرّعت بها. | I collected the clothes I don't wear and donated them.
+* 올해는 더 많은 사람이 행사에 {참여했어요}. | شارك في الفعالية هذا العام ناس أكثر. | More people took part in the event this year.
+* {헌혈}을 한 날에는 물을 많이 마셔야 해요. | يجب أن نشرب ماء كثيرًا يوم التبرّع بالدم. | You have to drink a lot of water on the day you give blood.
+* 길에서 쓰레기를 줍는 {캠페인}이 열렸어요. | أُقيمت حملة لجمع القمامة من الشوارع. | There was a campaign to pick up litter in the streets.
+* 선생님의 말씀이 저를 많이 {격려해} 주었어요. | شجّعني كلام المعلّم كثيرًا. | The teacher's words encouraged me a lot.
+
+@lesson G1 | -아 주시면 감사하겠습니다 | طلب شديد التهذيب | Very polite requests
+intro | في رسالة إلى جمعية أو كلام مع شخص لا نعرفه، لا يكفي -아/어 주세요. نتعلّم صيغتين تفتحان الأبواب. | In a letter to a charity, or with someone we don't know, -아/어 주세요 is not enough. Here are two forms that open doors.
+sum | في الكتابة: 알려 주시면 감사하겠습니다. في الكلام: 잠깐 이야기할 수 있을까요? | In writing: 알려 주시면 감사하겠습니다. In speech: 잠깐 이야기할 수 있을까요?
+# 도와주시면 감사하겠습니다 | أكون شاكرًا لو ساعدتني | I'd be grateful if you could help
+rule | -아/어 주시면 감사하겠습니다 = «أكون شاكرًا لو …»: 답장해 주시면 감사하겠습니다. | -아/어 주시면 감사하겠습니다 = “I'd be grateful if you would …”: 답장해 주시면 감사하겠습니다.
+rule | نستعملها في الرسائل والإعلانات ومع من لا نعرفه، لا مع الأصدقاء. | It belongs in letters, notices and talk with strangers, not among friends.
+rule | قبل الطلب نعتذر: 바쁘신데 죄송합니다만…. | Before the request we excuse ourselves: 바쁘신데 죄송합니다만….
+- 답장해 주시면 감사하겠습니다. | أكون شاكرًا لو رددت عليّ. | I'd be grateful for a reply.
+- 내일까지 알려 주시면 감사하겠습니다. | أكون شاكرًا لو أخبرتني قبل الغد. | I'd be grateful if you let me know by tomorrow.
+- 조용히 해 주시면 감사하겠습니다. | نشكركم على التزام الهدوء. | We'd be grateful if you kept quiet.
+- 바쁘신데 죄송합니다만…. | أعتذر عن إزعاجك وأنت مشغول…. | I'm sorry to trouble you when you're busy….
+> 행사 날짜를 알려 주시면 감사하겠습니다. | أكون شاكرًا لو أخبرتموني بموعد الفعالية. | I'd be grateful if you could tell me the date of the event.
+> 신청서를 금요일까지 보내 주시면 감사하겠습니다. | نشكركم إن أرسلتم الاستمارة قبل نهاية الجمعة. | We'd be grateful if you sent the form by Friday.
+? (이메일) 시간이 있으실 때 답장을 ___ 감사하겠습니다. | 주시면 / 주셔서 / 주시고 | لم يحدث بعد، فنقول «لو»: -(으)시면. | It hasn't happened yet, so “if”: -(으)시면.
+? 도서관에 어떻게 가는지 ___ 주시면 감사하겠습니다. | 알려 / 알린 / 알리고 | قبل 주다 صيغة -아/어: 알려 주다. | Before 주다 the -아/어 form: 알려 주다.
+? 수업 중에는 휴대폰을 꺼 주시면 ___. | 감사하겠습니다 / 미안하겠습니다 / 반갑겠습니다 | نهاية الطلب المهذّب: 감사하겠습니다. | The end of the polite request: 감사하겠습니다.
+? 교수님, 추천서를 ___ 주시면 감사하겠습니다. | 써 / 쓴 / 쓰고 | «써 ← 쓰다» قبل 주다. | «쓰다 → 써» before 주다.
+? 처음 만난 분에게 쓸 수 있는 가장 정중한 말은 “___.”예요. | 도와주시면 감사하겠습니다 / 나 좀 도와줘 / 빨리 도와줘요 | مع من لا نعرفه نستعمل الصيغة المهذّبة. | With a stranger we use the polite form.
+? (친한 친구에게) 하준아, 창문 좀 닫아 ___. | 줘 / 주시면 감사하겠습니다 / 주십시오 | مع صديق مقرّب يكفي 반말. | To a close friend 반말 is enough.
+# 잠깐 이야기할 수 있을까요? | هل يمكننا أن نتكلم قليلًا؟ | Could we talk for a moment?
+rule | -(으)ㄹ 수 있을까요? = «هل يمكنني يا ترى؟»: 전화 좀 쓸 수 있을까요? | -(으)ㄹ 수 있을까요? = “could I …?”: 전화 좀 쓸 수 있을까요?
+rule | نطلب من غيرنا مع -아/어 주실: 사진 좀 찍어 주실 수 있을까요? | Ask the other person with -아/어 주실: 사진 좀 찍어 주실 수 있을까요?
+rule | الجواب: 네, 그럼요. أو 죄송하지만 좀 어렵습니다. | Answers: 네, 그럼요. or 죄송하지만 좀 어렵습니다.
+- 여기 앉을 수 있을까요? | هل يمكنني أن أجلس هنا؟ | Could I sit here?
+- 하루만 더 빌릴 수 있을까요? | هل يمكنني استعارته يومًا آخر؟ | Could I borrow it for one more day?
+- 다시 설명해 주실 수 있을까요? | هل يمكنك أن تشرح مرة أخرى؟ | Could you explain it again?
+- 네, 그럼요. | نعم، طبعًا. | Yes, of course.
+- 죄송하지만 좀 어렵습니다. | عذرًا، هذا صعب قليلًا. | I'm sorry, that's a little difficult.
+> 저도 봉사 활동에 참여할 수 있을까요? | هل يمكنني أنا أيضًا أن أشارك في العمل التطوّعي؟ | Could I take part in the volunteer work too?
+> 회의 시간을 조금 바꿔 주실 수 있을까요? | هل يمكنكم تغيير وقت الاجتماع قليلًا؟ | Could you change the time of the meeting a little?
+? 제 휴대폰이 고장 났어요. 전화 좀 ___ 수 있을까요? | 쓸 / 쓴 / 쓰는 | قبل 수 نضع -(으)ㄹ. | Before 수 we need -(으)ㄹ.
+? – 실례지만 저희 사진 좀 찍어 ___ 수 있을까요? – 네, 거기 서세요. | 주실 / 드릴 / 가실 | نطلب من غيرنا: -아/어 주실 수 있을까요? | Asking someone else: -아/어 주실 수 있을까요?
+? – 내일 만날 수 있을까요? – ___ 내일은 회의가 있어요. | 죄송하지만 / 그럼요 / 덕분에 | نعتذر عن الطلب: 죄송하지만. | Turning a request down: 죄송하지만.
+? – 여기 ___ 수 있을까요? – 네, 앉으세요. | 앉을 / 앉은 / 앉아 | بعد حرف ساكن: -을 수 있을까요? | After a consonant: -을 수 있을까요?
+? “도와줄 수 있어요?”보다 더 정중한 말은 “도와주실 수 ___?”예요. | 있을까요 / 있어 / 없냐 | السؤال بـ -(으)ㄹ까요 ألطف. | Asking with -(으)ㄹ까요 is gentler.
+? – 저도 같이 갈 수 있을까요? – 네, ___. 같이 가요! | 그럼요 / 죄송합니다 / 별말씀을요 | نوافق بسرور: 네, 그럼요. | Agreeing gladly: 네, 그럼요.
+
+@lesson G2 | (으)로서·에 대해서·을/를 위한 | بصفته، وعن، ومن أجل | As, about and for
+intro | ثلاث أدوات نحتاجها حين نتكلم عن المجتمع: بصفتي مواطنًا، عن هذه المشكلة، من أجل الأطفال. | Three tools for talking about society: as a citizen, about this problem, for the children.
+sum | بصفتي: 시민으로서. عن: 이 문제에 대해서. من أجل: 아이들을 위한 책، 아이들을 위해서. | As: 시민으로서. About: 이 문제에 대해서. For: 아이들을 위한 책, 아이들을 위해서.
+# 시민으로서 | بصفتي مواطنًا | As a citizen
+rule | (으)로서 = «بصفته»: 의사로서، 학생으로서. بعد حرف ساكن 으로서، وبعد حركة أو ㄹ 로서. | (으)로서 = “as, in the role of”: 의사로서, 학생으로서. After a consonant 으로서, after a vowel or ㄹ 로서.
+rule | تأتي مع أشخاص لهم دور أو مسؤولية: 부모로서، 친구로서. | It goes with people who have a role or a duty: 부모로서, 친구로서.
+rule | لا تخلطها مع (으)로써 «بواسطة»: 대화로써 해결해요 (نحلّه بالحوار). | Don't mix it up with (으)로써 “by means of”: 대화로써 해결해요 (we solve it by talking).
+- 부모로서 | بصفتي والدًا | as a parent
+- 친구로서 하는 말이에요. | أقول هذا بصفتي صديقًا. | I'm saying this as a friend.
+- 시민으로서 할 일 | واجبي بصفتي مواطنًا | what I should do as a citizen
+- 외국인으로서 느낀 점 | ما شعرت به بصفتي أجنبيًا | what I felt as a foreigner
+- 의사로서의 책임 | مسؤولية الطبيب | a doctor's responsibility
+> 저는 자원봉사자로서 이 행사에 참여했어요. | شاركت في هذه الفعالية بصفتي متطوّعًا. | I took part in this event as a volunteer.
+> 친구로서 솔직하게 말할게요. | سأتكلم بصراحة بصفتي صديقك. | I'll speak frankly, as a friend.
+? 의사___ 환자의 비밀을 꼭 지켜야 합니다. | 로서 / 으로서 / 에서 | بعد حركة: 로서. | After a vowel: 로서.
+? 저는 이 학교의 학생___ 정말 자랑스러워요. | 으로서 / 로서 / 에게 | بعد حرف ساكن: 으로서. | After a consonant: 으로서.
+? “부모의 자격으로”와 같은 뜻의 말은 “___”예요. | 부모로서 / 부모에게서 / 부모처럼 | الدور أو الصفة: 로서. | The role: 로서.
+? 언니___ 동생을 잘 보살피고 싶어요. | 로서 / 에게서 / 으로서 | «بصفتي أختها الكبرى»: 언니로서. | “As her older sister”: 언니로서.
+? “대화로써 해결합시다.”에서 “대화”는 ___입니다. | 방법 / 사람 / 장소 | 로써 تدلّ على الوسيلة. | 로써 shows the means.
+? 시민으로서 가장 먼저 할 일은 ___ 것이에요. | 규칙을 지키는 / 쓰레기를 버리는 / 이웃을 차별하는 | واجب المواطن: أن يحترم القواعد. | A citizen's duty: keeping the rules.
+# 아이들을 위한 책 | كتاب للأطفال | A book for children
+rule | 에 대해(서) + فعل = «عن»: 이 문제에 대해서 이야기합시다. | 에 대해(서) + verb = “about”: 이 문제에 대해서 이야기합시다.
+rule | 을/를 위한 + اسم = «مخصّص لـ»: 아이들을 위한 책. | 을/를 위한 + noun = “for, meant for”: 아이들을 위한 책.
+rule | قبل الفعل نقول 을/를 위해(서): 가족을 위해서 일해요. | Before a verb we say 을/를 위해(서): 가족을 위해서 일해요.
+- 한국 문화에 대해서 배워요. | أتعلّم عن الثقافة الكورية. | I'm learning about Korean culture.
+- 그 일에 대해 아는 것이 없어요. | لا أعرف شيئًا عن ذلك الأمر. | I know nothing about it.
+- 아이들을 위한 도서관 | مكتبة للأطفال | a library for children
+- 어르신들을 위한 행사 | فعالية لكبار السن | an event for older people
+- 건강을 위해서 운동해요. | أتمرّن من أجل صحتي. | I exercise for my health.
+> 우리는 빈곤 문제에 대해서 토론했어요. | تناقشنا في مشكلة الفقر. | We discussed the problem of poverty.
+> 이것은 외국인을 위한 무료 상담이에요. | هذه استشارة مجانية للأجانب. | This is free counselling for foreigners.
+? 오늘은 동네의 문제에 ___ 이야기해 봅시다. | 대해서 / 위해서 / 비해서 | موضوع الكلام: 에 대해서. | What we talk about: 에 대해서.
+? 이것은 외국인을 ___ 한국어 책이에요. | 위한 / 위해서 / 대해서 | قبل الاسم: 을/를 위한. | Before a noun: 을/를 위한.
+? 그분은 가난한 아이들을 ___ 평생 일하셨어요. | 위해서 / 위한 / 대해서 | قبل الفعل: 을/를 위해서. | Before a verb: 을/를 위해서.
+? 저는 그 시민 단체___ 대해서 잘 몰라요. | 에 / 를 / 로 | الأداة قبل 대해서 هي 에. | The particle before 대해서 is 에.
+? 장애인___ 위한 주차장은 입구 바로 옆에 있어요. | 을 / 에 / 이 | الأداة قبل 위한 هي 을/를. | The particle before 위한 is 을/를.
+? – 무엇에 대해서 발표했어요? – 빈부 격차___. | 에 대해서요 / 를 위해서요 / 로서요 | نجيب بالأداة نفسها: 에 대해서. | We answer with the same words: 에 대해서.
+
+@lesson R1 | 오래된 카메라 11: 여섯 개의 숫자 | الكاميرا القديمة 11: ستة أرقام | The old camera 11: Six digits
+intro | أغرقت العاصفة متجر كريم، لكن الجيران أسرعوا إليه، وأعاد السيد مون صندوق الصور بصمت. والآن يجب تجفيف الصور. | The storm flooded Karim's shop, but the neighbours came running and Mr Mun silently brought back the box of photos. Now they must be dried.
+sum | خلف الصورة الرابعة رقم هاتف ناقص! هل يفيد دليل هاتف من عام 1984؟ تعلّمنا الجذور 단 و 체 و 원 و 공. | On the back of the fourth photo is a phone number that is too short! Will a phone book of 1984 help? We learned the roots 단, 체, 원 and 공.
+# 사진의 뒷면 | ظهر الصورة | The back of the photo
+rule | لاحظ أفعال المساعدة: 도와주러 오다، 닦아 주다. | Notice the verbs of helping: 도와주러 오다, 닦아 주다.
+- 말리다 | يجفّف | to dry something
+- 뒷면 | الوجه الخلفي | the back side
+- 가리키다 | يشير إلى | to point at
+- 전화번호부 | دليل الهاتف | telephone book
+> 다음 날 아침, 소라는 도서관에 긴 줄을 매고 젖은 사진 다섯 장을 하나씩 걸었다. | في صباح اليوم التالي شدّت سورا حبلًا طويلًا في المكتبة وعلّقت الصور الخمس المبتلّة. | Next morning Sora tied a long string across the library and hung up the five wet photos.
+> 이웃들도 도와주러 왔다. 어떤 사람은 빵을 가져왔고, 어떤 사람은 가게 바닥을 닦아 주었다. | جاء الجيران للمساعدة أيضًا: بعضهم أحضر خبزًا، وبعضهم مسح أرض المتجر. | The neighbours came to help too. Some brought bread, some wiped the shop floor.
+> “사진 뒤에 뭐가 쓰여 있어요!” 책을 빌리러 온 여학생이 네 번째 사진을 가리켰다. | «هناك شيء مكتوب خلف الصورة!» أشارت طالبة جاءت لتستعير كتابًا إلى الصورة الرابعة. | “There's writing on the back!” A schoolgirl pointed at the fourth photo.
+> 배가 떠나는 사진이었다. 뒷면에 연필로 쓴 전화번호가 있었는데 숫자가 여섯 개뿐이었다. | كانت صورة السفينة الراحلة. على ظهرها رقم هاتف بقلم الرصاص، لكنه من ستة أرقام فقط. | It was the photo of the ship leaving. On it was a phone number in pencil, only six digits.
+> 카림이 바로 전화를 걸어 봤지만 “없는 번호입니다.”라는 말만 들렸다. 모두 한숨을 쉬었다. | اتصل كريم فورًا، لكنه لم يسمع سوى «هذا الرقم غير موجود». فتنهّد الجميع. | Karim rang at once but only heard “This number does not exist.” Everyone sighed.
+> “옛날 번호일지도 몰라요. 잠깐만요!” 소라의 눈이 빛났다. “지하에 1984년 전화번호부가 있어요.” | «قد يكون رقمًا قديمًا. لحظة!» لمعت عينا سورا: «في القبو دليل هاتف من عام 1984». | “Maybe it's an old number!” Sora's eyes shone. “We have a 1984 phone book downstairs.”
+? 소라는 사진을 말리려고 도서관에 ___을 맸다. | 줄 / 커튼 / 등불 | في النص: 긴 줄을 매고. | In the text: 긴 줄을 매고.
+? 어떤 이웃은 가게 ___을 닦아 주었다. | 바닥 / 창문 / 간판 | في النص: 가게 바닥을 닦아 주었다. | In the text: 가게 바닥을 닦아 주었다.
+? 글씨를 처음 본 사람은 ___이었다. | 여학생 / 강 아주머니의 아들 / 문 씨의 동생 | في النص: 여학생이 네 번째 사진을 가리켰다. | In the text: 여학생이 네 번째 사진을 가리켰다.
+? 전화번호는 ___ 사진 뒤에 있었다. | 네 번째 / 첫 번째 / 다섯 번째 | في النص: 네 번째 사진. | In the text: 네 번째 사진.
+? 카림이 전화를 걸었을 때 ___. | 없는 번호라고 했다 / 윤희가 받았다 / 아무 소리도 안 났다 | في النص: “없는 번호입니다.” | In the text: “없는 번호입니다.”
+? 소라는 ___에서 옛날 번호를 찾으려고 한다. | 전화번호부 / 신문 / 달력 | في النص: 1984년 전화번호부가 있어요. | In the text: 1984년 전화번호부가 있어요.
+# 말의 뿌리: 단·체·원·공 | جذور الكلمات | Word roots
+rule | 단 = جماعة، 체 = جسم كامل: 단체 منظمة أو مجموعة. | 단 = group, 체 = a whole body: 단체 is an organisation or a group.
+rule | 공 = معًا: 공동체 جماعة تعيش معًا، 공통점 شيء مشترك. | 공 = together: 공동체 is a community, 공통점 a thing in common.
+= 단 | جماعة: 단체، 집단 | group: 단체, 집단
+= 체 | جسم كامل: 단체، 전체 | whole body: 단체, 전체
+= 원 | مساعدة: 후원، 응원 | help: 후원, 응원
+= 공 | معًا: 공동، 공통 | together: 공동, 공통
+- 집단 | جماعة من الناس | group of people
+- 전체 | الكل | the whole
+- 응원 | تشجيع (في مباراة مثلًا) | cheering, support
+- 공동 | مشترك بين عدة أشخاص | joint, shared
+> 우리는 공동 부엌에서 함께 요리해요. | نطبخ معًا في مطبخ مشترك. | We cook together in a shared kitchen.
+> 가족의 응원 덕분에 시험에 합격했어요. | نجحت في الامتحان بفضل تشجيع عائلتي. | I passed the exam thanks to my family's support.
+? 친구들이 큰 소리로 ___을 해 줘서 끝까지 뛸 수 있었어요. | 응원 / 차별 / 상담 | صوت يعطينا القوة: 응원. | Voices that give us strength: 응원.
+? 기숙사에는 학생들이 같이 쓰는 ___ 세탁실이 있어요. | 공동 / 개인 / 전체 | يستعمله الطلاب معًا: 공동. | Used by the students together: 공동.
+? “후원”과 “응원”의 “원”은 ___는 뜻이에요. | 돕는다 / 묻는다 / 떠난다 | 원 = مساعدة. | 원 = help.
+? 한 반만이 아니라 학교 ___가 소풍을 갔어요. | 전체 / 단체 / 공동 | المدرسة كلها: 전체. | The whole school: 전체.
+? “단체”와 “집단”에 모두 있는 글자는 “___”이에요. | 단 / 체 / 집 | الجذر المشترك 단 = جماعة. | The shared root is 단, group.
+? 스무 명이 넘으면 ___ 표를 살 수 있어서 더 싸요. | 단체 / 응원 / 공통 | تذكرة لمجموعة: 단체 표. | A ticket for a group: 단체 표.
+
+@lesson Q1 | 43과 복습 | مراجعة الوحدة 43 | Review: unit 43
+intro | مراجعة كلمات المجتمع والتطوّع، والطلب المهذّب جدًا، و (으)로서 و 에 대해서 و 을/를 위한. | Review of the words of society and volunteering, very polite requests, and (으)로서, 에 대해서 and 을/를 위한.
+sum | راجعنا الوحدة 43. التالي: المال والاستهلاك، وكيف نشتكي بأدب من منتج معطوب. | Unit 43 reviewed. Next: money and spending, and how to complain politely about a faulty product.
+words
+# 함께 사는 사회 | مجتمع نعيش فيه معًا | Living together
+rule | طلب: -아/어 주시면 감사하겠습니다. استئذان: -(으)ㄹ 수 있을까요? | A request: -아/어 주시면 감사하겠습니다. Asking leave: -(으)ㄹ 수 있을까요?
+rule | الصفة: (으)로서. الموضوع: 에 대해서. الهدف: 을/를 위한 + اسم. | Role: (으)로서. Topic: 에 대해서. Purpose: 을/를 위한 + noun.
+- 제가 도와드릴까요? | هل أساعدك؟ | Shall I help you?
+- 부탁이 하나 있는데요. | لي طلب عندك. | I have a favour to ask.
+- 큰 도움이 됐어요. | أفادني ذلك كثيرًا. | That was a great help.
+- 친구로서 하는 말이에요. | أقول هذا بصفتي صديقًا. | I'm saying this as a friend.
+> 이웃을 위한 작은 음악회를 열었어요. | أقمنا حفلًا موسيقيًا صغيرًا للجيران. | We held a small concert for the neighbours.
+> 저희 활동에 대해서 더 알려 드리겠습니다. | سأخبركم بالمزيد عن نشاطنا. | I'll tell you more about our activities.
+? 저는 주말에 돈을 받지 않고 일하는 ___예요. | 자원봉사자 / 노숙인 / 면접관 | يعمل بلا أجر: 자원봉사자. | Working without pay: 자원봉사자.
+? 피부색이나 나이 때문에 ___을 받으면 안 돼요. | 차별 / 후원 / 나눔 | معاملة غير عادلة: 차별. | Unfair treatment: 차별.
+? 바쁘신데 죄송합니다만, 이 번호로 전화해 ___ 감사하겠습니다. | 주시면 / 주셔서 / 주시니까 | طلب لم يحدث بعد: -아/어 주시면. | A request, not yet done: -아/어 주시면.
+? 실례지만 이 의자를 가져갈 수 ___? | 있을까요 / 없습니다 / 있었어요 | نستأذن: -(으)ㄹ 수 있을까요? | Asking leave: -(으)ㄹ 수 있을까요?
+? 저는 이 동네 주민___ 의견을 말하고 싶습니다. | 으로서 / 로서 / 에게 | بعد حرف ساكن: 으로서. | After a consonant: 으로서.
+? 이곳은 아이들을 ___ 놀이터라서 어른은 탈 수 없어요. | 위한 / 대한 / 위해서 | قبل الاسم: 을/를 위한. | Before a noun: 을/를 위한.
+? 요즘 사람들은 건강___ 대해서 관심이 많아요. | 에 / 을 / 이 | الأداة قبل 대해서 هي 에. | The particle before 대해서 is 에.
+? 가게 앞 ___에 동전을 넣었어요. 그 돈은 아이들을 돕는 데 쓰여요. | 모금함 / 냉장고 / 우체통 | نضع فيه التبرّعات: 모금함. | Where donations go: 모금함.

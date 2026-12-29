@@ -1,0 +1,213 @@
+@unit 49 | العمل يتغيّر | Work is changing
+
+@words W1 | أشكال العمل الجديدة | New forms of work
+재택근무 | العمل من البيت | working from home | 우리 회사는 일주일에 이틀 재택근무를 해요. | نعمل في شركتنا من البيت يومين في الأسبوع. | At our company we work from home two days a week. | 🏠
+프리랜서 | عامل مستقلّ بلا شركة | freelancer | 유진 씨는 프리랜서로 번역 일을 해요. | تعمل يوجين مترجمة مستقلّة. | Yujin works as a freelance translator. | 💻
+계약직 | وظيفة بعقد محدود المدة | fixed-term job | 처음에는 계약직으로 일을 시작했어요. | بدأت العمل أولًا بعقد محدود المدة. | I started out in a fixed-term job. | 📝
+유연 근무제 | نظام ساعات العمل المرنة | flexible working hours | 유연 근무제 덕분에 출근 시간을 고를 수 있어요. | بفضل ساعات العمل المرنة أختار وقت الدوام. | Thanks to flexible hours I can choose when to start work. | ⏰
+부업 | عمل إضافي إلى جانب الوظيفة | side job | 월급이 적어서 주말에 부업을 하는 사람도 많아요. | كثيرون يعملون عملًا إضافيًا في نهاية الأسبوع لأن رواتبهم قليلة. | Many people have a weekend side job because their pay is low. | 🧵
+창업 | تأسيس مشروع | starting a business | 대학 친구 셋이 함께 창업을 준비하고 있어요. | ثلاثة أصدقاء من الجامعة يستعدون لتأسيس مشروع. | Three university friends are getting ready to start a business. | 🚀
+플랫폼 노동 | العمل عبر التطبيقات والمنصات | platform work, gig work | 앱으로 일을 받는 플랫폼 노동이 빠르게 늘고 있어요. | يزداد بسرعة العمل الذي نتلقّاه عبر التطبيقات. | Platform work, where jobs come through an app, is growing fast. | 📱
+배달 기사 | عامل توصيل | delivery rider | 배달 기사는 비가 오는 날에 더 바빠요. | يكون عمّال التوصيل أكثر انشغالًا في الأيام الماطرة. | Delivery riders are busier on rainy days. | 🛵
+화상 회의 | اجتماع بالفيديو | video conference | 외국에 있는 동료와는 화상 회의로 이야기해요. | نتكلم مع زملائنا في الخارج باجتماع فيديو. | We talk to colleagues abroad by video conference. | 📹
+자영업자 | صاحب عمل خاص صغير | self-employed person | 작은 식당을 하는 자영업자는 쉬는 날이 적어요. | من يملك مطعمًا صغيرًا أيام راحته قليلة. | Self-employed people with a small restaurant have few days off. | 🏪
+공유 사무실 | مكتب مشترك | shared office | 저는 공유 사무실에 책상을 하나 빌렸어요. | استأجرت طاولة في مكتب مشترك. | I rented a desk in a shared office. | 🪑
+야근 | عمل إضافي في الليل | working late, overtime | 이번 주에는 사흘이나 야근을 했어요. | عملت إلى وقت متأخّر ثلاث ليالٍ هذا الأسبوع. | I worked late three whole nights this week. | 🌙
+* 요즘은 {화상 회의}로 면접을 보는 회사도 많다. | كثير من الشركات اليوم تُجري المقابلات بالفيديو. | These days many companies hold interviews by video conference.
+* {프리랜서}에게는 시간을 관리하는 능력이 필요하다. | يحتاج العامل المستقلّ إلى القدرة على تنظيم وقته. | A freelancer needs to be able to manage time.
+* 아이가 아픈 날에는 {재택근무}를 신청할 수 있다. | يمكن طلب العمل من البيت حين يمرض الطفل. | You can ask to work from home on a day when your child is ill.
+* 그는 다니던 회사를 그만두고 {창업}에 도전했다. | ترك شركته وخاض تجربة تأسيس مشروع. | He left his company and took on the challenge of starting a business.
+* {야근}이 잦으면 가족과 보낼 시간이 줄어든다. | إذا كثر العمل ليلًا قلّ الوقت مع العائلة. | If you often work late, you have less time with your family.
+* 낮에는 회사에서 일하고 밤에는 {부업}을 한다. | يعمل نهارًا في الشركة ومساءً في عمل إضافي. | He works at the office by day and has a side job at night.
+
+@lesson S1 | 조건 협의하기 | نناقش الشروط | Discussing terms
+intro | عُرضت عليك وظيفة، لكن الراتب أقل ممّا توقّعت. كيف تطلب المزيد من دون أن تبدو جشعًا؟ وكيف تصل إلى حلّ يرضي الطرفين؟ | You've been offered a job, but the pay is lower than you hoped. How do you ask for more without sounding greedy, and reach terms that suit both sides?
+sum | نسأل: 근무 시간은 어떻게 됩니까? نتمنّى: 고려해 주셨으면 합니다. نعرض بديلًا: 대신 …면 어떻겠습니까? | Ask: 근무 시간은 어떻게 됩니까? Wish: 고려해 주셨으면 합니다. Offer instead: 대신 …면 어떻겠습니까?
+# 근무 시간은 어떻게 됩니까? | ما ساعات العمل؟ | What are the working hours?
+rule | نسأل عن الشروط بصيغة رسمية: 근무 시간은 어떻게 됩니까? | Ask about terms in the formal style: 근무 시간은 어떻게 됩니까?
+rule | -았/었으면 합니다 = «أودّ لو»: 제 경력을 고려해 주셨으면 합니다. | -았/었으면 합니다 = “I would like it if”: 제 경력을 고려해 주셨으면 합니다.
+rule | نسند الطلب إلى إنجاز: 지난 3년 동안 세 팀을 이끌었습니다. | Back your request with what you've done: 지난 3년 동안 세 팀을 이끌었습니다.
+- 연봉은 협의가 가능합니까? | هل يمكن التفاوض على الراتب؟ | Is the salary negotiable?
+- 제 경력을 고려해 주셨으면 합니다. | أودّ أن تأخذوا خبرتي في الحسبان. | I'd like you to take my experience into account.
+- 재택근무도 가능한지 궁금합니다. | أودّ أن أعرف هل العمل من البيت ممكن. | I'd like to know whether I could work from home.
+- 원하시는 조건이 있으십니까? | هل لديك شروط معيّنة؟ | Are there any terms you would like?
+> 근무 시간을 조금 조정했으면 합니다. | أودّ تعديل ساعات العمل قليلًا. | I would like to adjust the working hours a little.
+> 연봉에 대해서 한 가지 여쭤보고 싶습니다. | أودّ أن أسأل سؤالًا عن الراتب. | I would like to ask you one thing about the salary.
+? – 근무 시간은 어떻게 ___? – 오전 9시부터 오후 6시까지입니다. | 됩니까 / 있습니까 / 봅니까 | نسأل عن التفاصيل: 어떻게 됩니까? | Asking for details: 어떻게 됩니까?
+? 제가 일한 경험을 ___ 주셨으면 합니다. | 고려해 / 거절해 / 낭비해 | «يأخذ في الحسبان»: 고려하다. | “Take into account”: 고려하다.
+? 연봉은 아직 정해지지 않았습니다. 만나서 ___를 하고 싶습니다. | 협의 / 퇴사 / 설거지 | نناقش لنتّفق: 협의. | Talking in order to agree: 협의.
+? 일주일에 하루 재택근무가 ___ 궁금합니다. | 가능한지 / 가능해서 / 가능하면 | سؤال غير مباشر: -(으)ㄴ지 궁금하다. | An indirect question: -(으)ㄴ지 궁금하다.
+? – 원하시는 조건이 있으십니까? – 네, 금요일에는 집에서 ___. | 일했으면 합니다 / 일했습니다 / 일하십시오 | أمنية مهذّبة: -았/었으면 합니다. | A polite wish: -았/었으면 합니다.
+? 연봉을 올려 달라고 할 때 가장 좋은 근거는 “___.”이다. | 제가 매출을 두 배로 늘렸습니다 / 새 차를 사고 싶습니다 / 저는 아침잠이 많습니다 | نسند الطلب إلى إنجاز في العمل. | We back the request with something done at work.
+# 대신 연차를 늘려 드리면 어떻겠습니까? | ما رأيك بإجازة أطول بدلًا منه؟ | How about more holiday instead?
+rule | نرفض بلطف ثم نعرض بديلًا: 그 조건은 어렵습니다만, 대신…. | Decline gently, then offer something else: 그 조건은 어렵습니다만, 대신….
+rule | الاقتراح الرسمي: -(으)면 어떻겠습니까? | A formal suggestion: -(으)면 어떻겠습니까?
+rule | لا نتعجّل: 생각할 시간을 주시겠습니까? وعند الاتفاق: 그렇게 하기로 하지요. | Take your time: 생각할 시간을 주시겠습니까? On agreeing: 그렇게 하기로 하지요.
+- 그 조건은 조금 어렵습니다. | هذا الشرط صعب قليلًا. | That condition is a little difficult.
+- 생각할 시간을 주시겠습니까? | هل تعطونني وقتًا للتفكير؟ | Could you give me time to think?
+- 서로 조금씩 양보합시다. | ليتنازل كل منّا قليلًا. | Let's each give way a little.
+- 그럼 그렇게 하기로 하지요. | إذن فلنتّفق على ذلك. | Then let's agree on that.
+- 계약서에 써 주시면 좋겠습니다. | أرجو أن تكتبوا ذلك في العقد. | I'd like you to put it in the contract.
+> 연봉 대신 연차를 늘려 드리면 어떻겠습니까? | ما رأيك أن نزيد إجازتك السنوية بدل الراتب؟ | How about more annual leave instead of a higher salary?
+> 답을 드리기 전에 생각할 시간이 필요합니다. | أحتاج إلى وقت للتفكير قبل أن أجيب. | I need time to think before I give you an answer.
+? 연봉 인상은 어렵습니다만, ___ 연차를 3일 더 드리겠습니다. | 대신 / 왜냐하면 / 예를 들어 | نعرض بديلًا: 대신. | Offering something else: 대신.
+? 지금 바로 대답하기는 어렵습니다. 생각할 ___을 주시겠습니까? | 시간 / 임금 / 자막 | نطلب مهلة للتفكير. | We ask for time to think.
+? – 재택근무는 일주일에 이틀로 할까요? – 좋습니다. 그렇게 ___ 하지요. | 하기로 / 하느라고 / 하더니 | نتّفق على قرار: -기로 하다. | Settling on a decision: -기로 하다.
+? 한쪽만 이기려고 하면 협상은 끝나지 않는다. 서로 조금씩 ___ 한다. | 양보해야 / 떠들어야 / 부러워해야 | حلّ وسط: 양보하다. | Meeting halfway: 양보하다.
+? 말로만 약속하면 문제가 될 수 있습니다. 합의한 내용을 ___에 넣읍시다. | 계약서 / 초대장 / 시집 | الاتفاق يُكتب في العقد. | What is agreed goes into the contract.
+? 근무 시작일을 한 달 늦추면 ___? | 어떻겠습니까 / 어떠십시오 / 어떻게 됐습니까 | اقتراح رسمي: -(으)면 어떻겠습니까? | A formal suggestion: -(으)면 어떻겠습니까?
+
+@words W2 | التفاوض وشروط العمل | Negotiation and conditions
+협상 | مفاوضات | negotiation | 협상은 서로 조금씩 양보해야 끝나요. | لا تنتهي المفاوضات إلا إذا تنازل كل طرف قليلًا. | Negotiations only end when both sides give way a little. | ⚖️
+근로 조건 | شروط العمل | working conditions | 계약하기 전에 근로 조건을 꼼꼼히 확인해야 해요. | يجب أن نراجع شروط العمل بدقّة قبل التعاقد. | You have to check the working conditions carefully before you sign. | 📋
+임금 | أجر | wage | 올해는 임금이 조금 올랐어요. | ارتفع الأجر قليلًا هذه السنة. | Wages have gone up a little this year. | 💵
+수당 | بدل يُدفع فوق الأجر | allowance, extra pay | 휴일에 일하면 수당을 따로 받아요. | نأخذ بدلًا إضافيًا إذا عملنا يوم العطلة. | You get extra pay if you work on a holiday. | ➕
+연차 | إجازة سنوية مدفوعة | annual leave | 연차를 쓰려면 미리 신청해야 해요. | يجب أن نطلب الإجازة السنوية مسبقًا. | You have to apply in advance to take annual leave. | 🏖️
+노동조합 | نقابة عمّال | trade union | 노동조합이 회사와 이야기를 나누고 있어요. | تتحاور النقابة مع الشركة. | The union is in talks with the company. | ✊
+복리 후생 | المزايا التي تقدّمها الشركة لموظفيها | employee benefits | 이 회사는 복리 후생이 좋기로 유명해요. | هذه الشركة معروفة بمزاياها الجيدة للموظفين. | This company is known for its good benefits. | 🎁
+인상 | زيادة (في الأجر أو السعر) | raise, increase | 직원들은 월급 인상을 기대하고 있어요. | يأمل الموظفون زيادة في الرواتب. | The staff are hoping for a pay raise. | 📈
+요구해요 | يطالب بـ (요구하다) | demand (요구하다) | 직원들이 더 안전한 환경을 요구해요. | يطالب الموظفون ببيئة أكثر أمانًا. | The staff demand a safer environment. | 📣
+합의해요 | يتّفق (بعد نقاش) (합의하다) | reach an agreement (합의하다) | 좋은 협상에서는 양쪽이 웃으면서 합의해요. | في المفاوضات الجيدة يتّفق الطرفان وهما يبتسمان. | In a good negotiation both sides reach agreement with a smile. | 🤝
+거절해요 | يرفض (거절하다) | refuse, decline (거절하다) | 저는 무리한 부탁은 정중하게 거절해요. | أرفض الطلبات المبالغ فيها بأدب. | I politely decline unreasonable requests. | 🙅
+조율해요 | ينسّق ويوفّق (조율하다) | coordinate, adjust (조율하다) | 팀장님이 모두의 일정을 조율해요. | ينسّق رئيس الفريق مواعيد الجميع. | The team leader coordinates everyone's schedules. | 📅
+* 오랜 {협상} 끝에 양쪽이 계약서에 서명했다. | بعد مفاوضات طويلة وقّع الطرفان العقد. | After long negotiations both sides signed the contract.
+* {노동조합}은 임금을 올려 달라고 요구했다. | طالبت النقابة برفع الأجور. | The union demanded higher wages.
+* 그는 높은 연봉을 제안받았지만 {거절했다}. | عُرض عليه راتب عالٍ لكنه رفض. | He was offered a high salary but declined.
+* 회사는 출근 시간을 늦추기로 직원들과 {합의했다}. | اتّفقت الشركة مع الموظفين على تأخير وقت الدوام. | The company agreed with its staff to start work later.
+* 남은 {연차}를 모아서 고향에 다녀왔다. | جمعت ما بقي من إجازتي وزرت بلدتي. | I saved up my remaining leave and went home for a visit.
+* 야근 {수당}을 못 받은 직원들이 항의했다. | احتجّ الموظفون الذين لم يأخذوا بدل العمل الليلي. | Staff who hadn't been paid for overtime complained.
+
+@lesson G1 | 에 따라·-(으)ㅁ에 따라·-(으)면서 | حسب، وكلما، ومع | Depending on, as, with
+intro | العمل يختلف من شركة إلى أخرى، ويتغيّر مع التقنية. بهذه الصيغ نصف الاختلاف، ونربط تغيّرًا بتغيّر آخر. | Work differs from company to company and changes along with technology. With these forms we describe differences and tie one change to another.
+sum | حسب: 회사에 따라 다르다. كلما: 기술이 발전함에 따라. مع: 재택근무가 늘면서. | Depending on: 회사에 따라 다르다. As: 기술이 발전함에 따라. With: 재택근무가 늘면서.
+# 회사에 따라 다르다 | يختلف من شركة إلى أخرى | It depends on the company
+rule | اسم + 에 따라 = «حسب»: 임금은 경력에 따라 달라진다. | Noun + 에 따라 = “depending on”: 임금은 경력에 따라 달라진다.
+rule | وتعني أيضًا «وفقًا لـ» قاعدة أو عقد: 계약서에 따라 지급한다. | It also means “according to” a rule or a contract: 계약서에 따라 지급한다.
+rule | مع سؤال: -느냐에 따라: 어떻게 준비하느냐에 따라 결과가 다르다. | With a question: -느냐에 따라: 어떻게 준비하느냐에 따라 결과가 다르다.
+- 상황에 따라 다르다. | يختلف الأمر حسب الظروف. | It depends on the situation.
+- 경력에 따라 임금이 달라진다. | يختلف الأجر حسب الخبرة. | Pay varies with experience.
+- 규칙에 따라 처리합니다. | نتصرّف وفقًا للقواعد. | We deal with it according to the rules.
+- 누가 하느냐에 따라 | حسب من يقوم بالعمل | depending on who does it
+> 연차를 쓰는 방법은 회사에 따라 다르다. | تختلف طريقة أخذ الإجازة من شركة إلى أخرى. | How you take annual leave differs from company to company.
+> 야근 수당은 계약서에 따라 지급합니다. | نصرف بدل العمل الليلي وفقًا للعقد. | Overtime pay is given according to the contract.
+? 임금은 경력에 ___ 달라진다. | 따라 / 대해 / 위해 | «حسب»: 에 따라. | “Depending on”: 에 따라.
+? 배달 기사의 수입은 날씨___ 따라 크게 달라진다. | 에 / 를 / 와 | الأداة قبل 따라 هي 에. | The particle before 따라 is 에.
+? “휴가 기간은 회사에 따라 다르다.”는 “휴가 기간이 ___.”라는 뜻이다. | 회사마다 다르다 / 어디나 똑같다 / 회사보다 길다 | 에 따라 다르다 = يختلف من واحد إلى آخر. | 에 따라 다르다 = differs from one to another.
+? 공장에서는 모두 안전 규칙___ 일해야 한다. | 에 따라 / 에 비해 / 과 달리 | «وفقًا للقواعد»: 규칙에 따라. | “According to the rules”: 규칙에 따라.
+? 어떻게 말하___ 따라 협상의 결과가 달라진다. | 느냐에 / 고에 / 지만에 | سؤال داخل الجملة: -느냐에 따라. | A question inside the sentence: -느냐에 따라.
+? 사람에 따라 집중이 잘되는 시간이 ___. | 다르다 / 똑같다 / 없어졌다 | مع 에 따라 نذكر اختلافًا. | With 에 따라 we state a difference.
+# 기술이 발전함에 따라 | مع تطوّر التقنية | As technology develops
+rule | -(으)ㅁ에 따라 = «كلما، مع» تغيّر يجرّ تغيّرًا، وهي رسمية: 물가가 오름에 따라. | -(으)ㅁ에 따라 = “as”: one change brings another. Formal: 물가가 오름에 따라.
+rule | -(으)면서 تقول ذلك أيضًا بأسلوب أخفّ: 재택근무가 늘면서 출장이 줄었다. | -(으)면서 says the same more lightly: 재택근무가 늘면서 출장이 줄었다.
+rule | أصل ينتهي بـ ㄹ يأخذ ㄻ: «줄어듦 ← 줄어들다»، «듦 ← 들다». | A stem ending in ㄹ takes ㄻ: «줄어들다 → 줄어듦», «들다 → 듦».
+- 기술이 발전함에 따라 | مع تطوّر التقنية | as technology develops
+- 인구가 줄어듦에 따라 | مع تناقص السكان | as the population shrinks
+- 재택근무가 늘면서 | مع ازدياد العمل من البيت | with more people working from home
+- 시대가 변하면서 | مع تغيّر الزمن | as times change
+> 기술이 발전함에 따라 새로운 직업이 생겨난다. | تظهر مهن جديدة مع تطوّر التقنية. | New jobs appear as technology develops.
+> 재택근무가 늘면서 도심의 식당이 한가해졌다. | مع ازدياد العمل من البيت هدأت مطاعم وسط المدينة. | With more people working from home, restaurants in the centre have gone quiet.
+? 인터넷이 ___ 따라 일하는 방식도 바뀌었다. | 발전함에 / 발전하기를 / 발전해서 | تغيّر يجرّ تغيّرًا: -(으)ㅁ에 따라. | One change brings another: -(으)ㅁ에 따라.
+? 물가가 ___에 따라 임금 인상을 요구하는 목소리가 커졌다. | 오름 / 오르음 / 오른 | «오름 ← 오르다». | «오르다 → 오름».
+? 화상 회의가 ___ 해외 출장이 줄어들었다. | 늘면서 / 늘으면서 / 늘려고 | أصل ينتهي بـ ㄹ: 늘면서. | A stem ending in ㄹ: 늘면서.
+? “온라인 쇼핑이 늘면서 배달 기사도 많아졌다.” 두 변화는 ___ 일어났다. | 함께 / 따로 / 반대로 | -(으)면서 تربط تغيّرين متزامنين. | -(으)면서 ties two changes that go together.
+? “나이가 들면서”를 더 격식 있게 쓰면 “나이가 ___ 따라”이다. | 듦에 / 들에 / 드름에 | «듦 ← 들다». | «들다 → 듦».
+? 혼자 사는 사람이 늘어남에 따라 ___. | 작은 집이 인기를 얻고 있다 / 어제 날씨가 맑았다 / 형은 키가 크다 | نتيجة يجرّها التغيّر الأول. | A result brought on by the first change.
+
+@lesson G2 | 에 달려 있다·에 맞춰 | يتوقّف على، وبما يناسب | It depends on, to suit
+intro | على ماذا يتوقّف النجاح: الحظ أم الجهد؟ وهل نغيّر حياتنا لتناسب العمل، أم نغيّر العمل ليناسب حياتنا؟ | What does success depend on, luck or effort? And do we fit our life to our work, or our work to our life?
+sum | يتوقّف على: 노력에 달려 있다. مع سؤال: -느냐에 달려 있다. بما يناسب: 일정에 맞춰. | Depends on: 노력에 달려 있다. With a question: -느냐에 달려 있다. To suit: 일정에 맞춰.
+# 노력에 달려 있다 | الأمر يتوقّف على الجهد | It depends on effort
+rule | 에 달려 있다 = «يتوقّف على»، العامل الحاسم: 성공은 노력에 달려 있다. | 에 달려 있다 = “depends on”, the deciding factor: 성공은 노력에 달려 있다.
+rule | مع الأشخاص 에게، وباحترام 께: 결정은 너에게 달려 있다. | With people 에게, politely 께: 결정은 너에게 달려 있다.
+rule | مع سؤال أو فعل: -느냐에، -기에 달려 있다: 마음먹기에 달려 있다. | With a question or a verb: -느냐에, -기에 달려 있다: 마음먹기에 달려 있다.
+- 성공은 노력에 달려 있다. | النجاح يتوقّف على الجهد. | Success depends on effort.
+- 선택은 너에게 달려 있다. | الخيار بيدك. | The choice is up to you.
+- 모든 일은 마음먹기에 달려 있다. | كل شيء يتوقّف على عزيمتنا. | Everything depends on how you set your mind.
+- 얼마나 준비하느냐에 달려 있다. | يتوقّف على مقدار الاستعداد. | It depends on how well you prepare.
+> 협상의 결과는 서로의 태도에 달려 있다. | نتيجة المفاوضات تتوقّف على سلوك الطرفين. | The result of negotiations depends on the attitude of both sides.
+> 회사의 미래는 젊은 직원들에게 달려 있다. | مستقبل الشركة بيد الموظفين الشباب. | The company's future is in the hands of its young staff.
+? 나는 성공이 운보다 노력에 ___ 있다고 생각한다. | 달려 / 맞춰 / 따라 | العامل الحاسم: 에 달려 있다. | The deciding factor: 에 달려 있다.
+? 저희는 준비가 끝났습니다. 이제 결정은 사장님___ 달려 있습니다. | 께 / 을 / 과 | مع شخص نحترمه: 께 달려 있다. | With a person we respect: 께 달려 있다.
+? 건강은 무엇을 먹___ 달려 있다. | 느냐에 / 는데 / 으면서 | سؤال داخل الجملة: -느냐에 달려 있다. | A question inside the sentence: -느냐에 달려 있다.
+? 어려워 보여도 모든 일은 마음먹___에 달려 있다. | 기 / 은 / 고 | الفعل يصير اسمًا بـ -기. | The verb becomes a noun with -기.
+? “행사의 성공은 날씨에 달려 있다.”는 “___.”라는 뜻이다. | 날씨가 나쁘면 성공하기 어렵다 / 날씨는 중요하지 않다 / 행사는 이미 끝났다 | الطقس هو العامل الحاسم. | The weather is the deciding factor.
+? – 이번에 계약할 수 있을까요? – 그건 상대 회사의 대답에 ___. | 달려 있어요 / 달려와요 / 달리고 있어요 | «يتوقّف على الجواب»: 에 달려 있다. | “It depends on the answer”: 에 달려 있다.
+# 일정에 맞춰 일하다 | نعمل وفق الجدول | Working to a schedule
+rule | 에 맞춰(서) = «بما يناسب، وفق»: 마감에 맞춰 끝냈다. 음악에 맞춰 춤춘다. | 에 맞춰(서) = “to suit, in time with”: 마감에 맞춰 끝냈다. 음악에 맞춰 춤춘다.
+rule | قبل اسم نقول 에 맞는: 예산에 맞는 계획. | Before a noun we say 에 맞는: 예산에 맞는 계획.
+rule | لا تخلط: 맞추다 يلائم، 맞히다 يصيب الجواب الصحيح. | Don't confuse 맞추다 “fit, adjust” with 맞히다 “get the answer right”.
+- 마감에 맞춰 끝냈다. | أنهيته في الموعد. | I finished it in time for the deadline.
+- 음악에 맞춰 춤춘다. | يرقص على الموسيقى. | They dance to the music.
+- 시간에 맞춰 도착했다. | وصل في الوقت تمامًا. | He arrived just in time.
+- 예산에 맞는 계획 | خطة تناسب الميزانية | a plan that fits the budget
+> 아이의 생활에 맞춰 근무 시간을 바꿨다. | غيّرت ساعات عملي لتناسب حياة طفلي. | I changed my working hours to suit my child's life.
+> 직원들은 마감에 맞춰 보고서를 끝냈다. | أنهى الموظفون التقرير في موعده. | The staff finished the report in time for the deadline.
+? 아이들이 음악에 ___ 춤을 추고 있다. | 맞춰 / 맞혀 / 달려 | «وفق الموسيقى»: 에 맞춰. | “In time with the music”: 에 맞춰.
+? 손님의 입맛에 맞춰 음식을 덜 맵게 ___. | 만들었다 / 잃어버렸다 / 잊었다 | غيّرنا الطعام ليناسب الضيف. | We changed the food to suit the guest.
+? 이것은 우리 예산에 ___ 계획이다. | 맞는 / 맞춰 / 맞아서 | قبل الاسم: 에 맞는. | Before a noun: 에 맞는.
+? 기차 출발 시간___ 맞춰 집에서 나왔다. | 에 / 이 / 보다 | الأداة قبل 맞춰 هي 에. | The particle before 맞춰 is 에.
+? 어려운 문제의 정답을 ___ 사람은 한 명뿐이었다. | 맞힌 / 맞춘 / 맞은 | أصاب الجواب: 맞히다. | Getting the answer right: 맞히다.
+? 회사는 시대의 변화에 ___ 유연 근무제를 시작했다. | 맞춰 / 불과해 / 맞혀 | «بما يناسب التغيّر»: 에 맞춰. | “To suit the change”: 에 맞춰.
+
+@lesson R1 | 읽기: 출근하지 않는 사람들 | قراءة: أناس بلا دوام | Reading: People who don't commute
+intro | مقال قصير عن مترجمة تعمل من مطبخها وعامل توصيل يعمل من هاتفه. كلاهما حرّ، لكن للحرية ثمنًا. | A short article about a translator who works from her kitchen and a delivery rider who works from his phone. Both are free, but freedom has its price.
+sum | ليس المهم أين نعمل فقط، بل بأي شروط. تعلّمنا الجذور 근 و 무 و 협 و 조، ومنها 출근 و 업무 و 협력 و 조건. | Where we work matters less than the terms we work on. We learned the roots 근, 무, 협 and 조, as in 출근, 업무, 협력 and 조건.
+# 식탁 위의 사무실 | مكتب على طاولة الطعام | An office on the kitchen table
+rule | لاحظ في النص صيغ الدرس: 시간에 맞춰، 에 달려 있다، 발전함에 따라. | Look for the forms of this unit: 시간에 맞춰, 에 달려 있다, 발전함에 따라.
+- 고객 | زبون، عميل | client, customer
+- 주문 | طلب (شراء) | order
+- 경계 | حدّ فاصل | boundary
+- 흐려지다 | يبهت، يصير غير واضح | to become blurred
+> 번역가 유진 씨의 사무실은 부엌 식탁이다. 고객이 사는 나라의 시간에 맞춰 노트북을 켠다. | مكتب المترجمة يوجين طاولة مطبخها، تفتح حاسوبها وفق توقيت بلد الزبون. | Yujin, a translator, works at her kitchen table, by the clock of her client's country.
+> “출근길에 쓰던 두 시간을 되찾았어요. 대신 퇴근이 없어졌지요.” 유진 씨가 웃으며 말한다. | تقول مبتسمة: «استعدت ساعتين كنت أقضيهما في الطريق. لكن وقت الانصراف اختفى». | “I got back two hours of commuting. But now I never leave work,” she says with a smile.
+> 배달 기사 하준 씨도 자유롭게 일한다. 그러나 수입은 날씨와 주문에 달려 있고, 다치면 임금도 없다. | هاجون عامل توصيل حرّ أيضًا، لكن دخله يتوقّف على الطقس والطلبات، ولا أجر إذا أُصيب. | Hajun, a rider, is free too. But his pay hangs on weather and orders. If hurt, no pay.
+> 기술이 발전함에 따라 일하는 장소는 자유로워졌다. 한편 일과 생활의 경계는 흐려지고 있다. | مع تطوّر التقنية تحرّر مكان العمل، لكن الحدّ بين العمل والحياة يبهت. | As technology develops we can work anywhere. But the line between work and life blurs.
+> 같은 재택근무도 사람에 따라 느낌이 다르다. 어떤 사람에게는 자유이고 어떤 사람에게는 외로움이다. | العمل من البيت يختلف من شخص إلى آخر: هو حرية لبعضهم ووحدة لآخرين. | Working from home differs from person to person: freedom for some, loneliness for others.
+> 그러므로 어디에서 일하느냐보다 더 중요한 것이 있다. 바로 어떤 조건으로 일하느냐이다. | لذلك هناك ما هو أهمّ من مكان العمل: بأي شروط نعمل. | So something matters more than where we work: the terms on which we work.
+? 유진 씨는 ___에서 일한다. | 집 / 공유 사무실 / 공장 | في النص: 사무실은 부엌 식탁이다. | In the text: 사무실은 부엌 식탁이다.
+? 유진 씨가 말한 재택근무의 단점은 ___ 점이다. | 퇴근이 따로 없다는 / 출근길이 길다는 / 고객이 없다는 | في النص: 대신 퇴근이 없어졌지요. | In the text: 대신 퇴근이 없어졌지요.
+? 하준 씨의 수입은 ___에 달려 있다. | 날씨와 주문 / 나이와 경력 / 회사의 크기 | في النص: 수입은 날씨와 주문에 달려 있고. | In the text: 수입은 날씨와 주문에 달려 있고.
+? 기술이 발전함에 따라 일과 생활의 경계는 ___. | 흐려졌다 / 분명해졌다 / 높아졌다 | في النص: 경계는 흐려지고 있다. | In the text: 경계는 흐려지고 있다.
+? 글쓴이는 재택근무의 느낌이 ___ 말한다. | 사람에 따라 다르다고 / 모두에게 같다고 / 곧 없어진다고 | في النص: 사람에 따라 느낌이 다르다. | In the text: 사람에 따라 느낌이 다르다.
+? 글쓴이가 가장 중요하게 생각하는 것은 ___이다. | 일하는 조건 / 일하는 장소 / 식탁의 모양 | في النص: 어떤 조건으로 일하느냐이다. | In the text: 어떤 조건으로 일하느냐이다.
+# 말의 뿌리: 근·무·협·조 | جذور الكلمات | Word roots
+rule | 근 = دوام في العمل، 무 = واجب ومهمة: 근무 دوام، 사무실 مكتب. | 근 = attend work, 무 = duty, task: 근무 is being on duty, 사무실 an office.
+rule | 협 = معًا بجهد واحد، 조 = بند: 협력 تعاون، 조건 شرط. | 협 = joining forces, 조 = item, clause: 협력 is cooperation, 조건 a condition.
+= 근 | دوام في العمل: 출근، 야근 | attend work: 출근, 야근
+= 무 | واجب، مهمة: 업무، 의무 | duty, task: 업무, 의무
+= 협 | جهد مشترك: 협력، 협상 | join forces: 협력, 협상
+= 조 | بند: 조건، 조항 | item, clause: 조건, 조항
+- 출근 | الذهاب إلى الدوام | going to work
+- 의무 | واجب | duty, obligation
+- 협력 | تعاون | cooperation
+- 조건 | شرط | condition
+> 모든 직원은 안전 교육을 받을 의무가 있다. | على كل موظف واجب حضور تدريب السلامة. | Every employee has a duty to take safety training.
+> 두 도시는 협력을 통해 새 도로를 만들었다. | أنشأت المدينتان طريقًا جديدًا بالتعاون. | The two cities built a new road through cooperation.
+? 집에서 회사로 일하러 가는 것을 ___이라고 한다. | 출근 / 야근 / 의무 | الذهاب إلى الدوام: 출근. | Going to work: 출근.
+? 이 계약에는 한 가지 ___이 있다. 매달 보고서를 내야 한다. | 조건 / 협력 / 출근 | ما يجب أن يتحقّق: 조건. | What has to be met: 조건.
+? 국민에게는 세금을 낼 ___가 있다. | 의무 / 업무 / 근무 | واجب على كل مواطن: 의무. | A duty of every citizen: 의무.
+? 혼자서는 할 수 없다. 여러 팀의 ___이 필요하다. | 협력 / 야근 / 조항 | العمل معًا: 협력. | Working together: 협력.
+? “출근”과 “야근”의 “근”은 ___과 관계가 있다. | 일 / 물 / 잠 | 근 = دوام في العمل. | 근 = attend work.
+? “협력”과 “협상”에 모두 있는 글자는 “___”이다. | 협 / 력 / 상 | الجذر المشترك 협 = جهد مشترك. | The shared root is 협, join forces.
+
+@lesson Q1 | 49과 복습 | مراجعة الوحدة 49 | Review: unit 49
+intro | مراجعة أشكال العمل الجديدة والتفاوض، و 에 따라 و -(으)ㅁ에 따라 و 에 달려 있다 و 에 맞춰. | Review of new forms of work and negotiation, with 에 따라, -(으)ㅁ에 따라, 에 달려 있다 and 에 맞춰.
+sum | راجعنا الوحدة 49. التالي: الإعلام والمعلومة، وكيف نتحقّق ممّا نقرأ. | Unit 49 reviewed. Next: the media and information, and how to check what we read.
+words
+# 일과 생활 사이 | بين العمل والحياة | Between work and life
+rule | حسب 에 따라، كلما -(으)ㅁ에 따라، يتوقّف على 에 달려 있다، بما يناسب 에 맞춰. | Depending on 에 따라, as -(으)ㅁ에 따라, depends on 에 달려 있다, to suit 에 맞춰.
+rule | في التفاوض: -았/었으면 합니다، ثم -(으)면 어떻겠습니까? | When negotiating: -았/었으면 합니다, then -(으)면 어떻겠습니까?
+- 상황에 따라 다르다. | يختلف الأمر حسب الظروف. | It depends on the situation.
+- 선택은 너에게 달려 있다. | الخيار بيدك. | The choice is up to you.
+- 생각할 시간을 주시겠습니까? | هل تعطونني وقتًا للتفكير؟ | Could you give me time to think?
+- 시간에 맞춰 도착했다. | وصل في الوقت تمامًا. | He arrived just in time.
+> 나라에 따라 일하는 문화가 크게 다르다. | ثقافة العمل تختلف كثيرًا من بلد إلى آخر. | The culture of work differs greatly from country to country.
+> 프리랜서가 늘면서 공유 사무실도 많아졌다. | كثرت المكاتب المشتركة مع ازدياد العاملين المستقلّين. | With more freelancers, there are more shared offices too.
+? 회사에 가지 않고 집에서 일하는 것을 ___라고 한다. | 재택근무 / 휴가 / 아르바이트 | العمل من البيت: 재택근무. | Working from home: 재택근무.
+? 회사에 속하지 않고 일을 하나씩 맡아서 하는 사람은 ___이다. | 프리랜서 / 승무원 / 관객 | يعمل لحسابه: 프리랜서. | Someone who works independently: 프리랜서.
+? 근무 시간은 부서에 ___ 조금씩 다릅니다. | 따라 / 대해 / 맞혀 | «حسب»: 에 따라. | “Depending on”: 에 따라.
+? 로봇이 많아___ 따라 공장의 모습도 달라졌다. | 짐에 / 지고 / 져서 | «많아짐 ← 많아지다»: -(으)ㅁ에 따라. | «많아지다 → 많아짐»: -(으)ㅁ에 따라.
+? 이번 여행이 즐거울지는 날씨에 ___. | 달려 있다 / 맞춰 준다 / 따라간다 | العامل الحاسم: 에 달려 있다. | The deciding factor: 에 달려 있다.
+? 회의 시간___ 맞춰 자료를 준비해 주세요. | 에 / 이 / 보다 | الأداة قبل 맞춰 هي 에. | The particle before 맞춰 is 에.
+? 노동조합과 회사는 긴 협상 끝에 임금 인상에 ___. | 합의했다 / 소화했다 / 졸업했다 | وصلا إلى اتفاق: 합의하다. | They reached an agreement: 합의하다.
+? 조건이 마음에 들지 않아서 그 제안을 정중하게 ___. | 거절했다 / 축하했다 / 예매했다 | قال «لا» بأدب: 거절하다. | Saying no politely: 거절하다.

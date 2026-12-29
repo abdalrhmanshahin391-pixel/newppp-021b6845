@@ -27,7 +27,7 @@ sum | نبدأ: 제일 기억에 남는 여행은… ونتفاعل: 정말요? 
 rule | 기억에 남다 = يبقى في الذاكرة: 제일 기억에 남는 여행은 제주도 여행이에요. | 기억에 남다 = stay in your memory: 제일 기억에 남는 여행은 제주도 여행이에요.
 rule | نرتّب الحكاية: 처음에는 (في البداية)، 그러다가 (ثم فجأة في أثناء ذلك)، 결국 (في النهاية). | Put the story in order: 처음에는 (at first), 그러다가 (then, along the way), 결국 (in the end).
 rule | نذكر المدة بـ 박: 1박 2일 (ليلة ويومان)، 3박 4일 (ثلاث ليال وأربعة أيام). | Trips are counted in nights with 박: 1박 2일 (one night, two days), 3박 4일.
-- 기억에 남아요. | بقي في ذاكرتي. | It has stayed in my memory.
+- 기억에 남아요. | يبقى في ذاكرتي. | It stays in my memory.
 - 3박 4일로 다녀왔어요. | ذهبت ثلاث ليال وأربعة أيام. | I went for three nights and four days.
 - 계획대로 안 됐어요. | لم تسر الأمور حسب الخطة. | It didn't go according to plan.
 - 길을 헤매다가 | وأنا تائه في الطريق | while wandering around lost
@@ -63,7 +63,7 @@ rule | نطلب بقية القصة: 그래서 어떻게 됐어요? 그다음에
 북적거려요 | يعجّ بالناس (북적거리다) | be bustling, be packed (북적거리다) | 이 시장은 주말마다 관광객으로 북적거려요. | يعجّ هذا السوق بالسياح كل نهاية أسبوع. | This market is packed with tourists every weekend. | 👥
 독특해요 | فريد، غير مألوف (독특하다) | be unusual, unique (독특하다) | 그 건물은 모양이 정말 독특해요. | شكل ذلك المبنى فريد حقًا. | That building has a really unusual shape. | 🌀
 신비로워요 | غامض وساحر (신비롭다) | be mysterious, magical (신비롭다) | 안개 속의 호수가 아주 신비로워요. | البحيرة ساحرة جدًا في الضباب. | The lake looks magical in the mist. | 🌫️
-웅장해요 | ضخم مهيب (웅장하다) | be grand, majestic (웅장하다) | 페트라의 바위 건물은 정말 웅장해요. | مباني البتراء المنحوتة في الصخر مهيبة حقًا. | The rock buildings of Petra are truly majestic. | 🕌
+웅장해요 | ضخم مهيب (웅장하다) | be grand, majestic (웅장하다) | 페트라의 바위 건물은 정말 웅장해요. | مباني البتراء المنحوتة في الصخر مهيبة حقًا. | The rock buildings of Petra are truly majestic. | 🏰
 폭우 | مطر غزير جدًا | heavy rain, downpour | 갑자기 내린 폭우로 길이 막혔어요. | انسدّ الطريق بسبب مطر غزير مفاجئ. | A sudden downpour blocked the road. | 🌧️
 태풍 | إعصار | typhoon | 태풍이 와서 배가 못 떠났어요. | جاء الإعصار فلم تستطع السفينة أن تغادر. | A typhoon came and the ship couldn't leave. | 🌪️
 헤매요 | يتوه، يدور بلا هدى (헤매다) | wander about, be lost (헤매다) | 저는 지도가 있어도 자주 헤매요. | أتوه كثيرًا حتى لو كانت معي خريطة. | I often get lost, even with a map. | 🧭
@@ -99,8 +99,8 @@ rule | نلصقها بالجذر بلا تغيير: 놀던، 듣던، 살던. و
 ? 동생이 제가 ___ 빵을 다 먹어 버렸다. | 먹던 / 먹기 / 먹어서 | الخبز الذي لم أنهِ أكله: 먹던 빵. | The bread I hadn't finished: 먹던 빵.
 # 작년에 갔던 섬 | الجزيرة التي زرتها العام الماضي | The island I went to last year
 rule | -았/었던 = حدث وانتهى ونتذكّره الآن: 작년에 갔던 섬، 그때 만났던 사람. | -았/었던 = it happened, it is over and we recall it: 작년에 갔던 섬, 그때 만났던 사람.
-rule | لما حدث مرة واحدة نستعمل -았/었던 وليس -던: 한 번 갔던 섬. | For something that happened once use -았/었던, not -던: 한 번 갔던 섬.
-rule | مع الصفة والاسم = كان كذلك ولم يعد: 조용했던 마을، 학생이었던 친구. | With adjectives and nouns = it was so but is no longer: 조용했던 마을, 학생이었던 친구.
+rule | لما حدث مرة واحدة نستعمل عادة -았/었던 وليس -던: 한 번 갔던 섬. | For something that happened just once we normally use -았/었던, not -던: 한 번 갔던 섬.
+rule | مع الصفة والاسم نصف حالًا في الماضي، وغالبًا لم تعد كذلك: 조용했던 마을، 학생이었던 친구. | With adjectives and nouns = how it was then, often no longer so: 조용했던 마을, 학생이었던 친구.
 - 작년에 묵었던 숙소 | المكان الذي أقمت فيه العام الماضي | the place where I stayed last year
 - 그때 먹었던 음식 | الطعام الذي أكلته حينها | the food I ate that time
 - 제일 힘들었던 날 | أصعب يوم مرّ بي | the hardest day
@@ -125,7 +125,7 @@ rule | وللمبالغة: 배고파서 죽을 뻔했다 (كدت أموت جوع
 - 사고가 날 뻔했다. | كاد يقع حادث. | There was nearly an accident.
 - 깜빡 잊을 뻔했다. | كدت أنسى. | I nearly forgot.
 - 웃겨서 죽을 뻔했다. | كدت أموت ضحكًا. | I nearly died laughing.
-> 하마터면 다른 기차를 탈 뻔했다. | كدت أركب قطارًا آخر. | I very nearly got on the wrong train.
+> 하마터면 다른 기차를 탈 뻔했다. | كدت أركب القطار الخطأ. | I very nearly got on the wrong train.
 > 휴대폰을 물에 빠뜨릴 뻔했는데 친구가 잡아 줬다. | كاد هاتفي يقع في الماء لكن صديقي أمسكه. | I nearly dropped my phone in the water, but my friend caught it.
 ? 하마터면 비행기를 ___ 뻔했다. | 놓칠 / 놓친 / 놓치는 | قبل 뻔하다 صيغة -(으)ㄹ: 놓칠. | Before 뻔하다 the -(으)ㄹ form: 놓칠.
 ? 길이 얼어서 넘어질 ___. 다행히 안 넘어졌다. | 뻔했다 / 말았다 / 버렸다 | كاد ولم يحدث: -(으)ㄹ 뻔했다. | It nearly happened but didn't: -(으)ㄹ 뻔했다.
@@ -170,7 +170,7 @@ rule | ابحث في النص عن 오던 و 쓰던 و 밟을 뻔했다 و 멈�
 > 필름이 아직 안에 있었다. 아무도 현상하지 않은 필름이었다. | كان الفيلم ما زال في داخلها، فيلم لم يحمّضه أحد. | The film was still inside. A film that nobody had ever developed.
 ? 카림은 바람항에서 ___를 고친다. | 카메라 / 자전거 / 시계 | في النص: 오래된 카메라를 고친다. | In the text: 오래된 카메라를 고친다.
 ? 그날 저녁에는 ___. | 비가 많이 왔다 / 눈이 왔다 / 날씨가 맑았다 | في النص: 비가 많이 오던 저녁. | In the text: 비가 많이 오던 저녁.
-? 가방을 두고 간 사람은 ___였다. | 우산을 쓴 여자 / 모자를 쓴 남자 / 가게 손님 두 명 | امرأة بمظلة اختفت في الزقاق. | A woman with an umbrella went off down the lane.
+? 가방을 두고 간 사람은 ___였다. | 우산을 쓴 여자 / 모자를 쓴 남자 / 옆 가게 아저씨 | امرأة بمظلة اختفت في الزقاق. | A woman with an umbrella went off down the lane.
 ? 카림은 가방을 ___. | 밟지 않았다 / 밟고 말았다 / 버렸다 | 밟을 뻔했다: كاد يدوسها ولم يفعل. | 밟을 뻔했다: he nearly did, but didn't.
 ? 가방 안에 편지는 ___. | 없었다 / 한 장 있었다 / 많았다 | في النص: 이름도 편지도 없었다. | In the text: 이름도 편지도 없었다.
 ? 카림이 놀란 이유는 안에 ___이 있었기 때문이다. | 필름 / 돈 / 열쇠 | وجد فيلمًا لم يُحمَّض. | He found an undeveloped film.
@@ -212,6 +212,6 @@ rule | كاد ولم يحدث: -(으)ㄹ 뻔했다. حدث للأسف: -고 말�
 ? 버스가 갑자기 서서 ___ 뻔했지만 손잡이를 잡았다. | 넘어질 / 넘어진 / 넘어지는 | قبل 뻔하다 صيغة -(으)ㄹ. | Before 뻔하다 the -(으)ㄹ form.
 ? 우산을 샀는데 하루 만에 잃어버리고 ___. | 말았다 / 뻔했다 / 싶었다 | حدث للأسف: -고 말았다. | Sadly it happened: -고 말았다.
 ? 평일이라서 해변에 사람이 없고 ___. | 한적했다 / 북적거렸다 / 취소됐다 | قليل الناس وهادئ: 한적하다. | Few people and quiet: 한적하다.
-? 서울에서 아침에 갔다가 저녁에 돌아오는 ___ 여행이에요. | 당일치기 / 단체 / 해외 | العودة في اليوم نفسه: 당일치기. | Back on the same day: 당일치기.
+? 아침에 갔다가 저녁에 와요. ___ 여행이라서 숙소가 필요 없어요. | 당일치기 / 단체 / 해외 | العودة في اليوم نفسه: 당일치기. | Back on the same day: 당일치기.
 ? – 지갑을 다시 찾았어요. – 정말 ___! | 다행이에요 / 큰일이에요 / 속상해요 | ارتياح: 다행이다. | Relief: 다행이다.
 ? 해가 뜨는 ___을 보려고 새벽에 산에 올라갔다. | 일출 / 야경 / 폭우 | شروق الشمس: 일출. | The sun coming up: 일출.

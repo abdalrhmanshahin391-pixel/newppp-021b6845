@@ -67,7 +67,7 @@ rule | ونختم بوعد: 열심히 하겠습니다. | Close with a promise: �
 업무 | مهام العمل | duties, work tasks | 신입 사원에게 업무를 하나씩 가르쳐 줘요. | نعلّم الموظف الجديد المهام واحدة واحدة. | We teach new staff their duties one by one. | 🗂️
 상사 | رئيس في العمل | boss, superior | 제 상사는 의견을 잘 들어 주세요. | رئيسي يسمع آراءنا جيدًا. | My boss listens well to our opinions. | 🧑‍💼
 부서 | قسم في شركة | department | 저는 지난달에 다른 부서로 옮겼어요. | انتقلت إلى قسم آخر الشهر الماضي. | I moved to another department last month. | 🏬
-참석해요 | يحضر (اجتماعًا، حفلًا) (참석하다) | attend (참석하다) | 팀장님도 오늘 회의에 참석해요. | يحضر رئيس الفريق أيضًا اجتماع اليوم. | The team leader is attending today's meeting too. | 👥
+참석해요 | يحضر (اجتماعًا، حفلًا) (참석하다) | attend (참석하다) | 저도 오늘 회의에 참석해요. | أنا أيضًا أحضر اجتماع اليوم. | I'm attending today's meeting too. | 👥
 검토해요 | يراجع ويفحص (نصًا، خطة) (검토하다) | look over, review (검토하다) | 우리는 보내기 전에 서류를 다시 검토해요. | نراجع الأوراق مرة أخرى قبل إرسالها. | We review the papers again before sending them. | 🔎
 협력해요 | يتعاون (협력하다) | cooperate (협력하다) | 어려운 일이 있으면 두 팀이 협력해요. | يتعاون الفريقان إذا كان العمل صعبًا. | When something is difficult, the two teams cooperate. | 🤝
 퇴직해요 | يترك العمل عند التقاعد (퇴직하다) | retire, leave one's job (퇴직하다) | 삼촌은 30년 동안 일한 회사에서 곧 퇴직해요. | سيتقاعد عمّي قريبًا من شركة عمل فيها ثلاثين سنة. | My uncle will soon retire from the company where he has worked for 30 years. | 👋
@@ -155,7 +155,7 @@ rule | هذه الكلمات عن أفعالنا نحن. أما فعل المد�
 ? 과장님, 하나 여쭤봐도 ___? | 될까요 / 줄까요 / 볼까요 | نستأذن: -아도 될까요? | Asking permission: -아도 될까요?
 
 @lesson R1 | 오래된 카메라 9: 선생님의 기억 | الكاميرا القديمة 9: ذاكرة المعلّم | The old camera 9: What he recalls
-intro | وجد كريم خلف مقياس الضوء ورقة عليها نصف جملة بخط يونهي. وتظن سورا أن معلّم المدرسة القديم قد يعرف هذا الخط. | Behind the light meter Karim found half a sentence in what may be Yunhui's handwriting. Sora thinks the old schoolteacher may recognise it.
+intro | وجد كريم خلف مقياس الضوء ورقة عليها نصف جملة قد تكون بخط يونهي. وتظن سورا أن معلّم المدرسة القديم قد يعرف هذا الخط. | Behind the light meter Karim found half a sentence in what may be Yunhui's handwriting. Sora thinks the old schoolteacher may recognise it.
 sum | تركت يونهي البلدة بعد شجار لتعمل على سفينة. مع من تشاجرت؟ نظر المعلّم نحو المنارة، وفي البحر تتجمّع الغيوم. | Yunhui left town after a quarrel to work on a ship. A quarrel with whom? The teacher looked towards the lighthouse, and clouds are gathering over the sea.
 # 낡은 학교 사진 | صورة مدرسية قديمة | An old school photo
 rule | لاحظ كيف يكلّم كريم المعلّم الكبير: 여쭤보다، 말씀. | Notice how Karim speaks to the old teacher: 여쭤보다, 말씀.
@@ -163,13 +163,13 @@ rule | لاحظ كيف يكلّم كريم المعلّم الكبير: 여쭤�
 - 제자 | تلميذ (لمعلّم) | former pupil
 - 다투다 | يتشاجر | to quarrel
 - 구름 | غيوم | clouds
-> 은퇴한 학교 선생님은 여든다섯 살이었지만 기억이 아주 좋았다. | المعلّم المتقاعد في الخامسة والثمانين، لكن ذاكرته ممتازة. | The retired schoolteacher was eighty-five, but his memory was excellent.
+> 은퇴한 학교 선생님은 여든다섯 살이었지만 기억력이 아주 좋았다. | المعلّم المتقاعد في الخامسة والثمانين، لكن ذاكرته ممتازة. | The retired schoolteacher was eighty-five, but his memory was excellent.
 > “선생님, 하나 여쭤봐도 될까요? 혹시 이 글씨를 아십니까?” 카림이 쪽지를 드렸다. | «هل لي أن أسألك شيئًا؟ هل تعرف هذا الخط؟» وأعطاه كريم الورقة. | “Sir, may I ask you something? Do you know this writing?” Karim gave him the note.
 > 선생님은 안경을 쓰고 천천히 웃었다. “윤희군요. 제 제자 중에서 글씨를 제일 잘 썼지요.” | لبس المعلّم نظارته وابتسم ببطء: «يونهي! كان خطها أجمل خط بين تلاميذي». | He put on his glasses and slowly smiled. “Yunhui! The best handwriting of all my pupils.”
 > “윤희는 큰 배에서 일하게 됐어요. 승객의 사진을 찍는 직업이었지요. 그래서 마을을 떠났어요.” | «وجدت يونهي عملًا على سفينة كبيرة تصوّر الركاب، فتركت البلدة». | “She found a job on a big ship, taking photos of the passengers. So she left town.”
 > “그런데 떠나기 전날 친한 친구와 크게 다퉜다고 들었어요.” 선생님은 등대 쪽을 바라봤다. | «لكنني سمعت أنها تشاجرت مع صديق مقرّب عشيّة رحيلها». ونظر المعلّم نحو المنارة. | “But she quarrelled with a close friend the day before.” He looked at the lighthouse.
 > 카림이 밖으로 나오자 바다 위에 검은 구름이 모이고 있었다. 바람이 점점 세졌다. | حين خرج كريم كانت غيوم سوداء تتجمّع فوق البحر، والريح تشتدّ. | When Karim came out, black clouds were gathering over the sea. The wind was rising.
-? 선생님은 나이가 많지만 ___이 아주 좋았다. | 기억 / 수학 / 체력 | في النص: 기억이 아주 좋았다. | In the text: 기억이 아주 좋았다.
+? 선생님은 나이가 많지만 ___이 아주 좋았다. | 기억력 / 청력 / 체력 | في النص: 기억력이 아주 좋았다. | In the text: 기억력이 아주 좋았다.
 ? 카림은 선생님께 ___를 드렸다. | 쪽지 / 카메라 / 꽃다발 | في النص: 카림이 쪽지를 드렸다. | In the text: 카림이 쪽지를 드렸다.
 ? 윤희는 선생님의 ___였다. | 제자 / 딸 / 손녀 | في النص: 제 제자 중에서. | In the text: 제 제자 중에서.
 ? 윤희는 배에서 ___ 일을 했다. | 사진 찍는 / 요리하는 / 청소하는 | في النص: 승객의 사진을 찍는 직업. | In the text: 승객의 사진을 찍는 직업.

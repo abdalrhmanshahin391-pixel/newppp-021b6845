@@ -2,7 +2,7 @@
 
 @words W1 | المتاجر والدفع | Shops and paying
 가게 | متجر، دكّان | shop | 이 가게는 오전 열 시에 문을 열어요. | يفتح هذا المتجر في العاشرة صباحًا. | This shop opens at ten a.m. | 🏪
-시장 | سوق | market | 할머니는 아침에 시장에 가요. | تذهب جدتي إلى السوق صباحًا. | My grandmother goes to the market in the morning. | 🧺
+시장 | سوق | market | 저는 토요일에 시장에 가요. | أذهب إلى السوق يوم السبت. | I go to the market on Saturday. | 🧺
 백화점 | متجر كبير متعدد الأقسام | department store | 그 백화점은 정말 커요. | ذلك المتجر الكبير ضخم حقًا. | That department store is really big. | 🏬
 편의점 | متجر صغير مفتوح ليلًا ونهارًا | convenience store | 우리 집 앞에 편의점이 있어요. | أمام بيتنا متجر صغير. | There is a convenience store in front of our house. | 🌙
 서점 | مكتبة لبيع الكتب | bookshop | 저는 서점에서 책을 사요. | أشتري الكتب من المكتبة. | I buy books at the bookshop. | 📚
@@ -83,7 +83,7 @@ intro | في الكورية كلمات إنجليزية كثيرة مكتوبة 
 sum | صوت f يصير ㅍ، وصوت v يصير ㅂ، والحرف الزائد يأخذ ㅡ: 버스. وأسماؤنا: 무함마드، 파티마. | The sound f becomes ㅍ, v becomes ㅂ, and a lone consonant takes ㅡ: 버스. Our names: 무함마드, 파티마.
 # 버스, 커피, 피자 | كلمات من الإنجليزية | Words from English
 rule | لا يوجد f ولا v في الكورية: f تصير ㅍ (커피)، و v تصير ㅂ (텔레비전). | Korean has no f and no v: f becomes ㅍ (커피) and v becomes ㅂ (텔레비전).
-rule | الحرف الساكن وحده لا يكفي، فنضيف ㅡ: bus = 버스. | A consonant can't stand alone, so we add ㅡ: bus = 버스.
+rule | الحرف الساكن لا يقف وحده، فنضيف بعده غالبًا ㅡ: bus = 버스. | A consonant can't stand alone, so we usually add ㅡ after it: bus = 버스.
 rule | صوت z يصير ㅈ: pizza = 피자. | The sound z becomes ㅈ: pizza = 피자.
 = ㅍ | مكان f: coffee = 커피 | for f: coffee = 커피
 = ㅂ | مكان v: television = 텔레비전 | for v: television = 텔레비전
@@ -104,17 +104,17 @@ rule | قسّم اسمك إلى مقاطع واكتب كل مقطع كما تس�
 rule | ح و هـ تصيران ㅎ، و ق تصير غالبًا ㅋ، أما ع فتسقط ونكتب الحركة وحدها: 오마르. | Both Arabic h sounds become ㅎ, q is usually ㅋ, and the ayn drops out, leaving its vowel: 오마르.
 rule | الدال في آخر الاسم تصير 드: خالد = 칼리드. | A d at the end of a name becomes 드: Khalid = 칼리드.
 = 무함마드 | محمد | Muhammad
-= 아흐메드 | أحمد | Ahmed
+= 아흐마드 | أحمد (ونراه أيضًا 아흐메드) | Ahmad (you also see 아흐메드)
 = 파티마 | فاطمة | Fatima
 - 프랑스 | فرنسا | France
 - 캐나다 | كندا | Canada
 - 스페인 | إسبانيا | Spain
 > 제 형 이름은 무함마드예요. | اسم أخي الأكبر محمد. | My older brother's name is Muhammad.
 > 파티마 씨는 프랑스에서 왔어요. | فاطمة من فرنسا. | Fatima is from France.
-? 제 이름은 무함마___예요. | 드 / 도 / 디 | الدال في آخر الاسم: 드. | The d at the end: 드.
+? 제 이름은 무함마___예요. | 드 / 도 / 더 | الدال في آخر الاسم: 드. | The d at the end: 드.
 ? ___티마 씨, 안녕하세요. | 파 / 바 / 하 | الفاء تصير ㅍ: 파티마. | The f becomes ㅍ: 파티마.
-? 우리 언니 이름은 누___예요. | 르 / 라 / 리 | الراء في آخر نور: 르. | The r at the end of Nur: 르.
-? 아___메드 씨는 엔지니어예요. | 흐 / 으 / 크 | الحاء تصير ㅎ: 아흐메드. | The h of Ahmed becomes ㅎ: 아흐메드.
+? 오___르 씨는 요르단 사람이에요. | 마 / 무 / 미 | عمر = 오마르، والميم بعدها فتحة: 마. | Omar = 오마르, with an a after the m: 마.
+? 아___마드 씨는 엔지니어예요. | 흐 / 으 / 크 | الحاء في أحمد تصير ㅎ: 아흐마드. | The h of Ahmad becomes ㅎ: 아흐마드.
 ? ___랑스에서 왔어요. | 프 / 브 / 흐 | فرنسا: 프랑스، لأن f تصير ㅍ. | France: 프랑스, because f becomes ㅍ.
 ? 저는 캐나___ 사람이에요. | 다 / 타 / 라 | كندا: 캐나다. | Canada: 캐나다.
 # 거리의 글자 | لافتات الشارع | Signs in the street
@@ -130,7 +130,7 @@ rule | الباب: 입구 للدخول و 출구 للخروج. | Doors: 입구 i
 > 은행은 네 시까지 문을 열어요. | المصرف مفتوح حتى الرابعة. | The bank is open until four.
 ? 머리가 아파요. ___에 가요. 💊 | 약국 / 은행 / 출구 | الدواء في الصيدلية: 약국. | Medicine is at the pharmacy: 약국.
 ? 돈이 없어요. ___에 가요. 🏦 | 은행 / 약국 / 화장실 | المال في المصرف: 은행. | Money is at the bank: 은행.
-? 손을 씻어요. ___에 가요. 🚻 | 화장실 / 은행 / 입구 | نغسل أيدينا في 화장실. | We wash our hands in the 화장실.
+? – 어디에서 손을 씻어요? – ___에서 씻어요. 🚻 | 화장실 / 은행 / 입구 | نغسل أيدينا في 화장실. | We wash our hands in the 화장실.
 ? 저는 집에 가요. ___을 타요. 🚇 | 지하철 / 약국 / 화장실 | نركب المترو: 지하철. | We take the underground: 지하철.
 ? 여기로 들어가요. 여기는 ___예요. | 입구 / 출구 / 가구 | للدخول: 입구. | To go in: 입구.
 ? 여기로 나가요. 여기는 ___예요. | 출구 / 입구 / 가구 | للخروج: 출구. | To go out: 출구.

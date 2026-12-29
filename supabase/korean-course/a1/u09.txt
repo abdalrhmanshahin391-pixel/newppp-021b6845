@@ -45,14 +45,14 @@ rule | نرحّب بالضيف عند الباب: 어서 들어오세요 (تفض
 rule | في البيوت الكورية نخلع الحذاء عند المدخل 현관، مثل كثير من بيوتنا. | In Korean homes you take off your shoes in the 현관, the entrance hall.
 rule | الضيف يمدح البيت: 집이 참 예뻐요 (بيتكم جميل حقًا). | A guest praises the house: 집이 참 예뻐요 (your home is really lovely).
 - 어서 들어오세요. | تفضّل بالدخول. | Please come in.
-- 신발은 여기 벗으세요. | اخلع حذاءك هنا من فضلك. | Please take off your shoes here.
+- 신발은 여기에 벗으세요. | اخلع حذاءك هنا من فضلك. | Please take off your shoes here.
 - 이쪽으로 오세요. | تفضّل من هنا. | This way, please.
 - 집이 참 예뻐요. | بيتكم جميل حقًا. | Your home is really lovely.
 - 화장실이 어디예요? | أين المرحاض؟ | Where is the toilet?
 > 사라 씨, 여기 소파에 앉으세요. | تفضّلي بالجلوس على الأريكة هنا يا سارة. | Sara, please sit here on the sofa.
 > 거실이 정말 넓어요. 아주 예뻐요. | غرفة الجلوس واسعة وجميلة جدًا. | The living room is really spacious. It's lovely.
 ? 친구가 우리 집에 와요. “어서 ___.” | 들어오세요 / 계세요 / 주무세요 | نرحّب بالضيف: 어서 들어오세요. | We welcome a guest: 어서 들어오세요.
-? 여기는 현관이에요. 신발은 여기 ___. | 벗으세요 / 드세요 / 읽으세요 | نخلع الحذاء عند المدخل: 벗으세요. | We take off our shoes in the hall: 벗으세요.
+? 여기는 현관이에요. 신발은 여기에 ___. | 벗으세요 / 드세요 / 읽으세요 | نخلع الحذاء عند المدخل: 벗으세요. | We take off our shoes in the hall: 벗으세요.
 ? 의자가 있어요. 여기 ___. | 앉으세요 / 벗으세요 / 마시세요 | على الكرسي نجلس: 앉으세요. | On a chair we sit: 앉으세요.
 ? – 화장실이 ___예요? – 저기예요. | 어디 / 누구 / 얼마 | نسأل عن المكان: 어디예요? | We ask for a place: 어디예요?
 ? – 집이 참 예뻐요. – ___. | 감사합니다 / 죄송합니다 / 안녕히 가세요 | نردّ على المدح بالشكر. | We answer praise with thanks.
@@ -73,7 +73,7 @@ rule | الضيف يمدح البيت: 집이 참 예뻐요 (بيتكم جميل
 카펫 | سجادة | carpet, rug | 거실에 파란색 카펫이 있어요. | في غرفة الجلوس سجادة زرقاء. | There is a blue rug in the living room. | 🟦
 * {침대} 옆에 작은 책상이 있어요. | بجانب السرير مكتب صغير. | Next to the bed there is a small desk.
 * 주스는 {냉장고} 안에 있어요. | العصير في الثلاجة. | The juice is in the fridge.
-* 할아버지는 {소파}에 앉아요. | يجلس جدّي على الأريكة. | My grandfather sits down on the sofa.
+* 동생은 {소파}에 앉아요. | يجلس أخي الأصغر على الأريكة. | My younger brother sits down on the sofa.
 * 우리 집에는 {에어컨}이 없어요. | لا مكيّف في بيتنا. | There is no air conditioner in our house.
 * {식탁} 아래에 고양이가 있어요. | تحت طاولة الطعام قطة. | There is a cat under the dining table.
 * 이 {옷장}은 너무 커요. | هذه الخزانة كبيرة جدًا. | This wardrobe is too big.
@@ -97,7 +97,7 @@ rule | «في الغرفة سرير»: المكان أولًا ثم الشيء �
 ? 냉장고는 거실에 ___. 부엌에 있어요. | 없어요 / 있어요 / 이에요 | هي في المطبخ، إذن ليست هنا: 없어요. | It's in the kitchen, so not here: 없어요.
 ? 제 방에는 텔레비전___ 없어요. | 이 / 가 / 를 | آخر 텔레비전 حرف ساكن: 이. | 텔레비전 ends in a consonant: 이.
 ? 이 방에 침대___ 두 개 있어요. | 가 / 이 / 을 | آخر 침대 حركة: 가. | 침대 ends in a vowel: 가.
-? 민수 씨는 집에 ___. 지금 회사에서 일해요. | 없어요 / 있어요 / 와요 | هو في الشركة، إذن ليس في البيت: 없어요. | He is at the office, so not at home: 없어요.
+? 민수 씨는 집에 ___. 지금 회사에서 일해요. | 없어요 / 있어요 / 이에요 | هو في الشركة، إذن ليس في البيت: 없어요. | He is at the office, so not at home: 없어요.
 # 위, 아래, 안, 앞, 뒤, 옆 | فوق وتحت وداخل | On, under, inside
 rule | كلمة الجهة تأتي بعد الاسم وتأخذ 에: 책상 위에 (على المكتب). | The position word follows the noun and takes 에: 책상 위에 (on the desk).
 rule | بين الاسم وكلمة الجهة فراغ: 가방 안에، 문 뒤에. | There is a space between the noun and the position word: 가방 안에, 문 뒤에.
@@ -145,7 +145,7 @@ rule | في آخر القائمة تأتي أداة الجملة: 빵하고 우�
 - 소파하고 식탁이 있어요. | توجد أريكة وطاولة طعام. | There is a sofa and a dining table.
 > 저는 언니하고 같이 살아요. | أسكن مع أختي الكبرى. | I live with my older sister.
 > 거실에 소파하고 카펫이 있어요. | في غرفة الجلوس أريكة وسجادة. | There is a sofa and a rug in the living room.
-? 방에 침대___ 책상이 있어요. | 하고 / 를 / 에 | «و» بين اسمين: 하고. | “And” between nouns: 하고.
+? 방에 침대___ 책상이 있어요. | 하고 / 를 / 가 | «و» بين اسمين: 하고. | “And” between nouns: 하고.
 ? 저는 친구___ 같이 공부해요. | 하고 / 를 / 에 | «مع» شخص: 하고. | “With” a person: 하고.
 ? – ___하고 살아요? – 부모님하고 살아요. | 누구 / 뭐 / 얼마 | الجواب أشخاص، فنسأل بـ 누구. | The answer is people, so we ask with 누구.
 ? 저는 ___ 살아요. 우리 가족은 암만에 있어요. | 혼자 / 같이 / 하고 | العائلة بعيدة، فأنا وحدي: 혼자. | My family is far away, so I'm alone: 혼자.
@@ -180,7 +180,7 @@ rule | كلمات كورية كثيرة مبنية من مقاطع لها معن
 rule | إذا عرفت 실 (غرفة) فهمت 교실 و 거실 و 화장실. | Once you know 실 (room), you understand 교실, 거실 and 화장실.
 = 실 | غرفة: 교실، 화장실 | room: 교실, 화장실
 = 문 | باب: 창문، 정문 | door, gate: 창문, 정문
-= 방 | حجرة: 주방، 방문 | chamber: 주방, 방문
+= 방 | حجرة: 주방، 노래방 | chamber: 주방, 노래방
 = 내 | داخل: 실내، 시내 | inside: 실내, 시내
 - 실내 | داخل المبنى | indoors
 - 시내 | وسط المدينة | town centre

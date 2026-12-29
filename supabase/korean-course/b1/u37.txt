@@ -61,18 +61,18 @@ rule | ونختم بكلمة طيبة: 너무 무리하지 마세요. | End with
 @words W2 | الغذاء والعلاج | Food and medical care
 영양 | تغذية | nutrition | 콩은 영양이 풍부한 음식이에요. | البقول غذاء مغذٍّ جدًا. | Beans are full of nutrition. | 🫘
 단백질 | بروتين | protein | 달걀과 생선에는 단백질이 많아요. | في البيض والسمك بروتين كثير. | Eggs and fish contain a lot of protein. | 🥚
-비타민 | فيتامين | vitamin | 겨울에는 과일로 비타민을 먹어요. | آخذ الفيتامين من الفواكه في الشتاء. | In winter I get my vitamins from fruit. | 🍊
+비타민 | فيتامين | vitamin | 귤에는 비타민이 많아서 겨울에 자주 먹어요. | في اليوسفي فيتامين كثير، لذلك آكله كثيرًا في الشتاء. | Tangerines are full of vitamins, so I eat them often in winter. | 🍊
 채식 | أكل النبات من دون لحم | vegetarian diet | 소라 씨는 3년 전부터 채식을 해요. | تتّبع سورا نظامًا نباتيًا منذ ثلاث سنوات. | Sora has been a vegetarian for three years. | 🥗
 식습관 | عادات الأكل | eating habits | 어릴 때부터 좋은 식습관이 중요해요. | عادات الأكل الجيدة مهمة منذ الصغر. | Good eating habits matter from childhood. | 🍽️
 체중 | وزن الجسم | body weight | 병원에서 체중을 재고 혈압도 쟀어요. | قاسوا وزني وضغط دمي في المستشفى. | At the hospital they checked my weight and blood pressure. | 🩺
 건강 검진 | فحص طبي شامل | medical check-up | 아버지는 해마다 건강 검진을 받으세요. | يُجري أبي فحصًا طبيًا شاملًا كل سنة. | My father has a check-up every year. | 🏥
 수술 | عملية جراحية | operation, surgery | 할머니는 지난주에 무릎 수술을 받으셨어요. | أُجريت لجدتي عملية في الركبة الأسبوع الماضي. | Grandmother had knee surgery last week. | 😷
 골고루 | من كل نوع بالتساوي | evenly, a bit of everything | 채소와 고기를 골고루 드세요. | كُل من الخضار واللحم معًا. | Eat a balanced mix of vegetables and meat. | 🥦
-예방해요 | يقي من مرض أو ضرر (예방하다) | prevent (예방하다) | 손을 자주 씻으면 감기를 예방해요. | غسل اليدين كثيرًا يقي من الزكام. | Washing your hands often prevents colds. | 🧼
+예방해요 | يقي من مرض أو ضرر (예방하다) | prevent (예방하다) | 손을 자주 씻어서 감기를 예방해요. | نغسل أيدينا كثيرًا فنقي أنفسنا من الزكام. | We prevent colds by washing our hands often. | 🧼
 치료해요 | يعالج (치료하다) | treat, cure (치료하다) | 이 병원에서는 허리 아픈 사람들을 치료해요. | يعالجون في هذا المستشفى من يشكو من ظهره. | This hospital treats people with back pain. | 🩹
 소화돼요 | يُهضَم (소화되다) | be digested (소화되다) | 죽은 밥보다 빨리 소화돼요. | تُهضم العصيدة أسرع من الأرز. | Porridge is digested faster than rice. | 🥣
 * 급하게 먹으면 잘 {소화되지} 않아요. | الأكل بسرعة لا يُهضم جيدًا. | Food isn't digested well if you eat in a hurry.
-* 이를 잘 닦아서 충치를 {예방할} 수 있어요. | يمكن الوقاية من تسوّس الأسنان بتنظيفها جيدًا. | You can prevent tooth decay by brushing well.
+* 이를 잘 닦으면 충치를 {예방할} 수 있어요. | يمكن الوقاية من تسوّس الأسنان بتنظيفها جيدًا. | You can prevent tooth decay by brushing well.
 * 아이가 채소도 {골고루} 먹으면 좋겠어요. | أتمنى أن يأكل طفلي من كل الأنواع حتى الخضار. | I wish my child would eat everything, vegetables too.
 * {수술}은 잘 끝났으니까 걱정하지 마세요. | انتهت العملية بنجاح فلا تقلق. | The operation went well, so don't worry.
 * 바빠서 {건강 검진}을 아직 못 받았어요. | لم أُجرِ الفحص الطبي بعد لأنني مشغول. | I've been too busy to have my check-up.
@@ -89,7 +89,7 @@ rule | -아야 해요 واجب عام، أما -아야겠어요 فعزم يول�
 - 물을 마셔야겠어요. | عليّ أن أشرب ماء. | I need to drink some water.
 - 운동을 해야겠어요. | عليّ أن أمارس الرياضة. | I really should exercise.
 - 병원에 가 봐야겠어요. | عليّ أن أراجع الطبيب. | I think I should see a doctor.
-- 선생님께 물어봐야겠어요. | سأسأل المعلّم. | I'd better ask the teacher.
+- 친구에게 물어봐야겠어요. | سأسأل صديقي. | I'd better ask a friend.
 > 너무 피곤해서 오늘은 일찍 자야겠어요. | أنا متعب جدًا، فعليّ أن أنام باكرًا اليوم. | I'm so tired. I'd better go to bed early today.
 > 내일부터 매일 30분씩 걸어야겠어요. | عليّ أن أمشي نصف ساعة كل يوم ابتداءً من الغد. | From tomorrow I'm going to walk half an hour a day.
 ? 목이 마르네요. 물을 좀 ___. | 마셔야겠어요 / 마시야겠어요 / 마셨어야겠어요 | «마셔야겠어요 ← 마시다». | «마시다 → 마셔야겠어요».
@@ -148,14 +148,14 @@ rule | يجوز حذف 로: 문을 연 채 나갔어요. | 로 may be dropped: �
 > 너무 피곤해서 옷을 입은 채로 잤어요. | كنت متعبًا جدًا فنمت بثيابي. | I was so tired that I slept with my clothes on.
 > 오마르 씨는 창문을 연 채로 나갔어요. | خرج عمر وترك النافذة مفتوحة. | Omar went out with the window open.
 ? 어젯밤에 안경을 ___ 채로 잤어요. | 쓴 / 쓰는 / 쓸 | الحال التي بقيت: -(으)ㄴ 채로. | The state that stayed: -(으)ㄴ 채로.
-? 한국 집에서는 신발을 신은 ___ 들어가면 안 돼요. | 채로 / 대로 / 김에 | «وهو لابس»: -(으)ㄴ 채로. | “With shoes on”: -(으)ㄴ 채로.
+? 한국 집에서는 신발을 신은 ___ 들어가면 안 돼요. | 채로 / 줄로 / 만큼 | «وهو لابس»: -(으)ㄴ 채로. | “With shoes on”: -(으)ㄴ 채로.
 ? 아이가 텔레비전을 켜 ___ 채로 잠이 들었어요. | 놓은 / 놓고 / 놓을 | تركه مشغّلًا: 켜 놓은 채로. | Left it on: 켜 놓은 채로.
 ? 문을 ___ 채로 나가서 고양이가 도망갔어요. | 연 / 여는 / 열은 | ㄹ تسقط قبل ㄴ: «연 ← 열다». | ㄹ drops before ㄴ: «열다 → 연».
 ? 눈을 감은 ___ 음악을 들었어요. | 채로 / 줄로 / 만큼 | الحال: -(으)ㄴ 채로. | The state: -(으)ㄴ 채로.
 ? 화장을 지우지 않은 채로 ___ 피부에 안 좋아요. | 자면 / 자러 / 자지만 | الشرط ثم النتيجة: -(으)면. | Condition and result: -(으)면.
 
 @lesson R1 | 오래된 카메라 5: 달력 속의 숫자 | الكاميرا القديمة 5: رقم على التقويم | The old camera 5: The calendar
-intro | طردهما حارس المنارة، لكن كريم وجد على الصورة أثر دمعة. تلك الليلة لا يأتيه النوم. | The lighthouse keeper sent them away, but Karim found the mark of a tear on the photo. That night he can't get to sleep.
+intro | طردهما حارس المنارة، لكن كريمًا وجد على الصورة أثر دمعة. تلك الليلة لا يأتيه النوم. | The lighthouse keeper sent them away, but Karim found the mark of a tear on the photo. That night he can't get to sleep.
 sum | في صورة محل الحلاقة تقويم، وعليه: 1984. الصور قديمة أكثر ممّا ظنّا. ماذا لو تكلّم عنها الراديو؟ | In the photo of the barber's shop there is a calendar with the year 1984. The photos are older than they thought. What if the radio spoke about them?
 # 잠이 오지 않는 밤 | ليلة بلا نوم | A sleepless night
 rule | لاحظ الحال الباقية بـ -(으)ㄴ 채로، والعزم بـ -아야겠다. | Notice a state that stays with -(으)ㄴ 채로 and a resolve with -아야겠다.
@@ -163,7 +163,7 @@ rule | لاحظ الحال الباقية بـ -(으)ㄴ 채로، والعزم �
 - 달력 | تقويم | calendar
 - 구석 | زاوية | corner
 - 숫자 | رقم | number, figure
-> 그날 밤 카림은 잠이 오지 않았다. 눈을 감아도 문 씨의 눈물이 자꾸 생각났다. | لم يأتِ كريم النوم تلك الليلة. كلّما أغمض عينيه تذكّر دمعة السيد مون. | Karim couldn't sleep that night. Even with his eyes shut he kept thinking of that tear.
+> 그날 밤 카림은 잠이 오지 않았다. 눈을 감아도 문 씨의 눈물이 자꾸 생각났다. | لم يأتِ النوم إلى كريم تلك الليلة. كلّما أغمض عينيه تذكّر دمعة السيد مون. | Karim couldn't sleep that night. Even with his eyes shut he kept thinking of that tear.
 > 새벽 2시, 그는 잠옷을 입은 채로 가게에 내려가서 불을 켰다. | في الثانية ليلًا نزل بثياب النوم إلى الدكّان وأضاء النور. | At two in the morning he went down to the shop in his pyjamas and put on the light.
 > 카림은 돋보기로 두 번째 사진을 천천히 봤다. 이발소 안에 의자와 거울이 있었다. | تأمّل الصورة الثانية ببطء بعدسة مكبّرة. كان في محل الحلاقة كرسي ومرآة. | He went slowly over the second photo with a magnifying glass: a chair and a mirror.
 > 그리고 벽 구석에 작은 달력이 걸려 있었다. 숫자가 아주 작았지만 읽을 수 있었다. | وفي زاوية الجدار تقويم صغير معلّق. كانت الأرقام صغيرة جدًا لكنها تُقرأ. | And in a corner of the wall hung a small calendar. The figures were tiny but readable.

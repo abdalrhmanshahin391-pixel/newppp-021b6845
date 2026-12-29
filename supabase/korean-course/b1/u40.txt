@@ -100,7 +100,7 @@ rule | لا نخلطه مع -는데 «لكن، والحال أن» الملتص�
 ? 서울에서 부산까지 가는 데 KTX로 세 시간쯤 ___. | 걸려요 / 멀어요 / 빨라요 | المدة مع 걸리다. | Duration goes with 걸리다.
 # 들고 다니기에 좋아요 | مناسب للحمل | It's good for carrying about
 rule | الجذر + 기에 + صفة = مناسب لـ أو غير مناسب: 들고 다니기에 좋아요. | Stem + 기에 + adjective = good (or bad) for doing: 들고 다니기에 좋아요.
-rule | مع كلمات مثل 좋다، 편하다، 적당하다، 불편하다، 이르다: 자기에 일러요. | With words like 좋다, 편하다, 적당하다, 불편하다, 이르다: 자기에 일러요.
+rule | مع كلمات مثل 좋다، 편하다، 적당하다، 불편하다، 이르다: 걷기에 편해요. | With words like 좋다, 편하다, 적당하다, 불편하다, 이르다: 걷기에 편해요.
 rule | نضيف 는 للمقارنة: 혼자 살기에는 넓어요 = واسع على من يسكن وحده. | Add 는 to compare: 혼자 살기에는 넓어요 = big for someone living alone.
 - 산책하기에 좋은 날씨 | طقس مناسب للمشي | good weather for a walk
 - 신기에 편해요. | مريح عند اللبس (حذاء). | They're comfortable to wear.
@@ -143,14 +143,14 @@ rule | مع الاسم: 어른이어야 해요 = يجب أن يكون بالغً
 - 충전해야만 쓸 수 있어요. | لا يُستعمل إلا بعد الشحن. | You can use it only when it's charged.
 - 먹어 봐야 알아요. | لا تعرف حتى تذوق. | You won't know until you taste it.
 - 직접 가야만 해요. | لا بدّ أن تذهب بنفسك. | You have to go in person.
-- 예약해야만 들어가요. | لا دخول إلا بالحجز. | You get in only with a booking.
+- 예약해야만 들어갈 수 있어요. | لا دخول إلا بالحجز. | You can get in only with a booking.
 - 학생이어야만 할인돼요. | الخصم للطلاب فقط. | The discount is only for students.
 > 비밀번호를 눌러야만 이 문이 열려요. | لا يُفتح هذا الباب إلا بكلمة السر. | This door opens only if you enter the code.
 > 부품이 도착해야만 카메라를 고칠 수 있어요. | لا يمكن تصليح الكاميرا إلا حين تصل القطعة. | The camera can be repaired only when the part arrives.
 ? 표가 ___ 들어갈 수 있어요. 표가 없으면 못 들어가요. | 있어야만 / 있지만 / 있어도 | شرط وحيد: -아야만/어야만. | The only condition: -아야만/어야만.
 ? 전원을 끄고 플러그를 ___ 안전해요. | 뽑아야만 / 뽑어야만 / 뽑야만 | 뽑아요 بلا 요 + 야만. | 뽑아요 without 요 + 야만.
 ? 이 카드는 이 학교 학생___ 만들 수 있어요. | 이어야만 / 여야만 / 어야만 | اسم بعد حرف ساكن: 이어야만. | A noun after a consonant: 이어야만.
-? “예약해야만 들어가요.” 예약하지 않으면 ___. | 못 들어가요 / 들어가요 / 할인돼요 | لا دخول بلا حجز. | No booking, no entry.
+? “예약해야만 들어갈 수 있어요.” 예약하지 않으면 ___. | 못 들어가요 / 들어갈 수 있어요 / 할인돼요 | لا دخول بلا حجز. | No booking, no entry.
 ? 이 옷은 입어 ___ 크기를 알 수 있어요. | 봐야 / 보지만 / 보거나 | لا نعرف حتى نجرّب: -아야/어야 알다. | We won't know until we try: -아야/어야 알다.
 ? 건전지를 바꿔도 안 돼요. 새 부품을 ___ 작동할 것 같아요. | 넣어야만 / 넣으러 / 넣다가 | الشرط الوحيد ليعمل: -어야만. | The only thing that will make it work: -어야만.
 
@@ -165,10 +165,10 @@ rule | ابحث في النص عن -(으)려면 و -는 데 و -아야만. | Loo
 - 쪽지 | ورقة صغيرة عليها كلام | note, slip of paper
 > 카림은 가게 문을 닫고 카메라를 책상 위에 놓았다. 카메라를 알려면 속을 봐야만 했다. | أغلق كريم الدكّان ووضع الكاميرا على الطاولة. لكي يعرفها لا بدّ أن يرى داخلها. | Karim closed the shop and set the camera on his desk. To know it he had to see inside.
 > 창문 쪽으로 돌리자 노출계의 바늘이 움직였다. 40년이 넘은 기계인데 아직 작동했다. | أدارها نحو النافذة فتحرّك مؤشّر الضوء. عمرها أكثر من أربعين سنة وما زالت تعمل! | Turned to the window, the needle moved. Over forty years old, and it still worked!
-> 노출계는 빛의 양을 재는 데 쓰는 부품이다. 그런데 뚜껑이 조금 떠 있었다. | مقياس الضوء قطعة تُستعمل لقياس كمية الضوء. لكن غطاءه كان مرفوعًا قليلًا. | The meter is a part used for measuring light. But its cover stood up a little.
+> 노출계는 빛의 양을 재는 데 쓰는 부품이다. 그런데 뚜껑이 조금 들려 있었다. | مقياس الضوء قطعة تُستعمل لقياس كمية الضوء. لكن غطاءه كان مرفوعًا قليلًا. | The meter is a part used for measuring light. But its cover was slightly raised.
 > 뚜껑을 여는 데 30분이 걸렸다. 그 안에 접은 종이가 한 장 있었다. | استغرق فتح الغطاء نصف ساعة. وفي داخله ورقة مطوية. | It took him half an hour to open the cover. Inside was a folded piece of paper.
 > 종이는 반으로 찢어져 있었다. 남은 글은 짧았다. “다섯 번째 사진은….” | كانت الورقة ممزّقة نصفين، وما بقي من الكتابة قصير: «الصورة الخامسة…». | The paper had been torn in half. What was left was short: “The fifth photo is…”
-> 소라가 글씨를 보고 말했다. “예쁜 글씨네요. 이 마을에서 배웠다면 선생님이 기억하실 거예요.” | نظرت سورا إلى الخط: «خط جميل. إن كانت تعلّمت في هذه البلدة فسيتذكّرها معلّمها». | “Lovely handwriting,” said Sora. “If she went to school here, her teacher will remember.”
+> 소라가 글씨를 보고 말했다. “예쁜 글씨네요. 이 마을에서 학교를 다녔다면 선생님이 기억하실 거예요.” | نظرت سورا إلى الخط: «خط جميل. إن كانت تعلّمت في هذه البلدة فسيتذكّرها معلّمها». | “Lovely handwriting,” said Sora. “If she went to school here, her teacher will remember.”
 ? 카림은 카메라를 ___ 쪽으로 돌렸다. | 창문 / 바다 / 거울 | في النص: 창문 쪽으로 돌리자. | In the text: 창문 쪽으로 돌리자.
 ? 카메라의 노출계는 ___. | 아직 작동했다 / 고장 나 있었다 / 없어졌다 | في النص: 아직 작동했다. | In the text: 아직 작동했다.
 ? 노출계는 ___ 데 쓴다. | 빛의 양을 재는 / 소리를 듣는 / 시간을 보는 | في النص: 빛의 양을 재는 데 쓰는 부품. | In the text: 빛의 양을 재는 데 쓰는 부품.

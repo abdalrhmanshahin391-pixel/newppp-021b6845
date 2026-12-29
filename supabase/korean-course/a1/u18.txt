@@ -65,7 +65,7 @@ rule | نختم بجملة مهذّبة ثابتة: 잘 부탁드립니다. | We
 뜻 | معنى | meaning | 이 말은 뜻이 뭐예요? | ما معنى هذه الكلمة؟ | What does this word mean? | 💡
 문장 | جملة | sentence | 짧은 문장을 써요. | أكتب جملة قصيرة. | I write a short sentence. | ✍️
 질문 | سؤال | question | 선생님, 질문이 있어요. | عندي سؤال يا أستاذ. | Teacher, I have a question. | 🙋
-실수 | خطأ غير مقصود | mistake | 실수는 괜찮아요. | الخطأ لا بأس به. | Mistakes are all right. | 🙈
+실수 | خطأ غير مقصود | mistake | 실수를 해도 괜찮아요. | لا بأس إن أخطأت. | It's all right to make mistakes. | 🙈
 시험 | امتحان | exam, test | 내일 한국어 시험이 있어요. | عندي امتحان كورية غدًا. | I have a Korean test tomorrow. | 📝
 연습해요 | يتدرّب (연습하다) | practise (연습하다) | 친구하고 한국어를 연습해요. | أتدرّب على الكورية مع صديقي. | I practise Korean with my friend. | 🔁
 외워요 | يحفظ (외우다) | learn by heart (외우다) | 아침마다 단어를 외워요. | أحفظ الكلمات كل صباح. | I learn words by heart every morning. | 🧠
@@ -103,14 +103,14 @@ rule | نبني على كلام غيرنا بـ 그러면 (إذن): 바빠요? �
 - 작아요. 하지만 예뻐요. | صغير، لكنه جميل. | It's small but pretty.
 - 그런데 지금 몇 시예요? | بالمناسبة، كم الساعة الآن؟ | By the way, what time is it?
 - 그러면 같이 가요. | إذن لنذهب معًا. | Then let's go together.
-- 왜냐하면 바빠서요. | لأنني مشغول. | Because I'm busy.
+- 비싸지만 좋아요. | غالٍ، لكنه جيد. | It's expensive, but it's good.
 > 제 방은 작아요. 하지만 깨끗해요. | غرفتي صغيرة، لكنها نظيفة. | My room is small but clean.
 > 그런데 유진 씨는 어디에 살아요? | بالمناسبة، أين تسكن يوجين؟ | By the way, where does Yujin live?
 ? 이 식당은 비싸요. ___ 저는 자주 가요. | 하지만 / 그래서 / 그러면 | غالٍ، ومع ذلك أذهب إليه: 하지만. | It's dear, and I go all the same: 하지만.
 ? – 저는 민수예요. – 반가워요. ___ 몇 살이에요? | 그런데 / 물론 / 하지만 | سؤال جديد: 그런데. | A new question: 그런데.
 ? – 오늘은 시간이 없어요. – ___ 내일 만나요. | 그러면 / 특히 / 왜 | نبني على كلامه: إذن. | We build on what was said: then.
 ? 한국어는 어려워요. 하지만 ___. | 재미있어요 / 안 쉬워요 / 너무 힘들어요 | بعد 하지만 يأتي العكس. | After 하지만 comes the opposite side.
-? 저는 고기를 안 먹어요. ___ 비빔밥에 고기를 빼 주세요. | 그래서 / 하지만 / 왜 | السبب ثم الطلب: 그래서. | The reason, then the request: 그래서.
+? 저는 고기를 안 먹어요. ___ 야채 비빔밥을 주문했어요. | 그래서 / 하지만 / 왜 | السبب ثم النتيجة: 그래서. | The reason, then the result: 그래서.
 ? 방이 작아요. 그런데 ___. | 아주 깨끗해요 / 안 커요 / 아주 좁아요 | عكس العيب ميزة: نظيفة. | Against a weak point stands a good one: clean.
 
 @lesson G2 | 어제·오늘·내일 | أمس واليوم وغدًا | Yesterday, today, tomorrow

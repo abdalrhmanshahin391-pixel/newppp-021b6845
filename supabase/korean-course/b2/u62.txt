@@ -1,0 +1,215 @@
+@unit 62 | العلاقات والتواصل | Relationships and communication
+
+@words W1 | نفهم بعضنا أو لا نفهم | Understanding each other, or not
+의사소통 | تواصل بين الناس | communication | 외국어를 못해도 의사소통은 할 수 있어요. | نستطيع التواصل حتى إن لم نُجد اللغة. | You can communicate even if you don't speak the language well. | 💬
+말투 | طريقة الكلام ونبرته | way of speaking, tone | 그 사람은 말투가 부드러워요. | نبرة كلام ذلك الشخص لطيفة. | That person has a gentle way of speaking. | 🗣️
+표정 | تعبير الوجه | facial expression | 표정을 보니까 기분이 좋은 것 같네요. | يبدو من وجهك أنك مسرور. | From your face you seem to be in a good mood. | 😊
+몸짓 | إيماءة، حركة الجسم | gesture | 말이 안 통해서 몸짓으로 길을 물었어요. | لم نتفاهم بالكلام فسألت عن الطريق بالإشارة. | We had no common language, so I asked the way with gestures. | 🙌
+침묵 | صمت | silence | 회의실에 긴 침묵이 흘렀어요. | ساد قاعة الاجتماع صمت طويل. | A long silence filled the meeting room. | 🤐
+눈치 | فطنة لقراءة الموقف | sense of the mood, tact | 하준 씨는 눈치가 빨라서 금방 알아챘어요. | هاجون سريع الفطنة فأدرك الأمر فورًا. | Hajun is quick to sense things and noticed at once. | 👀
+진심 | صدق المشاعر | sincerity, true feelings | 제 사과는 진심이에요. | اعتذاري من القلب. | My apology is sincere. | ❤️
+말실수 | زلّة لسان | slip of the tongue | 어제 선배 앞에서 말실수를 했어요. | زلّ لساني أمس أمام زميل أقدم مني. | Yesterday I said the wrong thing in front of a senior colleague. | 🙊
+핑계 | عذر، حجّة | excuse | 늦을 때마다 똑같은 핑계를 대요. | كلما تأخّر جاء بالحجّة نفسها. | They give the same excuse every time they're late. | 🙄
+경청해요 | يُصغي باهتمام (경청하다) | listen attentively (경청하다) | 좋은 의사는 환자의 이야기를 경청해요. | الطبيب الجيد يُصغي إلى كلام المريض باهتمام. | A good doctor listens attentively to patients. | 👂
+털어놔요 | يبوح بما في قلبه (털어놓다) | open up, confide (털어놓다) | 저는 언니에게만 고민을 털어놔요. | لا أبوح بهمومي إلا لأختي الكبرى. | I confide my worries only to my older sister. | 🫂
+통해요 | يتفاهم، تلتقي القلوب (통하다) | get through, be on the same wavelength (통하다) | 우리는 말하지 않아도 마음이 통해요. | نتفاهم بالقلب حتى من غير كلام. | We understand each other even without words. | 🔗
+* 전화로는 {표정}을 볼 수 없어서 답답해요. | يضايقني أنني لا أرى تعابير الوجه في الهاتف. | It's frustrating not to see faces on the phone.
+* 같은 말도 {말투}에 따라 다르게 들려요. | يختلف وقع الكلام نفسه باختلاف النبرة. | The same words sound different depending on the tone.
+* 친구가 오랫동안 숨긴 비밀을 {털어놨어요}. | باح لي صديقي بسرّ أخفاه طويلًا. | My friend confided a secret kept for a long time.
+* {핑계}를 대지 말고 솔직하게 말해 주세요. | لا تأتِ بحجج، بل قل لي الحقيقة. | Don't make excuses; please tell me honestly.
+* 부부 사이에는 솔직한 {의사소통}이 중요해요. | التواصل الصريح مهمّ بين الزوجين. | Honest communication matters between husband and wife.
+* 상대방의 말을 끝까지 {경청하는} 것이 예의예요. | من الأدب أن نُصغي إلى كلام الآخر حتى نهايته. | It's polite to listen to the other person to the end.
+
+@lesson S1 | 오해 풀기 | نحلّ سوء الفهم | Clearing up a misunderstanding
+intro | صديقك متضايق من كلمة لم تقصدها. نتعلّم أن نسأل أولًا ما الذي جرحه، ثم نوضّح قصدنا ونعتذر، من غير أن نلومه على سوء الفهم. | A friend is hurt by something you didn't mean. We learn to ask first what went wrong, then to explain what we meant and say sorry, without blaming them for misunderstanding.
+sum | نسأل: 혹시 제가 뭐 잘못했어요? ونوضّح: 그런 뜻이 아니었어요. ونعتذر: 오해하게 해서 미안해요. | Ask: 혹시 제가 뭐 잘못했어요? Explain: 그런 뜻이 아니었어요. Say sorry: 오해하게 해서 미안해요.
+# 그런 뜻이 아니었어요 | لم أقصد ذلك | That's not what I meant
+rule | نفتح الموضوع بسؤال لطيف: 혹시 제가 뭐 잘못했어요? | Open with a gentle question: 혹시 제가 뭐 잘못했어요?
+rule | نوضّح القصد: 그런 뜻이 아니었어요. 제 말은 …는 뜻이었어요. | Explain what you meant: 그런 뜻이 아니었어요. 제 말은 …는 뜻이었어요.
+rule | الاعتذار الجيد يحمل المسؤولية: 오해하게 해서 미안해요، لا «أنت أسأت الفهم». | A good apology takes the blame: 오해하게 해서 미안해요, not “you misunderstood”.
+- 혹시 제가 뭐 잘못했어요? | هل أخطأتُ في شيء؟ | Did I do something wrong?
+- 그런 뜻이 아니었어요. | لم أقصد ذلك. | That's not what I meant.
+- 제 말은 | ما قصدته هو | what I mean is
+- 오해하게 해서 미안해요. | آسف لأنني جعلتك تسيء فهمي. | I'm sorry I gave you the wrong idea.
+> 제 말은 천천히 해도 된다는 뜻이었어요. | قصدت أنه يمكنك أن تعمل على مهلك. | What I meant was that you can take your time.
+> 제가 말을 잘못해서 오해하게 했네요. | أسأت التعبير فجعلتك تسيء فهمي. | I put it badly and gave you the wrong idea.
+? 기분 나빴어요? 미안해요. 그런 ___이 아니었어요. | 뜻 / 핑계 / 표정 | القصد: 그런 뜻이 아니다. | The meaning: 그런 뜻이 아니다.
+? ___ 제가 뭐 잘못했어요? 아까부터 말이 없어서요. | 혹시 / 역시 / 결국 | نسأل بحذر: 혹시 (هل يا تُرى). | Asking carefully: 혹시 (by any chance).
+? 제 말은 힘들면 쉬어도 된다___ 뜻이었어요. | 는 / 고 / 면 | نشرح المعنى: -다는 뜻. | Explaining the meaning: -다는 뜻.
+? 말을 짧게 해서 ___ 해서 미안해요. | 오해하게 / 오해해서 / 오해하러 | جعلتُك تسيء الفهم: -게 하다. | I made you misunderstand: -게 하다.
+? “살이 빠졌네요”라고 했는데 친구가 아픈 줄 알고 걱정했어요. 그래서 “___”라고 설명했어요. | 건강해 보인다는 뜻이었어요 / 오해는 네 잘못이야 / 몰라도 돼 | نوضّح قصدنا بلا لوم. | Explain what you meant, without blame.
+? 좋은 사과는 “___”이다. | 제가 말을 잘못했어요. 미안해요 / 네가 잘못 들었잖아 / 뭘 그런 걸로 그래 | الاعتذار الجيد يحمل المسؤولية. | A good apology takes responsibility.
+# 솔직하게 말해 줘서 고마워요 | شكرًا لصراحتك | Thanks for being honest
+rule | نقول شعورنا بلا اتهام: 저는 …(으)ㄹ 때 속상했어요. | Say how you felt without accusing: 저는 …(으)ㄹ 때 속상했어요.
+rule | ونشكر الصراحة: 솔직하게 말해 줘서 고마워요. | And thank the other for honesty: 솔직하게 말해 줘서 고마워요.
+rule | ونغلق الموضوع: 이제 다 풀렸어요 = لم يبقَ في القلب شيء. | And close the matter: 이제 다 풀렸어요 = there are no hard feelings left.
+- 솔직하게 말해 줘서 고마워요. | شكرًا لأنك صارحتني. | Thank you for telling me honestly.
+- 이제 다 풀렸어요. | لم يبقَ في قلبي شيء. | No hard feelings any more.
+- 제가 예민했나 봐요. | يبدو أنني كنت حسّاسًا. | I suppose I was oversensitive.
+- 앞으로는 바로 말해 주세요. | أخبرني فورًا في المرة القادمة. | Next time please tell me right away.
+> 약속을 잊었을 때 조금 속상했어요. | تضايقت قليلًا حين نسيت موعدنا. | I was a little hurt when you forgot our plans.
+> 서운한 일이 있으면 바로 말해 주세요. | إن ضايقك شيء فأخبرني فورًا. | If something hurts you, please tell me straight away.
+? 이제 기분이 괜찮아요. 오해가 다 ___. | 풀렸어요 / 걸렸어요 / 막혔어요 | زال سوء الفهم: 오해가 풀리다. | The misunderstanding is gone: 오해가 풀리다.
+? 저한테 솔직하게 말해 ___ 고마워요. | 줘서 / 주면 / 주려고 | سبب الشكر: -아/어 줘서 고맙다. | The reason for thanks: -아/어 줘서 고맙다.
+? 별일 아닌데 화를 냈어요. 제가 좀 예민했___. | 나 봐요 / 을게요 / 지 마세요 | نخمّن عن أنفسنا: -았나 보다. | A guess about oneself: -았나 보다.
+? 저는 친구들이 저만 빼고 만났을 ___ 속상했어요. | 때 / 수 / 줄 | نقول متى تضايقنا: -았을 때. | Saying when it hurt: -았을 때.
+? 아까 큰 소리를 내서 미안해요. ___는 조용히 말할게요. | 앞으로 / 아까 / 어제 | نعد بشأن المستقبل: 앞으로. | A promise for the future: 앞으로.
+? 상대를 탓하지 않는 말은 “___”이다. | 저는 그 말이 조금 서운했어요 / 너는 항상 그래 / 다 너 때문이야 | نتكلم عن شعورنا نحن. | We speak of our own feelings.
+
+@words W2 | تعابير الجسم | Idioms of the body
+발이 넓어요 | يعرف ناسًا كثيرين (발이 넓다) | know a lot of people (발이 넓다) | 오마르 씨는 학교에서 발이 넓어요. | عمر يعرف كثيرين في الجامعة. | Omar knows a lot of people at university. | 🦶
+손이 커요 | كريم، يُعدّ كميات كبيرة (손이 크다) | be generous, make a lot (손이 크다) | 소라 씨는 음식을 할 때 손이 커요. | سورا كريمة اليد حين تطبخ. | Sora always cooks far too much. | 🍲
+입이 무거워요 | يكتم السرّ (입이 무겁다) | keep secrets well (입이 무겁다) | 걱정하지 마세요. 사라 씨는 입이 무거워요. | لا تقلق، سارة تكتم السرّ. | Don't worry. Sara can keep a secret. | 🔒
+입이 가벼워요 | يفشي الأسرار (입이 가볍다) | be a blabbermouth (입이 가볍다) | 동생은 입이 가벼워요. | أخي الصغير لا يكتم سرًّا. | My little brother can't keep a secret. | 📢
+입이 짧아요 | قليل الأكل، صعب الإرضاء في الطعام (입이 짧다) | be a picky eater (입이 짧다) | 막내는 어릴 때부터 입이 짧아요. | أصغرنا لا يعجبه طعام منذ صغره. | Our youngest has been a picky eater since childhood. | 🥄
+귀가 얇아요 | يصدّق كل ما يسمع (귀가 얇다) | be easily persuaded (귀가 얇다) | 저는 귀가 얇아요. | أنا سهل الإقناع. | I'm easily talked into things. | 🛒
+귀를 기울여요 | يُصغي (귀를 기울이다) | lend an ear, listen closely (귀를 기울이다) | 아이들이 할아버지의 옛날이야기에 귀를 기울여요. | يُصغي الأولاد إلى حكايات جدّهم القديمة. | The children listen closely to Grandfather's old tales. | 🎧
+눈이 높아요 | معاييره عالية (눈이 높다) | have high standards (눈이 높다) | 언니는 가구를 고를 때 눈이 높아요. | أختي صعبة الإرضاء حين تختار الأثاث. | My sister has high standards when choosing furniture. | 🧐
+눈에 띄어요 | يلفت النظر، يبرز (눈에 띄다) | stand out, be noticeable (눈에 띄다) | 노란 간판은 멀리서도 눈에 띄어요. | اللافتة الصفراء تلفت النظر من بعيد. | The yellow sign stands out even from far away. | 🟡
+눈앞이 캄캄해요 | تسودّ الدنيا في عينيه (눈앞이 캄캄하다) | feel hopeless, not know what to do (눈앞이 캄캄하다) | 지갑도 전화도 없어서 눈앞이 캄캄해요. | لا محفظة ولا هاتف، اسودّت الدنيا في عيني. | No wallet, no phone: I have no idea what to do. | 🌑
+어깨가 무거워요 | يحسّ بثقل المسؤولية (어깨가 무겁다) | feel the weight of duty (어깨가 무겁다) | 팀장이 되니까 어깨가 무거워요. | صرت رئيس الفريق وأحسّ بثقل المسؤولية. | Now that I'm team leader, I feel the responsibility. | 🏋️
+머리를 맞대요 | يتشاورون معًا (머리를 맞대다) | put their heads together (머리를 맞대다) | 문제가 생기면 다 같이 머리를 맞대요. | إذا ظهرت مشكلة تشاورنا جميعًا. | When there's a problem, we all put our heads together. | 🧩
+* 민수는 {입이 무거워서} 비밀을 말해도 돼요. | يمكنك أن تخبر مينسو بالسرّ لأنه كتوم. | You can tell Minsu a secret, because he won't repeat it.
+* 어머니가 {손이 크셔서} 반찬이 늘 남아요. | أمي كريمة اليد فتبقى أطباق كل مرة. | My mother makes so much that there are always side dishes left.
+* {귀가 얇아서} 필요 없는 물건을 자주 사요. | أصدّق كل ما أسمع فأشتري ما لا أحتاج إليه. | I'm easily persuaded, so I often buy things I don't need.
+* 다섯 사람이 {머리를 맞대고} 방법을 찾았어요. | تشاور خمسة أشخاص حتى وجدوا حلًّا. | Five people put their heads together and found a way.
+* 키가 커서 어디서나 {눈에 띄네요}. | طولك يلفت النظر في كل مكان. | You're so tall that you stand out everywhere.
+* 주민들의 목소리에 {귀를 기울여} 주세요. | أصغوا إلى صوت السكان من فضلكم. | Please listen to the voices of the residents.
+
+@lesson G1 | -(으)ㄴ/는 척하다·-(으)려던 참이다 | يتظاهر، وكنتُ على وشك | Pretending; just about to
+intro | كم مرة تظاهرنا بأننا فهمنا؟ وكم مرة قلنا «كنت سأتصل بك الآن»؟ هاتان العبارتان من صميم الحديث بين الناس. | How often do we pretend to understand? And how often do we say “I was just about to call you”? Both phrases belong to the heart of everyday talk.
+sum | يتظاهر: 아는 척해요. كنت على وشك: 전화하려던 참이었어요. | Pretending: 아는 척해요. On the point of: 전화하려던 참이었어요.
+# 아는 척하지 마세요 | لا تتظاهر بأنك تعرف | Don't pretend to know
+rule | -는 척하다 = يتظاهر بأنه يفعل، والحقيقة غير ذلك: 자는 척해요. | -는 척하다 = pretend to, while the truth is otherwise: 자는 척해요.
+rule | فعل ماضٍ أو صفة + -(으)ㄴ 척: 들은 척، 바쁜 척. اسم + 인 척: 학생인 척. | Past verb or adjective + -(으)ㄴ 척: 들은 척, 바쁜 척. Noun + 인 척: 학생인 척.
+rule | 못 들은 척하다 = يتظاهر بأنه لم يسمع. | 못 들은 척하다 = pretend not to have heard.
+- 자는 척해요. | يتظاهر بالنوم. | They're pretending to be asleep.
+- 바쁜 척했어요. | تظاهر بأنه مشغول. | They pretended to be busy.
+- 못 들은 척했어요. | تظاهر بأنه لم يسمع. | They pretended not to have heard.
+- 괜찮은 척하지 마세요. | لا تتظاهر بأنك بخير. | Don't pretend you're all right.
+- 손님인 척했어요. | تظاهر بأنه زبون. | They pretended to be a customer.
+> 아이가 눈을 감고 자는 척해요. | يغمض الطفل عينيه ويتظاهر بالنوم. | The child shuts their eyes and pretends to sleep.
+> 힘들 때 괜찮은 척하지 마세요. | لا تتظاهر بأنك بخير حين تتعب. | Don't pretend to be fine when things are hard.
+? 사실은 하나도 몰랐지만 ___ 척했어요. | 아는 / 알은 / 알고 | الفعل في الحاضر + 는 척: 아는 척. | Present verb + 는 척: 아는 척.
+? 일하기 싫어서 ___ 척했어요. | 바쁜 / 바쁘는 / 바빠 | صفة + -(으)ㄴ 척: 바쁜 척. | Adjective + -(으)ㄴ 척: 바쁜 척.
+? 제가 불렀는데 동생이 못 ___ 척하고 갔어요. | 들은 / 듣을 / 들어 | ماضٍ: 들은 척. | Past: 들은 척.
+? 선물이 마음에 안 들었지만 ___ 척했어요. | 좋아하는 / 실망하는 / 화난 | نُظهر عكس الحقيقة. | We show the opposite of the truth.
+? 어릴 때 전화를 받으면 제가 어른___ 척했어요. | 인 / 은 / 을 | اسم + 인 척. | Noun + 인 척.
+? 친구가 “괜찮아”라고 했지만 사실은 울고 있었다. 친구는 괜찮은 ___. | 척했다 / 적이 있다 / 참이었다 | يتظاهر: 척하다. | Pretending: 척하다.
+# 전화하려던 참이었어요 | كنت على وشك أن أتصل | I was just about to call
+rule | -(으)려던 참이다 = كنت على وشك أن أفعل، في هذه اللحظة تمامًا. | -(으)려던 참이다 = to be just about to do something, at that very moment.
+rule | كثيرًا ما تأتي مع 마침، 안 그래도، 지금 막. | It often comes with 마침, 안 그래도 or 지금 막.
+rule | 안 그래도 = حتى من غير أن تقول ذلك، كنت سأفعل. | 안 그래도 = I was going to anyway, even without your saying so.
+- 지금 막 나가려던 참이에요. | أنا خارج الآن تمامًا. | I'm just about to leave.
+- 안 그래도 | كنت سأفعل ذلك من نفسي | I was going to anyway
+- 마침 전화하려던 참이었어요. | كنت سأتصل بك في هذه اللحظة. | I was just about to call you.
+- 저도 그 말을 하려던 참이었어요. | كنت سأقول الشيء نفسه. | I was just about to say the same.
+> 안 그래도 지금 전화하려던 참이었어요. | كنت على وشك أن أتصل بك الآن. | I was just about to call you anyway.
+> 우리도 막 점심을 먹으려던 참이에요. | نحن أيضًا على وشك أن نتغدّى. | We're just about to have lunch too.
+? – 왜 아직 안 왔어요? – 지금 막 ___ 참이에요. | 나가려던 / 나가는데 / 나갔다가 | على وشك الخروج: -(으)려던 참. | On the point of leaving: -(으)려던 참.
+? – 창문 좀 닫아 주세요. – 안 그래도 닫으려던 ___. | 참이었어요 / 척했어요 / 적이 없어요 | كنت على وشك: 참이다. | I was about to: 참이다.
+? – 커피 마실래요? – 네, ___ 저도 마시려던 참이었어요. | 안 그래도 / 하마터면 / 반대로 | كنت سأفعل ذلك أصلًا: 안 그래도. | I was going to anyway: 안 그래도.
+? 저녁을 ___ 참인데 같이 드실래요? | 먹으려던 / 먹려던 / 먹은 | بعد حرف ساكن: 먹으려던. | After a consonant: 먹으려던.
+? 다음 중 바로 지금 하려고 하는 일은 “___”이다. | 막 자려던 참이에요 / 벌써 잤어요 / 언젠가 잘 거예요 | -(으)려던 참 = هذه اللحظة. | -(으)려던 참 = this very moment.
+? 길을 ___ 참에 신호등이 빨간색으로 바뀌었어요. | 건너려던 / 건너는 척 / 건넜던 적 | كنت على وشك العبور: 건너려던 참. | About to cross: 건너려던 참.
+
+@lesson G2 | 눈·손·발·입 | العين واليد والقدم والفم | Eyes, hands, feet, mouths
+intro | نقول في العربية «رفع يده عن الأمر» و«على أحرّ من الجمر». للكورية صور مثلها، كثير منها من الجسم. نتعلّم أشهرها. | English says “to have your hands full” and “to be on the edge of your seat”. Korean paints many of its pictures with the body too. Here are the best known.
+sum | انتظار طويل: 눈이 빠지게. حماسة: 손에 땀을 쥐다. مساعدة بلا تردّد: 발 벗고 나서다. | A long wait: 눈이 빠지게. Suspense: 손에 땀을 쥐다. Eager help: 발 벗고 나서다.
+# 눈과 손 | العين واليد | Eyes and hands
+rule | 눈이 빠지게 기다리다 = ينتظر على أحرّ من الجمر (حرفيًا: حتى تسقط عيناه). | 눈이 빠지게 기다리다 = wait impatiently (literally: till one's eyes fall out).
+rule | 눈코 뜰 새 없다 = مشغول جدًا، لا وقت حتى لفتح العين. | 눈코 뜰 새 없다 = be too busy even to open one's eyes.
+rule | 손발이 맞다 = يعملان معًا بانسجام. 손을 떼다 = يترك العمل. | 손발이 맞다 = work well together. 손을 떼다 = give something up, pull out.
+- 눈이 빠지게 기다리다 | ينتظر على أحرّ من الجمر | to wait impatiently
+- 눈코 뜰 새 없다 | مشغول إلى أبعد حدّ | to be rushed off one's feet
+- 손에 땀을 쥐다 | يحبس أنفاسه حماسةً | to be on the edge of one's seat
+- 손발이 맞다 | ينسجم في العمل مع غيره | to work well together
+- 손을 떼다 | يرفع يده عن الأمر | to pull out of something
+> 요즘 졸업 준비로 눈코 뜰 새 없이 바빠요. | أنا مشغول جدًا هذه الأيام بالاستعداد للتخرّج. | I'm rushed off my feet these days preparing for graduation.
+> 두 사람은 손발이 잘 맞아서 일이 빨라요. | ينسجم الاثنان في العمل فينجزان بسرعة. | The two work so well together that things go fast.
+? 합격 소식을 눈이 ___ 기다리고 있어요. | 빠지게 / 높게 / 가볍게 | ينتظر بلهفة: 눈이 빠지게. | Waiting impatiently: 눈이 빠지게.
+? 손님이 너무 많아서 눈코 뜰 ___가 없어요. | 새 / 눈치 / 핑계 | العبارة: 눈코 뜰 새 없다. | The phrase: 눈코 뜰 새 없다.
+? 결승전이 마지막까지 손에 ___을 쥐게 했어요. | 땀 / 물 / 힘 | حبس الأنفاس: 손에 땀을 쥐다. | Suspense: 손에 땀을 쥐다.
+? 우리는 ___이 잘 맞아서 한 시간 만에 청소를 끝냈어요. | 손발 / 눈코 / 입맛 | انسجام في العمل: 손발이 맞다. | Good teamwork: 손발이 맞다.
+? 건강이 나빠져서 그 사업에서 손을 ___. | 뗐어요 / 흔들었어요 / 들었어요 | ترك العمل: 손을 떼다. | Pulling out: 손을 떼다.
+? “눈이 빠지게 기다린다”는 ___는 뜻이다. | 아주 오래 간절히 기다린다 / 눈이 아프다 / 기다리기 싫다 | صورة للانتظار الطويل. | A picture of a long, eager wait.
+# 발과 입 | القدم والفم | Feet and mouths
+rule | 발 벗고 나서다 = يهبّ للمساعدة (حرفيًا: يخلع حذاءه ويتقدّم). | 발 벗고 나서다 = roll up one's sleeves to help (literally: step out barefoot).
+rule | 발을 끊다 = لم يعد يزور مكانًا. 발이 묶이다 = عَلِق ولم يستطع المغادرة. | 발을 끊다 = stop going to a place. 발이 묶이다 = be stranded.
+rule | 입을 모으다 = يقولون كلهم الشيء نفسه. 입에 맞다 = يناسب ذوقه في الطعام. | 입을 모으다 = all say the same. 입에 맞다 = suit one's taste in food.
+- 발 벗고 나서다 | يهبّ للمساعدة | to go all out to help
+- 발을 끊다 | يكفّ عن زيارة مكان | to stop going somewhere
+- 발이 묶이다 | يَعلَق ولا يستطيع السفر | to be stranded
+- 입을 모으다 | يُجمعون على قول واحد | to say with one voice
+- 입에 맞다 | يعجبه الطعام | to suit one's taste
+> 폭설로 관광객들의 발이 묶였어요. | عَلِق السياح بسبب الثلج الكثيف. | Heavy snow left the tourists stranded.
+> 한국 음식이 입에 잘 맞아요? | هل يعجبك الطعام الكوري؟ | Is Korean food to your taste?
+? 이웃에 어려운 일이 생기면 할머니는 발 ___ 나서신다. | 벗고 / 묶고 / 씻고 | يهبّ للمساعدة: 발 벗고 나서다. | Going all out to help: 발 벗고 나서다.
+? 비행기가 취소돼서 공항에 ___이 묶였어요. | 발 / 입 / 귀 | عَلِق: 발이 묶이다. | Stranded: 발이 묶이다.
+? 전문가들은 입을 ___ 운동이 중요하다고 말한다. | 모아 / 닦아 / 벌려 | كلهم يقولون الشيء نفسه: 입을 모으다. | They all say the same: 입을 모으다.
+? 반찬이 입에 ___ 밥을 두 그릇이나 먹었어요. | 맞아서 / 무거워서 / 짧아서 | أعجبه الطعام: 입에 맞다. | The food suited them: 입에 맞다.
+? 그 식당은 맛이 변해서 손님들이 발을 ___. | 끊었다 / 넓혔다 / 벗었다 | لم يعودوا يأتون: 발을 끊다. | They stopped coming: 발을 끊다.
+? “발 벗고 나선다”는 ___는 뜻이다. | 적극적으로 돕는다 / 신발을 산다 / 집에 간다 | صورة للمساعدة بحماسة. | A picture of eager help.
+
+@lesson R1 | 읽기: 마침표 하나 | قراءة: مجرّد نقطة | Reading: Just one full stop
+intro | رسالة من كلمة واحدة ونقطة في آخرها، ويوم كامل من القلق. نقرأ قصة سورا مع زميلتها الأصغر. | A message of one word with a full stop at the end, and a whole day of worry. We read the story of Sora and her younger colleague.
+sum | الرسالة لا وجه لها ولا نبرة، فيملأ القارئ الفراغ. وأحيانًا مكالمة واحدة تحلّ كل شيء. | A text has no face and no tone, so the reader fills the gap. Sometimes one call clears everything up.
+# “네.” | «حاضر.» | “Yes.”
+rule | لاحظ في النص 괜찮은 척했다 و -(으)려던 참이었어요. | Notice 괜찮은 척했다 and -(으)려던 참이었어요 in the text.
+- 마침표 | نقطة آخر الجملة | full stop
+- 마음에 걸리다 | يشغل باله ويقلقه | to weigh on one's mind
+- 눈이 동그래지다 | تتّسع عيناه دهشةً | to go wide-eyed
+- 빈자리를 채우다 | يملأ الفراغ | to fill the gap
+> 소라 씨는 후배에게 발표 자료를 부탁했다. 답장은 딱 한 글자였다. “네.” | طلبت سورا من زميلتها الأصغر ملفّات العرض. وجاء الردّ كلمة واحدة: «نعم.» | Sora asked a younger colleague for the slides. The reply was a single word: “Yes.”
+> 소라 씨는 마침표가 마음에 걸렸다. 평소에 후배는 늘 ‘네!’나 ‘네~’라고 썼기 때문이다. | أقلقتها النقطة، فزميلتها تكتب عادةً «نعم!» أو «نعم~». | The full stop bothered Sora: her colleague usually wrote “Yes!” or “Yes~”.
+> ‘내가 일을 너무 많이 시켰나?’ 소라 씨는 하루 종일 눈치를 보면서도 괜찮은 척했다. | تساءلت: «هل أثقلت عليها؟»، وراقبتها طوال اليوم وهي تتظاهر بأنها بخير. | “Did I ask too much?” All day Sora watched her uneasily but pretended to be fine.
+> 저녁에 용기를 내어 물었다. “혹시 저한테 화났어요?” 후배는 눈이 동그래졌다. | تشجّعت مساءً وسألتها: «هل أنتِ غاضبة مني؟» فاتّسعت عيناها دهشةً. | That evening she dared to ask: “Are you angry with me?” The other went wide-eyed.
+> “버스에서 급하게 쓰느라고 짧게 보냈어요. 안 그래도 커피 사 드리려던 참이었어요!” | «كتبتها بسرعة في الحافلة. وكنت أصلًا على وشك أن أدعوك إلى قهوة!» | “I wrote it in a rush on the bus. I was just about to buy you a coffee!”
+> 문자에는 표정도 말투도 없다. 그래서 읽는 사람이 빈자리를 채운다. 가끔은 전화 한 통이 낫다. | لا وجه للرسالة ولا نبرة، فيملأ القارئ الفراغ. وأحيانًا تكون مكالمة واحدة أفضل. | Texts have no face or tone, so readers fill the gap. Sometimes a call is better.
+? 소라 씨는 후배에게 ___를 부탁했다. | 발표 자료 / 커피 한 잔 / 버스표 | في النص: 발표 자료를 부탁했다. | In the text: 발표 자료를 부탁했다.
+? 소라 씨는 답장의 ___가 마음에 걸렸다. | 마침표 / 맞춤법 / 사진 | في النص: 마침표가 마음에 걸렸다. | In the text: 마침표가 마음에 걸렸다.
+? 소라 씨는 하루 종일 ___ 척했다. | 괜찮은 / 바쁜 / 아픈 | في النص: 괜찮은 척했다. | In the text: 괜찮은 척했다.
+? 후배가 짧게 답한 이유는 ___이다. | 버스에서 급하게 썼기 때문 / 화가 났기 때문 / 일이 싫었기 때문 | في النص: 버스에서 급하게 쓰느라고. | In the text: 버스에서 급하게 쓰느라고.
+? 후배는 소라 씨에게 ___ 참이었다. | 커피를 사려던 / 사표를 내려던 / 화를 내려던 | في النص: 커피 사 드리려던 참. | In the text: 커피 사 드리려던 참.
+? 글쓴이는 문자에 ___가 없어서 오해가 생긴다고 본다. | 표정과 말투 / 시간과 날짜 / 이름과 주소 | في النص: 표정도 말투도 없다. | In the text: 표정도 말투도 없다.
+# 말의 뿌리: 해·표·전·담 | جذور الكلمات | Word roots
+rule | 이해 و 오해 فيهما 해 = يفهم. و 오 في 오해 = خطأ: فهم خاطئ. | 이해 and 오해 share 해, understand. The 오 of 오해 means wrong: a wrong understanding.
+rule | 담 = كلام: 농담 كلام للمزاح، 상담 كلام للمشورة. | 담 = talk: 농담 is talk for fun, 상담 talk for advice.
+= 해 | يفهم، يحلّ: 이해، 해석 | understand, solve: 이해, 해석
+= 표 | يُظهر: 표정، 표현 | show on the outside: 표정, 표현
+= 전 | يوصل: 전달، 전하다 | convey: 전달, 전하다
+= 담 | كلام: 상담، 농담 | talk: 상담, 농담
+- 해석 | تفسير | interpretation
+- 표현 | تعبير | expression
+- 전달 | توصيل (رسالة أو معنى) | passing on, conveying
+- 농담 | مزحة | joke
+> 농담이었는데 친구가 화를 냈어요. | كانت مزحة لكن صديقي غضب. | It was a joke, but my friend got angry.
+> 같은 그림도 사람마다 해석이 달라요. | تفسير اللوحة نفسها يختلف من شخص لآخر. | Everyone has a different interpretation of the same picture.
+? 진짜가 아니에요. 웃기려고 한 ___이에요. | 농담 / 상담 / 전달 | كلام للضحك: 농담. | Talk to make people laugh: 농담.
+? 이 시는 읽는 사람에 따라 ___이 다르다. | 해석 / 전달 / 상담 | كل قارئ يفهمه بطريقته: 해석. | Each reader understands it differently: 해석.
+? 회의 내용을 모두에게 ___해 주세요. | 전달 / 농담 / 해석 | نوصل الخبر إلى الجميع: 전달. | Passing it on to everyone: 전달.
+? 진로가 고민돼서 선생님과 ___을 했어요. | 상담 / 농담 / 표정 | كلام للمشورة: 상담. | Talk for advice: 상담.
+? “표정”과 “표현”의 “표”는 ___는 뜻이다. | 겉으로 나타낸다 / 안에 숨긴다 / 빨리 달린다 | 표 = يُظهر. | 표 = show on the outside.
+? 고마운 마음을 말로 ___하기가 쉽지 않아요. | 표현 / 농담 / 상담 | إظهار الشعور بالكلام: 표현. | Putting a feeling into words: 표현.
+
+@lesson Q1 | 62과 복습 | مراجعة الوحدة 62 | Review: unit 62
+intro | مراجعة كلمات التواصل، وحلّ سوء الفهم، والتظاهر بـ 척하다، و «على وشك» بـ -(으)려던 참이다، وتعابير الجسم. | Review of communication words, clearing up misunderstandings, pretending with 척하다, being about to with -(으)려던 참이다, and body idioms.
+sum | راجعنا الوحدة 62. التالي: الكتابة والأسلوب، والبريد الرسمي، والفرق بين لغة الكلام ولغة الكتابة. | Unit 62 reviewed. Next: writing and style, formal e-mails, and the difference between spoken and written language.
+words
+# 안 그래도 말하려던 참이었어요 | كنت على وشك أن أقول ذلك | I was just about to say so
+rule | يتظاهر: -(으)ㄴ/는 척하다. على وشك: -(으)려던 참이다. | Pretend: -(으)ㄴ/는 척하다. Just about to: -(으)려던 참이다.
+rule | نحلّ سوء الفهم بلا لوم: 그런 뜻이 아니었어요. 오해하게 해서 미안해요. | Clear things up without blame: 그런 뜻이 아니었어요. 오해하게 해서 미안해요.
+- 그런 뜻이 아니었어요. | لم أقصد ذلك. | That's not what I meant.
+- 못 들은 척했어요. | تظاهر بأنه لم يسمع. | They pretended not to have heard.
+- 이제 다 풀렸어요. | لم يبقَ في قلبي شيء. | No hard feelings any more.
+- 손발이 맞다 | ينسجم في العمل مع غيره | to work well together
+> 저도 마침 그 말을 하려던 참이었어요. | كنت أنا أيضًا على وشك أن أقول ذلك. | I was just about to say that too.
+> 비밀을 지키려면 입이 무거워야 해요. | من يحفظ السرّ عليه أن يكون كتومًا. | To keep a secret you have to be discreet.
+? 길에서 친구를 봤는데 그 친구는 저를 못 ___ 척했어요. | 본 / 볼 / 봐 | ماضٍ: 못 본 척. | Past: 못 본 척.
+? – 저녁 먹었어요? – 아니요, 지금 막 먹으려던 ___이에요. | 참 / 척 / 채 | على وشك: -(으)려던 참. | Just about to: -(으)려던 참.
+? 민수 씨는 아는 사람이 정말 많아요. ___이 넓어요. | 발 / 입 / 손 | يعرف كثيرين: 발이 넓다. | Knowing many people: 발이 넓다.
+? 사라 씨에게는 비밀을 말해도 돼요. 입이 ___. | 무거워요 / 가벼워요 / 짧아요 | يكتم السرّ: 입이 무겁다. | Keeping secrets: 입이 무겁다.
+? 말을 안 해도 ___을 보면 기분을 알 수 있어요. | 표정 / 핑계 / 말투 | تعابير الوجه تُرى بالعين: 표정. | You can see a facial expression: 표정.
+? 제가 말을 잘못해서 ___ 해서 미안해요. | 오해하게 / 오해하고 / 오해하면 | جعلتك تسيء الفهم: -게 하다. | I made you misunderstand: -게 하다.
+? 마을 사람들이 모두 발 벗고 ___ 도와줬어요. | 나서서 / 끊어서 / 묶여서 | يهبّون للمساعدة: 발 벗고 나서다. | Going all out to help: 발 벗고 나서다.
+? 영화가 너무 재미있어서 손에 땀을 ___ 봤어요. | 쥐고 / 떼고 / 모으고 | حماسة وترقّب: 손에 땀을 쥐다. | Suspense: 손에 땀을 쥐다.

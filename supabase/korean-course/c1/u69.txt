@@ -1,0 +1,213 @@
+@unit 69 | العلم والشك | Science and doubt
+
+@words W1 | المنهج والدليل | Method and evidence
+표본 | عيّنة | sample | 100명은 너무 작은 표본이에요. | مئة شخص عيّنة صغيرة جدًا. | A hundred people is too small a sample. | 🧫
+변수 | متغيّر | variable | 온도는 이 실험에서 중요한 변수예요. | الحرارة متغيّر مهم في هذه التجربة. | Temperature is an important variable in this experiment. | 🌡️
+대조군 | المجموعة الضابطة | control group | 약을 먹지 않은 사람들이 대조군이에요. | الذين لم يأخذوا الدواء هم المجموعة الضابطة. | Those who took no medicine are the control group. | 👥
+반증 | دليل مضاد | counter-evidence | 새 자료가 그 주장에 대한 반증이에요. | المعطيات الجديدة دليل مضاد لذلك الادعاء. | The new data are counter-evidence to that claim. | 🔄
+반례 | مثال مضاد | counterexample | 규칙을 깨는 데는 반례 하나면 충분해요. | يكفي مثال مضاد واحد لكسر القاعدة. | One counterexample is enough to break a rule. | 🦢
+상관관계 | ارتباط بين أمرين | correlation | 두 숫자 사이에 강한 상관관계가 있어요. | بين الرقمين ارتباط قوي. | There is a strong correlation between the two figures. | 📈
+신빙성 | مصداقية | credibility, reliability | 출처가 없는 글은 신빙성이 떨어져요. | النص الذي بلا مصدر تقلّ مصداقيته. | A text without sources has little credibility. | 🔍
+입증해요 | يثبت بالدليل (입증하다) | prove (입증하다) | 과학자는 자료로 자기 생각을 입증해요. | يثبت العالِم فكرته بالمعطيات. | A scientist proves an idea with data. | ✅
+추론해요 | يستنتج (추론하다) | infer (추론하다) | 의사는 증상을 보고 원인을 추론해요. | يستنتج الطبيب السبب من الأعراض. | A doctor infers the cause from the symptoms. | 🩺
+뒷받침해요 | يدعم، يسند (رأيًا) (뒷받침하다) | support, back up (뒷받침하다) | 이 결과는 저희 의견을 뒷받침해요. | هذه النتيجة تدعم رأينا. | This result supports our view. | 🧱
+재현해요 | يعيد إنتاج النتيجة نفسها (재현하다) | reproduce, replicate (재현하다) | 다른 연구실에서도 같은 결과를 재현해요. | يعيدون إنتاج النتيجة نفسها في مختبر آخر. | Another laboratory reproduces the same result. | 🔁
+도출해요 | يستخلص (نتيجة) (도출하다) | draw (a conclusion) (도출하다) | 자료를 충분히 모은 뒤에 결론을 도출해요. | نستخلص النتيجة بعد جمع معطيات كافية. | We draw a conclusion after gathering enough data. | 🧮
+* {표본}이 작으면 결과를 그대로 믿기 어렵다. | إذا كانت العيّنة صغيرة صعب أن نثق بالنتيجة كما هي. | If the sample is small, the result can hardly be taken at face value.
+* 아이스크림과 사고 사이의 {상관관계}는 원인을 뜻하지 않는다. | الارتباط بين المثلجات والحوادث لا يعني السببية. | A correlation between ice cream and accidents does not mean a cause.
+* 같은 실험을 열 번 했지만 결과를 {재현하지} 못했다. | أجرينا التجربة نفسها عشر مرات ولم نحصل على النتيجة ذاتها. | We ran the experiment ten times but could not reproduce the result.
+* 그 주장을 {뒷받침할} 자료가 아직 부족하다. | المعطيات التي تدعم ذلك الادعاء ما زالت غير كافية. | The data to support that claim are still insufficient.
+* 목격자가 말을 바꾸어 증언의 {신빙성}이 의심스럽다. | غيّر الشاهد كلامه فصارت مصداقية شهادته موضع شك. | The witness changed the story, so the testimony's credibility is in doubt.
+* 발자국의 깊이로 동물의 무게를 {추론했다}. | استنتجنا وزن الحيوان من عمق آثار أقدامه. | We inferred the animal's weight from the depth of its footprints.
+
+@lesson S1 | 확실함의 정도 | درجات اليقين | Degrees of certainty
+intro | العالِم الجيد لا يقول «نعم» أو «لا» فقط، بل يقول كم هو متأكد. نتعلّم سلّم اليقين، وكيف نذكر حدود ما نعرفه. | A good scientist says not only yes or no but how sure they are. We learn a ladder of certainty and how to state the limits of what we know.
+sum | 틀림없이 ثم 십중팔구 ثم 아마 ثم 어쩌면. ولنذكر الحدود: 지금까지 알려진 바로는، 적어도 이 자료로는. | 틀림없이, then 십중팔구, then 아마, then 어쩌면. And the limits: 지금까지 알려진 바로는, 적어도 이 자료로는.
+# 틀림없이, 아마, 어쩌면 | سلّم اليقين | The ladder of certainty
+rule | من الأقوى إلى الأضعف: 틀림없이 (لا شك)، 십중팔구 (تسعة من عشرة)، 아마 (على الأرجح)، 어쩌면 (ربما). | From strong to weak: 틀림없이 (no doubt), 십중팔구 (nine times in ten), 아마 (probably), 어쩌면 (perhaps).
+rule | 아마 مع -(으)ㄹ 것이다، و어쩌면 مع -(으)ㄹ지도 모른다. | 아마 goes with -(으)ㄹ 것이다, 어쩌면 with -(으)ㄹ지도 모른다.
+rule | الاحتمال: 가능성이 크다/높다، أو 가능성이 작다/낮다. | Likelihood: 가능성이 크다/높다, or 가능성이 작다/낮다.
+- 틀림없이 | بلا شك | without doubt
+- 십중팔구 | تسع مرات من عشر، غالبًا | nine times out of ten
+- 가능성이 크다 | الاحتمال كبير | there is a strong possibility
+- 가능성을 배제할 수 없다 | لا يمكن استبعاد الاحتمال | the possibility can't be ruled out
+- 확률이 반반이다 | الاحتمال النصف | it's fifty-fifty
+> 어쩌면 우리가 원인을 잘못 본 것일지도 모른다. | ربما أخطأنا في رؤية السبب. | Perhaps we misjudged the cause.
+> 기계가 고장 났을 가능성을 배제할 수 없다. | لا يمكن استبعاد أن الجهاز تعطّل. | We can't rule out that the machine broke down.
+? 증거가 이렇게 많으니 ___ 그 사람이 한 일이다. | 틀림없이 / 어쩌면 / 설마 | أدلّة كثيرة: يقين قوي 틀림없이. | Plenty of evidence: strong certainty, 틀림없이.
+? ___ 내일 눈이 올지도 모르니까 장갑을 챙기자. | 어쩌면 / 틀림없이 / 반드시 | مع -(으)ㄹ지도 모르다 نستعمل 어쩌면. | With -(으)ㄹ지도 모르다 use 어쩌면.
+? 길이 막히는 시간이니 그는 ___ 늦을 것이다. 거의 매번 그랬다. | 십중팔구 / 절대로 / 어쩌다가 | غالبًا، في تسع حالات من عشر. | Nearly always: nine times in ten.
+? 실험 과정에서 실수가 있었을 가능성을 ___ 수 없다. | 배제할 / 도출할 / 재현할 | العبارة: 가능성을 배제할 수 없다. | The phrase: 가능성을 배제할 수 없다.
+? 새 약이 효과가 있을 가능성이 ___. 열 명 중 아홉 명이 나았다. | 크다 / 작다 / 없다 | تسعة من عشرة شُفوا: احتمال كبير. | Nine out of ten recovered: a strong possibility.
+? 동전을 던질 때 앞면이 나올 확률은 ___이다. | 반반 / 십중팔구 / 백 퍼센트 | للعملة وجهان: النصف. | A coin has two sides: fifty-fifty.
+# 지금까지 알려진 바로는 | حدود ما نعرفه | The limits of what we know
+rule | 바 = ما، الأمر الذي: 지금까지 알려진 바로는 = بحسب ما هو معروف حتى الآن. | 바 = what, the thing that: 지금까지 알려진 바로는 = as far as is known so far.
+rule | نحصر الكلام: 적어도 이 자료로는 = على الأقل في هذه المعطيات. | Narrow the claim: 적어도 이 자료로는 = at least on this data.
+rule | 반드시 … 것은 아니다 = ليس بالضرورة. | 반드시 … 것은 아니다 = not necessarily.
+- 지금까지 알려진 바로는 | بحسب المعروف حتى الآن | as far as is known so far
+- 적어도 이 자료로는 | على الأقل بحسب هذه المعطيات | at least on this data
+- 반드시 그런 것은 아니다 | ليس الأمر كذلك بالضرورة | that isn't necessarily so
+- 추가 연구가 필요하다 | نحتاج إلى مزيد من البحث | further research is needed
+- 아직 밝혀지지 않았다 | لم يُكشف بعد | it has not yet been found out
+> 지금까지 알려진 바로는 부작용이 거의 없다. | بحسب المعروف حتى الآن تكاد لا توجد آثار جانبية. | As far as is known, there are almost no side effects.
+> 비싼 약이 반드시 더 좋은 것은 아니다. | الدواء الغالي ليس أفضل بالضرورة. | Expensive medicine is not necessarily better.
+? 지금까지 알려진 ___로는 이 병은 전염되지 않는다. | 바 / 수 / 줄 | 알려진 바로는 = بحسب ما هو معروف. | 알려진 바로는 = as far as is known.
+? 많이 잔다고 반드시 건강한 것은 ___. | 아니다 / 없다 / 못하다 | النفي الجزئي: 반드시 … 것은 아니다. | Partial negation: 반드시 … 것은 아니다.
+? 정확한 원인은 아직 ___. 연구가 계속되고 있다. | 밝혀지지 않았다 / 모두 밝혀졌다 / 밝히지 마라 | البحث مستمر، فالسبب غير معروف. | The research goes on, so the cause is unknown.
+? ___ 이 자료로는 두 지역의 차이를 볼 수 없다. | 적어도 / 아무도 / 하도 | نحصر الحكم: 적어도 = على الأقل. | Limiting the claim: 적어도 = at least.
+? 표본이 너무 작아서 ___ 연구가 필요하다. | 추가 / 추방 / 추억 | مزيد من البحث: 추가 연구. | Further research: 추가 연구.
+? 다음 중 가장 조심스러운 문장은 “___”이다. | 효과가 있을지도 모른다 / 효과가 틀림없이 있다 / 효과가 있다 | -(으)ㄹ지도 모르다 أضعف درجات اليقين. | -(으)ㄹ지도 모르다 is the weakest claim.
+
+@words W2 | الخطأ وعدم اليقين | Error and uncertainty
+오차 | هامش خطأ، فارق القياس | margin of error, deviation | 이 저울에는 1그램 정도의 오차가 있어요. | في هذا الميزان فارق خطأ بنحو غرام واحد. | This scale has a margin of error of about one gram. | 📏
+확률 | احتمال (بالأرقام) | probability | 내일 비가 올 확률은 70퍼센트예요. | احتمال المطر غدًا سبعون بالمئة. | The probability of rain tomorrow is 70 per cent. | 🎲
+편향 | انحياز | bias | 연구자도 자기도 모르게 편향에 빠져요. | حتى الباحث يقع في الانحياز دون أن يدري. | Even researchers fall into bias without knowing it. | 🧭
+착각 | توهّم، خطأ في الإدراك | misperception, illusion | 달이 따라온다는 느낌은 착각이에요. | الإحساس بأن القمر يتبعنا توهّم. | The feeling that the moon follows us is an illusion. | 🌕
+오류 | خطأ (في حساب أو منطق) | error, fallacy | 계산에서 작은 오류를 발견했어요. | اكتشفنا خطأ صغيرًا في الحساب. | We discovered a small error in the calculation. | ❗
+미지 | المجهول | the unknown | 바다 깊은 곳은 아직 미지의 세계예요. | أعماق البحر ما زالت عالمًا مجهولًا. | The deep sea is still a world of the unknown. | 🌌
+추측해요 | يخمّن (추측하다) | guess, surmise (추측하다) | 증거가 없어서 그냥 추측해요. | لا دليل لدينا، فنخمّن فقط. | We have no evidence, so we just guess. | 🤔
+속단해요 | يتسرّع في الحكم (속단하다) | jump to conclusions (속단하다) | 어떤 사람은 자료도 없이 쉽게 속단해요. | بعض الناس يتسرّعون في الحكم بلا معطيات. | Some people jump to conclusions without any data. | 🔨
+간과해요 | يغفل عن أمر مهم (간과하다) | overlook (간과하다) | 우리는 익숙한 위험을 자주 간과해요. | كثيرًا ما نغفل عن الأخطار المألوفة. | We often overlook familiar dangers. | 🙈
+맹신해요 | يصدّق تصديقًا أعمى (맹신하다) | believe blindly (맹신하다) | 그 사람은 인터넷의 글을 맹신해요. | يصدّق ذلك الشخص ما في الإنترنت تصديقًا أعمى. | That person blindly believes what is on the internet. | 😵
+번복해요 | يتراجع عمّا قاله (번복하다) | reverse, retract (번복하다) | 위원회가 하루 만에 결정을 번복해요. | تتراجع اللجنة عن قرارها في يوم واحد. | The committee reverses its decision within a day. | ↩️
+모호해요 | غامض، غير محدّد (모호하다) | be vague, ambiguous (모호하다) | 질문이 모호해서 답도 모호해요. | السؤال غامض فالجواب غامض أيضًا. | The question is vague, so the answer is vague too. | 🌫️
+* 숫자가 많다고 해서 {오류}가 없는 것은 아니다. | كثرة الأرقام لا تعني خلوّها من الخطأ. | Having many figures doesn't mean there are no errors.
+* 그는 아는 것만 보고 나머지는 {간과했다}. | نظر إلى ما يعرفه فقط وأغفل الباقي. | He looked only at what he knew and overlooked the rest.
+* 과학자는 {미지}의 것을 두려워하지 않고 질문한다. | العالِم لا يخاف المجهول بل يسأل. | A scientist does not fear the unknown but asks questions.
+* 전문가의 말이라도 {맹신하지} 말고 근거를 물어라. | حتى لو كان كلام خبير فلا تصدّقه تصديقًا أعمى، واسأل عن الدليل. | Even with an expert, don't believe blindly: ask for the evidence.
+* 측정할 때마다 생기는 작은 {오차}는 피할 수 없다. | لا مفرّ من فارق صغير في كل قياس. | A small error at each measurement cannot be avoided.
+* 사흘 뒤 연구 팀은 발표를 {번복했다}. | بعد ثلاثة أيام تراجع فريق البحث عن إعلانه. | Three days later the research team retracted its announcement.
+
+@lesson G1 | -다고 단정할 수 없다·-(으)ㄹ 법하다 | لا يمكن الجزم، من المعقول أن | One cannot be sure; it may well be
+intro | بين «أنا متأكد» و«لا أعرف» مساحة واسعة. نتعلّم كيف نرفض الجزم المتسرّع وكيف نقول إن الأمر معقول. | Between “I'm sure” and “I don't know” there is a lot of room. We learn to refuse a hasty conclusion and to say that something is plausible.
+sum | -다고 단정할 수 없다، -다고 보기 어렵다 = لا نجزم. -(으)ㄹ 법하다 = معقول أن. 아마 -(으)ㄹ 것이다 = على الأرجح. | -다고 단정할 수 없다, -다고 보기 어렵다 = we can't be sure. -(으)ㄹ 법하다 = plausible. 아마 -(으)ㄹ 것이다 = probably.
+# 원인이라고 단정할 수 없다 | لا نستطيع أن نجزم | We can't be certain
+rule | الفعل -ㄴ/는다고، الصفة -다고، الاسم (이)라고 + 단정할 수 없다. | Verb -ㄴ/는다고, adjective -다고, noun (이)라고 + 단정할 수 없다.
+rule | أخفّ منه: -다고 보기(는) 어렵다 = يصعب أن نعدّه كذا. | Softer: -다고 보기(는) 어렵다 = it can hardly be called.
+rule | 섣불리 = بتسرّع، ويأتي معه نفي: 섣불리 말할 수 없다. | 섣불리 = rashly, with a negative after it: 섣불리 말할 수 없다.
+- 원인이라고 단정할 수 없다 | لا يمكن الجزم بأنه السبب | one can't be sure it is the cause
+- 효과가 있다고 단정하기는 이르다 | من المبكر الجزم بفعاليته | it's too early to say that it works
+- 충분하다고 보기 어렵다 | يصعب القول إنه كافٍ | it can hardly be called sufficient
+- 섣불리 판단하지 말자 | لا نحكم بتسرّع | let's not judge rashly
+> 날씨가 사고의 원인이라고 단정할 수 없다. | لا يمكن الجزم بأن الطقس هو سبب الحادث. | We can't be sure that the weather caused the accident.
+> 한 번의 실험으로 충분하다고 보기는 어렵다. | يصعب القول إن تجربة واحدة كافية. | One experiment can hardly be called enough.
+? 두 사람이 같이 있었다고 해서 ___ 단정할 수는 없다. | 친구라고 / 친구다고 / 친구에게 | مع الاسم: (이)라고. | With a noun: (이)라고.
+? 이 약이 모든 사람에게 ___ 단정하기는 이르다. | 안전하다고 / 안전하라고 / 안전하자고 | مع الصفة: -다고. | With an adjective: -다고.
+? 자료가 세 개뿐이라 결과가 정확하다고 ___. | 보기 어렵다 / 보아도 된다 / 보고 싶다 | المعطيات قليلة، فيصعب الحكم. | Too few data, so it can hardly be called exact.
+? 아직 조사 중이므로 ___ 결론을 내려서는 안 된다. | 섣불리 / 천천히 / 충분히 | بتسرّع، مع النفي: 섣불리. | Rashly, with a negative: 섣불리.
+? 불이 꺼져 있다고 해서 집에 아무도 ___ 단정할 수 없다. | 없다고 / 없으라고 / 없자고 | نقل الحكم بـ -다고. | The claim is quoted with -다고.
+? “효과가 없다고 단정할 수 없다.”는 효과가 ___ 뜻이다. | 있을 수도 있다는 / 전혀 없다는 / 틀림없이 있다는 | لا نجزم بالنفي، فالاحتمال قائم. | We don't rule it out, so it's still possible.
+# 그럴 법하다 | الأمر معقول | It may well be so
+rule | الفعل + -(으)ㄹ 법하다 = معقول أن يحدث: 있을 법한 이야기. | Verb + -(으)ㄹ 법하다 = it could well be: 있을 법한 이야기.
+rule | -(으)ㄹ 법도 한데 = كان متوقعًا، لكنه لم يحدث: 화낼 법도 한데 웃었다. | -(으)ㄹ 법도 한데 = one would expect it, yet it didn't happen: 화낼 법도 한데 웃었다.
+rule | 아마 + -(으)ㄹ 것이다/-았을 것이다 تخمين معتدل. | 아마 + -(으)ㄹ 것이다/-았을 것이다 is a moderate guess.
+- 있을 법한 이야기 | قصة يمكن أن تحدث | a story that could well be true
+- 그럴 법하다 | هذا معقول | that's quite plausible
+- 화낼 법도 한데 | كان متوقعًا أن يغضب، لكن… | one would expect anger, but…
+- 아마 몰랐을 것이다 | على الأرجح لم يكن يعرف | he probably didn't know
+> 소설에나 나올 법한 일이 실제로 일어났다. | حدث في الواقع ما لا يحدث إلا في الروايات. | Something that belongs in a novel really happened.
+> 지칠 법도 한데 연구원들은 멈추지 않았다. | كان متوقعًا أن يتعبوا، لكن الباحثين لم يتوقفوا. | One would expect them to be worn out, but the researchers didn't stop.
+? 영화에서나 ___ 장면을 어제 길에서 봤다. | 볼 법한 / 본 법한 / 보는 법한 | التركيب: -(으)ㄹ 법하다. | The pattern: -(으)ㄹ 법하다.
+? 세 번이나 실패했으니 포기할 ___ 한데 그는 또 시작했다. | 법도 / 줄도 / 수도 | كان متوقعًا ولم يحدث: -(으)ㄹ 법도 한데. | Expected but it didn't happen: -(으)ㄹ 법도 한데.
+? 그는 ___ 결과를 미리 알고 있었을 것이다. | 아마 / 설마 / 결코 | مع -았을 것이다 نستعمل 아마. | With -았을 것이다 use 아마.
+? 비가 그렇게 많이 왔으니 강물이 불어났을 ___. | 법하다 / 척하다 / 뻔하다 | نتيجة معقولة: -(으)ㄹ 법하다. | A plausible result: -(으)ㄹ 법하다.
+? “그럴 법하다”와 뜻이 비슷한 말은 “___”이다. | 충분히 그럴 수 있다 / 절대로 그럴 리 없다 / 그러면 안 된다 | معقول = يمكن أن يكون كذلك. | Plausible = it could well be so.
+? 배고플 ___ 아이는 과자를 동생에게 주었다. | 법도 한데 / 테니까 / 뿐더러 | كان متوقعًا أن يأكلها، لكنه أعطاها. | One would expect the child to eat them, but it gave them away.
+
+@lesson G2 | -(으)ㄹ세라·-기라도 하듯이·-(으)ㄴ 양 | خشيةَ أن، كأنّ، متظاهرًا | Lest; as though; as if
+intro | ثلاثة تراكيب أدبية للوصف: الخوف من أن يحدث شيء، والتشبيه بـ «كأنّ»، والتظاهر بما ليس حقيقيًا. | Three literary patterns for description: fearing that something may happen, “as though”, and acting as if something were so.
+sum | 깰세라 = خشية أن يستيقظ. 알기라도 하듯이 = كأنه يعرف. 다 아는 양 = كأنه يعرف كل شيء وهو لا يعرف. | 깰세라 = lest he wake. 알기라도 하듯이 = as though he knew. 다 아는 양 = as if he knew it all.
+# 깨질세라 | خشيةَ أن ينكسر | Lest it break
+rule | -(으)ㄹ세라 = خوفًا من أن: 깨질세라 조심조심 들었다. | -(으)ㄹ세라 = for fear that: 깨질세라 조심조심 들었다.
+rule | يأتي بعده فعل حذر أو سريع، وليس أمرًا أو طلبًا. | What follows is a careful or hurried action, not a command or a request.
+rule | في الكلام اليومي: -(으)ㄹ까 봐. و행여 = لعلّ (خوفًا). | In everyday speech: -(으)ㄹ까 봐. 행여 = by any chance (with fear).
+- 깨질세라 | خشية أن ينكسر | lest it break
+- 놓칠세라 | خشية أن يفوته | lest one miss it
+- 누가 들을세라 | خشية أن يسمع أحد | lest someone hear
+- 행여 다칠세라 | خشية أن يتأذى | lest someone get hurt
+> 아기가 깰세라 어머니는 조용히 문을 닫았다. | أغلقت الأم الباب بهدوء خشية أن يستيقظ الرضيع. | Mother closed the door softly lest the baby wake.
+> 그는 누가 들을세라 목소리를 낮추었다. | خفض صوته خشية أن يسمعه أحد. | He lowered his voice lest anyone hear.
+? 마지막 기차를 ___ 모두 뛰기 시작했다. | 놓칠세라 / 놓치느라고 / 놓치더니 | خوفًا من أن يفوتهم القطار: -(으)ㄹ세라. | Fearing to miss the train: -(으)ㄹ세라.
+? 비에 ___ 책을 옷 속에 넣고 걸었다. | 젖을세라 / 젖도록 / 젖거든 | خشية البلل: 젖을세라. | For fear of wetting it: 젖을세라.
+? 유리잔이 깨질세라 ___ 옮겼다. | 조심조심 / 아무렇게나 / 신나게 | بعد الخوف يأتي الحذر. | After fear comes care.
+? “늦을세라 서둘렀다.”를 쉬운 말로 하면 “늦을까 ___ 서둘렀다.”이다. | 봐 / 해 / 가 | في الكلام: -(으)ㄹ까 봐. | In speech: -(으)ㄹ까 봐.
+? 한마디라도 놓칠세라 학생들은 ___. | 귀를 기울였다 / 귀를 막았다 / 잠을 잤다 | يصغون كي لا يفوتهم شيء. | They listen so as to miss nothing.
+? 어머니는 행여 아이가 감기에 걸___ 목도리를 둘러 주었다. | 릴세라 / 리자마자 / 리든지 | خوف الأم: 걸릴세라. | A mother's fear: 걸릴세라.
+# 알기라도 하듯이, 아는 양 | كأنه يعرف | As though one knew
+rule | -기라도 하듯(이) = «كأنه…» وهو ليس كذلك: 말을 알아듣기라도 하듯이. والماضي: -기라도 한 듯이. | -기라도 하듯(이) = as though (it isn't so): 말을 알아듣기라도 하듯이. Past: -기라도 한 듯이.
+rule | مع الاسم: 약속이라도 한 듯이 = كأنهم اتفقوا. | With a noun: 약속이라도 한 듯이 = as if by agreement.
+rule | -(으)ㄴ/는 양 = يتصرف كأنه، وفيه نقد: 다 아는 양 말한다. | -(으)ㄴ/는 양 = behaving as if, with a critical tone: 다 아는 양 말한다.
+- 기다리기라도 한 듯이 | كأنه كان ينتظر | as though he had been waiting
+- 약속이라도 한 듯이 | كأنهم اتفقوا مسبقًا | as if by agreement
+- 다 아는 양 말하다 | يتكلم كأنه يعرف كل شيء | to talk as if one knew it all
+- 주인인 양 행동하다 | يتصرف كأنه صاحب المكان | to act as if one owned the place
+> 모두 약속이라도 한 듯이 동시에 일어났다. | نهض الجميع في لحظة واحدة كأنهم اتفقوا. | They all stood up at once, as if by agreement.
+> 그는 전문가인 양 자신 있게 설명했다. | شرح بثقة كأنه خبير. | He explained with confidence, as if he were an expert.
+? 강아지는 내 슬픔을 알기라도 ___ 내 곁에 앉았다. | 하듯이 / 하려고 / 하느라 | كأنه يعرف: -기라도 하듯이. | As though it knew: -기라도 하듯이.
+? 두 사람은 ___이라도 한 듯이 같은 색 옷을 입고 왔다. | 약속 / 실험 / 싸움 | مصادفة كأنها اتفاق: 약속이라도 한 듯이. | Chance that looks like a plan: 약속이라도 한 듯이.
+? 책은 읽지도 않고 다 읽은 ___ 이야기한다. | 양 / 데 / 김 | تظاهر: -(으)ㄴ 양. | Pretending: -(으)ㄴ 양.
+? 손님인데도 마치 집주인___ 양 이것저것 시켰다. | 인 / 이 / 을 | الاسم + 인 양. | Noun + 인 양.
+? 그는 모든 답을 아는 양 말했지만 사실은 ___. | 잘 몰랐다 / 다 알았다 / 전문가였다 | -는 양 يدل على أن الحقيقة مختلفة. | -는 양 hints that the truth is different.
+? 문을 열자 기다리기라도 ___ 듯이 고양이가 뛰어나왔다. | 한 / 할 / 하자 | الانتظار سابق: -기라도 한 듯이. | The waiting came before: -기라도 한 듯이.
+
+@lesson R1 | 읽기: 콩의 음악 일기 | قراءة: يوميات فاصولياء تسمع الموسيقى | Reading: The musical beans, a diary
+intro | يوميات سارة العلمية: زرعت حبّات فاصولياء وأسمعتها الموسيقى. النتيجة مدهشة… إلى أن سأل الأستاذ سؤالًا واحدًا. | Sara's science diary: she plants beans and plays them music. The result is amazing, until the teacher asks a single question.
+sum | تعلّمت سارة أن تغيّر متغيّرًا واحدًا فقط في كل مرة. وتعلّمنا عبارات عن الحذر والتجربة والخطأ. | Sara learned to change only one variable at a time. We learned expressions about caution and trial and error.
+# 콩의 음악 일기 | يوميات الفاصولياء | The bean diary
+rule | أسلوب اليوميات: التاريخ أولًا، ثم جمل قصيرة بصيغة -다. | Diary style: the date first, then short sentences in the -다 style.
+rule | 받은 것이다 = تفسير: «ذلك أنها أخذت…». | 받은 것이다 explains: “the fact was that it had got…”.
+- 화분 | أصيص | flowerpot
+- 창가 | قرب النافذة | by the window
+- 자랑하다 | يتباهى | to boast
+- 섭섭하다 | يشعر بخيبة خفيفة | to feel a little let down
+> 3월 2일. 콩을 화분 두 개에 심었다. 한쪽에만 음악을 들려준다. | 2 آذار. زرعت الفاصولياء في أصيصين، وأسمع أحدهما فقط الموسيقى. | 2 March. Planted beans in two pots. Only one of them hears music.
+> 3월 12일. 음악을 들은 콩이 3센티미터나 더 컸다! 모두에게 자랑했다. | 12 آذار. نمت فاصولياء الموسيقى أكثر بثلاثة سنتيمترات! تباهيت أمام الجميع. | 12 March. The musical beans are 3 cm taller! I boasted to everyone.
+> 3월 13일. 박 선생님이 물으셨다. “화분 두 개가 같은 자리에 있었나요?” | 13 آذار. سأل الأستاذ باك: «هل كان الأصيصان في المكان نفسه؟» | 13 March. Mr Park asked: “Were both pots in the same place?”
+> 3월 14일. 음악 화분만 창가에 있었다. 햇빛을 더 많이 받은 것이다. | 14 آذار. كان أصيص الموسيقى وحده قرب النافذة، فأخذ شمسًا أكثر. | 14 March. Only the music pot was by the window. It had more sun.
+> 3월 15일. 이번에는 화분 스무 개를 모두 창가에 놓았다. | 15 آذار. هذه المرة وضعت عشرين أصيصًا كلها قرب النافذة. | 15 March. This time I put all twenty pots by the window.
+> 3월 29일. 차이가 없었다. 콩이 음악을 좋아한다고 단정할 수 없다. | 29 آذار. لا فرق. لا يمكن الجزم بأن الفاصولياء تحبّ الموسيقى. | 29 March. No difference. We can't conclude that beans like music.
+> 3월 30일. 조금 섭섭하다. 그런데 이제야 진짜 과학을 한 것 같다. | 30 آذار. خاب أملي قليلًا، لكني أشعر أني الآن فقط مارست العلم حقًا. | 30 March. A little let down. Yet only now have I done real science.
+> 3월 31일. 오늘도 콩 옆에 음악을 틀었다. 이번에는 내가 듣고 싶어서다. | 31 آذار. شغّلت الموسيقى اليوم أيضًا قرب الفاصولياء، ولكن لأني أنا أريد سماعها. | 31 March. Music by the beans again today, but because I want to hear it.
+? 첫 번째 실험의 문제는 두 화분의 ___가 달랐다는 것이다. | 위치 / 무게 / 나이 | أصيص الموسيقى وحده قرب النافذة. | Only the music pot stood by the window.
+? 첫 실험에서 콩이 더 빨리 자란 진짜 이유는 아마 ___이었을 것이다. | 햇빛 / 음악 / 바람 | أخذ شمسًا أكثر. | It had more sun.
+? 두 번째 실험에서 사라는 ___ 놓았다. | 모든 화분을 창가에 / 화분을 두 개만 / 화분을 어두운 곳에 | 화분 스무 개를 모두 창가에. | 화분 스무 개를 모두 창가에.
+? 두 번째 실험의 결과, 음악은 콩의 키에 ___. | 영향을 준 것으로 보이지 않는다 / 큰 영향을 주었다 / 나쁜 영향을 주었다 | 차이가 없었다. | 차이가 없었다.
+? 박 선생님은 답을 알려 주는 대신에 ___. | 질문을 하셨다 / 화를 내셨다 / 콩을 가져가셨다 | سؤال واحد كفى. | One question was enough.
+? 마지막 날 사라가 음악을 튼 것은 ___ 위해서이다. | 자신이 즐기기 / 콩을 키우기 / 실험을 다시 하기 | 내가 듣고 싶어서다. | 내가 듣고 싶어서다.
+# 조심과 의심의 말 | أقوال عن الحذر والشك | Caution and doubt
+rule | 두들겨 보다 = يطرق ليتأكد: حتى الجسر الحجري نفحصه قبل العبور. | 두들겨 보다 = to tap and see: test even a stone bridge before crossing.
+rule | 시행착오를 겪다 = يمرّ بالتجربة والخطأ. 반신반의하다 = بين مصدّق ومكذّب. | 시행착오를 겪다 = to go through trial and error. 반신반의하다 = to half believe.
+- 돌다리도 두들겨 보고 건너라 | افحص حتى الجسر الحجري قبل عبوره | tap even a stone bridge before you cross
+- 등잔 밑이 어둡다 | تحت السراج ظلام: القريب يخفى علينا | it's dark under the lamp: we miss what's near
+- 시행착오 | تجربة وخطأ | trial and error
+- 반신반의 | بين التصديق والشك | half believing, half doubting
+> 수많은 시행착오 끝에 드디어 답을 찾았다. | وجدنا الجواب أخيرًا بعد تجارب وأخطاء كثيرة. | After much trial and error we found the answer at last.
+> 친구들은 내 말을 반신반의하며 들었다. | سمع أصدقائي كلامي بين مصدّق ومكذّب. | My friends listened to me, half in doubt.
+? 안경을 머리에 쓰고 한 시간이나 찾았다. ___더니. | 등잔 밑이 어둡다 / 돌다리도 두들겨 보고 건너라 / 천 리 길도 한 걸음부터라 | الشيء قريب ولم نره: 등잔 밑이 어둡다. | It was right there: 등잔 밑이 어둡다.
+? 계약서는 세 번 읽어 보세요. ___도 두들겨 보고 건너라고 했어요. | 돌다리 / 등잔 / 사다리 | الحذر حتى مع المضمون: 돌다리. | Careful even with the solid: 돌다리.
+? 처음에는 실패가 많았지만 여러 번의 ___를 거쳐 성공했다. | 시행착오 / 반신반의 / 새옹지마 | نجرّب ونخطئ ثم ننجح: 시행착오. | Try, fail, succeed: 시행착오.
+? 너무 좋은 소식이라 모두 ___하는 표정이었다. | 반신반의 / 시행착오 / 솔선수범 | بين التصديق والشك: 반신반의. | Half believing: 반신반의.
+? “등잔 밑이 어둡다”는 ___ 있는 것을 모를 때 쓴다. | 가까이 / 멀리 / 높이 | ما تحت المصباح قريب ومظلم. | What lies under the lamp is near, yet dark.
+? 시행착오는 보통 “시행착오를 ___”라고 쓴다. | 겪다 / 입다 / 부르다 | الفعل المناسب: 겪다. | The verb that goes with it: 겪다.
+
+@lesson Q1 | 69과 복습 | مراجعة الوحدة 69 | Review: unit 69
+intro | مراجعة كلمات البحث والخطأ، ودرجات اليقين، والتراكيب التي ترفض الجزم. | Review of the words of research and error, degrees of certainty, and the patterns that refuse to jump to conclusions.
+sum | راجعنا الوحدة 69. التالي: الأدب والأسلوب، والتشبيه، وشعر 시조. | Unit 69 reviewed. Next: literature and style, figures of speech and the 시조 poem.
+words
+# 의심하는 힘 | قوة الشك | The power of doubt
+rule | قبل الجزم نسأل: كم العيّنة؟ وما المتغيّرات؟ وهل أعاد أحد التجربة؟ | Before we conclude we ask: how big is the sample, what are the variables, has anyone repeated it?
+rule | -다고 단정할 수 없다 للحذر، و-(으)ㄹ 법하다 للمعقول، و-(으)ㄹ세라 للخوف. | -다고 단정할 수 없다 for caution, -(으)ㄹ 법하다 for the plausible, -(으)ㄹ세라 for fear.
+- 의심을 품다 | يراوده الشك | to have doubts
+- 사실로 드러나다 | يتبيّن أنه حقيقة | to turn out to be true
+- 눈으로 확인하다 | يتأكد بعينيه | to see for oneself
+- 판단을 미루다 | يؤجّل الحكم | to suspend judgement
+> 자료가 모일 때까지 판단을 미루기로 했다. | قررنا تأجيل الحكم حتى تجتمع المعطيات. | We decided to suspend judgement until the data are in.
+> 소문은 며칠 뒤 사실로 드러났다. | تبيّن بعد أيام أن الشائعة حقيقة. | A few days later the rumour turned out to be true.
+? 열 명만 조사했다고요? ___이 너무 작네요. | 표본 / 확률 / 미지 | عدد من ندرسهم: العيّنة. | The number we study: the sample.
+? 온도도 빛도 모두 바꾸었으니 어떤 ___가 영향을 주었는지 알 수 없다. | 변수 / 반례 / 오차 | ما يتغيّر في التجربة: 변수. | What changes in an experiment: 변수.
+? “모든 새는 난다”라는 주장에 대해 펭귄은 좋은 ___이다. | 반례 / 표본 / 확률 | مثال يكسر القاعدة: 반례. | An example that breaks the rule: 반례.
+? 커피가 병의 ___ 단정할 수 없다. | 원인이라고 / 원인다고 / 원인에게 | الاسم + (이)라고. | Noun + (이)라고.
+? 울 ___ 한데 아이는 씩씩하게 일어났다. | 법도 / 줄도 / 뿐도 | كان متوقعًا أن يبكي: -(으)ㄹ 법도 한데. | One would expect tears: -(으)ㄹ 법도 한데.
+? 버스를 ___ 가방도 닫지 못한 채 달려 나갔다. | 놓칠세라 / 놓치거나 / 놓치면서도 | الخوف من فوات الحافلة: -(으)ㄹ세라. | Afraid to miss the bus: -(으)ㄹ세라.
+? 한 번도 가 보지 않은 곳을 잘 아는 ___ 말한다. | 양 / 김 / 바 | تظاهر: -는 양. | Pretending: -는 양.
+? 지갑은 바로 책상 위에 있었다. ___ 밑이 어두웠던 것이다. | 등잔 / 돌다리 / 바위 | المثل: 등잔 밑이 어둡다. | The proverb: 등잔 밑이 어둡다.

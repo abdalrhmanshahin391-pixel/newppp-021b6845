@@ -9,7 +9,7 @@
 우체국 | مكتب البريد | post office | 우체국은 역 앞에 있어요. | مكتب البريد أمام المحطة. | The post office is in front of the station. | 📮
 박물관 | متحف | museum | 일요일에 박물관에 가요. | أذهب إلى المتحف يوم الأحد. | On Sunday I go to the museum. | 🏛️
 길 | طريق، شارع | street, way | 이 길은 아주 넓어요. | هذا الطريق واسع جدًا. | This street is very wide. | 🛣️
-지도 | خريطة | map | 휴대폰에서 지도를 봐요. | أنظر إلى الخريطة في الهاتف. | I look at the map on my phone. | 🗺️
+지도 | خريطة | map | 휴대폰으로 지도를 봐요. | أنظر إلى الخريطة في الهاتف. | I look at the map on my phone. | 🗺️
 신호등 | إشارة مرور | traffic lights | 신호등이 빨간색이에요. | إشارة المرور حمراء. | The traffic light is red. | 🚦
 사거리 | تقاطع طرق | crossroads | 다음 사거리에 은행이 있어요. | عند التقاطع القادم مصرف. | There is a bank at the next crossroads. | 🚸
 주차장 | موقف سيارات | car park | 주차장은 건물 뒤에 있어요. | موقف السيارات خلف المبنى. | The car park is behind the building. | 🅿️
@@ -55,7 +55,7 @@ rule | سيرًا على الأقدام: 걸어서 가요. | On foot: 걸어서 
 ? – ___ 걸려요? – 십 분 걸려요. | 얼마나 / 어디 / 누구 | الجواب مدة: 얼마나 걸려요? | The answer is a length of time: 얼마나 걸려요?
 ? 여기에서 가까워요. 걸어서 오 ___이에요. | 분 / 년 / 원 | مدة قصيرة: 오 분 (خمس دقائق). | A short time: 오 분 (five minutes).
 ? 지하철을 ___. 이십 분 걸려요. | 타요 / 먹어요 / 읽어요 | نركب المترو: 지하철을 타요. | We take the metro: 지하철을 타요.
-? 버스가 없어요. 우리는 ___ 가요. | 걸어서 / 버스로 / 어떻게 | لا توجد حافلة، فنمشي: 걸어서. | There is no bus, so we walk: 걸어서.
+? 버스가 없어요. 우리는 ___ 가요. | 걸어서 / 버스로 / 얼마나 | لا توجد حافلة، فنمشي: 걸어서. | There is no bus, so we walk: 걸어서.
 ? 기차로 두 시간쯤 ___. | 걸려요 / 타요 / 있어요 | المدة مع 걸려요. | A length of time goes with 걸려요.
 
 @words W2 | المواصلات والاتجاهات | Transport and directions
@@ -145,10 +145,10 @@ rule | نقبل بـ 좋아요. 같이 가요. ونعتذر بـ 미안해요. �
 - 어디에서 만날까요? | أين نلتقي؟ | Where shall we meet?
 - 좋아요. 같이 가요. | حسنًا، لنذهب معًا. | Good. Let's go together.
 - 미안해요. 오늘은 못 가요. | آسف. لا أستطيع الذهاب اليوم. | Sorry. I can't go today.
-> 우리 공원에서 자전거를 탈까요? | هل نركب الدراجات في الحديقة؟ | Shall we ride bicycles in the park?
+> 우리 같이 공원에서 자전거를 탈까요? | هل نركب الدراجات معًا في الحديقة؟ | Shall we ride bicycles in the park together?
 > 내일 몇 시에 만날까요? | في أي ساعة نلتقي غدًا؟ | What time shall we meet tomorrow?
 ? 날씨가 좋아요. 같이 공원에 ___? | 갈까요 / 가을까요 / 가까요 | الجذع 가 بلا حرف ساكن: 갈까요. | Stem 가 without a final consonant: 갈까요.
-? 배가 고파요. 점심을 ___? | 먹을까요 / 먹까요 / 먹일까요 | الجذع 먹 ينتهي بحرف ساكن: 먹을까요. | Stem 먹 ends in a consonant: 먹을까요.
+? 배가 고파요. 점심을 ___? | 먹을까요 / 먹까요 / 먹으까요 | الجذع 먹 ينتهي بحرف ساكن: 먹을까요. | Stem 먹 ends in a consonant: 먹을까요.
 ? – 같이 영화를 볼까요? – ___. 같이 봐요. | 좋아요 / 못 봐요 / 안녕히 가세요 | نقبل الاقتراح: 좋아요. | We accept the suggestion: 좋아요.
 ? – 커피를 마실까요? – 미안해요. 시간이 ___. | 없어요 / 있어요 / 좋아요 | نعتذر لضيق الوقت: 시간이 없어요. | We say no because of time: 시간이 없어요.
 ? – ___에서 만날까요? – 역 앞에서 만나요. | 어디 / 언제 / 뭐 | الجواب مكان: 어디에서. | The answer is a place: 어디에서.
@@ -232,7 +232,7 @@ rule | نقترح: 같이 갈까요? ونرشد: 똑바로 가세요. | We sugge
 ? 누르 씨는 지금 은행___ 있어요. | 에 / 에서 / 를 | مع 있어요: 은행에. | With 있어요: 은행에.
 ? 부산까지 기차___ 가요. | 로 / 으로 / 에서 | الوسيلة بعد حركة: 기차로. | The means, after a vowel: 기차로.
 ? 다음 사거리에서 왼쪽___ 가세요. | 으로 / 로 / 이 | الاتجاه بعد حرف ساكن: 왼쪽으로. | The direction, after a consonant: 왼쪽으로.
-? 내일 같이 점심을 ___? | 먹을까요 / 먹까요 / 먹일까요 | الاقتراح بعد حرف ساكن: 먹을까요. | A suggestion, after a consonant: 먹을까요.
+? 내일 같이 점심을 ___? | 먹을까요 / 먹까요 / 먹으까요 | الاقتراح بعد حرف ساكن: 먹을까요. | A suggestion, after a consonant: 먹을까요.
 ? – 여기에서 역까지 ___ 걸려요? – 십 분 걸려요. | 얼마나 / 어디 / 언제 | السؤال عن المدة: 얼마나. | We ask how long: 얼마나.
 ? 편지가 있어요. ___에 가요. | 우체국 / 공원 / 주차장 | نرسل الرسالة من مكتب البريد: 우체국. | We send letters at the post office: 우체국.
 ? 다음 역이 시청이에요. 우리는 거기에서 ___. | 내려요 / 먹어요 / 읽어요 | ننزل من المترو: 내려요. | We get off the metro: 내려요.

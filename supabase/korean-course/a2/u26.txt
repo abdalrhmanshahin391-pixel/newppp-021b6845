@@ -95,7 +95,7 @@ rule | الفاعل واحد في الفعلين. و 듣다 تصير 들으면�
 ? 텔레비전을 ___ 저녁을 먹었어요. | 보면서 / 보으면서 / 봤으면서 | بعد حركة -면서، والزمن يظهر في آخر الجملة فقط. | After a vowel -면서; the tense shows only at the end.
 ? 양파를 썰___ 울었어요. | 면서 / 으면서 / 고면서 | بعد ㄹ نضع -면서: 썰면서. | After ㄹ write -면서: 썰면서.
 ? 저는 빵을 먹으면서 ___. | 신문을 읽어요 / 동생이 자요 / 비가 와요 | الفاعل نفسه في الفعلين: أنا. | The same person does both: I do.
-? “웃으면서 인사했어요.” 웃고 인사를 ___ 했어요. | 같은 시간에 / 다른 날에 / 한 시간 후에 | -(으)면서 تعني في الوقت نفسه. | -(으)면서 means at the same time.
+? “웃으면서 인사했어요.” 두 가지를 ___ 했어요. | 같이 / 따로 / 다음 날 | -(으)면서 تعني في الوقت نفسه. | -(으)면서 means at the same time.
 ? 위험하니까 ___ 전화하지 마세요. | 운전하면서 / 운전하러 / 운전하기 | خطر أن نفعل الاثنين معًا: 운전하면서. | Doing both together is dangerous: 운전하면서.
 # 요리하다가 전화를 받았어요 | في منتصف الطبخ | In the middle of cooking
 rule | -다가 = يتوقف الفعل الأول قبل أن ينتهي ويبدأ غيره: 책을 읽다가 잤어요. | -다가 = the first action stops before it is finished and another begins: 책을 읽다가 잤어요.
@@ -130,14 +130,14 @@ rule | للأشياء 아무것도 (لا شيء)، وللأماكن 아무 데�
 > 냉장고에 아무것도 없어서 시장에 갔어요. | ذهبت إلى السوق لأن الثلاجة فارغة. | There was nothing in the fridge, so I went to the market.
 ? 이 요리는 아주 쉬워요. ___ 만들 수 있어요. | 누구나 / 아무도 / 아무것도 | فعل مثبت و«الجميع»: 누구나. | A positive verb and “everyone”: 누구나.
 ? 집에 ___ 없어요. 모두 나갔어요. | 아무도 / 누구나 / 언제나 | مع 없어요 ولا أحد: 아무도. | With 없어요, no one: 아무도.
-? 배가 아파서 ___ 안 먹었어요. | 아무것도 / 아무도 / 누구나 | لا شيء من الطعام: 아무것도. | Nothing to eat: 아무것도.
+? 배가 아파서 ___ 안 먹었어요. | 아무것도 / 뭐든지 / 누구나 | لا شيء من الطعام: 아무것도. | Nothing to eat: 아무것도.
 ? 시험이 어려웠어요. 아무도 답을 ___. | 몰랐어요 / 알았어요 / 말했어요 | 아무도 تحتاج فعلًا منفيًا في معناه: 몰랐어요. | 아무도 needs a negative verb: 몰랐어요.
 ? 이번 휴가에는 ___ 안 가고 집에서 쉬었어요. | 아무 데도 / 누구나 / 언제나 | مكان مع النفي: 아무 데도. | A place with a negative: 아무 데도.
 ? 우리 할머니는 ___ 아침 여섯 시에 일어나세요. | 언제나 / 아무도 / 아무것도 | دائمًا: 언제나. | Always: 언제나.
 # 뭐든지·언제든지·아무거나 | أي شيء، أي وقت | Anything, any time
 rule | كلمة السؤال مع -든지 = أيًّا كان: 뭐든지، 언제든지، 어디든지، 누구든지. | A question word with -든지 = no matter which: 뭐든지, 언제든지, 어디든지, 누구든지.
 rule | نستعملها للعرض والترحيب: 언제든지 오세요. 뭐든지 물어보세요. | We use them to offer and welcome: 언제든지 오세요. 뭐든지 물어보세요.
-rule | 아무거나 = أي شيء بلا اختيار، والفعل مثبت: 아무거나 괜찮아요. | 아무거나 = anything, I'm not choosing, with a positive verb: 아무거나 괜찮아요.
+rule | 아무거나 = أي شيء بلا اختيار، وغالبًا مع فعل مثبت: 아무거나 괜찮아요. | 아무거나 = anything, I'm not choosing; mostly with a positive verb: 아무거나 괜찮아요.
 - 뭐든지 잘 먹어요. | آكل كل شيء. | I eat anything.
 - 언제든지 전화하세요. | اتصل في أي وقت. | Call any time.
 - 어디든지 갈 수 있어요. | أستطيع أن أذهب إلى أي مكان. | I can go anywhere.
@@ -147,9 +147,9 @@ rule | 아무거나 = أي شيء بلا اختيار، والفعل مثبت: �
 ? 저는 ___ 잘 먹어요. 매운 것도 좋아해요. | 뭐든지 / 아무도 / 아무것도 | كل شيء مع فعل مثبت: 뭐든지. | Anything, with a positive verb: 뭐든지.
 ? – 뭐 마실까요? – ___ 괜찮아요. | 아무거나 / 아무도 / 아무것도 | أي شيء يناسبني: 아무거나. | Anything is fine: 아무거나.
 ? 우리 가게는 24시간 문을 열어요. ___ 오세요. | 언제든지 / 아무도 / 아무것도 | المحل مفتوح طوال اليوم: 언제든지. | Open all day: 언제든지.
-? 이 버스 표로 부산도 대구도 ___ 갈 수 있어요. | 어디든지 / 누구든지 / 아무 데도 | نتكلم عن الأماكن والفعل مثبت: 어디든지. | Places, with a positive verb: 어디든지.
+? 이 버스 표로 부산도 대구도 ___ 갈 수 있어요. | 어디든지 / 뭐든지 / 아무 데도 | نتكلم عن الأماكن والفعل مثبت: 어디든지. | Places, with a positive verb: 어디든지.
 ? 회원이 아니어도 돼요. ___ 들어오세요. | 누구든지 / 아무도 / 아무것도 | كل الناس مرحّب بهم: 누구든지. | Everybody is welcome: 누구든지.
-? 지금은 배가 불러요. ___ 먹고 싶지 않아요. | 아무것도 / 아무거나 / 뭐든지 | مع النفي: 아무것도. | With a negative: 아무것도.
+? 지금은 배가 불러요. ___ 먹고 싶지 않아요. | 아무것도 / 누구나 / 뭐든지 | مع النفي: 아무것도. | With a negative: 아무것도.
 
 @lesson R1 | 옥탑방의 화분 8: 마아물 | أصيص على السطح (8): المعمول | The flowerpot on the rooftop (8): Maamoul
 intro | تتذكّر معلّمة الرسم جدّ أونسو وقبعته الخضراء، وطلبت من سلمى أن تعود بعد أسبوع. تريد سلمى أن تشكرها بهدية من بلدها. | The art teacher remembers Eunseo's grandfather and his green hat, and asked Selma to come back in a week. Selma wants to bring her something from home.
@@ -160,14 +160,14 @@ rule | لاحظ 읽으면서 و 먹다가 و 아무도 في النص: كلها �
 - 대추야자 | تمر | dates
 - 봉투 | مظروف | envelope
 - 생각나다 | يخطر بالبال، يتذكّر | come to mind
-> 토요일에 셀마는 지은 씨하고 하준 씨 빵집에 갔어요. | يوم السبت ذهبت سلمى مع جيئون إلى مخبز هاجون. | On Saturday Selma went to Hajun's bakery with Jieun.
+> 토요일에 셀마는 지은 씨와 함께 하준 씨의 빵집에 갔어요. | يوم السبت ذهبت سلمى مع جيئون إلى مخبز هاجون. | On Saturday Selma went to Hajun's bakery with Jieun.
 > 셀마는 어머니의 요리법을 읽으면서 반죽을 만들었어요. | صنعت سلمى العجين وهي تقرأ وصفة أمها. | Selma made the dough while reading her mother's recipe.
 > 하준 씨는 대추야자를 작게 썰었어요. | وقطّع هاجون التمر قطعًا صغيرة. | Hajun cut the dates into small pieces.
 > 오븐에서 고소한 냄새가 났어요. 지은 씨는 벌써 배가 고팠어요. | فاحت من الفرن رائحة طيبة، وجاعت جيئون قبل أن ينضج. | A nutty smell came from the oven. Jieun was hungry already.
 > 저녁에 미술 선생님은 마아물을 드시다가 갑자기 말씀하셨어요. | في المساء كانت معلّمة الرسم تأكل المعمول، وفجأة قالت: | That evening the art teacher was eating a maamoul when she suddenly said:
-> “아, 생각났어요! 은서 할아버지의 편지가 있어요.” | آه، تذكّرت! عندي رسالة من جدّ أونسو. | “Ah, I remember! I have a letter from Eunseo's grandfather.”
+> “아, 생각났어요! 은서 할아버지의 편지가 있어요.” | «آه، تذكّرت! عندي رسالة من جدّ أونسو.» | “Ah, I remember! I have a letter from Eunseo's grandfather.”
 > 봉투가 비에 젖어서 집 번호는 아무도 읽을 수 없었어요. | كان المطر قد بلّل المظروف، فلم يستطع أحد قراءة رقم البيت. | Rain had wet the envelope, so no one could read the house number.
-> 하지만 길 이름은 남아 있었어요. “해바라기길.” 내일 거기에 누가 있을까요? | لكن اسم الشارع بقي: «شارع دوّار الشمس». من سيكون هناك غدًا؟ | But the street name was still there: “Sunflower Street”. Who will be there?
+> 하지만 길 이름은 남아 있었어요. “해바라기길.” 내일 거기에 누가 있을까요? | لكن اسم الشارع بقي: «شارع دوّار الشمس». من سيكون هناك غدًا؟ | But the street name was left: “Sunflower Street”. Who will be there tomorrow?
 ? 세 사람은 ___에서 마아물을 만들었어요. | 빵집 / 학교 / 옥탑방 | ذهبوا إلى مخبز هاجون. | They went to Hajun's bakery.
 ? 셀마는 ___의 요리법을 읽었어요. | 어머니 / 선생님 / 은서 | الوصفة من أمها. | The recipe is her mother's.
 ? 하준 씨는 ___를 썰었어요. | 대추야자 / 고기 / 감자 | قطّع هاجون التمر. | Hajun cut up the dates.

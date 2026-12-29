@@ -55,7 +55,7 @@ rule | تاريخ الميلاد من السنة إلى اليوم: 2004년 5월
 ? ___에 전화번호를 써 주세요. | 연락처 / 생년월일 / 이름 | رقم الهاتف في خانة 연락처. | A phone number goes under 연락처.
 ? 글을 다 읽으시고 여기에 ___하세요. | 서명 / 송금 / 요리 | نوقّع في آخر الورقة: 서명. | We sign at the end: 서명.
 ? – 언제 ___ 수 있어요? – 다음 주 월요일에 오세요. | 받을 / 받는 / 받은 | قبل 수 있어요 صيغة -(으)ㄹ: 받을. | Before 수 있어요 the -(으)ㄹ form: 받을.
-? 신분증을 ___ 주세요. – 네, 여기 있어요. | 보여 / 봐 / 들려 | نُري البطاقة: 보여 주다. | To show the card: 보여 주다.
+? – 신분증을 ___ 주세요. – 네, 여기 있어요. | 보여 / 보이고 / 들려 | نُري البطاقة: 보여 주다. | To show the card: 보여 주다.
 ? 이제 다 ___. 안녕히 가세요. | 됐어요 / 됬어요 / 되요 | الكلمة 됐어요 = 되었어요. | 됐어요 is short for 되었어요.
 
 @words W2 | الأوراق والدوائر والتصليح | Documents, offices and repairs
@@ -73,7 +73,7 @@ rule | تاريخ الميلاد من السنة إلى اليوم: 2004년 5월
 수리해요 | يصلّح (수리하다) | repair (수리하다) | 이 가게에서 자전거를 수리해요. | يصلّحون الدراجات في هذا المحل. | They repair bicycles in this shop. | 🔧
 * {서류}를 이메일로 보내도 돼요? | هل يمكنني أن أرسل الأوراق بالبريد الإلكتروني؟ | May I send the documents by email?
 * 비자를 {신청하려고} 사진을 찍었어요. | التقطت صورة لأتقدّم بطلب التأشيرة. | I had my photo taken to apply for a visa.
-* 고장 난 세탁기를 어제 {수리했어요}. | صلّحنا أمس الغسّالة المعطّلة. | We had the broken washing machine repaired yesterday.
+* 고장 난 세탁기를 어제 {수리했어요}. | صلّحنا أمس الغسّالة المعطّلة. | We repaired the broken washing machine yesterday.
 * {증명서}는 인터넷으로도 받을 수 있어요. | يمكن الحصول على الشهادة عبر الإنترنت أيضًا. | You can get the certificate online too.
 * {신분증}이 없으면 들어갈 수 없어요. | لا يمكن الدخول بلا بطاقة هوية. | You can't go in without an ID card.
 * 신청서는 내일까지 {제출하세요}. | سلّم الاستمارة حتى الغد. | Hand in the form by tomorrow.
@@ -160,13 +160,13 @@ rule | لاحظ 들어 드릴까요 و 써 놓았어요 و 받아 주시겠어�
 - 아내 | زوجة | wife
 - 급해요 | مستعجل | be in a hurry, be urgent
 > 토요일에 셀마는 화분을 안고 강릉에 가는 기차를 탔어요. | يوم السبت ركبت سلمى القطار إلى غانغنونغ والأصيص بين ذراعيها. | On Saturday Selma took the train to Gangneung with the pot in her arms.
-> 옆자리 아주머니가 물었어요. “화분이 무겁지요? 제가 들어 드릴까요?” | سألتها السيدة المجاورة: الأصيص ثقيل، صحيح؟ هل أحمله عنك؟ | The lady beside her asked, “It's heavy, isn't it? Shall I hold it for you?”
+> 옆자리 아주머니가 물었어요. “화분이 무겁지요? 제가 들어 드릴까요?” | سألتها السيدة المجاورة: «الأصيص ثقيل، صحيح؟ هل أحمله عنك؟» | The lady beside her asked, “It's heavy, isn't it? Shall I hold it for you?”
 > 바닷가에서 은서하고 최 할아버지가 기다리고 계셨어요. | كانت أونسو والجدّ تشوي ينتظران عند البحر. | Eunseo and Grandfather Choi were waiting by the sea.
-> 할아버지는 연세가 여든이셨어요. “이 씨앗은 아내하고 같이 심었어요.” | كان الجدّ في الثمانين. قال: زرعت هذه البذور مع زوجتي. | He was eighty years old. “I planted these seeds with my wife.”
-> “그런데 아내가 갑자기 아파서 그날 밤에 병원으로 갔어요.” | لكن زوجتي مرضت فجأة، فذهبنا إلى المستشفى في تلك الليلة. | “But my wife suddenly fell ill, and we went to the hospital that night.”
-> “너무 급해서 화분을 못 가져갔어요. 그래서 메모만 써 놓았어요.” | كنا مستعجلين فلم نأخذ الأصيص. تركت ورقة فقط. | “It was so urgent that I couldn't take the pot. I just left a note.”
-> 셀마는 화분을 드렸어요. “할아버지, 이제 받아 주시겠어요?” | قدّمت سلمى الأصيص: هلّا أخذته الآن يا جدّي؟ | Selma held out the pot. “Will you take it back now, Grandfather?”
-> 할아버지는 조용히 웃으셨어요. “같이 기다려 주시겠어요? 3월에 꽃이 피어요.” | ابتسم الجدّ بهدوء: هلّا انتظرتِ معي؟ يزهر في آذار. | He smiled quietly. “Will you wait with me? It flowers in March.”
+> 할아버지는 연세가 여든이셨어요. “이 씨앗은 아내하고 같이 심었어요.” | كان الجدّ في الثمانين. قال: «زرعت هذه البذور مع زوجتي.» | He was eighty years old. “I planted these seeds with my wife.”
+> “그런데 아내가 갑자기 아파서 그날 밤에 병원으로 갔어요.” | «لكن زوجتي مرضت فجأة، فذهبنا إلى المستشفى في تلك الليلة.» | “But my wife suddenly fell ill, and we went to the hospital that night.”
+> “너무 급해서 화분을 못 가져갔어요. 그래서 메모만 써 놓았어요.” | «كنا مستعجلين فلم نأخذ الأصيص. تركت ورقة فقط.» | “It was so urgent that I couldn't take the pot. I just left a note.”
+> 셀마는 화분을 드렸어요. “할아버지, 이제 받아 주시겠어요?” | قدّمت سلمى الأصيص: «هلّا أخذته الآن يا جدّي؟» | Selma held out the pot. “Will you take it back now, Grandfather?”
+> 할아버지는 조용히 웃으셨어요. “같이 기다려 주시겠어요? 3월에 꽃이 피어요.” | ابتسم الجدّ بهدوء: «هلّا انتظرتِ معي؟ يزهر في آذار.» | He smiled quietly. “Will you wait with me? It flowers in March.”
 ? 셀마는 ___를 타고 강릉에 갔어요. | 기차 / 비행기 / 자전거 | ذهبت بالقطار. | She went by train.
 ? 옆자리 아주머니는 화분을 ___ 싶어 했어요. | 들어 주고 / 사고 / 버리고 | أرادت أن تساعد سلمى. | She wanted to help Selma.
 ? 할아버지는 씨앗을 ___하고 같이 심으셨어요. | 아내 / 손녀 / 친구 | زرعها مع زوجته. | He planted them with his wife.

@@ -3,7 +3,7 @@
 @words W1 | أيام الأسبوع وأوقات اليوم | Days and parts of the day
 월요일 | يوم الاثنين | Monday | 월요일에 학교에 가요. | أذهب إلى المدرسة يوم الاثنين. | I go to school on Monday. | 📅
 화요일 | يوم الثلاثاء | Tuesday | 화요일은 수업이 없어요. | لا يوجد درس يوم الثلاثاء. | There is no class on Tuesday. | 🔥
-수요일 | يوم الأربعاء | Wednesday | 수요일에 할머니가 와요. | جدتي تأتي يوم الأربعاء. | My grandmother is coming on Wednesday. | 💧
+수요일 | يوم الأربعاء | Wednesday | 수요일에 삼촌이 와요. | عمّي يأتي يوم الأربعاء. | My uncle is coming on Wednesday. | 💧
 목요일 | يوم الخميس | Thursday | 오늘은 목요일이에요. | اليوم الخميس. | Today is Thursday. | 🌳
 금요일 | يوم الجمعة | Friday | 금요일 저녁에 친구를 만나요. | ألتقي صديقي مساء الجمعة. | I meet my friend on Friday evening. | 🎉
 토요일 | يوم السبت | Saturday | 토요일에도 일해요. | أعمل يوم السبت أيضًا. | I work on Saturday too. | 🛒
@@ -63,10 +63,10 @@ rule | أسبوع العمل في كوريا من الاثنين إلى الجم
 끝나요 | ينتهي (끝나다) | end, finish (끝나다) | 수업은 열두 시에 끝나요. | ينتهي الدرس في الثانية عشرة. | Class ends at twelve. | 🏁
 기다려요 | ينتظر (기다리다) | wait (기다리다) | 저는 여기에서 친구를 기다려요. | أنتظر صديقي هنا. | I'm waiting for my friend here. | ⏳
 쉬어요 | يرتاح (쉬다) | rest (쉬다) | 우리는 일요일에 집에서 쉬어요. | نرتاح في البيت يوم الأحد. | We rest at home on Sunday. | 😌
-앉아요 | يجلس (앉다) | sit (앉다) | 할아버지가 의자에 앉아요. | يجلس جدّي على الكرسي. | My grandfather sits down on the chair. | 🪑
+앉아요 | يجلس (앉다) | sit (앉다) | 아이가 의자에 앉아요. | يجلس الطفل على الكرسي. | The child sits down on the chair. | 🪑
 열어요 | يفتح (열다) | open (열다) | 아침에 창문을 열어요. | أفتح النافذة صباحًا. | I open the window in the morning. | 🔓
 닫아요 | يغلق (닫다) | close (닫다) | 저녁에는 창문을 닫아요. | أغلق النافذة مساءً. | In the evening I close the window. | 🔒
-말해요 | يتكلّم، يقول (말하다) | speak, say (말하다) | 선생님은 천천히 말해요. | المعلّم يتكلّم ببطء. | The teacher speaks slowly. | 💬
+말해요 | يتكلّم، يقول (말하다) | speak, say (말하다) | 지은 씨는 천천히 말해요. | جيئون تتكلّم ببطء. | Jieun speaks slowly. | 💬
 알아요 | يعرف (알다) | know (알다) | 저는 그 사람을 알아요. | أعرف ذلك الشخص. | I know that person. | 💡
 몰라요 | لا يعرف (모르다) | not know (모르다) | 저는 전화번호를 몰라요. | لا أعرف رقم الهاتف. | I don't know the phone number. | 🤷
 바빠요 | مشغول (바쁘다) | busy (바쁘다) | 저는 월요일에 아주 바빠요. | أنا مشغول جدًا يوم الاثنين. | I'm very busy on Monday. | 🏃

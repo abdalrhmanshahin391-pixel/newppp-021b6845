@@ -9,7 +9,7 @@
 귀 | أذن | ear | 토끼는 귀가 길어요. | الأرنب طويل الأذنين. | A rabbit has long ears. | 👂
 목 | رقبة، حلق | neck, throat | 어제부터 목이 아파요. | يؤلمني حلقي منذ أمس. | My throat has hurt since yesterday. | 🦒
 어깨 | كتف | shoulder | 가방이 무거워요. 어깨가 아파요. | الحقيبة ثقيلة. يؤلمني كتفي. | The bag is heavy. My shoulder hurts. | 🎒
-허리 | خصر، أسفل الظهر | waist, lower back | 오래 앉았어요. 허리가 아파요. | جلست طويلًا. يؤلمني أسفل ظهري. | I sat for a long time. My lower back hurts. | 🪑
+허리 | خصر، أسفل الظهر | waist, lower back | 오래 앉아 있었어요. 허리가 아파요. | جلست طويلًا. يؤلمني أسفل ظهري. | I sat for a long time. My lower back hurts. | 🪑
 손 | يد | hand | 밥을 먹기 전에 손을 씻으세요. | اغسل يديك قبل الأكل. | Wash your hands before you eat. | ✋
 발 | قدم | foot | 많이 걸었어요. 발이 아파요. | مشيت كثيرًا. تؤلمني قدماي. | I walked a lot. My feet hurt. | 🦶
 배 | بطن | stomach, belly | 배가 고파요. 밥을 먹어요. | أنا جائع. لنأكل. | I'm hungry. Let's eat. | 🍽️
@@ -68,7 +68,7 @@ rule | نطلب دواءً لشيء: 감기약 주세요. | We ask for medicine 
 두통 | صداع | headache | 어제는 두통이 심했어요. | كان الصداع شديدًا أمس. | I had a bad headache yesterday. | 🤕
 주사 | حقنة، إبرة | injection | 병원에서 주사를 맞았어요. | أخذت حقنة في المستشفى. | I had an injection at the hospital. | 💉
 환자 | مريض | patient | 병원에 환자가 많아요. | في المستشفى مرضى كثيرون. | There are many patients in the hospital. | 🏥
-처방전 | وصفة طبية | prescription | 약국에 처방전을 주세요. | أعطِ الوصفة الطبية للصيدلية. | Give the prescription to the pharmacy. | 📝
+처방전 | وصفة طبية | prescription | 약국에 처방전을 가져가세요. | خذ الوصفة الطبية إلى الصيدلية. | Take the prescription to the pharmacy. | 📝
 체온계 | ميزان حرارة | thermometer | 집에 체온계가 있어요? | هل عندكم ميزان حرارة في البيت؟ | Do you have a thermometer at home? | 🌡️
 아파요 | يؤلم، مريض (아프다) | hurt, be ill (아프다) | 동생이 많이 아파요. | أخي الصغير مريض جدًا. | My little brother is very ill. | 🤒
 푹 | جيدًا وبعمق (للنوم والراحة) | well, deeply (sleep, rest) | 어젯밤에 푹 잤어요. | نمت نومًا عميقًا الليلة الماضية. | I slept well last night. | 😴
@@ -152,8 +152,8 @@ rule | نسأل الإذن: 들어가도 돼요? والجواب: 네, 돼요 أ�
 ? – 여기에 앉아도 돼요? – 네, ___. | 돼요 / 안 돼요 / 못 앉아요 | الجواب «نعم»: 돼요. | The answer is “yes”: 돼요.
 ? 병원이에요. 크게 말하면 ___. | 안 돼요 / 돼요 / 해야 해요 | الكلام بصوت عالٍ ممنوع هنا: 안 돼요. | Speaking loudly is not allowed here: 안 돼요.
 ? 배가 아파요. 매운 음식을 ___ 안 돼요. | 먹으면 / 먹면 / 먹어면 | بعد حرف ساكن: 먹으면. | After a consonant: 먹으면.
-? 빨간색이에요. 길을 ___ 안 돼요. | 건너면 / 건너으면 / 건너고 | الجذع 건너 بلا حرف ساكن: 건너면. | Stem 건너 without a final consonant: 건너면.
-? – 이 옷을 입어도 돼요? – 네, ___ 돼요. | 입어도 / 입으면 / 입고 | الإذن: 입어도 돼요. | Permission: 입어도 돼요.
+? 신호등이 빨간색이에요. 길을 ___ 안 돼요. | 건너면 / 건너으면 / 건너고 | الجذع 건너 بلا حرف ساكن: 건너면. | Stem 건너 without a final consonant: 건너면.
+? – 이 옷을 입어도 돼요? – 네, ___ 돼요. | 입어도 / 입지 / 입고 | الإذن: 입어도 돼요. | Permission: 입어도 돼요.
 
 @lesson R1 | 읽기: 칼리드가 아파요 | نص للقراءة: خالد مريض | Reading: Khalid is ill
 intro | خالد مريض منذ أمس، فذهب إلى الطبيبة. نقرأ ما دار بينهما. | Khalid has been ill since yesterday and goes to the doctor. We read what they say.
@@ -191,8 +191,8 @@ rule | من الجذر 약: 약국 مكان الدواء، و 약사 الشخص 
 > 누르 씨는 의대 학생이에요. | نور تدرس في كلية الطب. | Nur is a medical student.
 > 저는 저녁에 영어 학원에 가요. | أذهب مساءً إلى معهد اللغة الإنجليزية. | In the evening I go to an English language school.
 ? 이분은 약국에서 일해요. ___예요. | 약사 / 의사 / 환자 | من يعمل في الصيدلية: 약사. | Someone who works in a pharmacy: 약사.
-? 라나 씨는 의사 공부를 해요. ___ 학생이에요. | 의대 / 병실 / 약국 | ندرس الطب في 의대. | We study medicine at the 의대.
-? 할머니는 병원에 계세요. 할머니 ___은 삼 층이에요. | 병실 / 학원 / 약국 | غرفة المريض في المستشفى: 병실. | A patient's room in hospital: 병실.
+? 라나 씨는 의학을 공부해요. ___ 학생이에요. | 의대 / 병실 / 약국 | ندرس الطب في 의대. | We study medicine at the 의대.
+? 할머니는 병원에 계세요. 할머니 ___은 삼 층에 있어요. | 병실 / 학원 / 약국 | غرفة المريض في المستشفى: 병실. | A patient's room in hospital: 병실.
 ? 저는 피아노를 배워요. 피아노 ___에 가요. | 학원 / 병원 / 병실 | نتعلم في معهد خاص: 학원. | We learn at a private school: 학원.
 ? “약사, 감기약”에서 같은 글자는 ___이에요. | 약 / 감 / 국 | المقطع المشترك 약 = دواء. | The shared syllable 약 = medicine.
 ? “병원, 병실”의 “병”은 ___ 거예요. | 아픈 / 맛있는 / 재미있는 | 병 = مرض، أي شيء مؤلم. | 병 = illness, something that hurts.
@@ -217,4 +217,4 @@ rule | 가야 해요 يجب، 가도 돼요 يجوز، 가면 안 돼요 لا ي
 ? 많이 걸었어요. ___이 아파요. | 발 / 귀 / 코 | بعد المشي الطويل: 발. | After a long walk: 발.
 ? 겨울이에요. ___에 걸렸어요. 콧물이 나요. | 감기 / 약국 / 어깨 | الرشح من علامات الزكام: 감기. | A runny nose is a sign of a cold: 감기.
 ? 할아버지, 이 약을 식후에 ___. | 드세요 / 먹세요 / 주무세요 | بالاحترام: 드세요. | Politely: 드세요.
-? 열이 나요? ___가 어디 있어요? | 체온계 / 환자 / 주사 | نقيس الحرارة بـ 체온계. | We measure a fever with a 체온계.
+? 열이 나요? ___가 어디 있어요? | 체온계 / 어깨 / 주사 | نقيس الحرارة بـ 체온계. | We measure a fever with a 체온계.

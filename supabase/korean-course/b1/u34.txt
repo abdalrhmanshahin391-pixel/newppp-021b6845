@@ -68,7 +68,7 @@ rule | وننصح بـ -는 게 좋아요: 매일 조금씩 공부하는 게 좋
 밑줄 | خط تحت الكلام | underline | 중요한 문장에 밑줄을 그어요. | أضع خطًا تحت الجمل المهمة. | I underline the important sentences. | 🖍️
 필기해요 | يدوّن ملاحظات (필기하다) | take notes (필기하다) | 지은 씨는 강의를 들으면서 필기해요. | تدوّن جيئون الملاحظات وهي تسمع المحاضرة. | Jieun takes notes while she listens to the lecture. | ✍️
 요약해요 | يلخّص (요약하다) | summarise (요약하다) | 책을 읽고 중요한 내용을 요약해요. | أقرأ الكتاب وألخّص الأفكار المهمة. | I read the book and summarise the main points. | 📄
-집중해요 | يركّز (집중하다) | concentrate (집중하다) | 저는 아침에 공부에 더 잘 집중해요. | أركّز في الدراسة أكثر في الصباح. | I concentrate on my studies better in the morning. | 🎯
+집중해요 | يركّز (집중하다) | concentrate (집중하다) | 저는 휴대폰을 끄고 공부에 집중해요. | أطفئ هاتفي وأركّز في الدراسة. | I switch my phone off and concentrate on my studies. | 🎯
 예습해요 | يحضّر الدرس قبل الحصة (예습하다) | prepare a lesson in advance (예습하다) | 수업 전에 새 단어를 예습해요. | أحضّر الكلمات الجديدة قبل الدرس. | I go over the new words before class. | 📖
 합격해요 | ينجح في امتحان (합격하다) | pass an exam (합격하다) | 열심히 준비한 사람이 시험에 합격해요. | ينجح في الامتحان من يستعدّ بجدّ. | People who prepare hard pass the exam. | 🎉
 * 시험에 {합격하면} 제가 맛있는 저녁을 살게요. | إذا نجحت في الامتحان فالعشاء عليّ. | If I pass the exam, I'll buy you a nice dinner.

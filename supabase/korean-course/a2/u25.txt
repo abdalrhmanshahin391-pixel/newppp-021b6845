@@ -14,9 +14,9 @@
 염색해요 | يصبغ شعره (염색하다) | dye (염색하다) | 저는 머리를 갈색으로 염색해요. | أصبغ شعري باللون البنّي. | I dye my hair brown. | 🎨
 닮았어요 | يُشبه (닮다) | look like, resemble (닮다) | 저는 아버지를 많이 닮았어요. | أشبه أبي كثيرًا. | I look a lot like my father. | 👨‍👦
 * 저는 {곱슬머리}인데 동생은 생머리예요. | شعري مجعّد، أما أخي فشعره أملس. | I have curly hair, but my brother's is straight.
-* 아기가 엄마하고 똑같이 {닮았어요}. | الطفل يشبه أمه تمامًا. | The baby looks just like its mother.
+* 아기가 엄마를 꼭 {닮았어요}. | الطفل يشبه أمه تمامًا. | The baby looks just like its mother.
 * 머리를 짧게 자르고 {염색했어요}. | قصصت شعري وصبغته. | I had my hair cut short and dyed it.
-* 삼촌은 {수염}이 있고 안경을 쓰셨어요. | لعمّي لحية ويلبس نظّارة. | My uncle has a beard and wears glasses.
+* 삼촌은 {수염}이 있으시고 안경을 쓰셨어요. | لعمّي لحية ويلبس نظّارة. | My uncle has a beard and wears glasses.
 * 웃을 때 {보조개}가 정말 귀여워요. | غمّازتها لطيفة حقًا حين تبتسم. | Her dimples are really cute when she smiles.
 * 햇빛이 강하면 {피부}가 아파요. | تؤلمني بشرتي إذا كانت الشمس قوية. | When the sun is strong my skin hurts.
 
@@ -43,7 +43,7 @@ rule | ما يلبسه الشخص الآن: 모자를 쓴 사람، 안경을 쓴
 # 성격이 어때요? | كيف طبعه؟ | What is his character like?
 rule | نسأل عن الطبع: 성격이 어때요? ونجيب: 성격이 밝아요 (مرح). | Ask about character: 성격이 어때요? Answer: 성격이 밝아요 (cheerful).
 rule | نجمع وصفين متعاكسين بـ -지만 أو -(으)ㄴ데: 조용하지만 재미있어요. | Two sides that pull apart: -지만 or -(으)ㄴ데: 조용하지만 재미있어요.
-rule | نسأل عن الطبع عمومًا: 어떤 사람이에요? ولا نحكم على الناس بمظهرهم. | To ask what someone is like: 어떤 사람이에요? The answer is about character, not looks.
+rule | نسأل عن الطبع عمومًا: 어떤 사람이에요? والجواب عن الطبع لا عن الشكل. | To ask what someone is like: 어떤 사람이에요? The answer is about character, not looks.
 - 어떤 사람이에요? | أي نوع من الناس هو؟ | What is he like?
 - 성격이 밝아요. | طبعه مرح. | He has a cheerful nature.
 - 마음이 따뜻해요. | طيّب القلب. | She is warm-hearted.
@@ -131,7 +131,7 @@ rule | مع الاسم نقول 이/가 되다: 봄이 됐어요، 의사가 됐
 > 매일 연습하면 발음이 좋아져요. | يتحسّن نطقك إذا تدرّبت كل يوم. | If you practise every day, your pronunciation gets better.
 ? 이제 11월이에요. 날씨가 ___. | 추워졌어요 / 춥어졌어요 / 추운졌어요 | الصيغة من 추워요: 추워졌어요. | The form comes from 추워요: 추워졌어요.
 ? 매일 운동해서 건강이 ___. | 좋아졌어요 / 나빠졌어요 / 추워졌어요 | الرياضة تحسّن الصحة. | Exercise improves the health.
-? 동생이 키가 많이 ___. 작년 바지가 짧아요. | 커졌어요 / 작아졌어요 / 짧아졌어요 | قِصَر البنطال يعني أنه طال. | The trousers are short, so he has grown.
+? 동생의 발이 많이 ___. 작년 신발이 작아요. | 커졌어요 / 작아졌어요 / 짧아졌어요 | صار حذاؤه القديم صغيرًا عليه، إذن كبرت قدمه. | Last year's shoes are too small, so his feet have grown.
 ? 3월이에요. 이제 봄이 ___. | 됐어요 / 했어요 / 졌어요 | مع الاسم: 이/가 되다. | With a noun: 이/가 되다.
 ? 부끄러워서 얼굴이 ___. | 빨개졌어요 / 빨간졌어요 / 빨갛졌어요 | من 빨개요: 빨개졌어요. | From 빨개요: 빨개졌어요.
 ? 청소를 해서 방이 ___. | 깨끗해졌어요 / 깨끗했어졌어요 / 깨끗한졌어요 | من 깨끗해요: 깨끗해졌어요. | From 깨끗해요: 깨끗해졌어요.

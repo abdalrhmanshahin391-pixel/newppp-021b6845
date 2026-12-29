@@ -1,0 +1,216 @@
+@unit 61 | الفن والجمال | Art and beauty
+
+@words W1 | الفنون البصرية | The visual arts
+조각 | نحت، تمثال منحوت | sculpture | 공원 입구에 커다란 조각이 서 있어요. | تقف منحوتة ضخمة عند مدخل الحديقة. | A huge sculpture stands at the park entrance. | 🗿
+유화 | لوحة زيتية | oil painting | 유화는 마르는 데 시간이 오래 걸려요. | تحتاج اللوحة الزيتية إلى وقت طويل لتجفّ. | An oil painting takes a long time to dry. | 🖼️
+수묵화 | رسم بالحبر الأسود | ink painting | 수묵화는 먹의 진하기로 거리를 나타내요. | يعبّر رسم الحبر عن المسافة بدرجة السواد. | Ink painting shows distance by how dark the ink is. | 🎋
+초상화 | صورة شخصية مرسومة | portrait | 거실에 할아버지의 초상화가 걸려 있어요. | صورة جدّي المرسومة معلّقة في غرفة الجلوس. | My grandfather's portrait hangs in the living room. | 🧔
+정물화 | لوحة طبيعة صامتة | still life | 과일과 꽃병을 놓고 정물화를 연습했어요. | وضعت فاكهة ومزهرية وتدرّبت على الطبيعة الصامتة. | I set out fruit and a vase and practised a still life. | 🍎
+도자기 | خزف، فخّار | pottery, ceramics | 이 찻잔은 손으로 만든 도자기예요. | فنجان الشاي هذا خزف مصنوع باليد. | This teacup is handmade pottery. | 🏺
+붓 | ريشة، فرشاة رسم | brush | 가는 붓으로 나뭇가지를 그렸어요. | رسمت الأغصان بريشة رفيعة. | I painted the branches with a thin brush. | 🖌️
+물감 | ألوان الرسم | paint (for pictures) | 아이 옷에 파란 물감이 묻었어요. | تلطّخت ملابس الطفل بلون أزرق. | The child got blue paint on their clothes. | 🎨
+색감 | إحساس الألوان، انسجامها | sense of colour, colouring | 이 화가는 색감이 정말 따뜻해요. | ألوان هذا الرسّام دافئة حقًا. | This painter's colours are truly warm. | 🌈
+구도 | تكوين اللوحة | composition (of a picture) | 사진은 빛만큼 구도도 중요해요. | التكوين في الصورة مهمّ مثل الضوء. | In a photo, composition matters as much as light. | 📐
+여백 | الفراغ المتروك في اللوحة | blank space, empty area | 동양화에서는 여백도 그림의 일부예요. | في الرسم الشرقي يكون الفراغ جزءًا من اللوحة. | In East Asian painting, blank space is part of the picture. | ⬜
+빚어요 | يشكّل الطين بيديه (빚다) | shape clay by hand (빚다) | 소라 씨는 흙으로 작은 접시를 빚어요. | تشكّل سورا من الطين صحنًا صغيرًا. | Sora shapes a small plate out of clay. | 🤲
+* 박물관에서 고려 시대의 {도자기}를 봤어요. | رأيت في المتحف خزفًا من عهد مملكة غوريو. | I saw Goryeo-period pottery at the museum.
+* 물을 많이 섞으면 {물감}이 연해져요. | يصير اللون أخفّ إذا خلطناه بماء كثير. | Paint gets paler if you mix in a lot of water.
+* 화면에 {여백}이 있어서 마음이 편안해요. | يرتاح القلب لأن في الصورة فراغًا. | The blank space in the picture puts the mind at ease.
+* 그 {초상화}의 눈은 꼭 살아 있는 것 같아요. | تبدو العينان في تلك الصورة كأنهما حيّتان. | The eyes in that portrait look quite alive.
+* 할머니는 추석마다 송편을 예쁘게 {빚으셨어요}. | كانت جدّتي تشكّل كعك السونغبيون بجمال كل عيد حصاد. | Grandmother shaped pretty songpyeon every Chuseok.
+* 사진을 찍기 전에 {구도}를 먼저 생각하세요. | فكّر في التكوين قبل أن تلتقط الصورة. | Think about the composition before you take a photo.
+
+@lesson S1 | 작품 비평하기 | ننقد عملًا فنيًا | Commenting on a work of art
+intro | أمام لوحة لا يكفي أن نقول «جميلة». نتعلّم أن نصف ما نراه، ثم ما نشعر به، وأن ننتقد بلطف من غير أن نجرح الفنان. | In front of a picture, “it's nice” is not enough. We learn to say what we see, then what we feel, and to criticise kindly without hurting the artist.
+sum | نصف ثم نشعر: 색감이 인상적이에요، 따뜻한 느낌이 들어요. وننقد بلطف: 다만 조금 아쉬워요. | Describe, then say how it feels: 색감이 인상적이에요, 따뜻한 느낌이 들어요. Criticise kindly: 다만 조금 아쉬워요.
+# 따뜻한 느낌이 들어요 | تعطي شعورًا بالدفء | It gives a warm feeling
+rule | نشير إلى ما يلفت النظر: 색감이 인상적이에요، 구도가 재미있어요. | Point to what strikes you: 색감이 인상적이에요, 구도가 재미있어요.
+rule | ونعبّر عن الشعور: -(으)ㄴ/는 느낌이 들어요: 따뜻한 느낌이 들어요. | And say how it feels: -(으)ㄴ/는 느낌이 들어요: 따뜻한 느낌이 들어요.
+rule | ونفسّر قصد الفنان: 작가는 …을 표현하고 싶었던 것 같아요. | And read the artist's intention: 작가는 …을 표현하고 싶었던 것 같아요.
+- 색감이 따뜻해요. | ألوانها دافئة. | The colours are warm.
+- 쓸쓸한 느낌이 들어요. | تعطي شعورًا بالوحشة. | It feels lonely.
+- 눈길을 끌어요. | يلفت النظر. | It catches the eye.
+- 무엇을 표현한 걸까요? | ماذا أراد أن يعبّر عنه؟ | What might it express?
+- 볼수록 마음에 들어요. | يعجبني أكثر كلما نظرت إليه. | The more I look, the more I like it.
+> 이 그림에서는 쓸쓸한 느낌이 들어요. | تعطيني هذه اللوحة شعورًا بالوحشة. | This picture gives me a lonely feeling.
+> 작가는 고향의 겨울을 표현하고 싶었던 것 같아요. | يبدو أن الفنان أراد أن يصوّر شتاء بلدته. | I think the artist wanted to express winter back home.
+? 노란색이 많아서 따뜻한 느낌이 ___. | 들어요 / 해요 / 와요 | العبارة ثابتة: 느낌이 들다. | A fixed phrase: 느낌이 들다.
+? 빈 의자 하나만 있어서 ___ 느낌이 들어요. | 쓸쓸한 / 시끄러운 / 바쁜 | كرسي وحيد فارغ: وحشة. | One empty chair: loneliness.
+? 가운데의 빨간 점이 눈길을 ___. | 끌어요 / 빌려요 / 닦아요 | يلفت النظر: 눈길을 끌다. | To catch the eye: 눈길을 끌다.
+? 화가는 어머니에 대한 그리움을 ___ 싶었던 것 같아요. | 표현하고 / 판매하고 / 설치하고 | الفنان يعبّر عن شعور: 표현하다. | An artist expresses a feeling: 표현하다.
+? 조용한 느낌이 ___ 그림이에요. | 드는 / 들어 / 들은 | فعل قبل اسم: 들다 ← 드는. | A verb before a noun: 들다 → 드는.
+? 처음에는 몰랐는데 ___ 마음에 들어요. | 볼수록 / 보느라고 / 보려면 | كلما نظرنا أكثر: 볼수록. | The more one looks: 볼수록.
+# 다만 조금 아쉬워요 | لكن ينقصه شيء | It's just a little disappointing
+rule | نبدأ بالمديح ثم 다만 (إلا أنّ): 색은 아름다워요. 다만 조금 어두워요. | Praise first, then 다만 (only, just): 색은 아름다워요. 다만 조금 어두워요.
+rule | 아쉬워요 ألطف من 안 좋아요: كان يمكن أن يكون أفضل. | 아쉬워요 is kinder than 안 좋아요: it could have been even better.
+rule | ونقترح: -았/었으면 더 좋았을 것 같아요. | And suggest: -았/었으면 더 좋았을 것 같아요.
+- 다만 | إلا أنّ، لكن فقط | only, it's just that
+- 조금 아쉬워요. | ينقصه شيء، يا للأسف. | It falls a little short.
+- 더 컸으면 좋았을 것 같아요. | لو كان أكبر لكان أفضل. | It might have been better larger.
+- 제 취향은 아니에요. | ليس على ذوقي. | It's not to my taste.
+> 색은 아름다운데 구도가 조금 아쉬워요. | الألوان جميلة، لكن التكوين ينقصه شيء. | The colours are lovely, but the composition falls a little short.
+> 여백이 더 많았으면 좋았을 것 같아요. | أظنّ أن فراغًا أكثر كان سيجعلها أجمل. | I think more blank space would have made it better.
+? 조각은 훌륭해요. ___ 설명이 너무 짧아요. | 다만 / 따라서 / 게다가 | مديح ثم ملاحظة: 다만. | Praise, then a reservation: 다만.
+? 색감은 좋은데 제목이 조금 ___. | 아쉬워요 / 완벽해요 / 훌륭해요 | بعد «لكن» نقد لطيف: 아쉽다. | After “but” comes mild criticism: 아쉽다.
+? 배경이 더 밝았으면 ___ 것 같아요. | 좋았을 / 좋은 / 좋을까 | تمنٍّ عن أمر مضى: 좋았을 것 같다. | A wish about something done: 좋았을 것 같다.
+? 유명한 작품이지만 제 ___은 아니에요. | 취향 / 물감 / 붓 | ليس على ذوقي: 제 취향은 아니에요. | Not to my taste: 제 취향은 아니에요.
+? 친구의 그림을 부드럽게 비평할 때 알맞은 말은 “___”이다. | 색은 좋은데 조금 어두워요 / 정말 못 그렸네요 / 이게 뭐예요? 버리세요 | مديح أولًا ثم ملاحظة صغيرة. | Praise first, then a small remark.
+? 인물의 표정이 조금 더 ___ 좋았을 것 같아요. | 자연스러웠으면 / 자연스러워서 / 자연스럽지만 | العبارة: -았/었으면 좋았을 것 같다. | The phrase: -았/었으면 좋았을 것 같다.
+
+@words W2 | الذوق والنقد | Taste and criticism
+취향 | ذوق شخصي | taste, preference | 우리는 음악 취향이 비슷해요. | ذوقنا في الموسيقا متقارب. | We have similar taste in music. | 🎧
+안목 | عين خبيرة، حسن تمييز | a good eye, discernment | 어머니는 그릇을 고르는 안목이 있으세요. | لأمي عين خبيرة في اختيار الأواني. | My mother has a good eye for choosing dishes. | 🧐
+걸작 | تحفة فنية | masterpiece | 이 영화는 감독의 마지막 걸작이에요. | هذا الفيلم آخر تحفة للمخرج. | This film is the director's last masterpiece. | 🏆
+비평가 | ناقد | critic | 비평가들은 그 전시를 높이 평가했어요. | أشاد النقّاد بذلك المعرض. | Critics thought highly of the exhibition. | ✍️
+감상평 | انطباع مكتوب عن عمل | review, comment on a work | 연극을 보고 짧은 감상평을 남겼어요. | شاهدت المسرحية وكتبت انطباعًا قصيرًا. | I saw the play and left a short review. | 💬
+호평 | نقد إيجابي، إشادة | good review | 신인 화가의 첫 전시가 호평을 받았어요. | نال أول معرض للرسّام الجديد الإشادة. | The new painter's first show got good reviews. | 👍
+혹평 | نقد قاسٍ | harsh review | 그 작가는 혹평을 듣고도 계속 썼어요. | سمع ذلك الكاتب نقدًا قاسيًا وواصل الكتابة. | The writer got harsh reviews but kept writing. | 👎
+개성 | طابع خاص، شخصية مميّزة | individuality | 옷에도 그 사람의 개성이 나타나요. | يظهر الطابع الخاص للإنسان في ملابسه أيضًا. | A person's individuality shows in their clothes too. | 🦚
+세련돼요 | يكون أنيقًا راقيًا (세련되다) | be stylish, be refined (세련되다) | 이 카페는 조명까지 아주 세련돼요. | هذا المقهى أنيق حتى في إضاءته. | This café is very stylish, even the lighting. | ✨
+촌스러워요 | يكون قديم الذوق، غير أنيق (촌스럽다) | be tacky, be unfashionable (촌스럽다) | 이 벽지는 색이 좀 촌스러워요. | لون ورق الجدران هذا قديم الذوق قليلًا. | The colour of this wallpaper is a bit tacky. | 🙈
+참신해요 | يكون مبتكرًا (참신하다) | be fresh, be original (참신하다) | 이 광고는 아이디어가 정말 참신해요. | فكرة هذا الإعلان مبتكرة حقًا. | The idea of this advert is really fresh. | 💡
+인상적이에요 | يترك أثرًا (인상적이다) | be impressive (인상적이다) | 마지막 장면의 음악이 무척 인상적이에요. | موسيقا المشهد الأخير تترك أثرًا كبيرًا. | The music in the last scene is very impressive. | 🎻
+* 사람마다 {취향}이 다르니까 직접 고르세요. | الأذواق تختلف، فاختر بنفسك. | Tastes differ, so please choose yourself.
+* 좋은 작품을 많이 보면 {안목}이 생겨요. | تكتسب عينًا خبيرة إذا رأيت أعمالًا جيدة كثيرة. | You develop a good eye by seeing lots of good work.
+* 새 드라마는 시작부터 {호평}을 받고 있다. | ينال المسلسل الجديد الإشادة منذ بدايته. | The new drama has had good reviews from the start.
+* 할머니의 한복은 지금 봐도 {세련됐어요}. | ثوب جدّتي الكوري أنيق حتى بمقاييس اليوم. | Grandmother's hanbok looks stylish even today.
+* 제목은 {참신한데} 내용은 평범해요. | العنوان مبتكر لكن المضمون عادي. | The title is original, but the content is ordinary.
+* 그 배우의 {인상적인} 목소리를 잊을 수 없어요. | لا أستطيع نسيان صوت ذلك الممثل المؤثّر. | I can't forget that actor's impressive voice.
+
+@lesson G1 | 만큼·-답다·-(으)ㄹ수록 | بقدر، وجدير باسمه، وكلما | As much as, worthy of, the more
+intro | ثلاث أدوات نزن بها الأشياء: هذا بقدر ذاك، وهذا جدير باسمه، وهذا يزيد كلما زاد غيره. | Three tools for weighing things: this is as much as that, this is worthy of its name, and this grows the more something else does.
+sum | المساواة: 형만큼 잘해요. الجدارة بالاسم: 예술가다워요. التناسب: 볼수록 좋아요. | Equal measure: 형만큼 잘해요. Worthy of the name: 예술가다워요. In proportion: 볼수록 좋아요.
+# 사진만큼, 노력한 만큼 | بقدر | As much as
+rule | اسم + 만큼 = بقدر، مثل: 사진만큼 생생하다. و 보다 = أكثر من. | Noun + 만큼 = as … as: 사진만큼 생생하다. 보다 means more than.
+rule | فعل + -(으)ㄴ/는/(으)ㄹ 만큼 (بفراغ): 노력한 만큼 결과가 나온다. | Verb + -(으)ㄴ/는/(으)ㄹ 만큼, with a space: 노력한 만큼 결과가 나온다.
+rule | -(으)ㄹ 만큼 = إلى درجة أنّ: 눈물이 날 만큼 아름답다. | -(으)ㄹ 만큼 = to the point that: 눈물이 날 만큼 아름답다.
+- 사진만큼 생생해요. | حيّة مثل الصورة تمامًا. | It's as vivid as a photo.
+- 노력한 만큼 | بقدر ما اجتهدنا | as much as one has worked
+- 눈물이 날 만큼 | إلى درجة البكاء | to the point of tears
+- 먹을 만큼만 | بقدر ما نأكل فقط | only as much as one will eat
+> 이 초상화는 사진만큼 생생해요. | هذه الصورة المرسومة حيّة كأنها فوتوغرافية. | This portrait is as vivid as a photograph.
+> 연습한 만큼 실력이 늘어요. | تتحسّن المهارة بقدر التدريب. | Your skill grows as much as you practise.
+? 저도 언니___ 그림을 잘 그려요. 우리 둘 다 상을 받았어요. | 만큼 / 밖에 / 까지 | نحن متساويتان: 만큼. | We are equal: 만큼.
+? 눈물이 ___ 만큼 감동적인 작품이었어요. | 날 / 나서 / 나고 | إلى درجة أنّ: -(으)ㄹ 만큼. | To the point that: -(으)ㄹ 만큼.
+? 어제 ___ 만큼 오늘은 쉬어도 돼요. | 일한 / 일하기 / 일해서 | قبل 만큼 صيغة الوصف: 일한. | 만큼 follows the modifying form: 일한.
+? 동생은 키가 180, 형도 180이다. 동생은 형___ 크다. | 만큼 / 보다 / 마다 | الطول متساوٍ: 만큼. | Equal height: 만큼.
+? 음식은 먹을 ___만 가져가세요. | 만큼 / 적 / 줄 | بقدر ما نأكل: 먹을 만큼만. | As much as you'll eat: 먹을 만큼만.
+? 하늘을 나는 것 같을 ___ 기분이 좋았어요. | 만큼 / 텐데 / 뻔 | إلى درجة: -(으)ㄹ 만큼. | To such a degree: -(으)ㄹ 만큼.
+# 화가답다, 볼수록 좋다 | جدير باسمه، وكلما | True to its name; the more
+rule | اسم + 답다 = له الصفات التي نتوقعها منه: 선생님답다، 봄다운 날씨. | Noun + 답다 = having the qualities we expect of it: 선생님답다, 봄다운 날씨.
+rule | للطفل نقول 어른스럽다 (يشبه الكبار)، وللكبير 어른답다 (كما يليق بالكبير). | A child is 어른스럽다 (like an adult); an adult is 어른답다 (as an adult should be).
+rule | (-(으)면) -(으)ㄹ수록 = كلما: 보면 볼수록 아름답다. | (-(으)면) -(으)ㄹ수록 = the more: 보면 볼수록 아름답다.
+- 화가다운 생각 | فكرة تليق برسّام | a thought worthy of a painter
+- 너답지 않아. | هذا ليس من طبعك. | That's not like you.
+- 봄다운 날씨 | طقس ربيعي حقًا | truly spring-like weather
+- 보면 볼수록 | كلما نظرنا أكثر | the more one looks
+> 오늘은 정말 봄다운 날씨예요. | الطقس اليوم ربيعي حقًا. | Today's weather is truly spring-like.
+> 이 도자기는 보면 볼수록 아름다워요. | يزداد هذا الخزف جمالًا كلما نظرت إليه. | The more you look at this pottery, the more beautiful it is.
+? 그분은 약속을 꼭 지키세요. 정말 선생님___. | 다우세요 / 만큼이에요 / 밖에 없어요 | يليق بالمعلّم: 답다. | Worthy of a teacher: 답다.
+? 일곱 살인데 동생을 잘 돌봐요. 아주 ___. | 어른스러워요 / 어른이에요 / 어른다워요 | طفل يشبه الكبار: 어른스럽다. | A child who is like an adult: 어른스럽다.
+? 그림은 자세히 ___ 재미있어요. | 볼수록 / 볼까 봐 / 보자마자 | كلما: -(으)ㄹ수록. | The more: -(으)ㄹ수록.
+? 화를 내다니, 너___ 않아. 무슨 일 있어? | 답지 / 답게 / 다운 | قبل 않다 نضع 지: 답지 않다. | 지 comes before 않다: 답지 않다.
+? 한국___ 디자인을 찾고 있어요. | 다운 / 답게 / 답다 | قبل اسم: 다운. | Before a noun: 다운.
+? 물감은 물을 많이 섞___ 색이 연해진다. | 을수록 / 느라고 / 든지 | كلما زاد الماء: -(으)ㄹ수록. | The more water: -(으)ㄹ수록.
+
+@lesson G2 | 반짝반짝·보들보들 | كلمات تصوّر الصوت والحركة | Words that sound and move
+intro | في الكورية مئات الكلمات التي تقلّد الصوت أو ترسم الحركة والملمس، وفي العربية أخوات لها: خرير، حفيف، رقراق. | Korean has hundreds of words that copy a sound or paint a movement or a texture. English has a few cousins: drip-drop, pitter-patter, zigzag.
+sum | أصوات: 똑똑، 졸졸. أشكال وملمس: 반짝반짝، 보들보들. نضعها قبل الفعل مباشرةً. | Sounds: 똑똑, 졸졸. Shapes and textures: 반짝반짝, 보들보들. They stand right before the verb.
+# 똑똑, 졸졸, 딸랑딸랑 | كلمات الأصوات | Words for sounds
+rule | كلمات تقلّد الصوت: 똑똑 صوت دقّ الباب، 졸졸 خرير الماء. | Words that copy a sound: 똑똑 a knock on the door, 졸졸 a trickling stream.
+rule | الحركة الفاتحة للصغير الخفيف، والغامقة للكبير الثقيل: 졸졸 جدول، 줄줄 ماء كثير. | Bright vowels are small and light, dark ones big and heavy: 졸졸 a brook, 줄줄 a stream of water.
+rule | مع 거리다 نصنع فعلًا: 바스락거리다 = يخشخش. | With 거리다 we get a verb: 바스락거리다 = to rustle.
+- 똑똑 | صوت دقّ الباب أو سقوط القطرات | knock-knock, drip-drip
+- 졸졸 | خرير جدول صغير | trickling (a small stream)
+- 딸랑딸랑 | رنين جرس صغير | tinkling (a small bell)
+- 바스락 | خشخشة الورق أو أوراق الشجر | a rustle of paper or leaves
+- 쾅 | صوت ارتطام قوي | bang
+> 누가 문을 똑똑 두드렸어요. | دقّ أحدهم الباب: طق طق. | Someone knocked at the door: knock-knock.
+> 시냇물이 졸졸 흐르는 소리가 들려요. | يُسمع خرير الجدول. | You can hear the brook trickling along.
+? 문을 ___ 두드리고 들어오세요. | 똑똑 / 졸졸 / 딸랑딸랑 | صوت دقّ الباب: 똑똑. | The sound of knocking: 똑똑.
+? 작은 시냇물이 ___ 흘러요. | 졸졸 / 똑똑 / 쾅 | خرير الماء: 졸졸. | Trickling water: 졸졸.
+? 고양이 목의 방울이 ___ 울려요. | 딸랑딸랑 / 졸졸 / 바스락 | جرس صغير: 딸랑딸랑. | A small bell: 딸랑딸랑.
+? 바람 때문에 문이 ___ 하고 닫혔어요. 깜짝 놀랐어요. | 쾅 / 졸졸 / 딸랑딸랑 | صوت قوي مفاجئ: 쾅. | A sudden loud noise: 쾅.
+? 마른 나뭇잎을 밟으니까 ___ 소리가 나요. | 바스락 / 졸졸 / 똑똑 | خشخشة الورق الجاف: 바스락. | Dry leaves rustle: 바스락.
+? “졸졸”보다 “줄줄”은 물이 더 ___ 느낌이다. | 많은 / 적은 / 차가운 | الحركة الغامقة أكبر وأثقل. | A dark vowel feels bigger and heavier.
+# 반짝반짝, 보들보들, 살금살금 | كلمات الأشكال والحركات | Shapes, textures, movements
+rule | كلمات ترسم الشكل: 반짝반짝 يلمع، 알록달록 ملوّن، 울퉁불퉁 غير مستوٍ. | Words that paint a look: 반짝반짝 sparkling, 알록달록 colourful, 울퉁불퉁 bumpy.
+rule | وللملمس والحركة: 보들보들 ناعم، 살금살금 يمشي بخفّة كي لا يُسمع. | For touch and movement: 보들보들 soft, 살금살금 tiptoeing so as not to be heard.
+rule | كثير منها يقبل 하다: 보들보들해요، 울퉁불퉁해요. | Many of them take 하다: 보들보들해요, 울퉁불퉁해요.
+- 반짝반짝 | لامع يتلألأ | sparkling, twinkling
+- 보들보들 | ناعم الملمس | soft and smooth
+- 울퉁불퉁 | غير مستوٍ | bumpy, uneven
+- 알록달록 | متعدّد الألوان | many-coloured
+- 살금살금 | بخطوات خفيفة خفيّة | on tiptoe, stealthily
+- 구불구불 | متعرّج | winding
+> 밤하늘의 별이 반짝반짝 빛나요. | تتلألأ النجوم في سماء الليل. | The stars twinkle in the night sky.
+> 아기 이불이 보들보들해서 기분이 좋아요. | بطانية الطفل ناعمة ولمسها مريح. | The baby's blanket is so soft that it feels lovely.
+? 길이 ___해서 자전거를 타기 힘들어요. | 울퉁불퉁 / 반짝반짝 / 보들보들 | طريق غير مستوٍ: 울퉁불퉁. | An uneven road: 울퉁불퉁.
+? 아기가 자니까 ___ 걸으세요. | 살금살금 / 알록달록 / 울퉁불퉁 | خطوات بلا صوت: 살금살금. | Steps without a sound: 살금살금.
+? 가을 산이 빨강, 노랑, 주황으로 ___해요. | 알록달록 / 보들보들 / 구불구불 | ألوان كثيرة: 알록달록. | Many colours: 알록달록.
+? 새 구두를 닦았더니 ___ 빛나요. | 반짝반짝 / 살금살금 / 구불구불 | يلمع: 반짝반짝. | Shining: 반짝반짝.
+? 산길이 뱀처럼 ___ 이어져 있어요. | 구불구불 / 반짝반짝 / 보들보들 | طريق متعرّج: 구불구불. | A winding road: 구불구불.
+? 고양이 털이 부드럽고 ___해요. | 보들보들 / 구불구불 / 울퉁불퉁 | ناعم الملمس: 보들보들. | Soft to the touch: 보들보들.
+
+@lesson R1 | 읽기: 조금 찌그러진 달 | قراءة: قمر غير مكتمل الاستدارة | Reading: A slightly crooked moon
+intro | «جرّة القمر» من أشهر خزف كوريا: بيضاء بلا رسم ولا زخرفة، وليست مستديرة تمامًا. فلماذا يحبّها الناس؟ | The “moon jar” is among Korea's best-loved ceramics: white, with no picture or pattern, and not even quite round. So why do people love it?
+sum | جمال جرّة القمر في نقصها وفراغها: كل واحدة مختلفة، ومن ينظر إليها يضع فيها شعوره. | The moon jar's beauty lies in its flaws and its emptiness: each one is different, and viewers fill it with their own feelings.
+# 세상에 하나뿐인 항아리 | جرّة لا مثيل لها | A jar like no other
+rule | لاحظ في النص -(으)ㄹ수록 و 만큼 و -답다: بها يشرح الكاتب سرّ الجمال. | Notice -(으)ㄹ수록, 만큼 and -답다 in the text: the writer uses them to explain the beauty.
+- 항아리 | جرّة | jar
+- 찌그러지다 | يعوجّ، يفقد استدارته | to be out of shape
+- 장식 | زخرفة | decoration
+- 눈을 떼다 | يُبعد نظره | to take one's eyes off
+> 달항아리는 조선 시대에 만든 크고 하얀 도자기이다. 보름달처럼 둥글어서 이런 이름이 붙었다. | جرّة القمر خزف أبيض كبير من عهد جوسون، سُمّيت هكذا لأنها مستديرة كالبدر. | The moon jar is a big white Joseon-era pot, named for being round as a full moon.
+> 자세히 보면 완전히 둥글지는 않다. 큰 그릇 두 개를 위아래로 붙여서 만들었기 때문이다. | إذا دقّقنا النظر فهي ليست مستديرة تمامًا، لأنها وعاءان كبيران أُلصقا معًا. | Look closely and it isn't quite round: it is two big bowls joined together.
+> 그릇은 클수록 불 속에서 모양이 변하기 쉽다. 그래서 똑같은 달항아리는 하나도 없다. | كلما كبر الوعاء سهل أن يتغيّر شكله في النار، فلا توجد جرّتان متطابقتان. | The bigger a pot, the more fire changes it. So no two moon jars are the same.
+> 어떤 사람은 장식도 그림도 없다며 그냥 지나간다. 그러나 볼수록 눈을 떼기 어렵다는 사람이 많다. | يمرّ بعضهم بلا اهتمام لأنها بلا زخرفة، لكن كثيرين لا يستطيعون رفع أعينهم عنها. | Some walk past: no pattern, no picture. But many find it hard to look away.
+> 도자기를 만드는 하준 씨는 말한다. “비어 있는 만큼 보는 사람이 자기 마음을 담을 수 있어요.” | يقول هاجون صانع الخزف: «بقدر ما هي فارغة يستطيع الناظر أن يضع فيها قلبه». | “As it is empty, viewers can fill it with their own hearts,” says potter Hajun.
+> 그는 자기 작품 중 가장 찌그러진 것을 제일 아낀다. “이게 가장 달항아리다우니까요.” | وأحبّ أعماله إليه أكثرها اعوجاجًا: «لأنها الأجدر باسم جرّة القمر». | He loves his most crooked one best. “It's the truest moon jar of all.”
+? 달항아리라는 이름은 ___ 때문에 붙었다. | 둥근 모양 / 비싼 가격 / 밤하늘 그림 | في النص: 보름달처럼 둥글어서. | In the text: 보름달처럼 둥글어서.
+? 달항아리는 큰 그릇 ___를 붙여서 만든다. | 두 개 / 세 개 / 열 개 | في النص: 큰 그릇 두 개를 위아래로. | In the text: 큰 그릇 두 개를 위아래로.
+? 그릇이 클수록 모양이 ___. | 변하기 쉽다 / 변하지 않는다 / 완벽해진다 | في النص: 클수록 모양이 변하기 쉽다. | In the text: 클수록 모양이 변하기 쉽다.
+? 달항아리에는 ___이 없다. | 장식 / 색 / 이름 | في النص: 장식도 그림도 없다. | In the text: 장식도 그림도 없다.
+? 하준 씨의 직업은 ___ 일이다. | 도자기를 만드는 / 그림을 파는 / 박물관을 안내하는 | في النص: 도자기를 만드는 하준 씨. | In the text: 도자기를 만드는 하준 씨.
+? 하준 씨가 가장 아끼는 작품은 ___ 것이다. | 제일 찌그러진 / 제일 둥근 / 제일 비싼 | في النص: 가장 찌그러진 것을 제일 아낀다. | In the text: 가장 찌그러진 것을 제일 아낀다.
+# 말의 뿌리: 평·상·형·신 | جذور الكلمات | Word roots
+rule | 호평 إشادة و 혹평 نقد قاسٍ: الجذر 평 = يحكم على القيمة. | 호평 is praise and 혹평 a harsh review: the root 평 = judge the worth.
+rule | 신 في أول الكلمة أو آخرها = جديد: 신인، 최신. | 신 at the start or the end of a word = new: 신인, 최신.
+= 평 | يقيّم: 비평، 평가 | judge: 비평, 평가
+= 상 | صورة: 초상화، 영상 | image: 초상화, 영상
+= 형 | شكل: 인형، 모형 | shape: 인형, 모형
+= 신 | جديد: 참신، 최신 | new: 참신, 최신
+- 평가 | تقييم | evaluation
+- 영상 | مقطع مصوّر | video, footage
+- 모형 | مجسّم، نموذج مصغّر | model, miniature
+- 최신 | الأحدث | the latest
+> 건축가가 새 도서관의 모형을 보여 줬어요. | أرانا المعماري مجسّمًا للمكتبة الجديدة. | The architect showed us a model of the new library.
+> 이 극장은 최신 영화만 상영해요. | لا تعرض هذه السينما إلا أحدث الأفلام. | This cinema shows only the latest films.
+? 비행기를 작게 만든 ___을 책상에 놓았어요. | 모형 / 영상 / 평가 | نسخة مصغّرة: 모형. | A small copy: 모형.
+? 이 전화기는 이번 달에 나온 ___ 제품이에요. | 최신 / 모형 / 영상 | صدر هذا الشهر: 최신. | It came out this month: 최신.
+? 선생님은 학생들의 발표를 듣고 공정하게 ___하셨다. | 평가 / 영상 / 최신 | يعطي حكمًا على العمل: 평가하다. | Judging the work: 평가하다.
+? 여행에서 찍은 ___을 편집해서 인터넷에 올렸어요. | 영상 / 모형 / 평가 | مقطع مصوّر: 영상. | Video footage: 영상.
+? “인형”과 “모형”의 “형”은 ___이라는 뜻이다. | 모양 / 가족 / 소리 | 형 = شكل. | 형 = shape.
+? “신인 가수”는 ___ 가수라는 뜻이다. | 새로 나온 / 노래를 잘하는 / 나이가 많은 | 신 = جديد. | 신 = new.
+
+@lesson Q1 | 61과 복습 | مراجعة الوحدة 61 | Review: unit 61
+intro | مراجعة كلمات الفن والذوق، والنقد اللطيف، و 만큼 و -답다 و -(으)ㄹ수록، وكلمات الأصوات والأشكال. | Review of art and taste, kind criticism, 만큼, -답다 and -(으)ㄹ수록, and the words for sounds and shapes.
+sum | راجعنا الوحدة 61. التالي: العلاقات والتواصل، وسوء الفهم، وتعابير العين واليد والفم. | Unit 61 reviewed. Next: relationships and communication, misunderstandings, and idioms with eyes, hands and mouths.
+words
+# 보면 볼수록 아름다운 그림 | لوحة تزداد جمالًا | The more you look, the lovelier
+rule | المساواة 만큼، الجدارة بالاسم -답다، التناسب -(으)ㄹ수록. | Equal measure 만큼, worthy of the name -답다, in proportion -(으)ㄹ수록.
+rule | ننقد بلطف: مديح، ثم 다만، ثم 조금 아쉬워요. | Criticise kindly: praise, then 다만, then 조금 아쉬워요.
+- 따뜻한 느낌이 들어요. | تعطي شعورًا بالدفء. | It gives a warm feeling.
+- 제 취향은 아니에요. | ليس على ذوقي. | It's not to my taste.
+- 울퉁불퉁 | غير مستوٍ | bumpy, uneven
+- 노력한 만큼 | بقدر ما اجتهدنا | as much as one has worked
+> 이 조각은 정말 그 작가다운 작품이에요. | هذه المنحوتة تليق حقًا بذلك الفنان. | This sculpture is just what you'd expect of that artist.
+> 색은 예쁜데 구도가 조금 아쉬워요. | الألوان جميلة لكن التكوين ينقصه شيء. | The colours are pretty, but the composition falls a little short.
+? 이 그림은 볼 때마다 새로워요. ___ 마음에 들어요. | 볼수록 / 보느라고 / 보다가 | كلما: -(으)ㄹ수록. | The more: -(으)ㄹ수록.
+? 관객들이 모두 칭찬했다. 공연은 ___을 받았다. | 호평 / 혹평 / 여백 | الجميع مدحوا العمل: 호평. | Everyone praised it: 호평.
+? 가수___ 목소리네요. 정말 노래를 잘하세요. | 다운 / 만큼 / 처럼 | قبل اسم: 다운 (يليق بمغنٍّ). | Before a noun: 다운 (worthy of a singer).
+? 바람이 불자 문이 ___ 닫혔다. | 쾅 / 졸졸 / 알록달록 | صوت قوي: 쾅. | A loud noise: 쾅.
+? 새하얀 종이에 ___을 많이 남기고 나무 한 그루만 그렸다. | 여백 / 물감 / 안목 | الفراغ المتروك: 여백. | The space left empty: 여백.
+? 노력한 ___ 좋은 결과가 나올 거예요. | 만큼 / 척 / 채 | بقدر الجهد: 만큼. | In proportion to the effort: 만큼.
+? 이야기는 재미있어요. ___ 결말이 너무 갑작스러워요. | 다만 / 그러므로 / 게다가 | مديح ثم ملاحظة: 다만. | Praise, then a reservation: 다만.
+? 아이가 자는 방에 ___ 들어갔어요. | 살금살금 / 반짝반짝 / 울퉁불퉁 | بلا صوت: 살금살금. | Without a sound: 살금살금.

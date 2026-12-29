@@ -1,0 +1,215 @@
+@unit 71 | الاقتصاد والعولمة | Economy and globalisation
+
+@words W1 | كلمات العولمة | Words of globalisation
+세계화 | العولمة | globalisation | 세계화로 물건의 이동이 훨씬 빨라졌어요. | بفضل العولمة صار انتقال البضائع أسرع بكثير. | With globalisation goods move much faster. | 🌐
+관세 | رسوم جمركية | customs duty, tariff | 두 나라가 자동차에 붙는 관세를 낮췄어요. | خفّضت الدولتان الرسوم الجمركية على السيارات. | The two countries lowered the tariff on cars. | 🛃
+교역 | تبادل تجاري | trade, exchange of goods | 두 도시는 옛날부터 교역이 활발했어요. | كان التبادل التجاري بين المدينتين نشيطًا منذ القدم. | Trade between the two cities has been lively since old times. | 🚢
+공급망 | سلسلة التوريد | supply chain | 항구가 멈추면 공급망이 흔들려요. | إذا توقف الميناء اضطربت سلسلة التوريد. | When a port stops, the supply chain is shaken. | 🔗
+원자재 | مواد خام | raw materials | 공장은 여러 나라에서 원자재를 사 와요. | يشتري المصنع المواد الخام من بلدان عدّة. | The factory buys raw materials from several countries. | ⛏️
+저임금 | أجر منخفض | low wages | 노동자들은 저임금 문제를 해결해 달라고 했어요. | طلب العمال حلّ مشكلة الأجور المنخفضة. | The workers asked for the problem of low wages to be solved. | 💸
+다국적 기업 | شركة متعددة الجنسيات | multinational company | 제 친구는 다국적 기업에서 일해요. | تعمل صديقتي في شركة متعددة الجنسيات. | My friend works for a multinational company. | 🏢
+분업 | تقسيم العمل | division of labour | 분업 덕분에 하루에 더 많이 만들 수 있어요. | بفضل تقسيم العمل ننتج أكثر في اليوم. | Thanks to the division of labour we can make more in a day. | 🧩
+의존해요 | يعتمد على (의존하다) | depend on (의존하다) | 이 섬의 경제는 관광에 크게 의존해요. | يعتمد اقتصاد هذه الجزيرة كثيرًا على السياحة. | This island's economy depends heavily on tourism. | 🏝️
+조달해요 | يؤمّن، يوفّر (مالًا أو مواد) (조달하다) | procure, raise (조달하다) | 식당은 채소를 가까운 농장에서 조달해요. | يؤمّن المطعم الخضار من مزرعة قريبة. | The restaurant procures its vegetables from a farm nearby. | 🥬
+진출해요 | يدخل (سوقًا جديدة) (진출하다) | advance into (a market) (진출하다) | 작은 화장품 회사가 해외 시장에 진출해요. | تدخل شركة صغيرة لمستحضرات التجميل السوق الخارجية. | A small cosmetics firm is entering the overseas market. | 🚀
+철수해요 | ينسحب (철수하다) | withdraw, pull out (철수하다) | 그 회사는 올해 말에 이 지역에서 철수해요. | تنسحب تلك الشركة من المنطقة في نهاية هذا العام. | The company is pulling out of the region at the end of this year. | 🚪
+* 부품 하나가 늦으면 {공급망} 전체가 멈춘다. | إذا تأخّرت قطعة واحدة توقفت سلسلة التوريد كلها. | If a single part is late, the whole supply chain stops.
+* 한 나라에만 {의존하는} 경제는 위험하다. | الاقتصاد الذي يعتمد على بلد واحد في خطر. | An economy that depends on just one country is at risk.
+* {관세}가 오르자 수입 과일의 가격도 올랐다. | ارتفعت الرسوم الجمركية فارتفع سعر الفاكهة المستوردة. | When the tariff went up, so did the price of imported fruit.
+* 그 기업은 동남아시아 시장에 {진출할} 계획이다. | تخطط تلك الشركة لدخول سوق جنوب شرق آسيا. | The company plans to enter the South-East Asian market.
+* 필요한 돈은 은행에서 {조달하기로} 했다. | قررنا أن نؤمّن المال اللازم من المصرف. | We decided to raise the money we need from the bank.
+* {세계화}는 기회인 동시에 도전이기도 하다. | العولمة فرصة وتحدٍّ في آن واحد. | Globalisation is an opportunity and a challenge at once.
+
+@lesson S1 | 숫자로 말하기 | نتكلم بالأرقام | Talking with figures
+intro | الأرقام تقنع، لكنها قد تخدع أيضًا. نتعلّم قول النسب والأضعاف، ثم وصف صعود منحنى وهبوطه. | Figures persuade, but they can mislead too. We learn to state fractions and multiples, then to describe how a curve rises and falls.
+sum | 3분의 1 = الثلث، 두 배로 늘다 = تضاعف، 열 명 중 세 명꼴. والمنحنى: 꾸준히, 급격히, 소폭, 정점을 찍다. | 3분의 1 = a third, 두 배로 늘다 = to double, 열 명 중 세 명꼴. For curves: 꾸준히, 급격히, 소폭, 정점을 찍다.
+# 셋 중 하나 | واحد من ثلاثة | One in three
+rule | الكسر من المقام إلى البسط: 3분의 1 = الثلث، 4분의 3 = ثلاثة أرباع. | A fraction goes from bottom to top: 3분의 1 = a third, 4분의 3 = three quarters.
+rule | الأضعاف: 두 배로 늘다 = تضاعف. و절반으로 줄다 = نقص إلى النصف. | Multiples: 두 배로 늘다 = to double. 절반으로 줄다 = to fall by half.
+rule | من 5% إلى 7% نقول زاد نقطتين مئويتين: 2퍼센트포인트. | From 5% to 7% is a rise of two percentage points: 2퍼센트포인트.
+- 전체의 3분의 1 | ثلث المجموع | a third of the total
+- 두 배로 늘다 | يتضاعف | to double
+- 절반으로 줄다 | ينقص إلى النصف | to fall by half
+- 열 명 중 세 명꼴 | بمعدل ثلاثة من كل عشرة | about three in every ten
+- 2퍼센트포인트 오르다 | يرتفع نقطتين مئويتين | to rise by two percentage points
+> 10년 사이에 관광객이 두 배로 늘었다. | تضاعف عدد السيّاح في عشر سنوات. | In ten years the number of tourists has doubled.
+> 직원의 3분의 1이 집에서 일한다. | ثلث الموظفين يعملون من البيت. | A third of the staff work from home.
+? 12명 가운데 4명이면 전체의 ___이다. | 3분의 1 / 4분의 1 / 3분의 2 | 4 من 12 = الثلث، والمقام أولًا. | 4 out of 12 = a third; the bottom number comes first.
+? 작년에 100명, 올해 200명이니 손님이 ___ 늘었다. | 두 배로 / 절반으로 / 두 번으로 | من مئة إلى مئتين: الضعف. | From 100 to 200: double.
+? 금리가 3퍼센트에서 4퍼센트로 1___ 올랐다. | 퍼센트포인트 / 퍼센트에 / 배로 | الفرق بين نسبتين: نقطة مئوية. | The gap between two percentages: a percentage point.
+? 조사에 따르면 열 명 중 네 명___로 아침을 거른다. | 꼴 / 채 / 겸 | «بمعدل كذا»: 꼴로. | “At a rate of”: 꼴로.
+? 관세가 내려서 수입 자동차 가격이 ___ 줄었다. 4천만 원이던 차가 이제 2천만 원이다. | 절반으로 / 세 배로 / 두 배로 | من أربعين إلى عشرين مليونًا: النصف. | From 40 to 20 million: half.
+? 25퍼센트는 ___과 같다. | 4분의 1 / 5분의 2 / 2분의 1 | الربع = 25%. | A quarter = 25%.
+# 오르고 내리는 그래프 | منحنى يصعد ويهبط | A curve going up and down
+rule | السرعة: 급격히 = بحدّة، 꾸준히 = باستمرار، 서서히 = ببطء. | Speed: 급격히 = sharply, 꾸준히 = steadily, 서서히 = slowly.
+rule | المقدار: 소폭 = بقدر قليل، 대폭 = بقدر كبير. | Amount: 소폭 = slightly, 대폭 = by a large margin.
+rule | 정점을 찍다 = يبلغ الذروة، و제자리걸음 = يراوح مكانه. | 정점을 찍다 = to peak. 제자리걸음 = marking time, no change.
+- 꾸준히 증가하다 | يزداد باستمرار | to increase steadily
+- 급격히 감소하다 | ينخفض بحدّة | to decrease sharply
+- 소폭 상승하다 | يرتفع قليلًا | to rise slightly
+- 정점을 찍다 | يبلغ الذروة | to peak
+- 제자리걸음을 하다 | يراوح مكانه | to mark time, to stagnate
+> 관광객 수는 8월에 정점을 찍고 서서히 줄었다. | بلغ عدد السيّاح ذروته في آب ثم تراجع ببطء. | Tourist numbers peaked in August, then slowly fell.
+> 월급은 3년째 제자리걸음을 하고 있다. | الرواتب تراوح مكانها منذ ثلاث سنوات. | Wages have been marking time for three years.
+? 매년 조금씩 쉬지 않고 늘었다. 즉 ___ 증가했다. | 꾸준히 / 급격히 / 갑자기 | زيادة مستمرة بلا توقف: 꾸준히. | A rise without a break: 꾸준히.
+? 100원에서 101원이 되었으니 ___ 오른 셈이다. | 소폭 / 대폭 / 두 배로 | فرق قليل: 소폭. | A small change: 소폭.
+? 판매량은 7월에 ___을 찍은 뒤로 계속 줄고 있다. | 정점 / 절반 / 마감 | أعلى نقطة: 정점. | The highest point: 정점.
+? 매출이 1년 내내 거의 그대로다. ___을 하고 있다. | 제자리걸음 / 심부름 / 첫걸음 | بلا تقدّم: 제자리걸음. | No progress: 제자리걸음.
+? 소문이 퍼지자 하루 만에 손님이 ___ 줄었다. 가게가 텅 비었다. | 급격히 / 서서히 / 꾸준히 | في يوم واحد: 급격히. | Within a day: 급격히.
+? 그래프가 천천히 내려간다면 “___ 감소한다”고 말한다. | 서서히 / 급격히 / 대폭 | ببطء: 서서히. | Slowly: 서서히.
+
+@words W2 | الأزمة والمال | Crisis and finance
+경기 침체 | ركود اقتصادي | recession | 경기 침체 때문에 문을 닫는 가게가 많아요. | كثير من المحال تُغلق بسبب الركود الاقتصادي. | Many shops are closing because of the recession. | 📉
+파산 | إفلاس | bankruptcy | 그 회사는 결국 파산을 신청했어요. | قدّمت تلك الشركة أخيرًا طلب إفلاس. | That company finally filed for bankruptcy. | 🏚️
+부채 | ديون | debt | 회사의 부채가 재산보다 많아요. | ديون الشركة أكثر من ممتلكاتها. | The company's debts exceed its assets. | 🧾
+금리 | سعر الفائدة | interest rate | 금리가 오르면 돈을 빌리기 어려워요. | إذا ارتفع سعر الفائدة صعب الاقتراض. | When the interest rate rises, borrowing becomes hard. | 🏦
+환율 | سعر الصرف | exchange rate | 여행을 가기 전에 환율을 확인했어요. | تحقّقت من سعر الصرف قبل السفر. | I checked the exchange rate before my trip. | 💱
+주가 | سعر السهم | share price | 발표가 나오자 주가가 올랐어요. | ارتفع سعر السهم بعد الإعلان. | The share price rose after the announcement. | 📈
+거품 | فقاعة (أسعار مبالغ فيها) | bubble | 전문가들은 집값에 거품이 있다고 해요. | يقول الخبراء إن في أسعار البيوت فقاعة. | Experts say there is a bubble in house prices. | 🫧
+여파 | تبعات، أثر لاحق | aftermath, repercussions | 태풍의 여파로 채소 가격이 뛰었어요. | قفزت أسعار الخضار بسبب تبعات الإعصار. | In the aftermath of the typhoon vegetable prices jumped. | 🌀
+폭락해요 | ينهار (سعر) (폭락하다) | crash, plunge (폭락하다) | 풍년이 들면 배추 가격이 폭락해요. | إذا كثر المحصول انهار سعر الملفوف. | In a bumper year the price of cabbage crashes. | 🥬
+급증해요 | يزداد زيادة حادة (급증하다) | surge (급증하다) | 휴가철에는 비행기 승객이 급증해요. | في موسم العطلات يزداد ركاب الطائرات بشدة. | In the holiday season the number of air passengers surges. | ✈️
+위축돼요 | ينكمش، يتراجع (위축되다) | shrink, be dampened (위축되다) | 물가가 뛰면 소비가 위축돼요. | إذا قفزت الأسعار انكمش الاستهلاك. | When prices jump, consumption shrinks. | 🐌
+반등해요 | يعاود الارتفاع بعد هبوط (반등하다) | rebound (반등하다) | 떨어지던 가격이 이번 주부터 반등해요. | السعر الذي كان يهبط يعاود الارتفاع منذ هذا الأسبوع. | The falling price is rebounding from this week. | ↗️
+* 은행 하나의 {파산}이 전 세계로 번졌다. | امتدّ إفلاس مصرف واحد إلى العالم كله. | The bankruptcy of a single bank spread across the world.
+* {거품}이 꺼지자 사람들은 비로소 현실을 보았다. | انفجرت الفقاعة فرأى الناس الواقع أخيرًا. | When the bubble burst, people saw reality at last.
+* 공장이 멈춘 {여파}는 작은 식당에까지 미쳤다. | وصلت تبعات توقف المصنع حتى إلى المطاعم الصغيرة. | The repercussions of the factory's closure reached even the small restaurants.
+* 불안한 소식에 주가가 하루 만에 {폭락했다}. | انهار سعر السهم في يوم واحد بسبب أخبار مقلقة. | On worrying news the share price crashed within a day.
+* 봄이 되면서 소비가 조금씩 {반등하고} 있다. | مع قدوم الربيع يعاود الاستهلاك الارتفاع شيئًا فشيئًا. | With spring, consumption is gradually rebounding.
+* {부채}를 갚느라 새 기계를 사지 못했다. | انشغلنا بسداد الديون فلم نشترِ آلات جديدة. | We were paying off debts and couldn't buy new machines.
+
+@lesson G1 | 기인하다·초래하다·이어지다 | السبب والنتيجة | Cause and result
+intro | في الكتابة الاقتصادية لا نكتفي بـ «لأن». نتعلّم ثلاثة أفعال: واحد يعود إلى السبب، واثنان يتقدّمان نحو النتيجة. | Writing about the economy needs more than “because”. We learn three verbs: one goes back to the cause, two move forward to the result.
+sum | النتيجة + 은/는 + السبب + 에 기인하다. السبب + 이/가 + النتيجة + 을/를 초래하다، أو (으)로 이어지다. | Result 은/는 cause 에 기인하다. Cause 이/가 result 을/를 초래하다, or (으)로 이어지다.
+# 불안에 기인한다 | يعود إلى القلق | It stems from anxiety
+rule | النتيجة أولًا ثم السبب: 위기는 과도한 부채에 기인한다. | Result first, then cause: 위기는 과도한 부채에 기인한다.
+rule | قريب منه: 에서 비롯되다، بأداة مختلفة: 오해에서 비롯되었다. | Close to it, with another particle: 에서 비롯되다: 오해에서 비롯되었다.
+rule | 에 기인하다 للتقارير. في الكلام نقول: 때문이다. | 에 기인하다 belongs to reports. In speech we say 때문이다.
+- 불안에 기인하다 | يعود سببه إلى القلق | to stem from anxiety
+- 오해에서 비롯되다 | ينشأ من سوء فهم | to arise from a misunderstanding
+- 여러 요인이 겹치다 | تتداخل عوامل عدّة | several factors coincide
+- 근본적인 원인 | السبب الجذري | the root cause
+> 이번 위기는 과도한 부채에 기인한다. | تعود هذه الأزمة إلى الديون المفرطة. | This crisis stems from excessive debt.
+> 두 회사의 갈등은 작은 오해에서 비롯되었다. | نشأ الخلاف بين الشركتين من سوء فهم صغير. | The conflict between the two firms arose from a small misunderstanding.
+? 가격 상승은 원자재 부족___ 기인한다. | 에 / 에서 / 을 | الأداة مع 기인하다 هي 에. | The particle with 기인하다 is 에.
+? 이 소문은 한 장의 사진___ 비롯되었다. | 에서 / 를 / 보다 | الأداة مع 비롯되다 هي 에서. | The particle with 비롯되다 is 에서.
+? “실업은 경기 침체에 기인한다.”에서 원인은 ___이다. | 경기 침체 / 실업 / 두 가지 모두 | ما قبل 에 هو السبب. | What stands before 에 is the cause.
+? 보고서의 “수요 감소에 기인한다”를 말로 하면 “수요가 줄었기 ___”이다. | 때문이다 / 위해서다 / 나름이다 | في الكلام: 때문이다. | In speech: 때문이다.
+? 겉으로 보이는 문제보다 ___ 원인을 찾아야 한다. | 근본적인 / 장식적인 / 우연히 | السبب الجذري: 근본적인 원인. | The root cause: 근본적인 원인.
+? 날씨, 환율, 파업 등 여러 요인이 ___ 가격이 올랐다. | 겹쳐 / 걸어 / 잊혀 | تداخل العوامل: 겹치다. | Factors coinciding: 겹치다.
+# 실업으로 이어진다 | يؤدي إلى البطالة | It leads to unemployment
+rule | 을/를 초래하다 = يجلب نتيجة سيئة: 혼란을 초래하다. لا نقول 행복을 초래하다. | 을/를 초래하다 = to bring about something bad: 혼란을 초래하다. Not with 행복.
+rule | (으)로 이어지다 = يؤدي إلى، للخير والشر: 성공으로 이어지다. | (으)로 이어지다 = to lead to, good or bad: 성공으로 이어지다.
+rule | سلسلة: 파업이 생산 감소로, 다시 가격 상승으로 이어졌다. | A chain: 파업이 생산 감소로, 다시 가격 상승으로 이어졌다.
+- 혼란을 초래하다 | يسبّب الفوضى | to cause confusion
+- 실업으로 이어지다 | يؤدي إلى البطالة | to lead to unemployment
+- 성공으로 이어지다 | يقود إلى النجاح | to lead to success
+- 악순환에 빠지다 | يقع في حلقة مفرغة | to fall into a vicious circle
+> 잘못된 정책이 시장의 혼란을 초래했다. | سبّبت السياسة الخاطئة فوضى في السوق. | The mistaken policy brought about confusion in the market.
+> 작은 아이디어가 큰 성공으로 이어졌다. | قادت فكرة صغيرة إلى نجاح كبير. | A small idea led to a great success.
+? 준비 없는 개방은 큰 손해를 ___. | 초래할 수 있다 / 기인할 수 있다 / 비롯될 수 있다 | نتيجة سيئة مع 를: 초래하다. | A bad result with 를: 초래하다.
+? 소비 감소가 공장의 휴업___ 이어졌다. | 으로 / 에게 / 처럼 | (으)로 이어지다. | (으)로 이어지다.
+? 두 회사의 만남은 좋은 결과로 ___. | 이어졌다 / 초래했다 / 기인했다 | نتيجة طيبة مع 로: 이어지다. | A good result with 로: 이어지다.
+? ‘초래하다’와 어울리지 않는 말은 ___이다. | 행복 / 위기 / 혼란 | 초래하다 للنتائج السيئة. | 초래하다 is for bad results.
+? 월급이 줄어 소비가 줄고, 소비가 줄어 다시 월급이 준다. 이것이 ___이다. | 악순환 / 전성기 / 호황 | كل سوء يولّد سوءًا: حلقة مفرغة. | Each ill breeds the next: a vicious circle.
+? 가뭄이 농산물 부족을, 농산물 부족이 물가 상승을 ___. | 초래했다 / 이어졌다 / 기인했다 | مع أداة المفعول 을: 초래하다. | With the object particle 을: 초래하다.
+
+@lesson G2 | 제동을 걸다·위기에 처하다 | يكبح، على وشك | Putting the brakes on; on the brink
+intro | لغة الأخبار الاقتصادية مليئة بالصور: فرامل ومهماز ومنحدر. نتعلّم أشهرها، ثم كيف نقول إن شيئًا مهدّد. | Economic news is full of images: brakes, spurs, a cliff edge. We learn the commonest, then how to say that something is under threat.
+sum | 에 제동을 걸다 = يكبح، 에 박차를 가하다 = يسرّع، -(으)ㄹ 위기에 처하다 = مهدّد بأن. | 에 제동을 걸다 = to put the brakes on, 에 박차를 가하다 = to speed up, -(으)ㄹ 위기에 처하다 = to be on the brink of.
+# 제동을 걸다, 박차를 가하다 | يكبح ويسرّع | Brakes and spurs
+rule | 제동 = فرملة. 에 제동을 걸다 = يوقف أو يبطئ خطة: 개발 계획에 제동을 걸었다. | 제동 = braking. 에 제동을 걸다 = to halt or slow a plan: 개발 계획에 제동을 걸었다.
+rule | عكسه 에 박차를 가하다 = يسرّع بقوة: 수출에 박차를 가하다. | Its opposite is 에 박차를 가하다 = to spur on: 수출에 박차를 가하다.
+rule | للمجهول: 제동이 걸리다 = تعثّر، أُوقف. | Without an agent: 제동이 걸리다 = to be halted.
+- 계획에 제동을 걸다 | يكبح الخطة | to put the brakes on a plan
+- 성장에 제동이 걸리다 | يتعثّر النمو | growth comes up against a brake
+- 개발에 박차를 가하다 | يسرّع التطوير | to step up development
+- 허리띠를 졸라매다 | يشدّ الحزام (يقتصد) | to tighten one's belt
+- 발목을 잡다 | يعرقل، يمسك بالقدم | to hold someone back
+> 법원이 공항 확장 계획에 제동을 걸었다. | كبحت المحكمة خطة توسيع المطار. | The court put the brakes on the plan to extend the airport.
+> 회사는 신제품 개발에 박차를 가하고 있다. | تسرّع الشركة تطوير منتجها الجديد. | The company is stepping up the development of its new product.
+? 의회는 지나친 예산 사용에 ___을 걸었다. | 제동 / 농담 / 시동 | الكبح: 제동을 걸다. | Braking: 제동을 걸다.
+? 마감이 다가오자 작업에 ___를 가했다. | 박차 / 무게 / 허리띠 | التسريع: 박차를 가하다. | Speeding up: 박차를 가하다.
+? 환율이 갑자기 올라 수입 계획에 제동이 ___. | 걸렸다 / 걸었다 / 가했다 | مع أداة الفاعل 이: 제동이 걸리다. | With the subject particle 이: 제동이 걸리다.
+? 수입이 줄어 온 가족이 허리띠를 ___. | 졸라맸다 / 풀어 주었다 / 선물했다 | الاقتصاد في المصروف: 허리띠를 졸라매다. | Spending less: 허리띠를 졸라매다.
+? 높은 금리가 작은 회사들의 ___을 잡고 있다. | 발목 / 손목 / 무릎 | العرقلة: 발목을 잡다. | Holding back: 발목을 잡다.
+? 계획을 더 빨리 진행한다는 뜻의 표현은 “___”이다. | 박차를 가하다 / 제동을 걸다 / 발목을 잡다 | المهماز يسرّع الحصان. | A spur makes the horse go faster.
+# 문을 닫을 위기에 처하다 | مهدّد بالإغلاق | On the brink of closing
+rule | الفعل + -(으)ㄹ 위기에 처하다 = مهدّد بأن: 사라질 위기에 처하다. | Verb + -(으)ㄹ 위기에 처하다 = on the brink of: 사라질 위기에 처하다.
+rule | مع الاسم: 파산 위기에 처하다. وبمعناه 놓이다: 위기에 놓였다. | With a noun: 파산 위기에 처하다. 놓이다 means the same: 위기에 놓였다.
+rule | الخروج منها: 위기를 넘기다، 위기에서 벗어나다. | Getting out of it: 위기를 넘기다, 위기에서 벗어나다.
+- 사라질 위기에 처하다 | مهدّد بالزوال | to be in danger of disappearing
+- 파산 위기에 놓이다 | على حافة الإفلاس | to be on the edge of bankruptcy
+- 위기를 넘기다 | يتجاوز الأزمة | to get through a crisis
+- 위기에서 벗어나다 | يخرج من الأزمة | to get out of a crisis
+- 위기를 기회로 삼다 | يحوّل الأزمة إلى فرصة | to turn a crisis into an opportunity
+> 오래된 시장이 문을 닫을 위기에 처했다. | السوق القديم مهدّد بالإغلاق. | The old market is on the brink of closing.
+> 주민들의 도움으로 가게는 위기를 넘겼다. | تجاوز المحل الأزمة بمساعدة السكان. | With the residents' help the shop got through the crisis.
+? 손님이 끊겨 식당은 문을 ___ 위기에 처했다. | 닫을 / 닫은 / 닫던 | ما لم يحدث بعد: -(으)ㄹ 위기. | It hasn't happened yet: -(으)ㄹ 위기.
+? 이 언어는 사용자가 줄어 사라질 위기___ 처해 있다. | 에 / 를 / 와 | 위기에 처하다. | 위기에 처하다.
+? 새로운 투자자 덕분에 회사는 파산 위기에서 ___. | 벗어났다 / 빠졌다 / 처했다 | الخروج: 에서 벗어나다. | Getting out: 에서 벗어나다.
+? 그들은 위기를 ___로 삼아 온라인 가게를 열었다. | 기회 / 부채 / 관세 | العبارة: 위기를 기회로 삼다. | The phrase: 위기를 기회로 삼다.
+? 모두 월급을 줄여 가며 어려운 시기를 ___. | 넘겼다 / 처했다 / 폭락했다 | تجاوز المرحلة الصعبة: 넘기다. | Getting through a hard time: 넘기다.
+? ‘위기에 처하다’ 대신에 쓸 수 있는 말은 “위기에 ___”이다. | 놓이다 / 넘기다 / 벗어나다 | المعنى نفسه: 놓이다. | The same meaning: 놓이다.
+
+@lesson R1 | 읽기: 나는 티셔츠다 | قراءة: أنا قميص | Reading: I am a T-shirt
+intro | قميص قطني رخيص يحكي رحلته من حقل القطن إلى محل في سيول. نص قصير بصوت غير متوقع. | A cheap cotton T-shirt tells of its journey from the cotton field to a shop in Seoul. A short text in an unexpected voice.
+sum | خلف السعر الرخيص رحلة طويلة وأيدٍ كثيرة. وتعلّمنا أمثالًا عن الادخار والاستعداد وسوء الحظ. | Behind a low price stand a long journey and many hands. We learned sayings about saving, being prepared and bad luck.
+# 나는 티셔츠다 | أنا قميص | I am a T-shirt
+rule | الراوي شيء يتكلم: تشخيص. لاحظ أنه يخبرنا بالأرقام بلا تعليق. | The narrator is a thing that talks: personification. Notice that it gives figures without comment.
+rule | …짜리 = بقيمة كذا: 10,000원짜리. و벌 عدّاد الملابس: 200벌. | …짜리 = worth so much: 10,000원짜리. 벌 counts clothes: 200벌.
+- 목화밭 | حقل قطن | cotton field
+- 천 | قماش | cloth
+- 꿰매다 | يخيط | to sew
+- 바다를 건너다 | يعبر البحر | to cross the sea
+> 나는 티셔츠다. 가게에서는 10,000원짜리라고 불린다. | أنا قميص. في المحل يسمّونني «أبو العشرة آلاف وون». | I am a T-shirt. In the shop they call me “the 10,000-won one”.
+> 나는 어느 더운 나라의 목화밭에서 태어났다. | وُلدتُ في حقل قطن في بلد حار. | I was born in a cotton field in some hot country.
+> 두 번째 나라에서 천이 되고, 세 번째 나라에서 옷이 되었다. | صرتُ قماشًا في بلد ثانٍ، ولباسًا في بلد ثالث. | In a second country I became cloth, in a third a piece of clothing.
+> 나를 꿰맨 사람은 하루에 200벌을 만든다고 했다. | من خاطتني قالت إنها تصنع مئتي قطعة في اليوم. | The person who sewed me said she makes 200 a day.
+> 바다를 세 번 건너는 동안 아무도 나에게 피곤하냐고 묻지 않았다. | عبرتُ البحر ثلاث مرات، ولم يسألني أحد هل تعبت. | I crossed the sea three times, and nobody asked if I was tired.
+> 서울의 가게에서 한 학생이 말했다. “와, 왜 이렇게 싸지?” | وفي محل في سيول قال طالب: «يا سلام، لماذا هو رخيص هكذا؟» | In a shop in Seoul a student said: “Wow, why is it so cheap?”
+> 나는 정말로 대답하고 싶었다. 하지만 티셔츠에게는 입이 없다. | أردت حقًا أن أجيب، لكن القمصان بلا أفواه. | I really wanted to answer. But a T-shirt has no mouth.
+> 그러니 목 뒤의 작은 글씨를 읽어 보라. 거기에 내 여행이 있다. | فاقرأ الكتابة الصغيرة خلف الياقة: هناك رحلتي. | So read the small print at the back of my neck. My journey is there.
+? 이 글에서 말하는 이는 ___이다. | 옷 / 학생 / 가게 주인 | القميص هو الراوي. | The T-shirt itself is the narrator.
+? 티셔츠가 옷의 모양이 된 곳은 ___이다. | 세 번째 나라 / 첫 번째 나라 / 서울 | 세 번째 나라에서 옷이 되었다. | 세 번째 나라에서 옷이 되었다.
+? “하루에 200벌”이라는 숫자는 ___ 보여 준다. | 일이 얼마나 많은지 / 옷이 얼마나 비싼지 / 학생이 몇 명인지 | رقم يكشف مشقّة العمل. | A figure that shows how hard the work is.
+? 학생이 놀란 것은 옷의 ___ 때문이다. | 가격 / 색깔 / 크기 | 왜 이렇게 싸지? | 왜 이렇게 싸지?
+? 목 뒤의 작은 글씨에는 아마 ___가 적혀 있을 것이다. | 옷을 만든 나라 / 학생의 전화번호 / 오늘의 날씨 | بطاقة القميص تذكر بلد الصنع. | The label names the country where it was made.
+? 티셔츠가 독자에게 바라는 것은 ___이다. | 물건의 뒷이야기에 관심을 갖는 것 / 더 싼 옷을 찾는 것 / 옷을 자주 바꾸는 것 | يريد أن ننظر إلى ما وراء السعر. | It wants us to look behind the price.
+# 돈과 대비에 대한 옛말 | أقوال عن المال والاستعداد | Sayings about money and care
+rule | 독 = جرّة كبيرة، و밑 빠진 독 = جرّة بلا قاع: مهما صببت لا تمتلئ. | 독 = a big jar, 밑 빠진 독 = a jar with no bottom: pour as you like, it never fills.
+rule | 설상가상으로 = وزاد الأمرَ سوءًا: نفتح بها خبر المصيبة الثانية. | 설상가상으로 = to make matters worse: it opens the second piece of bad news.
+- 티끌 모아 태산 | الغبار إن جُمع صار جبلًا: القليل يصير كثيرًا | gathered dust makes a mountain: many a little…
+- 밑 빠진 독에 물 붓기 | كمن يصبّ الماء في جرّة بلا قاع | pouring water into a jar with no bottom
+- 설상가상 | مصيبة فوق مصيبة | one misfortune on top of another
+- 유비무환 | من استعدّ سلِم | be prepared and you need not worry
+> 설상가상으로 지갑까지 잃어버렸다. | وزاد الأمرَ سوءًا أني فقدت محفظتي أيضًا. | To make matters worse, I lost my wallet too.
+> 유비무환이라고 하니 매달 조금씩 저축하자. | من استعدّ سلِم، فلندّخر قليلًا كل شهر. | Be prepared and you need not worry, so let's save a little each month.
+? 매일 동전을 모아 자전거를 샀다. ___이다. | 티끌 모아 태산 / 밑 빠진 독에 물 붓기 / 설상가상 | القليل صار كثيرًا. | The little became much.
+? 아무리 돈을 넣어도 회사 사정이 나아지지 않는다. ___이다. | 밑 빠진 독에 물 붓기 / 티끌 모아 태산 / 유비무환 | إنفاق بلا فائدة: جرّة بلا قاع. | Money spent for nothing: a jar with no bottom.
+? 비행기를 놓쳤다. ___으로 휴대 전화도 꺼졌다. | 설상가상 / 유비무환 / 화룡점정 | مصيبة ثانية بعد الأولى. | A second misfortune after the first.
+? 여행 전에 약과 우산을 챙긴 아버지의 생활 원칙은 ___이다. | 유비무환 / 설상가상 / 천편일률 | الاستعداد يقي من الضرر. | Being prepared keeps trouble away.
+? “티끌 모아 태산”이 권하는 것은 ___이다. | 꾸준한 저축 / 큰 투자 / 빠른 포기 | الادخار القليل المستمر. | Small, steady saving.
+? 밑 빠진 독에는 물을 아무리 부어도 ___. | 차지 않는다 / 넘친다 / 얼어붙는다 | لا قاع لها فلا تمتلئ. | It has no bottom, so it never fills.
+
+@lesson Q1 | 71과 복습 | مراجعة الوحدة 71 | Review: unit 71
+intro | مراجعة كلمات العولمة والأزمات، والكلام بالأرقام، وأفعال السبب والنتيجة. | Review of the words of globalisation and crisis, talking with figures, and the verbs of cause and result.
+sum | راجعنا الوحدة 71. التالي: الجسد والعواطف، ووصف الإحساس بدقة. | Unit 71 reviewed. Next: body and emotions, and putting a feeling into exact words.
+words
+# 숫자 뒤의 이야기 | ما وراء الأرقام | The story behind the figures
+rule | السبب: 에 기인하다، 에서 비롯되다. والنتيجة: 을/를 초래하다، (으)로 이어지다. | Cause: 에 기인하다, 에서 비롯되다. Result: 을/를 초래하다, (으)로 이어지다.
+rule | المنحنى: 꾸준히، 급격히، 소폭، 정점을 찍다. | The curve: 꾸준히, 급격히, 소폭, 정점을 찍다.
+- 한눈에 보이다 | يظهر من نظرة واحدة | to be clear at a glance
+- 통계를 내다 | يُعدّ إحصاء | to compile statistics
+- 값을 치르다 | يدفع الثمن | to pay the price
+- 살림이 빠듯하다 | المعيشة ضيقة | money is tight
+> 이 그래프를 보면 변화가 한눈에 보인다. | في هذا المنحنى يظهر التغيّر من نظرة واحدة. | On this graph the change is clear at a glance.
+> 물가가 올라 살림이 빠듯해졌다. | ارتفعت الأسعار فضاقت المعيشة. | Prices have gone up and money has become tight.
+? 수입 물건에 붙는 세금을 ___라고 한다. | 관세 / 금리 / 여파 | ضريبة على المستورد: 관세. | A tax on imports: 관세.
+? 직원 80명 중 20명, 즉 ___이 외국인이다. | 4분의 1 / 3분의 1 / 2분의 1 | 20 من 80 = الربع. | 20 out of 80 = a quarter.
+? 이 문제는 정보의 부족에 ___. | 기인한다 / 초래한다 / 이어진다 | مع 에 يأتي السبب: 기인하다. | With 에 comes the cause: 기인하다.
+? 무리한 투자가 결국 파산을 ___. | 초래했다 / 이어졌다 / 기인했다 | نتيجة سيئة مع 을: 초래하다. | A bad result with 을: 초래하다.
+? 물 부족이 도시의 성장에 ___을 걸었다. | 제동 / 정점 / 발목 | 에 제동을 걸다. | 에 제동을 걸다.
+? 오래된 극장이 ___ 위기에 처하자 시민들이 모금을 시작했다. | 사라질 / 사라진 / 사라지는 | الخطر لم يقع بعد: -(으)ㄹ 위기. | The danger hasn't come true yet: -(으)ㄹ 위기.
+? 매출은 3월에 ___을 찍은 뒤 내려가고 있다. | 정점 / 제동 / 절반 | الذروة: 정점을 찍다. | The peak: 정점을 찍다.
+? 집에 불이 났는데 ___으로 물까지 나오지 않았다. | 설상가상 / 유비무환 / 온고지신 | مصيبة فوق مصيبة: 설상가상. | One misfortune on another: 설상가상.

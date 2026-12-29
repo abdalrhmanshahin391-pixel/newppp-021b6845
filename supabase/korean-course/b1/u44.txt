@@ -1,0 +1,218 @@
+@unit 44 | المال والاستهلاك | Money and spending
+
+@words W1 | المال والبنك | Money and the bank
+저축 | ادّخار | saving money | 저는 월급을 받으면 저축을 먼저 해요. | حين أقبض راتبي أدّخر أولًا. | When I get my salary, I put some into savings first. | 🐷
+적금 | حساب ادّخار بمبلغ شهري | monthly savings plan | 여행을 가려고 적금을 들었어요. | فتحت حساب ادّخار شهريًا من أجل السفر. | I opened a monthly savings plan so that I could travel. | 🏦
+대출 | قرض من البنك | bank loan | 집을 사려고 은행에서 대출을 받았어요. | أخذت قرضًا من البنك لشراء بيت. | I took out a bank loan to buy a house. | 🏠
+이자 | فائدة (على المال) | interest | 이 은행은 다른 곳보다 이자가 높아요. | الفائدة في هذا البنك أعلى من غيره. | This bank's interest is higher than elsewhere. | ➕
+신용 카드 | بطاقة ائتمان | credit card | 저는 신용 카드보다 현금을 자주 써요. | أستعمل النقد أكثر من بطاقة الائتمان. | I use cash more often than a credit card. | 💳
+가계부 | دفتر مصروف البيت | household account book | 어머니는 매일 밤 가계부를 쓰세요. | تكتب أمي مصروف البيت كل ليلة. | My mother does the household accounts every night. | 📒
+생활비 | مصاريف المعيشة | living costs | 큰 도시에서는 생활비가 많이 들어요. | مصاريف المعيشة كثيرة في المدن الكبيرة. | Living costs are high in big cities. | 🧾
+지출 | نفقات | spending, expenses | 이번 달에는 지출이 너무 많았어요. | كانت نفقاتي هذا الشهر كثيرة جدًا. | I had too many expenses this month. | 📉
+지폐 | ورقة نقدية | banknote | 저금통에 동전과 지폐가 가득해요. | الحصّالة مليئة بالقطع والأوراق النقدية. | The money box is full of coins and banknotes. | 💶
+잔액 | الرصيد الباقي | remaining balance | 은행 앱으로 잔액을 바로 볼 수 있어요. | يمكن رؤية الرصيد فورًا في تطبيق البنك. | You can see your balance at once in the bank's app. | 🏧
+빚 | دَين | debt | 삼촌은 작년에 빚을 다 갚으셨어요. | سدّد عمّي كل ديونه العام الماضي. | My uncle paid off all his debts last year. | 😓
+갚아요 | يسدّد (갚다) | pay back (갚다) | 저는 빌린 돈을 약속한 날에 꼭 갚아요. | أسدّد دائمًا ما استدنته في اليوم المتّفق عليه. | I always pay back money on the day I promised. | 💵
+* 혼자 살면 한 달에 {생활비}가 얼마나 들어요? | كم تبلغ مصاريف المعيشة في الشهر لمن يعيش وحده؟ | How much are your living costs a month if you live alone?
+* {가계부}를 쓰면 돈이 어디로 가는지 보여요. | إذا سجّلت مصروفك رأيت أين يذهب المال. | If you keep accounts, you can see where the money goes.
+* 친구에게 빌린 돈을 어제 {갚았어요}. | سدّدت أمس ما استدنته من صديقي. | Yesterday I paid back the money I borrowed from a friend.
+* 카드로 사기 전에 {잔액}을 꼭 확인하세요. | تأكّد من رصيدك قبل الشراء بالبطاقة. | Be sure to check your balance before you pay by card.
+* {지출}이 수입보다 많으면 안 돼요. | لا يجوز أن تزيد النفقات على الدخل. | Your spending mustn't be higher than your income.
+* 저는 커피를 줄여서 {저축}을 시작했어요. | قلّلت القهوة وبدأت الادّخار. | I cut down on coffee and started saving.
+
+@lesson S1 | 불만 말하기 | كيف نشتكي بأدب | Making a complaint
+intro | وصل الحذاء بمقاس آخر، والساعة توقفت بعد ثلاثة أيام. نشرح المشكلة بهدوء، ثم نقول ماذا نريد: التبديل أم المال؟ | The shoes came in another size, and the watch stopped after three days. We explain the problem calmly and then say what we want: an exchange or our money back?
+sum | المشكلة: 산 지 사흘밖에 안 됐는데 고장 났어요. الطلب: 교환해 주세요. / 환불해 주시겠어요? | The problem: 산 지 사흘밖에 안 됐는데 고장 났어요. The request: 교환해 주세요. / 환불해 주시겠어요?
+# 제품에 문제가 있어요 | في المنتج مشكلة | There's something wrong with it
+rule | نبدأ بهدوء: 어제 여기서 산 시계인데요, 문제가 있어요. | Begin calmly: 어제 여기서 산 시계인데요, 문제가 있어요.
+rule | منذ متى اشتريناه؟ 산 지 사흘밖에 안 됐는데… = «لم يمضِ على شرائه إلا ثلاثة أيام». | How long ago? 산 지 사흘밖에 안 됐는데… = “I've only had it for three days, but …”
+rule | نقارن بما طلبناه: 주문한 것하고 달라요. | Compare with the order: 주문한 것하고 달라요.
+- 주문한 것하고 달라요. | ليس ما طلبته. | It isn't what I ordered.
+- 사이즈가 안 맞아요. | المقاس لا يناسبني. | The size doesn't fit.
+- 깨진 채로 도착했어요. | وصل مكسورًا. | It arrived broken.
+- 한 번도 안 썼어요. | لم أستعمله ولا مرة. | I haven't used it even once.
+- 산 지 사흘밖에 안 됐어요. | اشتريته منذ ثلاثة أيام فقط. | I bought it only three days ago.
+> 어제 산 이어폰인데 소리가 안 나요. | اشتريت هذه السمّاعات أمس ولا يخرج منها صوت. | I bought these earphones yesterday, but there's no sound.
+> 파란색을 주문했는데 검은색이 왔어요. | طلبت الأزرق فوصلني الأسود. | I ordered blue, but black came.
+? 이 시계는 산 지 사흘밖에 안 ___ 벌써 멈췄어요. | 됐는데 / 돼서 / 되면 | أمر غير متوقّع: -(으)ㄴ/는데. | Something unexpected: -(으)ㄴ/는데.
+? 배송된 옷이 사진하고 너무 ___. 그래서 반품하고 싶어요. | 달라요 / 비슷해요 / 예뻐요 | سبب الإرجاع أن الثوب مختلف. | The reason for returning it: it is different.
+? – 무엇을 도와드릴까요? – 어제 산 가방의 지퍼가 ___. | 고장 났어요 / 잘 닫혀요 / 배고파요 | نذكر العطل: 고장 났어요. | Naming the fault: 고장 났어요.
+? 바지를 주문했는데 치마가 ___. | 왔어요 / 입었어요 / 샀어요 | ما وصل ليس ما طُلب. | What came isn't what was ordered.
+? 접시가 깨진 ___ 도착했어요. | 채로 / 김에 / 만큼 | وصل وهو مكسور: -(으)ㄴ 채로. | It arrived in a broken state: -(으)ㄴ 채로.
+? 신발이 너무 작아요. 사이즈가 안 ___. | 맞아요 / 와요 / 팔아요 | المقاس يناسب: 맞다. | To fit: 맞다.
+# 환불해 주시겠어요? | هل تعيدون لي المال؟ | Could I have a refund?
+rule | 교환 = تبديل بشيء آخر، 환불 = استرداد المال: 다른 색으로 교환해 주세요. | 교환 = exchange, 환불 = money back: 다른 색으로 교환해 주세요.
+rule | نطلب بأدب: 환불해 주시겠어요? أو 환불을 받을 수 있을까요? | Ask politely: 환불해 주시겠어요? or 환불을 받을 수 있을까요?
+rule | سيسألونك: 영수증 있으세요? فتجيب: 네, 여기 있어요. | You will be asked 영수증 있으세요? Answer: 네, 여기 있어요.
+- 다른 색으로 교환해 주세요. | بدّلوه بلون آخر من فضلكم. | Please exchange it for another colour.
+- 환불이 가능해요? | هل يمكن استرداد المال؟ | Is a refund possible?
+- 영수증 여기 있어요. | الإيصال هنا، تفضّل. | Here is the receipt.
+- 배송비는 누가 내요? | من يدفع أجرة التوصيل؟ | Who pays for the delivery?
+- 14일 안에 오셔야 합니다. | يجب أن تأتوا خلال 14 يومًا. | You have to come within 14 days.
+> 한 치수 큰 것으로 바꿔 주시겠어요? | هلّا بدّلته بمقاس أكبر؟ | Could you change it for one size bigger?
+> 불량품이라서 환불을 받고 싶어요. | المنتج معيب، فأودّ استرداد المال. | It's faulty, so I'd like my money back.
+? 산 물건을 다른 물건으로 바꾸는 것을 ___이라고 해요. | 교환 / 환불 / 할인 | تبديل: 교환. | An exchange: 교환.
+? – 영수증 있으세요? – 네, 여기 ___. | 있어요 / 앉으세요 / 없어요 | نقدّم الإيصال: 여기 있어요. | Handing over the receipt: 여기 있어요.
+? 다른 물건은 필요 없어요. 돈으로 돌려받고 싶어요. ___해 주세요. | 환불 / 교환 / 포장 | استرداد المال: 환불. | Money back: 환불.
+? – 언제까지 바꿀 수 있어요? – 사신 날부터 14일 ___ 오시면 됩니다. | 안에 / 위에 / 밑에 | «خلال»: 안에. | “Within”: 안에.
+? – 같은 색은 다 팔렸습니다. – 그럼 다른 ___으로 바꿔 주세요. | 색 / 빚 / 지출 | نطلب لونًا آخر. | Asking for another colour.
+? 제품이 고장 난 채로 왔는데 배송비를 제가 ___ 해요? | 내야 / 벌어야 / 모아야 | دفع المال: 돈을 내다. | Paying money: 돈을 내다.
+
+@words W2 | عادات الاستهلاك | Consumer habits
+소비자 | مستهلك | consumer | 소비자는 싸고 좋은 물건을 찾아요. | يبحث المستهلك عن سلعة رخيصة وجيدة. | Consumers look for things that are cheap and good. | 🛍️
+광고 | إعلان تجاري | advertisement | 광고를 보면 자꾸 사고 싶어져요. | حين أرى الإعلان أرغب في الشراء مرة بعد مرة. | Whenever I see an advert, I feel like buying. | 📺
+할인 | تخفيض | discount | 오늘은 모든 신발이 30퍼센트 할인이에요. | تخفيض اليوم ثلاثون بالمئة على كل الأحذية. | All shoes are thirty per cent off today. | 🏷️
+충동구매 | شراء بلا تفكير | impulse buying | 배가 고플 때는 충동구매를 조심하세요. | احذر الشراء بلا تفكير وأنت جائع. | Beware of impulse buying when you're hungry. | 🛒
+중고품 | سلعة مستعملة | second-hand goods | 저는 가구를 살 때 중고품을 먼저 찾아봐요. | حين أشتري أثاثًا أبحث أولًا عن المستعمل. | When I buy furniture I look for second-hand things first. | 🪑
+배송 | توصيل البضاعة | delivery | 섬으로 가는 배송은 며칠 더 걸려요. | التوصيل إلى الجزر يستغرق بضعة أيام أكثر. | Delivery to the islands takes a few days longer. | 🚚
+반품 | إرجاع البضاعة | return of goods | 한 번 입은 옷은 반품이 안 돼요. | لا يمكن إرجاع ثوب لُبس. | You can't return clothes that have been worn. | 📦
+환불 | استرداد المال | refund | 영수증이 없으면 환불을 받을 수 없어요. | لا يمكن استرداد المال بلا إيصال. | You can't get a refund without a receipt. | 💸
+불량품 | منتج معيب | faulty product | 이 기계가 불량품을 골라내요. | تفرز هذه الآلة المنتجات المعيبة. | This machine picks out the faulty products. | 🔧
+고객 센터 | خدمة الزبائن | customer service | 제품에 문제가 있으면 고객 센터에 전화하세요. | إذا كانت في المنتج مشكلة فاتصل بخدمة الزبائن. | If there's a problem with the product, call customer service. | 🎧
+낭비해요 | يبذّر، يضيّع (낭비하다) | waste (낭비하다) | 동생은 게임에 시간을 너무 많이 낭비해요. | يضيّع أخي وقتًا كثيرًا في الألعاب. | My brother wastes too much time on games. | 🗑️
+아껴요 | يوفّر، يقتصد في (아끼다) | save, use sparingly (아끼다) | 누르 씨는 물도 전기도 아껴요. | تقتصد نور في الماء والكهرباء. | Nur is careful with both water and electricity. | 💧
+* {광고}만 믿고 샀는데 품질이 안 좋아요. | صدّقت الإعلان واشتريت، لكن الجودة سيئة. | I trusted the advert and bought it, but the quality is poor.
+* 이 가게는 학생에게 {할인}을 해 줘요. | يقدّم هذا المتجر تخفيضًا للطلاب. | This shop gives students a discount.
+* 필요 없는 물건을 사서 돈을 {낭비했어요}. | بذّرت المال في شراء ما لا أحتاجه. | I wasted money on things I didn't need.
+* {배송}이 늦어서 선물을 제때 못 줬어요. | تأخّر التوصيل فلم أقدّم الهدية في وقتها. | The delivery was late, so I couldn't give the present in time.
+* 용돈을 {아껴서} 새 자전거를 샀어요. | وفّرت من مصروفي واشتريت دراجة جديدة. | I saved my pocket money and bought a new bicycle.
+* 요즘은 {중고품}을 사는 젊은이가 많아요. | كثير من الشباب اليوم يشترون سلعًا مستعملة. | These days many young people buy second-hand.
+
+@lesson G1 | 밖에·조차·(이)라도 | ليس إلا، حتى، ولو | Only, not even, at least
+intro | ثلاث أدوات صغيرة تلتصق بالاسم وتُظهر شعورنا: القليل الذي بقي، أبسط شيء غير موجود، والحل الثاني الذي نرضى به. | Three small particles on the noun that show how we feel: the little that is left, the simplest thing missing, and the second best that will do.
+sum | فقط: 천 원밖에 없어요. حتى … لا: 이름조차 몰라요. ولو: 물이라도 드세요. | Only: 천 원밖에 없어요. Not even: 이름조차 몰라요. At least: 물이라도 드세요.
+# 천 원밖에 없어요 | ليس معي إلا ألف وون | I've only got a thousand won
+rule | 밖에 + فعل منفي دائمًا = «ليس إلا»: 천 원밖에 없어요. | 밖에 always goes with a negative verb = “nothing but, only”: 천 원밖에 없어요.
+rule | أما 만 فتأتي مع المثبت أيضًا: 천 원만 있어요. وفي 밖에 شعور بأن هذا قليل. | 만 can stand with a positive verb: 천 원만 있어요. 밖에 adds the feeling that it is little.
+rule | تلتصق بالاسم: 하나밖에، 민수 씨밖에، 조금밖에. | It is written onto the noun: 하나밖에, 민수 씨밖에, 조금밖에.
+- 하나밖에 안 남았어요. | لم يبقَ إلا واحد. | There's only one left.
+- 조금밖에 못 잤어요. | لم أنم إلا قليلًا. | I only slept a little.
+- 이 방법밖에 없어요. | لا طريقة إلا هذه. | This is the only way.
+- 나를 믿는 사람은 너밖에 없어. | لا أحد يصدّقني سواك. | You're the only one who believes me.
+- 한국어밖에 못 해요. | لا أتكلم إلا الكورية. | I only speak Korean.
+> 월급날까지 이틀밖에 안 남았어요. | لم يبقَ على يوم الراتب إلا يومان. | There are only two days left until payday.
+> 통장에 만 원밖에 없어서 걱정이에요. | ليس في حسابي إلا عشرة آلاف وون وأنا قلق. | I've only got ten thousand won in the bank, and I'm worried.
+? 지갑에 천 원___ 없어서 택시를 못 탔어요. | 밖에 / 만 / 이나 | مع فعل منفي وشيء قليل: 밖에. | With a negative verb and a small amount: 밖에.
+? 방학이 사흘밖에 ___. | 안 남았어요 / 남았어요 / 남아요 | بعد 밖에 فعل منفي. | 밖에 needs a negative verb.
+? 저는 커피는 안 마시고 녹차___ 마셔요. | 만 / 밖에 / 조차 | الفعل مثبت، فنستعمل 만. | The verb is positive, so 만.
+? – 돈이 많이 남았어요? – 아니요, 조금밖에 ___. | 없어요 / 있어요 / 많아요 | بعد 밖에 فعل منفي: 없다. | A negative after 밖에: 없다.
+? 이 기계를 고칠 수 있는 사람은 카림 씨밖에 ___. | 없습니다 / 있습니다 / 많습니다 | «لا أحد سوى كريم»: 밖에 없다. | “Nobody but Karim”: 밖에 없다.
+? “한 개만 샀어요.”와 뜻이 같은 문장은 “한 개밖에 ___.”예요. | 안 샀어요 / 샀어요 / 사세요 | 만 + مثبت = 밖에 + منفي. | 만 + positive = 밖에 + negative.
+# 이름조차 몰라요 | لا أعرف حتى اسمه | I don't even know their name
+rule | 조차 + فعل منفي = «حتى أبسط شيء … لا»: 이름조차 몰라요. | 조차 + negative verb = “not even” the simplest thing: 이름조차 몰라요.
+rule | (이)라도 = «ولو، على الأقل»: ليس الأفضل لكنه يكفي: 물이라도 드세요. | (이)라도 = “at least, if only”: not the best, but it will do: 물이라도 드세요.
+rule | بعد حرف ساكن 이라도، وبعد حركة 라도: 빵이라도، 커피라도. | After a consonant 이라도, after a vowel 라도: 빵이라도, 커피라도.
+- 인사조차 안 해요. | لا يسلّم حتى. | They don't even say hello.
+- 생각조차 못 했어요. | لم يخطر ببالي حتى. | I didn't even think of it.
+- 물이라도 드세요. | اشرب ماء على الأقل. | Have some water at least.
+- 잠깐이라도 쉬세요. | استرح ولو قليلًا. | Rest, if only for a moment.
+- 전화라도 해 주세요. | اتصل على الأقل. | At least give me a call.
+> 너무 바빠서 밥 먹을 시간조차 없어요. | أنا مشغول جدًا فليس عندي حتى وقت للأكل. | I'm so busy that I don't even have time to eat.
+> 배고플 텐데 빵이라도 먹고 가세요. | لا بد أنك جائع، كُل خبزًا على الأقل قبل أن تذهب. | You must be hungry; at least have some bread before you go.
+? 옆집에 누가 사는지 몰라요. 그 사람의 이름___ 몰라요. | 조차 / 이라도 / 마다 | «حتى اسمه لا»: 조차 + نفي. | “Not even the name”: 조차 + a negative.
+? 밥이 없으면 빵___ 먹을게요. | 이라도 / 라도 / 조차 | حلّ ثانٍ بعد حرف ساكن: 이라도. | Second best, after a consonant: 이라도.
+? 오시기 어려우면 전화___ 한번 해 주세요. | 라도 / 이라도 / 조차 | «على الأقل» بعد حركة: 라도. | “At least” after a vowel: 라도.
+? 목이 너무 아파서 물___ 마실 수 없어요. | 조차 / 이라도 / 처럼 | أبسط شيء غير ممكن: 조차. | Even the simplest thing is impossible: 조차.
+? 제가 이렇게 큰 상을 받을 줄은 생각___ 못 했어요. | 조차 / 이라도 / 마다 | «لم يخطر ببالي حتى»: 생각조차 못 하다. | “I didn't even think”: 생각조차 못 하다.
+? “하루에 10분이라도 운동하세요.”는 “___.”라는 뜻이에요. | 10분도 좋으니까 하세요 / 10분 넘게 하지 마세요 / 10분 후에 하세요 | 이라도 = ولو كان قليلًا. | 이라도 = even if it is only a little.
+
+@lesson G2 | 씩·마다·배·쯤 | الأعداد في حياتنا | Numbers in daily life
+intro | عشرة آلاف كل شهر، مرتين كل أسبوع، أغلى بثلاثة أضعاف، حوالي يومين: كلمات صغيرة بعد العدد تجعل كلامنا دقيقًا. | Ten thousand each month, every weekend, three times as expensive, about two days: small words after a number make us exact.
+sum | لكل واحد: 두 개씩. كل: 주말마다. أضعاف: 두 배. تقريبًا: 이틀쯤. | Each: 두 개씩. Every: 주말마다. Times: 두 배. About: 이틀쯤.
+# 조금씩, 날마다 | قليلًا قليلًا، كل يوم | Little by little, every day
+rule | 씩 بعد الكمية = «لكل واحد» أو «كل مرة»: 두 개씩، 만 원씩، 조금씩. | 씩 after an amount = “each” or “at a time”: 두 개씩, 만 원씩, 조금씩.
+rule | 마다 بعد الاسم = «كل»: 날마다، 주말마다، 나라마다 달라요. | 마다 after a noun = “every”: 날마다, 주말마다, 나라마다 달라요.
+rule | تجتمعان: 버스가 10분마다 한 대씩 와요. | They meet in one sentence: 버스가 10분마다 한 대씩 와요.
+- 하나씩 드세요. | ليأخذ كل واحد واحدة. | Have one each.
+- 한 사람씩 들어오세요. | ادخلوا واحدًا واحدًا. | Come in one at a time.
+- 주말마다 시장에 가요. | أذهب إلى السوق كل نهاية أسبوع. | I go to the market every weekend.
+- 사람마다 생각이 달라요. | لكل إنسان رأيه. | Everyone thinks differently.
+- 지하철은 5분마다 와요. | يأتي المترو كل خمس دقائق. | The underground comes every five minutes.
+> 저는 매달 10만 원씩 저축해요. | أدّخر مئة ألف وون كل شهر. | I save a hundred thousand won every month.
+> 가게마다 값이 조금 달라요. | السعر يختلف قليلًا من متجر إلى آخر. | The price differs a little from shop to shop.
+? 사탕이 열 개, 아이가 다섯 명이에요. 한 명이 두 개___ 먹을 수 있어요. | 씩 / 마다 / 부터 | نصيب كل واحد: 씩. | Each one's share: 씩.
+? 나라___ 쓰는 돈이 달라요. | 마다 / 씩 / 쯤 | «كل بلد» له عملته: 마다. | “Every country” has its own money: 마다.
+? 저는 매일 새 단어를 열 개___ 외워요. | 씩 / 마다 / 처럼 | كمية تتكرّر كل يوم: 씩. | An amount repeated each day: 씩.
+? 오마르 씨는 일요일___ 할머니께 전화를 드려요. | 마다 / 씩 / 조차 | «كل يوم أحد»: 마다. | “Every Sunday”: 마다.
+? 버스가 10분___ 한 대씩 와요. | 마다 / 씩 / 보다 | مرة كل عشر دقائق: 마다. | Once every ten minutes: 마다.
+? 모두 같이 말하지 말고 한 사람___ 말해 주세요. | 씩 / 마다 / 이나 | واحدًا بعد الآخر: 한 사람씩. | One at a time: 한 사람씩.
+# 두 배, 이틀쯤 | ضعفان، وحوالي يومين | Twice as much, about two days
+rule | 배 = ضعف، مع الأعداد الكورية: 두 배، 세 배، 열 배: 값이 두 배로 올랐어요. | 배 = “times as much”, with native numbers: 두 배, 세 배, 열 배: 값이 두 배로 올랐어요.
+rule | (이)나 بعد العدد تُظهر الدهشة: 세 배나 비싸요! | (이)나 after a number shows surprise: 세 배나 비싸요!
+rule | 쯤 بعد الوقت أو الكمية = «تقريبًا»: 3시쯤، 이틀쯤، 만 원쯤. | 쯤 after a time or an amount = “about”: 3시쯤, 이틀쯤, 만 원쯤.
+- 값이 두 배로 올랐어요. | تضاعف السعر. | The price has doubled.
+- 세 배나 비싸요. | أغلى بثلاث مرات! | It's three times as expensive!
+- 절반 가격이에요. | بنصف السعر. | It's half price.
+- 3만 원쯤 들었어요. | كلّف حوالي ثلاثين ألف وون. | It cost about thirty thousand won.
+- 7시쯤 도착해요. | نصل حوالي السابعة. | We arrive at about seven.
+> 배송은 보통 이틀쯤 걸려요. | يستغرق التوصيل عادةً حوالي يومين. | Delivery usually takes about two days.
+> 공항에서는 물이 두 배나 비싸요. | الماء في المطار أغلى بمرتين. | Water is twice as expensive at the airport.
+? 작년에는 5,000원, 올해는 10,000원이에요. 값이 두 ___로 올랐어요. | 배 / 번 / 개 | الضعف: 배. | Twice as much: 배.
+? 1,000원이던 빵이 이제 3,000원이에요. 가격이 ___ 배가 됐어요. | 세 / 두 / 네 | ثلاثة آلاف = ألف × ثلاثة. | Three thousand = three times a thousand.
+? – 배송은 얼마나 걸려요? – 이틀___ 걸려요. 하루 더 걸릴 수도 있어요. | 쯤 / 마다 / 조차 | عدد غير دقيق: 쯤. | A rough number: 쯤.
+? 2만 원인 가방을 만 원에 샀어요. ___ 가격이었어요. | 절반 / 두 배 / 똑같은 | عشرة من عشرين = النصف: 절반. | Ten out of twenty = half: 절반.
+? 정확히는 모르지만 사람이 백 명___ 왔어요. | 쯤 / 마다 / 째 | لا نعرف العدد بالضبط: 쯤. | We don't know exactly: 쯤.
+? 이 방이 제 방보다 세 배___ 넓어요! 정말 놀랐어요. | 나 / 이나 / 마다 | الدهشة من العدد، بعد حركة: 나. | Surprise at a number, after a vowel: 나.
+
+@lesson R1 | 오래된 카메라 12: 수집가의 제안 | الكاميرا القديمة 12: عرض جامع التحف | The old camera 12: The collector's offer
+intro | على ظهر الصورة الرابعة رقم من ستة أرقام فقط. وتذكّرت سورا أن في قبو المكتبة دليل هاتف من عام 1984. | On the back of the fourth photo is a number of only six digits. Sora remembered that the library has a 1984 phone book in its basement.
+sum | رفض كريم المال لأن للكاميرا صاحبًا. وستُعلَّق الصور في مهرجان الميناء! تعلّمنا الجذور 소 و 비 و 가 و 격. | Karim turned the money down, because the camera has an owner. And the photos will hang at the harbour festival! We learned the roots 소, 비, 가 and 격.
+# 800만 원 | ثمانية ملايين وون | Eight million won
+rule | لاحظ 밖에 و 조차 في النص: القليل، وأبسط شيء غير موجود. | Notice 밖에 and 조차 in the text: so few, and not even the simplest thing.
+- 양복 | بدلة رجالية | suit
+- 수집가 | جامع تحف | collector
+- 수리비 | كلفة التصليح | cost of repairs
+- 고개를 젓다 | يهزّ رأسه رافضًا | to shake one's head
+> 전화번호부를 찾아보니 부산에 있는 배 회사의 번호였다. 그런데 그 회사는 20년 전에 문을 닫았다. | تبيّن في الدليل أنه رقم شركة سفن في بوسان، لكنها أُغلقت قبل عشرين سنة. | The phone book said it was a shipping company in Busan. But it closed twenty years ago.
+> 며칠 후 비싼 양복을 입은 남자가 가게에 왔다. 오래된 카메라를 모으는 수집가였다. | بعد أيام جاء إلى المتجر رجل ببدلة غالية، وكان يجمع الكاميرات القديمة. | A few days later a man in an expensive suit came in. He collected old cameras.
+> “이 카메라는 세상에 몇 대밖에 없습니다. 800만 원을 드리겠습니다.” 남자가 말했다. | قال الرجل: «لا يوجد من هذه الكاميرا في العالم إلا القليل. أعطيك ثمانية ملايين وون». | “There are only a few of these in the world. I'll give you eight million won,” he said.
+> 카림은 젖은 벽을 바라봤다. 폭풍우 때문에 고칠 곳이 많았지만 통장에는 수리비조차 없었다. | نظر كريم إلى الجدار المبتلّ. أشياء كثيرة تحتاج إلى تصليح، وليس معه حتى كلفتها. | Karim looked at the wet wall. So much to fix, and he didn't even have the money for it.
+> 그래도 그는 고개를 저었다. “죄송합니다. 이 카메라에는 주인이 있습니다.” | مع ذلك هزّ رأسه رافضًا: «آسف. لهذه الكاميرا صاحب». | Still, he shook his head. “I'm sorry. This camera has an owner.”
+> 남자가 떠난 후 소라가 말했다. “곧 항구 축제예요. 사진을 크게 뽑아서 거는 건 어떨까요?” | بعد رحيل الرجل قالت سورا: «مهرجان الميناء قريب. ما رأيك أن نكبّر الصور ونعلّقها؟» | Then Sora said, “The harbour festival is soon. How about hanging up big prints?”
+? 전화번호는 부산에 있는 ___의 번호였다. | 배 회사 / 사진관 / 학교 | في النص: 부산에 있는 배 회사의 번호. | In the text: 부산에 있는 배 회사의 번호.
+? 양복을 입은 남자는 오래된 카메라를 ___ 사람이다. | 모으는 / 만드는 / 버리는 | في النص: 카메라를 모으는 수집가. | In the text: 카메라를 모으는 수집가.
+? 남자는 카메라를 ___에 사고 싶어 했다. | 800만 원 / 80만 원 / 8만 원 | في النص: 800만 원을 드리겠습니다. | In the text: 800만 원을 드리겠습니다.
+? 카림은 가게를 고칠 돈이 ___. | 없었다 / 충분했다 / 남았다 | في النص: 수리비조차 없었다. | In the text: 수리비조차 없었다.
+? 카림은 카메라를 ___. | 팔지 않았다 / 수집가에게 줬다 / 잃어버렸다 | في النص: 고개를 저었다. 주인이 있습니다. | In the text: 고개를 저었다. 주인이 있습니다.
+? 소라는 축제에서 ___ 제안했다. | 사진을 걸자고 / 카메라를 팔자고 / 노래를 부르자고 | في النص: 사진을 크게 뽑아서 거는 건 어떨까요? | In the text: 사진을 크게 뽑아서 거는 건 어떨까요?
+# 말의 뿌리: 소·비·가·격 | جذور الكلمات | Word roots
+rule | 소 = يستهلك، 비 = مال ندفعه: 소비 استهلاك، 교통비 أجرة المواصلات. | 소 = use up, 비 = money spent: 소비 is spending, 교통비 travel costs.
+rule | 가 = ثمن، 격 = درجة أو معيار: 가격 سعر، 합격 نجاح. | 가 = price, 격 = grade or standard: 가격 is a price, 합격 a pass in an exam.
+= 소 | يستهلك: 소비، 소화 | use up: 소비, 소화
+= 비 | مال ندفعه: 생활비، 배송비 | money spent: 생활비, 배송비
+= 가 | ثمن: 가격، 물가 | price: 가격, 물가
+= 격 | درجة، معيار: 가격، 자격 | grade, standard: 가격, 자격
+- 소비 | استهلاك | consumption
+- 교통비 | أجرة المواصلات | travel costs
+- 물가 | مستوى الأسعار | price level, prices
+- 자격 | أهلية، حقّ في شيء | qualification
+> 회사가 멀어서 교통비가 많이 들어요. | الشركة بعيدة فأدفع كثيرًا للمواصلات. | The office is far away, so I spend a lot on travel.
+> 물가가 올라서 생활이 어려워졌어요. | ارتفعت الأسعار فصارت المعيشة صعبة. | Prices have gone up, so life has become harder.
+? 버스하고 지하철을 매일 타서 ___가 많이 들어요. | 교통비 / 수리비 / 물가 | مال المواصلات: 교통비. | Money for transport: 교통비.
+? 채소값도 오르고 옷값도 올랐어요. ___가 많이 올랐어요. | 물가 / 교통비 / 소화 | كل الأسعار ارتفعت: 물가. | All prices have gone up: 물가.
+? 이 시험은 18세부터 볼 ___이 있어요. | 자격 / 가격 / 소비 | الحقّ في التقدّم: 자격. | The right to take part: 자격.
+? “생활비”와 “배송비”의 “비”는 ___을 뜻해요. | 쓰는 돈 / 내리는 물 / 만드는 사람 | 비 = مال ندفعه. | 비 = money spent.
+? 종이컵 ___를 줄이려고 텀블러를 써요. | 소비 / 자격 / 물가 | نستهلك أقلّ: 소비를 줄이다. | Using less: 소비를 줄이다.
+? “가격”과 “물가”에 모두 있는 글자는 “___”예요. | 가 / 격 / 물 | الجذر المشترك 가 = ثمن. | The shared root is 가, price.
+
+@lesson Q1 | 44과 복습 | مراجعة الوحدة 44 | Review: unit 44
+intro | مراجعة المال والبنك والتسوّق والشكوى، والأدوات 밖에 و 조차 و (이)라도 و 씩 و 마다 و 배 و 쯤. | Review of money, banking, shopping and complaints, and the particles 밖에, 조차, (이)라도, 씩, 마다, 배 and 쯤.
+sum | راجعنا الوحدة 44. التالي: الثقافة والفن، وكيف نوصي بعمل أعجبنا. | Unit 44 reviewed. Next: culture and art, and how to recommend a work we loved.
+words
+# 똑똑한 소비자 | مستهلك ذكي | A smart consumer
+rule | 밖에 و 조차 مع النفي: 하나밖에 없어요، 이름조차 몰라요. أما (이)라도 فمع الطلب. | 밖에 and 조차 take a negative: 하나밖에 없어요, 이름조차 몰라요. (이)라도 suits requests.
+rule | 씩 للحصّة، 마다 لـ «كل»، 배 للأضعاف، 쯤 للتقريب. | 씩 for shares, 마다 for “every”, 배 for “times”, 쯤 for “about”.
+- 절반 가격이에요. | بنصف السعر. | It's half price.
+- 잠깐이라도 쉬세요. | استرح ولو قليلًا. | Rest, if only for a moment.
+- 주문한 것하고 달라요. | ليس ما طلبته. | It isn't what I ordered.
+- 사람마다 생각이 달라요. | لكل إنسان رأيه. | Everyone thinks differently.
+> 저는 월급의 절반쯤을 저축하고 있어요. | أدّخر حوالي نصف راتبي. | I'm saving about half of my salary.
+> 광고를 믿기 전에 후기라도 읽어 보세요. | قبل أن تصدّق الإعلان اقرأ آراء المشترين على الأقل. | Before you believe the advert, at least read some reviews.
+? 이번 달에는 ___이 수입보다 많았어요. 돈을 아껴야겠어요. | 지출 / 저축 / 할인 | ما خرج من المال: 지출. | The money that went out: 지출.
+? 커피값을 내고 나니까 천 원___ 안 남았어요. | 밖에 / 만 / 쯤 | مع فعل منفي وشيء قليل: 밖에. | With a negative verb and a small amount: 밖에.
+? 너무 피곤해서 옷을 갈아입을 힘___ 없어요. | 조차 / 이라도 / 마다 | أبسط شيء غير موجود: 조차. | Not even the simplest thing: 조차.
+? 시간이 없으면 우유___ 마시고 가세요. | 라도 / 이라도 / 조차 | «على الأقل» بعد حركة: 라도. | “At least” after a vowel: 라도.
+? 우리는 토요일___ 같이 축구를 해요. | 마다 / 씩 / 조차 | «كل سبت»: 마다. | “Every Saturday”: 마다.
+? 한 사람이 만 원___ 내면 모두 5만 원이 돼요. | 씩 / 마다 / 밖에 | نصيب كل واحد: 씩. | Each one's share: 씩.
+? 새로 산 청소기가 안 켜져요. ___인 것 같아요. | 불량품 / 중고품 / 기념품 | منتج جديد لا يعمل: 불량품. | A new product that doesn't work: 불량품.
+? 필요하지 않은데 갑자기 사 버리는 것을 ___라고 해요. | 충동구매 / 가계부 / 신용 카드 | شراء بلا تفكير: 충동구매. | Buying without thinking: 충동구매.

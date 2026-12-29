@@ -1,0 +1,213 @@
+@unit 54 | العلم والفضول | Science and curiosity
+
+@words W1 | في المختبر | In the laboratory
+연구 | بحث علمي | research | 이 연구는 십 년 동안 계속됐어요. | استمر هذا البحث عشر سنوات. | This research went on for ten years. | 🔬
+실험 | تجربة علمية | experiment | 우리는 식초와 달걀로 실험을 했어요. | أجرينا تجربة بالخل والبيض. | We did an experiment with vinegar and an egg. | 🧪
+가설 | فرضية | hypothesis | 가설이 틀려도 배우는 것이 있어요. | حتى إذا أخطأت الفرضية نتعلم شيئًا. | Even if the hypothesis is wrong, we learn something. | ❓
+실험실 | مختبر | laboratory | 실험실에서는 꼭 안경을 써야 해요. | في المختبر يجب أن نلبس النظارات الواقية. | You must wear glasses in the laboratory. | 🥽
+현미경 | مجهر | microscope | 현미경으로 물 한 방울을 봤어요. | نظرت إلى قطرة ماء بالمجهر. | I looked at a drop of water through a microscope. | 🦠
+논문 | بحث منشور، أطروحة | academic paper, thesis | 제 논문은 바다의 색에 대한 거예요. | أطروحتي عن لون البحر. | My thesis is about the colour of the sea. | 📑
+호기심 | فضول، حب الاستطلاع | curiosity | 우리 딸은 호기심이 아주 많아요. | ابنتنا عندها فضول كبير. | Our daughter is full of curiosity. | 🐱
+이론 | نظرية | theory | 이론과 현실은 가끔 달라요. | تختلف النظرية عن الواقع أحيانًا. | Theory and reality sometimes differ. | 📘
+관찰해요 | يراقب، يلاحظ بدقة (관찰하다) | observe (관찰하다) | 학생들이 매일 개미를 관찰해요. | يراقب الطلاب النمل كل يوم. | The students observe ants every day. | 🐜
+분석해요 | يحلّل (분석하다) | analyse (분석하다) | 연구원이 강물의 성분을 분석해요. | يحلّل الباحث مكوّنات ماء النهر. | The researcher analyses what is in the river water. | 📊
+증명해요 | يُثبت (증명하다) | prove (증명하다) | 이 결과는 가설이 맞다는 것을 증명해요. | تثبت هذه النتيجة صحة الفرضية. | This result proves that the hypothesis is right. | ✔️
+측정해요 | يقيس (측정하다) | measure (측정하다) | 아침마다 방의 온도를 측정해요. | أقيس حرارة الغرفة كل صباح. | I measure the temperature of the room every morning. | 🌡️
+* 과학은 작은 {호기심}에서 시작돼요. | يبدأ العلم من فضول صغير. | Science begins with a little curiosity.
+* 같은 {실험}을 열 번 했는데 결과가 똑같았어요. | كررنا التجربة عشر مرات وكانت النتيجة نفسها. | We did the same experiment ten times and the result was identical.
+* 별의 움직임을 {관찰하려면} 맑은 밤이 필요해요. | لمراقبة حركة النجوم نحتاج إلى ليلة صافية. | To observe the movement of the stars you need a clear night.
+* 교수님은 새로운 {이론}을 쉽게 설명하셨어요. | شرح الأستاذ النظرية الجديدة بسهولة. | The professor explained the new theory simply.
+* 자료를 {분석하는} 데 시간이 많이 걸렸어요. | استغرق تحليل البيانات وقتًا طويلًا. | Analysing the data took a lot of time.
+* 저는 내년까지 {논문}을 끝내야 해요. | عليّ أن أنهي أطروحتي قبل السنة القادمة. | I have to finish my thesis by next year.
+
+@lesson S1 | 원리 설명하기 | نشرح كيف يحدث الشيء | Explaining how it works
+intro | لماذا السماء زرقاء؟ وكيف تدفئ أرضية البيت الكوري؟ نتعلّم أن نشرح مبدأ علميًا خطوة خطوة بكلمات بسيطة. | Why is the sky blue? How does a Korean floor keep a room warm? We learn to explain a principle step by step in plain words.
+sum | نسأل عن السبب: 왜 그런지 아세요? ونرتّب الشرح: 먼저، 그다음에، 그 결과. | Ask for the reason: 왜 그런지 아세요? Put the explanation in order: 먼저, 그다음에, 그 결과.
+# 왜 그런지 아세요? | هل تعرف لماذا؟ | Do you know why?
+rule | نفتح الشرح بسؤال: 하늘이 왜 파란지 아세요? | Open an explanation with a question: 하늘이 왜 파란지 아세요?
+rule | السبب بـ -기 때문이다: 파란빛이 더 많이 퍼지기 때문이에요. | The reason takes -기 때문이다: 파란빛이 더 많이 퍼지기 때문이에요.
+rule | نبسّط: 쉽게 말하면… أي «بكلام أبسط». | Make it simple with 쉽게 말하면… (to put it simply).
+- 왜 그런지 아세요? | هل تعرف لماذا؟ | Do you know why?
+- 원리는 간단해요. | المبدأ بسيط. | The principle is simple.
+- 쉽게 말하면 | بكلام أبسط | to put it simply
+- 좋은 질문이네요. | سؤال جيد. | That's a good question.
+- 저도 정확히는 몰라요. | أنا أيضًا لا أعرف بدقة. | I don't know exactly either.
+> 하늘이 왜 파란지 아세요? | هل تعرف لماذا السماء زرقاء؟ | Do you know why the sky is blue?
+> 얼음은 물보다 가볍기 때문에 물 위에 떠요. | يطفو الجليد على الماء لأنه أخفّ منه. | Ice floats on water because it is lighter than water.
+? 바닷물이 왜 ___ 아세요? 소금이 들어 있기 때문이에요. | 짠지 / 짜서 / 짜고 | سؤال داخل الجملة: 왜 + -(으)ㄴ지. | A question inside a sentence: 왜 + -(으)ㄴ지.
+? 달이 밝은 것은 햇빛을 반사하기 ___이에요. | 때문 / 덕분 / 위해서 | بعد -기 يأتي 때문이다 لبيان السبب. | After -기 the reason is given with 때문이다.
+? ___ 말하면 우리 몸의 물이 밖으로 나가는 거예요. | 쉽게 / 쉬운 / 쉬워서 | «بكلام أبسط»: 쉽게 말하면. | “To put it simply”: 쉽게 말하면.
+? 별로 복잡하지 않아요. 원리는 아주 ___. | 간단해요 / 어려워요 / 비싸요 | ليس معقدًا، إذن بسيط: 간단하다. | Not complicated, so it's simple: 간단하다.
+? – 무지개는 왜 생겨요? – 좋은 ___이네요. 같이 찾아볼까요? | 질문 / 실험 / 논문 | نثني على السؤال: 좋은 질문이네요. | Praising the question: 좋은 질문이네요.
+? 기름은 물보다 ___ 때문에 물 위에 떠요. | 가볍기 / 가벼워 / 가볍다 | قبل 때문에: -기. | Before 때문에: -기.
+# 먼저, 그다음에, 그 결과 | أولًا، ثم، والنتيجة | First, next, as a result
+rule | نرتّب الخطوات: 먼저 불을 피웁니다. 그다음에 연기가 바닥 밑을 지나갑니다. | Order the steps: 먼저 불을 피웁니다. 그다음에 연기가 바닥 밑을 지나갑니다.
+rule | والنتيجة: 그 결과 방 전체가 따뜻해집니다. | The result: 그 결과 방 전체가 따뜻해집니다.
+rule | نشبّه لنوضّح: 마치 …와 같아요، -(이)라고 생각하면 돼요. | Compare to make it clear: 마치 …와 같아요, -(이)라고 생각하면 돼요.
+- 먼저 불을 피워요. | نشعل النار أولًا. | First we light a fire.
+- 그다음에 돌이 뜨거워져요. | ثم تسخن الحجارة. | Next the stones get hot.
+- 그 결과 방이 따뜻해져요. | والنتيجة أن الغرفة تدفأ. | As a result the room gets warm.
+- 큰 난로라고 생각하면 돼요. | يمكنك أن تتخيّله مدفأة كبيرة. | You can think of it as a big stove.
+> 따뜻한 연기가 바닥 밑을 지나가요. | يمرّ الدخان الدافئ تحت الأرضية. | Warm smoke passes under the floor.
+> 우리 눈은 카메라와 비슷하다고 생각하면 돼요. | يمكنك أن تتخيّل العين شبيهة بالكاميرا. | You can think of the eye as being like a camera.
+? ___ 물을 끓이세요. 그다음에 소금을 넣으세요. | 먼저 / 결국 / 그 결과 | الخطوة الأولى: 먼저. | The first step: 먼저.
+? 비가 석 달 동안 안 왔어요. 그 ___ 강물이 크게 줄었어요. | 결과 / 원리 / 이론 | «ونتيجة ذلك»: 그 결과. | “As a result”: 그 결과.
+? 지구를 큰 공이___ 생각하면 돼요. | 라고 / 다고 / 냐고 | اسم + (이)라고 생각하다. | Noun + (이)라고 생각하다.
+? 심장은 마치 펌프___ 같아요. 피를 온몸으로 보내요. | 와 / 를 / 에 | «يشبه»: 와/과 같다. | “Is like”: 와/과 같다.
+? 먼저 씨를 심어요. ___ 매일 물을 줘요. | 그다음에 / 그런데도 / 반대로 | الخطوة التالية: 그다음에. | The next step: 그다음에.
+? 물을 얼리면 부피가 ___. 그래서 병이 깨질 수 있어요. | 커져요 / 작아져요 / 없어져요 | تنكسر الزجاجة لأن الحجم يزيد. | The bottle breaks because the volume grows.
+
+@words W2 | الكون والاكتشافات | The universe and discoveries
+우주 | الكون، الفضاء | universe, space | 우주는 우리가 상상하는 것보다 넓어요. | الكون أوسع مما نتخيّل. | The universe is wider than we imagine. | 🌌
+행성 | كوكب | planet | 화성은 붉은 행성이에요. | المريخ كوكب أحمر. | Mars is a red planet. | 🪐
+망원경 | تلسكوب، منظار | telescope | 망원경으로 토성의 고리를 봤어요. | رأيت حلقات زحل بالتلسكوب. | I saw the rings of Saturn through a telescope. | 🔭
+인공위성 | قمر صناعي | (artificial) satellite | 인공위성이 날씨 정보를 보내 줘요. | يرسل لنا القمر الصناعي معلومات عن الطقس. | Satellites send us information about the weather. | 🛰️
+우주 비행사 | رائد فضاء | astronaut | 제 조카의 꿈은 우주 비행사예요. | حلم ابن أخي أن يصير رائد فضاء. | My nephew's dream is to be an astronaut. | 👨‍🚀
+중력 | الجاذبية | gravity | 달의 중력은 지구보다 약해요. | جاذبية القمر أضعف من جاذبية الأرض. | The moon's gravity is weaker than the earth's. | 🍎
+은하수 | درب التبانة | the Milky Way | 와디 럼에서는 은하수가 잘 보여요. | تظهر درب التبانة بوضوح في وادي رم. | You can see the Milky Way clearly in Wadi Rum. | ✨
+탐사선 | مسبار فضائي | space probe | 작은 탐사선이 화성에 도착했어요. | وصل مسبار صغير إلى المريخ. | A small probe has reached Mars. | 🚀
+궤도 | مدار | orbit | 작은 인공위성이 정해진 궤도를 돌아요. | يدور قمر صناعي صغير في مدار محدّد. | A small satellite circles in a fixed orbit. | 🔄
+천문대 | مرصد فلكي | observatory | 주말에 산 위의 천문대에 갔어요. | ذهبت في نهاية الأسبوع إلى المرصد على الجبل. | At the weekend I went to the observatory on the mountain. | 🏔️
+일식 | كسوف الشمس | solar eclipse | 일식을 볼 때는 특별한 안경이 필요해요. | نحتاج إلى نظارة خاصة لمشاهدة الكسوف. | You need special glasses to watch a solar eclipse. | 🌘
+발견해요 | يكتشف (발견하다) | discover (발견하다) | 과학자들은 매년 새로운 별을 발견해요. | يكتشف العلماء نجومًا جديدة كل سنة. | Scientists discover new stars every year. | ⭐
+* {우주}에는 별이 셀 수 없이 많아요. | في الكون نجوم لا تُعدّ. | There are countless stars in the universe.
+* 태양계에는 {행성}이 여덟 개 있어요. | في المجموعة الشمسية ثمانية كواكب. | There are eight planets in the solar system.
+* {중력} 때문에 사과가 땅으로 떨어져요. | تسقط التفاحة على الأرض بسبب الجاذبية. | The apple falls to the ground because of gravity.
+* 이 약은 우연히 {발견됐어요}. | اكتُشف هذا الدواء صدفة. | This medicine was discovered by chance.
+* 도시의 밤은 밝아서 {은하수}가 안 보여요. | ليل المدينة مضيء فلا تُرى درب التبانة. | City nights are so bright that the Milky Way can't be seen.
+* {우주 비행사}는 우주에서 특별한 음식을 먹어요. | يأكل رائد الفضاء طعامًا خاصًا في الفضاء. | Astronauts eat special food in space.
+
+@lesson G1 | 에 근거하여·을/를 통해·(으)로 인해 | «استنادًا إلى» و«من خلال» و«بسبب» | “Based on”, “through”, “owing to”
+intro | في النصوص العلمية ثلاث أدوات أساسية: على ماذا نستند؟ وبأي طريقة عرفنا؟ وما السبب؟ | Scientific texts lean on three tools: what is it based on, by what means do we know it, and what caused it?
+sum | الأساس: 자료에 근거하여. الوسيلة: 실험을 통해. السبب: 가뭄으로 인해. | The basis: 자료에 근거하여. The means: 실험을 통해. The cause: 가뭄으로 인해.
+# 에 근거하여·을/를 통해 | استنادًا إلى، من خلال | Based on, through
+rule | 에 근거하여 = استنادًا إلى دليل: 사실에 근거하여 쓰다. وقبل اسم: 에 근거한. | 에 근거하여 = on the basis of: 사실에 근거하여 쓰다. Before a noun: 에 근거한.
+rule | 을/를 통해(서) = من خلال وسيلة أو شخص أو تجربة: 실험을 통해 알게 되었다. | 을/를 통해(서) = through a means, a person or an experience: 실험을 통해 알게 되었다.
+rule | انتبه إلى الأداة: 에 مع 근거하다، و 을/를 مع 통하다. | Mind the particle: 에 with 근거하다, 을/를 with 통하다.
+- 자료에 근거하여 | استنادًا إلى البيانات | on the basis of the data
+- 사실에 근거한 소설 | رواية مبنية على وقائع | a novel based on facts
+- 친구를 통해 알게 됐어요. | عرفته من خلال صديق. | I got to know him through a friend.
+- 책을 통해 배운 것 | ما تعلمته من الكتب | what I learned from books
+> 이 영화는 실제 사건에 근거하여 만들어졌다. | صُنع هذا الفيلم استنادًا إلى حادثة حقيقية. | This film was made on the basis of a real event.
+> 우리는 실험을 통해 원리를 이해했어요. | فهمنا المبدأ من خلال التجربة. | We understood the principle through an experiment.
+? 이 결론은 십 년 동안 모은 자료___ 근거하여 나온 것이다. | 에 / 를 / 에서 | الأداة مع 근거하다: 에. | The particle with 근거하다: 에.
+? 여행___ 통해 다른 문화를 배웠어요. | 을 / 에 / 이 | الأداة مع 통하다: 을/를. | The particle with 통하다: 을/를.
+? 느낌이 아니라 ___에 근거하여 판단해야 합니다. | 사실 / 기분 / 소문 | الحكم يستند إلى الوقائع لا إلى الشعور. | A judgement rests on facts, not on feelings.
+? 이 소식은 인터넷을 ___ 들었어요. | 통해 / 근거해 / 인해 | الوسيلة: 을 통해. | The means: 을 통해.
+? 과학적 사실에 ___ 이야기라서 재미있으면서도 배울 점이 많아요. | 근거한 / 통한 / 불과한 | قبل اسم: 에 근거한. | Before a noun: 에 근거한.
+? 실패를 ___ 배우는 것도 많습니다. | 통해 / 위해 / 비해 | نتعلم من خلال الفشل: 을/를 통해. | We learn through failure: 을/를 통해.
+# (으)로 인해 | بسبب (في الكتابة) | Owing to
+rule | اسم + (으)로 인해(서) = بسبب، في الأخبار والنصوص الرسمية: 폭우로 인해. | Noun + (으)로 인해(서) = owing to, in news and formal texts: 폭우로 인해.
+rule | قبل اسم نكتب (으)로 인한: 가뭄으로 인한 피해. | Before a noun write (으)로 인한: 가뭄으로 인한 피해.
+rule | النتيجة غالبًا سلبية، ومع السبب الجيد نفضّل 덕분에. | The result is mostly bad; for a good cause we prefer 덕분에.
+- 폭우로 인해 | بسبب الأمطار الغزيرة | owing to heavy rain
+- 가뭄으로 인한 피해 | أضرار سببها الجفاف | damage caused by drought
+- 사고로 인해 길이 막혔다. | انسدّ الطريق بسبب حادث. | The road was blocked owing to an accident.
+- 이로 인해 | بسبب هذا | because of this
+> 태풍으로 인해 비행기가 취소되었습니다. | أُلغيت الطائرة بسبب الإعصار. | The flight has been cancelled owing to the typhoon.
+> 온난화로 인해 바다가 점점 따뜻해지고 있다. | يزداد البحر دفئًا بسبب الاحتباس الحراري. | The sea is growing warmer owing to global warming.
+? 폭설___ 인해 학교가 문을 닫았다. | 로 / 으로 / 에 | بعد ㄹ نكتب 로: 폭설로. | After ㄹ we write 로: 폭설로.
+? 공사___ 인해 불편을 드려 죄송합니다. | 로 / 를 / 에 | السبب الرسمي: (으)로 인해. | A formal cause: (으)로 인해.
+? 지진으로 ___ 피해가 생각보다 컸다. | 인한 / 인해 / 인하다 | قبل اسم: (으)로 인한. | Before a noun: (으)로 인한.
+? 친구들의 도움 ___ 실험에 성공했어요. 정말 고마워요. | 덕분에 / 탓에 / 으로 인한 | سبب جيد مع شكر: 덕분에. | A good cause, with thanks: 덕분에.
+? 스트레스로 인해 건강이 ___. | 나빠졌다 / 좋아졌다 / 튼튼해졌다 | الضغط يضرّ الصحة: 나빠지다. | Stress harms health: 나빠지다.
+? 산불이 났다. ___ 인해 많은 동물이 집을 잃었다. | 이로 / 이를 / 이에 | «بسبب هذا»: 이로 인해. | “Because of this”: 이로 인해.
+
+@lesson G2 | 에 불과하다·(이)야말로 | «ليس إلا» و«هو بالذات» | “No more than”, “the very one”
+intro | أداة تصغّر الشيء: «ليس إلا»، وأداة ترفعه: «هذا بالذات». كلتاهما مفيدة حين نقيّم اكتشافًا أو رقمًا. | One tool makes a thing small, “no more than”; the other raises it up, “this is the very one”. Both help us weigh a discovery or a figure.
+sum | للتقليل: 10%에 불과하다. وللإبراز: 호기심이야말로 과학의 시작이다. | To play down: 10%에 불과하다. To single out: 호기심이야말로 과학의 시작이다.
+# 에 불과하다 | ليس إلا، لا يتجاوز | No more than, a mere
+rule | رقم + 에 불과하다 = قليل: 참가자는 다섯 명에 불과했다. | A number + 에 불과하다 = only that few: 참가자는 다섯 명에 불과했다.
+rule | اسم + 에 불과하다 = مجرّد كذا: 그것은 가설에 불과하다. | A noun + 에 불과하다 = a mere: 그것은 가설에 불과하다.
+rule | قبل اسم: 에 불과한. وهي أكثر رسمية من -(으)ㄹ 뿐이다. | Before a noun: 에 불과한. It is more formal than -(으)ㄹ 뿐이다.
+- 10%에 불과하다. | لا يتجاوز 10%. | It is no more than 10%.
+- 아직 가설에 불과하다. | ما زال مجرّد فرضية. | It is still a mere hypothesis.
+- 변명에 불과해요. | ليس إلا عذرًا. | It's nothing but an excuse.
+- 시작에 불과하다. | هذه مجرّد بداية. | This is only the beginning.
+> 우리가 아는 것은 아주 작은 부분에 불과하다. | ما نعرفه ليس إلا جزءًا صغيرًا جدًا. | What we know is only a very small part.
+> 어제 모임에 온 사람은 네 명에 불과했어요. | لم يحضر لقاء أمس إلا أربعة أشخاص. | No more than four people came to yesterday's meeting.
+? 아직 아무도 증명하지 못했다. 그것은 가설에 ___. | 불과하다 / 근거하다 / 가득하다 | ليس إلا فرضية: 에 불과하다. | A mere hypothesis: 에 불과하다.
+? 전체 학생 백 명 중 참가자는 세 명___ 불과했다. | 에 / 을 / 으로 | الأداة قبل 불과하다: 에. | The particle before 불과하다: 에.
+? 하루 연습 시간이 10분에 ___ 성적이 오르지 않는다. | 불과해서 / 넘쳐서 / 충분해서 | الوقت قليل جدًا: 에 불과하다. | The time is far too little: 에 불과하다.
+? 이 성공은 시작에 불과하다. 앞으로 할 일이 ___. | 많다 / 없다 / 끝났다 | بداية فقط، إذن بقي الكثير. | Only a beginning, so much is still to do.
+? 다섯 살에 ___ 아이가 피아노를 아주 잘 쳐요. | 불과한 / 불과해 / 불과하다 | قبل اسم: 에 불과한. | Before a noun: 에 불과한.
+? 그건 ___에 불과해요. 사실은 가기 싫은 거잖아요. | 핑계 / 진심 / 사실 | لا يريد الذهاب، فكلامه مجرّد حجة: 핑계. | They don't want to go; it's a mere pretext: 핑계.
+# (이)야말로 | هو بالذات، حقًا | The very one, truly
+rule | اسم + (이)야말로 يُبرز شيئًا فوق غيره: 건강이야말로 가장 중요해요. | Noun + (이)야말로 raises one thing above the rest: 건강이야말로 가장 중요해요.
+rule | بعد حرف ساكن 이야말로، وبعد حركة 야말로: 친구야말로. وتحلّ محل 이/가 و 은/는. | After a consonant 이야말로, after a vowel 야말로: 친구야말로. It replaces 이/가 and 은/는.
+rule | ردّ لطيف على الشكر: 저야말로 감사합니다 = بل أنا من يشكرك. | A graceful reply to thanks: 저야말로 감사합니다 = it is I who should thank you.
+- 저야말로 감사합니다. | بل أنا من يشكرك. | It is I who should thank you.
+- 건강이야말로 가장 큰 재산이다. | الصحة هي الثروة الكبرى حقًا. | Health is truly the greatest wealth.
+- 지금이야말로 시작할 때다. | الآن بالذات وقت البداية. | Now is the very time to begin.
+- 이것이야말로 제가 찾던 책이에요. | هذا بالذات الكتاب الذي كنت أبحث عنه. | This is the very book I was looking for.
+> 호기심이야말로 과학의 시작이다. | الفضول هو بداية العلم حقًا. | Curiosity is truly the beginning of science.
+> 봄이야말로 경주를 여행하기에 좋은 계절이에요. | الربيع بالذات فصل مناسب لزيارة كيونغجو. | Spring is the very season for a trip to Gyeongju.
+? – 도와주셔서 감사합니다. – 아니에요. 저___ 감사합니다. | 야말로 / 이야말로 / 밖에 | بعد حركة: 저야말로. | After a vowel: 저야말로.
+? 가족___ 제 인생에서 가장 소중합니다. | 이야말로 / 야말로 / 를 | بعد حرف ساكن: 이야말로. | After a consonant: 이야말로.
+? 이것이야말로 제가 정말 ___ 선물이에요! | 받고 싶었던 / 받기 싫었던 / 잊어버린 | نُبرز ما أردناه حقًا. | We single out what we truly wanted.
+? 모두 쉬는 날인 ___ 박물관이 제일 붐비는 때예요. | 일요일이야말로 / 일요일야말로 / 일요일을야말로 | بعد حرف ساكن 이야말로، بلا أداة أخرى. | After a consonant 이야말로, with no other particle.
+? 많은 취미가 있지만 ___야말로 돈이 안 드는 취미예요. | 산책하기 / 산책 / 산책을 | قبل 야말로 كلمة تنتهي بحركة: 산책하기. | 야말로 follows a word ending in a vowel: 산책하기.
+? – 만나서 반갑습니다. – ___ 만나 뵙게 되어 영광입니다. | 저야말로 / 저에게 / 저보다 | نردّ التحية بأحسن منها: 저야말로. | Returning a greeting warmly: 저야말로.
+
+@lesson R1 | 읽기: 어두운 방의 과학자 | قراءة: عالِم الغرفة المظلمة | Reading: The scientist in the dark room
+intro | قبل نحو ألف سنة سأل الحسن بن الهيثم سؤالًا بسيطًا: كيف نرى؟ ولم يكتفِ بالكتب، بل جرّب بنفسه. | About a thousand years ago Ibn al-Haytham asked a simple question: how do we see? He was not content with books but tried it out himself.
+sum | الضوء يدخل العين ولا يخرج منها. والأهم من الجواب هو الطريقة: لا تصدّق قبل أن تجرّب. | Light enters the eye; it does not come out of it. More important than the answer is the method: test before you believe.
+# 우리는 어떻게 볼까? | كيف نرى؟ | How do we see?
+rule | اسم العالِم بالكورية 이븐 알하이삼. لاحظ 을 통해 و 에 불과하다 في النص. | His name in Korean is 이븐 알하이삼. Watch for 을 통해 and 에 불과하다 in the text.
+- 구멍 | ثقب، فتحة | hole
+- 거꾸로 | بالمقلوب | upside down
+- 빛이 나오다 | يخرج الضوء | light comes out
+- 번역되다 | يُترجَم | to be translated
+> 옛날에는 눈에서 빛이 나와서 물건을 본다고 믿는 학자가 많았다. | كان كثير من العلماء قديمًا يعتقدون أننا نرى الأشياء لأن ضوءًا يخرج من العين. | Long ago many scholars believed that we see things because light comes out of the eye.
+> 약 천 년 전, 바스라에서 태어난 이븐 알하이삼은 이 생각을 의심했다. 그에게 그것은 가설에 불과했다. | قبل نحو ألف سنة شكّ ابن الهيثم، المولود في البصرة، في هذه الفكرة. فهي عنده مجرّد فرضية. | A thousand years ago Ibn al-Haytham of Basra doubted this: to him, a mere hypothesis.
+> 그는 카이로에서 어두운 방을 만들고 벽에 작은 구멍을 냈다. 밖에는 등불을 여러 개 놓았다. | أعدّ في القاهرة غرفة مظلمة، وفتح في جدارها ثقبًا صغيرًا، ووضع في الخارج مصابيح عدة. | In Cairo he made a dark room with a small hole in the wall and set some lamps outside.
+> 방 안쪽 벽에 등불의 빛이 거꾸로 나타났다. 등불 하나를 가리면 빛도 하나 사라졌다. | ظهر ضوء المصابيح مقلوبًا على الجدار الداخلي. وإذا غطّى مصباحًا اختفى ضوء واحد. | On the inner wall their light appeared upside down. Cover one lamp: one light went out.
+> 그는 실험을 통해 빛이 물건에서 나와 눈으로 들어온다는 것을 보여 주었다. | بيّن من خلال التجربة أن الضوء يأتي من الأشياء ويدخل إلى العين. | Through experiments he showed that light comes from objects and enters the eye.
+> 그의 책은 라틴어로도 번역되었다. 직접 확인하는 태도야말로 그가 남긴 가장 큰 선물이다. | تُرجم كتابه إلى اللاتينية أيضًا. والتحقّق بالنفس هو أعظم هدية تركها حقًا. | His book was translated into Latin. Checking for oneself is truly his greatest gift.
+? 옛날 학자들은 ___에서 빛이 나온다고 믿었다. | 눈 / 벽 / 구멍 | في النص: 눈에서 빛이 나와서. | In the text: 눈에서 빛이 나와서.
+? 이븐 알하이삼은 ___에서 태어났다. | 바스라 / 카이로 / 유럽 | في النص: 바스라에서 태어난. | In the text: 바스라에서 태어난.
+? 그는 어두운 방의 벽에 작은 ___을 냈다. | 구멍 / 창문 / 거울 | في النص: 벽에 작은 구멍을 냈다. | In the text: 벽에 작은 구멍을 냈다.
+? 등불 하나를 가리면 벽의 빛이 ___. | 하나 사라졌다 / 모두 사라졌다 / 더 밝아졌다 | في النص: 빛도 하나 사라졌다. | In the text: 빛도 하나 사라졌다.
+? 실험의 결과, 빛은 ___ 들어온다. | 물건에서 눈으로 / 눈에서 물건으로 / 눈에서 벽으로 | في النص: 물건에서 나와 눈으로 들어온다. | In the text: 물건에서 나와 눈으로 들어온다.
+? 글쓴이는 그가 남긴 가장 큰 선물이 ___라고 생각한다. | 직접 확인하는 태도 / 어두운 방 / 밝은 등불 | في النص: 직접 확인하는 태도야말로. | In the text: 직접 확인하는 태도야말로.
+# 말의 뿌리: 연·관·성·측 | جذور الكلمات | Word roots
+rule | 관 هنا «ينظر بتأمّل»: 관찰، 관광، 관객. وليس «قاعة» كما في 도서관. | 관 is “look at” here: 관찰, 관광, 관객, and not “hall” as in 도서관.
+rule | 성 = نجم: 행성 (نجم سائر)، 화성، 위성. | 성 = star: 행성 (a star that walks), 화성, 위성.
+= 연 | يبحث ويتدرّب: 연구، 연습 | go deeply into: 연구, 연습
+= 관 | ينظر: 관찰، 관광 | look at: 관찰, 관광
+= 성 | نجم: 행성، 화성 | star: 행성, 화성
+= 측 | يقيس: 측정، 예측 | measure: 측정, 예측
+- 연구소 | معهد أبحاث | research institute
+- 화성 | المريخ | Mars
+- 예측 | توقّع مبني على حساب | prediction
+- 관측 | رصد (السماء والطقس) | observation (of sky or weather)
+> 날씨를 정확하게 예측하는 것은 어려워요. | من الصعب توقّع الطقس بدقة. | It is hard to predict the weather exactly.
+> 우리 언니는 바다 연구소에서 일해요. | تعمل أختي في معهد أبحاث البحار. | My older sister works at a marine research institute.
+? 전문가들의 ___과 달리 겨울이 따뜻했어요. | 예측 / 측정 / 관측 | ما توقّعوه قبل حدوثه: 예측. | What they expected beforehand: 예측.
+? 탐사선이 ___에 도착해서 붉은 땅의 사진을 보냈어요. | 화성 / 연구소 / 천문대 | الكوكب الأحمر: 화성. | The red planet: 화성.
+? “측정”의 “측”은 ___는 뜻이에요. | 잰다 / 본다 / 만든다 | 측 = يقيس. | 측 = measure.
+? “관찰”의 “관”과 뜻이 같은 것은 “___”의 “관”이에요. | 관광 / 도서관 / 박물관 | في 도서관 و 박물관 معناه «قاعة». | In 도서관 and 박물관 it means “hall”.
+? 새 약을 만들기 위해 ___에서 백 명이 일하고 있어요. | 연구소 / 화성 / 행성 | مكان البحث: 연구소. | The place for research: 연구소.
+? “행성”과 “화성”의 “성”은 “___”이라는 뜻이에요. | 별 / 달 / 돌 | 성 = نجم. | 성 = star.
+
+@lesson Q1 | 54과 복습 | مراجعة الوحدة 54 | Review: unit 54
+intro | مراجعة كلمات المختبر والكون، وشرح المبادئ، وصيغ «استنادًا إلى» و«من خلال» و«بسبب» و«ليس إلا» و«هو بالذات». | Review of laboratory and space words, of explaining a principle, and of “based on”, “through”, “owing to”, “a mere” and “the very one”.
+sum | راجعنا الوحدة 54. التالي: الأدب والقصص، والجو في الرواية، وزمن الحكاية. | Unit 54 reviewed. Next: literature and stories, atmosphere in a novel, and time in a tale.
+words
+# 호기심이야말로 과학의 시작 | الفضول بداية العلم | Science begins with curiosity
+rule | 에 근거하여 الأساس، 을/를 통해 الوسيلة، (으)로 인해 السبب. | 에 근거하여 is the basis, 을/를 통해 the means, (으)로 인해 the cause.
+rule | 에 불과하다 يصغّر، و (이)야말로 يُبرز. | 에 불과하다 plays down; (이)야말로 singles out.
+- 원리는 간단해요. | المبدأ بسيط. | The principle is simple.
+- 그 결과 | والنتيجة | as a result
+- 저야말로 감사합니다. | بل أنا من يشكرك. | It is I who should thank you.
+- 아직 가설에 불과하다. | ما زال مجرّد فرضية. | It is still a mere hypothesis.
+> 과학자는 관찰을 통해 새로운 사실을 배운다. | يتعلم العالِم حقائق جديدة من خلال الملاحظة. | A scientist learns new facts through observation.
+> 안개로 인해 배가 출발하지 못했다. | لم يستطع القارب أن ينطلق بسبب الضباب. | The boat could not leave owing to the fog.
+? 정확한 숫자에 ___ 보고서를 썼습니다. | 근거하여 / 통하여 / 위하여 | الأداة 에 تأتي مع 근거하다. | 에 goes with 근거하다.
+? 선생님의 소개___ 통해 그 연구원을 만났어요. | 를 / 에 / 로 | الأداة مع 통하다: 을/를. | The particle with 통하다: 을/를.
+? 교통사고로 ___ 피해를 줄여야 합니다. | 인한 / 통한 / 인해 | قبل اسم: (으)로 인한. | Before a noun: (으)로 인한.
+? 이 산의 높이는 300미터에 ___. 누구나 쉽게 올라가요. | 불과해요 / 달라요 / 근거해요 | ارتفاع قليل: 에 불과하다. | A small height: 에 불과하다.
+? 실수___ 가장 좋은 선생님이에요. | 야말로 / 이야말로 / 를 | بعد حركة: 야말로. | After a vowel: 야말로.
+? 작은 세포를 보려면 ___이 필요해요. | 현미경 / 망원경 / 인공위성 | للأشياء الصغيرة جدًا: 현미경. | For very small things: 현미경.
+? 달이 해를 가려서 낮이 어두워지는 것을 ___이라고 해요. | 일식 / 중력 / 은하수 | القمر يحجب الشمس: 일식. | The moon covers the sun: 일식.
+? 왜 하늘이 파란___ 아세요? | 지 / 데 / 고 | سؤال داخل الجملة: -(으)ㄴ지. | A question inside a sentence: -(으)ㄴ지.

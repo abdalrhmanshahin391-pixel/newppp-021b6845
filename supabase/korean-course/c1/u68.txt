@@ -1,0 +1,215 @@
+@unit 68 | الفلسفة والحياة | Philosophy and life
+
+@words W1 | كلمات الفلسفة | Words of philosophy
+존재 | وجود، كائن | existence, being | 인간은 끝없이 질문하는 존재예요. | الإنسان كائن يسأل بلا نهاية. | Humans are beings who never stop asking questions. | 🧍
+본질 | جوهر | essence | 토론이 길어지면서 문제의 본질을 놓쳤어요. | طال النقاش ففاتنا جوهر المشكلة. | As the debate dragged on we lost sight of the essence of the problem. | 💎
+이성 | عقل (مقابل العاطفة) | reason | 화가 났을 때도 이성을 잃지 마세요. | لا تفقد عقلك حتى حين تغضب. | Don't lose your reason even when you're angry. | 🧠
+관념 | فكرة ذهنية، تصوّر | notion, idea | 시간에 대한 관념은 문화마다 달라요. | تصوّر الزمن يختلف من ثقافة إلى أخرى. | The notion of time differs from culture to culture. | 💡
+모순 | تناقض | contradiction | 그의 말에는 모순이 있어요. | في كلامه تناقض. | There is a contradiction in what he says. | 🔀
+필연 | حتمية، ما لا بدّ منه | necessity, inevitability | 오래 노력한 사람의 성공은 필연이에요. | نجاح من اجتهد طويلًا أمر حتمي. | Success is inevitable for someone who has worked long at it. | 🧲
+신념 | قناعة راسخة | conviction, firm belief | 그는 어떤 어려움 앞에서도 신념을 지켜요. | يحافظ على قناعته أمام أي صعوبة. | He keeps to his convictions whatever the difficulty. | 🪨
+깨달음 | إدراك مفاجئ لحقيقة | realisation, insight | 긴 여행에서 작은 깨달음을 얻었어요. | خرجتُ من رحلة طويلة بإدراك صغير. | I gained a small insight from the long journey. | ✨
+사색 | تأمّل، تفكير هادئ | contemplation | 혼자 걷는 길은 사색에 좋아요. | الطريق الذي نمشيه وحدنا مناسب للتأمل. | A path walked alone is good for contemplation. | 🚶
+성찰해요 | يتأمل نفسه وأفعاله (성찰하다) | reflect on oneself (성찰하다) | 일기를 쓰면서 하루를 성찰해요. | أتأمل يومي وأنا أكتب مذكّراتي. | I reflect on my day as I write my diary. | 📓
+추구해요 | يسعى وراء (추구하다) | pursue, seek (추구하다) | 사람마다 다른 행복을 추구해요. | كل إنسان يسعى وراء سعادة مختلفة. | Everyone pursues a different happiness. | 🎯
+허무해요 | يبدو فارغًا بلا معنى (허무하다) | feel empty, futile (허무하다) | 큰 시험이 끝나니까 오히려 마음이 허무해요. | انتهى الامتحان الكبير، فإذا بي أشعر بالفراغ. | Now that the big exam is over I feel strangely empty. | 🍃
+* 별도 사람도 언젠가는 사라질 {존재}이다. | النجوم والبشر كائنات ستزول يومًا ما. | Stars and people alike are beings that will one day vanish.
+* 말과 행동이 다르다는 {모순}을 스스로도 알고 있었다. | كان يدرك بنفسه التناقض بين قوله وفعله. | He knew himself of the contradiction between his words and deeds.
+* 모두가 반대했지만 그는 {신념}을 굽히지 않았다. | عارضه الجميع لكنه لم يتنازل عن قناعته. | Everyone objected, but he did not bend his convictions.
+* 그는 돈보다 자유를 {추구하는} 삶을 선택했다. | اختار حياة يسعى فيها إلى الحرية لا إلى المال. | He chose a life in pursuit of freedom rather than money.
+* 감정이 앞서면 {이성}이 설 자리가 없다. | إذا سبقت العاطفة لم يبقَ للعقل مكان. | When emotion comes first, reason has no place to stand.
+* 실패를 {성찰하지} 않으면 같은 길을 돌게 된다. | إن لم نتأمل فشلنا درنا في الطريق نفسه. | If we don't reflect on our failures, we go round the same road.
+
+@lesson S1 | 추상적인 생각 말하기 | نعبّر عن أفكار مجرّدة | Talking about abstract ideas
+intro | كيف نتكلم عن الحرية أو السعادة من غير أن نضيع؟ نحدّد ما نقصد، ونأتي بمثال أو صورة، ثم نطرح سؤالًا يفتح التفكير. | How do we talk about freedom or happiness without getting lost? We say what we mean, give an example or image, then ask a question that opens up thought.
+sum | 제가 말하는 자유는…، 예를 들면…، 비유하자면… ثم سؤال: 과연 그럴까요? هكذا تصبح الفكرة المجرّدة واضحة. | 제가 말하는 자유는…, 예를 들면…, 비유하자면…, then a question: 과연 그럴까요? That makes an abstract idea clear.
+# 비유하자면 | لو أردنا تشبيهًا | To use an image
+rule | نحدّد المعنى أولًا: 제가 말하는 자유는 …입니다. | Say first what you mean: 제가 말하는 자유는 …입니다.
+rule | ثم مثال: 예를 들면، أو صورة: 비유하자면. | Then an example: 예를 들면, or an image: 비유하자면.
+rule | نلخّص: 한마디로 말하면. ونخفّف الحكم: 어떻게 보면 = من زاوية ما. | Sum up: 한마디로 말하면. Soften a judgement: 어떻게 보면 = in a way.
+- 비유하자면 | لو شبّهنا الأمر بشيء | to use an image
+- 한마디로 말하면 | باختصار، في كلمة واحدة | in a word
+- 어떻게 보면 | من زاوية ما | in a way, seen from one side
+- 넓은 의미에서 | بالمعنى الواسع | in a broad sense
+- 구체적으로 말하면 | بتعبير أدقّ وأوضح | to be more concrete
+> 비유하자면 습관은 매일 짜는 옷감과 같다. | لو شبّهنا العادة لقلنا إنها قماش ننسجه كل يوم. | To use an image, habit is like cloth we weave every day.
+> 어떻게 보면 실패도 하나의 대답이다. | الفشل من زاوية ما جواب أيضًا. | In a way, failure is an answer too.
+? ___ 인생은 지도 없이 떠나는 여행과 같다. | 비유하자면 / 반박하자면 / 계산하자면 | تشبيه الحياة برحلة: 비유하자면. | Comparing life to a journey: 비유하자면.
+? 긴 설명을 끝내며 그가 말했다. “___ 욕심을 줄이자는 것입니다.” | 한마디로 말하면 / 처음 뵙자면 / 시간이 나면 | نلخّص في النهاية: 한마디로 말하면. | Summing up at the end: 한마디로 말하면.
+? 너무 추상적이에요. 조금 더 ___ 말씀해 주시겠어요? | 구체적으로 / 추상적으로 / 우연히 | عكس المجرّد: 구체적으로. | The opposite of abstract: 구체적으로.
+? 행복은 여러 가지입니다. ___ 따뜻한 차 한 잔도 행복입니다. | 예를 들면 / 그럼에도 / 왜냐하면 | نأتي بمثال: 예를 들면. | Giving an example: 예를 들면.
+? 보통은 단점이라고 하지만, 느린 것은 ___ 장점이다. | 어떻게 보면 / 언제 보면 / 얼마나 보면 | من زاوية أخرى: 어떻게 보면. | From another side: 어떻게 보면.
+? “___ 자유는 마음대로 하는 것이 아니라 스스로 정하는 것입니다.” | 제가 말하는 / 저를 말하는 / 저에게 말하는 | نحدّد مفهومنا: 제가 말하는 자유. | Defining our own term: 제가 말하는 자유.
+# 과연 그럴까? | هل الأمر كذلك حقًا؟ | Is that really so?
+rule | 과연 مع سؤال = «هل حقًا؟»: 과연 그럴까? | 과연 with a question = “really?”: 과연 그럴까?
+rule | 그렇다면 = إن كان الأمر كذلك: ننتقل إلى السؤال التالي. | 그렇다면 = if that is so: it leads to the next question.
+rule | 뒤집어 생각하면 = لو قلبنا الفكرة. و전제 = ما نفترضه قبل أن نبدأ. | 뒤집어 생각하면 = if we turn the idea round. 전제 = what we assume before we start.
+- 과연 그럴까? | هل الأمر كذلك حقًا؟ | Is that really so?
+- 그렇다면 | إن كان الأمر كذلك | if that is so
+- 뒤집어 생각하면 | لو قلبنا الفكرة | turning the idea round
+- 전제가 틀리다 | الافتراض الأول خاطئ | the premise is wrong
+- 끝이 없는 질문 | سؤال بلا نهاية | a question without end
+> 과연 돈이 많으면 더 행복할까? | هل نكون أسعد حقًا إذا كثر مالنا؟ | Are we really happier if we have more money?
+> 뒤집어 생각하면 불안은 희망의 그림자이다. | لو قلبنا الفكرة لوجدنا القلق ظلًّا للأمل. | Turn the idea round, and anxiety is the shadow of hope.
+? 모두 그가 옳다고 말한다. 그러나 ___ 그럴까? | 과연 / 아마 / 결코 | شكّ في سؤال: 과연 …까? | Doubt in a question: 과연 …까?
+? 시간은 되돌릴 수 없다. ___ 우리는 오늘을 어떻게 살아야 할까? | 그렇다면 / 그런데도 불구하고서 / 왜냐하면 | نبني السؤال على ما سبق: 그렇다면. | The question builds on what went before: 그렇다면.
+? 결론이 이상하다면 ___부터 다시 살펴보아야 한다. | 전제 / 우연 / 그림자 | نراجع الافتراض الأول: 전제. | Check the starting assumption: 전제.
+? “늦었다”를 ___ 생각하면 “아직 할 수 있을 때 알았다”가 된다. | 뒤집어 / 묶어 / 흘려 | نقلب الفكرة: 뒤집어 생각하다. | Turn the idea over: 뒤집어 생각하다.
+? “나는 누구인가?”는 답이 하나가 아닌, ___ 질문이다. | 끝이 없는 / 값이 비싼 / 숫자로 된 | سؤال مفتوح بلا نهاية. | An open question without end.
+? “과연 인간은 자유로울까?”라는 말에는 ___이 담겨 있다. | 의문 / 명령 / 약속 | 과연 …까? تعبّر عن تساؤل. | 과연 …까? expresses a doubt.
+
+@words W2 | الأخلاق والمعنى | Ethics and meaning
+양심 | ضمير | conscience | 거짓말을 하면 양심이 편하지 않아요. | إذا كذبت لا يرتاح ضميري. | When I lie, my conscience is not at ease. | 🕯️
+도덕 | أخلاق | morality, morals | 법과 도덕이 항상 같지는 않아요. | القانون والأخلاق ليسا دائمًا شيئًا واحدًا. | Law and morality are not always the same. | ⚖️
+미덕 | فضيلة | virtue | 겸손은 어느 나라에서나 미덕이에요. | التواضع فضيلة في كل بلد. | Modesty is a virtue in every country. | 🌷
+의무 | واجب | duty | 아이를 보호하는 것은 어른의 의무예요. | حماية الأطفال واجب الكبار. | Protecting children is the duty of adults. | 🛡️
+가책 | تأنيب (الضمير) | pangs (of conscience) | 그는 양심의 가책 때문에 돈을 돌려줬어요. | أعاد المال بسبب تأنيب ضميره. | Pangs of conscience made him give the money back. | 💔
+선행 | عمل خير | good deed | 그 할머니의 선행이 신문에 실렸어요. | نُشر عمل الخير الذي قامت به تلك الجدة في الصحيفة. | The old lady's good deed was reported in the paper. | 🤲
+자아 | الذات، الأنا | the self | 청소년기에는 자아를 찾으려고 많이 고민해요. | في سنّ المراهقة نفكر كثيرًا بحثًا عن ذواتنا. | In our teens we struggle a lot to find our self. | 🪞
+절제해요 | يضبط نفسه ويعتدل (절제하다) | be moderate, restrain oneself (절제하다) | 저는 건강을 위해 단 음식을 절제해요. | أعتدل في أكل الحلويات حفاظًا على صحتي. | For my health I am moderate with sweet food. | 🍬
+헌신해요 | يتفانى (헌신하다) | devote oneself (헌신하다) | 그 간호사는 밤낮으로 환자들에게 헌신해요. | تتفانى تلك الممرضة في خدمة المرضى ليل نهار. | That nurse devotes herself to the patients day and night. | 🩺
+정의로워요 | عادل، ينصر الحق (정의롭다) | be just (정의롭다) | 동화 속의 왕은 지혜롭고 정의로워요. | الملك في الحكاية حكيم وعادل. | The king in the fairy tale is wise and just. | 👑
+비겁해요 | جبان، غير شريف (비겁하다) | be cowardly (비겁하다) | 잘못을 남에게 미루는 것은 비겁해요. | إلقاء الخطأ على الآخرين جُبن. | It's cowardly to put the blame on others. | 🙈
+덧없어요 | زائل، عابر (덧없다) | be fleeting (덧없다) | 봄꽃은 아름답지만 덧없어요. | أزهار الربيع جميلة لكنها عابرة. | Spring blossoms are beautiful but fleeting. | 🥀
+* 아무도 보지 않았지만 {양심}이 그를 멈추게 했다. | لم يره أحد، لكن ضميره أوقفه. | Nobody saw him, but his conscience stopped him.
+* 그는 자기의 {선행}을 아무에게도 말하지 않았다. | لم يخبر أحدًا بعمل الخير الذي قام به. | He told no one of his good deed.
+* 권리를 말하는 사람은 {의무}도 기억해야 한다. | من يتحدث عن حقوقه عليه أن يتذكّر واجباته أيضًا. | Those who speak of rights must remember duties too.
+* 어려운 선택 앞에서 침묵하는 것은 {비겁한} 일이다. | الصمت أمام اختيار صعب جُبن. | To stay silent before a hard choice is cowardly.
+* 어머니는 가족을 위해 {헌신하면서도} 자기 꿈을 지켰다. | تفانت الأم من أجل أسرتها وحافظت مع ذلك على حلمها. | Mother devoted herself to the family, yet kept her own dream.
+* 인기는 {덧없지만} 좋은 글은 오래 남는다. | الشهرة عابرة، أما الكتابة الجيدة فتبقى طويلًا. | Fame is fleeting, but good writing lasts.
+
+@lesson G1 | (이)란·-(으)ㅁ으로써·없이는 | ما هو، بفعل، بدون | Defining; by doing; without
+intro | ثلاثة تراكيب للتفكير بالكورية: نعرّف مفهومًا، ونبيّن الوسيلة التي تقود إلى نتيجة، ونذكر شرطًا لا غنى عنه. | Three patterns for thinking in Korean: define a concept, show the means that leads to a result, and name a condition one cannot do without.
+sum | 행복이란 = «السعادة هي»، 나눔으로써 = بالمشاركة، 물 없이는 = بدون ماء لا… | 행복이란 = “happiness is…”, 나눔으로써 = by sharing, 물 없이는 = without water … not.
+# 행복이란 무엇인가 | ما السعادة؟ | What is happiness?
+rule | (이)란 بعد الاسم = «هو في حقيقته»: 행복이란, 친구란. | (이)란 after a noun opens a definition: 행복이란, 친구란.
+rule | بعد حرف ساكن 이란، وبعد حركة 란: 삶이란، 자유란. | After a consonant 이란, after a vowel 란: 삶이란, 자유란.
+rule | تنتهي الجملة غالبًا بـ …이다، …것이다 أو بسؤال: 무엇인가? | The sentence usually ends in …이다, …것이다 or a question: 무엇인가?
+- 자유란 무엇인가? | ما الحرية؟ | What is freedom?
+- 삶이란 여행이다. | الحياة رحلة. | Life is a journey.
+- 친구란 두 번째의 나이다. | الصديق أنا ثانية. | A friend is a second self.
+- 용기란 두려움을 이기는 것이다. | الشجاعة أن نغلب الخوف. | Courage is overcoming fear.
+> 고향이란 눈을 감아도 보이는 곳이다. | الوطن مكان نراه ولو أغمضنا عيوننا. | Home is a place you can see even with your eyes closed.
+> 진정한 배움이란 질문하는 법을 아는 것이다. | التعلّم الحقيقي أن نعرف كيف نسأل. | True learning is knowing how to ask.
+? 자유___ 스스로 책임지는 것이다. | 란 / 이란 / 이든 | تنتهي 자유 بحركة: 란. | 자유 ends in a vowel: 란.
+? 사랑___ 무엇일까? | 이란 / 란 / 라면 | تنتهي 사랑 بحرف ساكن: 이란. | 사랑 ends in a consonant: 이란.
+? 진정한 친구란 어려울 때 곁에 있어 주는 ___. | 사람이다 / 사람에게 / 사람처럼 | التعريف ينتهي بـ 이다. | A definition ends in 이다.
+? 용기란 두려움이 없는 것이 아니라 두려워도 앞으로 나아가는 ___. | 것이다 / 것에게 / 것마다 | تعريف بفعل: …는 것이다. | Defining by an action: …는 것이다.
+? “성공이란?”이라는 질문을 받은 사람은 성공의 ___를 말해야 한다. | 정의 / 날씨 / 가격대 | (이)란 تطلب تعريفًا: 정의. | (이)란 asks for a definition: 정의.
+? “시간이란 강물과 같다.”는 시간을 ___ 문장이다. | 강물에 비유해 설명하는 / 강물로 재는 / 강물에서 찾는 | تعريف بالتشبيه. | A definition by comparison.
+# 나눔으로써, 물 없이는 | الوسيلة والشرط | Means and condition
+rule | -(으)ㅁ으로써 = «بأن نفعل كذا»: 나누다 ← 나눔으로써. وسيلة تقود إلى نتيجة. | -(으)ㅁ으로써 = “by doing”: 나누다 → 나눔으로써. A means that leads to a result.
+rule | لا تخلط: 로써 للوسيلة، و로서 للصفة والدور: 부모로서. | Don't mix them up: 로써 is the means, 로서 the role: 부모로서.
+rule | الاسم + 없이는 + نفي = «لا… بدون»: 물 없이는 살 수 없다. | Noun + 없이는 + a negative = “not without”: 물 없이는 살 수 없다.
+- 나눔으로써 커지는 기쁨 | فرح يكبر بالمشاركة | joy that grows by being shared
+- 질문함으로써 배우다 | يتعلّم بأن يسأل | to learn by asking
+- 신뢰 없이는 | بدون الثقة | without trust
+- 노력 없이는 불가능하다 | مستحيل بلا جهد | impossible without effort
+- 부모로서의 책임 | المسؤولية بصفته والدًا | responsibility as a parent
+> 사람은 실수를 인정함으로써 성장한다. | ينمو الإنسان بأن يعترف بأخطائه. | People grow by admitting their mistakes.
+> 신뢰 없이는 어떤 관계도 오래가지 못한다. | لا تدوم أي علاقة بدون الثقة. | Without trust no relationship lasts long.
+? 매일 조금씩 ___ 생각의 폭을 넓힌다. | 읽음으로써 / 읽음으로서 / 읽음에게서 | الوسيلة: -(으)ㅁ으로써 بـ ㅆ. | The means: -(으)ㅁ으로써, with ㅆ.
+? 교사___ 그런 말을 해서는 안 된다. | 로서 / 로써 / 부터 | الصفة والدور: 로서. | A role: 로서.
+? 물 ___ 어떤 생명도 살 수 없다. | 없이는 / 있어야 / 없지만 | «لا… بدون»: 없이는. | “Not … without”: 없이는.
+? 약속을 지킴___ 믿음을 얻는다. | 으로써 / 에게로 / 만큼도 | بالوفاء بالوعد نكسب الثقة: وسيلة. | By keeping promises we earn trust: a means.
+? 연습 없이는 외국어를 잘할 수 ___. | 없다 / 있다 / 많다 | بعد 없이는 يأتي النفي. | After 없이는 comes a negative.
+? 그는 재산을 ___으로써 마음의 평화를 얻었다. | 나눔 / 나누기 / 나눈 | نبني الاسم بـ -(으)ㅁ: 나눔으로써. | The noun is built with -(으)ㅁ: 나눔으로써.
+
+@lesson G2 | (이)든·-거나 말거나·-(으)ㄴ들 | أيًّا كان، ولو | Whatever; whether or not; even if
+intro | نقول: «أيًّا كان الأمر»، «شاء الناس أم أبوا»، «وما نفع الندم الآن؟». تراكيب للحزم وللحكمة الساخرة قليلًا. | How to say “whatever it may be”, “whether people like it or not” and “what good is regret now?”: patterns for firmness and slightly wry wisdom.
+sum | 무엇이든 = أي شيء، 비가 오거나 말거나 = أمطرت أم لم تمطر، 후회한들 = ولو ندمنا فلا نفع. | 무엇이든 = anything at all, 비가 오거나 말거나 = rain or no rain, 후회한들 = even if we regret it, it's no use.
+# 무엇이든, 비가 오거나 말거나 | أيًّا كان | Whatever happens
+rule | كلمة السؤال + (이)든: 무엇이든 = أي شيء، 누구든 = أي شخص، 언제든 = في أي وقت. | Question word + (이)든: 무엇이든 = anything, 누구든 = anyone, 언제든 = any time.
+rule | -거나 말거나 أو -든 말든 = «سواء أم لا»، ولا يغيّر ذلك شيئًا. | -거나 말거나 or -든 말든 = “whether or not”, it makes no difference.
+rule | قد يبدو -든 말든 جافًّا: 네가 가든 말든 상관없어. | -든 말든 can sound cold: 네가 가든 말든 상관없어.
+- 무엇이든 물어보세요. | اسأل عن أي شيء. | Ask anything you like.
+- 누구든 참여할 수 있다. | يستطيع أي شخص أن يشارك. | Anyone can take part.
+- 비가 오거나 말거나 | أمطرت أم لم تمطر | whether it rains or not
+- 남이 뭐라고 하든 | مهما قال الآخرون | whatever others say
+- 네가 믿거나 말거나 | صدّقتَ أم لم تصدّق | believe it or not
+> 그는 비가 오거나 말거나 매일 산책한다. | يتمشى كل يوم، أمطرت أم لم تمطر. | He goes for a walk every day, rain or no rain.
+> 누구든 자기 생각을 말할 권리가 있다. | لكل إنسان الحق في أن يقول رأيه. | Anyone has the right to say what they think.
+? 언제___ 연락해. 밤늦게도 괜찮아. | 든 / 이든 / 란 | تنتهي 언제 بحركة: 언제든. | 언제 ends in a vowel: 언제든.
+? 무엇___ 처음에는 어렵다. | 이든 / 이던 / 이란 | تنتهي 무엇 بحرف ساكن: 무엇이든. | 무엇 ends in a consonant: 무엇이든.
+? 남들이 웃거나 ___ 그는 꿈을 포기하지 않았다. | 말거나 / 않거나 / 없거나 | التركيب الثابت: -거나 말거나. | The fixed pattern: -거나 말거나.
+? 어디에 ___ 고향을 잊지 못한다. | 있든 / 있던 / 있는 | «أينما كنّا»: -든. أما -던 فللماضي. | “Wherever we are”: -든. -던 is for the past.
+? 네가 가든 ___ 나는 내일 출발할 거야. | 말든 / 말면 / 말고 | -든 말든 = سواء أم لا. | -든 말든 = whether or not.
+? “믿거나 말거나”라는 말은 이야기가 ___ 때 쓴다. | 믿기 어려울 / 너무 짧을 / 이미 끝났을 | نقولها عن خبر غريب يصعب تصديقه. | Said of something hard to believe.
+# 후회한들 | ولو ندمنا | Even if we regret it
+rule | -(으)ㄴ들 = «ولو… فما الفائدة؟»: 후회한들 소용없다. | -(으)ㄴ들 = “even if … what good is it?”: 후회한들 소용없다.
+rule | يأتي بعده نفي أو سؤال بلاغي: …겠는가? 무슨 소용인가? | A negative or a rhetorical question follows: …겠는가? 무슨 소용인가?
+rule | أسلوب أدبي قليلًا. وفي الكلام العادي نقول -아도/어도. | It is a little literary. In everyday speech we say -아도/어도.
+- 후회한들 소용없다. | لا نفع ولو ندمنا. | It's no use regretting it.
+- 이제 와서 말한들 | ولو تكلمنا الآن بعد فوات الأوان | even if we speak up now, so late
+- 무슨 소용인가? | ما الفائدة؟ | What good is it?
+- 돈이 많은들 | ولو كثر المال | however much money there is
+> 이제 와서 후회한들 무슨 소용이 있겠는가? | ما نفع الندم الآن؟ | What use would it be to regret it now?
+> 집이 아무리 넓은들 가족이 없으면 쓸쓸하다. | البيت موحش بلا أسرة ولو كان واسعًا جدًا. | However big the house, it is lonely without family.
+? 이미 떠난 기차를 향해 소리친들 ___? | 돌아오겠는가 / 돌아왔구나 / 돌아오너라 | بعد -(으)ㄴ들 سؤال بلاغي: -겠는가? | After -(으)ㄴ들 a rhetorical question: -겠는가?
+? 아무리 비싼 약을 ___ 마음의 병은 낫지 않는다. | 먹은들 / 먹으러 / 먹느라 | «ولو تناول»: -(으)ㄴ들. | “Even if one takes”: -(으)ㄴ들.
+? 지금 와서 화를 낸들 ___. | 소용없다 / 쓸모 있다 / 소중하다 | النتيجة نفي: لا فائدة. | The outcome is negative: no use.
+? “네가 말한들 그가 듣겠는가?”는 그가 ___는 뜻이다. | 듣지 않을 것이라 / 꼭 들을 것이라 / 이미 들었다 | السؤال البلاغي معناه النفي. | The rhetorical question means “no”.
+? 아무리 돈이 ___ 시간을 살 수는 없다. | 많은들 / 많아서 / 많거든 | الصفة + -(으)ㄴ들: 많은들. | Adjective + -(으)ㄴ들: 많은들.
+? 친구와 편하게 이야기할 때는 “후회한들”보다 “___”를 더 많이 쓴다. | 후회해도 / 후회하노라 / 후회할지어다 | في الكلام: -아도/어도. | In speech: -아도/어도.
+
+@lesson R1 | 읽기: 육십 년 된 간장 | قراءة: صلصة صويا عمرها ستون عامًا | Reading: Sixty-year-old soy sauce
+intro | في بعض البيوت الكورية يُضاف كل سنة صويا جديدة إلى القديمة في الجرّة نفسها. فهل تبقى هي نفسها؟ سؤال فلسفي في المطبخ. | In some Korean homes new soy sauce is added each year to the old in the same jar. Is it still the same? A philosophical question in the kitchen.
+sum | الشيء نفسه ليس ما لا يتغير، بل ما يستمر. وتعلّمنا عبارات عن الاعتدال وتقلّب الحظ وفهم الآخر. | To be the same is perhaps not to stay unchanged, but to go on. We also learned expressions about moderation, fortune and seeing with another's eyes.
+# 육십 년 된 간장 | صلصة عمرها ستون عامًا | Sixty-year-old soy sauce
+rule | 줄어든 만큼 = بقدر ما نقص. و-ㄹ지도 모른다 = ربما: رأي بلا يقين. | 줄어든 만큼 = as much as has gone. -ㄹ지도 모른다 = perhaps: an opinion without certainty.
+rule | …는 뜻이 아니라 …는 뜻이다: ننفي معنى ونضع آخر مكانه. | …는 뜻이 아니라 …는 뜻이다: we deny one meaning and put another in its place.
+- 간장 | صلصة الصويا | soy sauce
+- 항아리 | جرّة فخارية | earthenware jar
+- 채우다 | يملأ | to fill
+- 여전히 | لا يزال كما كان | still, as before
+> 소라의 외할머니 댁에는 60년 된 간장 항아리가 있다. | في بيت جدة سورا جرّة صويا عمرها ستون عامًا. | At Sora's grandmother's there is a jar of sixty-year-old soy sauce.
+> 해마다 줄어든 만큼 새 간장을 부어 항아리를 채운다. | في كل سنة تُملأ بصويا جديدة بقدر ما نقص. | Every year new soy sauce is poured in to replace what has gone.
+> 칼리드가 물었다. “그럼 60년 전의 간장은 거의 안 남았겠네요?” | سأل خالد: «إذن لم يبقَ من صويا ما قبل ستين عامًا شيء تقريبًا؟» | Khaled asked: “So hardly any of the original can be left?”
+> 소라는 말문이 막혔다. 그렇다면 이것은 과연 같은 간장일까? | عجزت سورا عن الجواب. فهل هي حقًا الصويا نفسها؟ | Sora was lost for words. Was it really the same soy sauce, then?
+> 할머니는 웃으셨다. “너도 일곱 살 때의 소라가 아니잖니.” | ضحكت الجدة: «وأنتِ أيضًا لستِ سورا ذات السبع سنين». | Grandmother laughed. “You aren't the Sora you were at seven either.”
+> 키도 목소리도 달라졌지만, 할머니께는 여전히 같은 소라였다. | تغيّر طولها وصوتها، لكنها عند جدتها ما زالت سورا نفسها. | Her height and voice had changed, but to her she was still Sora.
+> 같다는 것은 변하지 않는다는 뜻이 아니라, 이어진다는 뜻일지도 모른다. | ربما لا تعني كلمة «نفسه» أنه لم يتغيّر، بل أنه مستمر. | Perhaps “the same” doesn't mean unchanged, but carried on.
+> 그날 저녁, 칼리드는 국에서 60년의 맛이 난다고 말했다. | وفي ذلك المساء قال خالد إن في الحساء طعم ستين عامًا. | That evening Khaled said the soup tasted of sixty years.
+? 할머니 댁에서는 해마다 항아리에 ___. | 새 간장을 붓는다 / 물만 붓는다 / 새 이름을 붙인다 | 줄어든 만큼 새 간장을 부어. | 줄어든 만큼 새 간장을 부어.
+? 칼리드의 질문은 “___”라는 뜻이다. | 옛 간장은 거의 없지 않은가? / 간장은 왜 비싼가? / 항아리는 누가 만들었는가? | يلاحظ أن القديم يكاد يختفي. | He notices that the old sauce has almost gone.
+? 소라가 말문이 막힌 것은 ___ 때문이다. | 대답하기 어려운 질문이었기 / 국이 너무 뜨거웠기 / 칼리드가 화를 냈기 | سؤال صعب بلا جواب جاهز. | A hard question without a ready answer.
+? 할머니는 간장을 ___에 비유해서 대답하셨다. | 자라는 사람 / 흐르는 강 / 오래된 집 | قارنتها بسورا التي كبرت. | She compared it to Sora, who has grown up.
+? 이 글에 따르면 ‘같다’는 것은 ___ 뜻일지도 모른다. | 이어진다는 / 변하지 않는다는 / 비싸다는 | 이어진다는 뜻일지도 모른다. | 이어진다는 뜻일지도 모른다.
+? 일곱 살 때와 지금의 소라 사이에 달라지지 않은 것은 ___이다. | 할머니의 손녀라는 사실 / 키와 몸무게 / 목소리 | تغيّر الجسم والصوت، وبقيت حفيدة جدتها. | Body and voice have changed; she is still her grandmother's Sora.
+# 삶에 대한 옛말 | أقوال عن الحياة | Sayings about life
+rule | 새옹지마 من حكاية شيخ هرب حصانه: المصيبة صارت حظًّا، والحظ صار مصيبة. | 새옹지마 comes from the tale of an old man whose horse ran off: bad luck became good, and good luck bad.
+rule | 역지사지하다 = يضع نفسه مكان الآخر. | 역지사지하다 = to put oneself in another's place.
+- 새옹지마 | الحظ يتقلّب: لا ندري الخير من الشر | fortune turns; you can't tell good luck from bad
+- 과유불급 | الزائد كالناقص | too much is as bad as too little
+- 역지사지 | أن تضع نفسك مكان غيرك | putting yourself in another's place
+- 천 리 길도 한 걸음부터 | رحلة الألف ميل تبدأ بخطوة | a journey of a thousand li begins with a step
+> 역지사지의 자세로 이웃의 말을 들어 보자. | لنسمع كلام جارنا واضعين أنفسنا مكانه. | Let's listen to our neighbour and put ourselves in their place.
+> 과유불급이니 운동도 적당히 하는 것이 좋다. | الزائد كالناقص، فالأفضل أن نعتدل حتى في الرياضة. | Too much is as bad as too little, so exercise in moderation too.
+? 시험에 떨어진 덕분에 더 좋은 길을 찾았다. 인생은 ___이다. | 새옹지마 / 과유불급 / 역지사지 | سوء الحظ صار خيرًا: 새옹지마. | Bad luck turned good: 새옹지마.
+? 비타민도 너무 많이 먹으면 해롭다. ___이다. | 과유불급 / 새옹지마 / 솔선수범 | الزائد كالناقص: 과유불급. | Too much is no good: 과유불급.
+? 화내기 전에 ___해 보면 상대의 사정이 보인다. | 역지사지 / 새옹지마 / 과유불급 | نضع أنفسنا مكان الآخر: 역지사지하다. | Put yourself in the other's place: 역지사지하다.
+? 천 리 길도 ___부터라고 했으니 오늘 단어 열 개만 외우자. | 한 걸음 / 두 시간 / 한 마디 | المثل: 천 리 길도 한 걸음부터. | The proverb: 천 리 길도 한 걸음부터.
+? “새옹지마”라는 말로 위로하기 좋은 사람은 ___ 사람이다. | 나쁜 일을 당해 실망한 / 너무 많이 먹은 / 길을 묻는 | قد تنقلب المصيبة خيرًا. | A misfortune may yet turn out well.
+? “천 리 길도 한 걸음부터”가 가르치는 것은 ___이다. | 작은 시작의 중요성 / 먼 여행의 위험 / 빠른 결과의 가치 | البداية الصغيرة مهمّة. | A small start matters.
+
+@lesson Q1 | 68과 복습 | مراجعة الوحدة 68 | Review: unit 68
+intro | مراجعة كلمات الفلسفة والأخلاق، والتعريف بـ (이)란، والوسيلة، و«أيًّا كان» و«ولو». | Review of the words of philosophy and ethics, defining with (이)란, the means, “whatever” and “even if”.
+sum | راجعنا الوحدة 68. التالي: العلم والشك، ودرجات اليقين. | Unit 68 reviewed. Next: science and doubt, and degrees of certainty.
+words
+# 생각하는 사람 | من يفكّر | The thinker
+rule | نعرّف: 삶이란… الوسيلة: 나눔으로써. الشرط: 신뢰 없이는… 못한다. | Define: 삶이란… Means: 나눔으로써. Condition: 신뢰 없이는… 못한다.
+rule | 무엇이든 = أي شيء، -거나 말거나 = سواء أم لا، -(으)ㄴ들 = ولو. | 무엇이든 = anything, -거나 말거나 = whether or not, -(으)ㄴ들 = even if.
+- 생각에 잠기다 | يستغرق في التفكير | to be lost in thought
+- 뜻이 깊다 | عميق المعنى | to be full of meaning
+- 삶의 목적 | غاية الحياة | the purpose of life
+- 옳고 그름 | الصواب والخطأ | right and wrong
+> 그는 창밖을 보며 깊은 생각에 잠겼다. | نظر من النافذة واستغرق في تفكير عميق. | He looked out of the window, lost in deep thought.
+> 옳고 그름은 다수결로 정할 수 없다. | لا يُحسم الصواب والخطأ بأغلبية الأصوات. | Right and wrong cannot be settled by a majority vote.
+? 그는 ___의 가책을 느끼고 사실대로 말했다. | 양심 / 우연 / 관념 | العبارة: 양심의 가책. | The phrase: 양심의 가책.
+? “나는 늘 거짓말만 한다”라는 말은 그 자체가 ___이다. | 모순 / 미덕 / 선행 | جملة تنقض نفسها: 모순. | A sentence that defeats itself: 모순.
+? 예술___ 보이지 않는 것을 보이게 하는 일이다. | 이란 / 란 / 이든 | تنتهي 예술 بحرف ساكن: 이란. | 예술 ends in a consonant: 이란.
+? 잘못을 솔직하게 사과함___ 친구의 마음을 다시 얻었다. | 으로써 / 으로서 / 만큼 | الوسيلة: -(으)ㅁ으로써. | The means: -(으)ㅁ으로써.
+? 남이 보거나 ___ 규칙을 지킨다. | 말거나 / 않거나 / 없거나 | -거나 말거나 = سواء أم لا. | -거나 말거나 = whether or not.
+? 엎지른 물을 보고 ___ 다시 담을 수는 없다. | 운들 / 울려고 / 울거든 | 울다 + -(으)ㄴ들 = 운들: ولو بكينا. | 울다 + -(으)ㄴ들 = 운들: even if we cry.
+? 모두가 행복은 돈이라고 말하지만 ___ 그럴까? | 과연 / 아마도 / 드디어 | الشك في سؤال: 과연. | Doubt in a question: 과연.
+? 내가 저 사람이라면 어떤 기분일까? 이런 태도를 ___라고 한다. | 역지사지 / 새옹지마 / 과유불급 | وضع النفس مكان الآخر: 역지사지. | Putting oneself in another's place: 역지사지.

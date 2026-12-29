@@ -4,11 +4,11 @@
 의사 | طبيب، طبيبة | doctor | 우리 어머니는 의사예요. | أمي طبيبة. | My mother is a doctor. | 🩺
 간호사 | ممرّض، ممرّضة | nurse | 지은 씨는 간호사예요. | جيئون ممرّضة. | Jieun is a nurse. | 💉
 회사원 | موظّف في شركة | office worker | 저는 회사원이에요. | أنا موظّف في شركة. | I'm an office worker. | 👔
-요리사 | طبّاخ، طاهٍ | cook, chef | 하준 씨는 요리사예요. | هاجون طبّاخ. | Hajun is a cook. | 👨‍🍳
+요리사 | طبّاخ، طاهٍ | cook, chef | 우리 형은 요리사예요. | أخي الأكبر طبّاخ. | My older brother is a cook. | 👨‍🍳
 경찰관 | شرطي، شرطية | police officer | 우리 삼촌은 경찰관이에요. | عمّي شرطي. | My uncle is a police officer. | 👮
 농부 | مزارع، فلّاح | farmer | 우리 할아버지는 농부예요. | جدّي مزارع. | My grandfather is a farmer. | 🧑‍🌾
 변호사 | محامٍ، محامية | lawyer | 유진 씨는 변호사예요. | يوجين محامية. | Yujin is a lawyer. | ⚖️
-엔지니어 | مهندس، مهندسة | engineer | 오마르 씨는 엔지니어예요. | عمر مهندس. | Omar is an engineer. | 👷
+엔지니어 | مهندس، مهندسة | engineer | 카림 씨는 엔지니어예요. | كريم مهندس. | Karim is an engineer. | 👷
 주부 | ربّة منزل | homemaker | 우리 언니는 주부예요. | أختي الكبرى ربّة منزل. | My older sister is a homemaker. | 🏡
 대학생 | طالب جامعي، طالبة جامعية | university student | 제 동생은 대학생이에요. | أخي الأصغر طالب جامعي. | My younger brother is a university student. | 🎓
 회사 | شركة | company | 저는 아침에 회사에 가요. | أذهب إلى الشركة صباحًا. | I go to the office in the morning. | 🏢
@@ -66,7 +66,7 @@ rule | نقوّي الصفة بـ 정말 أو 아주 قبلها: 정말 바빠�
 자요 | ينام (자다) | sleep (자다) | 아이가 방에서 자요. | الطفل ينام في الغرفة. | The child is sleeping in the room. | 😴
 공부해요 | يدرس (공부하다) | study (공부하다) | 저는 저녁에 한국어를 공부해요. | أدرس الكورية مساءً. | I study Korean in the evening. | 📝
 일해요 | يعمل (일하다) | work (일하다) | 오빠는 은행에서 일해요. | أخي الأكبر يعمل في مصرف. | My older brother works at a bank. | 💼
-봐요 | يشاهد، يرى (보다) | watch, see (보다) | 할머니는 텔레비전을 봐요. | جدتي تشاهد التلفاز. | My grandmother is watching television. | 👀
+봐요 | يشاهد، يرى (보다) | watch, see (보다) | 언니는 지금 텔레비전을 봐요. | أختي الكبرى تشاهد التلفاز الآن. | My older sister is watching television now. | 👀
 읽어요 | يقرأ (읽다) | read (읽다) | 누르 씨는 책을 읽어요. | نور تقرأ كتابًا. | Nur is reading a book. | 📖
 만나요 | يلتقي (만나다) | meet (만나다) | 저는 오늘 친구를 만나요. | ألتقي صديقي اليوم. | I'm meeting a friend today. | 🤝
 배워요 | يتعلّم (배우다) | learn (배우다) | 우리는 학교에서 영어를 배워요. | نتعلّم الإنجليزية في المدرسة. | We learn English at school. | 🧠
@@ -75,11 +75,11 @@ rule | نقوّي الصفة بـ 정말 أو 아주 قبلها: 정말 바빠�
 * 우리 동생은 지금 {자요}. | أخي الأصغر نائم الآن. | My little brother is asleep now.
 * 사라 씨는 매일 책을 {읽어요}. | سارة تقرأ كل يوم. | Sara reads every day.
 * 칼리드 씨는 서울에서 {일해요}. | خالد يعمل في سيول. | Khalid works in Seoul.
-* 내일 우리 집에 할아버지가 {와요}. | غدًا يأتي جدّي إلى بيتنا. | My grandfather is coming to our house tomorrow.
+* 내일 우리 집에 삼촌이 {와요}. | غدًا يأتي عمّي إلى بيتنا. | My uncle is coming to our house tomorrow.
 * 지은 씨, 지금 뭐 {공부해요}? | ماذا تدرسين الآن يا جيئون؟ | What are you studying now, Jieun?
 
 @lesson S2 | 한글: 받침 | الحرف في آخر المقطع | The final consonant
-intro | قد ينتهي المقطع بحرف ساكن يُكتب في الأسفل، واسمه 받침. كل الحروف تُكتب هناك، لكن سبعة أصوات فقط تُنطق. | A syllable can end in a consonant written at the bottom, called 받침. Many letters can stand there, but only seven sounds are heard.
+intro | قد ينتهي المقطع بحرف ساكن يُكتب في الأسفل، واسمه 받침. حروف كثيرة تُكتب هناك، لكن سبعة أصوات فقط تُنطق. | A syllable can end in a consonant written at the bottom, called 받침. Many letters can stand there, but only seven sounds are heard.
 sum | الحرف في أسفل المربّع هو 받침. أصواته سبعة: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. لذلك 옷 و 꽃 ينتهيان بصوت ㄷ. | The letter at the bottom is the 받침. Only seven sounds: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ. So 옷 and 꽃 both end in the sound ㄷ.
 # 받침 ㄱ ㄴ ㄷ ㄹ | أربعة أصوات في الآخر | Four final sounds
 rule | نكتب الحرف الأخير تحت: ㄷ + ㅏ + ㄹ = 달 (قمر). | The last letter goes underneath: ㄷ + ㅏ + ㄹ = 달 (moon).
@@ -93,7 +93,7 @@ rule | في الآخر نقطع الصوت فلا يخرج هواء: 책 تنت�
 - 산 | جبل | mountain
 - 달 | قمر | moon
 > 저 산은 정말 예뻐요. | ذلك الجبل جميل جدًا. | That mountain is really pretty.
-> 할머니는 아침에 국을 먹어요. | جدتي تأكل الحساء صباحًا. | My grandmother has soup in the morning.
+> 저는 아침에 국을 먹어요. | آكل الحساء صباحًا. | I have soup in the morning.
 ? 저거는 ___이에요. 🌙 | 달 / 단 / 닥 | القمر: 달، بالحرف ㄹ. | The moon: 달, with ㄹ.
 ? 저거는 ___이에요. ⛰️ | 산 / 살 / 삭 | الجبل: 산، بالحرف ㄴ. | The mountain: 산, with ㄴ.
 ? ___을 읽어요. 📕 | 책 / 챈 / 챌 | الكتاب: 책، بالحرف ㄱ. | The book: 책, with ㄱ.
@@ -194,7 +194,7 @@ rule | في كوريا الطابق الأرضي هو الأول: 일 층. | In 
 > 이 층에 지은 씨가 살아요. 간호사예요. 밤에 일해요. | في الثاني تسكن جيئون. هي ممرّضة. تعمل ليلًا. | Jieun lives on the second. She is a nurse. She works at night.
 > 삼 층에 가수가 살아요. 매일 노래를 연습해요. | في الثالث يسكن مغنٍّ. يتدرّب على الغناء كل يوم. | A singer lives on the third. He practises singing every day.
 > 사 층에 오마르 씨가 살아요. 대학생이에요. 한국어를 배워요. | في الرابع يسكن عمر. هو طالب جامعي. يتعلّم الكورية. | Omar lives on the fourth. He is a university student. He is learning Korean.
-> 저는 오 층에 살아요. 저녁에 책을 읽어요. 그런데 삼 층 노래가 커요! | أنا أسكن في الخامس. أقرأ مساءً. لكن غناء الطابق الثالث عالٍ! | I live on the fifth. I read in the evening. But the singing from the third floor is loud!
+> 저는 오 층에 살아요. 저녁에 책을 읽어요. 그런데 삼 층 노랫소리가 커요! | أنا أسكن في الخامس. أقرأ مساءً. لكن غناء الطابق الثالث عالٍ! | I live on the fifth. I read in the evening. But the singing from the third floor is loud!
 ? 일 층에 ___가 살아요. | 요리사 / 간호사 / 가수 | في الطابق الأول طبّاخ. | The cook lives on the first floor.
 ? 지은 씨는 ___에 일해요. | 밤 / 아침 / 저녁 | جيئون تعمل ليلًا. | Jieun works at night.
 ? 가수는 매일 노래를 ___. | 연습해요 / 읽어요 / 마셔요 | المغنّي يتدرّب: 연습해요. | The singer practises: 연습해요.

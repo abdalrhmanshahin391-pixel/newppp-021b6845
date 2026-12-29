@@ -1,0 +1,212 @@
+@unit 48 | مراجعة B1 والاختبار | B1 review and test
+
+@words W1 | الآراء والحجج | Opinions and arguments
+의견 | رأي | opinion | 의견이 다르면 서로 이야기해 봐야 해요. | إذا اختلفت آراؤنا فعلينا أن نتحاور. | If our opinions differ, we should talk it over. | 💬
+주장 | موقف يدافع عنه صاحبه، ادّعاء | claim, argument | 저는 그 주장을 이해하기 어려워요. | يصعب عليّ فهم هذا الادّعاء. | I find that claim hard to understand. | 📢
+근거 | أساس، دليل | grounds, evidence | 그렇게 생각하는 근거가 뭐예요? | ما الدليل على ما تظنّه؟ | What are your grounds for thinking so? | 📎
+장단점 | المزايا والعيوب | pros and cons | 무슨 일에나 장단점이 있어요. | لكل أمر مزاياه وعيوبه. | Everything has its pros and cons. | 🪙
+사실 | حقيقة، واقع | fact | 뉴스에서는 의견보다 사실이 중요해요. | في الأخبار الحقائق أهمّ من الآراء. | In the news, facts matter more than opinions. | 📌
+주제 | موضوع | topic, theme | 오늘 토론의 주제는 교복이에요. | موضوع نقاش اليوم هو الزي المدرسي. | The topic of today's discussion is school uniforms. | 🎯
+결론 | خلاصة | conclusion | 긴 회의 끝에 드디어 결론이 나왔어요. | بعد اجتماع طويل وصلنا أخيرًا إلى خلاصة. | After a long meeting we finally reached a conclusion. | 🏁
+예외 | استثناء | exception | 이 규칙에는 예외가 하나 있어요. | لهذه القاعدة استثناء واحد. | There is one exception to this rule. | ❗
+찬성해요 | يؤيّد (찬성하다) | be in favour (찬성하다) | 저는 그 계획에 찬성해요. | أنا أؤيّد هذه الخطة. | I'm in favour of that plan. | 👍
+반대해요 | يعارض (반대하다) | be against (반대하다) | 많은 주민이 새 도로에 반대해요. | يعارض سكان كثيرون الطريق الجديد. | Many residents are against the new road. | 🙅
+제안해요 | يقترح (제안하다) | suggest, propose (제안하다) | 저는 회의 시간을 줄이는 것을 제안해요. | أقترح أن نقصّر وقت الاجتماع. | I suggest shortening the meetings. | 💡
+강조해요 | يشدّد على (강조하다) | stress, emphasise (강조하다) | 의사들은 충분한 수면을 강조해요. | يشدّد الأطباء على النوم الكافي. | Doctors stress the need for enough sleep. | 🖍️
+* {근거} 없이 말하면 아무도 믿지 않아요. | لا يصدّقك أحد إذا تكلمت بلا دليل. | Nobody believes you if you speak without evidence.
+* 이 글의 {주제}가 뭐라고 생각하세요? | ما موضوع هذا النص في رأيك؟ | What do you think the topic of this text is?
+* 여러분의 {의견}을 자유롭게 말해 주세요. | عبّروا عن آرائكم بحرّية. | Please give your opinions freely.
+* 대부분의 학생이 그 생각에 {찬성했어요}. | أيّد معظم الطلاب تلك الفكرة. | Most of the students were in favour of the idea.
+* 선생님은 복습이 중요하다고 {강조하셨어요}. | شدّد المعلّم على أهمية المراجعة. | The teacher stressed that revision is important.
+* 누르 씨가 재미있는 방법을 {제안했어요}. | اقترحت نور طريقة ممتعة. | Nur suggested an interesting method.
+
+@lesson S1 | 의견 말하기 | نعبّر عن رأينا | Giving an opinion
+intro | هل الزي المدرسي ضروري؟ هل الدراسة عبر الإنترنت أفضل؟ نقول رأينا ونعلّله، ونختلف مع غيرنا من دون أن نجرحه. | Are school uniforms necessary? Is studying online better? We state an opinion, give a reason, and disagree without hurting anyone.
+sum | رأيي: -다고 생각해요. السبب: 왜냐하면 -기 때문이에요. الاختلاف: 저는 좀 다르게 생각해요. | My view: -다고 생각해요. The reason: 왜냐하면 -기 때문이에요. Disagreeing: 저는 좀 다르게 생각해요.
+# 제 생각은 이래요 | هذا رأيي | This is what I think
+rule | -다고 생각해요 = «أعتقد أنّ»: 교복이 필요하다고 생각해요. ومع الاسم (이)라고 생각해요. | -다고 생각해요 = “I think that”: 교복이 필요하다고 생각해요. With a noun: (이)라고 생각해요.
+rule | موقفنا: 저는 그 의견에 찬성해요. / 반대해요. | Taking sides: 저는 그 의견에 찬성해요. / 반대해요.
+rule | السبب: 왜냐하면 … -기 때문이에요: 왜냐하면 편하기 때문이에요. | The reason: 왜냐하면 … -기 때문이에요: 왜냐하면 편하기 때문이에요.
+- 교복이 필요하다고 생각해요. | أعتقد أن الزي المدرسي ضروري. | I think school uniforms are necessary.
+- 저는 그 의견에 찬성해요. | أنا أؤيّد هذا الرأي. | I'm in favour of that opinion.
+- 저는 반대하는 편이에요. | أميل إلى المعارضة. | I'm rather against it.
+- 왜 그렇게 생각하세요? | لماذا تعتقد ذلك؟ | Why do you think so?
+- 어떻게 생각하세요? | ما رأيك؟ | What do you think?
+> 저는 여행이 가장 좋은 공부라고 생각해요. | أعتقد أن السفر أفضل طريقة للتعلّم. | I think travelling is the best way to learn.
+> 시간이 부족하기 때문에 이 계획에 반대해요. | أعارض هذه الخطة لأن الوقت لا يكفي. | I'm against this plan because there isn't enough time.
+? 저는 학교에 교복이 필요하___ 생각해요. | 다고 / 라고 / 냐고 | مع الصفة: -다고 생각하다. | With an adjective: -다고 생각하다.
+? 책은 좋은 친구___ 생각해요. | 라고 / 다고 / 이라고 | مع اسم بعد حركة: 라고 생각하다. | With a noun after a vowel: 라고 생각하다.
+? – 이 계획을 어떻게 생각하세요? – 아주 좋아요. 저는 ___. | 찬성해요 / 반대해요 / 걱정돼요 | الخطة تعجبه، فهو يؤيّدها: 찬성하다. | He likes the plan, so he's in favour: 찬성하다.
+? ___ 생각에는 숙제가 너무 많은 것 같아요. | 제 / 저 / 저는 | «رأيي أنا»: 제 생각에는. | “My” opinion: 제 생각에는.
+? 저는 반대해요. ___ 돈이 너무 많이 들기 때문이에요. | 왜냐하면 / 그래도 / 그러면 | نقدّم السبب بـ 왜냐하면. | We introduce the reason with 왜냐하면.
+? – 도시 생활이 더 좋아요. – 왜 ___ 생각하세요? | 그렇게 / 벌써 / 별로 | نسأل عن السبب: 왜 그렇게 생각하세요? | Asking for the reason: 왜 그렇게 생각하세요?
+# 저는 좀 다르게 생각해요 | رأيي مختلف قليلًا | I see it a little differently
+rule | نعترف أولًا بكلام الآخر: 그 말도 맞지만…. | First give the other person credit: 그 말도 맞지만….
+rule | ثم نقول رأينا بلطف مع 좀: 저는 좀 다르게 생각해요. | Then soften your own view with 좀: 저는 좀 다르게 생각해요.
+rule | نضيف نقطة: 한 가지 더 말씀드리면…. | Adding a point: 한 가지 더 말씀드리면….
+- 그 말도 맞지만…. | كلامك صحيح أيضًا لكن…. | You have a point, but ….
+- 무슨 말인지 알겠어요. | أفهم ما تقصد. | I see what you mean.
+- 저도 같은 생각이에요. | هذا رأيي أيضًا. | I think so too.
+- 한 가지 더 말씀드리면…. | وأضيف نقطة أخرى…. | If I may add one more thing ….
+- 저는 좀 다르게 생각해요. | رأيي مختلف قليلًا. | I see it a little differently.
+> 그 말도 맞지만 저는 좀 다르게 생각해요. | كلامك صحيح أيضًا، لكن رأيي مختلف قليلًا. | You have a point, but I see it a little differently.
+> 무슨 말인지 알지만 시간이 부족한 것 같아요. | أفهم ما تقصد لكن الوقت لا يكفي على ما أظن. | I see what you mean, but I don't think there's enough time.
+? 그 말도 ___ 저는 조금 다르게 생각해요. | 맞지만 / 맞아서 / 맞으면 | نعترف ثم نختلف: -지만. | We agree in part, then differ: -지만.
+? – 이 방법이 제일 좋은 것 같아요. – ___. 그렇게 합시다. | 저도 같은 생각이에요 / 저는 반대예요 / 무슨 말인지 모르겠어요 | يوافق: 같은 생각이에요. | They agree: 같은 생각이에요.
+? ___ 말인지 알겠어요. 하지만 저는 반대예요. | 무슨 / 누가 / 언제 | «أفهم ما تقصد»: 무슨 말인지 알겠어요. | “I see what you mean”: 무슨 말인지 알겠어요.
+? 정중하게 반대하는 말은 “___.”예요. | 저는 좀 다르게 생각해요 / 그건 말도 안 돼요 / 네가 틀렸어 | نختلف بلا تجريح. | We disagree without hurting.
+? 한 가지 ___ 말씀드리면, 이 방법은 돈도 적게 들어요. | 더 / 덜 / 못 | نضيف نقطة: 한 가지 더. | Adding a point: 한 가지 더.
+? 의견이 달라도 끝까지 ___ 것이 예의예요. | 듣는 / 소리치는 / 나가는 | من الأدب أن نصغي إلى النهاية. | It is polite to listen to the end.
+
+@words W2 | كلمات الربط | Linking words
+그러나 | لكن (في الكتابة غالبًا) | however | 모두 반대했어요. 그러나 사라 씨는 포기하지 않았어요. | عارض الجميع، لكن سارة لم تستسلم. | Everyone was against it. However, Sara didn't give up. | ↩️
+게다가 | وفوق ذلك | besides, on top of that | 이 집은 넓어요. 게다가 월세도 싸요. | هذا البيت واسع، وفوق ذلك إيجاره رخيص. | This flat is big. Besides, the rent is low. | ➕
+즉 | أي | that is, in other words | 저는 외아들이에요. 즉 형제가 없어요. | أنا ابن وحيد، أي ليس لي إخوة. | I'm an only son. That is, I have no brothers or sisters. | 📐
+예를 들어 | على سبيل المثال | for example | 저는 단것, 예를 들어 초콜릿을 좋아해요. | أحبّ الحلويات، الشوكولاتة مثلًا. | I like sweet things, for example chocolate. | 🍫
+한편 | ومن جهة أخرى، في الوقت نفسه | meanwhile, on the other hand | 서울은 맑았어요. 한편 부산에는 비가 왔어요. | كان الجو صحوًا في سيول، أما بوسان فأمطرت. | It was fine in Seoul. Meanwhile it rained in Busan. | 🌦️
+결국 | في النهاية | in the end | 오래 고민했지만 결국 떠나기로 했어요. | فكّرت طويلًا وقررت في النهاية أن أرحل. | I thought about it for a long time, but in the end I decided to leave. | 🏁
+또한 | كما أنّ | also, moreover | 걷기는 건강에 좋아요. 또한 돈도 안 들어요. | المشي مفيد للصحة، كما أنه لا يكلّف شيئًا. | Walking is good for you. Moreover, it costs nothing. | 🚶
+왜냐하면 | لأنّ | because | 저는 겨울이 좋아요. 왜냐하면 눈이 오기 때문이에요. | أحبّ الشتاء، لأن الثلج ينزل فيه. | I like winter, because it snows. | ❄️
+우선 | أولًا، قبل كل شيء | first of all | 문제가 생기면 우선 이유를 찾아봐야 해요. | إذا ظهرت مشكلة فعلينا أولًا أن نبحث عن سببها. | When there's a problem, we should first look for the reason. | 🥇
+마지막으로 | أخيرًا | finally, lastly | 마지막으로 소금을 조금 넣으세요. | وأخيرًا أضف قليلًا من الملح. | Finally, add a little salt. | 🧂
+그래도 | ومع ذلك | still, even so | 비가 왔어요. 그래도 우리는 산에 갔어요. | أمطرت، ومع ذلك ذهبنا إلى الجبل. | It rained. Even so, we went to the mountain. | ☔
+그렇지 않으면 | وإلا | otherwise, or else | 지금 나가세요. 그렇지 않으면 기차를 놓쳐요. | اخرج الآن، وإلا فاتك القطار. | Leave now. Otherwise you'll miss the train. | 🚉
+* 표가 비쌌어요. {그래도} 꼭 가고 싶었어요. | كانت التذكرة غالية، ومع ذلك أردت الذهاب بشدّة. | The ticket was expensive. Even so, I really wanted to go.
+* {우선} 질문부터 천천히 읽어 보세요. | اقرأ الأسئلة أولًا على مهل. | First of all, read the questions slowly.
+* 길을 여러 번 물어서 {결국} 찾았어요. | سألت عن الطريق مرات كثيرة ووجدته في النهاية. | I asked the way many times, and in the end I found it.
+* 방이 좁아요. {게다가} 햇빛도 안 들어와요. | الغرفة ضيقة، وفوق ذلك لا تدخلها الشمس. | The room is small. On top of that, it gets no sun.
+* 저는 찬성합니다. {왜냐하면} 모두에게 좋기 때문입니다. | أنا أؤيّد ذلك، لأنه مفيد للجميع. | I'm in favour, because it is good for everyone.
+* {마지막으로} 질문이 있으면 손을 들어 주세요. | وأخيرًا، ارفعوا أيديكم إن كان عندكم سؤال. | Lastly, please raise your hand if you have a question.
+
+@lesson G1 | -겠-·-(으)ㄹ 것이다·-는 모양이다 | كيف نخمّن | Three ways of guessing
+intro | نرى كعكة فنقول: لا بد أنها لذيذة! نقرأ نشرة الطقس فنتوقّع المطر. نرى المظلات فنستنتج أنها تمطر. لكل تخمين نهاية. | We see a cake: it must be good! We read the forecast and expect rain. We see umbrellas and conclude that it's raining. Each kind of guess has its own ending.
+sum | فوري: 맛있겠어요! توقّع: 비가 올 것이다. استنتاج من دليل: 비가 오는 모양이에요. | At once: 맛있겠어요! Expecting: 비가 올 것이다. From a sign: 비가 오는 모양이에요.
+# 맛있겠어요! 비가 올 것이다 | لا بد أنه لذيذ! ستمطر | It must be good! It will rain
+rule | -겠- تخمين فوري ممّا نراه أو نسمعه: 맛있겠어요! والماضي -았/었겠-: 힘들었겠어요. | -겠- is a guess on the spot: 맛있겠어요! For the past -았/었겠-: 힘들었겠어요.
+rule | -(으)ㄹ 것이다 توقّع مبني على معرفة، في الكتابة: 비가 올 것이다. وفي الكلام: 올 거예요. | -(으)ㄹ 것이다 is what we expect, in writing: 비가 올 것이다. In speech: 올 거예요.
+rule | ومع أنفسنا -겠- تعني النيّة: 제가 하겠습니다. | About ourselves, -겠- shows intention: 제가 하겠습니다.
+- 맛있겠어요! | لا بد أنه لذيذ! | That must be good!
+- 많이 힘들었겠어요. | لا بد أنك تعبت كثيرًا. | That must have been hard.
+- 곧 도착할 거예요. | سيصل قريبًا. | They'll be here soon.
+- 앞으로 더 좋아질 것이다. | سيتحسّن الأمر في المستقبل. | It will get better from now on.
+- 제가 먼저 하겠습니다. | سأبدأ أنا. | I'll go first.
+> 와, 이 케이크 정말 맛있겠어요! | يا إلهي، لا بد أن هذه الكعكة لذيذة! | Wow, this cake looks really good!
+> 내년에는 물가가 더 오를 것이다. | سترتفع الأسعار أكثر في السنة القادمة. | Prices will go up further next year.
+? – 어제 한 시간도 못 잤어요. – 정말 ___. | 피곤하겠어요 / 피곤했어요 / 피곤합시다 | تخمين فوري لحال السامع: -겠-. | A guess on the spot about the listener: -겠-.
+? – 드디어 시험에 합격했어요! – 와, 정말 ___! | 기쁘겠어요 / 기쁘려고요 / 기쁩시다 | نشاركه فرحه: -겠어요. | Sharing the joy: -겠어요.
+? (일기 예보) 내일은 전국에 비가 ___ 것이다. | 올 / 온 / 와 | توقّع مكتوب: -(으)ㄹ 것이다. | A written forecast: -(으)ㄹ 것이다.
+? 지금 출발하면 두 시쯤 ___ 거예요. | 도착할 / 도착한 / 도착해 | توقّع: -(으)ㄹ 거예요. | What we expect: -(으)ㄹ 거예요.
+? – 누가 먼저 발표하시겠어요? – 제가 ___. | 하겠습니다 / 하셨겠어요 / 하십시오 | النيّة مع أنفسنا: -겠습니다. | Our own intention: -겠습니다.
+? 지갑을 잃어버리셨어요? 많이 ___. | 놀라셨겠어요 / 놀라십시오 / 놀랍시다 | تخمين عن الماضي: -았/었겠-. | A guess about the past: -았/었겠-.
+# 비가 오는 모양이에요 | يبدو أنها تمطر | It seems to be raining
+rule | -는 모양이다 = «يبدو أنّ»، من دليل نراه: 우산을 쓴 걸 보니 비가 오는 모양이에요. | -는 모양이다 = “it seems that”, from a sign we see: 우산을 쓴 걸 보니 비가 오는 모양이에요.
+rule | الآن -는، من قبل -(으)ㄴ، قريبًا -(으)ㄹ: 가는، 간، 갈 모양이다. والصفة -(으)ㄴ: 바쁜 모양이다. | Now -는, before -(으)ㄴ, soon -(으)ㄹ: 가는, 간, 갈 모양이다. Adjectives -(으)ㄴ: 바쁜 모양이다.
+rule | نستعملها عن غيرنا، لا عن أنفسنا عادةً. | We use it of others, not normally of ourselves.
+- 비가 오는 모양이에요. | يبدو أنها تمطر. | It seems to be raining.
+- 벌써 간 모양이에요. | يبدو أنه ذهب. | They seem to have left already.
+- 많이 바쁜 모양이에요. | يبدو أنه مشغول جدًا. | They seem to be very busy.
+- 곧 비가 올 모양이에요. | يبدو أنها ستمطر قريبًا. | It looks as if it's going to rain soon.
+> 불이 꺼진 걸 보니 모두 퇴근한 모양이에요. | الأضواء مطفأة، فيبدو أن الجميع غادروا العمل. | The lights are off, so everyone seems to have gone home.
+> 아이가 웃는 걸 보니 재미있는 모양이에요. | الطفل يضحك، فيبدو أن الأمر ممتع. | The child is laughing, so it must be fun.
+? 사람들이 우산을 쓰고 있어요. 밖에 비가 ___ 모양이에요. | 오는 / 오고 / 와서 | يحدث الآن: -는 모양이다. | Happening now: -는 모양이다.
+? 하늘이 점점 까매져요. 곧 비가 ___ 모양이에요. | 올 / 온 / 와 | سيحدث قريبًا: -(으)ㄹ 모양이다. | About to happen: -(으)ㄹ 모양이다.
+? 유진 씨 자리에 가방이 없네요. 벌써 집에 ___ 모양이에요. | 간 / 가고 / 가서 | حدث من قبل: -(으)ㄴ 모양이다. | It has already happened: -(으)ㄴ 모양이다.
+? 식당 앞에 줄이 길어요. 음식이 ___ 모양이에요. | 맛있는 / 맛있은 / 맛있어 | مع 있다: 맛있는 모양이다. | With 있다: 맛있는 모양이다.
+? 전화를 안 받는 걸 보니 많이 ___ 모양이에요. | 바쁜 / 바쁘는 / 바빠 | مع الصفة: -(으)ㄴ 모양이다. | With an adjective: -(으)ㄴ 모양이다.
+? 맞는 문장은 “___.”예요. | 동생이 하품하는 걸 보니 졸린 모양이에요 / 저는 지금 배가 고픈 모양이에요 / 제가 어제 학교에 간 모양이에요 | نخمّن عن غيرنا من دليل نراه. | We guess about others from a sign we see.
+
+@lesson G2 | 이어 주는 말 | كلمات تربط الأفكار | Words that link ideas
+intro | الجمل الجيدة وحدها لا تكفي. كلمات الربط تقول للقارئ: هنا إضافة، هنا اعتراض، هنا مثال، وهنا الخلاصة. | Good sentences alone aren't enough. Linking words tell the reader: here is an addition, an objection, an example, the conclusion.
+sum | إضافة: 게다가، 또한. اعتراض: 그러나، 그래도. ترتيب: 우선، 마지막으로. مثال: 예를 들어. | Adding: 게다가, 또한. Contrast: 그러나, 그래도. Order: 우선, 마지막으로. Example: 예를 들어.
+# 게다가, 그러나, 그래도 | إضافة واعتراض | Adding and contrasting
+rule | 게다가 تضيف شيئًا من النوع نفسه: 싸요. 게다가 맛있어요. و 또한 مثلها في الكتابة. | 게다가 adds more of the same: 싸요. 게다가 맛있어요. 또한 does so in writing.
+rule | 그러나 هي 하지만 في الكتابة. و 그래도 «ومع ذلك»: 아팠어요. 그래도 갔어요. | 그러나 is 하지만 in writing. 그래도 is “even so”: 아팠어요. 그래도 갔어요.
+rule | 한편 تنقلنا إلى جانب آخر: 서울은 맑다. 한편 부산은 비가 온다. | 한편 takes us to another side: 서울은 맑다. 한편 부산은 비가 온다.
+- 게다가 값도 싸요. | وفوق ذلك هو رخيص. | Besides, it's cheap.
+- 그러나 결과는 달랐다. | لكن النتيجة كانت مختلفة. | However, the result was different.
+- 그래도 해 볼게요. | ومع ذلك سأحاول. | Even so, I'll try.
+- 또한 환경에도 좋다. | كما أنه مفيد للبيئة. | It is also good for the environment.
+> 모두 말렸지만 그래도 저는 떠났어요. | حاول الجميع منعي، ومع ذلك رحلت. | Everyone tried to stop me; even so, I left.
+> 이 책은 내용이 쉽고 게다가 그림도 많아요. | هذا الكتاب سهل، وفوق ذلك صوره كثيرة. | This book is easy, and besides, it has lots of pictures.
+? 이 식당은 음식이 맛있어요. ___ 값도 싸서 자주 가요. | 게다가 / 그러나 / 그렇지 않으면 | ميزة فوق ميزة: 게다가. | One plus on top of another: 게다가.
+? 길이 많이 막혔다. ___ 우리는 늦지 않았다. | 그러나 / 게다가 / 예를 들어 | نتيجة عكس المتوقّع: 그러나. | The opposite of what we'd expect: 그러나.
+? 몸이 조금 아팠어요. ___ 회사에 갔어요. | 그래도 / 그러면 / 즉 | «ومع ذلك»: 그래도. | “Even so”: 그래도.
+? 운동은 몸을 튼튼하게 한다. ___ 스트레스도 줄여 준다. | 또한 / 그래도 / 왜냐하면 | فائدة ثانية: 또한. | A second benefit: 또한.
+? 동쪽에는 눈이 내렸다. ___ 서쪽은 하루 종일 맑았다. | 한편 / 즉 / 왜냐하면 | ننتقل إلى جانب آخر: 한편. | Moving to another side: 한편.
+? 글에서 “하지만” 대신 쓸 수 있는 말은 “___”예요. | 그러나 / 그러니까 / 게다가 | في الكتابة: 그러나. | In writing: 그러나.
+# 우선, 예를 들어, 결국 | ترتيب ومثال وخلاصة | Order, example, outcome
+rule | الترتيب: 우선 … 다음으로 … 마지막으로 …. | Order: 우선 … 다음으로 … 마지막으로 ….
+rule | المثال 예를 들어، والشرح «أي» 즉، والسبب 왜냐하면 … -기 때문이다. | Example 예를 들어, “that is” 즉, reason 왜냐하면 … -기 때문이다.
+rule | 결국 = «في النهاية» بعد جهد أو تردّد. و 그렇지 않으면 = «وإلا». | 결국 = “in the end”, after effort or doubt. 그렇지 않으면 = “otherwise”.
+- 우선 자리에 앉으세요. | تفضّل بالجلوس أولًا. | First of all, take a seat.
+- 결국 답을 찾았어요. | وجدت الجواب في النهاية. | In the end I found the answer.
+- 예를 들어 설명해 주세요. | اشرح لي بمثال من فضلك. | Please explain with an example.
+- 그렇지 않으면 늦을 거예요. | وإلا فسنتأخّر. | Otherwise we'll be late.
+> 여러 번 실패했지만 결국 성공했어요. | فشلت مرات كثيرة لكنني نجحت في النهاية. | I failed many times, but in the end I succeeded.
+> 마지막으로 제 의견을 말씀드리겠습니다. | وأخيرًا سأقول لكم رأيي. | Lastly, I will give you my opinion.
+? 저는 채소를 좋아해요. ___ 오이나 당근을 자주 먹어요. | 예를 들어 / 그러나 / 그렇지 않으면 | نعطي أمثلة: 예를 들어. | Giving examples: 예를 들어.
+? 지금 표를 사세요. ___ 자리가 없을 거예요. | 그렇지 않으면 / 예를 들어 / 또한 | «وإلا»: 그렇지 않으면. | “Otherwise”: 그렇지 않으면.
+? ___ 물을 끓이세요. 그다음에 면을 넣으세요. | 우선 / 결국 / 마지막으로 | الخطوة الأولى: 우선. | The first step: 우선.
+? 저는 찬성합니다. 왜냐하면 모두에게 도움이 되___ 때문입니다. | 기 / 는 / 고 | 왜냐하면 … -기 때문이다. | 왜냐하면 … -기 때문이다.
+? 이 약은 하루에 두 번, ___ 아침과 저녁에 드세요. | 즉 / 그러나 / 그래도 | نشرح ما قلناه: 즉. | Explaining what we said: 즉.
+? 두 시간 동안 토론했지만 ___ 결론이 안 나왔어요. | 결국 / 즉 / 예를 들어 | «في النهاية» بعد جهد: 결국. | “In the end”, after an effort: 결국.
+
+@lesson Q1 | 48과 복습 | مراجعة الوحدة 48 | Review: unit 48
+intro | مراجعة الآراء والحجج، وطرق التخمين الثلاث، وكلمات الربط التي تجعل كلامنا واضحًا. | Review of opinions and arguments, the three ways of guessing, and the linking words that make our speech clear.
+sum | راجعنا الوحدة 48. التالي: الاختبار النهائي للمستوى B1. بالتوفيق! | Unit 48 reviewed. Next: the final test of level B1. Good luck!
+words
+# 제 의견을 말할게요 | سأقول رأيي | Let me give my opinion
+rule | الرأي -다고 생각해요، والسبب 왜냐하면 … -기 때문이에요. | Opinion -다고 생각해요, reason 왜냐하면 … -기 때문이에요.
+rule | تخمين فوري -겠-، توقّع -(으)ㄹ 것이다، استنتاج من دليل -는 모양이다. | A guess on the spot -겠-, expecting -(으)ㄹ 것이다, from a sign -는 모양이다.
+- 어떻게 생각하세요? | ما رأيك؟ | What do you think?
+- 저도 같은 생각이에요. | هذا رأيي أيضًا. | I think so too.
+- 많이 힘들었겠어요. | لا بد أنك تعبت كثيرًا. | That must have been hard.
+- 그래도 해 볼게요. | ومع ذلك سأحاول. | Even so, I'll try.
+> 이 문제는 다른 관점에서 볼 수도 있어요. | يمكن أن ننظر إلى هذه المسألة من زاوية أخرى. | We can also look at this question from another point of view.
+> 옆집이 조용한 걸 보니 여행을 간 모양이에요. | بيت الجيران هادئ، فيبدو أنهم سافروا. | It's quiet next door, so they seem to have gone on a trip.
+? 그렇게 말하려면 믿을 수 있는 ___가 필요해요. | 근거 / 예외 / 주머니 | ما يسند كلامنا: 근거. | What supports our words: 근거.
+? 저는 온라인 수업이 편하___ 생각해요. | 다고 / 라고 / 자고 | مع الصفة: -다고 생각하다. | With an adjective: -다고 생각하다.
+? – 열 시간 동안 운전했어요. – 와, 정말 ___. | 힘들었겠어요 / 힘듭시다 / 힘드세요 | تخمين عمّا مضى: -았/었겠-. | A guess about what happened: -았/었겠-.
+? 문 앞에 신발이 많아요. 손님이 ___ 모양이에요. | 온 / 오고 / 와 | حدث من قبل: -(으)ㄴ 모양이다. | It has already happened: -(으)ㄴ 모양이다.
+? 비가 많이 왔다. ___ 축제는 취소되지 않았다. | 그러나 / 게다가 / 즉 | عكس المتوقّع: 그러나. | The opposite of what we'd expect: 그러나.
+? 조용히 하세요. ___ 아기가 깰 거예요. | 그렇지 않으면 / 예를 들어 / 게다가 | «وإلا»: 그렇지 않으면. | “Otherwise”: 그렇지 않으면.
+? 회의가 끝날 때 다 같이 ___을 내렸어요. | 결론 / 주제 / 사실 | نصل إلى خلاصة: 결론을 내리다. | Reaching a conclusion: 결론을 내리다.
+? 저는 그 생각이 좋지 않아서 ___. | 반대했어요 / 찬성했어요 / 강조했어요 | لم تعجبه الفكرة فعارضها: 반대하다. | He didn't like the idea, so he was against it: 반대하다.
+
+@lesson Q2 | B1 종합 시험 | الاختبار النهائي للمستوى B1 | Final test: level B1
+intro | ستة عشر سؤالًا من وحدات B1 كلها، من الكاميرا القديمة إلى مقابلة العمل. القواعد أولًا، ثم الكلمات والمواقف. | Sixteen questions from all the units of B1, from the old camera to the job interview. Grammar first, then words and situations.
+sum | انتهى المستوى B1! صرت تناقش وتقارن وتشتكي بأدب. التالي: B2، نصوص حقيقية عن العمل والإعلام والعلم. | Level B1 is done! You can discuss, compare and complain politely. Next: B2, with real texts on work, the media and science.
+# 문법 시험 | اختبار القواعد | Grammar test
+rule | اقرأ الجملة إلى آخرها: ما بعد الفراغ يحدّد النهاية التي قبله. | Read the sentence to its end: what follows the gap decides the ending before it.
+rule | تذكّر العبارات الثابتة: -(으)ㄹ 뻔하다، -(으)ㄴ 채로، -(으)ㄹ 리가 없다. | Remember the fixed patterns: -(으)ㄹ 뻔하다, -(으)ㄴ 채로, -(으)ㄹ 리가 없다.
+- 하마터면 늦을 뻔했어요. | كدت أتأخّر. | I was nearly late.
+- 갈수록 재미있어요. | يزداد متعة مع الوقت. | It gets more and more fun.
+- 그럴 리가 없어요. | لا يمكن أن يكون ذلك. | That can't be.
+- 시간 가는 줄 몰랐어요. | لم أشعر بمرور الوقت. | I didn't notice the time passing.
+> 뉴스에 따르면 내일부터 추워진다고 한다. | حسب الأخبار سيبرد الجو من الغد. | According to the news, it will turn cold from tomorrow.
+> 친구들 덕분에 한국 생활에 빨리 적응했어요. | تأقلمت بسرعة مع الحياة في كوريا بفضل أصدقائي. | Thanks to my friends I soon got used to life in Korea.
+? 길이 미끄러워서 하마터면 ___ 뻔했어요. | 넘어질 / 넘어진 / 넘어지는 | «كدت أقع»: -(으)ㄹ 뻔하다. | “I nearly fell”: -(으)ㄹ 뻔하다.
+? 한국어는 배우면 배울___ 더 재미있어요. | 수록 / 지도 / 뿐 | كلما زاد هذا زاد ذاك: -(으)ㄹ수록. | The more, the more: -(으)ㄹ수록.
+? 밤늦게까지 드라마를 ___ 잠을 거의 못 잤어요. | 보느라고 / 보려면 / 보도록 | شغلني شيء عن شيء: -느라고. | One thing kept me from another: -느라고.
+? 너무 피곤해서 안경을 쓴 ___ 잠이 들었어요. | 채로 / 김에 / 대신에 | نام والنظارة على وجهه: -(으)ㄴ 채로. | He fell asleep with them on: -(으)ㄴ 채로.
+? 일기 예보___ 따르면 주말에 눈이 온다고 해요. | 에 / 를 / 와 | مصدر الخبر: 에 따르면. | The source of the news: 에 따르면.
+? 민수 씨는 다리를 다쳤어요. 혼자 산에 ___ 리가 없어요. | 갔을 / 간 / 가는 | قبل 리 نضع -(으)ㄹ: 갔을 리가 없다. | Before 리 we need -(으)ㄹ: 갔을 리가 없다.
+? 저는 이 팀의 팀장___ 책임을 다하겠습니다. | 으로서 / 로서 / 에게서 | بعد حرف ساكن: 으로서. | After a consonant: 으로서.
+? 제가 사무실에 전화를 ___ 아무도 받지 않았어요. | 했더니 / 하더니 / 하도록 | فعلت أنا ثم اكتشفت: -았/었더니. | I did it and found out: -았/었더니.
+# 어휘와 상황 시험 | اختبار الكلمات والمواقف | Words and situations test
+rule | اسأل نفسك: أين نحن؟ في مقابلة، أم في متجر، أم في مركز الشرطة؟ | Ask yourself where we are: at an interview, in a shop, at a police station?
+rule | انتبه لدرجة الأدب: مع المدير -아/어 주시면 감사하겠습니다، ومع الصديق -아/어 줘. | Mind how polite to be: -아/어 주시면 감사하겠습니다 to a boss, -아/어 줘 to a friend.
+- 열심히 하겠습니다. | سأبذل جهدي. | I'll do my best.
+- 주문한 것하고 달라요. | ليس ما طلبته. | It isn't what I ordered.
+- 부탁이 하나 있는데요. | لي طلب عندك. | I have a favour to ask.
+- 그 말도 맞지만…. | كلامك صحيح أيضًا لكن…. | You have a point, but ….
+> 저는 환경을 위해서 일회용품을 안 쓰려고 해요. | أحاول ألّا أستعمل ما يُرمى بعد مرة من أجل البيئة. | For the environment's sake I try not to use throwaway things.
+> 이 소설은 실화를 바탕으로 한 작품입니다. | هذه الرواية مأخوذة من قصة حقيقية. | This novel is based on a true story.
+? (면접) 제 ___은 약속을 잘 지키는 것입니다. | 장점 / 단점 / 연봉 | صفة جيدة نذكرها في المقابلة: 장점. | A good quality to name at an interview: 장점.
+? 위층 아이들이 밤늦게 뛰어요. ___ 때문에 잠을 못 자겠어요. | 층간 소음 / 교통 체증 / 미세 먼지 | ضجيج من الطابق الأعلى: 층간 소음. | Noise from the floor above: 층간 소음.
+? 산 지 이틀밖에 안 됐는데 고장 났어요. ___해 주세요. | 환불 / 저축 / 헌혈 | نريد استرداد المال: 환불. | We want our money back: 환불.
+? 인터넷 소식을 믿기 전에 먼저 ___를 확인해야 해요. | 출처 / 벽지 / 며느리 | من أين جاء الخبر؟ 출처. | Where does the news come from? 출처.
+? 부장님, 바쁘시겠지만 이 보고서를 검토해 ___. | 주시면 감사하겠습니다 / 줘 / 주면 좋지 | طلب مهذّب من المدير. | A polite request to a boss.
+? 보고서를 내일까지 내야 해요. ___이 얼마 안 남았어요. | 마감 / 휴식 / 반찬 | آخر موعد: 마감. | The last possible day: 마감.
+? – 잠이 잘 안 와요. – 자기 전에 휴대폰을 끄는 건 ___? | 어떨까요 / 뭘까요 / 누굴까요 | نقترح بلطف: -는 건 어떨까요? | A gentle suggestion: -는 건 어떨까요?
+? 외국에서 여권을 잃어버리면 대사관에서 ___을 받아야 해요. | 재발급 / 반품 / 할인 | جواز جديد بدل الضائع: 재발급. | A new passport for the lost one: 재발급.

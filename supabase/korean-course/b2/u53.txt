@@ -1,0 +1,214 @@
+@unit 53 | القوانين والحقوق | Laws and rights
+
+@words W1 | الحقوق والمواطنة | Rights and citizenship
+권리 | حق | right | 모든 아이는 배울 권리가 있어요. | لكل طفل الحق في التعلّم. | Every child has the right to learn. | 🧒
+국민 | مواطنو الدولة، الشعب | the people, citizens | 국민은 세금을 낼 의무가 있어요. | على المواطنين واجب دفع الضرائب. | Citizens have a duty to pay taxes. | 👪
+인권 | حقوق الإنسان | human rights | 유엔은 1948년에 세계 인권 선언을 채택했어요. | اعتمدت الأمم المتحدة الإعلان العالمي لحقوق الإنسان عام 1948. | The UN adopted the Universal Declaration of Human Rights in 1948. | 🕊️
+시민권 | جنسية، حق المواطنة | citizenship | 누나는 작년에 캐나다 시민권을 받았어요. | حصلت أختي على الجنسية الكندية العام الماضي. | My sister was given Canadian citizenship last year. | 🍁
+투표 | تصويت | vote, voting | 투표는 저녁 여섯 시까지 할 수 있어요. | يمكن التصويت حتى السادسة مساءً. | Voting is open until six in the evening. | 🗳️
+평등 | مساواة | equality | 법 앞의 평등은 중요한 원칙이에요. | المساواة أمام القانون مبدأ مهم. | Equality before the law is an important principle. | ⚖️
+헌법 | الدستور | constitution | 헌법은 한 나라의 가장 중요한 법이에요. | الدستور أهم قانون في البلد. | The constitution is a country's most important law. | 📜
+표현의 자유 | حرية التعبير | freedom of expression | 표현의 자유에는 책임도 따라요. | مع حرية التعبير تأتي المسؤولية. | With freedom of expression comes responsibility. | 🗯️
+사생활 | الحياة الخاصة، الخصوصية | private life, privacy | 유명한 사람에게도 사생활이 있어요. | للمشاهير أيضًا حياتهم الخاصة. | Famous people have a private life too. | 🔐
+법률 상담 | استشارة قانونية | legal advice | 시청에서 무료 법률 상담을 받았어요. | تلقيت استشارة قانونية مجانية في البلدية. | I got free legal advice at the city hall. | 👩‍⚖️
+보장해요 | يضمن، يكفل (보장하다) | guarantee (보장하다) | 법은 모든 직원의 휴식 시간을 보장해요. | يكفل القانون وقت راحة لكل موظف. | The law guarantees every employee time to rest. | 🛡️
+침해해요 | ينتهك حقًا (침해하다) | violate, infringe on (침해하다) | 남의 편지를 읽는 것은 사생활을 침해해요. | قراءة رسائل الآخرين تنتهك خصوصيتهم. | Reading other people's letters violates their privacy. | 🚷
+* {투표}는 권리이면서 의무라고 생각해요. | أرى أن التصويت حق وواجب معًا. | I think that voting is both a right and a duty.
+* 학교에서 {인권}에 대한 수업을 들었어요. | حضرت في المدرسة درسًا عن حقوق الإنسان. | At school I had a class on human rights.
+* 여자와 남자의 {평등}을 위해 많은 사람이 노력했어요. | سعى كثيرون من أجل المساواة بين المرأة والرجل. | Many people have worked for equality between women and men.
+* 이 법은 아이들의 안전을 {보장하기} 위해서 만들어졌어요. | وُضع هذا القانون ليضمن سلامة الأطفال. | This law was made to guarantee children's safety.
+* 외국인도 한국에서 일하면 {세금}을 내야 해요. | على الأجنبي أيضًا أن يدفع الضريبة إذا عمل في كوريا. | Foreigners who work in Korea have to pay tax too.
+* 다른 사람의 권리를 {침해하면} 안 돼요. | لا يجوز أن ننتهك حقوق غيرنا. | You must not violate other people's rights.
+
+@lesson S1 | 권리 지키기 | ندافع عن حقوقنا | Standing up for your rights
+intro | صاحب العمل لم يدفع، أو صاحب البيت يرفض إعادة التأمين. نتعلّم كيف نذكّر بالاتفاق بهدوء، وأين نطلب المساعدة. | An employer hasn't paid, or a landlord won't return the deposit. We learn to point calmly to the agreement, and where to ask for help.
+sum | نذكر العقد: 계약서에 그렇게 되어 있습니다. ونطلب بحزم: 이번 주까지 처리해 주십시오. | Point to the contract: 계약서에 그렇게 되어 있습니다. Ask firmly: 이번 주까지 처리해 주십시오.
+# 계약서에 그렇게 되어 있습니다 | هكذا مكتوب في العقد | That is what the contract says
+rule | نستند إلى ورقة لا إلى الغضب: 계약서에 그렇게 되어 있습니다. | Rest on paper, not on anger: 계약서에 그렇게 되어 있습니다.
+rule | -기로 되어 있다 = المتفق عليه أن: 25일에 받기로 되어 있습니다. | -기로 되어 있다 = it is agreed that: 25일에 받기로 되어 있습니다.
+rule | ونصف المشكلة بلا اتهام: 아직 월급이 안 들어왔습니다. | State the problem without accusing: 아직 월급이 안 들어왔습니다.
+- 계약서에 그렇게 되어 있습니다. | هكذا مكتوب في العقد. | That is what the contract says.
+- 25일에 받기로 되어 있습니다. | المتفق عليه أن أقبض يوم ٢٥. | I am due to be paid on the 25th.
+- 아직 월급이 안 들어왔습니다. | لم يصل راتبي بعد. | My wages haven't come in yet.
+- 확인 부탁드립니다. | أرجو التأكد من ذلك. | Please check this.
+- 이유를 알고 싶습니다. | أود أن أعرف السبب. | I would like to know the reason.
+> 보증금은 이사하는 날 돌려받기로 되어 있습니다. | المتفق عليه أن أستعيد التأمين يوم الانتقال. | The deposit is to be returned on the day I move out.
+> 계약서에는 토요일에 쉰다고 되어 있습니다. | العقد يقول إن السبت عطلة. | The contract says that Saturdays are off.
+? 월급은 25일에 ___ 되어 있습니다. 그런데 오늘이 30일입니다. | 받기로 / 받을까 / 받아서 | المتفق عليه: -기로 되어 있다. | What was agreed: -기로 되어 있다.
+? 제 말이 아니라 계약서에 그렇게 ___ 있습니다. | 되어 / 하고 / 가서 | «هكذا مكتوب»: 되어 있다. | “It says so”: 되어 있다.
+? 지난달 월급이 아직 안 ___. 확인 부탁드립니다. | 들어왔습니다 / 떠났습니다 / 일어났습니다 | المال يدخل إلى حسابي: 들어오다. | Money comes into my account: 들어오다.
+? 근무 시간은 하루 여덟 시간___ 되어 있습니다. | 으로 / 에서 / 을 | اسم + (으)로 되어 있다. | Noun + (으)로 되어 있다.
+? 왜 돈이 적게 들어왔는지 ___를 알고 싶습니다. | 이유 / 의무 / 투표 | نسأل عن السبب: 이유. | Asking for the reason: 이유.
+? 번거로우시겠지만 한번 확인 ___드립니다. | 부탁 / 약속 / 반박 | طلب رسمي: 부탁드립니다. | A formal request: 부탁드립니다.
+# 이번 주까지 처리해 주십시오 | أرجو إنهاء الأمر هذا الأسبوع | Please settle it this week
+rule | نحدّد موعدًا: 이번 주 금요일까지 처리해 주십시오. | Set a date: 이번 주 금요일까지 처리해 주십시오.
+rule | نذكر الخطوة التالية بهدوء: 그렇지 않으면 상담 기관에 문의하겠습니다. | Name the next step calmly: 그렇지 않으면 상담 기관에 문의하겠습니다.
+rule | الأفضل أن يبقى الكلام مكتوبًا: 문자나 메일로 남겨 주세요. | Better to have it in writing: 문자나 메일로 남겨 주세요.
+- 금요일까지 처리해 주십시오. | أرجو إنهاء الأمر حتى يوم الجمعة. | Please settle it by Friday.
+- 문자로 남겨 주세요. | اترك ذلك مكتوبًا في رسالة من فضلك. | Please put it in a text message.
+- 상담을 받고 싶습니다. | أريد أن أطلب استشارة. | I would like to get advice.
+- 통역이 필요합니다. | أحتاج إلى مترجم. | I need an interpreter.
+- 제 권리를 알고 싶어요. | أريد أن أعرف حقوقي. | I want to know my rights.
+> 약속하신 내용을 메일로 보내 주십시오. | أرجو أن ترسل ما وعدت به بالبريد الإلكتروني. | Please send me what you promised by email.
+> 아랍어 통역이 있는 상담을 받고 싶습니다. | أريد استشارة مع مترجم إلى العربية. | I would like advice with an Arabic interpreter.
+? 이번 주 금요일___ 돈을 보내 주십시오. | 까지 / 에서 / 부터 | موعد أخير: 까지. | A deadline: 까지.
+? 돈을 보내 주십시오. ___ 상담 기관에 문의하겠습니다. | 그렇지 않으면 / 그 덕분에 / 예를 들어 | «وإلا»: 그렇지 않으면. | “Otherwise”: 그렇지 않으면.
+? 나중에 볼 수 있게 약속을 문자로 ___ 주세요. | 남겨 / 지워 / 숨겨 | نحتفظ بالكلام مكتوبًا: 문자로 남기다. | To keep it in writing: 문자로 남기다.
+? 제 한국어가 부족해서 ___이 필요합니다. | 통역 / 투표 / 평등 | لغتي لا تكفي: أحتاج إلى مترجم. | My Korean isn't enough: an interpreter.
+? 혼자 해결하기 어려우면 무료 상담을 ___ 보세요. | 받아 / 줘 / 내 | نتلقى استشارة: 상담을 받다. | To get advice: 상담을 받다.
+? 어려운 말이 많습니다. 쉽게 설명해 ___. | 주십시오 / 드리십시오 / 받으십시오 | نطلب خدمة لنا: -아 주십시오. | Asking something for ourselves: -아 주십시오.
+
+@words W2 | القواعد والخلافات | Rules and conflicts
+규칙 | قاعدة، نظام | rule | 기숙사 규칙은 벽에 붙어 있어요. | قواعد السكن معلّقة على الجدار. | The dormitory rules are up on the wall. | 📏
+벌점 | نقاط عقوبة تُحسب على المخالف | penalty points | 신호를 안 지키면 벌점을 받아요. | من لا يلتزم بالإشارة ينال نقاط عقوبة. | You get penalty points if you ignore the lights. | 🧮
+경고 | تحذير، إنذار | warning | 심판이 그 선수에게 경고를 줬어요. | وجّه الحكم إنذارًا إلى ذلك اللاعب. | The referee gave the player a warning. | 🟨
+무단 횡단 | عبور الشارع من مكان ممنوع | jaywalking | 무단 횡단은 정말 위험해요. | عبور الشارع من غير الممر خطير جدًا. | Jaywalking is really dangerous. | 🚸
+단속 | حملة ضبط المخالفات | crackdown, enforcement | 오늘 밤 고속도로에서 속도 단속이 있어요. | هناك مراقبة للسرعة على الطريق السريع هذه الليلة. | There are speed checks on the motorway tonight. | 🚓
+분쟁 | نزاع | dispute (legal) | 두 회사의 분쟁이 삼 년 만에 끝났어요. | انتهى النزاع بين الشركتين بعد ثلاث سنوات. | The dispute between the two companies ended after three years. | 🥊
+소송 | دعوى قضائية | lawsuit | 소송에는 시간과 돈이 많이 들어요. | الدعوى القضائية تكلّف وقتًا ومالًا كثيرًا. | A lawsuit takes a lot of time and money. | 🏛️
+금지해요 | يمنع (금지하다) | forbid (금지하다) | 박물관은 작품 앞에서 사진 촬영을 금지해요. | يمنع المتحف التصوير أمام الأعمال. | The museum forbids taking photos in front of the works. | 🚫
+허용해요 | يسمح بـ (허용하다) | allow (허용하다) | 이 공원은 자전거 이용을 허용해요. | تسمح هذه الحديقة باستعمال الدراجات. | This park allows the use of bicycles. | 🚲
+위반해요 | يخالف القانون (위반하다) | break, violate (a rule) (위반하다) | 급한 운전자들이 가끔 신호를 위반해요. | يخالف السائقون المستعجلون الإشارة أحيانًا. | Drivers in a hurry sometimes run a red light. | 🚦
+처벌해요 | يعاقب (처벌하다) | punish (처벌하다) | 법은 위험한 운전을 강하게 처벌해요. | يعاقب القانون بشدة على القيادة الخطرة. | The law punishes dangerous driving severely. | 🔨
+공정해요 | عادل، نزيه (공정하다) | be fair (공정하다) | 이 경기의 심판은 아주 공정해요. | حكم هذه المباراة نزيه جدًا. | The referee of this match is very fair. | 🏅
+* 도서관에서는 음식을 먹는 것을 {금지하고} 있어요. | الأكل ممنوع في المكتبة. | Eating is not allowed in the library.
+* 새로 만든 {규칙}이 너무 복잡해요. | القاعدة الجديدة معقّدة جدًا. | The newly made rule is too complicated.
+* {경고}를 두 번 받으면 경기에서 나가야 해요. | من ينال إنذارين يخرج من المباراة. | With two warnings a player has to leave the match.
+* 교통 법규를 {위반해서} 편지를 받았어요. | خالفت قانون السير فوصلتني رسالة. | I broke a traffic law and got a letter.
+* 이웃 사이의 {분쟁}은 대화로 푸는 것이 좋아요. | الأفضل أن يُحلّ النزاع بين الجيران بالحوار. | Disputes between neighbours are best settled by talking.
+* 모두에게 {공정한} 기회를 줘야 해요. | يجب أن نعطي الجميع فرصة عادلة. | Everyone must be given a fair chance.
+
+@lesson G1 | -는 한·-(으)ㄴ 이상 | «ما دام» و«بما أنه حدث» | “As long as”, “now that”
+intro | في القوانين والوعود شروط أقوى من «إذا». نتعلّم «ما دام»، و«ما لم»، و«بما أنه قد حدث فلا بد». | Laws and promises have conditions stronger than “if”. We learn “as long as”, “unless”, and “now that it is so, one must”.
+sum | ما دام: 내가 있는 한. ما لم: 허락하지 않는 한. بما أنه حدث: 약속한 이상 지켜야 한다. | As long as: 내가 있는 한. Unless: 허락하지 않는 한. Now that: 약속한 이상 지켜야 한다.
+# -는 한, -지 않는 한 | ما دام، ما لم | As long as, unless
+rule | فعل + 는 한 = ما دام هذا الشرط قائمًا: 법이 있는 한 우리는 안전하다. | Verb + 는 한 = as long as this holds: 법이 있는 한 우리는 안전하다.
+rule | -지 않는 한 = ما لم: 비가 오지 않는 한 경기는 열린다. | -지 않는 한 = unless: 비가 오지 않는 한 경기는 열린다.
+rule | هنا 한 تعني الحدّ، وقبلها فراغ دائمًا: 가능한 한 빨리 = بأسرع ما يمكن. | 한 means “limit” here, with a space before it: 가능한 한 빨리 = as soon as possible.
+- 내가 아는 한 | حسب علمي | as far as I know
+- 가능한 한 빨리 | بأسرع ما يمكن | as soon as possible
+- 특별한 일이 없는 한 | ما لم يطرأ شيء | unless something comes up
+- 포기하지 않는 한 기회는 있다. | ما دمت لا تستسلم فالفرصة قائمة. | As long as you don't give up, there's a chance.
+> 규칙을 지키는 한 누구나 들어올 수 있어요. | يمكن لأي شخص أن يدخل ما دام يلتزم بالقواعد. | Anyone may come in as long as they keep the rules.
+> 비가 오지 않는 한 경기는 열릴 거예요. | ستقام المباراة ما لم تمطر. | The match will take place unless it rains.
+? 제가 여기 ___ 한 걱정하지 않으셔도 됩니다. | 있는 / 있은 / 있을 | ما دمت هنا: -는 한. | As long as I am here: -는 한.
+? 집주인이 허락하___ 한 벽을 칠할 수 없어요. | 지 않는 / 는 / 지 말고 | «ما لم يسمح»: -지 않는 한. | “Unless he allows it”: -지 않는 한.
+? 가능___ 빨리 답장해 주세요. 급한 일입니다. | 한 한 / 하는 한 / 한은 | عبارة ثابتة: 가능한 한. | A set phrase: 가능한 한.
+? 특별한 일이 없는 한 저는 내일 회의에 ___. | 참석할 거예요 / 못 가요 / 안 갈 거예요 | لا مانع عندي، إذن سأحضر. | Nothing stands in the way, so I'll attend.
+? 노력을 ___ 한 꿈은 사라지지 않는다. | 계속하는 / 그만두는 / 싫어하는 | ما دام الجهد مستمرًا بقي الحلم. | As long as the effort goes on, so does the dream.
+? 표가 ___ 한 공연장에 들어갈 수 없습니다. | 없는 / 있는 / 많은 | لا دخول بلا تذكرة: 없는 한. | No ticket, no entry: 없는 한.
+# -(으)ㄴ 이상 | بما أن الأمر صار كذلك | Now that, given that
+rule | فعل ماضٍ + (으)ㄴ 이상، ثم واجب أو عزم: 약속한 이상 꼭 지켜야 한다. | Past verb + (으)ㄴ 이상, then a duty or a resolve: 약속한 이상 꼭 지켜야 한다.
+rule | للحاضر -는 이상، ومع الاسم 인 이상: 학생인 이상 공부해야 한다. | For the present -는 이상, with a noun 인 이상: 학생인 이상 공부해야 한다.
+rule | بعدها كثيرًا: -아야 한다، -(으)ㄹ 수밖에 없다، -겠다. | It is often followed by -아야 한다, -(으)ㄹ 수밖에 없다 or -겠다.
+- 약속한 이상 지켜야 해요. | وعدنا، فلا بد أن نفي. | Having promised, we must keep our word.
+- 이렇게 된 이상 | ما دام الأمر صار هكذا | now that things have come to this
+- 시작한 이상 끝까지 하겠어요. | بما أنني بدأت فسأكمل حتى النهاية. | Now that I've begun, I'll go on to the end.
+- 어른인 이상 책임이 있다. | ما دمنا راشدين فعلينا مسؤولية. | Being adults, we have a responsibility.
+> 서명을 한 이상 계약을 지켜야 합니다. | بما أنك وقّعت، عليك أن تلتزم بالعقد. | Now that you have signed, you must keep the contract.
+> 사실을 안 이상 가만히 있을 수 없어요. | بعد أن عرفت الحقيقة لا يمكنني أن أسكت. | Now that I know the truth, I can't just sit still.
+? 유학을 오기로 결심___ 이상 열심히 할 거예요. | 한 / 할 / 해 | فعل حدث: -(으)ㄴ 이상. | It has happened: -(으)ㄴ 이상.
+? 같이 하기로 약속한 이상 끝까지 ___. | 해야 해요 / 안 해도 돼요 / 잊어버려요 | بعد 이상 واجب: -아야 하다. | After 이상 comes a duty: -아야 하다.
+? 선수___ 이상 규칙을 지키는 것은 당연해요. | 인 / 한 / 는 | اسم + 인 이상. | Noun + 인 이상.
+? 약속___ 이상 취소하기가 어려워요. 모두 기다리고 있어요. | 한 / 이 / 을 | 약속한 이상 = بما أننا وعدنا. | 약속한 이상 = having promised.
+? 소송을 시작한 ___ 이제 돌아갈 수 없습니다. | 이상 / 뿐 / 만큼 | «بما أنه بدأ»: 시작한 이상. | “Now that it has begun”: 시작한 이상.
+? 월급을 ___ 이상 책임을 다해야 합니다. | 받는 / 받고 / 받다 | حاضر مستمر: -는 이상. | It goes on now: -는 이상.
+
+@lesson G2 | -더라도·을/를 막론하고 | «حتى لو» و«بغضّ النظر عن» | “Even if”, “regardless of”
+intro | القانون واحد للجميع، صغيرًا كان المرء أو كبيرًا. نتعلّم كيف نقول «حتى لو كان الأمر كذلك» و«أيًا كان». | The law is the same for everyone, old or young. We learn to say “even if it is so” and “no matter who or what”.
+sum | حتى لو: 힘들더라도 포기하지 마세요. وبغضّ النظر: 나이를 막론하고 누구나 할 수 있다. | Even if: 힘들더라도 포기하지 마세요. Regardless of: 나이를 막론하고 누구나 할 수 있다.
+# -더라도 | حتى لو | Even if
+rule | فعل أو صفة + 더라도 = حتى لو حدث هذا فالنتيجة لا تتغيّر. | Verb or adjective + 더라도 = even if so, the result stays the same.
+rule | مع الاسم (이)더라도: 외국인이더라도 신청할 수 있다. | With a noun (이)더라도: 외국인이더라도 신청할 수 있다.
+rule | هي أقوى من -아/어도، وكثيرًا ما نبدأ بـ 만약 أو 비록: 비록 작더라도. | Stronger than -아/어도, often opened by 만약 or 비록: 비록 작더라도.
+- 힘들더라도 포기하지 마세요. | لا تستسلم حتى لو تعبت. | Don't give up even if it's hard.
+- 늦더라도 꼭 갈게요. | سآتي حتمًا ولو متأخرًا. | I'll come for sure, even if I'm late.
+- 비록 작은 돈이더라도 | حتى لو كان مبلغًا صغيرًا | even if it is a small sum
+- 무슨 일이 있더라도 | مهما حدث | whatever happens
+> 바쁘더라도 아침은 꼭 드세요. | تناول فطورك حتى لو كنت مشغولًا. | Be sure to eat breakfast even if you're busy.
+> 혼자 하더라도 저는 이 일을 끝내겠습니다. | سأنهي هذا العمل حتى لو قمت به وحدي. | I will finish this work even if I do it alone.
+? 비가 ___ 우리는 출발할 거예요. 비옷을 준비했어요. | 오더라도 / 온 덕분에 / 오느라고 | «حتى لو أمطرت»: -더라도. | “Even if it rains”: -더라도.
+? 학생___ 이 규칙을 지켜야 합니다. 아무도 예외가 아닙니다. | 이더라도 / 더라면 / 이느라고 | اسم + (이)더라도. | Noun + (이)더라도.
+? 조금 비싸더라도 튼튼한 것을 ___. | 사는 게 좋아요 / 안 사요 / 버려요 | حتى لو كان غاليًا فالأفضل المتين. | Even if it costs more, the strong one is better.
+? 무슨 일이 ___ 약속 시간은 꼭 지켜 주세요. | 있더라도 / 있어서 / 있느라고 | «مهما حدث»: 무슨 일이 있더라도. | “Whatever happens”: 무슨 일이 있더라도.
+? 비록 이번에 지더라도 저는 ___ 거예요. | 실망하지 않을 / 실망할 / 포기할 | النتيجة لا تتغيّر رغم الخسارة. | The result stays the same in spite of losing.
+? 아무리 화가 ___ 그런 말을 하면 안 돼요. | 나더라도 / 났더니 / 나느라고 | مع 아무리: حتى لو. | With 아무리: even if.
+# 을/를 막론하고 | بغضّ النظر عن | Regardless of
+rule | اسم + 을/를 막론하고 = لا فرق في هذا: 나이를 막론하고. | Noun + 을/를 막론하고 = this makes no difference: 나이를 막론하고.
+rule | يأتي مع اسم فيه أنواع: 나이، 국적، 남녀، 이유. أو كلمة سؤال: 누구를 막론하고. | It takes a noun with many kinds (나이, 국적, 남녀, 이유) or a question word: 누구를 막론하고.
+rule | صيغة رسمية. وفي الكلام اليومي نقول 상관없이: 나이에 상관없이. | It is formal. In everyday speech we say 상관없이: 나이에 상관없이.
+- 나이를 막론하고 | بغضّ النظر عن العمر | regardless of age
+- 국적을 막론하고 | بغضّ النظر عن الجنسية | regardless of nationality
+- 이유를 막론하고 | أيًا كان السبب | whatever the reason
+- 날씨에 상관없이 | أيًا كان الطقس | whatever the weather
+> 이 노래는 나이를 막론하고 모두 좋아한다. | يحب الجميع هذه الأغنية بغضّ النظر عن العمر. | Everyone likes this song, whatever their age.
+> 이유를 막론하고 폭력은 안 됩니다. | العنف مرفوض أيًا كان السبب. | Violence is wrong, whatever the reason.
+? 국적을 ___ 누구나 도서관을 이용할 수 있습니다. | 막론하고 / 비롯해서 / 통해서 | «بغضّ النظر عن»: 을/를 막론하고. | “Regardless of”: 을/를 막론하고.
+? 이유___ 막론하고 지각은 지각입니다. | 를 / 에 / 와 | قبل 막론하고: 을/를. | Before 막론하고: 을/를.
+? 이 경기는 나이에 ___ 참가할 수 있어요. | 상관없이 / 막론하고 / 따르면 | بعد 에 نقول 상관없이. | After 에 we say 상관없이.
+? 남녀를 막론하고 ___ 신청할 수 있다. | 누구나 / 여자만 / 아무도 | لا فرق بين رجل وامرأة: 누구나. | No difference between men and women: 누구나.
+? 이 축제는 ___를 막론하고 즐길 수 있다. 아이도 어른도 온다. | 나이 / 날씨 / 장소 | أطفال وكبار، إذن العمر: 나이. | Children and grown-ups, so it is age: 나이.
+? 법은 ___를 막론하고 지켜야 한다. | 누구 / 누구나 / 아무나 | كلمة السؤال قبل 를 막론하고: 누구. | The question word before 를 막론하고: 누구.
+
+@lesson R1 | 읽기: 201호의 편지 | قراءة: رسالة من الشقة 201 | Reading: The letter from flat 201
+intro | خلاف صغير في بناية: ضجيج، ثم ورقة غاضبة، ثم اجتماع. كيف وصل الجيران إلى قاعدة يرضى بها الجميع؟ | A small dispute in a block of flats: noise, then an angry note, then a meeting. How did the neighbours reach a rule that everyone accepts?
+sum | لم تنهِ الغرامةُ الخلاف، بل القاعدة التي كتبها الجيران معًا. فالحقوق تُحفظ حين يسمع بعضنا بعضًا. | It wasn't a fine that ended the dispute but a rule the neighbours wrote together. Rights are kept when people listen to one another.
+# 피아노와 야간 근무 | بيانو ودوام ليلي | A piano and a night shift
+rule | في الخلاف هنا حقّان. انتبه: من يريد ماذا؟ ولماذا؟ | There are two rights in this dispute. Watch who wants what, and why.
+- 야간 근무 | دوام ليلي | night shift
+- 쪽지 | ورقة صغيرة، قصاصة | note
+- 연주하다 | يعزف | to play (an instrument)
+- 합의하다 | يتفق | to come to an agreement
+> 201호에 사는 칼리드 씨는 야간 근무를 한다. 낮에 자지 않는 한 밤에 일을 할 수 없다. | يعمل خالد من الشقة 201 ليلًا. وما لم ينم نهارًا فلن يستطيع العمل. | Khalid in flat 201 works nights. Unless he sleeps in the daytime, he can't do his job.
+> 그런데 301호 학생은 오후마다 피아노를 연습한다. 대학 입학시험이 두 달 남았기 때문이다. | لكن طالبة الشقة 301 تتدرّب على البيانو بعد ظهر كل يوم، فقد بقي شهران على امتحان الجامعة. | But the student in 301 practises the piano every afternoon. Her exam is in two months.
+> 어느 날 문에 쪽지가 붙었다. “이유를 막론하고 피아노를 금지합시다!” 학생은 울었다. | ذات يوم عُلّقت ورقة على الباب: «لنمنع البيانو أيًا كان السبب!». فبكت الطالبة. | One day there was a note: “Let's ban the piano, whatever the reason!” The student cried.
+> 칼리드 씨는 편지를 썼다. “쉴 권리도, 연습할 권리도 중요합니다. 만나서 이야기합시다.” | كتب خالد رسالة: «حق الراحة مهم، وحق التدرّب مهم أيضًا. لنلتقِ ونتحدث». | Khalid wrote: “The right to rest and the right to practise both matter. Let's talk.”
+> 주민들은 두 시간 만에 합의했다. 연주는 오후 4시부터 7시까지, 하루 두 시간을 넘지 않기로 했다. | اتفق السكان بعد ساعتين: العزف بين الرابعة والسابعة مساءً، ولا يزيد على ساعتين في اليوم. | In two hours they agreed: playing from 4 to 7 p.m., and no more than two hours a day.
+> “함께 만든 규칙인 이상 모두 지킬 겁니다.” 두 달 후 학생은 합격했고, 201호에 케이크를 가져왔다. | «ما دمنا وضعناها معًا فسنلتزم بها». بعد شهرين نجحت الطالبة وأحضرت كعكة إلى 201. | “We made this rule together, so we'll keep it.” She passed, and brought a cake to 201.
+? 칼리드 씨는 주로 ___에 일한다. | 밤 / 아침 / 오후 | في النص: 칼리드 씨는 야간 근무를 한다. | In the text: 칼리드 씨는 야간 근무를 한다.
+? 301호 학생이 피아노를 연습하는 이유는 ___ 때문이다. | 입학시험 / 공연 / 취미 | في النص: 대학 입학시험이 두 달 남았다. | In the text: 대학 입학시험이 두 달 남았다.
+? 문에 붙은 쪽지의 내용은 피아노를 ___는 것이었다. | 금지하자 / 사자 / 같이 치자 | في النص: 피아노를 금지합시다. | In the text: 피아노를 금지합시다.
+? 칼리드 씨는 편지에서 ___고 했다. | 만나서 이야기하자 / 학생이 이사해야 한다 / 벌금을 내야 한다 | في النص: 만나서 이야기합시다. | In the text: 만나서 이야기합시다.
+? 피아노는 하루에 ___까지 칠 수 있게 되었다. | 두 시간 / 네 시간 / 일곱 시간 | في النص: 하루 두 시간을 넘지 않기로 했다. | In the text: 하루 두 시간을 넘지 않기로 했다.
+? 두 달 후 학생은 ___. | 시험에 합격했다 / 다른 곳으로 이사했다 / 피아노를 그만뒀다 | في النص: 학생은 합격했다. | In the text: 학생은 합격했다.
+# 말의 뿌리: 법·권·금·등 | جذور الكلمات | Word roots
+rule | 권 = حق أو سلطة: 권리، 인권، 투표권. أما 권 في 여권 فمعناه «وثيقة». | 권 = right, power: 권리, 인권, 투표권. The 권 of 여권 is another one, “document”.
+rule | 금 هنا «يمنع»، لا «ذهب، مال» كما في 세금: 금지، 금연. | 금 is “forbid” here, not “gold, money” as in 세금: 금지, 금연.
+= 법 | قانون: 헌법، 법원 | law: 헌법, 법원
+= 권 | حق: 권리، 투표권 | right, power: 권리, 투표권
+= 금 | يمنع: 금지، 금연 | forbid: 금지, 금연
+= 등 | متساوٍ: 평등، 동등 | equal: 평등, 동등
+- 법원 | محكمة | court of law
+- 불법 | غير قانوني | illegal
+- 금연 | ممنوع التدخين، ترك التدخين | no smoking, giving up smoking
+- 투표권 | حق التصويت | the right to vote
+> 이 건물은 모든 층이 금연이에요. | التدخين ممنوع في كل طوابق هذا المبنى. | All floors of this building are non-smoking.
+> 법원은 시청 바로 옆에 있어요. | المحكمة بجانب البلدية مباشرة. | The court is right next to the city hall.
+? 여기는 ___ 구역이니까 담배를 피우면 안 됩니다. | 금연 / 법원 / 평등 | منطقة بلا تدخين: 금연 구역. | A no-smoking area: 금연 구역.
+? 한국에서는 만 18세부터 ___이 있어요. | 투표권 / 불법 / 금연 | حق التصويت: 투표권. | The right to vote: 투표권.
+? 변호사와 함께 ___에 갔어요. | 법원 / 평등 / 불법 | مكان القضاء: 법원. | The place where cases are heard: 법원.
+? 허락 없이 영화를 내려받는 것은 ___이에요. | 불법 / 법원 / 평등 | مخالف للقانون: 불법. | Against the law: 불법.
+? “인권”의 “권”과 뜻이 같은 것은 “___”의 “권”이에요. | 투표권 / 여권 / 탑승권 | في 여권 و 탑승권 معنى 권 وثيقة. | In 여권 and 탑승권 the 권 is a document.
+? “금지”의 “금”은 ___는 뜻이에요. | 못 하게 한다 / 돈을 낸다 / 똑같다 | 금 هنا = يمنع. | 금 here = forbid.
+
+@lesson Q1 | 53과 복습 | مراجعة الوحدة 53 | Review: unit 53
+intro | مراجعة كلمات الحقوق والقواعد، والمطالبة بهدوء، وصيغ «ما دام» و«بما أنه حدث» و«حتى لو» و«بغضّ النظر». | Review of the words for rights and rules, of calm demands, and of “as long as”, “now that”, “even if” and “regardless of”.
+sum | راجعنا الوحدة 53. التالي: العلم والفضول، والكون، وكيف نشرح مبدأ علميًا. | Unit 53 reviewed. Next: science and curiosity, the universe, and explaining how something works.
+words
+# 권리와 의무 | حقوق وواجبات | Rights and duties
+rule | -는 한 شرط قائم، و -(으)ㄴ 이상 أمر حدث فلا بد من نتيجته. | -는 한 is a condition that holds; -(으)ㄴ 이상 is a fact that binds us.
+rule | -더라도 حتى لو، و 을/를 막론하고 لا فرق. | -더라도 is “even if”; 을/를 막론하고 means it makes no difference.
+- 계약서에 그렇게 되어 있습니다. | هكذا مكتوب في العقد. | That is what the contract says.
+- 가능한 한 빨리 | بأسرع ما يمكن | as soon as possible
+- 무슨 일이 있더라도 | مهما حدث | whatever happens
+- 금요일까지 처리해 주십시오. | أرجو إنهاء الأمر حتى يوم الجمعة. | Please settle it by Friday.
+> 법을 지키는 한 아무 문제가 없어요. | لا مشكلة ما دمت تلتزم بالقانون. | There is no problem as long as you keep the law.
+> 어렵더라도 자기 권리는 지켜야 합니다. | يجب أن تحمي حقك حتى لو كان ذلك صعبًا. | You have to protect your rights even if it's hard.
+? 부모님이 허락하지 ___ 한 여행을 갈 수 없어요. | 않는 / 말고 / 못해 | «ما لم»: -지 않는 한. | “Unless”: -지 않는 한.
+? 회장으로 뽑힌 ___ 최선을 다하겠습니다. | 이상 / 뿐 / 탓에 | أمر حدث ثم عزم: -(으)ㄴ 이상. | A fact, then a resolve: -(으)ㄴ 이상.
+? 시간이 걸리___ 정확하게 해 주세요. | 더라도 / 느라고 / 자마자 | «حتى لو»: -더라도. | “Even if”: -더라도.
+? 이 규칙은 나이를 ___ 모두에게 똑같습니다. | 막론하고 / 위해서 / 대신해서 | «بغضّ النظر عن»: 을/를 막론하고. | “Regardless of”: 을/를 막론하고.
+? 신호를 위반해서 ___을 받았어요. 더 조심해야겠어요. | 벌점 / 분쟁 / 평등 | عقوبة تُحسب على السائق: 벌점. | A penalty for a driver: 벌점.
+? 국민은 세금을 낼 ___가 있어요. | 의무 / 경고 / 투표 | دفع الضريبة واجب: 의무. | Paying tax is a duty: 의무.
+? 수영장에서는 음식을 ___ 있어요. 가방에 넣어 두세요. | 금지하고 / 허용하고 / 보장하고 | ضع الطعام في الحقيبة، فهو ممنوع. | Put the food away: it is forbidden.
+? 심판이 한 팀만 도와줬어요. 그 경기는 ___ 않았어요. | 공정하지 / 급하지 / 비싸지 | مساعدة فريق واحد ليست عدلًا: 공정하지 않다. | Helping one team isn't fair: 공정하지 않다.

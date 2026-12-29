@@ -9,7 +9,7 @@
 집주인 | صاحب البيت المؤجَّر | landlord, landlady | 집주인은 1층에 살아요. | صاحب البيت يسكن في الطابق الأرضي. | The landlord lives on the ground floor. | 🔑
 원룸 | شقة من غرفة واحدة | one-room flat, studio | 저는 학교 앞 원룸에 살아요. | أسكن في شقة صغيرة أمام الجامعة. | I live in a studio in front of the university. | 🛏️
 옥상 | سطح المبنى | rooftop | 옥상에서 한강이 보여요. | يظهر نهر الهان من السطح. | You can see the Han River from the rooftop. | 🌇
-구해요 | يبحث عن شيء ليحصل عليه (구하다) | look for, find (구하다) | 저는 지하철역 근처에 방을 구해요. | أبحث عن غرفة قرب محطة المترو. | I'm looking for a room near the subway station. | 🔎
+구해요 | يبحث عن شيء ليحصل عليه (구하다) | look for, find (구하다) | 저는 지하철역 근처에서 방을 구해요. | أبحث عن غرفة قرب محطة المترو. | I'm looking for a room near the subway station. | 🔎
 이사해요 | ينتقل إلى بيت جديد (이사하다) | move house (이사하다) | 우리는 다음 주에 이사해요. | ننتقل إلى بيت جديد الأسبوع القادم. | We're moving next week. | 🚚
 이삿짐 | أغراض الانتقال | things to move, household goods | 이삿짐이 아주 많아요. | أغراض الانتقال كثيرة جدًا. | There is a lot to move. | 📦
 옮겨요 | ينقل من مكان إلى آخر (옮기다) | move, carry over (옮기다) | 친구하고 침대를 옮겨요. | أنقل السرير مع صديقي. | I'm moving the bed with a friend. | 🛋️
@@ -71,7 +71,7 @@ rule | إذا أعجبنا المكان: 마음에 들어요. وإذا لم يع
 불편해요 | غير مريح (불편하다) | be inconvenient, uncomfortable (불편하다) | 엘리베이터가 없어서 불편해요. | الأمر غير مريح لأنه لا مصعد. | It's inconvenient because there is no lift. | 😕
 안전해요 | آمن (안전하다) | be safe (안전하다) | 우리 동네는 밤에도 안전해요. | حيّنا آمن حتى في الليل. | Our neighbourhood is safe even at night. | 🛡️
 빌려줘요 | يُعير (빌려주다) | lend (빌려주다) | 이웃이 가끔 의자를 빌려줘요. | يُعيرني جاري الكراسي أحيانًا. | My neighbour sometimes lends me chairs. | 🪑
-* 옆집 {이웃}한테 과일을 드렸어요. | أعطيت جارتي بعض الفاكهة. | I gave my next-door neighbour some fruit.
+* 옆집 {이웃}한테 과일을 줬어요. | أعطيت جارتي بعض الفاكهة. | I gave my next-door neighbour some fruit.
 * {초인종}이 고장 났으니까 문을 두드리세요. | الجرس معطّل، فاطرق الباب. | The bell is broken, so please knock.
 * 위층이 너무 {시끄러워서} 못 잤어요. | لم أنم لأن الطابق العلوي صاخب جدًا. | Upstairs was so noisy that I couldn't sleep.
 * 지하철역이 가까워서 아주 {편리해요}. | المكان مريح لأن محطة المترو قريبة. | It's very convenient because the subway station is near.
@@ -189,7 +189,7 @@ rule | نجد 소 في آخر أسماء أماكن كثيرة: 세탁소، 사�
 > 서울에는 고층 건물이 많아요. | في سيول مبانٍ عالية كثيرة. | There are many high-rise buildings in Seoul.
 ? 택배를 받을 ___를 여기에 써 주세요. | 주소 / 가구 / 이름표 | يصل الطرد إلى عنوان: 주소. | A parcel goes to an address: 주소.
 ? – 약속 ___가 어디예요? – 역 앞 카페예요. | 장소 / 시간 / 가족 | السؤال عن المكان: 장소. | The question is about the place: 장소.
-? 30층이 넘어요. 아주 높은 ___ 건물이에요. | 고층 / 1층 / 낮은 | عدد كبير من الطوابق: 고층. | Many floors: 고층.
+? 이 호텔은 30층이 넘는 ___ 건물이에요. | 고층 / 1층 / 낮은 | عدد كبير من الطوابق: 고층. | Many floors: 고층.
 ? 책상과 침대는 ___예요. | 가구 / 가족 / 장소 | الأثاث: 가구. | Furniture: 가구.
 ? “세탁소, 장소”의 “소”는 ___의 뜻이에요. | 곳 / 물 / 옷 | 소 = مكان. | 소 = place.
 ? 이 아파트에 사는 사람들은 이 아파트의 ___이에요. | 주민 / 주말 / 주인공 | 주 = سكن: 주민 = ساكن. | 주 = living: 주민 = resident.

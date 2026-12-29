@@ -52,11 +52,11 @@ rule | نحذّر بـ 조심하세요: 미끄러우니까 조심하세요 (ال
 > 비가 와서 바위가 아주 미끄러워요. | الصخور زلقة جدًا بسبب المطر. | The rocks are very slippery because of the rain.
 > 우리는 숲에서 길을 잃었어요. | تهنا في الغابة. | We got lost in the forest.
 ? “출입 금지.” 여기에 ___ 안 돼요. | 들어가면 / 나가면서 / 들어가러 | ممنوع الدخول: 들어가면 안 돼요. | No entry: 들어가면 안 돼요.
-? 길을 ___. 여기가 어디예요? | 잃었어요 / 잊었어요 / 있었어요 | ضلّ الطريق: 길을 잃다. | To get lost: 길을 잃다.
+? 길을 ___. 여기가 어디예요? | 잃었어요 / 입었어요 / 있었어요 | ضلّ الطريق: 길을 잃다. | To get lost: 길을 잃다.
 ? 눈이 와서 길이 ___. 천천히 걸으세요. | 미끄러워요 / 맛있어요 / 가벼워요 | الثلج يجعل الطريق زلقًا. | Snow makes the path slippery.
 ? 꽃을 ___ 마세요. 눈으로만 보세요. | 꺾지 / 꺾고 / 꺾어 | النهي: -지 마세요. | “Don't”: -지 마세요.
 ? 해가 ___ 전에 내려가야 해요. 밤에는 위험해요. | 지기 / 진 / 지는 | قبل 전에 صيغة -기. | Before 전에 the -기 form.
-? 이 길___ 가면 폭포가 나와요. | 로 / 을 / 하고 | نسلك طريقًا بـ -(으)로. | Taking a path: -(으)로.
+? 이 길___ 가면 폭포가 나와요. | 로 / 이 / 하고 | نسلك طريقًا بـ -(으)로. | Taking a path: -(으)로.
 
 @words W2 | التخييم وحماية الطبيعة | Camping and caring for nature
 캠핑 | تخييم | camping | 주말에 가족하고 캠핑을 갔어요. | ذهبت للتخييم مع عائلتي في نهاية الأسبوع. | I went camping with my family at the weekend. | 🏕️
@@ -74,7 +74,7 @@ rule | نحذّر بـ 조심하세요: 미끄러우니까 조심하세요 (ال
 * 바람이 불어서 {텐트}를 치기 어려웠어요. | كان نصب الخيمة صعبًا بسبب الريح. | It was hard to put up the tent because of the wind.
 * 플라스틱 컵 같은 {일회용품}을 쓰지 마세요. | لا تستعمل أدوات تُرمى مثل أكواب البلاستيك. | Don't use disposables such as plastic cups.
 * 자연을 {보호하는} 일은 아주 중요해요. | حماية الطبيعة أمر مهم جدًا. | Protecting nature is very important.
-* {손전등}이 없어서 휴대폰을 켰어요. | لم يكن معي مصباح فأضأت هاتفي. | I had no torch, so I switched on my phone.
+* {손전등}이 없어서 휴대폰 불을 켰어요. | لم يكن معي مصباح فأشعلت ضوء هاتفي. | I had no torch, so I switched on my phone light.
 * 물을 쓰는 시간을 {줄입시다}. | لنقلّل وقت استعمال الماء. | Let's cut down the time we use water.
 * {모닥불}에 감자를 구워 먹었어요. | شوينا البطاطا على نار المخيّم وأكلناها. | We baked potatoes in the campfire and ate them.
 
@@ -100,7 +100,7 @@ rule | الصفة في الحاضر -(으)ㄴ: 큰 것 같아요، 추운 것 �
 # 비가 오나 봐요 | يبدو أنها تمطر | It must be raining
 rule | -나 봐요 = أستنتج من دليل أراه: 사람들이 우산을 썼어요. 비가 오나 봐요. | -나 봐요 = I conclude it from a sign I see: 사람들이 우산을 썼어요. 비가 오나 봐요.
 rule | للفعل -나 봐요 وللصفة -(으)ㄴ가 봐요: 자나 봐요، 바쁜가 봐요. وفي الماضي -았나 봐요. | Verbs take -나 봐요, adjectives -(으)ㄴ가 봐요: 자나 봐요, 바쁜가 봐요. Past: -았나 봐요.
-rule | مع الاسم 인가 봐요: 학생인가 봐요. ولا نقولها عن أنفسنا لأننا نعرف حالنا. | With a noun 인가 봐요: 학생인가 봐요. Not about ourselves: we know how we feel.
+rule | مع الاسم 인가 봐요: 학생인가 봐요. ولا نقولها عادة عن أنفسنا لأننا نعرف حالنا. | With a noun 인가 봐요: 학생인가 봐요. Not usually about ourselves: we know how we feel.
 - 비가 오나 봐요. | يبدو أنها تمطر. | It must be raining.
 - 많이 피곤한가 봐요. | يبدو أنه متعب جدًا. | He must be very tired.
 - 벌써 갔나 봐요. | يبدو أنه ذهب. | He must have left already.
@@ -160,13 +160,13 @@ rule | لاحظ 도착하자마자 و 본 것 같아요 و 열었나 봐요 في
 - 손녀 | حفيدة | granddaughter
 - 벽 | جدار | wall
 > 셀마하고 지은 씨는 강릉에 도착하자마자 시장에 갔어요. | ذهبت سلمى وجيئون إلى السوق فور وصولهما إلى غانغنونغ. | As soon as Selma and Jieun arrived in Gangneung they went to the market.
-> 생선 가게 아저씨가 말했어요. “초록색 모자요? 저 산에서 본 것 같아요.” | قال بائع السمك: قبعة خضراء؟ أظن أنني رأيتها في ذلك الجبل. | The fish seller said, “A green hat? I think I've seen it up on that mountain.”
+> 생선 가게 아저씨가 말했어요. “초록색 모자요? 저 산에서 본 것 같아요.” | قال بائع السمك: «قبعة خضراء؟ أظن أنني رأيتها في ذلك الجبل.» | The fish seller said, “A green hat? I think I've seen it up on that mountain.”
 > 두 사람은 산에 올라갔어요. 숲은 조용하고 까치 소리만 들렸어요. | صعدتا الجبل. كانت الغابة هادئة لا يُسمع فيها إلا العقعق. | The two of them went up. The forest was quiet, with only a magpie calling.
 > 그런데 정상에 가기 전에 갑자기 비가 왔어요. | لكن المطر نزل فجأة قبل الوصول إلى القمة. | But before they got to the summit, it suddenly rained.
-> “저기 작은 찻집이 보여요. 불이 켜져 있어요. 문을 열었나 봐요!” | هناك بيت شاي صغير، والضوء مشتعل. يبدو أنه مفتوح! | “I can see a little tea house. The light is on. It must be open!”
+> “저기 작은 찻집이 보여요. 불이 켜져 있어요. 문을 열었나 봐요!” | «هناك بيت شاي صغير، والضوء مشتعل. يبدو أنه مفتوح!» | “I can see a little tea house. The light is on. It must be open!”
 > 찻집 주인은 따뜻한 생강차를 두 잔 주셨어요. | قدّمت لهما صاحبة بيت الشاي كأسين من شاي الزنجبيل. | The owner of the tea house gave them two cups of hot ginger tea.
-> 차를 마시다가 셀마는 벽을 봤어요. 꽃밭에서 초록색 모자가 웃고 있었어요! | وهي تشرب نظرت سلمى إلى الجدار: القبعة الخضراء تبتسم بين الأزهار! | Drinking her tea, Selma saw the wall. A green hat was smiling among flowers!
-> 주인이 웃었어요. “최 할아버지예요. 손녀한테 문자를 보내 볼까요?” | ابتسمت صاحبة المكان: هذا الجدّ تشوي. هل نرسل رسالة إلى حفيدته؟ | The owner smiled. “That's Grandfather Choi. Shall we text his granddaughter?”
+> 차를 마시다가 셀마는 벽의 사진을 봤어요. 초록색 모자를 쓴 할아버지가 꽃밭에서 웃고 계셨어요! | وهي تشرب رأت سلمى صورة على الجدار: جدّ بقبعة خضراء يبتسم بين الأزهار! | Selma saw a photo on the wall: an old man in a green hat among flowers!
+> 주인이 웃었어요. “최 할아버지예요. 손녀한테 문자를 보내 볼까요?” | ابتسمت صاحبة المكان: «هذا الجدّ تشوي. هل نرسل رسالة إلى حفيدته؟» | The owner smiled. “That's Grandfather Choi. Shall we text his granddaughter?”
 ? 두 사람은 강릉에서 먼저 ___에 갔어요. | 시장 / 병원 / 학교 | ذهبتا إلى السوق فور الوصول. | They went to the market as soon as they arrived.
 ? 생선 가게 아저씨는 ___를 본 것 같아요. | 초록색 모자 / 하얀 셔츠 / 까만 구두 | رأى القبعة الخضراء في الجبل. | He had seen the green hat on the mountain.
 ? 산에서 갑자기 ___. | 비가 왔어요 / 눈이 왔어요 / 해가 졌어요 | نزل المطر. | It rained.

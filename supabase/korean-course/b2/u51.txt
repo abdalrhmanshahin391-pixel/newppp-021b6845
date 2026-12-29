@@ -1,0 +1,214 @@
+@unit 51 | الحوار والجدل | Dialogue and debate
+
+@words W1 | أفعال الجدل | Debate verbs
+논쟁 | جدال، سجال | dispute, controversy | 휴대 전화 규칙 때문에 논쟁이 생겼어요. | نشأ جدال بسبب قواعد استعمال الهاتف. | A dispute arose over the phone rules. | ⚡
+쟁점 | نقطة الخلاف | point at issue | 오늘 토론의 쟁점은 교복이에요. | نقطة الخلاف في مناظرة اليوم هي الزي المدرسي. | The point at issue in today's debate is school uniforms. | 🎯
+발언 | كلمة يقولها متحدّث | remark, statement (in a meeting) | 한 사람의 발언은 삼 분을 넘으면 안 돼요. | لا يجوز أن تتجاوز كلمة الشخص الواحد ثلاث دقائق. | One person's statement must not go over three minutes. | 🎙️
+사회자 | مدير الجلسة | moderator, host | 사회자가 토론의 순서를 설명했어요. | شرح مدير الجلسة ترتيب المناظرة. | The moderator explained the order of the debate. | 🧑‍⚖️
+반론 | ردّ معارض | counter-argument | 제 의견에 대한 반론이 두 개 나왔어요. | ظهر ردّان معارضان على رأيي. | Two counter-arguments to my opinion came up. | ↩️
+반박해요 | يردّ على الرأي ويدحضه (반박하다) | refute, argue against (반박하다) | 지은 씨는 항상 자료를 가지고 반박해요. | تردّ جيئون دائمًا على الآراء بالبيانات. | Jieun always argues back with data. | 🛡️
+제기해요 | يطرح مسألة أو اعتراضًا (제기하다) | raise (a question) (제기하다) | 학생들이 급식에 대한 문제를 제기해요. | يطرح الطلاب مشكلة وجبات المدرسة. | The students raise the problem of school meals. | ✋
+지적해요 | يشير إلى خطأ أو مشكلة (지적하다) | point out (a fault) (지적하다) | 전문가들은 이 계획의 약점을 지적해요. | يشير الخبراء إلى نقاط ضعف هذه الخطة. | Experts point out the weak points of this plan. | 👉
+인정해요 | يعترف بـ، يقرّ (인정하다) | admit, acknowledge (인정하다) | 오마르 씨는 자기 실수를 바로 인정해요. | يعترف عمر بخطئه فورًا. | Omar admits his mistakes at once. | 🙋
+단정해요 | يجزم بلا تأكد كافٍ (단정하다) | jump to a conclusion (단정하다) | 그 사람은 듣지도 않고 단정해요. | يجزم ذلك الشخص حتى دون أن يسمع. | That person draws conclusions without even listening. | 🔒
+따져요 | يحاسب ويدقّق في الأمر (따지다) | argue over, examine closely (따지다) | 우리 형은 작은 것도 끝까지 따져요. | أخي الكبير يدقّق حتى في أصغر الأمور. | My older brother argues over even small things to the end. | 🧮
+끼어들어요 | يقاطع ويتدخّل (끼어들다) | cut in, interrupt (끼어들다) | 동생이 자꾸 우리 대화에 끼어들어요. | يقاطع أخي الصغير حديثنا باستمرار. | My little brother keeps cutting in on our conversation. | 🚪
+* 상대방이 말할 때 {끼어들지} 마세요. | لا تقاطع الطرف الآخر وهو يتكلم. | Don't cut in while the other person is speaking.
+* 저는 그 말에 {반박할} 근거를 찾았어요. | وجدت دليلًا أردّ به على ذلك الكلام. | I found evidence to refute that claim.
+* {사회자}는 어느 편도 들지 않아야 해요. | على مدير الجلسة ألا ينحاز إلى أي طرف. | A moderator must not take sides.
+* 선생님이 제 글의 문제점을 {지적해} 주셨어요. | نبّهني المعلم إلى المشاكل في نصّي. | The teacher pointed out the problems in my text.
+* 틀렸으면 솔직하게 {인정하는} 것이 좋아요. | إذا أخطأت فالأفضل أن تعترف بصراحة. | If you are wrong, it is best to admit it honestly.
+* 이 문제는 오랫동안 {논쟁}이 되어 왔어요. | ظلّت هذه المسألة موضع جدال مدة طويلة. | This question has long been a matter of controversy.
+
+@lesson S1 | 정중하게 반박하기 | الاعتراض بأدب | Disagreeing politely
+intro | في الكورية لا نقول «أنت مخطئ» مباشرة. نبدأ بما نتفق عليه، ثم نقدّم رأينا بلطف. نتعلّم هذه الخطوات بجمل جاهزة. | In Korean we don't say “you're wrong” straight out. We begin with what we agree on, then put our own view gently. Here are the steps in ready-made sentences.
+sum | خطوتان: 무슨 말씀인지 알겠습니다. ثم 하지만 저는 조금 다르게 생각합니다. ونقاطع بـ 말씀 중에 죄송하지만… | Two steps: 무슨 말씀인지 알겠습니다, then 하지만 저는 조금 다르게 생각합니다. To cut in: 말씀 중에 죄송하지만…
+# 말씀은 알겠습니다만 | فهمت قصدك، ولكن | I see what you mean, but
+rule | نبدأ بإظهار الفهم: 무슨 말씀인지 알겠습니다. 말씀 هي صيغة الاحترام من 말. | First show that you understand: 무슨 말씀인지 알겠습니다. 말씀 is the respectful word for 말.
+rule | -습니다만 = -지만 في كلام رسمي: 좋은 의견입니다만 비용이 문제입니다. | -습니다만 is a formal -지만: 좋은 의견입니다만 비용이 문제입니다.
+rule | ثم رأينا: 저는 조금 다르게 생각합니다. فكلمة 조금 تلطّف الاعتراض. | Then our view: 저는 조금 다르게 생각합니다. The word 조금 softens it.
+- 무슨 말씀인지 알겠습니다. | فهمت ما تقصده. | I see what you mean.
+- 저는 조금 다르게 생각합니다. | رأيي مختلف قليلًا. | I see it a little differently.
+- 그 점은 저도 동의합니다. | أوافقك في هذه النقطة. | I agree on that point.
+- 꼭 그렇지는 않습니다. | ليس الأمر كذلك دائمًا. | That is not necessarily so.
+- 좋은 지적입니다. | ملاحظة في محلّها. | That's a good point.
+> 좋은 의견입니다만 비용이 많이 듭니다. | رأي جيد، لكنه يكلّف كثيرًا. | It's a good idea, but it costs a lot.
+> 그 점은 저도 인정합니다. | أنا أيضًا أقرّ بهذه النقطة. | I too admit that point.
+? 무슨 ___인지 알겠습니다. 하지만 시간이 부족합니다. | 말씀 / 소문 / 사회자 | «ما تقصده» باحترام: 무슨 말씀인지. | “What you mean”, politely: 무슨 말씀인지.
+? 좋은 계획___ 돈이 모자랍니다. | 입니다만 / 이라서 / 이니까 | تناقض رسمي: -입니다만. | A formal contrast: -입니다만.
+? 그 점은 저___ 동의합니다. 하지만 다른 문제가 있습니다. | 도 / 만 / 를 | «أنا أيضًا أوافق»: 저도. | “I agree too”: 저도.
+? 저는 조금 ___ 생각합니다. 제 의견은 반대입니다. | 다르게 / 똑같이 / 비슷하게 | الرأي مخالف: 다르게. | The opinion is the opposite: 다르게.
+? – 이 방법이 제일 쌉니다. – 꼭 ___ 않습니다. 더 싼 방법도 있습니다. | 그렇지는 / 그래서 / 그러면 | «ليس دائمًا»: 꼭 그렇지는 않습니다. | “Not necessarily”: 꼭 그렇지는 않습니다.
+? 좋은 ___입니다. 저도 그 문제는 생각하지 못했습니다. | 지적 / 사회자 / 순서 | نثني على الملاحظة: 좋은 지적입니다. | Praising a remark: 좋은 지적입니다.
+# 말씀 중에 죄송하지만 | عذرًا على المقاطعة | Sorry to interrupt
+rule | نقاطع باعتذار: 말씀 중에 죄송하지만 한 가지 여쭤봐도 될까요? | Cut in with an apology: 말씀 중에 죄송하지만 한 가지 여쭤봐도 될까요?
+rule | نكمل كلامنا إذا قوطعنا: 제 말을 끝까지 들어 주세요. | Keep the floor when interrupted: 제 말을 끝까지 들어 주세요.
+rule | نتأكد من الفهم: 그러니까 …다는 말씀이시죠? | Make sure you understood: 그러니까 …다는 말씀이시죠?
+- 말씀 중에 죄송하지만 | عذرًا على المقاطعة، لكن | sorry to interrupt, but
+- 한 가지 여쭤봐도 될까요? | هل يمكنني أن أسأل سؤالًا؟ | May I ask one thing?
+- 제 말을 끝까지 들어 주세요. | استمع إلى كلامي حتى النهاية من فضلك. | Please hear me out.
+- 다시 한번 설명해 주시겠어요? | هل تتكرّم بالشرح مرة أخرى؟ | Could you explain that again?
+- 예를 들어 주시겠습니까? | هل يمكنك أن تعطي مثالًا؟ | Could you give an example?
+> 말씀 중에 죄송하지만 질문이 있습니다. | عذرًا على المقاطعة، عندي سؤال. | Sorry to interrupt, but I have a question.
+> 그러니까 시간이 더 필요하다는 말씀이시죠? | تقصد إذن أننا بحاجة إلى وقت أكثر؟ | So you mean that we need more time?
+? 말씀 ___에 죄송하지만 저도 한마디 하겠습니다. | 중 / 전 / 뒤 | المقاطعة أثناء الكلام: 말씀 중에. | Cutting in while someone talks: 말씀 중에.
+? 아직 안 끝났습니다. 제 말을 ___ 들어 주세요. | 끝까지 / 별로 / 가끔 | لم ينتهِ بعد: 끝까지. | Not finished yet: 끝까지.
+? 말이 조금 어렵습니다. 예를 ___ 주시겠습니까? | 들어 / 만나 / 놓아 | «يعطي مثالًا»: 예를 들다. | To give an example: 예를 들다.
+? 그러니까 이 계획에 반대하신다___ 말씀이시죠? | 는 / 고 / 지만 | نلخّص كلام غيرنا: -다는 말씀. | Summing up someone's words: -다는 말씀.
+? 한 가지만 ___ 될까요? 선생님 생각이 궁금합니다. | 여쭤봐도 / 여쭤보니까 / 여쭤보고 | طلب الإذن: -아도 될까요? | Asking permission: -아도 될까요?
+? 잘 못 들었습니다. 다시 한번 ___ 주시겠어요? | 말씀해 / 끼어들어 / 단정해 | نطلب الإعادة باحترام: 말씀해 주시겠어요? | Asking politely to repeat: 말씀해 주시겠어요?
+
+@words W2 | الإقناع والاتفاق | Persuasion and agreement
+입장 | موقف (من مسألة) | position, stand | 회사의 입장은 분명해요. | موقف الشركة واضح. | The company's position is clear. | 📍
+대안 | بديل | alternative | 비판만 하지 말고 대안을 말해 주세요. | لا تنتقد فقط، بل اقترح بديلًا. | Don't just criticise; tell us an alternative. | 🔀
+설득력 | قوة الإقناع | persuasiveness | 숫자가 있으면 글에 설득력이 생겨요. | الأرقام تجعل النص مقنعًا. | Figures give a text persuasive power. | 🧲
+고집 | عناد | stubbornness | 우리 할아버지는 고집이 세세요. | جدّي عنيد جدًا. | My grandfather is very stubborn. | 🐂
+중립 | حياد | neutrality | 저는 이 문제에서 중립을 지키고 싶어요. | أريد أن أبقى محايدًا في هذه المسألة. | I want to stay neutral on this question. | ⚖️
+다수결 | قرار الأغلبية | majority decision | 점심 메뉴는 다수결로 정했어요. | اخترنا طعام الغداء برأي الأغلبية. | We decided on lunch by majority vote. | 🗳️
+만장일치 | إجماع | unanimity | 새 회장은 만장일치로 뽑혔어요. | اختير الرئيس الجديد بالإجماع. | The new president was chosen unanimously. | 🙌
+설득해요 | يُقنع (설득하다) | persuade (설득하다) | 사라 씨는 부드러운 말로 사람들을 설득해요. | تُقنع سارة الناس بكلام لطيف. | Sara persuades people with gentle words. | 💬
+공감해요 | يشعر بما يشعر به غيره ويوافقه (공감하다) | sympathise, relate to (공감하다) | 많은 유학생이 이 글에 공감해요. | يشعر كثير من الطلاب المغتربين أن هذا النص يعبّر عنهم. | Many international students relate to this text. | 💞
+수긍해요 | يسلّم بصحة الكلام (수긍하다) | accept as reasonable (수긍하다) | 이유를 자세히 들으면 모두 수긍해요. | يقتنع الجميع حين يسمعون السبب بالتفصيل. | Everyone accepts it when they hear the reason in detail. | 🙂
+받아들여요 | يتقبّل (받아들이다) | accept, take in (받아들이다) | 부장님은 젊은 직원의 의견도 잘 받아들여요. | يتقبّل المدير آراء الموظفين الشباب أيضًا. | The manager readily accepts young employees' opinions too. | 📥
+논리적이에요 | منطقي (논리적이다) | logical (논리적이다) | 누르 씨의 설명은 항상 논리적이에요. | شرح نور منطقي دائمًا. | Nur's explanations are always logical. | 🧩
+* 부모님을 {설득하는} 데 한 달이 걸렸어요. | استغرق إقناع والديّ شهرًا. | It took a month to persuade my parents.
+* {고집}만 부리지 말고 제 말도 들어 보세요. | لا تتمسّك برأيك فقط، واسمع كلامي أيضًا. | Don't just be stubborn; listen to me too.
+* 양쪽의 {입장}을 다 들어 봐야 해요. | يجب أن نسمع موقف الطرفين. | We have to hear both sides' positions.
+* 그의 말은 {논리적이지만} 조금 차가워요. | كلامه منطقي لكنه بارد قليلًا. | What he says is logical but a little cold.
+* 우리는 그 제안을 {받아들이기로} 했어요. | قرّرنا أن نقبل ذلك الاقتراح. | We decided to accept that proposal.
+* 더 좋은 {대안}이 있으면 알려 주세요. | إذا كان عندك بديل أفضل فأخبرنا. | If you have a better alternative, let us know.
+
+@lesson G1 | -기보다는·-기는커녕·오히려 | «بدلًا من» و«ناهيك عن» و«بل بالعكس» | “Rather than”, “far from”, “on the contrary”
+intro | حين نصحّح فكرة نقول: ليس كذا بقدر ما هو كذا، أو: لم يحدث هذا، بل حدث العكس. ثلاث أدوات تكفي لذلك. | To put an idea right we say “it's not so much this as that”, or “far from this, the opposite happened”. Three tools do the job.
+sum | نفضّل وصفًا أدق: 싫다기보다는 어려워요. والعكس حدث: 줄기는커녕 오히려 늘었어요. | A better description: 싫다기보다는 어려워요. The opposite happened: 줄기는커녕 오히려 늘었어요.
+# -기보다는 | بدلًا من، بقدر ما هو | Rather than
+rule | بين فعلين نفضّل الثاني: 싸우기보다는 대화하는 것이 좋다. | Between two actions we prefer the second: 싸우기보다는 대화하는 것이 좋다.
+rule | لوصف أدق: صفة + 다기보다는، فعل + ㄴ/는다기보다는: 싫다기보다는 낯설어요. | For a better description: adjective + 다기보다는, verb + ㄴ/는다기보다는: 싫다기보다는 낯설어요.
+rule | مع الاسم (이)라기보다는: 그는 선생님이라기보다는 친구 같다. | With a noun (이)라기보다는: 그는 선생님이라기보다는 친구 같다.
+- 화내기보다는 이유를 물어보세요. | اسأل عن السبب بدلًا من أن تغضب. | Ask the reason rather than get angry.
+- 비싸다기보다는 양이 적어요. | المشكلة قلة الكمية لا السعر. | It's not so much dear as small.
+- 싸움이라기보다는 토론이었어요. | كان نقاشًا أكثر منه شجارًا. | It was more a debate than a fight.
+- 혼자 고민하기보다는 | بدلًا من أن تحمل الهمّ وحدك | rather than worry alone
+> 혼자 고민하기보다는 친구에게 말해 보세요. | كلّم صديقًا بدلًا من أن تحمل الهمّ وحدك. | Talk to a friend rather than worry alone.
+> 이 책은 어렵다기보다는 조금 길어요. | هذا الكتاب طويل قليلًا أكثر من كونه صعبًا. | This book is not so much hard as rather long.
+? 남을 비판하___ 먼저 자기를 돌아보세요. | 기보다는 / 다기보다는 / 라기보다는 | نفضّل فعلًا على فعل: -기보다는. | Preferring one action to another: -기보다는.
+? 그 사람은 가수___보다는 배우 같아요. | 라기 / 다기 / 는다기 | بعد اسم: (이)라기보다는. | After a noun: (이)라기보다는.
+? 이 일은 어렵___보다는 시간이 많이 걸려요. | 다기 / 라기 / 는다기 | بعد صفة: 다기보다는. | After an adjective: 다기보다는.
+? 바로 포기하기보다는 한 번 더 ___ 것이 어때요? | 해 보는 / 그만두는 / 도망가는 | البديل الأفضل من الاستسلام: 해 보다. | The better choice than giving up: 해 보다.
+? 그 말은 칭찬이라기보다는 ___이었어요. 그래서 기분이 나빴어요. | 지적 / 축하 / 박수 | ساء مزاجي، فالكلام نقد لا مدح. | I felt bad, so it was criticism, not praise.
+? 그는 말을 많이 한___ 정확하게 해요. | 다기보다는 / 라기보다는 / 고 해서 | بعد فعل: ㄴ다기보다는. | After a verb: ㄴ다기보다는.
+# -기는커녕, 오히려 | ناهيك عن، بل بالعكس | Far from, on the contrary
+rule | -기는커녕: لم يحدث المتوقّع، بل ما هو أقل أو عكسه: 쉬기는커녕 앉지도 못했다. | -기는커녕: the expected thing didn't happen, but less or the opposite: 쉬기는커녕 앉지도 못했다.
+rule | مع الاسم 은커녕، 는커녕: 밥은커녕 물도 못 마셨다. | With a noun 은커녕, 는커녕: 밥은커녕 물도 못 마셨다.
+rule | 오히려 = بل بالعكس: 약을 먹었는데 오히려 더 아파요. | 오히려 = on the contrary: 약을 먹었는데 오히려 더 아파요.
+- 사과하기는커녕 화를 냈어요. | لم يعتذر، بل غضب. | Far from saying sorry, he got angry.
+- 택시는커녕 버스도 없었어요. | لم يكن هناك باص، ناهيك عن تاكسي. | There wasn't even a bus, let alone a taxi.
+- 값이 내리기는커녕 올랐어요. | لم ينخفض السعر، بل ارتفع. | Far from falling, the price went up.
+- 오히려 제가 고마워요. | بل أنا من يشكرك. | On the contrary, it's me who thanks you.
+> 도와주기는커녕 오히려 방해만 했어요. | لم يساعدني، بل عرقل عملي فقط. | Far from helping, he only got in the way.
+> 화를 낼 줄 알았는데 오히려 웃었어요. | ظننته سيغضب، فإذا به يضحك. | I thought he'd be angry, but on the contrary he laughed.
+? 너무 바빠서 점심은커녕 커피 한 잔___ 못 마셨어요. | 도 / 만 / 은커녕 | بعد 은커녕 نقول «ولا حتى»: 도. | After 은커녕 comes “not even”: 도.
+? 살이 빠지기는커녕 ___. 운동을 했는데 왜 그럴까요? | 더 쪘어요 / 빠졌어요 / 가벼워졌어요 | حدث العكس: 더 쪘어요. | The opposite happened: 더 쪘어요.
+? 백만 원___ 만 원도 없어요. | 은커녕 / 는커녕 / 기는커녕 | بعد حرف ساكن: 은커녕. | After a consonant: 은커녕.
+? 쉬는 날인데 ___ 평소보다 더 바빠요. | 오히려 / 겨우 / 그래서 | عكس المتوقّع: 오히려. | Against what one expects: 오히려.
+? 동생은 고마워하___ 저에게 불평을 했어요. | 기는커녕 / 는커녕 / 은커녕 | بعد فعل: -기는커녕. | After a verb: -기는커녕.
+? – 제가 늦어서 죄송해요. – 아니에요. ___ 제가 너무 일찍 왔어요. | 오히려 / 게다가 / 드디어 | «بل العكس»: 오히려. | “On the contrary”: 오히려.
+
+@lesson G2 | -(으)ㄹ 뿐만 아니라·은/는 물론 | «ليس فقط … بل» و«فضلًا عن» | “Not only … but also”, “as well as”
+intro | الحجة الواحدة قد لا تكفي. نتعلّم كيف نضيف حجة أقوى إلى الأولى، فيصير كلامنا أكثر إقناعًا. | One argument may not be enough. We learn to add a stronger one to the first, so that what we say convinces.
+sum | مع الجملة: 쌀 뿐만 아니라 맛도 있다. ومع الاسم: 주말은 물론 평일에도 사람이 많다. | With a clause: 쌀 뿐만 아니라 맛도 있다. With a noun: 주말은 물론 평일에도 사람이 많다.
+# -(으)ㄹ 뿐만 아니라 | ليس فقط … بل أيضًا | Not only … but also
+rule | فعل أو صفة + (으)ㄹ 뿐만 아니라، وفي الجزء الثاني كثيرًا ما نجد 도. | Verb or adjective + (으)ㄹ 뿐만 아니라; the second part often has 도.
+rule | في الماضي: -았/었을 뿐만 아니라: 늦었을 뿐만 아니라 책도 안 가져왔다. | In the past: -았/었을 뿐만 아니라: 늦었을 뿐만 아니라 책도 안 가져왔다.
+rule | مع الاسم تلتصق 뿐만: 학생뿐만 아니라 선생님도 왔다. والجزآن في اتجاه واحد. | On a noun 뿐만 is written on: 학생뿐만 아니라 선생님도 왔다. Both parts point the same way.
+- 빠를 뿐만 아니라 안전해요. | ليس سريعًا فقط، بل آمن أيضًا. | It's not only fast but also safe.
+- 아이들뿐만 아니라 어른들도 좋아해요. | يحبه الكبار أيضًا، لا الأطفال فقط. | Not only children but adults like it too.
+- 비가 올 뿐만 아니라 바람도 불어요. | لا تمطر فقط، بل تهبّ الريح أيضًا. | It's not only raining but windy too.
+- 돈뿐만 아니라 시간도 없어요. | لا ينقصني المال فقط، بل الوقت أيضًا. | I'm short not only of money but of time.
+> 이 가방은 가벼울 뿐만 아니라 튼튼해요. | هذه الحقيبة ليست خفيفة فقط، بل متينة أيضًا. | This bag is not only light but also strong.
+> 한국뿐만 아니라 요르단에서도 인기가 많아요. | له شعبية كبيرة في الأردن أيضًا، لا في كوريا فقط. | It's popular not only in Korea but in Jordan too.
+? 이 식당은 값이 ___ 뿐만 아니라 맛도 좋아요. | 쌀 / 싼 / 싸다 | صفة + (으)ㄹ 뿐만 아니라. | Adjective + (으)ㄹ 뿐만 아니라.
+? 누르 씨는 영어뿐만 아니라 프랑스어___ 잘해요. | 도 / 만 / 까지만 | الإضافة في الجزء الثاني: 도. | The addition in the second part: 도.
+? 어제는 길이 막혔을 뿐만 아니라 버스도 늦게 ___. | 왔어요 / 갈 거예요 / 오세요 | أمس: ماضٍ. | Yesterday is past.
+? 그 회사는 월급이 적을 뿐만 아니라 일도 ___. | 힘들어요 / 재미있어요 / 쉬워요 | الجزآن في اتجاه واحد: سلبيان هنا. | Both parts point the same way, bad here.
+? 학생___ 아니라 부모님들도 토론에 참여했어요. | 뿐만 / 밖에 / 조차 | اسم + 뿐만 아니라. | Noun + 뿐만 아니라.
+? 그는 약속을 ___ 뿐만 아니라 전화도 받지 않았다. | 잊었을 / 잊었다 / 잊어서 | الماضي قبل 뿐: -었을. | The past before 뿐: -었을.
+# 은/는 물론 | فضلًا عن، وبالطبع أيضًا | As well as, not to mention
+rule | اسم + 은/는 물론 = هذا مؤكد، وغيره أيضًا: 맛은 물론 값도 좋다. | Noun + 은/는 물론 = that goes without saying, and more: 맛은 물론 값도 좋다.
+rule | صيغة أقوى: 은/는 물론이고: 한국어는 물론이고 일본어도 배웠어요. | A fuller form: 은/는 물론이고: 한국어는 물론이고 일본어도 배웠어요.
+rule | في الجواب 물론이죠 = بالطبع. | As an answer, 물론이죠 = of course.
+- 주말은 물론 평일에도 | في أيام العمل كما في العطلة | on weekdays as well as weekends
+- 낮에는 물론 밤에도 | في الليل كما في النهار | at night as well as by day
+- 채소는 물론이고 과일도 싸요. | الخضار رخيصة، والفواكه كذلك. | Vegetables are cheap, and so is fruit.
+- 물론이죠. | بالطبع. | Of course.
+> 이 시장은 주말은 물론 평일에도 붐벼요. | هذا السوق مزدحم في أيام العمل كما في العطلة. | This market is crowded on weekdays as well as weekends.
+> 그 배우는 연기는 물론 노래도 잘해요. | ذلك الممثل يجيد الغناء فضلًا عن التمثيل. | That actor sings well, not to mention his acting.
+? 지은 씨는 노래___ 춤도 잘 춰요. | 는 물론 / 은 물론 / 물론은 | بعد حركة: 는 물론. | After a vowel: 는 물론.
+? 이 길은 밤에는 물론 낮___ 조용해요. | 에도 / 에만 / 에서 | الإضافة: 도. | The addition: 도.
+? 이 식당은 맛은 ___ 분위기도 좋아서 자주 가요. | 물론 / 커녕 / 만약 | الطعم مؤكد، والجو أيضًا: 은 물론. | The taste goes without saying, the mood too: 은 물론.
+? – 이 자료 좀 봐도 돼요? – ___. 여기 있어요. | 물론이죠 / 아니에요 / 글쎄요 | موافقة: 물론이죠. | Saying yes: 물론이죠.
+? 가족은 물론이고 이웃들___ 축하해 주었어요. | 도 / 만 / 을 | بعد 물론이고 نضيف بـ 도. | After 물론이고 we add with 도.
+? 이 앱은 서울은 물론 부산에서도 쓸 수 ___. | 있어요 / 없어요 / 몰라요 | الجزآن إيجابيان: 쓸 수 있어요. | Both parts are positive: 쓸 수 있어요.
+
+@lesson R1 | 읽기: 반대편에 서 보는 동아리 | قراءة: نادٍ نقف فيه في الجهة الأخرى | Reading: A club that argues the other side
+intro | تقرير قصير عن نادٍ جامعي له قاعدة غريبة: عليك أن تدافع عن الرأي الذي لا توافق عليه. لماذا؟ | A short report on a university club with an odd rule: you have to defend the opinion you don't share. Why would anyone do that?
+sum | الدفاع عن رأي الآخر لا يغيّر رأينا دائمًا، لكنه يعلّمنا أن نفهم سببه ونسمعه حتى النهاية. | Defending the other side doesn't always change our mind, but it teaches us to understand its reasons and to listen to the end.
+# 이상한 규칙 | قاعدة غريبة | A strange rule
+rule | لاحظ في النص: -기보다는 و 오히려 و 뿐만 아니라. | Watch for -기보다는, 오히려 and 뿐만 아니라 in the text.
+- 반대편 | الجهة المقابلة | the opposite side
+- 동전을 던지다 | يرمي قطعة نقد (للقرعة) | to toss a coin
+- 이기다 | يفوز | to win
+- 귀를 기울이다 | يصغي باهتمام | to listen closely
+> 한 대학교의 토론 동아리에는 이상한 규칙이 있다. 자기 의견과 반대되는 편에 서야 한다. | في نادي المناظرة بإحدى الجامعات قاعدة غريبة: عليك أن تقف مع الرأي المخالف لرأيك. | A university debate club has a strange rule: you must take the side you disagree with.
+> 이번 주 주제는 “시험을 없애야 하는가”였다. 유진 씨는 찬성하지만 반대편에서 말해야 했다. | كان موضوع هذا الأسبوع: «هل يجب إلغاء الامتحانات؟». يوجين توافق، وعليها أن تعارض. | This week: “Should exams be abolished?” Yujin is for it but had to speak against it.
+> 처음에는 말이 나오기는커녕 화가 났다. 그런데 자료를 찾으면서 생각이 조금 달라졌다. | في البداية لم تجد كلامًا، بل غضبت. لكن فكرتها تغيّرت قليلًا وهي تبحث عن البيانات. | At first she found no words, only anger. But as she looked for data, her view shifted.
+> “시험은 점수를 줄 뿐만 아니라 무엇을 모르는지도 알려 줘요. 그건 생각하지 못했어요.” | «الامتحان لا يعطي علامة فقط، بل يبيّن لنا ما لا نعرفه. لم أفكر في هذا من قبل». | “An exam not only gives a mark; it shows what we don't know. I'd never thought of that.”
+> 유진 씨의 의견은 바뀌지 않았다. 하지만 이제 상대방의 말에 끝까지 귀를 기울인다. | لم يتغيّر رأي يوجين، لكنها صارت تصغي إلى الطرف الآخر حتى النهاية. | Yujin's opinion has not changed. But now she listens to the other side to the end.
+> 회장 하준 씨는 말한다. “우리는 이기기보다는 이해하기 위해서 토론합니다.” | يقول رئيس النادي هاجون: «نحن نتناظر لنفهم، لا لنفوز». | The club's president Hajun says: “We debate to understand rather than to win.”
+? 이 동아리에서는 자기 의견과 ___ 편에 서야 한다. | 반대되는 / 같은 / 상관없는 | في النص: 자기 의견과 반대되는 편. | In the text: 자기 의견과 반대되는 편.
+? 이번 주 토론의 주제는 ___이었다. | 시험 / 교복 / 점심 | في النص: 시험을 없애야 하는가. | In the text: 시험을 없애야 하는가.
+? 유진 씨는 원래 시험을 없애는 것에 ___한다. | 찬성 / 반대 / 실망 | في النص: 유진 씨는 찬성하지만. | In the text: 유진 씨는 찬성하지만.
+? 유진 씨의 생각은 ___ 조금 달라졌다. | 자료를 찾으면서 / 동전을 던지면서 / 시험을 보면서 | في النص: 자료를 찾으면서 생각이 달라졌다. | In the text: 자료를 찾으면서 생각이 달라졌다.
+? 토론이 끝난 후 유진 씨의 의견은 ___. | 그대로이다 / 반대로 바뀌었다 / 없어졌다 | في النص: 의견은 바뀌지 않았다. | In the text: 의견은 바뀌지 않았다.
+? 하준 씨에 따르면 이 동아리는 ___ 위해서 토론한다. | 이해하기 / 이기기 / 싸우기 | في النص: 이기기보다는 이해하기 위해서. | In the text: 이기기보다는 이해하기 위해서.
+# 말의 뿌리: 론·의·견·반 | جذور الكلمات | Word roots
+rule | 론 = يناقش بالحجة: 토론، 결론، 여론. وفي أول الكلمة يُكتب 논: 논쟁، 논리. | 론 = argue, discuss: 토론, 결론, 여론. At the start of a word it is written 논: 논쟁, 논리.
+rule | 반 = ضد، عكس: 반대، 반박، 반론، 반응. | 반 = against, back: 반대, 반박, 반론, 반응.
+= 론 | يناقش: 토론، 결론 | discuss: 토론, 결론
+= 의 | رأي، نيّة: 의견، 동의 | mind, intent: 의견, 동의
+= 견 | يرى، رأي: 의견، 편견 | see, view: 의견, 편견
+= 반 | ضد، عكس: 반대، 반론 | against: 반대, 반론
+- 결론 | خلاصة، استنتاج | conclusion
+- 동의 | موافقة | agreement, consent
+- 편견 | حكم مسبق | prejudice
+- 반응 | ردّ فعل | reaction
+> 두 시간 동안 이야기했지만 결론이 나지 않았어요. | تحدثنا ساعتين ولم نصل إلى نتيجة. | We talked for two hours but reached no conclusion.
+> 제 말에 대한 반응이 아주 빨랐어요. | كان ردّ الفعل على كلامي سريعًا جدًا. | The reaction to what I said was very quick.
+? 오래 토론한 끝에 드디어 ___을 내렸어요. | 결론 / 편견 / 반응 | نهاية النقاش: 결론을 내리다. | The end of a discussion: 결론을 내리다.
+? 외국인에 대한 ___을 버리고 직접 만나 보세요. | 편견 / 결론 / 동의 | حكم مسبق على الناس: 편견. | A judgement made beforehand: 편견.
+? 부모님의 ___가 없으면 신청할 수 없어요. | 동의 / 반박 / 편견 | موافقة الوالدين: 동의. | The parents' consent: 동의.
+? “반대”와 “반론”의 “반”은 “___”라는 뜻이에요. | 거꾸로, 맞서서 / 함께, 같이 / 다시, 또 | 반 = ضد. | 반 = against.
+? 관객들의 ___이 좋아서 배우가 기뻐했어요. | 반응 / 반론 / 반대 | ردّ فعل الجمهور: 반응. | The audience's reaction: 반응.
+? “의견”과 “편견”에 모두 있는 글자는 “___”이에요. | 견 / 의 / 편 | الجذر المشترك 견 = رأي. | The shared root is 견, view.
+
+@lesson Q1 | 51과 복습 | مراجعة الوحدة 51 | Review: unit 51
+intro | مراجعة كلمات الجدل والإقناع، والاعتراض بأدب، وصيغ «بدلًا من» و«ناهيك عن» و«ليس فقط» و«فضلًا عن». | Review of debate and persuasion words, polite disagreement, and “rather than”, “far from”, “not only” and “as well as”.
+sum | راجعنا الوحدة 51. التالي: القرارات والندم، وكيف نقول «ليتني فعلت». | Unit 51 reviewed. Next: choices and regret, and how to say “I should have”.
+words
+# 이기기보다는 이해하기 | أن نفهم لا أن نفوز | To understand rather than to win
+rule | -기보다는 نفضّل الثاني، و -기는커녕 لم يحدث المتوقّع، و 오히려 حدث العكس. | -기보다는 prefers the second, -기는커녕 says the expected failed, 오히려 the opposite came.
+rule | نضيف حجة: -(으)ㄹ 뿐만 아니라 مع الجملة، و 은/는 물론 مع الاسم. | Add an argument: -(으)ㄹ 뿐만 아니라 with a clause, 은/는 물론 with a noun.
+- 저는 조금 다르게 생각합니다. | رأيي مختلف قليلًا. | I see it a little differently.
+- 말씀 중에 죄송하지만 | عذرًا على المقاطعة، لكن | sorry to interrupt, but
+- 좋은 지적입니다. | ملاحظة في محلّها. | That's a good point.
+- 쉬기는커녕 더 바빴어요. | لم أسترح، بل زاد انشغالي. | Far from resting, I was busier.
+> 사람들은 화내기보다는 조용히 들었어요. | استمع الناس بهدوء بدلًا من أن يغضبوا. | People listened quietly rather than getting angry.
+> 그의 말은 논리적일 뿐만 아니라 따뜻했어요. | لم يكن كلامه منطقيًا فقط، بل كان دافئًا أيضًا. | What he said was not only logical but also warm.
+? 반대만 하기보다는 ___을 말해 주세요. | 대안 / 고집 / 논쟁 | بدلًا من الاعتراض فقط نقترح بديلًا: 대안. | Rather than only object, offer an alternative: 대안.
+? 저는 어느 편도 아닙니다. ___을 지키겠습니다. | 중립 / 고집 / 반론 | لا ينحاز إلى أحد: 중립. | Taking no side: 중립.
+? 이 휴대 전화는 가벼울 ___ 아니라 화면도 커요. | 뿐만 / 만큼 / 밖에 | «ليس فقط … بل»: 뿐만 아니라. | “Not only … but”: 뿐만 아니라.
+? 휴가를 가기는커녕 주말에___ 일했어요. | 도 / 만 / 를 | «حتى في العطلة»: 도. | “Even at the weekend”: 도.
+? 모든 사람이 찬성해서 ___로 결정됐어요. | 만장일치 / 다수결 / 반론 | وافق الجميع بلا استثناء: 만장일치. | Everybody was in favour: 만장일치.
+? 남의 말에 자꾸 ___ 말고 끝까지 들으세요. | 끼어들지 / 공감하지 / 수긍하지 | لا تقاطع: 끼어들지 말고. | Don't interrupt: 끼어들지 말고.
+? 비가 그칠 줄 알았는데 ___ 더 많이 와요. | 오히려 / 드디어 / 겨우 | عكس ما توقّعنا: 오히려. | Against what we expected: 오히려.
+? 이 영화는 아이들___ 물론 어른들도 좋아해요. | 은 / 이 / 을 | اسم + 은/는 물론. | Noun + 은/는 물론.

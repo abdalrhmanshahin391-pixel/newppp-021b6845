@@ -1,0 +1,217 @@
+@unit 70 | الأدب والأسلوب | Literature and style
+
+@words W1 | الشعر وصوره | Poetry and its figures
+운율 | إيقاع الشعر | rhythm (of verse) | 이 시는 소리 내어 읽으면 운율이 느껴져요. | نشعر بإيقاع هذه القصيدة حين نقرؤها بصوت عالٍ. | You feel the rhythm of this poem when you read it aloud. | 🥁
+은유 | استعارة | metaphor | “인생은 여행이다”는 널리 알려진 은유예요. | «الحياة رحلة» استعارة معروفة. | “Life is a journey” is a well-known metaphor. | 🧳
+직유 | تشبيه بأداة | simile | “눈처럼 하얀 꽃”은 직유예요. | «زهرة بيضاء كالثلج» تشبيه. | “A flower white as snow” is a simile. | ❄️
+의인법 | التشخيص: جعل الشيء كإنسان | personification | “바람이 노래한다”는 의인법이에요. | «الريح تغنّي» تشخيص. | “The wind sings” is personification. | 🍃
+연 | مقطع شعري | stanza | 이 시는 세 개의 연으로 되어 있어요. | تتكوّن هذه القصيدة من ثلاثة مقاطع. | This poem consists of three stanzas. | 📄
+시어 | كلمة شعرية | poetic word | 시인은 쉬운 시어로 깊은 뜻을 전해요. | ينقل الشاعر معنى عميقًا بكلمات شعرية سهلة. | The poet conveys deep meaning in simple poetic words. | 🔤
+여운 | أثر يبقى بعد القراءة أو السماع | lingering effect, afterglow | 마지막 문장의 여운이 오래 남아요. | يبقى أثر الجملة الأخيرة طويلًا. | The effect of the last sentence lingers for a long time. | 🔔
+심상 | صورة ذهنية في الشعر | (poetic) image | 봄비를 읽으면 촉촉한 심상이 떠올라요. | حين نقرأ عن مطر الربيع تخطر لنا صورة ندية. | Reading of spring rain, a moist image comes to mind. | 🌧️
+구절 | عبارة أو سطر من نص | phrase, line, passage | 마음에 드는 구절을 공책에 옮겨 적었어요. | نقلت إلى دفتري عبارة أعجبتني. | I copied a line I liked into my notebook. | 🖊️
+함축해요 | يحمل معاني كثيرة في كلمات قليلة (함축하다) | imply, pack in (meaning) (함축하다) | 짧은 시 한 줄이 많은 뜻을 함축해요. | سطر قصير من الشعر يحمل معاني كثيرة. | One short line of verse packs in a great deal of meaning. | 🎁
+읊어요 | يترنّم بالشعر، ينشده (읊다) | recite, chant (읊다) | 할아버지는 달을 보며 시를 한 수 읊어요. | ينشد الجد قصيدة وهو ينظر إلى القمر. | Grandfather recites a poem as he looks at the moon. | 🌙
+낭송해요 | يلقي الشعر أمام الناس (낭송하다) | read aloud, recite in public (낭송하다) | 학생들이 무대에서 자기 시를 낭송해요. | يلقي الطلاب قصائدهم على المسرح. | The students recite their own poems on stage. | 🎤
+* 같은 소리가 되풀이되면서 {운율}이 생긴다. | يولد الإيقاع من تكرار الأصوات نفسها. | Rhythm arises as the same sounds are repeated.
+* 책을 덮은 뒤에도 {여운}이 가시지 않았다. | لم يزل أثر الكتاب حتى بعد أن أغلقته. | Even after I closed the book, its effect did not fade.
+* 시인은 외로움을 겨울나무에 빗대어 {함축했다}. | كثّف الشاعر الوحدة في صورة شجرة شتاء. | The poet condensed loneliness into the image of a winter tree.
+* 도서관에서 밤마다 시를 {낭송하는} 모임이 열린다. | يُعقد في المكتبة كل ليلة لقاء لإلقاء الشعر. | Every evening a poetry-reading circle meets at the library.
+* 둘째 {연}에서 갑자기 분위기가 바뀐다. | يتغيّر الجو فجأة في المقطع الثاني. | In the second stanza the mood suddenly changes.
+* 그는 외우고 있던 시를 조용히 {읊었다}. | أنشد بهدوء قصيدة كان يحفظها. | He quietly recited a poem he knew by heart.
+
+@lesson S1 | 글 음미하기 | نتذوّق النص | Savouring a text
+intro | كيف نقول إن نصًّا أعجبنا من غير أن نكرر «جميل»؟ نتعلّم وصف الأثر الذي تركه فينا، ثم قراءة ما بين السطور. | How do we say we liked a text without repeating “beautiful”? We learn to describe its effect on us, then to read between the lines.
+sum | 단숨에 읽다، 가슴에 와닿다، 눈에 선하다. ثم: 언뜻 보면 …지만، 행간을 읽다. | 단숨에 읽다, 가슴에 와닿다, 눈에 선하다. Then 언뜻 보면 …지만 and 행간을 읽다.
+# 가슴에 와닿는 글 | نص يلامس القلب | Writing that touches the heart
+rule | الأثر: 가슴에 와닿다 = يلامس القلب. 눈에 선하다 = أراه كأنه أمامي. | Effect: 가슴에 와닿다 = to touch the heart. 눈에 선하다 = to be there before one's eyes.
+rule | السرعة: 단숨에 읽다 = قرأه دفعة واحدة. والبطء: 곱씹어 읽다 = قرأه متأمّلًا. | Speed: 단숨에 읽다 = to read in one go. Slowness: 곱씹어 읽다 = to read and ponder.
+rule | نذكر الجزء ثم السبب: 특히 마지막 구절이 … | Name the part, then the reason: 특히 마지막 구절이 …
+- 단숨에 읽다 | يقرأ دفعة واحدة | to read in one go
+- 가슴에 와닿다 | يلامس القلب | to touch one's heart
+- 눈에 선하다 | يبدو حيًّا أمام العين | to be vivid before one's eyes
+- 곱씹어 읽다 | يقرأ متأمّلًا كل كلمة | to read slowly, pondering
+- 손에서 놓을 수 없다 | لا يستطيع أن يتركه من يده | can't put it down
+> 재미있어서 두꺼운 소설을 단숨에 읽었다. | كانت الرواية السميكة ممتعة فقرأتها دفعة واحدة. | The thick novel was so gripping that I read it in one go.
+> 특히 어머니에 대한 구절이 가슴에 와닿았다. | لامست قلبي خاصة العبارة عن الأم. | The passage about the mother touched me most of all.
+? 시골 마을의 풍경이 어찌나 자세한지 눈에 ___. | 선하다 / 뜨겁다 / 가깝다 | المشهد حيّ أمام العين: 눈에 선하다. | The scene is there before our eyes: 눈에 선하다.
+? 어찌나 재미있는지 300쪽을 ___ 읽었다. | 단숨에 / 억지로 / 띄엄띄엄 | ممتع فقرأه بلا توقف: 단숨에. | So gripping that there was no break: 단숨에.
+? 그 짧은 편지가 가슴에 ___ 눈물이 났다. | 와닿아 / 와 있어 / 다녀와 | العبارة: 가슴에 와닿다. | The phrase: 가슴에 와닿다.
+? 이 시는 급하게 읽지 말고 한 구절씩 ___ 읽어 보세요. | 곱씹어 / 뛰어넘어 / 잊어 | القراءة المتأنية: 곱씹다. | Reading slowly and pondering: 곱씹다.
+? 다음 이야기가 궁금해서 책을 손에서 ___ 수 없었다. | 놓을 / 잡을 / 읽을 | العبارة: 손에서 놓을 수 없다. | The phrase: 손에서 놓을 수 없다.
+? “___ 마지막 문장이 좋았어요.” 여러 부분 중에서 하나를 고르는 말이다. | 특히 / 도저히 / 차라리 | «خصوصًا»: 특히. | “Especially”: 특히.
+# 행간을 읽다 | نقرأ ما بين السطور | Reading between the lines
+rule | 행간 = ما بين السطور: المعنى الذي لم يُكتب. | 행간 = the space between the lines: the meaning that isn't written.
+rule | 언뜻 보면 …지만 = للوهلة الأولى … لكن. | 언뜻 보면 …지만 = at first glance … but.
+rule | 에 빗대어 = مشبّهًا إياه بـ: 인생을 계절에 빗대어 그렸다. | 에 빗대어 = by likening it to: 인생을 계절에 빗대어 그렸다.
+- 행간을 읽다 | يقرأ ما بين السطور | to read between the lines
+- 언뜻 보면 | للوهلة الأولى | at first glance
+- 계절에 빗대어 | مشبّهًا بالفصول | likening it to the seasons
+- 속뜻 | المعنى الخفي | hidden meaning
+- 다양하게 해석되다 | يُفسَّر بطرق مختلفة | to be open to many readings
+> 언뜻 보면 쉬운 시지만 속뜻이 깊다. | تبدو القصيدة سهلة للوهلة الأولى لكن معناها الخفي عميق. | At first glance the poem is easy, but its hidden meaning runs deep.
+> 작가는 인생을 네 계절에 빗대어 그렸다. | صوّر الكاتب الحياة مشبّهًا إياها بالفصول الأربعة. | The author pictured life as the four seasons.
+? 직접 쓰지 않은 마음까지 이해하려면 ___을 읽어야 한다. | 행간 / 달력 / 가격 | المعنى غير المكتوب: 행간. | The unwritten meaning: 행간.
+? ___ 보면 날씨 이야기 같지만 사실은 이별을 말하는 글이다. | 언뜻 / 줄곧 / 미리 | الظاهر غير الحقيقة: 언뜻 보면. | What it seems and what it is: 언뜻 보면.
+? 시인은 어머니의 사랑을 바다___ 빗대어 노래했다. | 에 / 를 / 가 | التشبيه: 에 빗대다. | Likening: 에 빗대다.
+? 마지막 장면은 사람마다 다르게 ___. | 해석된다 / 낭송된다 / 인쇄된다 | لكل قارئ تفسيره: 해석되다. | Each reader has a reading: 해석되다.
+? “방이 춥네.”라는 말의 ___은 “창문을 닫아 줘.”일 수 있다. | 속뜻 / 운율 / 첫 연 | معنى لم يُقل صراحةً: 속뜻. | A meaning not said outright: 속뜻.
+? 언뜻 보면 어두운 ___ 곳곳에 유머가 숨어 있다. | 소설이지만 / 소설이라서 / 소설이거나 | المظهر ثم النقيض: -지만. | Appearance, then contrast: -지만.
+
+@words W2 | نقد النصوص | Criticism
+역작 | عمل كبير بُذل فيه جهد عظيم | major work, fruit of great effort | 이 소설은 십 년에 걸쳐 완성한 역작이에요. | هذه الرواية عمل كبير اكتمل في عشر سنوات. | This novel is a major work that took ten years to complete. | 🏆
+문체 | أسلوب الكاتب | (writing) style | 그 작가의 문체는 물처럼 맑아요. | أسلوب ذلك الكاتب صافٍ كالماء. | That author's style is as clear as water. | ✒️
+서평 | مراجعة كتاب | book review | 잡지에 새 시집의 서평이 실렸어요. | نُشرت في المجلة مراجعة للديوان الجديد. | The magazine carried a review of the new book of poems. | 📰
+통찰 | بصيرة، فهم نافذ | insight | 그 글에는 사람에 대한 깊은 통찰이 있어요. | في ذلك النص بصيرة عميقة بالإنسان. | There is deep insight into people in that piece. | 👁️
+진부해요 | مبتذل، مكرّر (진부하다) | be trite, clichéd (진부하다) | 줄거리는 재미있지만 표현이 진부해요. | الحبكة ممتعة لكن التعابير مبتذلة. | The plot is fun, but the wording is clichéd. | 🥱
+기발해요 | مبتكر وذكيّ (기발하다) | be ingenious, clever (기발하다) | 젊은 시인의 비유가 정말 기발해요. | تشبيهات الشاعر الشاب مبتكرة وذكية حقًا. | The young poet's images are really ingenious. | 🌱
+간결해요 | موجز ومحكم (간결하다) | be concise (간결하다) | 좋은 안내문은 짧고 간결해요. | الإعلان الجيد قصير وموجز. | A good notice is short and concise. | ✂️
+난해해요 | عسير الفهم (난해하다) | be hard to understand, abstruse (난해하다) | 이 시는 비유가 많아서 난해해요. | هذه القصيدة عسيرة لكثرة تشبيهاتها. | This poem is hard to grasp because it is full of figures. | 🧩
+섬세해요 | رقيق ودقيق (섬세하다) | be delicate, subtle (섬세하다) | 주인공의 마음을 그린 부분이 섬세해요. | الجزء الذي يصوّر قلب البطل رقيق ودقيق. | The part that portrays the hero's feelings is delicate. | 🪶
+절묘해요 | بارع في موضعه تمامًا (절묘하다) | be exquisite, just right (절묘하다) | 제목과 내용의 어울림이 절묘해요. | انسجام العنوان مع المضمون بارع. | The match between title and content is exquisite. | 🎯
+음미해요 | يتذوّق على مهل (음미하다) | savour, appreciate (음미하다) | 차를 마시며 시 한 편을 천천히 음미해요. | أتذوّق قصيدة على مهل وأنا أشرب الشاي. | I slowly savour a poem over tea. | 🍵
+장황해요 | مطوّل بلا داعٍ (장황하다) | be long-winded (장황하다) | 설명이 너무 장황해요. | الشرح مطوّل أكثر من اللازم. | The explanation is too long-winded. | 📜
+* 평론가들은 그 장편을 작가 최고의 {역작}으로 꼽는다. | يعدّ النقاد تلك الرواية أكبر أعمال الكاتب. | Critics count that novel as the author's greatest work.
+* “꽃처럼 예쁘다”는 이제 {진부한} 표현이 되었다. | صارت عبارة «جميلة كالزهرة» مبتذلة الآن. | “Pretty as a flower” has become a clichéd expression.
+* 군더더기 없는 {간결한} 문장이 오히려 힘이 있다. | الجملة الموجزة بلا حشو هي الأقوى. | A concise sentence with no padding is the one with power.
+* 같은 이야기를 {기발한} 방식으로 다시 썼다. | أعاد كتابة القصة نفسها بطريقة مبتكرة. | The same story was rewritten in an ingenious way.
+* 단어 하나하나를 {음미하며} 읽는 즐거움이 있다. | في القراءة متعة حين نتذوّق كل كلمة. | There is pleasure in reading while savouring every word.
+* 처음에는 {난해했지만} 다시 읽으니 길이 보였다. | كان عسيرًا في البداية، لكن الطريق اتضح حين أعدت القراءة. | It was hard at first, but on rereading I found my way.
+
+@lesson G1 | 비유와 의인법 | التشبيه والاستعارة والتشخيص | Simile, metaphor, personification
+intro | الصور ليست للشعراء وحدهم: نقول كل يوم «انطلق كالسهم» و«الوقت يجري». نرى كيف تبني الكورية صورها. | Images aren't only for poets: every day we say “off like an arrow” and “time flies”. Let's see how Korean builds its images.
+sum | تشبيه بأداة: 처럼، 같은، -듯이. استعارة: 시간은 강물이다. تشخيص: 바람이 속삭인다. | Simile with a word for “like”: 처럼, 같은, -듯이. Metaphor: 시간은 강물이다. Personification: 바람이 속삭인다.
+# 눈처럼, 물 흐르듯이 | التشبيه بأداة | Simile
+rule | الاسم + 처럼 قبل فعل أو صفة: 눈처럼 희다. والاسم + 같은 قبل اسم: 꿈같은 하루. | Noun + 처럼 before a verb or adjective: 눈처럼 희다. Noun + 같은 before a noun: 꿈같은 하루.
+rule | الفعل + -듯(이): 물 흐르듯이 = كما يجري الماء، بسلاسة. | Verb + -듯(이): 물 흐르듯이 = as water flows, smoothly.
+rule | تشبيهات جاهزة: 쏜살같이 = كالسهم، 불같이 화내다 = يستشيط غضبًا. | Ready-made: 쏜살같이 = like a shot arrow, 불같이 화내다 = to be in a blazing rage.
+- 눈처럼 희다 | أبيض كالثلج | white as snow
+- 꿈같은 하루 | يوم كالحلم | a day like a dream
+- 물 흐르듯이 | بسلاسة، كما يجري الماء | smoothly, as water flows
+- 쏜살같이 달리다 | يركض كالسهم | to run like an arrow
+- 비 오듯이 땀을 흘리다 | يتصبّب عرقًا كالمطر | to pour with sweat, like rain
+> 할머니의 목소리는 봄비처럼 부드러웠다. | كان صوت الجدة ناعمًا كمطر الربيع. | Grandmother's voice was soft as spring rain.
+> 그는 물 흐르듯이 이야기를 이어 갔다. | مضى في حكايته بسلاسة كما يجري الماء. | He went on with his story as smoothly as water flows.
+? 밖에서 놀다 온 동생의 손은 얼음___ 차가웠다. | 처럼 / 같은 / 에게 | قبل الصفة 차갑다 نستعمل 처럼. | Before the adjective 차갑다 use 처럼.
+? 제주에서 보낸 일주일은 꿈___ 시간이었다. | 같은 / 처럼 / 같이 | قبل الاسم 시간: 같은. | Before the noun 시간: 같은.
+? 종이 울리자 아이들이 ___ 뛰어나갔다. | 쏜살같이 / 불같이 / 꿈같이 | السرعة كالسهم: 쏜살같이. | Speed like an arrow: 쏜살같이.
+? 더운 날 산에 오르니 땀이 비 ___ 흘렀다. | 오듯이 / 오처럼 / 오같이 | بعد الفعل: -듯이. | After a verb: -듯이.
+? 약속을 어기자 그는 ___같이 화를 냈다. | 불 / 물 / 눈 | الغضب كالنار: 불같이. | Anger like fire: 불같이.
+? “솜사탕 같은 구름”은 구름을 솜사탕에 ___ 표현이다. | 빗댄 / 바꾼 / 담은 | تشبيه الغيم بحلوى القطن. | It likens clouds to candyfloss.
+# 시간은 강물, 바람이 속삭인다 | الاستعارة والتشخيص | Metaphor and personification
+rule | الاستعارة 은유 بلا أداة: 시간은 강물이다. الشيء هو الشيء الآخر. | A metaphor, 은유, has no “like”: 시간은 강물이다. One thing simply is the other.
+rule | التشخيص 의인법: شيء يفعل كالإنسان: 바람이 속삭인다، 꽃이 웃는다. | Personification, 의인법: a thing acts like a person: 바람이 속삭인다, 꽃이 웃는다.
+rule | الصورة القوية لا تُشرح بعدها: نتركها مفتوحة للقارئ. | A strong image isn't explained afterwards; leave it open to the reader.
+- 시간은 강물이다. | الوقت نهر. | Time is a river.
+- 책은 마음의 양식이다. | الكتاب غذاء الروح. | Books are food for the mind.
+- 바람이 속삭인다. | الريح تهمس. | The wind whispers.
+- 하늘이 운다. | السماء تبكي. | The sky is weeping.
+- 도시가 잠들다 | تنام المدينة | the city falls asleep
+> 그의 기억은 열쇠 없는 도서관이다. | ذاكرته مكتبة بلا مفتاح. | His memory is a library without a key.
+> 밤이 되자 강물만 혼자 이야기를 계속했다. | حلّ الليل وبقي النهر وحده يواصل الكلام. | Night fell, and only the river went on talking.
+? “산이 웃는다”는 산을 사람처럼 그린 ___이다. | 의인법 / 직유 / 서평 | الجبل يضحك كالإنسان: تشخيص. | The mountain laughs like a person: personification.
+? “어머니는 태양이다”는 ‘처럼’을 쓰지 않은 ___이다. | 은유 / 직유 / 운율 | لا أداة تشبيه: استعارة. | No word for “like”: a metaphor.
+? 다음 중 의인법은 “___”이다. | 낡은 계단이 한숨을 쉬었다 / 계단은 나무로 되어 있다 / 계단을 조용히 올라갔다 | الدرج يتنهّد كالإنسان. | The staircase sighs like a person.
+? “책은 마음의 ___이다.”는 책이 마음을 키운다는 뜻이다. | 양식 / 감옥 / 먼지 | غذاء الروح: 마음의 양식. | Food for the mind: 마음의 양식.
+? “시간은 강물이다”는 시간이 ___는 점을 보여 준다. | 멈추지 않고 흘러간다 / 차갑고 맛있다 / 사람이 만들었다 | وجه الشبه: الجريان بلا توقف. | The point in common: it never stops flowing.
+? 창밖에서 나뭇잎들이 무언가를 ___. 작가는 잎을 사람처럼 그렸다. | 속삭이고 있었다 / 가리고 있었다 / 덮고 있었다 | الهمس فعل إنسان: تشخيص. | Whispering is what people do: personification.
+
+@lesson G2 | 시조 | سيجو: قصيدة من ثلاثة أسطر | Sijo, a poem in three lines
+intro | 시조 شعر كوري قديم ما زال الناس ينظمونه: ثلاثة أسطر فقط. نتعرّف شكله، ثم نقرأ أسطرًا لثلاثة شعراء كبار. | The 시조 is an old Korean form that people still write: just three lines. We learn its shape, then read lines by three great poets.
+sum | 초장، 중장، 종장: ثلاثة أسطر، في كل سطر أربع وحدات. والسطر الأخير يبدأ بثلاثة مقاطع دائمًا. | 초장, 중장, 종장: three lines of four groups each. The last line always opens with three syllables.
+# 초장, 중장, 종장 | الأسطر الثلاثة | The three lines
+rule | الأول 초장 يفتح الفكرة، والثاني 중장 يوسّعها، والثالث 종장 يفاجئ ويختم. | The first, 초장, opens the idea, 중장 widens it, 종장 turns it and closes.
+rule | في كل سطر أربع وحدات من ثلاثة أو أربعة مقاطع غالبًا، ونحو 45 مقطعًا في القصيدة كلها. | Each line has four groups, mostly of three or four syllables; the whole poem has about 45.
+rule | القاعدة الثابتة: يبدأ 종장 بثلاثة مقاطع، ثم وحدة أطول: خمسة مقاطع أو أكثر. | The fixed rule: 종장 opens with three syllables, then a longer group of five or more.
+- 초장 | السطر الأول من 시조 | the first line of a sijo
+- 중장 | السطر الأوسط | the middle line
+- 종장 | السطر الأخير | the last line
+- 글자 수를 맞추다 | يضبط عدد المقاطع | to keep to the number of syllables
+- 시조를 짓다 | ينظم سيجو | to compose a sijo
+> 시조는 세 줄로 이루어진 짧은 시이다. | السيجو قصيدة قصيرة من ثلاثة أسطر. | A sijo is a short poem made of three lines.
+> 종장의 첫 마디는 반드시 세 글자이다. | الوحدة الأولى في السطر الأخير ثلاثة مقاطع دائمًا. | The first group of the last line always has three syllables.
+? 시조는 모두 ___ 줄로 되어 있다. | 세 / 다섯 / 열두 | 초장، 중장، 종장 = ثلاثة أسطر. | 초장, 중장, 종장 = three lines.
+? 시조를 마무리하는 줄은 ___이다. | 종장 / 초장 / 중장 | السطر الأخير: 종장. | The last line: 종장.
+? 종장의 첫 마디로 알맞은 것은 “___”이다. | 두어라 / 바람 / 아름다운 날에 | ثلاثة مقاطع بالضبط: 두·어·라. | Exactly three syllables: 두·어·라.
+? 시조의 한 줄은 보통 ___ 마디로 나누어 읽는다. | 네 / 두 / 아홉 | في كل سطر أربع وحدات. | Each line has four groups.
+? 시조 한 편의 글자 수는 ___ 정도이다. | 마흔다섯 자 / 열다섯 자 / 이백 자 | نحو 45 مقطعًا. | About 45 syllables.
+? 현대에도 시조를 ___ 시인이 있다. | 짓는 / 입는 / 파는 | ينظم الشعر: 시조를 짓다. | To compose verse: 시조를 짓다.
+# 옛 시인의 목소리 | أصوات شعراء قدامى | Voices of old poets
+rule | 정몽주 (أواخر عهد 고려) في الوفاء: 일편단심 = قلب واحد لا يتغيّر. | 정몽주 (late 고려) on loyalty: 일편단심 = one heart that never changes.
+rule | 황진이 تقصّ من ليل الشتاء الطويل قطعة لتحفظها، و윤선도 أصدقاؤه خمسة: ماء وصخر وصنوبر وخيزران وقمر. | 황진이 cuts a piece from a long winter night to keep it. 윤선도's five friends: water, rock, pine, bamboo, moon.
+rule | -(으)랴 سؤال قديم معناه النفي: 있으랴 = 있겠는가. | -(으)랴 is an old question that means “no”: 있으랴 = 있겠는가.
+- 일편단심 | قلب وفيّ لا يتغيّر | a loyal, unchanging heart
+- 기나긴 밤 | ليل طويل طويل | a long, long night
+- 동짓달 | الشهر القمري الحادي عشر، قلب الشتاء | the eleventh lunar month, midwinter
+- 송죽 | الصنوبر والخيزران | pine and bamboo
+> 임 향한 일편단심이야 가실 줄이 있으랴. | هل يزول وفاء قلبي لسيّدي؟ (정몽주) | Could my heart's loyalty to my lord ever fade? (정몽주)
+> 동짓달 기나긴 밤을 한 허리를 베어 내어… | أقطع من وسط ليل الشتاء الطويل قطعة. (황진이) | I'll cut a piece from the waist of midwinter's long night. (황진이)
+> 내 벗이 몇이나 하니 수석과 송죽이라. | كم صديقًا لي؟ الماء والصخر والصنوبر والخيزران. (윤선도) | How many friends have I? Water and rock, pine and bamboo. (윤선도)
+? “가실 줄이 있으랴”는 마음이 절대로 ___는 뜻이다. | 변하지 않는다 / 돌아오지 않는다 / 움직이면 안 된다 | -(으)랴 سؤال معناه النفي: لن يزول. | -(으)랴 asks but means “no”: it will never fade.
+? 황진이는 겨울밤을 ___처럼 잘라서 간직하려고 했다. | 옷감 / 노래 / 얼음 | تقصّ الليل من وسطه كما يُقصّ القماش. | She cuts the night at the waist, as one cuts cloth.
+? 윤선도의 다섯 벗에 들어가지 않는 것은 ___이다. | 새 / 달 / 돌 | الخمسة: ماء، صخر، صنوبر، خيزران، قمر. | The five are water, rock, pine, bamboo and moon.
+? 정몽주의 시조에 담긴 마음은 ___이다. | 변함없는 충성 / 가벼운 농담 / 여행의 즐거움 | 일편단심 = وفاء لا يتغيّر. | 일편단심 = unchanging loyalty.
+? “임 향한”은 시조의 형식에 맞게 ___ 글자이다. | 세 / 네 / 다섯 | بداية 종장: 임·향·한. | The opening of 종장: 임·향·한.
+? “무엇을 더 바라랴”를 요즘 말로 하면 “무엇을 더 ___?”이다. | 바라겠는가 / 바랐구나 / 바라더니 | -(으)랴 = -겠는가. | -(으)랴 = -겠는가.
+
+@lesson R1 | 읽기: 문에 적힌 시 | قراءة: قصيدة على الباب | Reading: The poem on the door
+intro | في محطات مترو سيول نجد قصائد على أبواب الرصيف الزجاجية. نور تقرأ واحدة كل صباح، حتى جاء يوم تأخّر فيه القطار. | On the glass platform doors of Seoul's metro one finds poems. Nur reads the same one every morning, until a day when the train is late.
+sum | «الانتظار باب»: استعارة فُتحت أمام عيوننا. وتعلّمنا عبارات نصف بها كتابة بارعة أو مكررة. | “Waiting is a door”: a metaphor that opened before our eyes. And we learned expressions for brilliant or monotonous writing.
+# 문에 적힌 시 | قصيدة على الباب | The poem on the door
+rule | 갈라지다 = ينشقّ نصفين: حين يُفتح الباب تنشقّ القصيدة أيضًا. | 갈라지다 = to split: when the door opens, the poem splits too.
+rule | لاحظ كيف يجيب الشاعر: لا يشرح الاستعارة، بل يترك الباب يجيب. | Notice the poet's answer: he doesn't explain the metaphor, he lets the door answer.
+- 승강장 | رصيف القطار | platform
+- 갈라지다 | ينشقّ | to split apart
+- 기다림 | الانتظار | waiting
+- 정거장 | محطة، موقف | stop, station
+> 아침마다 누르는 승강장 유리문에 적힌 시를 읽었다. | كل صباح كانت نور تقرأ قصيدة على باب الرصيف الزجاجي. | Every morning Nur read the poem on the glass platform door.
+> 왼쪽 문에는 “기다림은”, 오른쪽 문에는 “문이다”라고 쓰여 있었다. | على الباب الأيسر: «الانتظار»، وعلى الأيمن: «باب». | On the left door stood “Waiting is”, on the right door “a door”.
+> 문이 열릴 때마다 시도 둘로 갈라졌다. | وكلما فُتح الباب انشقّت القصيدة نصفين. | Each time the doors opened, the poem split in two.
+> 열차가 늦은 어느 날, 누르는 그 시를 작게 읊어 보았다. | وفي يوم تأخّر فيه القطار أنشدتها نور بصوت خافت. | One day, when the train was late, Nur recited it under her breath.
+> 옆에 있던 할아버지가 말씀하셨다. “그 시, 제가 썼습니다.” | قال الشيخ الواقف بجانبها: «تلك القصيدة أنا كتبتها». | The old man beside her said: “That poem? I wrote it.”
+> “왜 기다림이 문이에요?” 누르가 묻는 순간 열차가 들어왔다. | «ولماذا الانتظار باب؟» وفي لحظة سؤالها دخل القطار. | “Why is waiting a door?” she asked, just as the train came in.
+> 문이 열리고 시가 갈라졌다. “보세요, 기다리니까 열리지요?” | انفتح الباب وانشقّت القصيدة. «انظري، انتظرنا فانفتح!» | The doors opened, the poem split. “See? We waited, and it opened.”
+> 자리에 앉은 뒤에도 그 말의 여운은 세 정거장이나 이어졌다. | جلست، وبقي أثر كلامه ثلاث محطات كاملة. | Even after she sat down, his words lingered for three whole stops.
+? 시 전체를 한 문장으로 쓰면 “기다림은 ___이다.”가 된다. | 문 / 열차 / 여운 | نصف على اليسار ونصف على اليمين. | One half on the left, one on the right.
+? 시가 둘로 갈라지는 것은 ___ 때이다. | 문이 열릴 / 비가 올 / 누르가 읊을 | 문이 열릴 때마다. | 문이 열릴 때마다.
+? 누르가 시를 읊은 날은 열차가 ___ 날이다. | 늦게 온 / 일찍 온 / 오지 않은 | 열차가 늦은 어느 날. | 열차가 늦은 어느 날.
+? 옆에 있던 할아버지는 ___이었다. | 시를 쓴 사람 / 열차의 기관사 / 역의 직원 | قال: 제가 썼습니다. | He said: 제가 썼습니다.
+? 누르의 질문에 대한 답은 ___ 보여 주었다. | 열리는 문이 / 두꺼운 책이 / 역의 안내문이 | انتظرنا فانفتح الباب. | They waited, and the door opened.
+? “기다림은 문이다”는 ___의 예이다. | 은유 / 직유 / 시조 | لا أداة تشبيه: استعارة. | No word for “like”: a metaphor.
+# 글솜씨를 말하는 사자성어 | عبارات عن براعة الكتابة | Expressions about writing
+rule | 화룡점정 من حكاية رسّام أضاف عيني التنين أخيرًا فطار: اللمسة التي تُكمل العمل. | 화룡점정 comes from a tale: a painter added the dragon's eyes last, and it flew off. The touch that completes a work.
+rule | نقول: 촌철살인의 한마디، 천편일률적인 이야기، 일필휘지로 쓰다. | We say 촌철살인의 한마디, 천편일률적인 이야기, 일필휘지로 쓰다.
+- 화룡점정 | اللمسة الأخيرة التي تُكمل العمل | the finishing touch that makes a work
+- 촌철살인 | كلمة قصيرة تصيب الصميم | a few words that strike home
+- 천편일률 | كلها على نمط واحد ممل | all in the same dull mould
+- 일필휘지 | يكتب بضربة ريشة واحدة بلا توقف | writing it off in one sweep of the brush
+> 마지막 한 줄이 이 시의 화룡점정이다. | السطر الأخير هو اللمسة التي أكملت القصيدة. | The last line is the finishing touch of this poem.
+> 요즘 드라마는 줄거리가 천편일률적이다. | حبكات مسلسلات هذه الأيام كلها على نمط واحد. | The plots of recent dramas are all in the same mould.
+? 짧지만 핵심을 찌르는 ___의 한마디였다. | 촌철살인 / 천편일률 / 일필휘지 | كلمة قصيرة تصيب الصميم: 촌철살인. | Short and to the heart of it: 촌철살인.
+? 그는 붓을 들자마자 ___로 편지를 써 내려갔다. | 일필휘지 / 화룡점정 / 시행착오 | كتب بلا توقف: 일필휘지. | He wrote without a pause: 일필휘지.
+? 이 가게의 기념품은 ___적이어서 특별한 것이 없다. | 천편일률 / 촌철살인 / 화룡점정 | كلها متشابهة: 천편일률적. | They're all alike: 천편일률적.
+? 완성된 그림에 작은 새 한 마리를 넣은 것이 ___이었다. | 화룡점정 / 일필휘지 / 천편일률 | اللمسة التي أكملت اللوحة. | The touch that completed the picture.
+? “천편일률”은 보통 ___ 말로 쓴다. | 비판하는 / 칭찬하는 / 축하하는 | الرتابة عيب، فالعبارة نقد. | Sameness is a fault, so it is criticism.
+? 촌철살인은 말이 ___ 때 어울린다. | 짧고 날카로울 / 길고 장황할 / 느리고 조용할 | قصيرة وحادّة. | Short and sharp.
+
+@lesson Q1 | 70과 복습 | مراجعة الوحدة 70 | Review: unit 70
+intro | مراجعة كلمات الشعر والنقد، والصور البلاغية، وشكل قصيدة 시조. | Review of the words of poetry and criticism, of images, and of the shape of the 시조.
+sum | راجعنا الوحدة 70. التالي: الاقتصاد والعولمة، والكلام بالأرقام. | Unit 70 reviewed. Next: the economy and globalisation, and talking with figures.
+words
+# 말의 맛 | طعم الكلام | The taste of words
+rule | 처럼 قبل الفعل والصفة، و같은 قبل الاسم، و-듯이 بعد الفعل. | 처럼 before verbs and adjectives, 같은 before nouns, -듯이 after a verb.
+rule | السيجو: ثلاثة أسطر، ويبدأ الأخير بثلاثة مقاطع. | A sijo: three lines, and the last opens with three syllables.
+- 말맛 | طعم الكلمة ورنينها | the flavour of a word
+- 글을 다듬다 | يصقل النص | to polish a text
+- 시집 한 권 | ديوان شعر | a book of poems
+- 다시 읽고 싶은 글 | نص نودّ أن نعيد قراءته | a text one wants to read again
+> 그는 짧은 글도 여러 번 다듬는다. | يصقل حتى النص القصير مرات كثيرة. | He polishes even a short text many times.
+> 좋은 시는 읽을 때마다 다른 얼굴을 보여 준다. | القصيدة الجيدة تُرينا وجهًا آخر في كل قراءة. | A good poem shows a different face at every reading.
+? “파도가 손을 흔든다”에 쓰인 표현 방법은 ___이다. | 의인법 / 직유 / 운율 | الموج يلوّح كالإنسان: تشخيص. | The waves wave like people: personification.
+? 눈이 깃털___ 조용히 내려앉았다. | 처럼 / 같은 / 에게 | قبل الفعل وظرفه: 처럼. | Before a verb and its adverb: 처럼.
+? 꼭 필요한 말만 쓴 ___ 편지였다. | 간결한 / 장황한 / 진부한 | لا كلمة زائدة: 간결하다. | Not a word too many: 간결하다.
+? 어디서 백 번은 들은 듯한 ___ 표현은 피하자. | 진부한 / 기발한 / 섬세한 | سمعناه كثيرًا: 진부하다. | Heard too often: 진부하다.
+? 시조에서 첫 마디가 반드시 세 글자인 줄은 ___이다. | 종장 / 초장 / 중장 | القاعدة الثابتة في السطر الأخير. | The fixed rule of the last line.
+? 낭송이 끝난 뒤에도 아름다운 ___이 방 안에 남았다. | 여운 / 서평 / 문체 | الأثر الذي يبقى: 여운. | What lingers: 여운.
+? ___ 보면 평범한 이야기지만 읽을수록 깊다. | 언뜻 / 끝내 / 일부러 | للوهلة الأولى: 언뜻 보면. | At first glance: 언뜻 보면.
+? 그의 짧은 농담은 문제의 핵심을 찌르는 ___이었다. | 촌철살인 / 천편일률 / 격세지감 | كلمة قصيرة تصيب الصميم. | A few words that strike home.

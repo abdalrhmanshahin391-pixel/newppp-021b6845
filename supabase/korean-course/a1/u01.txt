@@ -3,7 +3,7 @@
 @words W1 | التحية والوداع | Hello and goodbye
 안녕하세요 | مرحبًا، السلام عليكم | hello | 안녕하세요, 리나 씨. | مرحبًا يا لينا. | Hello, Lina. | 👋
 안녕히 가세요 | مع السلامة (لمن يغادر) | goodbye (to someone leaving) | 선생님, 안녕히 가세요. | مع السلامة يا أستاذ. | Goodbye, teacher. | 🚶
-안녕히 계세요 | مع السلامة (لمن يبقى) | goodbye (to someone staying) | 지은 씨, 안녕히 계세요. | ابقي بسلام يا جيئون. | Goodbye, Jieun. | 🏠
+안녕히 계세요 | مع السلامة (لمن يبقى) | goodbye (to someone staying) | 지은 씨, 안녕히 계세요. | مع السلامة يا جيئون. | Goodbye, Jieun. | 🏠
 안녕히 주무세요 | تصبح على خير (باحترام) | good night (polite) | 어머니, 안녕히 주무세요. | تصبحين على خير يا أمي. | Good night, Mother. | 🌙
 감사합니다 | شكرًا جزيلًا | thank you very much | 선생님, 감사합니다. | شكرًا جزيلًا يا أستاذ. | Thank you very much, teacher. | 🙏
 고마워요 | شكرًا (بلطف) | thanks | 민수 씨, 고마워요. | شكرًا يا مينسو. | Thanks, Minsu. | 😊
@@ -26,7 +26,7 @@ sum | صرنا نقول: 저는 리나예요. ونسأل: 이름이 뭐예요? �
 # 저는 리나예요 | أنا لينا | I'm Lina
 rule | لنقول من نحن: 저는 ثم الاسم وتلتصق به 예요 أو 이에요: 리나예요، 칼리드예요. | To say who you are: 저는, then the name with 예요 or 이에요 written onto it: 리나예요, 칼리드예요.
 rule | بعد حركة نكتب 예요، وبعد حرف ساكن 이에요: 사라예요، 지은이에요. | After a vowel write 예요, after a consonant 이에요: 사라예요, 지은이에요.
-rule | نسأل عن الاسم: 이름이 뭐예요? والسؤال هنا بنبرة صاعدة وعلامة ؟ فقط. | Ask for a name: 이름이 뭐예요? Only the rising voice and the ? make it a question.
+rule | نسأل عن الاسم: 이름이 뭐예요? والجملة العادية تصير سؤالًا بنبرة صاعدة وعلامة ؟ فقط: 사라 씨예요? | Ask for a name: 이름이 뭐예요? A plain sentence becomes a question just with a rising voice and a ?: 사라 씨예요?
 - 저는 리나예요. | أنا لينا. | I'm Lina.
 - 제 이름은 리나예요. | اسمي لينا. | My name is Lina.
 - 이름이 뭐예요? | ما اسمك؟ | What is your name?
@@ -92,9 +92,9 @@ rule | نردّ السؤال بالاسم و 는요 أو 은요: 사라 씨는�
 - 저도 잘 지내요. | وأنا بخير أيضًا. | I'm fine too.
 > 네, 저는 잘 지내요. | نعم، أنا بخير. | Yes, I'm fine.
 > 저는 오늘 조금 피곤해요. | أنا متعب قليلًا اليوم. | I'm a little tired today.
-? 리나 씨, 잘 ___? | 지내세요 / 주무세요 / 가세요 | نسأل عن الحال: 잘 지내세요? | We ask how someone is: 잘 지내세요?
+? – 리나 씨, 잘 ___? – 네, 잘 지내요. | 지내세요 / 주무세요 / 가세요 | نسأل عن الحال: 잘 지내세요? | We ask how someone is: 잘 지내세요?
 ? – 잘 지내세요? – 네, 잘 ___. | 지내요 / 지내세요 / 뭐예요 | عن أنفسنا بلا 세: 지내요. | About ourselves without 세: 지내요.
-? 저는 잘 지내요. 사라 씨___? | 는요 / 예요 / 도 | نردّ السؤال: 사라 씨는요? | We return the question: 사라 씨는요?
+? 저는 잘 지내요. 사라 씨___? | 는요 / 은요 / 예요 | نردّ السؤال، و 씨 تنتهي بحركة: 사라 씨는요? | We return the question, and 씨 ends in a vowel: 사라 씨는요?
 ? – 잘 지내세요? – 아니요, 조금 ___. | 피곤해요 / 반가워요 / 고마워요 | الجواب «لا»، إذن: 피곤해요 (متعب). | The answer is “no”, so: 피곤해요 (tired).
 ? – 저는 잘 지내요. – 저___ 잘 지내요. | 도 / 씨 / 뭐 | 저도 = وأنا أيضًا. | 저도 = me too.
 ? ___, 잘 지내요. 감사합니다. | 네 / 아니요 / 여기요 | نعم، أنا بخير: 네. | Yes, I'm fine: 네.
@@ -120,9 +120,9 @@ rule | بين الأصدقاء تكفي 안녕 للسلام وللوداع. | Am
 intro | الأبجدية الكورية اسمها 한글، وفيها حروف قليلة نجمعها في مربّعات: كل مربّع مقطع واحد. نتعلّم هنا ست حركات وخمسة حروف. | The Korean alphabet is called 한글. It has few letters, and we build them into blocks: one block is one syllable. Here are six vowels and five consonants.
 sum | نقرأ الآن: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ و ㄱ ㄴ ㄷ ㄹ ㅁ، وكلمات مثل 나무 و 다리. | We can now read ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ and ㄱ ㄴ ㄷ ㄹ ㅁ, and words such as 나무 and 다리.
 # ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ | الحركات الست | Six vowels
-rule | الحركة حرف كامل يُكتب دائمًا، وليست علامة فوق الحرف كما في العربية. | A vowel is a full letter and is always written, never a small mark above another letter.
+rule | الحركة حرف كامل يُكتب دائمًا، وليست علامة صغيرة كالفتحة والضمة في العربية. | A vowel is a full letter and is always written, never a small mark above another letter.
 rule | لا يبدأ المقطع بحركة وحدها: نضع قبلها ㅇ وهو هنا صامت: 아، 오. | A syllable never starts with a bare vowel: put ㅇ before it, silent here: 아, 오.
-rule | الحركة الطويلة تقف على اليمين: 아. والحركة النائمة تقف تحت: 오. | A tall vowel stands on the right: 아. A flat vowel lies below: 오.
+rule | الحركة العمودية تقف على يمين الحرف: 아. والحركة الأفقية توضع تحته: 오. | A tall vowel stands on the right: 아. A flat vowel lies below: 오.
 = ㅏ | a = فتحة طويلة قليلًا كما في «باب» | a as in “father”
 = ㅓ | eo = بين a و o، والفم مفتوح | eo, like the o in “son”, mouth open
 = ㅗ | o كما في «يوم» بالعامية، والشفتان مدوّرتان | o as in “go”, lips round
@@ -164,7 +164,7 @@ rule | نكتب من اليسار إلى اليمين، ونترك فراغًا 
 - 우리 | نحن (uri) | we (uri)
 - 어머니 | أم (eomeoni) | mother (eomeoni)
 > 이거는 우리 나무예요. | هذه شجرتنا. | This is our tree.
-> 여기는 다리예요. | هنا الجسر. | Here is the bridge.
+> 여기는 다리예요. | هنا جسر. | This is a bridge.
 ? 이거는 ___예요. 🌳 | 나무 / 다리 / 거미 | الشجرة: 나무. | The tree: 나무.
 ? 저거는 ___예요. 🌉 | 다리 / 머리 / 구두 | الجسر: 다리. | The bridge: 다리.
 ? 이거는 ___예요. 🥩 | 고기 / 거미 / 아이 | اللحم: 고기. | The meat: 고기.
@@ -194,18 +194,18 @@ rule | اقرأ الحوار سطرًا سطرًا. لاحظ أن لينا تق�
 ? 민수: “안녕하세요. 저는 ___예요.” | 민수 / 리나 / 선생님 | مينسو يقول اسمه. | Minsu says his name.
 ? 리나: “네, 민수 씨. ___.” | 반가워요 / 늦었어요 / 죄송합니다 | تردّ لينا: 반가워요. | Lina answers: 반가워요.
 # 리나처럼 말해요 | نتكلم مثل لينا | Let's talk like Lina
-rule | إذا لم تفهم فقل: 잘 모르겠어요. واطلب الإعادة: 다시 한 번 말해 주세요. | If you don't understand: 잘 모르겠어요. To hear it again: 다시 한 번 말해 주세요.
+rule | إذا لم تفهم فقل: 잘 모르겠어요. واطلب الإعادة: 한 번 더 말해 주세요. | If you don't understand: 잘 모르겠어요. To hear it again: 한 번 더 말해 주세요.
 rule | نطلب بأدب بـ 주세요: 천천히 말해 주세요. | We ask politely with 주세요: 천천히 말해 주세요.
 rule | لنسأل عن كلمة: 이거는 한국어로 뭐예요? | To ask for a word: 이거는 한국어로 뭐예요?
 - 알겠어요. | فهمتُ. | I understand.
 - 잘 모르겠어요. | لا أعرف، لم أفهم. | I don't know, I don't understand.
-- 다시 한 번 말해 주세요. | قلها مرة أخرى من فضلك. | Please say it once more.
+- 한 번 더 말해 주세요. | قلها مرة أخرى من فضلك. | Please say it once more.
 - 한국어로 뭐예요? | ما هو بالكورية؟ | What is it in Korean?
-> 천천히 한 번 말해 주세요. | قلها مرة واحدة ببطء من فضلك. | Please say it once, slowly.
+> 천천히 다시 말해 주세요. | قلها مرة أخرى ببطء من فضلك. | Please say it again, slowly.
 > 이거는 한국어로 뭐예요? | ما هذا بالكورية؟ | What is this in Korean?
 ? 선생님, 잘 ___. 다시 말해 주세요. | 모르겠어요 / 알겠어요 / 반가워요 | نطلب الإعادة لأننا لم نفهم. | We ask again because we don't understand.
 ? 네, ___. 감사합니다. | 알겠어요 / 모르겠어요 / 늦었어요 | «نعم» والشكر: فهمت. | “Yes” and thanks: I understand.
-? 다시 한 ___ 말해 주세요. | 번 / 씨 / 분은 | 한 번 = مرة واحدة. | 한 번 = one time.
+? 한 ___ 더 말해 주세요. | 번 / 씨 / 분은 | 한 번 = مرة واحدة. | 한 번 = one time.
 ? 어서 오세요. 여기 ___. | 앉으세요 / 늦었어요 / 모르겠어요 | تفضّل بالجلوس: 앉으세요. | Please sit down: 앉으세요.
 ? 이거는 ___로 뭐예요? | 한국어 / 선생님 / 친구 | بالكورية: 한국어로. | In Korean: 한국어로.
 ? – 죄송합니다. 늦었어요. – 아니요, ___. | 괜찮아요 / 반가워요 / 맞아요 | نطمئن من اعتذر: 괜찮아요. | We reassure someone who says sorry: 괜찮아요.

@@ -1,0 +1,224 @@
+@unit 64 | مراجعة B2 والاختبار | Review of B2 and the test
+
+@words W1 | أسماء مجرّدة | Abstract nouns
+시각 | وجهة نظر، منظور | perspective, viewpoint | 아이의 시각에서 다시 생각해 봤어요. | فكّرت في الأمر من جديد من زاوية نظر طفل. | I thought about it again from a child's point of view. | 👓
+맥락 | سياق | context | 그 말은 맥락을 알아야 이해돼요. | لا يُفهم ذلك الكلام إلا بمعرفة السياق. | You need the context to understand those words. | 🧵
+균형 | توازن | balance | 일과 휴식의 균형이 중요해요. | التوازن بين العمل والراحة مهمّ. | The balance between work and rest matters. | ⚖️
+한계 | حدّ، حدود القدرة | limit | 혼자 하는 공부에는 한계가 있어요. | للدراسة وحدك حدود. | There is a limit to studying alone. | 🚧
+기준 | معيار | standard, criterion | 집을 고르는 기준은 사람마다 달라요. | معيار اختيار البيت يختلف من شخص لآخر. | Everyone has different criteria for choosing a home. | 📏
+요소 | عنصر | element, factor | 물과 햇빛은 농사에 꼭 필요한 요소예요. | الماء والشمس عنصران لا بدّ منهما للزراعة. | Water and sunlight are essential elements for farming. | 🧩
+현상 | ظاهرة | phenomenon | 무지개는 아름다운 자연 현상이에요. | قوس قزح ظاهرة طبيعية جميلة. | A rainbow is a beautiful natural phenomenon. | 🌈
+개념 | مفهوم | concept | 수학에서는 공식보다 개념이 먼저예요. | في الرياضيات يأتي المفهوم قبل المعادلة. | In maths the concept comes before the formula. | 📘
+태도 | موقف، سلوك | attitude | 새 직원은 일하는 태도가 성실해요. | سلوك الموظف الجديد في العمل جادّ. | The new employee has a diligent attitude to work. | 🙋
+측면 | جانب من الموضوع | aspect, side | 이 문제는 여러 측면에서 봐야 해요. | يجب أن ننظر إلى هذه المسألة من جوانب عدة. | We have to look at this problem from several sides. | 🎲
+가치 | قيمة | value, worth | 그 낡은 시계는 저에게 큰 가치가 있어요. | لتلك الساعة القديمة قيمة كبيرة عندي. | That old watch has great value for me. | 💎
+영향력 | نفوذ، قدرة على التأثير | influence | 유명한 사람의 한마디는 영향력이 커요. | كلمة واحدة من شخص مشهور لها تأثير كبير. | A single word from a famous person has great influence. | 📣
+* 두 사람은 같은 일을 다른 {시각}에서 본다. | ينظر الاثنان إلى الأمر نفسه من زاويتين مختلفتين. | The two see the same matter from different points of view.
+* 자전거를 탈 때는 {균형}을 잡아야 해요. | يجب أن تحافظ على توازنك حين تركب الدراجة. | You have to keep your balance on a bicycle.
+* 선수는 자신의 {한계}를 넘고 싶어 했다. | أراد اللاعب أن يتجاوز حدود قدرته. | The athlete wanted to go beyond their limits.
+* 앞뒤 {맥락} 없이 한 문장만 인용하면 위험해요. | من الخطر أن تقتبس جملة واحدة بلا سياق. | It's risky to quote one sentence without its context.
+* 물건의 {가치}는 가격만으로 정해지지 않아요. | لا تُحدَّد قيمة الشيء بسعره فقط. | The value of a thing isn't decided by its price alone.
+* 비판을 들을 때의 {태도}가 그 사람을 보여 준다. | الموقف عند سماع النقد يكشف حقيقة الإنسان. | A person's attitude to criticism shows who they are.
+
+@lesson S1 | 입장 지키기 | نثبت على موقفنا | Holding your ground
+intro | يعترض عليك الجميع، ورأيك لم يتغيّر. كيف تعترف بما هو صحيح في كلامهم وتبقى على موقفك بهدوء؟ | Everyone objects, but your opinion hasn't changed. How do you admit what is right in their words and still calmly keep to your position?
+sum | نعترف بجزء: 그 점은 인정합니다만. ونثبت: 그래도 제 생각에는 변함이 없습니다. | Admit a part: 그 점은 인정합니다만. Stand firm: 그래도 제 생각에는 변함이 없습니다.
+# 그 점은 인정합니다만 | أعترف بهذه النقطة، لكن | I grant you that, but
+rule | نعترف بما هو صحيح أولًا: 그 점은 인정합니다만… ثم نذكر رأينا. | First admit what is right: 그 점은 인정합니다만… then give your view.
+rule | -습니다만 = -지만 في الكلام الرسمي: 죄송합니다만، 비쌉니다만. | -습니다만 is the formal -지만: 죄송합니다만, 비쌉니다만.
+rule | نعيد كلام الآخر لنُظهر أننا فهمناه: …다는 말씀이시죠? | Repeat the other's point to show you understood: …다는 말씀이시죠?
+- 그 점은 인정합니다만 | أعترف بهذه النقطة، لكن | I admit that point, but
+- 일리가 있습니다. | في كلامك شيء من الصواب. | You have a point.
+- 비용이 문제라는 말씀이시죠? | تقصد أن التكلفة هي المشكلة؟ | You mean the cost is the problem?
+- 그렇다고 해도 | حتى لو كان الأمر كذلك | even so
+> 비용이 드는 점은 인정합니다만 안전이 먼저입니다. | أعترف أنه مكلف، لكن السلامة أولًا. | I admit that it costs money, but safety comes first.
+> 말씀하신 내용에도 일리가 있습니다. | في ما قلتموه شيء من الصواب أيضًا. | There is something in what you say, too.
+? 시간이 걸린다는 점은 ___ 품질이 더 중요합니다. | 인정합니다만 / 인정하니까 / 인정하려고 | نعترف ثم نعارض: -습니다만. | Admit, then object: -습니다만.
+? 선생님 말씀에도 ___가 있습니다. 하지만 저는 다르게 봅니다. | 일리 / 핑계 / 한계 | في الكلام صواب: 일리가 있다. | There is a point in it: 일리가 있다.
+? 다시 말해 예산이 부족하다는 ___이시죠? | 말씀 / 표정 / 침묵 | نعيد كلام الآخر باحترام: 말씀. | Repeating the other's words politely: 말씀.
+? 값이 조금 비쌉니다. ___ 이 제품을 사겠습니다. 튼튼하니까요. | 그렇다고 해도 / 그러므로 / 이로 인해 | رغم السعر: 그렇다고 해도. | In spite of the price: 그렇다고 해도.
+? 죄송___ 오늘은 어렵겠습니다. | 합니다만 / 하니까 / 해서는 | الاعتذار الرسمي قبل الرفض: 죄송합니다만. | The formal apology before a refusal: 죄송합니다만.
+? 상대의 말을 존중하는 표현은 “___”이다. | 그렇게 보실 수도 있습니다 / 말도 안 됩니다 / 그만하세요 | نحترم الرأي الآخر ثم نجيب. | Respect the other view, then answer.
+# 제 생각에는 변함이 없습니다 | لم يتغيّر رأيي | My view has not changed
+rule | نثبت بهدوء: 그래도 제 생각에는 변함이 없습니다. | Stand firm calmly: 그래도 제 생각에는 변함이 없습니다.
+rule | نقول ما لا نتنازل عنه: 이것만은 양보할 수 없습니다. | Say what you won't give up: 이것만은 양보할 수 없습니다.
+rule | ونختم باحترام: 의견은 다르지만 존중합니다. | And close with respect: 의견은 다르지만 존중합니다.
+- 변함이 없습니다. | لم يتغيّر، ثابت. | It has not changed.
+- 이것만은 양보할 수 없습니다. | هذا وحده لا أتنازل عنه. | This is the one thing I can't give up.
+- 다시 한번 강조하고 싶습니다. | أودّ أن أؤكّد مرة أخرى. | I would like to stress once more.
+- 의견은 다르지만 존중합니다. | نختلف، لكنني أحترم رأيك. | We disagree, but I respect your view.
+> 그래도 제 생각에는 변함이 없습니다. | مع ذلك لم يتغيّر رأيي. | Even so, my view has not changed.
+> 안전만은 절대로 양보할 수 없습니다. | السلامة وحدها لا أتنازل عنها أبدًا. | Safety is the one thing I can never give up.
+? 좋은 말씀 감사합니다. 그래도 제 생각에는 ___이 없습니다. | 변함 / 필요 / 한계 | الرأي ثابت: 변함이 없다. | The view stands: 변함이 없다.
+? 다른 것은 괜찮지만 이것___ 양보할 수 없습니다. | 만은 / 마다 / 밖에 | هذا وحده: 만은. | This one thing only: 만은.
+? 휴식 시간이 필요하다는 점을 다시 한번 ___ 싶습니다. | 강조하고 / 취소하고 / 포기하고 | نؤكّد النقطة: 강조하다. | Stressing a point: 강조하다.
+? 우리는 의견이 다르지만 저는 선생님의 생각을 ___. | 존중합니다 / 무시합니다 / 의심합니다 | ختام محترم: 존중하다. | A respectful close: 존중하다.
+? 입장을 바꾸지 않은 사람은 “___”라고 말한다. | 제 생각은 그대로입니다 / 제 생각이 틀렸네요 / 말씀대로 하겠습니다 | 그대로 = كما هو، لم يتغيّر. | 그대로 = as it was, unchanged.
+? 세 시간을 토론했지만 두 사람 모두 자기 입장을 끝까지 ___. | 지켰다 / 바꿨다 / 버렸다 | «لكن» و«حتى النهاية»: ثبت على موقفه. | “But” and “to the end”: they held their ground.
+
+@words W2 | كلمات صغيرة تغيّر المعنى | Small words, big nuance
+다소 | إلى حدّ ما، قليلًا | somewhat, rather | 이 문제는 초보자에게 다소 어려워요. | هذه المسألة صعبة قليلًا على المبتدئ. | This question is somewhat hard for beginners. | 🌡️
+굳이 | بلا داعٍ، متكلّفًا العناء | going out of one's way, needlessly | 가까우니까 굳이 차를 탈 필요가 없어요. | المكان قريب فلا داعي لركوب السيارة. | It's close, so there's really no need to go by car. | 🙅
+어차피 | على أي حال، ما دام الأمر سيحدث | anyway, in any case | 어차피 늦었으니까 천천히 갑시다. | تأخّرنا على أي حال، فلنمشِ على مهل. | We're late anyway, so let's take our time. | 🤷
+차라리 | الأفضل من هذا أن | rather, would sooner | 이렇게 막히면 차라리 걷는 게 빨라요. | مع هذا الازدحام الأفضل أن نمشي. | With traffic like this we'd be better off walking. | 🚶
+도저히 | مهما حاولت لا | (not) possibly, simply (cannot) | 너무 매워서 도저히 못 먹겠어요. | حارّ جدًا، لا أستطيع أكله مهما حاولت. | It's so spicy that I simply can't eat it. | 🌶️
+결코 | أبدًا، قطعًا (مع النفي) | never, by no means (with a negative) | 성공은 결코 쉽게 오지 않아요. | لا يأتي النجاح بسهولة أبدًا. | Success never comes easily. | ⛔
+무려 | ما لا يقلّ عن (رقم كبير مدهش) | no less than, as many as | 그 책은 무려 천 쪽이나 돼요. | عدد صفحات ذلك الكتاب ألف كاملة. | That book has no less than a thousand pages. | 😮
+고작 | مجرّد، لا أكثر من (رقم قليل) | a mere, only | 하루 종일 일해서 고작 만 원을 벌었어요. | عملت طوال اليوم ولم أكسب إلا عشرة آلاف وون. | I worked all day and earned a mere ten thousand won. | 🪙
+간신히 | بصعوبة، بالكاد | barely, with difficulty | 뛰어가서 막차를 간신히 탔어요. | ركضت ولحقت بآخر حافلة بالكاد. | I ran and only just caught the last bus. | 🏃
+하필 | من سوء الحظّ أن يكون هذا بالذات | of all things, of all days | 하필 소풍날에 비가 와요. | من سوء الحظّ أنها تمطر في يوم الرحلة بالذات. | Of all days, it's raining on the day of the picnic. | 🌧️
+막상 | حين جاء وقت الفعل حقًا | when it actually came to it | 걱정했는데 막상 해 보니까 쉬웠어요. | قلقت، لكن حين جرّبت فعلًا كان سهلًا. | I was worried, but when I actually tried, it was easy. | 🎢
+마침 | في الوقت المناسب تمامًا | just at the right moment | 배가 고팠는데 마침 피자가 왔어요. | كنت جائعًا فوصلت البيتزا في وقتها. | I was hungry, and just then the pizza came. | 🍕
+* 그 비밀은 {결코} 말하지 않겠습니다. | لن أبوح بذلك السرّ أبدًا. | I will never tell that secret.
+* 시험 날이 {하필} 제 생일이에요. | من سوء الحظّ أن الامتحان يوم عيد ميلادي. | Of all days, the exam is on my birthday.
+* 공연에 {무려} 5만 명이 모였어요. | حضر الحفلة خمسون ألف شخص كاملون. | No fewer than fifty thousand people came to the show.
+* 비가 왔는데 {마침} 가방에 우산이 있었어요. | أمطرت، ولحسن الحظ كانت في حقيبتي مظلّة. | It rained, and luckily there was an umbrella in my bag.
+* 숙제를 미루느니 {차라리} 지금 끝내겠어요. | أن أنهي الواجب الآن أفضل من تأجيله. | I'd rather finish the homework now than put it off.
+* {도저히} 잠이 안 와서 책을 읽었어요. | لم أستطع النوم بأي حال فقرأت كتابًا. | I simply couldn't sleep, so I read a book.
+
+@lesson G1 | 문형 정리 | نجمع التراكيب | Sorting out the patterns
+intro | جمعنا في B2 تراكيب كثيرة. نرتّبها هنا في ثلاث سلال: السبب، والتنازل «رغم ذلك»، والحكم على الأمور. | We have gathered many patterns in B2. Here we sort them into three baskets: cause, concession (“even so”) and judgement.
+sum | السبب: 탓에، 나머지. «رغم»: -(으)ㅁ에도 불구하고، -더라도. الحكم: -기 마련이다، -(으)ㄹ 수밖에 없다. | Cause: 탓에, 나머지. “Although”: -(으)ㅁ에도 불구하고, -더라도. Judgement: -기 마련이다, -(으)ㄹ 수밖에 없다.
+# 왜 그렇게 되었는가 | لماذا حدث ذلك؟ | Why did it happen?
+rule | سبب نشكره 덕분에، سبب نلومه 탓에، مبالغة -(으)ㄴ 나머지. | A cause we thank 덕분에, one we blame 탓에, too much of something -(으)ㄴ 나머지.
+rule | -(으)로 인해 لغة تقارير محايدة، و -(으)니까 تصلح مع الطلب. | -(으)로 인해 is neutral report language; -(으)니까 goes with requests.
+- 더운 탓에 | بسبب الحرّ (لوم) | because of the heat (blaming)
+- 선생님 덕분에 | بفضل المعلّم | thanks to the teacher
+- 너무 긴장한 나머지 | من شدّة التوتّر | so nervous that
+- 지진으로 인해 | بسبب الزلزال (في تقرير) | owing to the earthquake (in a report)
+> 너무 긴장한 나머지 제 이름도 잊어버렸어요. | نسيت حتى اسمي من شدّة التوتّر. | I was so nervous that I even forgot my own name.
+> 친구들 덕분에 이사를 쉽게 끝냈어요. | أنهيت الانتقال بسهولة بفضل أصدقائي. | Thanks to my friends the move was easy.
+? 잠을 못 잔 ___ 하루 종일 머리가 아팠다. | 탓에 / 덕분에 / 대신에 | نتيجة سيئة نلوم سببها: 탓에. | A bad result with a cause to blame: 탓에.
+? 장학금 ___ 공부에만 집중할 수 있었어요. | 덕분에 / 탓에 / 나머지 | نتيجة جيدة: 덕분에. | A good result: 덕분에.
+? 너무 ___ 나머지 전화를 냉장고에 넣었다. | 바쁜 / 바빠 / 바쁠 | قبل 나머지 صيغة -(으)ㄴ. | -(으)ㄴ comes before 나머지.
+? (뉴스) 폭설___ 인해 도로가 통제되고 있습니다. | 로 / 으로 / 에 | بعد ㄹ نكتب 로: 폭설로 인해. | After ㄹ we write 로: 폭설로 인해.
+? 길이 ___ 조심해서 걸으세요. | 미끄러우니까 / 미끄러운 탓에 / 미끄러운 나머지 | مع الطلب: -(으)니까. | With a request: -(으)니까.
+? 창밖이 갑자기 조용해졌___ 나가 보았다. | 기에 / 거나 / 든지 | لاحظت شيئًا فتصرّفت: -기에. | I noticed something and acted: -기에.
+# 그래도, 비록 | رغم ذلك | Even so, although
+rule | أمر حدث فعلًا: -(으)ㅁ에도 불구하고 = على الرغم من. | Something that is really so: -(으)ㅁ에도 불구하고 = in spite of.
+rule | أمر نفترضه: -더라도، -다 하더라도 = حتى لو. | Something we suppose: -더라도, -다 하더라도 = even if.
+rule | -기는커녕 = فضلًا عن أن، بل العكس: 쉬기는커녕 더 바빴다. | -기는커녕 = far from: 쉬기는커녕 더 바빴다.
+- 비가 왔음에도 불구하고 | على الرغم من المطر | in spite of the rain
+- 실패하더라도 | حتى لو فشلت | even if one fails
+- 아무리 바빠도 | مهما كنت مشغولًا | however busy one is
+- 쉬기는커녕 | فضلًا عن أن يستريح | far from resting
+> 비가 왔음에도 불구하고 많은 사람이 모였다. | اجتمع كثيرون على الرغم من المطر. | In spite of the rain many people came.
+> 실패하더라도 한번 도전해 보고 싶어요. | أودّ أن أجرّب حتى لو فشلت. | Even if I fail, I'd like to give it a try.
+? 내일 비가 ___ 등산을 갈 거예요. 약속했으니까요. | 오더라도 / 와서 / 오느라고 | أمر نفترضه: -더라도. | Something we suppose: -더라도.
+? 많이 노력했음에도 ___ 시험에 떨어졌다. | 불구하고 / 막론하고 / 비롯하여 | العبارة: -(으)ㅁ에도 불구하고. | The phrase: -(으)ㅁ에도 불구하고.
+? 고맙다는 말을 ___ 인사도 안 했다. | 하기는커녕 / 할 뿐만 아니라 / 하기 때문에 | لم يشكر، بل لم يسلّم حتى: -기는커녕. | Far from thanking, not even a hello: -기는커녕.
+? ___ 바빠도 아침은 꼭 먹어요. | 아무리 / 별로 / 드디어 | الزوج: 아무리 -아/어도. | The pair: 아무리 -아/어도.
+? 나이를 ___하고 누구나 참가할 수 있다. | 막론 / 불구 / 포함 | بغضّ النظر عن: 을/를 막론하고. | Regardless of: 을/를 막론하고.
+? 한 번 실패했다고 해서 끝난 ___은 아니다. | 것 / 수 / 줄 | -다고 해서 -(으)ㄴ/는 것은 아니다. | -다고 해서 -(으)ㄴ/는 것은 아니다.
+# 어떻게 판단하는가 | كيف نحكم على الأمر؟ | How do we judge it?
+rule | سنّة الحياة: -기 마련이다، -는 법이다. لا خيار: -(으)ㄹ 수밖에 없다. | The way of the world: -기 마련이다, -는 법이다. No choice: -(으)ㄹ 수밖에 없다.
+rule | يستحق: -(으)ㄹ 만하다. نهاية سيئة غالبًا: -기 십상이다. | Worth it: -(으)ㄹ 만하다. A likely bad end: -기 십상이다.
+rule | ندم: -(으)ㄹ걸 그랬다، -았/었어야 했다. | Regret: -(으)ㄹ걸 그랬다, -았/었어야 했다.
+- 누구나 실수하기 마련이다. | كل إنسان يخطئ، هذه سنّة الحياة. | Everyone makes mistakes sooner or later.
+- 갈 수밖에 없었다. | لم يكن أمامي إلا أن أذهب. | I had no choice but to go.
+- 일찍 출발할걸 그랬어요. | ليتني انطلقت باكرًا. | I wish I had left early.
+- 한번 가 볼 만해요. | يستحق الزيارة. | It's worth a visit.
+> 시간이 지나면 기억은 흐려지기 마련이다. | تبهت الذكريات مع مرور الوقت لا محالة. | With time, memories are bound to fade.
+> 막차가 끊겨서 걸어갈 수밖에 없었다. | فاتت آخر حافلة فلم يبقَ إلا المشي. | The last bus had gone, so I had no choice but to walk.
+? 겨울이 지나면 봄이 오___ 마련이다. | 기 / 는 / 면 | العبارة: -기 마련이다. | The phrase: -기 마련이다.
+? 우산을 ___ 그랬어요. 옷이 다 젖었어요. | 가져올걸 / 가져와서 / 가져오면 | ندم على ما لم نفعل: -(으)ㄹ걸 그랬다. | Regret about something not done: -(으)ㄹ걸 그랬다.
+? 다른 방법이 없어서 포기할 수___ 없었다. | 밖에 / 조차 / 만큼 | لا خيار آخر: -(으)ㄹ 수밖에 없다. | No other choice: -(으)ㄹ 수밖에 없다.
+? 경치가 아름다워서 한번 가 볼 ___ 곳이에요. | 만한 / 뻔한 / 척한 | يستحق الزيارة: -(으)ㄹ 만하다. | Worth a visit: -(으)ㄹ 만하다.
+? 그렇게 급하게 먹으면 체하기 ___이다. | 십상 / 다행 / 보람 | نهاية سيئة متوقّعة: -기 십상이다. | A likely bad end: -기 십상이다.
+? 어제 병원에 ___ 했어요. 오늘 더 아파요. | 갔어야 / 가느라 / 가려면 | كان يجب ولم نفعل: -았/었어야 했다. | It was needed but not done: -았/었어야 했다.
+
+@lesson G2 | 은/는·이/가·에·에서 | فروق دقيقة | Fine differences
+intro | أدوات تعلّمناها في الأسبوع الأول، وما زالت تُحيّر أصحاب المستوى العالي. حان وقت فهم الفروق الدقيقة. | We met these particles in our first weeks, and they still puzzle advanced learners. It's time to understand the fine differences.
+sum | 이/가 للجديد ولمن فعل، 은/는 للمعروف والمقارنة. 에 لمكان الوجود، 에서 لمكان الفعل والحدث. | 이/가 for what is new and who did it, 은/는 for the known and for contrast. 에 where a thing is, 에서 where something happens.
+# 은/는과 이/가 | المعروف والجديد | The known and the new
+rule | 이/가 لما يظهر أول مرة ولجواب «من؟»: 옛날에 한 왕이 살았다. 그 왕은… | 이/가 for what first appears and for the answer to “who?”: 옛날에 한 왕이 살았다. 그 왕은…
+rule | داخل جملة تصف اسمًا نستعمل 이/가 لا 은/는: 지은 씨가 만든 빵. | Inside a clause that describes a noun use 이/가, not 은/는: 지은 씨가 만든 빵.
+rule | للمقارنة بين شيئين 은/는: 커피는 마시지만 차는 안 마셔요. | For contrasting two things 은/는: 커피는 마시지만 차는 안 마셔요.
+- 누가 왔어요? | من جاء؟ | Who came?
+- 지은 씨가 만든 빵 | خبز صنعته جيئون | bread that Jieun made
+- 산은 좋지만 바다는 싫어요. | أحب الجبل ولا أحب البحر. | I like mountains, but not the sea.
+- 코끼리는 코가 길다. | الفيل خرطومه طويل. | Elephants have long trunks.
+> 옛날에 한 노인이 바닷가에 살았다. | كان في قديم الزمان شيخ يعيش على الشاطئ. | Once upon a time an old man lived by the sea.
+> 이것은 제가 직접 만든 가방이에요. | هذه حقيبة صنعتها بنفسي. | This is a bag I made myself.
+? – 이 꽃 누가 샀어요? – 민수 씨___ 샀어요. | 가 / 는 / 를 | جواب «من؟»: 이/가. | The answer to “who?”: 이/가.
+? 이것은 할머니___ 저에게 주신 반지예요. | 가 / 는 / 를 | داخل جملة تصف اسمًا: 이/가. | Inside a clause describing a noun: 이/가.
+? 고기는 좋아하지만 생선___ 안 좋아해요. | 은 / 이 / 에 | مقارنة بين شيئين: 은/는. | Contrasting two things: 은/는.
+? 기린은 목___ 길다. | 이 / 을 / 에 | الجزء الطويل فاعل 길다: 이/가. | The long part is the subject of 길다: 이/가.
+? 옛날 어느 마을에 가난한 농부___ 살았습니다. | 가 / 는 / 를 | يظهر أول مرة في الحكاية: 이/가. | Appearing for the first time in a tale: 이/가.
+? 비___ 오는 날에는 집에서 영화를 봐요. | 가 / 는 / 를 | جملة تصف 날: 비가 오는 날. | A clause describing 날: 비가 오는 날.
+# 에와 에서 | مكان الوجود ومكان الفعل | Being there, doing there
+rule | 에 = أين يوجد الشيء أو إلى أين يصل: 벽에 걸다، 의자에 앉다. | 에 = where a thing is or where it ends up: 벽에 걸다, 의자에 앉다.
+rule | 에서 = أين يحدث الفعل أو الحدث: 광장에서 음악회가 열린다. | 에서 = where an action or event takes place: 광장에서 음악회가 열린다.
+rule | 에서 تأتي أيضًا مع مؤسسة تفعل شيئًا: 시청에서 발표했다 = أعلنت البلدية. | 에서 also marks an institution that acts: 시청에서 발표했다 = city hall announced it.
+- 벽에 그림이 있다. | على الجدار لوحة. | There is a picture on the wall.
+- 벽에 그림을 걸었다. | علّقتُ اللوحة على الجدار. | I hung the picture on the wall.
+- 광장에서 음악회가 열린다. | تُقام حفلة موسيقية في الساحة. | A concert is held in the square.
+- 회사에서 선물을 줬다. | قدّمت الشركة هدية. | The company gave a present.
+> 저녁마다 광장에서 작은 시장이 열린다. | تُقام سوق صغيرة في الساحة كل مساء. | Every evening a small market is held in the square.
+> 학교에서 모든 학생에게 책을 나눠 주었다. | وزّعت المدرسة الكتب على جميع الطلاب. | The school gave out books to all the students.
+? 결혼식은 토요일에 호텔___ 열려요. | 에서 / 에 / 를 | مكان حدث: 에서. | The place of an event: 에서.
+? 이 도서관___ 오래된 지도가 많이 있어요. | 에는 / 에서는 / 까지 | مكان الوجود مع 있다: 에. | Where things are, with 있다: 에.
+? 피곤해서 벤치___ 잠깐 앉았어요. | 에 / 에서 / 를 | نستقرّ على المقعد: 에 앉다. | Ending up on the bench: 에 앉다.
+? 정부___ 새로운 정책을 발표했습니다. | 에서 / 에 / 까지 | مؤسسة تفعل شيئًا: 에서. | An institution that acts: 에서.
+? 아이들이 운동장___ 축구를 해요. | 에서 / 에 / 이 | مكان الفعل: 에서. | The place of an action: 에서.
+? 수첩___ 전화번호를 적어 놓았어요. | 에 / 에서 / 이 | المكتوب يستقرّ على الورق: 에 적다. | What is written ends up on the page: 에 적다.
+
+@lesson Q1 | 64과 복습 | مراجعة الوحدة 64 | Review: unit 64
+intro | مراجعة الأسماء المجرّدة، وكلمات الفروق الدقيقة، والثبات على الموقف، والأدوات 은/는 و 이/가 و 에 و 에서. | Review of abstract nouns, nuance words, holding your ground, and the particles 은/는, 이/가, 에 and 에서.
+sum | راجعنا الوحدة 64. التالي: الاختبار النهائي للمستوى B2. بالتوفيق! | Unit 64 reviewed. Next: the final test of level B2. Good luck!
+words
+# 작은 말의 큰 차이 | فروق صغيرة ومعنى كبير | Small words, big differences
+rule | 무려 للرقم الكبير المدهش، و 고작 للرقم القليل المخيّب. | 무려 for a surprisingly large number, 고작 for a disappointingly small one.
+rule | 결코 و 도저히 مع النفي: 결코 -지 않다، 도저히 못 하겠다. | 결코 and 도저히 go with a negative: 결코 -지 않다, 도저히 못 하겠다.
+- 일리가 있습니다. | في كلامك شيء من الصواب. | You have a point.
+- 변함이 없습니다. | لم يتغيّر، ثابت. | It has not changed.
+- 균형을 잡다 | يحافظ على توازنه | to keep one's balance
+- 하필 오늘 | اليوم بالذات، يا لسوء الحظ | today of all days
+> 막상 만나 보니까 정말 친절한 사람이었어요. | حين التقيته فعلًا وجدته لطيفًا جدًا. | When I actually met them, they were really kind.
+> 이 문제는 다양한 관점에서 봐야 합니다. | يجب أن ننظر إلى هذه المسألة من زوايا مختلفة. | We must look at this problem from various points of view.
+? 줄이 정말 길었어요. ___ 세 시간을 기다렸어요! | 무려 / 고작 / 굳이 | رقم كبير مدهش: 무려. | A surprisingly large number: 무려.
+? 너무 무거워서 혼자서는 ___ 못 들겠어요. | 도저히 / 마침 / 무려 | لا أستطيع مهما حاولت: 도저히. | I can't, however I try: 도저히.
+? 택시를 기다리는데 ___ 빈 차가 왔어요. 운이 좋았어요. | 마침 / 하필 / 굳이 | في الوقت المناسب: 마침. | At just the right moment: 마침.
+? 앞뒤 ___을 모르면 그 말을 오해할 수 있어요. | 맥락 / 균형 / 요소 | السياق: 맥락. | The context: 맥락.
+? 인구가 줄어드는 ___은 농촌에서 먼저 나타났다. | 현상 / 개념 / 태도 | ما نلاحظه يحدث: 현상. | Something seen to happen: 현상.
+? 그 점은 ___ 저는 여전히 반대합니다. | 인정합니다만 / 인정하려면 / 인정할까 봐 | نعترف ثم نعارض: -습니다만. | Admit, then object: -습니다만.
+? 이 사진은 아버지___ 찍어 주신 거예요. | 가 / 는 / 를 | داخل جملة تصف اسمًا: 이/가. | Inside a clause describing a noun: 이/가.
+? 다음 달에 우리 대학교___ 국제 회의가 열린다. | 에서 / 에 / 를 | مكان حدث: 에서. | The place of an event: 에서.
+
+@lesson Q2 | B2 종합 시험 | الاختبار النهائي للمستوى B2 | Final test: level B2
+intro | ستة عشر سؤالًا من وحدات B2 كلها: التراكيب أولًا ثم الكلمات والمواقف. اقرأ الجملة إلى آخرها، فالدليل كثيرًا ما يأتي في النهاية. | Sixteen questions from all the units of B2: patterns first, then words and situations. Read each sentence to the end; that is often where the clue is.
+sum | انتهى المستوى B2! صرت تناقش وتقنع وتكتب بأسلوب رسمي. التالي: C1 واللغة والهوية. | Level B2 is done! You can argue, persuade and write formally. Next: C1, starting with language and identity.
+# 문형 시험 | اختبار التراكيب | Patterns test
+rule | اسأل نفسك: هل حدث الأمر فعلًا أم نفترضه؟ هل نشكر السبب أم نلومه؟ | Ask yourself: is it a fact or only supposed? Do we thank the cause or blame it?
+rule | انظر إلى نهاية الجملة: طلب أم خبر؟ مع الطلب تصلح -(으)니까 وحدها. | Look at the end of the sentence: a request or a statement? With requests, of the reasons, -(으)니까 fits.
+- 포기할 수밖에 없었다. | لم يبقَ إلا أن أستسلم. | I had no choice but to give up.
+- 건강이 허락하는 한 | ما دامت الصحة تسمح | as long as my health allows
+- 아는 척하지 마세요. | لا تتظاهر بأنك تعرف. | Don't pretend to know.
+- 막 나가려던 참이에요. | أنا على وشك الخروج. | I'm just about to leave.
+> 건강이 허락하는 한 계속 일하고 싶습니다. | أودّ أن أواصل العمل ما دامت صحتي تسمح. | I'd like to keep working as long as my health allows.
+> 가격이 비싸다고 해서 다 좋은 것은 아니다. | ليس كل غالٍ جيدًا. | Just because something is expensive doesn't mean it's good.
+? 이 가게는 값이 쌀 ___ 물건도 좋아요. | 뿐만 아니라 / 수밖에 없이 / 리가 없이 | ليس هذا فقط بل ذاك: -(으)ㄹ 뿐만 아니라. | Not only this but that: -(으)ㄹ 뿐만 아니라.
+? 약속을 ___ 이상 꼭 지켜야 합니다. | 한 / 하는데 / 하면 | بما أننا وعدنا: -(으)ㄴ 이상. | Now that we have promised: -(으)ㄴ 이상.
+? 노력하지 ___ 한 실력은 늘지 않는다. | 않는 / 않은 / 않을 | ما لم: -지 않는 한. | Unless: -지 않는 한.
+? 그는 마치 아무 일도 없었다는 ___ 웃었다. | 듯이 / 만큼 / 대로 | كأنّ: -는 듯이. | As if: -는 듯이.
+? 회원은 열 명에 ___. 생각보다 너무 적다. | 불과하다 / 달하다 / 차지하다 | رقم قليل: 에 불과하다. | A small number: 에 불과하다.
+? 조사 결과 물 소비가 줄어든 ___ 나타났다. | 것으로 / 것을 / 것이라 | لغة التقارير: 것으로 나타나다. | Report language: 것으로 나타나다.
+? 사고 원인은 아직 모른다. ___ 조사가 더 필요하다. | 따라서 / 그러나 / 반면에 | استنتاج من الجملة الأولى: 따라서. | A conclusion from the first sentence: 따라서.
+? 비가 많이 왔음에도 ___ 경기는 계속됐다. | 불구하고 / 따르면 / 인하여 | على الرغم من: 에도 불구하고. | In spite of: 에도 불구하고.
+# 어휘와 상황 시험 | اختبار الكلمات والمواقف | Words and situations test
+rule | تخيّل الموقف: اجتماع، رسالة رسمية، معرض، أم حديث بين صديقين؟ | Picture the situation: a meeting, a formal letter, an exhibition, or two friends talking?
+rule | انتبه للتعابير: 발이 넓다 لا علاقة لها بالحذاء. | Watch out for idioms: 발이 넓다 has nothing to do with shoes.
+- 의견은 다르지만 존중합니다. | نختلف، لكنني أحترم رأيك. | We disagree, but I respect your view.
+- 확인 부탁드립니다. | أرجو الاطّلاع. | Please check it.
+- 색감이 인상적이에요. | الألوان تترك أثرًا. | The colours are impressive.
+- 오해가 풀렸어요. | زال سوء الفهم. | The misunderstanding is cleared up.
+> 바쁘시겠지만 신청서 확인 부탁드립니다. | أعلم أنكم مشغولون، أرجو الاطّلاع على الطلب. | I know you are busy, but please check the application.
+> 솔직하게 이야기했더니 오해가 풀렸어요. | تحدّثت بصراحة فزال سوء الفهم. | I spoke honestly and the misunderstanding cleared up.
+? 휠체어가 올라갈 수 있게 계단 옆에 ___를 만들었다. | 경사로 / 횡단보도 / 요양원 | منحدر بدل الدرج: 경사로. | A slope instead of steps: 경사로.
+? 비밀을 절대 말하지 않는 사람은 “___”라고 한다. | 입이 무겁다 / 발이 넓다 / 손이 크다 | يكتم السرّ: 입이 무겁다. | Keeping secrets: 입이 무겁다.
+? 책의 내용을 그대로 옮겨 쓸 때는 ___를 밝혀야 한다. | 출처 / 여백 / 부작용 | من أين أخذنا الكلام: 출처. | Where the words come from: 출처.
+? 수술 후 많이 좋아졌다. 다시 말해 건강을 ___. | 회복했다 / 감소했다 / 철거했다 | تعافى: 회복하다. | Getting well again: 회복하다.
+? 이 화가의 그림은 색이 새롭고 ___. 이런 그림은 처음 봤다. | 참신하다 / 촌스럽다 / 평범하다 | جديد مبتكر: 참신하다. | New and original: 참신하다.
+? (이메일) 추천서에 대해 ___ 싶습니다. | 여쭙고 / 물어보라고 / 캐묻고 | نسأل كبيرًا باحترام: 여쭙다. | Asking a superior politely: 여쭙다.
+? 다른 나라에서 물건을 사 오는 것을 ___이라고 한다. | 수입 / 수출 / 세금 | الشراء من الخارج: 수입. | Buying from abroad: 수입.
+? 모두가 반대했지만 그는 끝까지 자기 ___을 지켰다. | 입장 / 표정 / 도심 | ثبت على موقفه: 입장을 지키다. | He held his position: 입장을 지키다.

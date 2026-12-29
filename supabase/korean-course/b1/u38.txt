@@ -55,7 +55,7 @@ rule | نقترح التأكد: 한번 확인해 볼까요? | Suggest checking: 
 ? – 내일 수업이 없다고 해요. – 정말요? 누가 ___? | 그래요 / 와요 / 계세요 | نسأل من قال: 누가 그래요? | We ask who said it: 누가 그래요?
 ? 저도 잘 모르겠어요. 선생님께 한번 ___ 볼까요? | 확인해 / 구독해 / 보도해 | نتأكد من الأمر: 확인하다. | To check: 확인하다.
 ? 이 소식이 사실___ 아직 몰라요. | 인지 / 이고 / 이라서 | «هل هو» داخل الجملة: 인지. | “Whether it is”: 인지.
-? – 이거 진짜일까요? – ___, 저는 좀 이상해요. | 글쎄요 / 그럼요 / 축하해요 | الشكّ بلطف: 글쎄요. | Polite doubt: 글쎄요.
+? – 이거 진짜일까요? – ___, 저도 잘 모르겠어요. | 글쎄요 / 그럼요 / 축하해요 | الشكّ بلطف: 글쎄요. | Polite doubt: 글쎄요.
 ? 인터넷에서 본 것을 다 ___ 마세요. 거짓말도 많아요. | 믿지 / 의심하지 / 확인하지 | فيه أكاذيب، فلا تصدّق كل شيء. | There are lies too, so don't believe everything.
 
 @words W2 | وسائل التواصل والأخبار الكاذبة | Social media and false news
@@ -64,7 +64,7 @@ rule | نقترح التأكد: 한번 확인해 볼까요? | Suggest checking: 
 출처 | مصدر المعلومة | source (of information) | 글을 쓸 때는 출처를 꼭 밝히세요. | اذكر المصدر دائمًا حين تكتب. | Always give your source when you write. | 🔎
 게시물 | منشور | post (online) | 이 게시물은 만 명이 봤어요. | شاهد هذا المنشور عشرة آلاف شخص. | Ten thousand people have seen this post. | 📌
 조회 수 | عدد المشاهدات | number of views | 하루 만에 조회 수가 크게 늘었어요. | ارتفع عدد المشاهدات كثيرًا في يوم واحد. | The number of views shot up in just one day. | 📈
-개인 정보 | بيانات شخصية | personal information | 모르는 사람에게 개인 정보를 주지 마세요. | لا تعطِ بياناتك الشخصية لمن لا تعرفه. | Don't give personal information to strangers. | 🪪
+개인 정보 | بيانات شخصية | personal information | 모르는 사람에게 개인 정보를 알려 주지 마세요. | لا تعطِ بياناتك الشخصية لمن لا تعرفه. | Don't give personal information to strangers. | 🪪
 영향 | تأثير | influence, effect | 광고는 아이들에게 큰 영향을 줘요. | للإعلانات تأثير كبير في الأطفال. | Advertising has a big influence on children. | 🌊
 거짓말 | كذبة | lie | 그 사람은 거짓말을 자주 해요. | ذلك الشخص يكذب كثيرًا. | That person often tells lies. | 🙊
 공유해요 | يشارك، ينشر (공유하다) | share (공유하다) | 사람들은 재미있는 영상을 많이 공유해요. | يتشارك الناس مقاطع ممتعة كثيرة. | People share lots of funny videos. | 🔄
@@ -212,7 +212,7 @@ rule | ننقل كتابةً بـ -다고 한다، وكلامًا بـ -대요 �
 ? (일기) 나는 오늘 기분이 별로 좋지 ___. | 않다 / 않는다 / 아니다 | نفي الصفة: -지 않다. | The negative of an adjective: -지 않다.
 ? 신문___ 따르면 올해는 관광객이 늘었다고 한다. | 에 / 을 / 과 | المصدر + 에 따르면. | Source + 에 따르면.
 ? 민수 씨한테 들었어요. 오마르 씨가 내일 ___. | 온대요 / 온데요 / 온래요 | اختصار 온다고 해요: 온대요. | Short for 온다고 해요: 온대요.
-? 글을 읽을 때 누가 썼는지 ___를 확인하세요. | 출처 / 채널 / 조회 수 | مصدر المعلومة: 출처. | Where information comes from: 출처.
+? 글을 읽을 때 어디에서 나온 정보인지 ___를 확인하세요. | 출처 / 채널 / 조회 수 | مصدر المعلومة: 출처. | Where information comes from: 출처.
 ? 이상한 문자를 계속 보내서 그 번호를 ___. | 차단했어요 / 구독했어요 / 공유했어요 | نمنع الرقم من مراسلتنا: 차단하다. | Stopping a number from reaching us: 차단하다.
 ? 재미있는 영상을 친구들에게 ___. | 공유했어요 / 의심했어요 / 보도했어요 | ننشره بين الأصدقاء: 공유하다. | Passing it on to friends: 공유하다.
 ? 경기를 보고 싶으면 7번 ___을 보세요. | 채널 / 제목 / 댓글 | قناة التلفاز: 채널. | A TV channel: 채널.

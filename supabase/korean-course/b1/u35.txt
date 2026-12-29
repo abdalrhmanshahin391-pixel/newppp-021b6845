@@ -20,11 +20,11 @@
 * 바다가 없는 부산은 {상상할} 수 없어요. | لا يمكن تخيّل بوسان بلا بحر. | I can't imagine Busan without the sea.
 * 하준 씨는 요리에 {재능}이 있는 것 같아요. | يبدو أن عند هاجون موهبة في الطبخ. | Hajun seems to have a talent for cooking.
 
-@lesson S1 | 일 년이 자유라면 | لو كانت لي سنة حرّة | If I had a year off
+@lesson S1 | 일 년 내내 방학이라면 | لو كانت لي سنة حرّة | If I had a year off
 intro | سؤال يحبّه الجميع: لو كانت عندك سنة كاملة حرّة، ماذا تفعل؟ نتعلّم كيف نتكلم عن أحلامنا وكيف نشجّع من يحكي لنا حلمه. | A question everyone likes: if you had a whole year free, what would you do? We learn to talk about our dreams and to cheer on someone who tells us theirs.
-sum | السؤال: 일 년이 자유라면 뭐 하고 싶어요? والتشجيع: 할 수 있을 거예요. 응원할게요. | The question: 일 년이 자유라면 뭐 하고 싶어요? Encouragement: 할 수 있을 거예요. 응원할게요.
+sum | السؤال: 일 년 내내 방학이라면 뭐 하고 싶어요? والتشجيع: 할 수 있을 거예요. 응원할게요. | The question: 일 년 내내 방학이라면 뭐 하고 싶어요? Encouragement: 할 수 있을 거예요. 응원할게요.
 # 뭐 하고 싶어요? | ماذا تودّ أن تفعل؟ | What would you like to do?
-rule | نتخيّل بـ -(이)라면 بعد الاسم: 일 년이 자유라면 = لو كانت السنة حرّة. | Imagine with -(이)라면 after a noun: 일 년이 자유라면 = if the year were free.
+rule | نتخيّل بـ -(이)라면 بعد الاسم: 일 년 내내 방학이라면 = لو كانت السنة كلها عطلة. | Imagine with -(이)라면 after a noun: 일 년 내내 방학이라면 = if it were holidays all year.
 rule | نرتّب أحلامنا: 먼저… 그다음에… 마지막으로…. | Put your dreams in order: 먼저… 그다음에… 마지막으로….
 rule | نذكر السبب بـ -아서/어서: 바다가 좋아서 부산에 살고 싶어요. | Give the reason with -아서/어서: 바다가 좋아서 부산에 살고 싶어요.
 - 세계 여행을 하고 싶어요. | أودّ أن أسافر حول العالم. | I'd like to travel round the world.
@@ -34,11 +34,11 @@ rule | نذكر السبب بـ -아서/어서: 바다가 좋아서 부산에 �
 - 생각만 해도 좋아요. | مجرد التفكير فيه يسعدني. | Just thinking of it makes me happy.
 > 저는 먼저 제주도에서 한 달 살고 싶어요. | أودّ أولًا أن أعيش شهرًا في جيجو. | First I'd like to live in Jeju for a month.
 > 그다음에 작은 카페를 열고 싶어요. | وبعد ذلك أودّ أن أفتح مقهى صغيرًا. | After that I'd like to open a small café.
-? 일 년이 자유___ 뭐 하고 싶어요? | 라면 / 이라면 / 다면 | 자유 اسم ينتهي بحركة: 라면. | 자유 is a noun ending in a vowel: 라면.
+? 일 년 내내 방학___ 뭐 하고 싶어요? | 이라면 / 라면 / 다면 | 방학 اسم ينتهي بحرف ساكن: 이라면. | 방학 is a noun ending in a consonant: 이라면.
 ? 저는 시골에서 한번 살아 보___ 싶어요. | 고 / 지 / 러 | الرغبة: -고 싶어요. | A wish: -고 싶어요.
 ? 먼저 책을 쓰고, ___ 세계 여행을 할 거예요. | 그다음에 / 그렇지만 / 왜냐하면 | الخطوة الثانية: 그다음에. | The second step: 그다음에.
 ? 바다가 ___ 부산에서 살고 싶어요. | 좋아서 / 좋지만 / 좋으려고 | هذا هو السبب: -아서. | This is the reason: -아서.
-? 이 노래는 생각만 ___ 기분이 좋아요. | 해도 / 하러 / 하지만 | العبارة: 생각만 해도 = بمجرد التفكير. | The phrase is 생각만 해도, just thinking of it.
+? 제주도 여행은 생각만 ___ 기분이 좋아요. | 해도 / 하러 / 하려고 | العبارة: 생각만 해도 = بمجرد التفكير. | The phrase is 생각만 해도, just thinking of it.
 ? 저는 아무 계획도 ___. 그냥 쉬고 싶어요. | 없어요 / 있어요 / 많아요 | مع 아무…도 يأتي النفي. | 아무…도 goes with a negative.
 # 응원할게요! | أنا معك وأشجّعك | I'm rooting for you!
 rule | نشجّع بـ -(으)ㄹ 수 있을 거예요: 꼭 할 수 있을 거예요. | Encourage with -(으)ㄹ 수 있을 거예요: 꼭 할 수 있을 거예요.
@@ -54,7 +54,7 @@ rule | نسأل عن الحلم بلطف: 어떤 꿈이 있으세요? | Ask abou
 ? – 작가가 되고 싶어요. – 정말 멋진 ___이네요! | 꿈 / 잠 / 밤 | هذا حلم: 꿈. | That is a dream: 꿈.
 ? – 시험이 걱정돼요. – 열심히 했으니까 잘할 수 ___ 거예요. | 있을 / 없을 / 않을 | نطمئنه: 할 수 있을 거예요. | We reassure: 할 수 있을 거예요.
 ? 저는 항상 리나 씨를 ___. | 응원할게요 / 포기할게요 / 거절할게요 | نعد بالتشجيع: 응원할게요. | We promise support: 응원할게요.
-? 힘들어도 포기하지 ___. | 마세요 / 않으세요 / 못하세요 | نطلب ألّا يفعل: -지 마세요. | Asking someone not to: -지 마세요.
+? – 너무 힘들어서 그만두고 싶어요. – 포기하지 ___! | 마세요 / 않으세요 / 못하세요 | نطلب ألّا يفعل: -지 마세요. | Asking someone not to: -지 마세요.
 ? – 서른 살인데 대학교에 가고 싶어요. – 아직 ___ 않았어요. 해 보세요! | 늦지 / 이르지 / 가깝지 | لم يفت الأوان: 늦지 않았어요. | It isn't too late: 늦지 않았어요.
 ? – 요즘 일이 너무 많아서 힘들어요. – ___! 곧 휴가예요. | 힘내세요 / 축하해요 / 실례해요 | نشجّع المتعب: 힘내세요. | Cheer up someone tired: 힘내세요.
 
@@ -69,7 +69,7 @@ rule | نسأل عن الحلم بلطف: 어떤 꿈이 있으세요? | Ask abou
 적응해요 | يتأقلم (적응하다) | adapt, settle in (적응하다) | 아이들은 새 학교에 빨리 적응해요. | يتأقلم الأطفال بسرعة مع المدرسة الجديدة. | Children settle in quickly at a new school. | 🌱
 낯설어요 | يكون غريبًا غير مألوف (낯설다) | be unfamiliar, feel strange (낯설다) | 처음 온 도시라서 모든 것이 낯설어요. | كل شيء غريب عليّ لأنني جديد في المدينة. | Everything feels strange because I'm new to the city. | 🧭
 휴학해요 | يوقف دراسته مؤقتًا (휴학하다) | take time off from university (휴학하다) | 군대에 가는 학생들은 보통 휴학해요. | عادةً يوقف الطلاب دراستهم للخدمة العسكرية. | Students usually take time off to do military service. | ⏸️
-참가해요 | يشارك (في نشاط) (참가하다) | take part (참가하다) | 매년 말하기 대회에 많은 학생이 참가해요. | يشارك طلاب كثيرون كل سنة في مسابقة الكلام. | Many students take part in the speech contest every year. | 🏆
+참가해요 | يشارك (في نشاط) (참가하다) | take part (참가하다) | 매년 말하기 대회에 많은 학생이 참가해요. | يشارك طلاب كثيرون كل سنة في مسابقة التحدّث. | Many students take part in the speech contest every year. | 🏆
 귀국해요 | يعود إلى بلده (귀국하다) | return to one's country (귀국하다) | 오마르 씨는 다음 달에 귀국해요. | يعود عمر إلى بلده الشهر القادم. | Omar goes back to his country next month. | 🛬
 * 처음에는 {낯설었지만} 이제는 이 동네가 편해요. | كان الحيّ غريبًا في البداية لكنني الآن مرتاح فيه. | It felt strange at first, but now I'm at home in this area.
 * 저는 한 학기 {휴학하고} 여행을 하기로 했어요. | قرّرت أن أوقف الدراسة فصلًا وأسافر. | I decided to take a semester off and travel.

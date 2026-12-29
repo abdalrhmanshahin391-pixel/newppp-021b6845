@@ -56,7 +56,7 @@ rule | حلول بسيطة: 껐다가 다시 켜 보세요 (أطفئه ثم أش
 ? 컴퓨터가 이상해요. 껐___ 다시 켜 보세요. | 다가 / 으면서 / 는데도 | نطفئه ثم نعيد تشغيله: 껐다가. | Off and then on again: 껐다가.
 ? 배터리가 없어요. 여기서 ___도 돼요? | 충전해 / 저장해 / 지워 | البطارية فارغة، نحتاج إلى الشحن. | The battery is dead, so we need to charge.
 ? – 와이파이 ___가 뭐예요? – 숫자 1234예요. | 비밀번호 / 프린터 / 이어폰 | الأرقام هي كلمة السر. | The numbers are the password.
-? 껐다가 켜니까 이제 잘 ___. | 돼요 / 안 돼요 / 고장 나요 | عمل من جديد: 잘 돼요. | It works again: 잘 돼요.
+? 고마워요! 껐다가 켜니까 이제 잘 ___. | 돼요 / 안 돼요 / 꺼져요 | عمل من جديد: 잘 돼요. | It works again: 잘 돼요.
 
 @words W2 | الإنترنت والرسائل | Internet and messages
 문자 | رسالة هاتف قصيرة | text message | 도착하면 문자를 보내 주세요. | أرسل لي رسالة عندما تصل. | Text me when you arrive. | 💬
@@ -75,7 +75,7 @@ rule | حلول بسيطة: 껐다가 다시 켜 보세요 (أطفئه ثم أش
 * 할머니도 {영상} 통화를 좋아하세요. | جدتي أيضًا تحب مكالمات الفيديو. | My grandmother likes video calls too.
 * 이메일에 파일을 {첨부하는} 것을 잊었어요. | نسيت أن أُرفق الملف بالبريد. | I forgot to attach the file to the email.
 * 인터넷에서 맛집을 {검색했어요}. | بحثت في الإنترنت عن مطعم طيب. | I searched online for a good place to eat.
-* 도서관에 {가입하면} 책을 빌릴 수 있어요. | إذا اشتركت في المكتبة تستطيع استعارة الكتب. | If you join the library you can borrow books.
+* 도서관 회원으로 {가입하면} 책을 빌릴 수 있어요. | إذا اشتركت في المكتبة تستطيع استعارة الكتب. | If you join the library you can borrow books.
 * 이 {링크}를 누르면 사진이 보여요. | إذا ضغطت على هذا الرابط ظهرت الصور. | Click on this link to see the photos.
 
 @lesson G1 | 켜다·켜지다, 열려 있다 | يُشغّل، يشتغل، هو مفتوح | Switch on, come on, be open
@@ -131,7 +131,7 @@ rule | هي أقوى وأكثر رسمية من -(으)려고، والفاعل و
 > 새 노트북을 사기 위해서 돈을 모아요. | أجمع المال من أجل شراء حاسوب جديد. | I'm saving money to buy a new laptop.
 ? 한국 회사에서 ___ 위해서 한국어를 공부해요. | 일하기 / 일하는 / 일해 | قبل 위해서 صيغة -기: 일하기 위해서. | Before 위해서 the -기 form: 일하기 위해서.
 ? 어머니는 가족___ 위해서 매일 요리하세요. | 을 / 이 / 에 | مع الاسم: 을/를 위해서. | With a noun: 을/를 위해서.
-? 시험에 합격하기 ___ 밤까지 공부했어요. | 위해서 / 전에 / 때문에 | الهدف من الدراسة: 위해서. | The aim of studying: 위해서.
+? 시험에 합격하기 ___ 밤까지 공부했어요. | 위해서 / 후에 / 때문에 | الهدف من الدراسة: 위해서. | The aim of studying: 위해서.
 ? 건강을 위해서 저녁마다 ___. | 운동해요 / 늦게 자요 / 콜라를 마셔요 | ما يفيد الصحة: الرياضة. | What is good for your health: exercise.
 ? 비밀번호를 ___ 위해서 이 버튼을 누르세요. | 바꾸기 / 바뀌고 / 바꿔서 | قبل 위해서 صيغة -기: 바꾸기. | Before 위해서 the -기 form: 바꾸기.
 ? 자연___ 위해서 일회용품을 쓰지 맙시다. | 을 / 를 / 이 | بعد حرف ساكن: 자연을 위해서. | After a consonant: 자연을 위해서.
@@ -145,9 +145,9 @@ rule | للتجنّب -지 않도록: 잊지 않도록 메모하세요 (لكي �
 - 누구나 쓸 수 있도록 | لكي يستطيع الجميع استعماله | so that anyone can use it
 > 감기에 걸리지 않도록 옷을 따뜻하게 입으세요. | البس ملابس دافئة لكي لا تُصاب بالزكام. | Dress warmly so that you don't catch a cold.
 > 약속을 잊지 않도록 휴대폰에 써 놓았어요. | كتبت الموعد في هاتفي لكي لا أنساه. | I put the appointment in my phone so as not to forget.
-? 뒤에 있는 사람도 ___ 크게 말해 주세요. | 들리도록 / 들려서 / 들리지만 | نتكلم بصوت عالٍ لكي يصل: -도록. | We speak loudly so that it carries: -도록.
+? 뒤에까지 잘 ___ 크게 말해 주세요. | 들리도록 / 들려서 / 들리지만 | نتكلم بصوت عالٍ لكي يصل: -도록. | We speak loudly so that it carries: -도록.
 ? 회의에 ___ 않도록 일찍 출발합시다. | 늦지 / 늦기 / 늦어 | للتجنّب: -지 않도록. | To avoid it: -지 않도록.
-? 아기가 잘 ___ 조용히 해 주세요. | 자도록 / 자서 / 자는데 | الهدوء لكي ينام الطفل: 자도록. | Quiet, so that the baby sleeps: 자도록.
+? 아기가 잘 ___ 조용히 해 주세요. | 자도록 / 자서 / 자지만 | الهدوء لكي ينام الطفل: 자도록. | Quiet, so that the baby sleeps: 자도록.
 ? 잊어버리지 않도록 여기에 ___. | 적어 놓으세요 / 지우세요 / 숨기세요 | نكتب كي لا ننسى. | We write it down so as not to forget.
 ? 할머니가 읽을 수 ___ 글자를 크게 썼어요. | 있도록 / 있어서 / 있지만 | لكي تستطيع القراءة: 읽을 수 있도록. | So that she can read it: 읽을 수 있도록.
 ? 휴대폰이 꺼지지 ___ 충전기를 가져가세요. | 않도록 / 않아서 / 않고 | لكي لا ينطفئ: 꺼지지 않도록. | So that it doesn't go off: 꺼지지 않도록.
@@ -163,12 +163,12 @@ rule | لاحظ 켜졌어요 و 살아 있어요 و 볼 수 있도록 في ال�
 - 떨려요 | يرتجف | tremble, shake
 > 하루, 이틀이 지났어요. 하지만 답장이 없었어요. | مرّ يوم ثم يومان، لكن لم يأتِ أي ردّ. | One day passed, then two. But there was no reply.
 > 사흘 후 밤에 셀마의 휴대폰 화면이 켜졌어요. 모르는 번호였어요. | بعد ثلاثة أيام أضاءت شاشة هاتف سلمى ليلًا. كان رقمًا مجهولًا. | Three days later, at night, Selma's screen lit up. An unknown number.
-> “안녕하세요? 은서예요. 저는 이제 열다섯 살이에요.” | مرحبًا، أنا أونسو. عمري الآن خمس عشرة سنة. | “Hello, this is Eunseo. I'm fifteen now.”
-> “화분이 아직 살아 있어요?” | هل ما زال الأصيص حيًّا؟ | “Is the pot still alive?”
+> “안녕하세요? 은서예요. 저는 이제 열다섯 살이에요.” | «مرحبًا، أنا أونسو. عمري الآن خمس عشرة سنة.» | “Hello, this is Eunseo. I'm fifteen now.”
+> “화분이 아직 살아 있어요?” | «هل ما زال الأصيص حيًّا؟» | “Is the pot still alive?”
 > 셀마는 손이 떨렸어요. 화분 사진을 찍어서 바로 보냈어요. | ارتجفت يد سلمى. صوّرت الأصيص وأرسلت الصورة فورًا. | Selma's hands were shaking. She took a photo of the pot and sent it at once.
-> “네, 살아 있어요! 이제 초록색 잎이 열두 개예요.” | نعم، إنه حيّ! صار له الآن اثنتا عشرة ورقة خضراء. | “Yes, it's alive! It has twelve green leaves now.”
+> “네, 살아 있어요! 이제 초록색 잎이 열두 개예요.” | «نعم، إنه حيّ! صار له الآن اثنتا عشرة ورقة خضراء.» | “Yes, it's alive! It has twelve green leaves now.”
 > 은서는 할아버지가 잘 볼 수 있도록 사진을 크게 만들었어요. | كبّرت أونسو الصورة لكي يراها جدّها جيدًا. | Eunseo made the photo bigger so that her grandfather could see it well.
-> “언니, 할아버지가 우셨어요. 화분하고 같이 바다에 올 수 있어요?” | بكى جدّي يا سلمى. هل تستطيعين أن تأتي إلى البحر مع الأصيص؟ | “My grandfather cried. Can you come to the sea and bring the pot?”
+> “언니, 할아버지가 우셨어요. 화분하고 같이 바다에 올 수 있어요?” | «بكى جدّي يا سلمى. هل تستطيعين أن تأتي إلى البحر مع الأصيص؟» | “Selma, my grandfather cried. Can you come to the sea and bring the pot?”
 ? 답장은 ___ 후에 왔어요. | 사흘 / 하루 / 한 달 | بعد ثلاثة أيام. | After three days.
 ? 문자를 보낸 사람은 ___예요. | 은서 / 지은 / 찻집 주인 | الرسالة من أونسو. | The message is from Eunseo.
 ? 은서는 지금 ___ 살이에요. | 열다섯 / 여덟 / 스무 | كانت في الثامنة وصارت في الخامسة عشرة. | She was eight then; now she is fifteen.
@@ -215,4 +215,4 @@ rule | هدفي: -기 위해서. لكي يحدث أو لا يحدث: -도록، -
 ? 좋은 회사에 ___ 위해서 매일 공부해요. | 들어가기 / 들어가는 / 들어가서 | قبل 위해서 صيغة -기. | Before 위해서 the -기 form.
 ? 길을 잃지 ___ 지도를 미리 내려받으세요. | 않도록 / 않아서 / 않지만 | لكي لا نتوه: -지 않도록. | So as not to get lost: -지 않도록.
 ? 친구가 문자를 보냈어요. 저는 바로 ___을 했어요. | 답장 / 충전 / 가입 | نردّ على الرسالة: 답장. | We answer a message: 답장.
-? 의자에 ___ 있는 사람이 우리 선생님이세요. | 앉아 / 앉은 / 앉히고 | حال الجلوس: 앉아 있다. | Sitting, as a state: 앉아 있다.
+? 의자에 ___ 있는 사람이 우리 선생님이세요. | 앉아 / 앉은 / 앉을 | حال الجلوس: 앉아 있다. | Sitting, as a state: 앉아 있다.

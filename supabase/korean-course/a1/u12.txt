@@ -18,7 +18,7 @@
 * 저는 {보통} 버스로 학교에 가요. | أذهب إلى المدرسة بالحافلة عادةً. | I usually go to school by bus.
 * 운동을 하고 {샤워}를 해요. | أتمرّن ثم أستحمّ. | I exercise and then take a shower.
 * 민수 씨는 토요일에 {늦게} 일어나요. | يستيقظ مينسو متأخرًا يوم السبت. | On Saturday Minsu gets up late.
-* 오늘 {하루}도 수고하셨어요. | يعطيك العافية على تعب اليوم. | Thank you for your hard work today.
+* 오늘 {하루}도 수고하셨어요. | شكرًا على تعبك اليوم. | Thank you for your hard work today.
 
 @lesson S1 | 저의 하루 | يومي | My day
 intro | نصف يومنا العادي بالترتيب: متى نستيقظ، ومتى نذهب إلى الدراسة أو العمل، وماذا نفعل في المساء. | We describe our usual day in order: when we get up, when we go to class or to work, and what we do in the evening.
@@ -38,7 +38,7 @@ rule | «الصباح» و«الفطور» كلمة واحدة: 아침에 صبا
 ? 알람이 울려요. 저는 ___. | 일어나요 / 자요 / 퇴근해요 | يرنّ المنبّه فنستيقظ: 일어나요. | The alarm rings and we get up: 일어나요.
 ? – 보통 ___ 시에 일어나요? – 일곱 시에 일어나요. | 몇 / 뭐 / 어디 | نسأل عن الساعة: 몇 시. | We ask for the hour: 몇 시.
 ? 배가 고파요. 아침을 ___. | 먹어요 / 입어요 / 자요 | الفطور نأكله: 아침을 먹어요. | We eat breakfast: 아침을 먹어요.
-? 저는 밥을 먹고 ___. | 양치해요 / 일어나요 / 세 시예요 | بعد الأكل ننظّف الأسنان: 양치해요. | After eating we brush our teeth: 양치해요.
+? 저는 밥을 먹고 ___. | 양치해요 / 울려요 / 세 시예요 | بعد الأكل ننظّف الأسنان: 양치해요. | After eating we brush our teeth: 양치해요.
 ? 아버지는 여덟 시에 회사에 가요. 여덟 시에 ___. | 출근해요 / 퇴근해요 / 일어나요 | يذهب إلى العمل: 출근해요. | He goes to work: 출근해요.
 ? 저는 다섯 시에 일어나요. 아주 ___ 일어나요. | 일찍 / 늦게 / 전혀 | الخامسة صباحًا وقت باكر: 일찍. | Five in the morning is early: 일찍.
 # 저녁 | المساء | The evening
@@ -54,7 +54,7 @@ rule | نسأل عن اليوم العادي: 저녁에 보통 뭐 해요? | We 
 > 저녁에 보통 뭐 해요? | ماذا تفعل عادةً في المساء؟ | What do you usually do in the evening?
 > 저는 오후 다섯 시에 집에 와요. | أعود إلى البيت في الخامسة بعد الظهر. | I come home at five in the afternoon.
 ? 수업은 오후 두 시에 ___. 그리고 집에 가요. | 끝나요 / 일어나요 / 먹어요 | تنتهي الحصة ثم نعود: 끝나요. | Class ends and then we go home: 끝나요.
-? 언니는 여섯 시에 ___. 일곱 시에 집에 와요. | 퇴근해요 / 출근해요 / 일어나요 | مغادرة العمل: 퇴근해요. | Leaving work: 퇴근해요.
+? 언니는 오후 여섯 시에 ___. 일곱 시에 집에 와요. | 퇴근해요 / 출근해요 / 일어나요 | مغادرة العمل: 퇴근해요. | Leaving work: 퇴근해요.
 ? – 저녁에 ___ 뭐 해요? – 책을 읽어요. | 보통 / 전혀 / 몇 | نسأل عن العادة: 보통. | We ask about a habit: 보통.
 ? 점심은 보통 ___ 한 시에 먹어요. | 오후 / 오전 / 아침 | الواحدة بعد الظهر: 오후 한 시. | One in the afternoon: 오후 한 시.
 ? 형은 밤 두 시에 자요. 아주 ___ 자요. | 늦게 / 일찍 / 조금 | الثانية ليلًا وقت متأخر: 늦게. | Two at night is late: 늦게.

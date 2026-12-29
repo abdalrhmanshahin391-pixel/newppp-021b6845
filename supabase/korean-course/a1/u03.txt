@@ -3,19 +3,19 @@
 @words W1 | أفراد العائلة | Family members
 가족 | عائلة | family | 여기는 우리 가족이에요. | هذه عائلتنا. | This is our family. | 👪
 어머니 | أم | mother | 우리 어머니는 선생님이에요. | أمي معلّمة. | My mother is a teacher. | 👩
-아버지 | أب | father | 아버지는 요르단에서 왔어요. | أبي من الأردن. | My father is from Jordan. | 👨
+아버지 | أب | father | 우리 아버지는 요르단 사람이에요. | أبي أردني. | My father is Jordanian. | 👨
 언니 | الأخت الكبرى (تقولها الأخت) | older sister (said by a woman) | 라나 씨는 제 언니예요. | لانا أختي الكبرى. | Lana is my older sister. | 👱‍♀️
 오빠 | الأخ الأكبر (تقولها الأخت) | older brother (said by a woman) | 우리 오빠는 대학생이에요. | أخي الأكبر طالب جامعي. | My older brother is a university student. | 👦
 누나 | الأخت الكبرى (يقولها الأخ) | older sister (said by a man) | 누나는 지금 한국에 있어요. | أختي الكبرى في كوريا الآن. | My older sister is in Korea now. | 👩‍🎓
 형 | الأخ الأكبر (يقولها الأخ) | older brother (said by a man) | 이분은 우리 형이에요. | هذا أخي الأكبر. | This is my older brother. | 🧔
 동생 | الأخ الأصغر أو الأخت الصغرى | younger brother or sister | 제 동생은 학생이에요. | أخي الأصغر طالب. | My younger brother is a student. | 🧒
-할머니 | جدة | grandmother | 우리 할머니는 암만에 있어요. | جدتي في عمّان. | My grandmother is in Amman. | 👵
+할머니 | جدة | grandmother | 이분은 우리 할머니예요. | هذه جدتي. | This is my grandmother. | 👵
 할아버지 | جدّ | grandfather | 할아버지, 안녕히 주무세요. | تصبح على خير يا جدّي. | Good night, Grandfather. | 👴
 아들 | ابن | son | 아들은 학교에 가요. | ابني يذهب إلى المدرسة. | My son goes to school. | 👶
-딸 | ابنة | daughter | 지은 씨는 박 선생님 딸이에요. | جيئون ابنة الأستاذ باك. | Jieun is Mr Park's daughter. | 👧
+딸 | ابنة | daughter | 이 아이는 제 딸이에요. | هذه الطفلة ابنتي. | This child is my daughter. | 👧
 * 우리 {어머니}는 한국어를 조금 해요. | أمي تتكلّم الكورية قليلًا. | My mother speaks a little Korean.
 * 민수 씨 {누나}는 서울에 있어요. | أخت مينسو الكبرى في سيول. | Minsu's older sister is in Seoul.
-* 제 {동생}은 영어를 잘 해요. | أخي الأصغر يتكلّم الإنجليزية جيدًا. | My younger brother speaks English well.
+* 제 {동생}은 영어를 잘해요. | أخي الأصغر يتكلّم الإنجليزية جيدًا. | My younger brother speaks English well.
 * 우리 {가족}은 모두 요르단에 있어요. | عائلتي كلها في الأردن. | My whole family is in Jordan.
 * {할머니}, 안녕하세요. 저는 지은이에요. | مرحبًا يا جدتي. أنا جيئون. | Hello, Grandmother. I'm Jieun.
 * 사라 씨 {아버지}는 의사가 아니에요. | والد سارة ليس طبيبًا. | Sara's father is not a doctor.
@@ -93,7 +93,7 @@ rule | ضع يدك أمام فمك وقل 코: يجب أن تحسّ بالهوا
 - 기차 | قطار | train
 - 토마토 | طماطم، بندورة | tomato
 > 이거는 제 치마예요. | هذه تنّورتي. | This is my skirt.
-> 저거는 부산 기차예요. | ذلك قطار بوسان. | That is the Busan train.
+> 이 기차는 부산에 가요. | هذا القطار يذهب إلى بوسان. | This train goes to Busan.
 ? ___피 ☕ | 커 / 거 / 버 | القهوة: 커피، بحرف ㅋ. | Coffee: 커피, with ㅋ.
 ? ___도 🍇 | 포 / 보 / 고 | العنب: 포도. | Grapes: 포도.
 ? 기___ 🚆 | 차 / 타 / 바 | القطار: 기차. | The train: 기차.
@@ -155,7 +155,7 @@ rule | الشخص الذي عنده يأخذ 은/는 في أول الجملة: �
 ? – 오빠가 있어요? – 아니요, ___. | 없어요 / 있어요 / 누구예요 | «ليس عندي»: 없어요. | “I don't have one”: 없어요.
 ? – 형이 있어요? – ___, 두 명 있어요. | 네 / 아니요 / 몇 | عنده أخوان، فالجواب نعم: 네. | He has two, so the answer is yes: 네.
 ? 저는 딸___ 있어요. 아들은 없어요. | 이 / 가 / 를 | آخر 딸 حرف ساكن: 이. | 딸 ends in a consonant: 이.
-? 선생님, 질문이 ___. | 있어요 / 이에요 / 왔어요 | عندي سؤال: 질문이 있어요. | I have a question: 질문이 있어요.
+? 선생님, 질문이 ___. | 있어요 / 이에요 / 해요 | عندي سؤال: 질문이 있어요. | I have a question: 질문이 있어요.
 # 몇 살이에요? | كم عمرك؟ | How old are you?
 rule | العمر: عدد من 하나، 둘… ثم 살. وقبل 살 يقصر العدد: 한 살، 두 살، 세 살، 네 살. | Age: a number of the 하나, 둘 set and 살. Before 살 it gets shorter: 한 살, 두 살, 세 살, 네 살.
 rule | عشرون 스물، لكن 스무 살. | Twenty is 스물, but “twenty years old” is 스무 살.
@@ -173,7 +173,7 @@ rule | عن العائلة والبيت نقول 우리: 우리 어머니، 우�
 ? 저는 대학생이에요. ___ 살이에요. | 스무 / 스물 / 이십 | عشرون سنة: 스무 살. | Twenty years old: 스무 살.
 ? ___ 어머니는 선생님이에요. | 우리 / 저는 / 누구는 | عن العائلة: 우리 어머니. | About family: 우리 어머니.
 ? 제 딸은 ___ 살이에요. | 네 / 넷 / 사 | قبل 살 تقصر 넷: 네 살. | Before 살, 넷 gets shorter: 네 살.
-? 안녕하세요. ___ 이름은 카림이에요. | 제 / 저 / 몇 | «اسمي»: 제 이름. | “My name”: 제 이름.
+? 안녕하세요. ___ 이름은 카림이에요. | 제 / 누구 / 몇 | «اسمي»: 제 이름. | “My name”: 제 이름.
 
 @lesson R1 | 읽기: 지은 씨 가족 | نص للقراءة: عائلة جيئون | Reading: Jieun's family
 intro | جيئون تُري لينا صورة عائلتها. اقرأ من في الصورة ومن ليس فيها. | Jieun shows Lina a photo of her family. Read who is in the photo and who is not.
@@ -199,7 +199,7 @@ rule | في السطر الأخير نعدّ الحيوان بكلمة 마리: �
 ? “나비”는 ___ 이름이에요. | 고양이 / 할머니 / 동생 | نابي اسم القطة. | Nabi is the cat's name.
 # 어떤 사람이에요? | كيف هو؟ | What is she like?
 rule | نسأل عن صفات شخص: 어떤 사람이에요? | To ask what someone is like: 어떤 사람이에요?
-rule | الصفة في الكورية فعل يقف في آخر الجملة: 동생은 귀여워요. | A Korean adjective is a verb and stands at the end: 동생은 귀여워요.
+rule | الصفة في الكورية تعمل كالفعل وتقف في آخر الجملة: 동생은 귀여워요. | A Korean adjective works like a verb and stands at the end: 동생은 귀여워요.
 rule | لا مذكّر ولا مؤنّث: 친절해요 للرجل وللمرأة. | There is no gender: 친절해요 is said of a man or a woman.
 - 친절해요. | لطيف، يعامل الناس بلطف. | He is kind.
 - 귀여워요. | ظريف، لطيف الشكل. | He is cute.
