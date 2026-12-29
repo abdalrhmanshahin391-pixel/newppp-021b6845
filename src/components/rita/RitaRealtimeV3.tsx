@@ -3084,7 +3084,7 @@ export function RitaRealtimeV3({
           />
           <h2 className="-mt-4 text-[32px] leading-[36px] text-[var(--pp-ink)]">
             {exercises && lessonRun.view
-              ? lessonRun.view.title_ar || lessonRun.view.title
+              ? lt(lessonRun.view.title_ar, lessonRun.view.title) || lessonRun.view.title
               : lessonId
                 ? lesson.session?.lesson.title || lesson.session?.lesson.title_ar || "Lesson"
                 : "Talk with Uzywa"}

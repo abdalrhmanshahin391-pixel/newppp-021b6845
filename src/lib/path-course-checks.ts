@@ -129,7 +129,8 @@ export function checkCourse(name: string, lang: string, course: PathCourse) {
         const english = pathTitleFor(row.title, "en", lang);
         assert.doesNotMatch(english, ARABIC, row.title);
         assert.equal(pathTitleFor(row.title, "ar", lang), row.title);
-        assert.equal(pathTitleFor(row.title, "en", "de"), row.title);
+        // The English course has no English names for its titles.
+        assert.equal(pathTitleFor(row.title, "en", "en"), row.title);
       }
     });
   }
