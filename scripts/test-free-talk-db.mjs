@@ -1226,6 +1226,218 @@ try {
   await expect("select public.call_time_top_up_mine()->>'canBuy'", "false");
   await exec("reset role");
   await exec("set request.jwt.claim.sub = ''");
+  // A free start for every account (20261228010000_free_start_for_everyone.sql): 10 minutes of
+  // calls and 15 Emith requests, once, and the services open without a plan.
+  await exec(
+    `create type public.app_role as enum ('admin','user');
+     create function public.has_role(uuid, public.app_role) returns boolean language sql as $$ select public.has_role($1, $2::text) $$;
+     create table public.toolkit_claims(user_id uuid, offer_id uuid, expires_at timestamptz);
+     alter table public.plans add column updated_at timestamptz, add column rita_voice_minutes_monthly int,
+       add column max_flashcards int, add column max_todo_tasks int, add column max_calendar_items int,
+       add column max_groups int, add column max_ai_questions int, add column max_summaries int,
+       add column max_all_in_one_lectures int, add column max_all_in_one_questions int,
+       add column max_archive_questions int, add column todo_full boolean, add column rich_cards boolean,
+       add column feature_ai_import boolean, add column feature_all_in_one boolean,
+       add column feature_archive_qgen boolean, add column feature_lecture_qgen boolean,
+       add column feature_review boolean, add column feature_whiteboard boolean;`,
+  );
+  // The rule it replaces, as it is live: the free plan has nothing and opens nothing.
+  const lockedRule = await readFile(
+    new URL("../supabase/migrations/20261218190000_services_subscribers_only.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(
+    lockedRule.slice(0, lockedRule.indexOf("-- 3) Lesson and book content")) + "commit;",
+  );
+  for (let n = 801; n <= 809; n++)
+    await exec(`insert into auth.users values('${id(n)}',${n === 802 ? "null" : "now()"})`);
+  for (let n = 851; n <= 899; n++)
+    await exec("insert into public.rita_v3_sessions values($1,$2)", [
+      id(n),
+      id(n < 870 ? 801 : n < 880 ? 804 : n < 890 ? 805 : 806),
+    ]);
+  const open = (n) => `select public.service_access('${id(n)}')`;
+  await expect(open(801), false);
+  await expect(emithStatus(801, "limit"), "0");
+  await expect(budget(801, "limitSeconds"), "0");
+  // What must not move: a paid learner's and an admin's own status, word for word.
+  const paidStatus = `select (public.groq_request_status_for('${id(601)}') - 'resetsAt') || (public.free_talk_budget('${id(601)}') - 'serverNow') || (public.groq_request_status_for('${id(300)}') - 'resetsAt') as c`;
+  const paidBefore = (await exec(paidStatus)).rows[0].c;
+  const freeStart = await readFile(
+    new URL("../supabase/migrations/20261228010000_free_start_for_everyone.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(freeStart);
+  await db.exec(freeStart);
+  checks++;
+  assert.deepEqual((await exec(paidStatus)).rows[0].c, paidBefore);
+  checks++;
+  await expect(
+    "select count(*)::int from public.plans where emith_period='lifetime' or services_open",
+    1,
+  );
+
+  // A brand new account: everything opens, 10 minutes and 15 requests, nothing that comes back.
+  await expect(open(801), true);
+  await exec(`set request.jwt.claim.sub = '${id(801)}'`);
+  await exec("set role authenticated");
+  await expect("select public.my_service_access()", true);
+  await exec("reset role");
+  await exec("set request.jwt.claim.sub = ''");
+  await expect(emithStatus(801, "left"), "15.0");
+  await expect(emithStatus(801, "limit"), "15");
+  await expect(emithStatus(801, "period"), "lifetime");
+  await expect(`select public.groq_request_status_for('${id(801)}')->'resetsAt' = 'null'::jsonb`);
+  await expect(budget(801, "limitSeconds"), "600");
+  await expect(budget(801, "availableSeconds"), "600");
+  await expect(budget(801, "period"), "lifetime");
+  await expect(`select public.free_talk_budget('${id(801)}')->'resetsAt' = 'null'::jsonb`);
+  await expect(canBuy(801), false); // extra hours stay for plans with calls
+  // Calls need a confirmed email, as before; reading and lessons do not wait for it.
+  await denied(budget(802, "availableSeconds"), "free_talk_email_unverified");
+  await expect(open(802), true);
+
+  // First call: 4 minutes. Second call: only the 6 minutes left are given, and the voice server
+  // ends it at that moment.
+  const call801 = async (n) =>
+    (await exec(`select public.free_talk_reserve('${id(801)}','${id(n)}') as c`)).rows[0].c;
+  const openCall = async (n) => {
+    await exec(`select public.free_talk_claim('${id(n)}')`);
+    await exec(`select public.free_talk_bind('${id(n)}','worker-${n}')`);
+  };
+  /** Move an open call's start back, as if it had been going on for that long. */
+  const goneBy = (n, seconds) =>
+    exec(
+      `update public.free_talk_sessions set created_at=created_at-interval '${seconds} seconds',deadline=deadline-interval '${seconds} seconds' where id='${id(n)}'`,
+    );
+  let lease = await call801(851);
+  assert.equal(lease.reservedSeconds, 600);
+  checks++;
+  await openCall(851);
+  await goneBy(851, 239);
+  await exec(`select public.free_talk_settle('${id(851)}')`);
+  await expect(
+    `select charged_seconds between 239 and 242 from public.free_talk_sessions where id='${id(851)}'`,
+  );
+  await exec(`update public.free_talk_sessions set charged_seconds=240 where id='${id(851)}'`);
+  await expect(budget(801, "availableSeconds"), "360");
+  // The minutes end in the middle of the second call: it is counted to its end and nothing starts again.
+  lease = await call801(852);
+  assert.equal(lease.reservedSeconds, 360);
+  assert.equal(lease.availableSeconds, 360);
+  checks += 2;
+  await openCall(852);
+  await goneBy(852, 361);
+  await denied(`select public.free_talk_reserve('${id(801)}','${id(853)}')`, "free_talk_exhausted");
+  await exec(`select public.free_talk_settle('${id(852)}')`);
+  await expect(`select charged_seconds from public.free_talk_sessions where id='${id(852)}'`, 360);
+  await expect(budget(801, "availableSeconds"), "0");
+  await expect(budget(801, "limitSeconds"), "600");
+  await denied(`select public.free_talk_reserve('${id(801)}','${id(853)}')`, "free_talk_exhausted");
+  await expect(
+    `select public.voice_board_charge('${id(801)}',1000,'free-start-clip-1')->>'reason'`,
+    "exhausted",
+  );
+  // Not tomorrow, not next month: the same key at any time.
+  await exec(
+    `update public.free_talk_sessions set created_at=created_at-interval '40 days',deadline=deadline-interval '40 days',closed_at=closed_at-interval '40 days' where user_id='${id(801)}'`,
+  );
+  await expect(budget(801, "availableSeconds"), "0");
+  // Without minutes everything else goes on: the services stay open, the requests are untouched.
+  await expect(open(801), true);
+  await expect(emithStatus(801, "left"), "15.0");
+
+  // Requests: counted by what an answer cost, down to nothing, then refused with the reason.
+  call = await holdId(801, "coach");
+  await expect(settle(call, 801, 520, 0, 430, 100, true), "477");
+  await expect(emithStatus(801, "left"), "14.5");
+  call = await holdId(801, "coach");
+  await expect(settle(call, 801, 400, 0, 200, 100, false), "0"); // a failed answer takes nothing
+  await expect(emithStatus(801, "left"), "14.5");
+  // A lecture keeps 5 aside while it is written, and takes no more than what is left.
+  call = await holdId(801, "lecture");
+  await expect(emithStatus(801, "left"), "9.5");
+  await expect(settle(call, 801, 30000, 0, 9000, 0, true), "14523");
+  await expect(emithStatus(801, "left"), "0.0");
+  await expect(emithStatus(801, "used"), "15.0");
+  await denied(`select public.emith_hold_for('${id(801)}','coach')`, "groq_requests_used");
+  await denied(`select public.groq_request_take_for('${id(801)}',1)`, "groq_requests_used");
+  await exec(`do $$ declare d text; begin
+    begin perform public.emith_hold_for('${id(801)}','coach');
+    exception when others then get stacked diagnostics d = pg_exception_detail; end;
+    if d is distinct from 'lifetime' then raise exception 'wrong detail: %', d; end if; end $$`);
+  checks++;
+  // It is not the month's counter, so no new month brings them back.
+  await expect(
+    `select count(*)::int from public.groq_request_usage where user_id='${id(801)}' and period<>'lifetime'`,
+    0,
+  );
+  await expect(open(801), true); // books and lessons still open at zero
+
+  // Fifteen at once on one account: never more than 15.
+  const atOnce = await Promise.allSettled(
+    Array.from({ length: 15 }, () => exec(`select public.emith_hold_for('${id(803)}','lecture')`)),
+  );
+  assert.equal(atOnce.filter((r) => r.status === "fulfilled").length, 3);
+  checks++;
+  await expect(emithStatus(803, "left"), "0.0");
+
+  // An account from before: the older free 10 minutes, used then, are the same once.
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,charged_seconds,created_at,deadline,state,room_name) values('${id(870)}','${id(804)}','lifetime',600,500,now()-interval '30 days',now()-interval '30 days'+interval '10 minutes','closed','uzq-${"1".repeat(32)}')`,
+  );
+  await exec(
+    `insert into public.groq_request_usage(user_id,period,used,used_milli) values('${id(804)}','2000-02',30,30000)`,
+  );
+  await expect(budget(804, "availableSeconds"), "100");
+  await expect(emithStatus(804, "left"), "15.0");
+
+  // Buying a plan without calls keeps the free minutes that are left, until they are used.
+  const paysFor = async (n, slug) => {
+    await exec(
+      `insert into public.user_plans values('${id(n)}','${slug}') on conflict(user_id) do update set plan_slug=excluded.plan_slug`,
+    );
+    await exec(`delete from public.subscriptions where user_id='${id(n)}'`);
+    await exec(
+      `insert into public.subscriptions(user_id,plan_slug,status,current_period_end,environment) values('${id(n)}','${slug}','active',now()+interval '20 days','live')`,
+    );
+  };
+  await paysFor(805, "lite_3m");
+  await expect(budget(805, "plan"), "lite_3m");
+  await expect(budget(805, "availableSeconds"), "600");
+  await expect(emithStatus(805, "period") + ` ~ '^\\d{4}-\\d{2}$'`);
+  await exec(`select public.free_talk_reserve('${id(805)}','${id(880)}')`);
+  await openCall(880);
+  await expect(budget(805, "limitSeconds"), "600"); // the call that is open is still on them
+  await goneBy(880, 601);
+  await exec(`select public.free_talk_settle('${id(880)}')`);
+  await expect(budget(805, "limitSeconds"), "0"); // used: the plan's own rule, no calls
+  await denied(`select public.free_talk_reserve('${id(805)}','${id(881)}')`, "free_talk_exhausted");
+  // A plan with calls has its own minutes, whole, whatever was used of the free ones.
+  await paysFor(801, "talk_day");
+  await expect(budget(801, "availableSeconds"), "600");
+  await expect(budget(801, "period") + ` ~ '^\\d{4}-\\d{2}-\\d{2}$'`);
+  // Back on the free plan: the free start is not given a second time.
+  await exec(`delete from public.user_plans where user_id='${id(801)}'`);
+  await expect(budget(801, "availableSeconds"), "0");
+  await expect(emithStatus(801, "left"), "0.0");
+
+  // «For now»: the free plan's own row changes or ends it.
+  await exec(
+    "update public.plans set free_talk_seconds=300,max_groq_requests=5 where slug='starter'",
+  );
+  await expect(budget(806, "availableSeconds"), "300");
+  await expect(emithStatus(806, "left"), "5.0");
+  await exec("update public.plans set services_open=false where slug='starter'");
+  await expect(open(806), false);
+  await expect(open(601), true);
+  await exec(
+    `insert into public.toolkit_claims values('${id(806)}','${id(1)}',now()+interval '1 day')`,
+  );
+  await expect(open(806), true); // a running offer, as before
+  await expect(
+    `select not has_function_privilege('authenticated','public.service_access(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.emith_plan_period(text, timestamptz)','EXECUTE') and not has_function_privilege('authenticated','public.free_talk_once_used(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.free_talk_budget(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.emith_hold_for(uuid, text)','EXECUTE') and has_function_privilege('authenticated','public.emith_hold(text)','EXECUTE') and has_function_privilege('authenticated','public.my_service_access()','EXECUTE')`,
+  );
   console.log(
     `PASS: ${checks} database quota checks (${isolatedUrl ? "PostgreSQL with independent concurrent connections" : "isolated PGlite; parallel requests serialized by runtime"}).`,
   );

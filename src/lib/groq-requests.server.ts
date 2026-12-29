@@ -11,7 +11,7 @@
  */
 
 export { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
-import { GROQ_REQUESTS_USED_TEXT, type GroqRequestStatus } from "./groq-requests.ts";
+import { usedUpText, type GroqRequestStatus } from "./groq-requests.ts";
 
 export const GROQ_REQUESTS_UNAVAILABLE_TEXT = "ما قدرنا نحسب طلبك هلأ. جرّب كمان شوي.";
 
@@ -72,7 +72,7 @@ export async function takeGroqRequestFor(
     if (!error) return { ok: true };
     last = String((error as { message?: unknown })?.message ?? error);
     if (/groq_requests_used/.test(last))
-      return { ok: false, reason: "used", message: GROQ_REQUESTS_USED_TEXT };
+      return { ok: false, reason: "used", message: usedUpText(error) };
     if (/groq_requests_slow_down/.test(last))
       return {
         ok: false,

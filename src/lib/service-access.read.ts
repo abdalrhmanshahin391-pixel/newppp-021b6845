@@ -1,15 +1,13 @@
 // Reads whether a signed-in learner may use the services, with any Supabase client: the learner's
 // own (in the browser, and on the server when no service key is set) or the service client.
 // Shared by the server checks (service-access.server.ts) and the page (useServiceAccess), so both
-// read the same facts. Once the SQL rule (20261218190000) is in, my_service_access() answers in
+// read the same facts. Once the SQL rule (service_access) is in, my_service_access() answers in
 // one call; before that, the same facts are read one by one.
 import { isAdminStatus } from "@/lib/groq-requests";
 import { planIsPaid, serviceAccessOf, type ServiceAccess } from "@/lib/service-access";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type AnyClient = any;
-
-const PRICE_COLUMNS = "price_cents,yearly_cents,once_cents";
 
 /**
  * `userDb` is the learner's own client (its token decides who is asked about); `readDb` reads the
@@ -35,7 +33,8 @@ export async function readServiceAccess(
   if (slug) {
     const { data } = await readDb
       .from("plans")
-      .select(PRICE_COLUMNS)
+      // Every column: naming services_open would fail before 20261228010000 adds it.
+      .select("*")
       .eq("slug", slug)
       .maybeSingle();
     provenPlan = data ?? null;
@@ -59,6 +58,6 @@ export async function readServiceAccess(
 /** In the browser: the one-call answer when the SQL rule is in, the facts one by one otherwise. */
 export async function readMyServiceAccess(db: AnyClient, userId: string): Promise<ServiceAccess> {
   const { data, error } = await db.rpc("my_service_access");
-  if (!error && typeof data === "boolean") return { access: data, admin: false, paid: data };
+  if (!error && typeof data === "boolean") return { access: data, admin: false, paid: null };
   return readServiceAccess(db, userId);
 }

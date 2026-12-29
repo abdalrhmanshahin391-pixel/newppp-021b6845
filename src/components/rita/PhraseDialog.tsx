@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useServerFn } from "@tanstack/react-start";
+import { Link } from "@tanstack/react-router";
 import { Gauge, Loader2, Snail, Square, Target, Volume2, X, Zap } from "lucide-react";
 import { explainPhrase } from "@/lib/rita-phrase.functions";
 import { ttsHeaders } from "@/lib/tts-auth";
@@ -21,6 +21,8 @@ import {
 } from "@/lib/rita-phrase";
 import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
 import type { LearningItem } from "@/lib/rita-learning";
+import { useEmithServerFn } from "@/hooks/useEmithServerFn";
+import { DEVICE_VOICE, useStudioVoice } from "@/hooks/useStudioVoice";
 import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
 import { languageAttributes } from "@/lib/translate/answer-language";
@@ -28,6 +30,7 @@ import { languageAttributes } from "@/lib/translate/answer-language";
 /** The failure in the learner's language (the Arabic wording comes from rita-phrase). */
 function failureText(reason: string): string {
   if (currentSpokenLanguage() === "ar") return explainFailureText(reason);
+  if (reason === "used") return "Your Emith requests are used up.";
   if (reason === "rate_limited" || reason === "gateway_429")
     return "Too many requests right now. Wait a minute and try again.";
   return "The meaning didn't load.";
@@ -73,7 +76,9 @@ export function PhraseDialog({
   /** Called once, the moment the meaning shows (Uzywa's recorded line plays then). */
   onReady?: () => void;
 }) {
-  const explainFn = useServerFn(explainPhrase);
+  // Without a plan the meaning takes Emith requests: the counter is read again after each one.
+  const explainFn = useEmithServerFn(explainPhrase);
+  const studioVoice = useStudioVoice();
   const readyRef = useRef(onReady);
   readyRef.current = onReady;
   const text = cleanPhrase(phrase);
@@ -205,24 +210,22 @@ export function PhraseDialog({
       setBusy(style);
       setPlaying(null);
       stopPhraseAudio();
-      if (course) {
-        const spoken = await speakPhrase(
-          text,
-          COURSE_LANGUAGES[course].speech,
-          style === "fast" ? 0.95 : 0.7,
-          () => {
-            setBusy(null);
-            setPlaying(style);
-            onPlayingChange?.(true);
-          },
-        );
+      const sayOnDevice = async (tag: string) => {
+        const spoken = await speakPhrase(text, tag, style === "fast" ? 0.95 : 0.7, () => {
+          setBusy(null);
+          setPlaying(style);
+          onPlayingChange?.(true);
+        });
         if (mine !== token.current) return;
         setBusy(null);
         setPlaying(null);
         if (!spoken) setAudioError(true);
         onPlayingChange?.(false);
-        return;
-      }
+      };
+      if (course) return sayOnDevice(COURSE_LANGUAGES[course].speech);
+      // The studio voice comes with a plan; without one the device says it.
+      let device = !studioVoice();
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       const url = await getPhraseAudio(text, lang, style, async () => {
         const headers = await ttsHeaders();
         if (!headers) return null;
@@ -232,9 +235,11 @@ export function PhraseDialog({
           headers,
           body: JSON.stringify({ text, lang, style }),
         });
+        device = response.status === 402;
         return response.ok ? response.blob() : null;
       });
       if (mine !== token.current) return; // a newer tap or closing won
+      if (device) return sayOnDevice(DEVICE_VOICE[lang]);
       setBusy(null);
       if (!url) {
         setAudioError(true);
@@ -248,7 +253,7 @@ export function PhraseDialog({
       if (!played) setAudioError(true);
       onPlayingChange?.(false);
     },
-    [course, lang, onPlayingChange, text],
+    [course, lang, onPlayingChange, studioVoice, text],
   );
 
   if (compact)
@@ -284,14 +289,22 @@ export function PhraseDialog({
             </p>
           ) : failed ? (
             <p className="st-meaning-muted">
-              {lt("تعذّر تحميل المعنى.", "The meaning didn't load.")}{" "}
-              <button
-                type="button"
-                className="st-meaning-retry"
-                onClick={() => setAttempt((count) => count + 1)}
-              >
-                {lt("جرّب مرة ثانية", "Try again")}
-              </button>
+              {failReason === "used"
+                ? failureText(failReason)
+                : lt("تعذّر تحميل المعنى.", "The meaning didn't load.")}{" "}
+              {failReason === "used" ? (
+                <Link to="/pricing" className="st-meaning-retry">
+                  {lt("شوف الخطط", "See the plans")}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="st-meaning-retry"
+                  onClick={() => setAttempt((count) => count + 1)}
+                >
+                  {lt("جرّب مرة ثانية", "Try again")}
+                </button>
+              )}
             </p>
           ) : explanation ? (
             <>
@@ -385,13 +398,19 @@ export function PhraseDialog({
           {!loading && failed && (
             <p className="text-[16px] text-[var(--pp-accent-text)]">
               {failureText(failReason)}{" "}
-              <button
-                type="button"
-                className="font-bold underline"
-                onClick={() => setAttempt((count) => count + 1)}
-              >
-                {lt("حاول مجددًا", "Try again")}
-              </button>
+              {failReason === "used" ? (
+                <Link to="/pricing" className="font-bold underline">
+                  {lt("شوف الخطط", "See the plans")}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="font-bold underline"
+                  onClick={() => setAttempt((count) => count + 1)}
+                >
+                  {lt("حاول مجددًا", "Try again")}
+                </button>
+              )}
             </p>
           )}
           {!loading && explanation && (

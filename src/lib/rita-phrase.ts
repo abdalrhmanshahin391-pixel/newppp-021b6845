@@ -130,6 +130,7 @@ export function guessPhraseLang(text: string): PhraseLang | null {
 /** Short Arabic reason shown when the explanation could not be loaded. */
 export function explainFailureText(reason: string | undefined): string {
   const r = String(reason ?? "");
+  if (r === "used") return "خلصت طلبات Emith تبعتك.";
   if (r === "rate_limited" || r === "gateway_429")
     return "طلبات كثيرة الآن. انتظر دقيقة ثم حاول مجددًا.";
   if (r === "no_key" || r === "unavailable")

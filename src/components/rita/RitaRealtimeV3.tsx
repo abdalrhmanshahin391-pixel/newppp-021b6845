@@ -17,7 +17,7 @@ import { QueryClientContext } from "@tanstack/react-query";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { useEmithTopUp } from "@/hooks/useUsageOffers";
 import { latestStatus } from "@/hooks/useEmithServerFn";
-import { groqRequestLevel } from "@/lib/groq-requests";
+import { givenOnce, groqRequestLevel } from "@/lib/groq-requests";
 import {
   ArrowUp,
   AudioLines,
@@ -1837,7 +1837,7 @@ export function RitaRealtimeV3({
                 const off = (data as { boardsOff?: unknown }).boardsOff === true;
                 if (off) setEmithBoardsOff(true);
                 void import("@/lib/emith-alerts").then(async (alerts) => {
-                  if (off) alerts.alertEmithUsedUp();
+                  if (off) alerts.alertEmithUsedUp(givenOnce(latestStatus(queryClient)));
                   await queryClient?.invalidateQueries({
                     queryKey: ["emith-requests"],
                     refetchType: "all",
