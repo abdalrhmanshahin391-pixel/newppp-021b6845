@@ -1,0 +1,467 @@
+/* «Your language» (LanguageSheet, LearnerLanguagePicker): the card that says hello in a language,
+   and the site's window (.rita-ex-window) with the list, a sheet from the bottom on phones. Its
+   height stays the same while searching, so nothing jumps. */
+
+/* ---- the card ---- */
+.uz-lh {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--pp-accent-soft, #e7eefd);
+  color: var(--pp-ink, #121117);
+  transition:
+    background-color 200ms ease-out,
+    color 200ms ease-out;
+}
+.uz-lh-says {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 84px;
+  overflow: hidden;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.uz-lh-taught {
+  color: var(--pp-muted, #6a697c);
+  font-size: 22px;
+  font-weight: 600;
+}
+.uz-lh-arrow {
+  flex: none;
+  color: var(--pp-accent-text, #2563eb);
+}
+/* Tall marks (Urdu, Thai, Khmer) need the line's height. */
+.uz-lh-hello {
+  overflow: hidden;
+  font-size: 42px;
+  line-height: 1.7;
+  text-overflow: ellipsis;
+  animation: uz-lh-in 220ms var(--pp-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+.uz-lh-hello[data-long] {
+  font-size: 28px;
+}
+.uz-lh-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+}
+.uz-lh-name {
+  min-width: 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.uz-lh-name > bdi {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.uz-lh-name > span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 8px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  font-weight: 400;
+}
+.uz-ls-trial {
+  flex: none;
+  padding: 0 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.uz-lh-go {
+  display: grid;
+  flex: none;
+  place-items: center;
+  min-width: 104px;
+  max-width: 62%;
+  min-height: 48px;
+  padding: 6px 18px;
+  border-radius: 12px;
+  background: var(--pp-ink, #121117);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  transition: transform 120ms ease-out;
+}
+.uz-lh-go:active {
+  transform: scale(0.97);
+}
+.uz-lh-go:disabled {
+  opacity: 0.6;
+}
+.uz-lh[data-done] {
+  background: var(--pp-accent-text, #2563eb);
+  color: #fff;
+}
+.uz-lh[data-done] :is(.uz-lh-name, .uz-lh-taught, .uz-lh-arrow, .uz-lh-name > span, .uz-ls-trial) {
+  color: #fff;
+}
+.uz-lh[data-done] .uz-lh-go {
+  background: #fff;
+  color: var(--pp-accent-text, #2563eb);
+}
+@keyframes uz-lh-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+/* ---- the list ---- */
+.edith-premium.rita-ex-overlay.uz-ls-overlay {
+  z-index: 80;
+}
+.edith-premium.rita-ex-window.uz-ls {
+  z-index: 81;
+  height: 92dvh;
+  overflow: hidden;
+}
+@media (min-width: 640px) {
+  .edith-premium.rita-ex-window.uz-ls {
+    width: 600px;
+    height: min(88dvh, 720px);
+  }
+}
+.uz-ls-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 12px 4px 20px;
+}
+[dir="rtl"] > .uz-ls-head {
+  padding: 12px 20px 4px 12px;
+}
+.uz-ls-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.uz-ls-close,
+.uz-ls-clear {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: var(--pp-muted, #6a697c);
+}
+.uz-ls-skip {
+  flex: none;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 8px;
+  color: var(--pp-ink, #121117);
+  font-size: 15px;
+  font-weight: 600;
+}
+.uz-ls-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  margin: 4px 20px 12px;
+  padding-inline: 14px 2px;
+  border-radius: 12px;
+  background: var(--pp-grey, #f4f4f8);
+  color: var(--pp-muted, #6a697c);
+}
+.uz-ls-search:focus-within {
+  outline: 2px solid var(--pp-accent, #2b6df0);
+}
+.uz-ls-search svg {
+  flex: none;
+}
+/* 16px: a smaller field makes an iPhone zoom the page. */
+.uz-ls-search input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  background: transparent;
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  text-align: start;
+  outline: none;
+}
+.uz-ls-search input::placeholder {
+  color: var(--pp-muted, #6a697c);
+  opacity: 1;
+}
+.uz-ls-hello {
+  flex: none;
+  padding: 0 20px 12px;
+}
+/* While typing the card is one line, so a phone's keyboard leaves the answers in view. */
+@media (max-width: 639.98px) {
+  .uz-ls-hello[data-small] .uz-lh {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 8px 8px 16px;
+  }
+  [dir="rtl"] .uz-ls-hello[data-small] .uz-lh {
+    padding: 8px 16px 8px 8px;
+  }
+  .uz-ls-hello[data-small] .uz-lh-says {
+    min-width: 0;
+    height: 48px;
+    gap: 8px;
+  }
+  .uz-ls-hello[data-small] :is(.uz-lh-taught, .uz-lh-arrow, .uz-lh-name) {
+    display: none;
+  }
+  .uz-ls-hello[data-small] .uz-lh-hello {
+    font-size: 26px;
+  }
+  .uz-ls-hello[data-small] .uz-lh-hello[data-long] {
+    font-size: 20px;
+  }
+}
+.uz-ls-regions {
+  display: flex;
+  flex: none;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 2px 20px 10px;
+  scroll-padding-inline: 20px;
+  scrollbar-width: none;
+}
+.uz-ls-regions::-webkit-scrollbar {
+  display: none;
+}
+.uz-ls-regions button {
+  flex: none;
+  min-height: 44px;
+  padding-inline: 14px;
+  border-radius: 999px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.uz-ls-regions button[aria-pressed="true"] {
+  background: var(--pp-ink, #121117);
+  color: #fff;
+}
+.uz-ls-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 2px 20px 16px;
+}
+.uz-ls-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .uz-ls-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  /* With a mouse there is no swipe, so every part of the world is in view. */
+  .uz-ls-regions {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .uz-ls-regions button {
+    padding-inline: 11px;
+    font-size: 14px;
+  }
+}
+.uz-ls-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 64px;
+  padding: 8px 14px;
+  border: 1px solid var(--pp-line, #dcdce5);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--pp-ink, #121117);
+  text-align: start;
+  scroll-margin: 8px;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Room for the tall marks of Urdu, Thai and Khmer. */
+.uz-ls-card > bdi {
+  align-self: flex-start;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.uz-ls-card > span {
+  align-self: flex-start;
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  line-height: 1.35;
+}
+.uz-ls-card[data-active] {
+  border-color: var(--pp-accent, #2b6df0);
+  background: var(--pp-accent-soft, #e7eefd);
+}
+.uz-ls-card[aria-selected="true"] {
+  padding-inline-end: 32px;
+}
+.uz-ls-check {
+  position: absolute;
+  inset-inline-end: 12px;
+  top: 12px;
+  color: var(--pp-accent-text, #2563eb);
+}
+.uz-ls-none {
+  padding: 20px 0;
+  color: var(--pp-ink, #121117);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.uz-ls-note {
+  flex: none;
+  padding: 10px 20px 14px;
+  border-top: 1px solid var(--pp-line, #dcdce5);
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ---- in Settings ---- */
+.uz-lp {
+  max-width: 576px;
+}
+.uz-lp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.uz-lp-chips button {
+  min-height: 44px;
+  padding-inline: 16px;
+  border: 1px solid var(--pp-line, #dcdce5);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  font-weight: 600;
+}
+.uz-lp-chips button[aria-checked="true"] {
+  border-color: var(--pp-ink, #121117);
+  background: var(--pp-ink, #121117);
+  color: #fff;
+}
+.uz-lp-more {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+  padding-inline: 14px;
+  border-radius: 12px;
+  background: var(--pp-grey, #f4f4f8);
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: start;
+}
+.uz-lp-more > small {
+  margin-inline-start: auto;
+  color: var(--pp-muted, #6a697c);
+  font-size: 14px;
+  font-weight: 400;
+}
+.uz-lp button:disabled {
+  opacity: 0.5;
+}
+.uz-lp-note {
+  margin-top: 12px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .uz-lp-chips button[aria-checked="false"]:hover,
+  .uz-lp-more:hover {
+    background: var(--pp-accent-soft, #e7eefd);
+  }
+  .uz-ls-close:hover,
+  .uz-ls-skip:hover,
+  .uz-ls-clear:hover,
+  .uz-ls-regions button[aria-pressed="false"]:hover {
+    background: var(--pp-grey, #f4f4f8);
+    color: var(--pp-ink, #121117);
+  }
+}
+:is(.uz-ls, .uz-lp, .uz-lh) button:focus-visible {
+  outline: 2px solid var(--pp-ink, #121117);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .uz-lh,
+  .uz-lh-go {
+    transition: none;
+  }
+  .uz-lh-hello {
+    animation: none;
+  }
+}
+
+/* The learner's own language, offered once above the path (OwnLanguageHint). */
+.uz-own {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  max-width: 640px;
+  margin: 12px auto;
+  padding: 12px 16px;
+  border: 1px solid var(--border, #dcdce5);
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.uz-own > div {
+  display: flex;
+  gap: 4px;
+}
+.uz-own button {
+  min-height: 44px;
+  padding-inline: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.uz-own .uz-own-yes {
+  background: #16161d;
+  color: #fff;
+}
+.uz-own .uz-own-yes:disabled {
+  opacity: 0.6;
+}

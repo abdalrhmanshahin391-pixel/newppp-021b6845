@@ -88,7 +88,11 @@ export function shownMark(
   // A learner who learns through English and says a line in English: show it in the language
   // being learned, as an Arabic line is shown for an Arabic speaker.
   if (learner === "en" && learning !== "en" && looksEnglish(text)) return "say";
-  return learning !== "ar" && hasArabic(text) ? "say" : "check";
+  if (learning !== "ar" && hasArabic(text)) return "say";
+  // A line in the learner's own letters (Hindi, Russian…) while learning a language in Latin ones.
+  const latin = learning !== "hy" && learning !== "ja" && learning !== "ar";
+  const other = /\p{L}/u.test(text) && !/[\p{Script=Latin}]/u.test(text);
+  return latin && other ? "say" : "check";
 }
 
 /** The panel's judgement of an unmarked line, from its first answer. */

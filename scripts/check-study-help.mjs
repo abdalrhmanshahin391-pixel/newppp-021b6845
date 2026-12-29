@@ -14,6 +14,7 @@ const entry = `
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@tanstack/react-router';
+import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import i18n from 'i18next';
 import {initReactI18next} from 'react-i18next';
 import {StudyPage} from './src/components/rita-study/StudyPage';
@@ -31,7 +32,7 @@ const p=createRoute({getParentRoute:()=>r,path:'/preview',component:()=> <StudyP
 const router=createRouter({routeTree:r.addChildren([p])});
 if(new URLSearchParams(location.search).has('fresh')) for(const key of Object.keys(localStorage)) if(key.startsWith('rita.phrase.'))localStorage.removeItem(key);
 localStorage.setItem('uzyra-study-sound',new URLSearchParams(location.search).has('interaction')?'on':'off');
-createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
+createRoot(document.getElementById('app')).render(<QueryClientProvider client={new QueryClient()}><RouterProvider router={router}/></QueryClientProvider>);
 window.qaSelect=(wanted, occurrence=0)=>{
  const doc=document.querySelector('iframe')?.contentDocument;
  if(!doc)throw Error('Guide not ready');
@@ -89,6 +90,11 @@ const result = await build({
             };
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
+          // An Arabic reader's lesson needs no translation: nothing is asked for here.
+          if (path.endsWith("translate.functions"))
+            return {
+              contents: "export const translateSite=async()=>({texts:{},missing:0});",
+            };
           if (path.endsWith("whiteboard.functions"))
             return {
               resolveDir: root,
@@ -308,7 +314,10 @@ if (process.argv.includes("--check")) {
       await page.locator(".st-wheel-more .st-more").first().waitFor();
       // The row of smaller tools stays on the screen.
       const row = await page.locator(".st-wheel-more").boundingBox();
-      assert.ok(row && row.y + row.height <= height && row.x >= 0 && row.x + row.width <= width, name);
+      assert.ok(
+        row && row.y + row.height <= height && row.x >= 0 && row.x + row.width <= width,
+        name,
+      );
       await page.screenshot({ path: resolve(out, `${engine}-wheel-${name}.png`) });
       if (process.env.PRINT_PREVIEW && engine === "chromium") {
         const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
@@ -339,15 +348,7 @@ if (process.argv.includes("--check")) {
         await page
           .locator("[data-service]")
           .evaluateAll((items) => items.map((item) => item.dataset.service)),
-        [
-          "gist",
-          "explain",
-          "each_word",
-          "meaning",
-          "make_cards",
-          "make_mcq",
-          "summarize_section",
-        ],
+        ["gist", "explain", "each_word", "meaning", "make_cards", "make_mcq", "summarize_section"],
       );
       // The four understanding tools are the big slices; practice and the summary are the row below.
       assert.equal(await page.locator(".st-wheel [data-service]:not(.st-more)").count(), 4);
@@ -696,7 +697,9 @@ if (process.argv.includes("--check")) {
     await failure.locator(".st-face-front b").waitFor();
     await failure.close();
     await writeFile(resolve(out, `${engine}-checks.json`), JSON.stringify(findings, null, 2));
-    console.log(`${engine}: four big wheel slices, the smaller tools row, cards, answers, reopen and retry passed`);
+    console.log(
+      `${engine}: four big wheel slices, the smaller tools row, cards, answers, reopen and retry passed`,
+    );
   } finally {
     await browser.close();
     await new Promise((done) => server.close(done));

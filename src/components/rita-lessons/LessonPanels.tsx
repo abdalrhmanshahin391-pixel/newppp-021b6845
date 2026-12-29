@@ -17,6 +17,7 @@ import type { ObjectiveState } from "@/lib/rita-curriculum";
 import type { LessonSession } from "@/lib/rita-curriculum.functions";
 import { LessonImage, LessonStars } from "./LessonArt";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 type Ui = "en" | "ar";
 const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
@@ -43,6 +44,7 @@ export function LessonObjectivesPanel({
   justMet: string[];
 }) {
   const ui = useUiLanguage();
+  const arabic = useLearnerLanguage().value === "ar";
   const goals = session.lesson.objectives;
   const met = goals.filter((goal) => objectives[goal.id]?.met).length;
   return (
@@ -98,8 +100,8 @@ export function LessonObjectivesPanel({
                 {done && <Check size={13} strokeWidth={3} />}
               </span>
               <span className="min-w-0">
-                <span className="block font-bold">{goal.text_ar || goal.text}</span>
-                {goal.text_ar && (
+                <span className="block font-bold">{(arabic && goal.text_ar) || goal.text}</span>
+                {arabic && goal.text_ar && (
                   <span className="block text-xs text-[var(--pp-muted)]" dir="ltr">
                     {goal.text}
                   </span>

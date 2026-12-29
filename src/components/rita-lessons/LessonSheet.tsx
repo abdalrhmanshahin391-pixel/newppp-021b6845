@@ -26,6 +26,7 @@ import { stepSlide, type Slide, type SlideKind } from "@/lib/rita-slides";
 import { LessonImage, LessonStars } from "./LessonArt";
 import { learnerText as lt } from "@/lib/learner-language";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 type Ui = "en" | "ar";
 const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
@@ -60,6 +61,8 @@ const FOCUSABLE =
 /** One slide, read at a comfortable size. English stays left to right inside the Arabic page. */
 function SlideCard({ slide }: { slide: Slide }) {
   const ui = useUiLanguage();
+  // These slides are written in Arabic beside the language taught: only an Arabic speaker reads it.
+  const arabic = useLearnerLanguage().value === "ar";
   return (
     <article className="flex min-h-[18rem] flex-col gap-3 rounded-[20px] border-2 border-[var(--pp-ink)] bg-white p-5">
       <p className="text-xs font-bold text-[var(--pp-muted)]">
@@ -68,7 +71,7 @@ function SlideCard({ slide }: { slide: Slide }) {
       <h3 className="text-[26px] font-bold leading-tight tracking-[-0.02em]" dir="ltr">
         {slide.heading}
       </h3>
-      {slide.heading_ar && (
+      {arabic && slide.heading_ar && (
         <p className="text-lg font-semibold text-[var(--pp-muted)]">{slide.heading_ar}</p>
       )}
       {slide.bullets.length > 0 && (
@@ -96,7 +99,7 @@ function SlideCard({ slide }: { slide: Slide }) {
               <span className="text-base font-bold" dir="ltr">
                 {item.word}
               </span>
-              {item.meaning_ar && (
+              {arabic && item.meaning_ar && (
                 <span className="text-base font-semibold text-[var(--pp-accent-text)]" lang="ar">
                   {item.meaning_ar}
                 </span>

@@ -1,6 +1,14 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import test from "node:test";
-import { coachKey, coachLanguageName, coachPrompt, readCoachAnswer } from "./sentence-coach.ts";
+import {
+  COACH_STYLES,
+  coachExplanation,
+  coachKey,
+  coachLanguageName,
+  coachPrompt,
+  readCoachAnswer,
+} from "./sentence-coach.ts";
 
 test("the first answer asks for the correction, later ones only for the style", () => {
   assert.match(coachPrompt("casual", true, "ar", "fix"), /corrected sentence/);
@@ -55,4 +63,61 @@ test("the answer is read and checked", () => {
 test("each answer has its own place on the device", () => {
   assert.notEqual(coachKey("m1", "slang", "en", "Hi"), coachKey("m1", "slang", "de", "Hi"));
   assert.equal(readCoachAnswer('{"version":"مرحبا"}', "en"), null);
+});
+
+test("the Arabic and English prompts are what they were, byte for byte", () => {
+  for (const [learner, print] of [
+    ["ar", "9ca7975ad0ba907e"],
+    ["en", "70298976e27a3430"],
+  ]) {
+    const all = COACH_STYLES.flatMap((style) =>
+      [true, false].flatMap((first) =>
+        (["ok", "fix", "say", null] as const).flatMap((mark) =>
+          ["de", "fr", null].flatMap((learning) =>
+            ["ar", "en"].map((explains) =>
+              coachPrompt(style, first, explains, mark, learning, learner),
+            ),
+          ),
+        ),
+      ),
+    );
+    const now = createHash("sha256").update(JSON.stringify(all)).digest("hex").slice(0, 16);
+    assert.equal(now, print, learner);
+  }
+});
+
+test("another speaker is corrected in their own language", () => {
+  const hindi = coachPrompt("casual", true, "hi", "fix", "de", "hi");
+  assert.match(hindi, /"why" to one or two short sentences in simple, everyday Hindi/);
+  assert.match(hindi, /Devanagari\S*, .*German words and sentences stay in German\./);
+  const mexican = coachPrompt("casual", true, "es-mx", "say", "de", "es-mx");
+  assert.match(mexican, /said the line below in Mexican Spanish or English, or mixing/);
+  assert.match(mexican, /never vosotros/);
+  assert.match(coachPrompt("casual", true, "ur", "say", "en", "ur"), /below in Urdu, or mixing/);
+});
+
+test("which language the panel explains in", () => {
+  assert.equal(coachExplanation("hi", "automatic", "en"), "hi");
+  assert.equal(coachExplanation("hi", "hi", "de"), "hi");
+  assert.equal(coachExplanation("hi", "en", "de"), "en");
+  // As before for the two languages of the calls.
+  assert.equal(coachExplanation("ar", "automatic", "de"), "ar");
+  assert.equal(coachExplanation("ar", "automatic", "en"), "en");
+  assert.equal(coachExplanation("en", "automatic", "de"), "en");
+});
+
+test("an explanation that came in Arabic is not shown to a Hindi speaker", () => {
+  const raw =
+    '{"corrected":"Ich bin da.","why":"لأنه","version":"Ich bin da.","note":"दोस्तों के साथ"}';
+  assert.deepEqual(readCoachAnswer(raw, "de", "hi"), {
+    corrected: "Ich bin da.",
+    why: null,
+    version: "Ich bin da.",
+    note: "दोस्तों के साथ",
+  });
+  assert.notEqual(
+    coachKey("m", "slang", "de", "Hi", "hi"),
+    coachKey("m", "slang", "de", "Hi", "en"),
+  );
+  assert.equal(coachKey("m", "slang", "de", "Hi", "en"), "uzyra-coach:v2:m:slang:de:Hi");
 });

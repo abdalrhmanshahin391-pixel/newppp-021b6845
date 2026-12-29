@@ -1,7 +1,14 @@
 import { Volume2 } from "lucide-react";
 import type { ReactNode } from "react";
 import { splitSheet } from "@/lib/rita-sheet";
-import { parseParagraph, splitParagraphs, textDirection, type ChatSegment } from "./chat-text";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
+import {
+  parseParagraph,
+  rtlLanguage,
+  splitParagraphs,
+  textDirection,
+  type ChatSegment,
+} from "./chat-text";
 import { revealTokens } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
@@ -68,7 +75,11 @@ export function ChatText({
   const direction = textDirection(text);
   const paragraphs = splitParagraphs(text);
   return (
-    <div dir={direction} lang={direction === "rtl" ? "ar" : undefined} className={className}>
+    <div
+      dir={direction}
+      lang={direction === "rtl" ? rtlLanguage(currentSpokenLanguage()) : undefined}
+      className={className}
+    >
       {paragraphs.map((paragraph, paragraphIndex) => {
         // Each paragraph reads in its own direction (an Arabic line and an
         // English line can share a message).
@@ -171,7 +182,11 @@ function RevealedText({
     );
   });
   return (
-    <div dir={direction} lang={direction === "rtl" ? "ar" : undefined} className={className}>
+    <div
+      dir={direction}
+      lang={direction === "rtl" ? rtlLanguage(currentSpokenLanguage()) : undefined}
+      className={className}
+    >
       {paragraphs.map((paragraph, paragraphIndex) =>
         paragraph ? (
           <p

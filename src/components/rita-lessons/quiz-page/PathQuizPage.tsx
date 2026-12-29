@@ -16,9 +16,8 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { asksReading } from "@/lib/japanese";
-import { explanationFor, pathTitleFor } from "@/lib/path-titles-en";
+import { ASK_REST_AT, FIRST_ITEMS, twoLines } from "@/lib/translate/units";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   installSoundUnlock,
@@ -35,19 +34,46 @@ import {
   NoSoundWhen,
   ReadText,
   SoundLine,
-  soundLanguage,
   SoundSwitch,
   useWordSound,
   WordSounds,
 } from "../WordSound";
+import { optionsShown, wanted, wantedOptions, type Wanted } from "../seen-texts";
+import { textLanguage } from "../text-language";
+import { EXPLANATION_MS, QUESTION_MS, useSeenTexts, type SeenTexts } from "../useSeenTexts";
+import { useStopTitle, type StopName } from "../useStopTitle";
 import "./path-quiz-page.css";
 
-type Published = { version: string; questions: { stem: string; options: string[] }[] };
+type Question = { stem: string; options: string[] };
+type Published = { version: string; questions: Question[] };
 type Mark = { choice: number; answer: number; explanation: string | null };
 type Copy = (en: string, ar: string) => string;
 type Reaction = "" | "right" | "wrong";
 
 const LETTERS = "ABCDEFGH";
+
+/** What a question has in Arabic, to be read in the learner's language. */
+const questionTexts = (code: string, { stem, options }: Question): Wanted[] => [
+  ...wanted(code, stem),
+  ...wantedOptions(code, options),
+];
+
+/** The question as the learner reads it. An answer is marked by its place, so only its words change. */
+const questionShown = ({ code, seen, say }: SeenTexts, { stem, options }: Question): Question => ({
+  stem: say(stem),
+  options: optionsShown(seen, options, wantedOptions(code, options)),
+});
+
+/** An answer's explanation: the Arabic, and under it in some courses the English. */
+function explanationTexts(code: string, explanation: string | null): Wanted[] {
+  const { ar, en } = twoLines(explanation ?? "");
+  return wanted(code, ar, en);
+}
+
+function explanationShown({ say }: SeenTexts, explanation: string | null): string {
+  const { ar, en } = twoLines(explanation ?? "");
+  return say(ar, en);
+}
 
 function useCopy(): Copy {
   const ar = useUiLanguage() === "ar";
@@ -80,8 +106,8 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-quiz-stop", itemId, currentLearnerLanguage()],
-    queryFn: async () => {
+    queryKey: ["path-quiz-stop", itemId],
+    queryFn: async (): Promise<StopName> => {
       const r = await supabase
         .from("rita_path_items")
         .select("title,language")
@@ -89,7 +115,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         .maybeSingle();
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
-      return pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language);
+      return { title: row?.title ?? "", language: row?.language ?? "en" };
     },
     refetchOnWindowFocus: false,
   });
@@ -103,6 +129,9 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
     refetchOnWindowFocus: false,
     staleTime: 0,
   });
+
+  const title = useStopTitle(itemId, stop.data);
+  const texts = useSeenTexts("quiz", itemId);
 
   const back = useCallback(() => {
     if (!leaveCheck.current()) return;
@@ -118,10 +147,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const questions = quiz.data?.questions ?? [];
-  const said = useWordSound(
-    stop.data,
-    soundLanguage(questions.map((question) => question.stem).join(" ")),
-  );
+  const said = useWordSound(stop.data?.title, stop.data?.language);
 
   return (
     <main className="edith-premium pqp" dir={ar ? "rtl" : "ltr"}>
@@ -136,7 +162,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
           <BackIcon size={20} />
         </button>
         <p className="pqp-name" dir="auto">
-          {stop.data || t("Quiz", "اختبار")}
+          {title || t("Quiz", "اختبار")}
         </p>
         <SoundSwitch sound={said} t={(arabic, english) => t(english, arabic)} />
         <button
@@ -156,10 +182,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
             {t("Loading the quiz…", "عم نحمّل الاختبار…")}
           </p>
           <div className="pqp-skel pqp-skel-bar" />
-          <div className="pqp-skel pqp-skel-title" />
-          {[0, 1, 2, 3].map((i) => (
-            <div key={i} className="pqp-skel pqp-skel-option" />
-          ))}
+          <QuestionSkeleton />
         </section>
       ) : quiz.isError ? (
         <Notice
@@ -185,8 +208,9 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
           <Round
             key={`${quiz.data.version}-${run}`}
             itemId={itemId}
-            title={stop.data ?? ""}
+            title={title}
             quiz={quiz.data}
+            texts={texts}
             t={t}
             setLeaveCheck={(check) => (leaveCheck.current = check)}
             onRetry={() => setRun((n) => n + 1)}
@@ -195,6 +219,17 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         </WordSounds>
       )}
     </main>
+  );
+}
+
+function QuestionSkeleton() {
+  return (
+    <>
+      <div className="pqp-skel pqp-skel-title" />
+      {[0, 1, 2, 3].map((i) => (
+        <div key={i} className="pqp-skel pqp-skel-option" />
+      ))}
+    </>
   );
 }
 
@@ -235,6 +270,7 @@ function Round({
   itemId,
   title,
   quiz,
+  texts,
   t,
   setLeaveCheck,
   onRetry,
@@ -243,6 +279,7 @@ function Round({
   itemId: string;
   title: string;
   quiz: Published;
+  texts: SeenTexts;
   t: Copy;
   setLeaveCheck: (check: () => boolean) => void;
   onRetry: () => void;
@@ -259,8 +296,23 @@ function Round({
   const feedback = useRef<HTMLDivElement>(null);
   const foot = useRef<HTMLElement>(null);
   const done = index >= total;
-  const q = quiz.questions[index];
+  const asked = quiz.questions[index];
+  const { ask, code, prepare, waiting } = texts;
+  // The question waits for its words in the learner's language, so they never change under them.
+  const pending = !!asked && waiting(questionTexts(code, asked));
+  const q = asked && questionShown(texts, asked);
+  const count = asked?.options.length ?? 0;
   const mark = marks[index];
+
+  // The first questions' texts on opening, the others' at the third; then their explanations, which
+  // the page is given only with an answer, are translated ahead on the server.
+  useEffect(() => {
+    const list = (from: number, to?: number) =>
+      quiz.questions.slice(from, to).flatMap((question) => questionTexts(code, question));
+    void ask(list(0, FIRST_ITEMS), QUESTION_MS, true).then(() => prepare("first"));
+    if (index >= ASK_REST_AT - 1 && total > FIRST_ITEMS)
+      void ask(list(FIRST_ITEMS), QUESTION_MS, true).then(() => prepare("rest"));
+  }, [ask, code, index, prepare, quiz.questions, total]);
 
   useEffect(() => {
     setLeaveCheck(() =>
@@ -276,7 +328,7 @@ function Round({
   }, [done, marks.length, setLeaveCheck, t]);
 
   const confirm = useCallback(async () => {
-    if (choice === null || busy || mark || done) return;
+    if (choice === null || busy || mark || done || pending) return;
     unlockSound();
     setBusy(true);
     setError("");
@@ -290,7 +342,8 @@ function Round({
       if (r.error) throw r.error;
       const result = r.data as { answer: number; explanation: string | null };
       const right = result.answer === choice;
-      const explanation = explanationFor(result.explanation, currentLearnerLanguage());
+      const { explanation } = result;
+      void ask(explanationTexts(code, explanation), EXPLANATION_MS, false);
       setMarks((old) => [...old, { choice, answer: result.answer, explanation }]);
       if (right) rightAnswerSound();
       else wrongAnswerSound();
@@ -301,7 +354,7 @@ function Round({
     } finally {
       setBusy(false);
     }
-  }, [busy, choice, done, index, itemId, mark, quiz.version]);
+  }, [ask, busy, choice, code, done, index, itemId, mark, pending, quiz.version]);
 
   const next = useCallback(() => {
     if (!mark) return;
@@ -332,14 +385,14 @@ function Round({
   }, [mark]);
 
   useEffect(() => {
-    if (done || !q) return;
+    if (done || pending) return;
     function onKey(event: KeyboardEvent) {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       const target = event.target as HTMLElement | null;
       if (target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
       const key = event.key.toUpperCase();
       const at = /^[1-8]$/.test(key) ? Number(key) - 1 : LETTERS.indexOf(key);
-      if (key.length === 1 && at >= 0 && at < q.options.length && !mark) {
+      if (key.length === 1 && at >= 0 && at < count && !mark) {
         event.preventDefault();
         setChoice(at);
       } else if (event.key === "Enter" && !(target instanceof HTMLButtonElement)) {
@@ -350,14 +403,23 @@ function Round({
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [confirm, done, mark, next, q]);
+  }, [confirm, count, done, mark, next, pending]);
 
   if (done)
     return (
-      <Result quiz={quiz} title={title} marks={marks} t={t} onRetry={onRetry} onBack={onBack} />
+      <Result
+        quiz={quiz}
+        texts={texts}
+        title={title}
+        marks={marks}
+        t={t}
+        onRetry={onRetry}
+        onBack={onBack}
+      />
     );
 
   const right = mark ? mark.answer === mark.choice : false;
+  const explanation = mark ? explanationShown(texts, mark.explanation) : "";
   return (
     <>
       <section className="pqp-body">
@@ -397,62 +459,66 @@ function Round({
             {t("Question", "سؤال")} {index + 1} {t("of", "من")} {total}
           </p>
         </div>
-        <NoSoundWhen when={asksReading(q.stem) && !mark}>
-          <h1 className="pqp-question" dir="auto">
-            <ReadText text={q.stem} />
-            <SoundLine text={q.stem} />
-          </h1>
+        {pending ? (
+          <QuestionSkeleton />
+        ) : (
+          <NoSoundWhen when={asksReading(asked.stem) && !mark}>
+            <h1 className="pqp-question" dir="auto">
+              <ReadText text={q.stem} written={asked.stem} />
+              <SoundLine text={q.stem} />
+            </h1>
 
-          <div
-            className="pqp-options"
-            role="radiogroup"
-            aria-label={t("Answers", "الإجابات")}
-            data-shake={mark && !right ? "" : undefined}
-          >
-            {q.options.map((body, i) => {
-              const state = mark
-                ? i === mark.answer
-                  ? "right"
-                  : i === mark.choice
-                    ? "wrong"
-                    : "off"
-                : choice === i
-                  ? "picked"
-                  : "idle";
-              return (
-                <button
-                  key={i}
-                  type="button"
-                  role="radio"
-                  aria-checked={choice === i}
-                  className="pqp-option"
-                  data-state={state}
-                  disabled={!!mark || busy}
-                  onClick={() => {
-                    unlockSound();
-                    setChoice(i);
-                  }}
-                >
-                  <span className="pqp-key">{LETTERS[i]}</span>
-                  <span className="pqp-text" dir="auto">
-                    <ReadText text={body} />
-                    <SoundLine text={body} />
-                  </span>
-                  {state === "right" && (
-                    <Check
-                      className="pqp-mark"
-                      size={22}
-                      aria-label={t("Right answer", "الإجابة الصح")}
-                    />
-                  )}
-                  {state === "wrong" && (
-                    <X className="pqp-mark" size={22} aria-label={t("Your answer", "إجابتك")} />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </NoSoundWhen>
+            <div
+              className="pqp-options"
+              role="radiogroup"
+              aria-label={t("Answers", "الإجابات")}
+              data-shake={mark && !right ? "" : undefined}
+            >
+              {q.options.map((body, i) => {
+                const state = mark
+                  ? i === mark.answer
+                    ? "right"
+                    : i === mark.choice
+                      ? "wrong"
+                      : "off"
+                  : choice === i
+                    ? "picked"
+                    : "idle";
+                return (
+                  <button
+                    key={i}
+                    type="button"
+                    role="radio"
+                    aria-checked={choice === i}
+                    className="pqp-option"
+                    data-state={state}
+                    disabled={!!mark || busy}
+                    onClick={() => {
+                      unlockSound();
+                      setChoice(i);
+                    }}
+                  >
+                    <span className="pqp-key">{LETTERS[i]}</span>
+                    <span className="pqp-text" dir="auto">
+                      <ReadText text={body} written={asked.options[i]} />
+                      <SoundLine text={body} />
+                    </span>
+                    {state === "right" && (
+                      <Check
+                        className="pqp-mark"
+                        size={22}
+                        aria-label={t("Right answer", "الإجابة الصح")}
+                      />
+                    )}
+                    {state === "wrong" && (
+                      <X className="pqp-mark" size={22} aria-label={t("Your answer", "إجابتك")} />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </NoSoundWhen>
+        )}
         {error && (
           <p className="pqp-error" role="alert" dir="auto">
             {error}
@@ -472,10 +538,19 @@ function Round({
                 <strong>{right ? t("Right!", "صح!") : t("Not this time", "مش هالمرة")}</strong>
                 {!right && (
                   <p dir="auto">
-                    {t("The answer:", "الجواب الصح:")} <ReadText text={q.options[mark.answer]} />
+                    {t("The answer:", "الجواب الصح:")}{" "}
+                    <ReadText text={q.options[mark.answer]} written={asked.options[mark.answer]} />
                   </p>
                 )}
-                {mark.explanation && <p dir="auto">{mark.explanation}</p>}
+                {waiting(explanationTexts(code, mark.explanation)) ? (
+                  <span className="pqp-skel pqp-skel-line" />
+                ) : (
+                  explanation && (
+                    <p dir="auto" lang={textLanguage(explanation, code).lang}>
+                      {explanation}
+                    </p>
+                  )
+                )}
               </div>
               <button type="button" className="pqp-btn pqp-btn-dark" onClick={next}>
                 {index + 1 === total ? t("See your result", "شوف نتيجتك") : t("Next", "التالي")}
@@ -485,7 +560,7 @@ function Round({
             <button
               type="button"
               className="pqp-btn pqp-btn-dark pqp-check"
-              disabled={choice === null || busy}
+              disabled={choice === null || busy || pending}
               onClick={() => void confirm()}
             >
               {busy && <Loader2 className="animate-spin" size={18} aria-hidden="true" />}
@@ -500,19 +575,30 @@ function Round({
 
 function Result({
   quiz,
+  texts,
   title,
-  marks,
+  marks: given,
   t,
   onRetry,
   onBack,
 }: {
   quiz: Published;
+  texts: SeenTexts;
   title: string;
   marks: Mark[];
   t: Copy;
   onRetry: () => void;
   onBack: () => void;
 }) {
+  // The questions and the reasons as the learner read them, for the mistakes and the cards.
+  const questions = useMemo(
+    () => quiz.questions.map((question) => questionShown(texts, question)),
+    [quiz.questions, texts],
+  );
+  const marks = useMemo(
+    () => given.map((m) => ({ ...m, explanation: explanationShown(texts, m.explanation) })),
+    [given, texts],
+  );
   const total = marks.length;
   const score = marks.filter((m) => m.answer === m.choice).length;
   const share = total ? score / total : 0;
@@ -520,7 +606,7 @@ function Result({
   const levels = useRef({ input: 0, output: 0 });
   const wrong = marks.map((m, i) => ({ m, i })).filter(({ m }) => m.answer !== m.choice);
   // Each question with its right answer, for the learner to keep as flashcards.
-  const cards = useMemo(() => quizCards(quiz.questions, marks), [marks, quiz.questions]);
+  const cards = useMemo(() => quizCards(questions, marks), [marks, questions]);
 
   useEffect(() => {
     quizDoneSound(share);
@@ -581,19 +667,29 @@ function Result({
             {wrong.map(({ m, i }) => (
               <li key={i}>
                 <p className="pqp-review-q" dir="auto">
-                  <ReadText text={quiz.questions[i].stem} />
-                  <SoundLine text={quiz.questions[i].stem} />
+                  <ReadText text={questions[i].stem} written={quiz.questions[i].stem} />
+                  <SoundLine text={questions[i].stem} />
                 </p>
                 <p className="pqp-review-line" data-state="wrong" dir="auto">
                   <X size={16} aria-hidden="true" />{" "}
-                  <ReadText text={quiz.questions[i].options[m.choice]} />
+                  <ReadText
+                    text={questions[i].options[m.choice]}
+                    written={quiz.questions[i].options[m.choice]}
+                  />
                 </p>
                 <p className="pqp-review-line" data-state="right" dir="auto">
                   <Check size={16} aria-hidden="true" />{" "}
-                  <ReadText text={quiz.questions[i].options[m.answer]} />
+                  <ReadText
+                    text={questions[i].options[m.answer]}
+                    written={quiz.questions[i].options[m.answer]}
+                  />
                 </p>
                 {m.explanation && (
-                  <p className="pqp-review-why" dir="auto">
+                  <p
+                    className="pqp-review-why"
+                    dir="auto"
+                    lang={textLanguage(m.explanation, texts.code).lang}
+                  >
                     {m.explanation}
                   </p>
                 )}

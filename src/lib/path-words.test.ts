@@ -11,6 +11,11 @@ import {
   cleanStopWord,
   cleanStopWords,
   gapChoices,
+  lacksEnglish,
+  stepForLearner,
+  stepUntranslated,
+  stopForLearner,
+  wordsForLearner,
   sameSentence,
   sentenceOptions,
   sentencePool,
@@ -550,4 +555,142 @@ test("Korean: a noun is itself with its particle on it, and a word is cut by syl
   assert.deepEqual(sentenceTiles(sentence, seeded())?.sort(), sentence.split(" ").sort());
   assert.ok(sameSentence(["저는", "커피를", "아침에", "마셔요."], sentence));
   assert.ok(!sameSentence(["저는", "마셔요.", "아침에", "커피를"], sentence));
+});
+
+// ---- a stop in the learner's own language ----
+
+const TRANSLATED: Record<string, string> = {
+  كلب: "कुत्ता",
+  قطة: "बिल्ली",
+  بيت: "घर",
+  منزل: "घर",
+  شجرة: "पेड़",
+  ماء: "पानी",
+  "الكلب نايم.": "कुत्ता सो रहा है।",
+};
+/** The translations there are, as useSiteTranslation gives them. */
+const reads = (texts: Record<string, string>) => (ar: string, en: string | undefined) =>
+  texts[ar] ?? en ?? ar;
+
+function sixWords(): StopWord[] {
+  return cleanStopWords(
+    [
+      {
+        word: "Hund",
+        article: "der",
+        meaning: "كلب",
+        meaning_en: "dog",
+        example: "Der Hund schläft.",
+        example_ar: "الكلب نايم.",
+        example_en: "The dog is asleep.",
+      },
+      { word: "Katze", article: "die", meaning: "قطة", meaning_en: "cat" },
+      { word: "Haus", article: "das", meaning: "بيت", meaning_en: "house" },
+      { word: "Heim", article: "das", meaning: "منزل", meaning_en: "home" },
+      { word: "Baum", article: "der", meaning: "شجرة", meaning_en: "tree" },
+      { word: "Wasser", article: "das", meaning: "ماء", meaning_en: "water" },
+    ],
+    "de",
+  );
+}
+
+test("an Arabic or English reader keeps the stop and its steps as they were", () => {
+  const list = sixWords();
+  for (const code of ["ar", "en"]) {
+    const stop = stopForLearner(list, [], code, null);
+    assert.equal(stop.own, null);
+    assert.deepEqual(stop.words, wordsForLearner(list, [], code as "ar" | "en").words);
+    const step: WordStep = { type: "match", words: [0, 2, 3] };
+    assert.equal(stepForLearner(step, stop).step, step);
+    assert.equal(stepUntranslated(step, stop), false);
+  }
+  assert.equal(lacksEnglish(list, []), false);
+  assert.equal(lacksEnglish([{ ...list[1], meaning_en: "" }], []), true);
+});
+
+test("an English reader gets a translation only where the stop has no English", () => {
+  const list = sixWords();
+  list[1].meaning_en = "";
+  const stop = stopForLearner(list, [], "en", reads({ قطة: "cat (translated)", كلب: "never" }));
+  assert.deepEqual(
+    stop.words.map((word) => word.meaning),
+    ["dog", "cat (translated)", "house", "home", "tree", "water"],
+  );
+});
+
+test("a stop shows its translations, and English until they are there", () => {
+  const { كلب: dog, قطة: cat } = TRANSLATED;
+  const stop = stopForLearner(sixWords(), [], "hi", reads({ كلب: dog, قطة: cat }));
+  assert.deepEqual(
+    stop.words.map((word) => word.meaning),
+    [dog, cat, "house", "home", "tree", "water"],
+  );
+  assert.equal(stop.words[0].example_ar, "The dog is asleep.");
+  assert.equal(stop.pool.length, 1);
+  assert.equal(stop.pool[0].meaning, "The dog is asleep.");
+  // The card of the first word still waits for its example, the second word's has everything.
+  assert.equal(stepUntranslated({ type: "learn", word: 0 }, stop), true);
+  assert.equal(stepUntranslated({ type: "learn", word: 1 }, stop), false);
+  assert.equal(stepUntranslated({ type: "match", words: [0, 1, 4] }, stop), true);
+});
+
+test("choices are in one language and never read the same", () => {
+  const all = stopForLearner(sixWords(), [], "hi", reads(TRANSLATED));
+  for (let seed = 1; seed < 30; seed += 1) {
+    const step: WordStep = { type: "meaning", word: 2, options: [0, 2, 3, 5] };
+    const view = stepForLearner(step, all, seeded(seed));
+    assert.ok(view.step.type === "meaning");
+    const shown = view.step.options.map((i) => view.words[i].meaning);
+    assert.ok(view.step.options.includes(2));
+    assert.equal(new Set(shown).size, 4);
+    assert.ok(shown.every((text) => /\p{Script=Devanagari}/u.test(text)));
+  }
+  // The word that means the same is not offered beside the right one either.
+  const reverse = stepForLearner({ type: "reverse", word: 2, options: [2, 3, 0, 1] }, all);
+  assert.ok(reverse.step.type === "reverse" && !reverse.step.options.includes(3));
+
+  // One text without a translation is left out; a right answer without one takes all to English.
+  const some = { ...TRANSLATED };
+  delete some["ماء"];
+  const most = stopForLearner(sixWords(), [], "hi", reads(some));
+  const left = stepForLearner({ type: "meaning", word: 0, options: [0, 1, 4, 5] }, most);
+  assert.ok(left.step.type === "meaning" && !left.step.options.includes(5));
+  assert.equal(left.words[0].meaning, TRANSLATED["كلب"]);
+  const english = stepForLearner({ type: "meaning", word: 5, options: [0, 1, 4, 5] }, most);
+  assert.ok(english.step.type === "meaning");
+  assert.deepEqual(
+    english.step.options.map((i) => english.words[i].meaning),
+    ["dog", "cat", "tree", "water"],
+  );
+});
+
+test("a match leaves out the tile that would read like another", () => {
+  const all = stopForLearner(sixWords(), [], "hi", reads(TRANSLATED));
+  const view = stepForLearner({ type: "match", words: [0, 2, 3, 4] }, all);
+  assert.deepEqual(view.step, { type: "match", words: [0, 2, 4] });
+  // Nothing translated: the match is in English, whole.
+  const none = stopForLearner(sixWords(), [], "hi", reads({}));
+  const same = stepForLearner({ type: "match", words: [0, 2, 3, 4] }, none);
+  assert.deepEqual(same.step, { type: "match", words: [0, 2, 3, 4] });
+  assert.equal(same.words[2].meaning, "house");
+});
+
+test("the choices of a sentence's meaning are in one language too", () => {
+  const sentences = cleanStopSentences(
+    ["Das Haus ist alt.", "Ich trinke Wasser.", "Der Baum ist groß."].map((text, i) => ({
+      text,
+      meaning: `جملة ${i}`,
+      meaning_en: `sentence ${i}`,
+    })),
+  );
+  const stop = stopForLearner(sixWords(), sentences, "hi", reads({ "جملة 0": "वाक्य" }));
+  const view = stepForLearner({ type: "sentence_meaning", sentence: 0, options: [0, 1, 2] }, stop);
+  assert.ok(view.step.type === "sentence_meaning");
+  assert.deepEqual(
+    view.step.options.map((i) => view.pool[i].meaning),
+    ["sentence 0", "sentence 1", "sentence 2"],
+  );
+  // A card shows its own translation as soon as there is one.
+  const card = stepForLearner({ type: "learn_sentence", sentence: 0 }, stop);
+  assert.equal(card.pool[0].meaning, "वाक्य");
 });
