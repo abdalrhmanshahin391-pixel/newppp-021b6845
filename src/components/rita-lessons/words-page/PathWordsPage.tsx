@@ -21,8 +21,9 @@ import { useQuery } from "@tanstack/react-query";
 import { ArrowLeft, ArrowRight, Check, RotateCcw, Turtle, Volume2, VolumeX, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
-import { pathTitleFor } from "@/lib/path-titles-en";
+import { currentSpokenLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useSiteTranslation } from "@/hooks/useSiteTranslation";
+import { ASK_REST_AT } from "@/lib/translate/units";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   cardSound,
@@ -45,10 +46,13 @@ import {
   cleanStopWords,
   exercisesHeard,
   gapIn,
+  lacksEnglish,
   owedAfter,
   sameSentence,
-  sentencePool,
+  stepForLearner,
   stepSentences,
+  stepUntranslated,
+  stopForLearner,
   sameWord,
   shuffle,
   spokenWord,
@@ -58,9 +62,10 @@ import {
   wordExerciseList,
   wordRoundResult,
   wordStageOf,
-  wordsForLearner,
+  type LearnerStop,
   type PoolSentence,
   type RoundTargets,
+  type StepView,
   type StopSentence,
   type StopWord,
   type WordExercise,
@@ -70,6 +75,8 @@ import {
 import { withoutKorean } from "@/lib/korean";
 import { ReadText, SoundLine, SoundSwitch, useWordSound, WordSounds } from "../WordSound";
 import { FilmSpeaking } from "../FilmSpeaking";
+import { textLanguage } from "../text-language";
+import { useStopTitle, type StopName } from "../useStopTitle";
 import { wakeAudio } from "@/lib/voice/audio";
 import { prepareWord, sayWord, stopWordVoice, wordsHeard } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
@@ -79,7 +86,6 @@ import "./path-words-page.css";
 type Copy = (en: string, ar: string) => string;
 type Graded = { right: boolean; missed?: number[] };
 type Mark = "right" | "wrong";
-type Stop = { title: string; language: string };
 type Saved = {
   words: StopWord[];
   sentences: StopSentence[];
@@ -96,6 +102,8 @@ const STAGES: { id: WordStage; en: string; ar: string }[] = [
   { id: "practise", en: "Practise", ar: "تمرّن" },
 ];
 const KEYS = "ABCD";
+/** How long a step waits for its words' translations before it shows in English. */
+const STEP_PATIENCE_MS = 4_000;
 
 /** False when nothing on this device can say the stop's language: no speakers, no listening questions. */
 const Voiced = createContext(true);
@@ -105,16 +113,12 @@ function useCopy(): Copy {
   return (en, arabic) => (ar ? arabic : en);
 }
 
-/** The language a word's meaning is shown in: English for a learner who learns through English. */
-function meaningLang(): "ar" | "en" {
-  return currentLearnerLanguage() === "en" ? "en" : "ar";
-}
+/** The language and direction of a meaning: the learner's, or English until it is translated. */
+const meaningIn = (text: string) => textLanguage(text, currentSpokenLanguage());
 
-function meaningDir(): "rtl" | "ltr" {
-  return meaningLang() === "ar" ? "rtl" : "ltr";
-}
 /** A meaning inside a question: a Korean verb's dictionary form beside it would give the word away. */
-const askedMeaning = (word: StopWord): string => withoutKorean(word.meaning);
+const askedMeaning = (word: StopWord): string =>
+  currentSpokenLanguage() === "ko" ? word.meaning : withoutKorean(word.meaning);
 
 function message(error: unknown) {
   return error && typeof error === "object" && "message" in error
@@ -136,7 +140,7 @@ function shown(word: StopWord) {
 export function PathWordsPage({ itemId }: { itemId: string }) {
   const t = useCopy();
   const ar = useUiLanguage() === "ar";
-  const { value: learner } = useLearnerLanguage();
+  const { code } = useLearnerLanguage();
   const navigate = useNavigate();
   const [sound, setSound] = useState(true);
   const leaveCheck = useRef<() => boolean>(() => true);
@@ -154,8 +158,8 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-words-stop", itemId, currentLearnerLanguage()],
-    queryFn: async (): Promise<Stop> => {
+    queryKey: ["path-words-stop", itemId],
+    queryFn: async (): Promise<StopName> => {
       const r = await supabase
         .from("rita_path_items")
         .select("title, language")
@@ -163,15 +167,12 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         .maybeSingle();
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
-      return {
-        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language),
-        language: row?.language ?? "en",
-      };
+      return { title: row?.title ?? "", language: row?.language ?? "en" };
     },
     refetchOnWindowFocus: false,
   });
   const saved = useQuery({
-    queryKey: ["path-words", itemId, stop.data?.language, learner],
+    queryKey: ["path-words", itemId, stop.data?.language],
     enabled: !!stop.data,
     queryFn: async (): Promise<Saved | null> => {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -189,12 +190,8 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
       } | null;
       if (!row) return null;
       return {
-        // The meanings in the language the learner learns through.
-        ...wordsForLearner(
-          cleanStopWords(row.words, stop.data?.language ?? "en"),
-          cleanStopSentences(row.sentences ?? []),
-          currentLearnerLanguage(),
-        ),
+        words: cleanStopWords(row.words, stop.data?.language ?? "en"),
+        sentences: cleanStopSentences(row.sentences ?? []),
         exercises: wordExerciseList(row.exercises),
         version: row.version,
       };
@@ -202,6 +199,24 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
     refetchOnWindowFocus: false,
     staleTime: 0,
   });
+
+  // The meanings in the learner's own language. A stop that is all in English has nothing to ask for
+  // an English reader.
+  const asked = useMemo(
+    () => code !== "en" || (!!saved.data && lacksEnglish(saved.data.words, saved.data.sentences)),
+    [code, saved.data],
+  );
+  const { visit, waiting, waitingMore, more } = useSiteTranslation("words", itemId, {
+    enabled: asked,
+  });
+  const content = useMemo(
+    () =>
+      saved.data
+        ? stopForLearner(saved.data.words, saved.data.sentences, code, asked ? visit : null)
+        : null,
+    [asked, code, saved.data, visit],
+  );
+  const title = useStopTitle(itemId, stop.data);
 
   // Whether this account finished the stop before; null when that can't be read or kept.
   const finished = useQuery({
@@ -244,7 +259,13 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
       here = false;
     };
   }, [language]);
-  const loading = stop.isPending || saved.isPending || (!!saved.data && voiced === null);
+  const loading =
+    stop.isPending || saved.isPending || (!!saved.data && (voiced === null || waiting));
+  // Once the words are on the screen nothing puts them back to loading: a round would be lost.
+  const opened = useRef("");
+  useEffect(() => {
+    if (!loading) opened.current = itemId;
+  }, [itemId, loading]);
   const failed = stop.error ?? saved.error;
 
   return (
@@ -260,7 +281,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           <BackIcon size={20} />
         </button>
         <p className="pqp-name" dir="auto">
-          {stop.data?.title || t("Words", "كلمات")}
+          {title || t("Words", "كلمات")}
         </p>
         <SoundSwitch sound={said} t={(arabic, english) => t(english, arabic)} />
         <button
@@ -274,7 +295,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         </button>
       </header>
 
-      {loading && !failed ? (
+      {loading && !failed && !(saved.data && opened.current === itemId) ? (
         <section className="pqp-body" aria-busy="true">
           <p className="sr-only" role="status">
             {t("Loading the words…", "عم نحمّل الكلمات…")}
@@ -291,7 +312,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           onBack={back}
           t={t}
         />
-      ) : !saved.data || saved.data.words.length < 2 ? (
+      ) : !saved.data || !content || content.words.length < 2 ? (
         <Notice
           title={t("No words here yet", "لسا ما في كلمات هون")}
           body={t("This stop's words haven't been added yet.", "كلمات هاي المحطة لسا ما انضافت.")}
@@ -306,11 +327,12 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
               itemId={itemId}
               finished={finished.data ?? null}
               onReload={() => void saved.refetch()}
-              words={saved.data.words}
-              sentences={saved.data.sentences}
+              stop={content}
+              waitingMore={waitingMore}
+              onThird={more}
               exercises={exercisesHeard(saved.data.exercises, voiced !== false)}
               language={stop.data?.language ?? "en"}
-              title={stop.data?.title ?? ""}
+              title={title}
               t={t}
               setLeaveCheck={(check) => (leaveCheck.current = check)}
               onBack={back}
@@ -355,24 +377,32 @@ function Notice({
   );
 }
 
+/** The stop in the learner's language, some of it still on its way. */
+type Translating = {
+  stop: LearnerStop;
+  /** The words after the first group were asked for and are not here yet. */
+  waitingMore: boolean;
+  /** The learner is on the third step: ask for the rest. */
+  onThird: () => void;
+};
+
 function Session({
   itemId,
   finished,
   onReload,
-  words,
-  sentences,
+  stop,
+  waitingMore,
+  onThird,
   exercises,
   language,
   title,
   t,
   setLeaveCheck,
   onBack,
-}: {
+}: Translating & {
   itemId: string;
   finished: boolean | null;
   onReload: () => void;
-  words: StopWord[];
-  sentences: StopSentence[];
   exercises: WordExercise[];
   language: string;
   title: string;
@@ -380,7 +410,7 @@ function Session({
   setLeaveCheck: (check: () => boolean) => void;
   onBack: () => void;
 }) {
-  const pool = useMemo(() => sentencePool(words, sentences), [sentences, words]);
+  const { words, sentences } = stop;
   const [round, setRound] = useState(() => ({
     run: 0,
     steps: buildWordSteps(words, exercises, { sentences }),
@@ -430,8 +460,9 @@ function Session({
     <Round
       key={round.run}
       steps={round.steps}
-      pool={pool}
-      words={words}
+      stop={stop}
+      waitingMore={waitingMore}
+      onThird={onThird}
       language={language}
       title={title}
       t={t}
@@ -457,8 +488,9 @@ type Ending = {
 
 function Round({
   steps,
-  pool,
-  words,
+  stop,
+  waitingMore,
+  onThird,
   language,
   title,
   t,
@@ -467,25 +499,45 @@ function Round({
   onRestart,
   onFinish,
   ...ending
-}: Ending & {
-  steps: WordStep[];
-  pool: PoolSentence[];
-  words: StopWord[];
-  language: string;
-  title: string;
-  t: Copy;
-  setLeaveCheck: (check: () => boolean) => void;
-  onBack: () => void;
-  onRestart: (only?: RoundTargets) => void;
-  onFinish: (results: Record<number, Graded>) => void;
-}) {
+}: Ending &
+  Translating & {
+    steps: WordStep[];
+    language: string;
+    title: string;
+    t: Copy;
+    setLeaveCheck: (check: () => boolean) => void;
+    onBack: () => void;
+    onRestart: (only?: RoundTargets) => void;
+    onFinish: (results: Record<number, Graded>) => void;
+  }) {
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<Record<number, Graded>>({});
   const [reaction, setReaction] = useState<"" | Mark>("");
   const levels = useRef({ input: 0, output: 0 });
   const foot = useRef<HTMLElement>(null);
   const done = index >= steps.length;
-  const step = steps[index];
+  const { words, pool } = stop;
+  // A step is settled when the learner reaches it, with the translations there are by then, and
+  // stays as it is: what comes later only changes the steps after it.
+  const [views, setViews] = useState<Record<number, StepView>>({});
+  const [tired, setTired] = useState(-1);
+  const planned = steps[index];
+  const waiting =
+    !!planned && !views[index] && waitingMore && tired !== index && stepUntranslated(planned, stop);
+  let view: StepView | undefined = views[index];
+  if (planned && !view && !waiting) {
+    view = stepForLearner(planned, stop);
+    setViews({ ...views, [index]: view });
+  }
+  useEffect(() => {
+    if (!waiting) return;
+    const timer = window.setTimeout(() => setTired(index), STEP_PATIENCE_MS);
+    return () => window.clearTimeout(timer);
+  }, [index, waiting]);
+  useEffect(() => {
+    if (index >= ASK_REST_AT - 1) onThird();
+  }, [index, onThird]);
+  const step = view?.step ?? planned;
   const stage = step ? wordStageOf(step) : "practise";
   const stages = STAGES.filter((item) => steps.some((s) => wordStageOf(s) === item.id));
   const graded = Object.values(results);
@@ -525,7 +577,7 @@ function Round({
       sizer.disconnect();
       page.style.removeProperty("--pqp-foot");
     };
-  }, [done, index]);
+  }, [done, index, waiting]);
 
   const grade = useCallback(
     (result: Graded) => {
@@ -567,7 +619,14 @@ function Round({
     if (index + 1 === steps.length) onFinish(results);
     go(index + 1);
   };
-  const common = { words, language, t, footRef: foot, onGrade: grade, onNext: next };
+  const common = {
+    words: view?.words ?? words,
+    language,
+    t,
+    footRef: foot,
+    onGrade: grade,
+    onNext: next,
+  };
   const sentenceProps = { language, t, footRef: foot, onGrade: grade, onNext: next };
   return (
     <section className="pqp-body pcp-body">
@@ -620,10 +679,14 @@ function Round({
         </div>
       </div>
 
-      {step.type === "learn_sentence" ? (
+      {!view ? (
+        <div className="pqp-skel pwp-skel-card" role="status">
+          <span className="sr-only">{t("Loading the words…", "عم نحمّل الكلمات…")}</span>
+        </div>
+      ) : step.type === "learn_sentence" ? (
         <SentenceCard
           key={index}
-          item={pool[step.sentence]}
+          item={view.pool[step.sentence]}
           language={language}
           t={t}
           footRef={foot}
@@ -631,13 +694,13 @@ function Round({
           onNext={next}
         />
       ) : step.type === "sentence_meaning" || step.type === "sentence_gap" ? (
-        <SentenceChoice key={index} step={step} pool={pool} {...sentenceProps} />
+        <SentenceChoice key={index} step={step} pool={view.pool} {...sentenceProps} />
       ) : step.type === "sentence_order" ? (
-        <SentenceOrder key={index} step={step} pool={pool} {...sentenceProps} />
+        <SentenceOrder key={index} step={step} pool={view.pool} {...sentenceProps} />
       ) : step.type === "learn" ? (
         <LearnCard
           key={index}
-          word={words[step.word]}
+          word={view.words[step.word]}
           language={language}
           t={t}
           footRef={foot}
@@ -652,7 +715,7 @@ function Round({
       ) : step.type === "speak" ? (
         <Speak
           key={index}
-          word={words[step.word]}
+          word={view.words[step.word]}
           language={language}
           t={t}
           footRef={foot}
@@ -928,7 +991,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} slow />
         </div>
         {!canGoBack && <NoVoiceNote language={language} t={t} />}
-        <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
+        <p className="pwp-meaning" {...meaningIn(word.meaning)}>
           {word.meaning}
         </p>
         {word.example && (
@@ -942,11 +1005,7 @@ function LearnCard({
                 <Marked text={word.example} focus={word.word} />
                 <SoundLine text={word.example} />
               </p>
-              {word.example_ar && (
-                <p dir={meaningDir()} lang={meaningLang()}>
-                  {word.example_ar}
-                </p>
-              )}
+              {word.example_ar && <p {...meaningIn(word.example_ar)}>{word.example_ar}</p>}
             </div>
           </div>
         )}
@@ -1191,7 +1250,7 @@ function Choice({
                 {word.emoji}
               </span>
             )}
-            <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
+            <span className="pwp-meaning-big" {...meaningIn(word.meaning)}>
               {askedMeaning(word)}
             </span>
           </div>
@@ -1214,7 +1273,7 @@ function Choice({
               <SoundLine text={mark ? word.example : `${step.before}…${step.after}`} />
             </p>
             {word.example_ar && (
-              <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
+              <p className="pwp-sentence-ar" {...meaningIn(word.example_ar)}>
                 {word.example_ar}
               </p>
             )}
@@ -1226,8 +1285,9 @@ function Choice({
         options={step.options.map((option): ChoiceOption => ({
           key: option,
           text: optionText(option),
-          dir: meaningOptions ? meaningDir() : "ltr",
-          lang: meaningOptions ? meaningLang() : language,
+          ...(meaningOptions
+            ? meaningIn(optionText(option))
+            : { dir: "ltr" as const, lang: language }),
         }))}
         choice={choice}
         right={step.options.indexOf(step.word)}
@@ -1258,7 +1318,7 @@ function Choice({
                 <bdi lang={language}>
                   <ReadText text={shown(right)} />
                 </bdi>{" "}
-                · <bdi lang={meaningLang()}>{right.meaning}</bdi>
+                · <bdi {...meaningIn(right.meaning)}>{right.meaning}</bdi>
               </p>
             }
           />
@@ -1310,7 +1370,7 @@ function SentenceCard({
           <SentenceVoice item={item} language={language} t={t} />
           <SentenceVoice item={item} language={language} t={t} slow />
         </div>
-        <p className="pwp-meaning pwp-meaning-sentence" dir={meaningDir()} lang={meaningLang()}>
+        <p className="pwp-meaning pwp-meaning-sentence" {...meaningIn(item.meaning)}>
           {item.meaning}
         </p>
       </article>
@@ -1378,8 +1438,7 @@ function SentenceChoice({
       ? step.options.map((index): ChoiceOption => ({
           key: index,
           text: pool[index].meaning,
-          dir: meaningDir(),
-          lang: meaningLang(),
+          ...meaningIn(pool[index].meaning),
         }))
       : step.options.map((option): ChoiceOption => ({
           key: option,
@@ -1426,7 +1485,7 @@ function SentenceChoice({
               />
               <SoundLine text={mark ? item.text : `${step.before}…${step.after}`} />
             </p>
-            <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
+            <p className="pwp-sentence-ar" {...meaningIn(item.meaning)}>
               {item.meaning}
             </p>
           </div>
@@ -1450,7 +1509,7 @@ function SentenceChoice({
             onNext={onNext}
             answer={
               meaning ? (
-                <bdi lang={meaningLang()}>{item.meaning}</bdi>
+                <bdi {...meaningIn(item.meaning)}>{item.meaning}</bdi>
               ) : (
                 <bdi lang={language}>
                   <ReadText text={item.focus} />
@@ -1516,11 +1575,7 @@ function SentenceOrder({
     <>
       <h1 className="pcp-title pwp-title">{t("Order the sentence", "رتّب الجملة")}</h1>
       <div className="pwp-prompt pwp-prompt-order">
-        <span
-          className="pwp-meaning-big pwp-meaning-sentence"
-          dir={meaningDir()}
-          lang={meaningLang()}
-        >
+        <span className="pwp-meaning-big pwp-meaning-sentence" {...meaningIn(item.meaning)}>
           {item.meaning}
         </span>
       </div>
@@ -1705,7 +1760,7 @@ function Match({
             </button>
           ))}
         </div>
-        <div className="pcp-match-col" dir={meaningDir()} lang={meaningLang()}>
+        <div className="pcp-match-col" {...meaningIn(words[right[0]].meaning)}>
           {right.map((i) => (
             <button
               key={i}
@@ -1792,7 +1847,7 @@ function Letters({
             {word.emoji}
           </span>
         )}
-        <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
+        <span className="pwp-meaning-big" {...meaningIn(word.meaning)}>
           {askedMeaning(word)}
         </span>
         <SayButton word={word} language={language} t={t} />
@@ -1917,7 +1972,7 @@ function Speak({
           </span>
         </div>
         <SoundLine text={word.word} />
-        <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
+        <p className="pwp-meaning" {...meaningIn(word.meaning)}>
           {word.meaning}
         </p>
         <div className="pwp-says">
@@ -2114,7 +2169,7 @@ function Finish({
           <bdi className="pwp-item-main" lang={language}>
             <ReadText text={shown(words[i])} />
           </bdi>
-          <bdi className="pwp-item-sub" lang={meaningLang()}>
+          <bdi className="pwp-item-sub" {...meaningIn(words[i].meaning)}>
             {words[i].meaning}
           </bdi>
         </span>
@@ -2141,7 +2196,7 @@ function Finish({
           <bdi className="pwp-item-main" lang={language}>
             <ReadText text={pool[i].text} />
           </bdi>
-          <bdi className="pwp-item-sub" lang={meaningLang()}>
+          <bdi className="pwp-item-sub" {...meaningIn(pool[i].meaning)}>
             {pool[i].meaning}
           </bdi>
         </span>

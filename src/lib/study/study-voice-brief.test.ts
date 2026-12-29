@@ -12,6 +12,7 @@ const data = (patch: Partial<StudyLessonData> = {}): StudyLessonData => ({
     title: "Third person -s",
     title_ar: "",
     topic: "",
+    taught: "en",
     objectives: Array.from({ length: 11 }, (_, i) => ({
       id: `o${i}`,
       text: i === 0 ? "" : `Goal ${i}`,

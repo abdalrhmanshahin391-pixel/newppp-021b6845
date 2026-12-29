@@ -18,7 +18,8 @@ import {
   ritaV3UserClient,
   updateRitaV3Session,
 } from "@/lib/rita-v3.server";
-import { cleanLanguage, normalizePersonality } from "@/lib/rita-voice.server";
+import { normalizePersonality } from "@/lib/rita-voice.server";
+import { parseExplanationLanguage, spokenExplanation } from "@/lib/explanation-language";
 import { cleanLearnerLanguage } from "@/lib/learner-language";
 import { classifyModalStartFailure } from "@/lib/rita-v3-diagnostics";
 import {
@@ -60,8 +61,9 @@ async function startSession(request: Request): Promise<Response> {
   if (!access.ok) return access.response;
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const personality = normalizePersonality(body.personality);
-  const language = cleanLanguage(body.language);
-  // The learner's own language («لغتك»): Arabic unless the page says English.
+  // Calls are held in Arabic or English: the worker is told "en" for every other language.
+  const language = spokenExplanation(parseExplanationLanguage(body.language));
+  // The learner's own language («لغتك»): the same two, Arabic when the page says nothing.
   const learnerLanguage = cleanLearnerLanguage(body.learnerLanguage);
   const dialect = String(body.dialect ?? "ar-JO").slice(0, 32) || "ar-JO";
   const requestedLessonId = typeof body.lessonId === "string" ? body.lessonId : "";

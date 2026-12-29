@@ -269,7 +269,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.56.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
-            node --test src/components/rita-study/selection.browser.test.ts
+            node --test src/components/rita-study/selection.browser.test.ts src/components/rita-study/guide-patch.browser.test.ts
       - name: Every language reaches the menus after a page load, in a real browser
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \

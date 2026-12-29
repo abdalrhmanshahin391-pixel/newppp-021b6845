@@ -25,6 +25,8 @@ import {
   readPieces,
 } from "@/lib/japanese";
 import { koreanSoundLine, koreanText } from "@/lib/korean";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { sharesJapaneseLetters, writesKorean } from "@/lib/translate/languages";
 import "./word-sound.css";
 
 export type SoundLanguage = "hy" | "ja" | "ko";
@@ -66,7 +68,7 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener);
 }
 
-type Shows = { lines: boolean; readings: boolean };
+type Shows = { lines: boolean; readings: boolean; language?: SoundLanguage | null };
 
 export type WordSound = {
   /** The page's language, or null when there is no sound to show. */
@@ -117,14 +119,19 @@ const Shown = createContext<Shows>(NOTHING);
 
 export function WordSounds({ sound, children }: { sound: WordSound; children: ReactNode }) {
   const { lines, readings } = sound.shows;
-  const shows = useMemo(() => ({ lines, readings }), [lines, readings]);
+  const { language } = sound;
+  const shows = useMemo(() => ({ lines, readings, language }), [language, lines, readings]);
   return <Shown.Provider value={shows}>{children}</Shown.Provider>;
 }
 
 /** Keeps the sound away inside it while a question is open that the sound would answer. */
 export function NoSoundWhen({ when, children }: { when: boolean; children: ReactNode }) {
   const shows = useContext(Shown);
-  return <Shown.Provider value={when ? NOTHING : shows}>{children}</Shown.Provider>;
+  return (
+    <Shown.Provider value={when ? { ...NOTHING, language: shows.language } : shows}>
+      {children}
+    </Shown.Provider>
+  );
 }
 
 /**
@@ -161,18 +168,30 @@ export function ReadText({
   whole = text,
   at = 0,
   hidden = false,
+  written = text,
 }: {
   text: string;
   whole?: string;
   at?: number;
   /** «Listen and choose»: how a choice is said would be the answer. */
   hidden?: boolean;
+  /** The text as the lesson has it, where `text` may be its translation for the learner. */
+  written?: string;
 }) {
-  const { readings } = useContext(Shown);
-  const japanese = japaneseText(text);
+  const { readings, language } = useContext(Shown);
+  // A reader's own words are not words to learn: Japanese or Chinese ones in a Japanese lesson, or
+  // Korean ones in a Korean lesson.
+  const { code } = useLearnerLanguage();
+  const translated = text !== written;
+  const kanji = sharesJapaneseLetters(code);
+  const japanese = japaneseText(text) && !(kanji && (language !== "ja" || translated));
   const show = japanese && readings && !hidden;
   useReadings(show);
-  const korean = !japanese && koreanText(text);
+  const korean =
+    !japanese &&
+    koreanText(text) &&
+    !(kanji && translated) &&
+    !(writesKorean(code) && (language !== "ko" || translated));
   useLetters(japanese ? "ja" : korean ? "ko" : null);
   if (korean)
     return (

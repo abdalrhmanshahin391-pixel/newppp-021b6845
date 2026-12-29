@@ -5,13 +5,11 @@ import {
   LEARNER_STORAGE_KEY,
   hasLearnerChoice,
   parseLearnerLanguage,
+  parseSpokenLanguage,
   writeLearnerLanguage,
   type LearnerLanguage,
 } from "@/lib/learner-language";
-import {
-  EXPLANATION_CHANGED_EVENT,
-  writeExplanationLanguage,
-} from "@/lib/explanation-language";
+import { EXPLANATION_CHANGED_EVENT, writeExplanationLanguage } from "@/lib/explanation-language";
 
 function storage(): Storage | null {
   try {
@@ -48,8 +46,14 @@ export function currentLearnerLanguage(): LearnerLanguage {
   return parseLearnerLanguage(raw());
 }
 
+/** The language itself ("hi"), outside React (a request that has to answer in it). */
+export function currentSpokenLanguage(): string {
+  return parseSpokenLanguage(raw());
+}
+
 /**
- * The learner's own language («لغتك», see lib/learner-language). Changing it also sets "Uzywa
+ * The learner's own language («لغتك», see lib/learner-language): `code` is the language itself,
+ * `value` the written copy to start from ("ar" or "en"). Changing it also sets "Uzywa
  * explains in" to the same language, so lessons, the study wheel and the books follow at once;
  * the wheel can still switch the explanations for a while.
  */
@@ -59,12 +63,17 @@ export function useLearnerLanguage() {
     () => parseLearnerLanguage(raw()),
     () => DEFAULT_LEARNER_LANGUAGE,
   );
+  const code = useSyncExternalStore(
+    subscribe,
+    () => parseSpokenLanguage(raw()),
+    () => DEFAULT_LEARNER_LANGUAGE,
+  );
   const chosen = useSyncExternalStore(
     subscribe,
     () => hasLearnerChoice(raw()),
     () => false,
   );
-  const setValue = useCallback((next: LearnerLanguage) => {
+  const setValue = useCallback((next: string) => {
     const store = storage();
     writeLearnerLanguage(store, next);
     writeExplanationLanguage(store, next);
@@ -72,6 +81,6 @@ export function useLearnerLanguage() {
     window.dispatchEvent(new Event(EXPLANATION_CHANGED_EVENT));
   }, []);
   /** Pick the words for the learner: `t(arabic, english)`. */
-  const t = useCallback(<T,>(ar: T, en: T): T => (value === "en" ? en : ar), [value]);
-  return { value, chosen, setValue, t };
+  const t = useCallback(<T>(ar: T, en: T): T => (value === "en" ? en : ar), [value]);
+  return { value, code, chosen, setValue, t };
 }

@@ -256,6 +256,25 @@ test("the language ring offers the three choices with the current one ticked, an
   assert.equal(languageFromId("make_mcq"), null);
 });
 
+test("a learner of another language is offered it, with English beside it and never Arabic", () => {
+  const items = languageItems("es-mx", "es-mx");
+  assert.deepEqual(
+    items.map((item) => [item.id, item.glyph ?? "", Boolean(item.checked)]),
+    [
+      ["lang:es-mx", "ES", true],
+      ["lang:en", "EN", false],
+      ["lang:automatic", "", false],
+      ["lang:back", "", false],
+    ],
+  );
+  assert.equal(languageFromId("lang:hi"), "hi");
+  assert.equal(languageFromId("lang:nowhere"), null);
+  assert.deepEqual(
+    languageItems("en", "en").map((item) => item.id),
+    ["lang:ar", "lang:en", "lang:automatic", "lang:back"],
+  );
+});
+
 test("a selection in Uzywa's answers keeps the wheel and its tools", () => {
   const items = replyRingItems("Ich أنا heiße اسمي Sara سارة");
   assert.equal(items.length, LESSON_RING_ACTIONS.length + LESSON_MORE_ACTIONS.length);

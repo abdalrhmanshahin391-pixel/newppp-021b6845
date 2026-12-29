@@ -20,9 +20,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { ACTION_INFO, type SelectionKind, type StudyAction } from "@/lib/study/study-actions";
-import type { ExplanationLanguage } from "@/lib/explanation-language";
+import { explanationChoices, type ExplanationLanguage } from "@/lib/explanation-language";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
-import { readLearnerLanguage, type LearnerLanguage } from "@/lib/learner-language";
+import {
+  cleanLearnerLanguage,
+  readLearnerLanguage,
+  readSpokenLanguage,
+  type LearnerLanguage,
+} from "@/lib/learner-language";
+import { baseCode, spokenLanguage } from "@/lib/translate/languages";
 
 /**
  * The learner's own language right now (Settings, «لغتك»): an English speaker sees the wheel in
@@ -187,13 +193,19 @@ export const WHEEL_REASONS_EN: Partial<Record<StudyAction, string>> = {
 };
 
 /** Why a slice is dimmed, in the learner's own language. */
-export function wheelReason(action: StudyAction, learner: LearnerLanguage = wheelLearner()): string {
+export function wheelReason(
+  action: StudyAction,
+  learner: LearnerLanguage = wheelLearner(),
+): string {
   return learner === "en"
     ? (WHEEL_REASONS_EN[action] ?? "Select a word or sentence")
     : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة");
 }
 
-export function actionItem(action: StudyAction, learner: LearnerLanguage = wheelLearner()): RadialItem {
+export function actionItem(
+  action: StudyAction,
+  learner: LearnerLanguage = wheelLearner(),
+): RadialItem {
   const short = learner === "en" ? (SHORT_EN[action] ?? SHORT[action]) : SHORT[action];
   return {
     id: action,
@@ -298,59 +310,68 @@ export function replyRingItems(
   );
 }
 
-export const LANGUAGE_NAMES: Record<ExplanationLanguage, string> = {
+export const LANGUAGE_NAMES: Record<string, string> = {
   ar: "العربي",
   en: "English",
   automatic: "حسب كلامي",
 };
 
-export const LANGUAGE_NAMES_EN: Record<ExplanationLanguage, string> = {
+export const LANGUAGE_NAMES_EN: Record<string, string> = {
   ar: "Arabic",
   en: "English",
   automatic: "As I speak",
 };
 
-const LANGUAGE_ORDER: ExplanationLanguage[] = ["ar", "en", "automatic"];
+/** The learner's own language itself ("hi"): a page that only knows "en" is asked of the device. */
+function ownCode(learner: string): string {
+  if (learner !== "en") return learner;
+  try {
+    const code = readSpokenLanguage(typeof localStorage === "undefined" ? null : localStorage);
+    return code === "ar" ? learner : code;
+  } catch {
+    return learner;
+  }
+}
 
-/** An explanation language's name, in the learner's own language. */
-export function languageName(
-  value: ExplanationLanguage,
-  learner: LearnerLanguage = wheelLearner(),
-): string {
-  return (learner === "en" ? LANGUAGE_NAMES_EN : LANGUAGE_NAMES)[value];
+/** An explanation language's name: in the words of the page, or the language's own name. */
+export function languageName(value: ExplanationLanguage, learner: string = wheelLearner()): string {
+  const names = cleanLearnerLanguage(learner) === "en" ? LANGUAGE_NAMES_EN : LANGUAGE_NAMES;
+  return names[value] ?? spokenLanguage(value)?.native ?? value;
 }
 
 /** The wheel's hint while choosing: «يوزيوا بتشرح بـ: …» / "Uzywa explains in: …". */
 export function explainsInLine(
   value: ExplanationLanguage,
-  learner: LearnerLanguage = wheelLearner(),
+  learner: string = wheelLearner(),
 ): string {
-  return learner === "en"
+  return cleanLearnerLanguage(learner) === "en"
     ? `Uzywa explains in: ${languageName(value, learner)}`
     : `يوزيوا بتشرح بـ: ${languageName(value, learner)}`;
 }
 
 /**
- * The ring while choosing the language: the choices (the current one ticked) and back. A learner
- * who learns through English is not offered Arabic explanations.
+ * The ring while choosing the language: the choices (the current one ticked) and back: the
+ * learner's own language, English, and as they speak. Only an Arabic speaker is offered Arabic.
  */
 export function languageItems(
   current: ExplanationLanguage,
-  learner: LearnerLanguage = wheelLearner(),
+  learner: string = wheelLearner(),
 ): RadialItem[] {
-  const order = learner === "en" ? LANGUAGE_ORDER.filter((value) => value !== "ar") : LANGUAGE_ORDER;
+  const [automatic, ...languages] = explanationChoices(ownCode(learner));
+  const order = [...languages, automatic];
   return [
     ...order.map((value) => ({
       id: `lang:${value}`,
       label: languageName(value, learner),
       Icon: value === "automatic" ? Mic : Languages,
-      glyph: value === "ar" ? "ع" : value === "en" ? "EN" : undefined,
+      glyph:
+        value === "ar" ? "ع" : value === "automatic" ? undefined : baseCode(value).toUpperCase(),
       checked: value === current,
       color: "110 168 255",
     })),
     {
       id: "lang:back",
-      label: learner === "en" ? "Back" : "رجوع",
+      label: cleanLearnerLanguage(learner) === "en" ? "Back" : "رجوع",
       Icon: Undo2,
       color: "156 193 255",
     },
@@ -360,5 +381,5 @@ export function languageItems(
 /** The language named by a ring id ("lang:ar"), or null. */
 export function languageFromId(id: string): ExplanationLanguage | null {
   const value = id.startsWith("lang:") ? id.slice(5) : "";
-  return (LANGUAGE_ORDER as string[]).includes(value) ? (value as ExplanationLanguage) : null;
+  return value === "automatic" ? value : (spokenLanguage(value)?.code ?? null);
 }

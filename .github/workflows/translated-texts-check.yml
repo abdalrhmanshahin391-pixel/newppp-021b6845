@@ -1,0 +1,103 @@
+name: Every learner's language
+on:
+  pull_request:
+    paths:
+      - "src/lib/translate/**"
+      - "src/lib/learner-language*"
+      - "src/lib/explanation-language*"
+      - "src/lib/lesson-translations-admin*"
+      - "src/lib/guides/guide-html.ts"
+      - "src/lib/path-words*"
+      - "src/lib/book-page-translation*"
+      - "src/lib/study/**"
+      - "src/hooks/useSiteTranslation.ts"
+      - "src/hooks/useLearnerLanguage.ts"
+      - "src/components/language/**"
+      - "src/components/settings/LanguageSettings.tsx"
+      - "src/components/rita/ExplanationLanguageControl.tsx"
+      - "src/components/admin/LessonTranslations.tsx"
+      - "src/components/rita-study/**"
+      - "src/components/rita-lessons/**"
+      - "src/routes/admin.emith-usage.tsx"
+      - "supabase/migrations/20261228170000_translated_texts.sql"
+      - "supabase/tests/translated-texts/**"
+      - "drizzle/migrations/0091_translated_texts.sql"
+      - "scripts/test-translated-texts-db.sh"
+      - "scripts/check-learner-languages.mjs"
+      - ".github/workflows/translated-texts-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: translated-texts-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  rules:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The base commit, to lint what this change touches.
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: The two copies of the migration are the same
+        run: cmp supabase/migrations/20261228170000_translated_texts.sql drizzle/migrations/0091_translated_texts.sql
+      - run: bash scripts/test-translated-texts-db.sh
+      - name: Rules
+        run: |
+          shopt -s nullglob extglob
+          node --test src/lib/translate/*.test.ts src/lib/learner-language.test.ts src/lib/explanation-language.test.ts src/lib/lesson-translations-admin.test.ts src/components/language/language-choice.test.ts src/lib/study/!(study-practice).test.ts src/lib/book-*.test.ts src/lib/path-words*.test.ts src/lib/path-titles-en.test.ts src/lib/free-talk-board-prompts.test.ts src/lib/rita-phrase.test.ts src/lib/sentence-coach.test.ts src/components/rita-lessons/*.test.ts
+          bun test src/lib/study/study-practice.test.ts
+      - run: bunx tsc --noEmit
+      - name: Lint what changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --name-only --diff-filter=d "${BASE:-origin/main}...HEAD" -- 'src/**/*.ts' 'src/**/*.tsx' 'scripts/*.mjs' > "$RUNNER_TEMP/changed"
+          if [ -s "$RUNNER_TEMP/changed" ]; then xargs -d '\n' bunx eslint < "$RUNNER_TEMP/changed"; fi
+      - run: bun run build
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [webkit, chromium]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps ${{ matrix.browser }}
+          # Letters of the world's languages for the pictures (the browsers bring none).
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-cjk
+      - name: Hindi, Mexican Spanish, Urdu and Arabic learners, phone and iPad
+        env:
+          PRINT_PREVIEW: ${{ matrix.browser == 'chromium' && '1' || '' }}
+        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} node scripts/check-learner-languages.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learner-languages-${{ matrix.browser }}
+          path: output/learner-languages/*.png
+          if-no-files-found: ignore
