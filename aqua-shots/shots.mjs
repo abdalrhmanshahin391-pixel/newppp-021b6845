@@ -16,7 +16,7 @@ const list = JSON.parse(fs.readFileSync(path.join(here, "shots.json"), "utf8"));
 const browsers = { chromium: await chromium.launch(), webkit: await webkit.launch() };
 let bad = 0;
 await Promise.all(list.map(async (s) => {
-  const b = browsers[s.browser ?? "webkit"];
+  const b = browsers[s.browser ?? "chromium"];
   const [width, height] = sizes[s.size];
   const ctx = await b.newContext({ viewport: { width, height }, deviceScaleFactor: s.size === "phone" ? 2 : 1.5, reducedMotion: "reduce" });
   const page = await ctx.newPage();
@@ -31,11 +31,12 @@ await Promise.all(list.map(async (s) => {
     if (step.click) await page.locator(step.click).first().click();
     if (step.text) await page.getByText(step.text, { exact: true }).first().click();
     if (step.fill) await page.locator(step.fill[0]).first().fill(step.fill[1]);
-    await page.waitForTimeout(250);
+    await page.waitForTimeout(500);
   }
+  await page.waitForTimeout(300);
   if (!s.view) {
     // lazy pictures load as the page is passed over
-    await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } window.scrollTo(0, 0); });
+    await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } window.scrollTo(0, 0); for (const i of document.images) i.loading = 'eager'; });
     await page.waitForTimeout(300);
   }
   const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
