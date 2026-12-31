@@ -5,3 +5,4 @@ export const createMiddleware = () => b;
 export const useServerFn = (f: any) => f;
 export const getRequest = () => null;
 export const getRequestHeader = () => null;
+export const getRequestIP = () => null; export const setResponseHeader = () => {}; export const getHeaders = () => ({}); export const getCookie = () => null; export const setCookie = () => {};

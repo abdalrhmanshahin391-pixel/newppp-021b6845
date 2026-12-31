@@ -14,7 +14,7 @@ export default {
   plugins: [react(), tailwind()],
   define: { "process.env": {} },
   resolve: {
-    dedupe: ["katex", "react", "react-dom", "@tanstack/react-query", "@tanstack/react-router"],
+    dedupe: ["react", "react-dom", "@tanstack/react-query", "@tanstack/react-router"],
     alias: [
       { find: "@/integrations/supabase/client", replacement: stub("supabase.ts") },
       { find: "@/integrations/supabase/auth-middleware", replacement: stub("empty.ts") },
