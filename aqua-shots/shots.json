@@ -30,7 +30,7 @@
 "page": "courses",
 "size": "phone",
 "view": true,
-"name": "courses-phone-down",
+"name": "courses-phone-tap-webkit",
 "do": [
 {
 "click": "a[href='#year-3']"
@@ -227,5 +227,46 @@
 "scroll": 700
 }
 ]
+},
+{
+"page": "courses",
+"size": "phone",
+"view": true,
+"name": "courses-phone-down",
+"do": [
+{
+"click": "a[href='#year-3']"
+}
+]
+},
+{
+"page": "courses",
+"size": "ipad",
+"view": true,
+"name": "courses-ipad-tap-webkit",
+"do": [
+{
+"click": "a[href='#year-3']"
+}
+],
+"browser": "webkit"
+},
+{
+"page": "read",
+"size": "ipad",
+"view": true,
+"name": "read-ask-ipad",
+"query": "&ask=1"
+},
+{
+"page": "read",
+"size": "phone",
+"view": true,
+"name": "read-phone-top"
+},
+{
+"page": "covered",
+"size": "phone",
+"view": true
 }
 ]
