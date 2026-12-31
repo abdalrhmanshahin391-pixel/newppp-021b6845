@@ -1,0 +1,14 @@
+[
+ {"page":"courses","size":"ipad","view":true,"name":"courses-ipad-top"},
+ {"page":"courses","size":"ipad"},
+ {"page":"courses","size":"ipad","view":true,"name":"courses-ipad-down","do":[{"scroll":1500}]},
+ {"page":"courses","size":"phone","view":true,"name":"courses-phone-top"},
+ {"page":"courses","size":"phone"},
+ {"page":"courses","size":"phone","view":true,"name":"courses-phone-down","do":[{"click":"a[href='#year-3']"}]},
+ {"page":"courses","size":"tall","view":true},
+ {"page":"courses","size":"computer","view":true},
+ {"page":"search","size":"ipad","view":true},
+ {"page":"visitor","query":"&who=visitor","size":"computer","view":true},
+ {"page":"courses","size":"ipad","view":true,"name":"recall-ipad","do":[{"text":"Add an exam recall"}]},
+ {"page":"courses","size":"phone","view":true,"name":"recall-phone","do":[{"text":"Add an exam recall"}]}
+]
