@@ -18,7 +18,8 @@
 {
 "scroll": 1500
 }
-]
+],
+"motion": true
 },
 {
 "page": "courses",
@@ -36,7 +37,8 @@
 "click": "a[href='#year-3']"
 }
 ],
-"browser": "webkit"
+"browser": "webkit",
+"motion": true
 },
 {
 "page": "courses",
@@ -48,7 +50,8 @@
 "scroll": 1500
 }
 ],
-"browser": "webkit"
+"browser": "webkit",
+"motion": true
 },
 {
 "page": "courses",
@@ -76,7 +79,8 @@
 {
 "text": "Add an exam recall"
 }
-]
+],
+"motion": true
 },
 {
 "page": "courses",
@@ -87,7 +91,8 @@
 {
 "text": "Add an exam recall"
 }
-]
+],
+"motion": true
 },
 {
 "page": "search",
@@ -237,7 +242,8 @@
 {
 "click": "a[href='#year-3']"
 }
-]
+],
+"motion": true
 },
 {
 "page": "courses",
@@ -249,7 +255,8 @@
 "click": "a[href='#year-3']"
 }
 ],
-"browser": "webkit"
+"browser": "webkit",
+"motion": true
 },
 {
 "page": "read",
@@ -268,5 +275,43 @@
 "page": "covered",
 "size": "phone",
 "view": true
+},
+{
+"page": "read",
+"size": "ipad",
+"view": true,
+"name": "read-select-chromium",
+"browser": "chromium",
+"do": [
+{
+"text": "Why"
+},
+{
+"text": "Create Note"
+},
+{
+"triple": ".rd-why p"
+}
+],
+"log": "'SELECTED: ' + String(getSelection())"
+},
+{
+"page": "read",
+"size": "ipad",
+"view": true,
+"name": "read-select-webkit",
+"browser": "webkit",
+"do": [
+{
+"text": "Why"
+},
+{
+"text": "Create Note"
+},
+{
+"triple": ".rd-why p"
+}
+],
+"log": "'SELECTED: ' + String(getSelection())"
 }
 ]

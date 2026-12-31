@@ -18,7 +18,7 @@ let bad = 0;
 await Promise.all(list.map(async (s) => {
   const b = browsers[s.browser ?? "chromium"];
   const [width, height] = sizes[s.size];
-  const ctx = await b.newContext({ viewport: { width, height }, deviceScaleFactor: s.size === "phone" ? 2 : 1.5, reducedMotion: "reduce" });
+  const ctx = await b.newContext({ viewport: { width, height }, deviceScaleFactor: s.size === "phone" ? 2 : 1.5, reducedMotion: s.motion ? "no-preference" : "reduce" });
   const page = await ctx.newPage();
   const name = s.name ?? `${s.page}-${s.size}`;
   page.on("pageerror", (e) => { bad++; console.log("ERROR", name, e.message.slice(0, 300)); });
@@ -30,6 +30,7 @@ await Promise.all(list.map(async (s) => {
     if (step.scroll !== undefined) await page.evaluate((y) => window.scrollTo(0, y), step.scroll);
     if (step.click) await page.locator(step.click).first().click();
     if (step.text) await page.getByText(step.text, { exact: true }).first().click();
+    if (step.triple) await page.locator(step.triple).first().click({ clickCount: 3 });
     if (step.fill) await page.locator(step.fill[0]).first().fill(step.fill[1]);
     await page.waitForTimeout(500);
   }
