@@ -114,11 +114,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Uzywa — German and English lessons from A1 to C1" },
+      { title: "Uzywa — language lessons from A1 to C1" },
       {
         name: "description",
         content:
-          "Uzywa is an online language-learning service: follow German or English lessons from A1 to C1, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
+          "Uzywa is an online language-learning service: follow German, English, French, Spanish, Armenian, Japanese or Korean lessons from A1 to C1, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
       },
       { name: "author", content: "Uzywa" },
       { name: "google-site-verification", content: "U9UIGln2ZVhjR6-rfab8T6y0XwmD0zLbLQqcwmBL1Lg" },
@@ -132,18 +132,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
       {
         property: "og:title",
-        content: "Uzywa — German and English lessons from A1 to C1",
+        content: "Uzywa — language lessons from A1 to C1",
       },
       {
         property: "og:description",
         content:
-          "Follow short German or English lessons, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
+          "Follow short language lessons, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Uzywa" },
       {
         name: "twitter:title",
-        content: "Uzywa — German and English lessons from A1 to C1",
+        content: "Uzywa — language lessons from A1 to C1",
       },
       {
         name: "twitter:description",

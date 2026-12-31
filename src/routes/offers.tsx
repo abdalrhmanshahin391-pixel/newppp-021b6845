@@ -198,7 +198,7 @@ function OffersPage() {
 
         <p className="mt-14 text-[13px] text-muted-foreground">
           An offer never renews by itself and never charges you. What it adds stops when its time is
-          over. Lessons, calls, books and Emith open with a paid plan.
+          over. The pricing page shows what a free account opens and what each plan adds.
         </p>
       </main>
     </div>

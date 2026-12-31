@@ -173,8 +173,8 @@ export function HomeLibrary() {
           </h2>
           <p className="uz-hl-lead">
             {t(
-              "Chosen books, sorted by subject and level, in German and English, from A1 to C1. Open one and read it at your own pace.",
-              "كتب مختارة ومرتّبة حسب الموضوع والمستوى، بالألماني والإنجليزي، من A1 لـ C1. افتح أي كتاب واقرأه على راحتك.",
+              "Chosen books, sorted by subject and level, in seven languages, from A1 to C1. Open one and read it at your own pace.",
+              "كتب مختارة ومرتّبة حسب الموضوع والمستوى، بسبع لغات، من A1 لـ C1. افتح أي كتاب واقرأه على راحتك.",
             )}
           </p>
         </header>

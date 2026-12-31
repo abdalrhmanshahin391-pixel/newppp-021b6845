@@ -25,7 +25,7 @@ export const SUPPORT_REPLY = "within 2 business days";
 export const REFUND_DAYS = 14;
 export const LEGAL_UPDATED = "24 December 2026";
 /** The Terms alone: the free account (Dec 28 2026). */
-export const TERMS_UPDATED = "28 December 2026";
+export const TERMS_UPDATED = "2 January 2027";
 export const PRIVACY_UPDATED = "24 December 2026";
 
 const RESELLER =
@@ -43,10 +43,10 @@ Support email: ${SUPPORT_EMAIL}
 We reply to every message ${SUPPORT_REPLY}. You can also reach us through our contact page at ${SITE_DOMAIN}/contact.
 
 3. What ${SITE_NAME} is
-${SITE_NAME} is an online language-learning service, delivered in your web browser, that helps you learn languages such as German and English. Depending on your plan, it includes:
+${SITE_NAME} is an online language-learning service, delivered in your web browser, that helps you learn languages: German, English, French, Spanish, Armenian, Japanese and Korean. Depending on your plan, it includes:
 - Our own language courses, from beginner (A1) to advanced (C1) level, with lessons, exercises, words and short video clips.
 - A library of books at your level, with a reader and study tools that explain pages and passages.
-- Spoken practice of the language you learn with Uzywa, an AI tutor that listens to you, replies by voice and corrects your mistakes.
+- Spoken practice of the language you learn with Uzywa, an AI tutor that listens to you, replies by voice and corrects your mistakes. Spoken practice is not available in Armenian yet.
 - Emith, a written AI assistant that answers your questions about grammar, words and texts.
 - Word lists, flashcards and review tools that track your progress.
 - Study tools that turn notes, lectures and PDFs you upload into flashcards, short summaries and practice questions.

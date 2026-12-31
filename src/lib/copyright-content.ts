@@ -17,7 +17,7 @@ import {
   SUPPORT_REPLY,
 } from "./legal-content.ts";
 
-export const COPYRIGHT_UPDATED = "24 December 2026";
+export const COPYRIGHT_UPDATED = "2 January 2027";
 
 export const COPYRIGHT_EN = `Last updated: ${COPYRIGHT_UPDATED}
 
@@ -35,7 +35,7 @@ Without our written permission, you may not:
 3. Other people's work
 Our lessons are written for ${SITE_NAME}. The library and the lessons also use some works that other people made, which we may use because their copyright has ended or because they carry an open licence:
 - Classic books in English, such as Treasure Island and Pride and Prejudice, are in the public domain in the United States. Our copies are made from the Standard Ebooks editions.
-- The German fairy tales, legends and classics marked as retold are our own retellings of old works.
+- The fairy tales, legends and classics that name an older author or tradition, in German, French, Spanish, Armenian, Japanese and Korean, are our own retellings or shortened versions of old works.
 - The German medical books come from German Wikibooks (de.wikibooks.org), where volunteers write them, under the Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0). Each book names its authors and its source on its first pages and keeps that licence, so section 2 does not limit what the licence allows.
 - The scenes from the film Sintel are © Blender Foundation and are used under the Creative Commons Attribution 3.0 licence (CC BY 3.0).
 If you own the rights to something you see in ${SITE_NAME} and do not want it here, tell us as section 5 explains and we will look at it straight away.

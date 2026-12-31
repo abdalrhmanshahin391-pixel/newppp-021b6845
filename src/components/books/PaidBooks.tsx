@@ -36,7 +36,7 @@ export function LibraryWays({
       <span className="pw-thumb" aria-hidden="true" />
       <button type="button" className="pw-way" aria-pressed={!paid} onClick={onRegular}>
         <b>{t("Regular books", "الكتب العادية")}</b>
-        <span>{t("Read with your plan", "بتقرأها مع اشتراكك")}</span>
+        <span>{t("Open with any account", "مفتوحة مع أي حساب")}</span>
       </button>
       <button type="button" className="pw-way" aria-pressed={paid} onClick={onPaid}>
         <b>{t("Paid books", "الكتب المدفوعة")}</b>
