@@ -11,7 +11,6 @@ import asyncio
 import base64
 import json
 import os
-import re
 import time
 from collections.abc import AsyncGenerator
 from typing import ClassVar
@@ -20,18 +19,16 @@ from loguru import logger
 from websockets.asyncio.client import connect as websocket_connect
 from websockets.protocol import State
 
-from pipecat.frames.frames import Frame, TTSAudioRawFrame, TTSStoppedFrame, TTSTextFrame
+from pipecat.frames.frames import ErrorFrame, Frame, TTSAudioRawFrame, TTSStoppedFrame, TTSTextFrame
 from pipecat.processors.frame_processor import FrameDirection, FrameProcessorSetup
 from pipecat.services.cartesia.tts import CartesiaTTSService, CartesiaTTSSettings
 from pipecat.services.tts_service import TextAggregationMode
 
-from rita_course_language_base import CourseLanguage
+from rita_course_language_base import CourseLanguage, japanese_line
 from rita_latency import RitaLatencyRecorder
 from rita_leading_silence import LeadingSilenceTrimmer
 from rita_connection_retry import open_with_retry
-
-
-_ARABIC_LETTER = re.compile("[\u0621-\u064a]")
+from rita_voice_parts import AnswerParts, PartMessage, answer_id_of
 
 
 class RitaCartesiaTTSService(CartesiaTTSService):
@@ -45,6 +42,10 @@ class RitaCartesiaTTSService(CartesiaTTSService):
     _LANGUAGE_CODES: ClassVar[dict[str, str]] = {
         code: code for code in ("ar", "de", "en", "fr", "es", "ja", "ko")
     }
+
+    #: The language being learned, when it has its own letters: an answer is then said in parts, each
+    #: in the language it is written in (rita_voice_parts.py). Every other call sends whole answers.
+    _course: CourseLanguage | None = None
 
     def __init__(
         self,
@@ -78,10 +79,11 @@ class RitaCartesiaTTSService(CartesiaTTSService):
         )
         self._latency_recorder = latency_recorder
         self._rita_language = "ar"
-        #: the language being learned, when it has its own letters: an answer is then said in the
-        #: language its first word is written in (`_language_of`)
-        self._course = course if course is not None and course.letters is not None else None
-        self._context_language: tuple[str, str] = ("", "")
+        if course is not None and course.letters is not None and course.code in self._LANGUAGE_CODES:
+            self._course = course
+        self._answers: dict[str, AnswerParts] = {}
+        #: words come from the model and "part done" from the voice: one of them sends at a time
+        self._parts_lock = asyncio.Lock()
         self._rita_max_buffer_delay_ms = max_buffer_delay_ms
         self._trim_leading_silence = trim_leading_silence
         self._trim_preroll_ms = trim_preroll_ms
@@ -103,59 +105,69 @@ class RitaCartesiaTTSService(CartesiaTTSService):
 
         self._rita_language = self._LANGUAGE_CODES.get(language, "ar")
 
-    def _language_of(self, context_id: str, text: str) -> str:
-        """The language one answer is said in, chosen at its first piece and kept to its end.
-
-        It is the language of the turn. A Japanese or Korean learner can get an Arabic answer while
-        the turn still counts as Japanese ("in Arabic, please"), and Arabic read as Japanese is not
-        understood: there the letters of the answer's first word decide between the two.
-        """
-
-        if self._course is None:
-            return self._rita_language
-        known, language = self._context_language
-        if known == context_id and language:
-            return language
-        language = self._rita_language
-        if _ARABIC_LETTER.search(text):
-            language = "ar"
-        elif language != "ar" and self._course.letters.search(text):
-            language = self._LANGUAGE_CODES.get(self._course.code, language)
-        self._context_language = (context_id, language)
-        return language
-
-    def _build_msg(self, *args, **kwargs):
+    def _build_msg(self, *args, language: str | None = None, **kwargs):
         """Pin each Cartesia context to Uzywa's stable response language."""
 
         message = json.loads(super()._build_msg(*args, **kwargs))
-        message["language"] = self._language_of(
-            str(message.get("context_id") or ""), str(message.get("transcript") or "")
-        )
+        message["language"] = language or self._rita_language
         if self._rita_max_buffer_delay_ms is not None:
             message["max_buffer_delay_ms"] = self._rita_max_buffer_delay_ms
         return json.dumps(message)
 
-    def _process_word_timestamps_for_language(
-        self, words: list[str], starts: list[float]
-    ) -> list[tuple[str, float]]:
-        """Japanese comes back sign by sign (今, 日, は): the signs of one message are one piece.
+    async def _send_parts(self, messages: list[PartMessage]) -> None:
+        for message in messages:
+            await self._get_websocket().send(
+                self._build_msg(
+                    text=message.text,
+                    continue_transcript=message.more,
+                    context_id=message.part_id,
+                    language=message.language,
+                )
+            )
 
-        Pipecat reads the language from its own settings, which this class never changes. Korean
+    async def _say_in_parts(self, text: str, context_id: str) -> AsyncGenerator[Frame | None, None]:
+        """`run_tts` for a language with its own letters: the same steps, one part at a time."""
+
+        try:
+            if not self._websocket or self._websocket.state is State.CLOSED:
+                await self._connect()
+            answer = self._answers.get(context_id)
+            if answer is None:
+                answer = AnswerParts(context_id, self._course, self._rita_language)
+                self._answers[context_id] = answer
+            async with self._parts_lock:
+                await self._send_parts(answer.feed(text))
+            await self.start_tts_usage_metrics(text)
+        except Exception as error:
+            self._answers.pop(context_id, None)
+            yield ErrorFrame(error=f"Voice output failed ({type(error).__name__}).")
+            yield TTSStoppedFrame(context_id=context_id)
+            await self._disconnect()
+            await self._connect()
+            return
+        yield None
+
+    @staticmethod
+    def _part_words(
+        answer: AnswerParts, part_id: str, words: list[str], starts: list[float]
+    ) -> list[tuple[str, float]]:
+        """The words of one part, timed from the start of the whole answer.
+
+        Japanese comes back sign by sign (今, 日, は): the signs of one message are one piece. Korean
         words keep their spaces: only signs that came alone are put together."""
 
-        language = self._context_language[1] if self._course else ""
-        if language not in ("ja", "ko") or not words or not starts:
-            return list(zip(words, starts))
+        from_start = answer.starts_at(part_id)
+        language = answer.language(part_id)
         alone = all(len(word.strip()) <= 1 for word in words)
-        if language == "ja" or alone:
-            return [("".join(words), starts[0])]
-        return list(zip(words, starts))
+        if words and starts and (language == "ja" or (language == "ko" and alone)):
+            return [("".join(words), from_start + starts[0])]
+        return [(word, from_start + start) for word, start in zip(words, starts)]
 
     async def push_frame(
         self, frame: Frame, direction: FrameDirection = FrameDirection.DOWNSTREAM
     ):
         # Spoken Japanese pieces go into the chat without a space between them.
-        if self._context_language[1] == "ja" and isinstance(frame, TTSTextFrame):
+        if self._course and isinstance(frame, TTSTextFrame) and japanese_line(frame.text):
             frame.includes_inter_frame_spaces = True
         await super().push_frame(frame, direction)
 
@@ -230,10 +242,21 @@ class RitaCartesiaTTSService(CartesiaTTSService):
 
         async for message in self._get_websocket():
             msg = json.loads(message)
-            if not msg or not self.audio_context_available(msg["context_id"]):
+            if not msg:
                 continue
-            ctx_id = msg["context_id"]
+            part_id = msg["context_id"]
+            ctx_id = answer_id_of(part_id) if self._course else part_id
+            if not self.audio_context_available(ctx_id):
+                continue
+            answer = self._answers.get(ctx_id) if self._course else None
             if msg["type"] == "done":
+                if answer:
+                    async with self._parts_lock:
+                        waiting, said = answer.done(part_id)
+                        await self._send_parts(waiting)
+                    if not said:
+                        continue
+                    self._answers.pop(ctx_id, None)
                 await self.stop_ttfb_metrics()
                 await self.add_word_timestamps(
                     [("TTSStoppedFrame", 0), ("Reset", 0)], ctx_id
@@ -244,9 +267,11 @@ class RitaCartesiaTTSService(CartesiaTTSService):
                 # until Cartesia emits its terminal `done` event.
                 continue
             elif msg["type"] == "timestamps":
-                processed_timestamps = self._process_word_timestamps_for_language(
-                    msg["word_timestamps"]["words"],
-                    msg["word_timestamps"]["start"],
+                words, starts = msg["word_timestamps"]["words"], msg["word_timestamps"]["start"]
+                processed_timestamps = (
+                    self._part_words(answer, part_id, words, starts)
+                    if answer
+                    else self._process_word_timestamps_for_language(words, starts)
                 )
                 await self.add_word_timestamps(processed_timestamps, ctx_id)
             elif msg["type"] == "chunk":
@@ -256,8 +281,12 @@ class RitaCartesiaTTSService(CartesiaTTSService):
                     num_channels=1,
                     context_id=ctx_id,
                 )
+                if answer:
+                    answer.add_sound(part_id, len(frame.audio) / 2 / self.sample_rate)
                 await self.append_to_audio_context(ctx_id, frame)
             elif msg["type"] == "error":
+                if answer:
+                    self._answers.pop(ctx_id, None)
                 await self.push_frame(TTSStoppedFrame(context_id=ctx_id))
                 await self.stop_all_metrics()
                 # The provider's own error stays in the server log; the browser gets a plain text.
@@ -374,6 +403,12 @@ class RitaCartesiaTTSService(CartesiaTTSService):
                 turn=self._latency_recorder.turn_for_context(flush_id),
             )
         self._last_socket_activity_at = time.monotonic()
+        if self._course:
+            answer = self._answers.get(flush_id) if flush_id else None
+            if answer and self._websocket:
+                async with self._parts_lock:
+                    await self._send_parts(answer.finish())
+            return None
         return await super().flush_audio(context_id)
 
     async def on_audio_context_interrupted(self, context_id: str):
@@ -392,11 +427,21 @@ class RitaCartesiaTTSService(CartesiaTTSService):
                 turn=self._latency_recorder.turn_for_context(context_id),
             )
         self._last_socket_activity_at = time.monotonic()
+        if self._course:
+            # Whatever was still to be said is dropped with the part being made.
+            answer = self._answers.get(context_id)
+            self._answers.clear()
+            context_id = answer.active_id if answer else context_id
         return await super().on_audio_context_interrupted(context_id)
 
     async def run_tts(self, text: str, context_id: str) -> AsyncGenerator[Frame | None, None]:
         self._last_socket_activity_at = time.monotonic()
         if self._latency_recorder:
             self._latency_recorder.tts_requested(context_id, text)
-        async for frame in super().run_tts(text, context_id):
+        spoken = (
+            self._say_in_parts(text, context_id)
+            if self._course
+            else super().run_tts(text, context_id)
+        )
+        async for frame in spoken:
             yield frame

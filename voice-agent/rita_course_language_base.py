@@ -58,7 +58,14 @@ def _words(text: str) -> frozenset[str]:
 
 #: Kana and kanji. Japanese is written without spaces, so its words cannot be counted by them.
 JAPANESE_LETTER = re.compile(r"[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]")
+_JAPANESE_SIGN = re.compile(r"[\u3001-\u3007\u300c-\u300f\u3041-\u30ff\u4e00-\u9fff\uff01\uff1f]")
 _LETTERS_IN_A_WORD = 3
+
+
+def japanese_line(text: str) -> bool:
+    """Whether a piece of speech is Japanese, its marks (。？「」) included."""
+
+    return bool(_JAPANESE_SIGN.search(text or ""))
 
 
 def spoken_words(text: str) -> int:

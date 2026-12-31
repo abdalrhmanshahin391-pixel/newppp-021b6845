@@ -1,9 +1,12 @@
 """Japanese, Korean and Armenian calls (Dec 2026): they are written in their own letters, so what was
 said, how it ends and how long it is are read from those letters, and every other call stays as it was."""
 
+import asyncio
+import base64
 import json
 import sys
 from pathlib import Path
+from unittest.mock import AsyncMock
 
 import pytest
 
@@ -22,6 +25,7 @@ from rita_language_commands import detect_language_command
 from rita_state import RitaSessionState, infer_turn_language
 from rita_study_prompt import study_talk_prompt
 from rita_talk_probe import Turn, check_course, measure
+from rita_voice_parts import AnswerParts, spoken_parts
 from rita_word_joiner import split_at_word_boundary
 
 JAPANESE = {"code": "ja", "name": "Japanese", "speechCode": "ja"}
@@ -153,45 +157,151 @@ def test_the_recogniser_expects_their_words():
     assert "안녕하세요" in bot.expected_words(bot.parse_target_language({"targetLanguage": KOREAN}))
 
 
-def _said_in(service: RitaCartesiaTTSService, text: str, context_id: str) -> str:
-    return json.loads(service._build_msg(text=text, context_id=context_id))["language"]
+class _Voice:
+    """The voice's side of a call: it keeps what it was sent."""
+
+    state = "open"
+
+    def __init__(self):
+        self.sent: list[dict] = []
+
+    async def send(self, message: str):
+        self.sent.append(json.loads(message))
 
 
-def test_an_answer_is_said_in_the_language_it_is_written_in():
-    service = RitaCartesiaTTSService(api_key="k", voice_id="v", course=COURSE_LANGUAGES["ja"])
-    service.set_turn_language("ja")
-    assert _said_in(service, "いいですね！", "one") == "ja"
-    # «アラビア語で…» : the turn was Japanese, the answer is Arabic, and it stays Arabic to its end.
-    assert _said_in(service, "تمام، ", "two") == "ar"
-    assert _said_in(service, "いただきます", "two") == "ar"
-    service.set_turn_language("ar")
-    assert _said_in(service, "お会計をお願いします。", "three") == "ar"
-    service.set_turn_language("en")
-    assert _said_in(service, "It means ", "four") == "en"
-    assert _said_in(service, "いいですね", "five") == "ja"
+def _service(code: str, turn: str):
+    service = RitaCartesiaTTSService(api_key="k", voice_id="v", course=COURSE_LANGUAGES[code])
+    service.set_turn_language(turn)
+    voice = _Voice()
+    service._websocket = voice
+    service._get_websocket = lambda: voice
+    service.start_tts_usage_metrics = AsyncMock()
+    return service, voice
 
 
-def test_other_calls_keep_the_language_of_the_turn():
-    for course in (None, COURSE_LANGUAGES["fr"]):
+async def _speak(service, *pieces: str, context_id: str = "a"):
+    for piece in pieces:
+        async for _ in service.run_tts(piece, context_id):
+            pass
+
+
+def _sent(voice) -> list[tuple[str, str, str, bool]]:
+    return [(m["context_id"], m["language"], m["transcript"], m["continue"]) for m in voice.sent]
+
+
+def test_an_answer_is_said_in_the_languages_it_is_written_in():
+    ja = COURSE_LANGUAGES["ja"]
+    ko = COURSE_LANGUAGES["ko"]
+    assert spoken_parts('بتقول: "お会計をお願いします。"', ja, "ar") == [
+        ("ar", 'بتقول: "'), ("ja", 'お会計をお願いします。"')
+    ]
+    assert spoken_parts("답답하다 يعني تحس بالضيق.", ko, "ar") == [("ko", "답답하다 "), ("ar", "يعني تحس بالضيق.")]
+    assert spoken_parts("답답하다 means to feel stuffy.", ko, "en") == [("ko", "답답하다 "), ("en", "means to feel stuffy.")]
+    # A term in Latin letters stays with the words before it.
+    assert spoken_parts("يعني tachycardia عند الكبار", ja, "ar") == [("ar", "يعني tachycardia عند الكبار")]
+    assert spoken_parts("Wi-Fiはありますか？", ja, "ja") == [("ja", "Wi-Fiはありますか？")]
+    assert spoken_parts("このTシャツ、いいですね！", ja, "en") == [("ja", "このTシャツ、いいですね！")]
+    assert spoken_parts("「 123", ja, "ja") == [("ja", "「 123")]
+    # «アラビア語で…»: the turn was Japanese and the answer is Arabic.
+    assert spoken_parts("تمام، شو بدك؟", ja, "ja") == [("ar", "تمام، شو بدك؟")]
+
+
+def test_the_parts_of_an_answer_are_made_one_after_the_other():
+    async def call():
+        service, voice = _service("ja", "ar")
+        await _speak(service, "بتقول: ", '"', "お会計を", "お願いします。", '" ', "واضح؟")
+        await service.flush_audio("a")
+        first = _sent(voice)
+        assert first == [("a", "ar", "بتقول: ", True), ("a", "ar", '"', True), ("a", "ar", "", False)]
+        answer = service._answers["a"]
+        waiting, said = answer.done("a")
+        assert not said and [(m.language, m.text) for m in waiting] == [
+            ("ja", "お会計を"), ("ja", "お願いします。"), ("ja", '" '), ("ja", "")
+        ]
+        waiting, said = answer.done("a_p1")
+        assert not said and [(m.part_id, m.language, m.text, m.more) for m in waiting] == [
+            ("a_p2", "ar", "واضح؟", True), ("a_p2", "ar", "", False)
+        ]
+        assert answer.done("a_p2") == ([], True)
+
+    asyncio.run(call())
+
+
+def test_the_call_plays_the_parts_as_one_answer():
+    async def call():
+        service, voice = _service("ja", "ar")
+        await _speak(service, "بتقول ", "今日は")
+        await service.flush_audio("a")
+        sound = base64.b64encode(b"\0" * 48_000).decode()  # one second
+
+        def words(part, said, starts):
+            return {"type": "timestamps", "context_id": part,
+                    "word_timestamps": {"words": said, "start": starts}}
+
+        async def messages():
+            for message in (
+                {"type": "chunk", "context_id": "a", "data": sound},
+                words("a", ["بتقول"], [0.1]),
+                {"type": "done", "context_id": "a"},
+                {"type": "chunk", "context_id": "a_p1", "data": sound},
+                words("a_p1", ["今", "日", "は"], [0.2, 0.3, 0.4]),
+                {"type": "done", "context_id": "a_p1"},
+            ):
+                yield json.dumps(message)
+
+        class Socket(_Voice):
+            def __aiter__(self):
+                return messages()
+
+        socket = Socket()
+        service._get_websocket = lambda: socket
+        service._sample_rate = 24_000
+        service.audio_context_available = lambda context_id: context_id == "a"
+        for name in ("stop_ttfb_metrics", "add_word_timestamps", "remove_audio_context",
+                     "append_to_audio_context"):
+            setattr(service, name, AsyncMock())
+        await service._process_messages()
+        assert [(m["context_id"], m["language"]) for m in socket.sent] == [("a_p1", "ja")] * 2
+        assert [call.args[0] for call in service.append_to_audio_context.await_args_list] == ["a", "a"]
+        timed = [call.args for call in service.add_word_timestamps.await_args_list]
+        assert timed == [
+            ([("بتقول", 0.1)], "a"),
+            ([("今日は", 1.2)], "a"),
+            ([("TTSStoppedFrame", 0), ("Reset", 0)], "a"),
+        ]
+        service.remove_audio_context.assert_awaited_once_with("a")
+        assert service._answers == {}
+
+    asyncio.run(call())
+
+
+def test_an_interruption_stops_the_part_being_made_and_drops_the_rest():
+    async def call():
+        service, voice = _service("ko", "ar")
+        await _speak(service, "بتقول ", "계산서 ", "يعني")
+        service._answers["a"].done("a")
+        service.stop_all_metrics = AsyncMock()
+        await service.on_audio_context_interrupted("a")
+        assert voice.sent[-1] == {"context_id": "a_p1", "cancel": True}
+        assert service._answers == {}
+
+    asyncio.run(call())
+
+
+def test_korean_words_keep_their_spaces():
+    answer = AnswerParts("a", COURSE_LANGUAGES["ko"], "ko")
+    answer.feed("네, 좋아요")
+    words = RitaCartesiaTTSService._part_words
+    assert words(answer, "a", ["네,", "좋아요"], [0.1, 0.4]) == [("네,", 0.1), ("좋아요", 0.4)]
+    assert words(answer, "a", ["좋", "아", "요"], [0.1, 0.2, 0.3]) == [("좋아요", 0.1)]
+
+
+def test_other_calls_send_whole_answers_as_before():
+    for course in (None, COURSE_LANGUAGES["fr"], COURSE_LANGUAGES["hy"]):
         service = RitaCartesiaTTSService(api_key="k", voice_id="v", course=course)
         service.set_turn_language("de")
-        assert _said_in(service, "تمام", "one") == "de"
-        assert service._process_word_timestamps_for_language(["Guten", "Tag"], [0.0, 0.4]) == [
-            ("Guten", 0.0), ("Tag", 0.4),
-        ]
-
-
-def test_japanese_is_written_in_the_chat_without_spaces():
-    service = RitaCartesiaTTSService(api_key="k", voice_id="v", course=COURSE_LANGUAGES["ja"])
-    service.set_turn_language("ja")
-    _said_in(service, "今日は", "one")
-    assert service._process_word_timestamps_for_language(["今", "日", "は"], [0.1, 0.2, 0.3]) == [("今日は", 0.1)]
-    korean = RitaCartesiaTTSService(api_key="k", voice_id="v", course=COURSE_LANGUAGES["ko"])
-    korean.set_turn_language("ko")
-    _said_in(korean, "네, 좋아요", "one")
-    assert korean._process_word_timestamps_for_language(["네,", "좋아요"], [0.1, 0.4]) == [
-        ("네,", 0.1), ("좋아요", 0.4),
-    ]
+        assert service._course is None
+        assert json.loads(service._build_msg(text="تمام", context_id="one"))["language"] == "de"
 
 
 def test_a_japanese_word_is_not_cut_and_the_first_words_do_not_wait():

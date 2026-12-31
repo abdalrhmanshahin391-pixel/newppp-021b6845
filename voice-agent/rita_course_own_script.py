@@ -132,12 +132,15 @@ JAPANESE = CourseLanguage(
         "- In Japanese, talk to the learner in the polite です / ます style, in short everyday sentences. "
         "Write\n  Japanese in its normal kanji and kana, never in Latin letters. Aloud, never say a "
         "word's reading after\n  it; on the board, put the kana of a word written in kanji after it: "
-        "**冷蔵庫** (れいぞうこ)."
+        "**冷蔵庫** (れいぞうこ).\n"
+        "- When their line is in Japanese, your whole reply is in Japanese, a thanks or a goodbye too, "
+        "even right\n  after lines in another language. Explain in another language only when they ask in it."
     ),
     marking=(
         "- Kana or kanji, は said わ, を said お and the punctuation were chosen by the speech recognition: "
         "never\n  mark or correct a difference nobody can hear. Leaving out the subject or a particle is "
-        "natural in\n  casual Japanese, and so is a short answer: [[OK]]."
+        "natural in\n  casual Japanese, and so is a short answer: [[OK]]. A sentence that is right stays "
+        "[[OK]] when another\n  wording is only more usual."
     ),
     examples_ar=_JAPANESE_AR,
     examples_en=_JAPANESE_EN,
@@ -280,12 +283,15 @@ KOREAN = CourseLanguage(
     care=(
         "- In Korean, talk to the learner in the polite 해요 style (-아요 / -어요), in short everyday "
         "sentences; keep\n  -습니다 for a line said to a stranger at work. Write Korean in Hangul, never in "
-        "Latin letters."
+        "Latin letters.\n"
+        "- When their line is in Korean, your whole reply is in Korean, a thanks or a goodbye too, even "
+        "right\n  after lines in another language. Explain in another language only when they ask in it."
     ),
     marking=(
         "- Spacing, punctuation and spellings said alike (에 / 의, 돼 / 되, 안 / 않) were chosen by the speech\n"
         "  recognition: never mark or correct a difference nobody can hear. Leaving out the subject or a "
-        "particle\n  is natural in casual Korean, and so is a short answer: [[OK]]."
+        "particle\n  is natural in casual Korean, and so is a short answer: [[OK]]. A sentence that is right stays "
+        "[[OK]]\n  when another wording is only more usual."
     ),
     examples_ar=_KOREAN_AR,
     examples_en=_KOREAN_EN,
