@@ -2406,8 +2406,9 @@ many items and very long text; loading and error states.
 ## Lesson path (`/rita-lessons`, `LessonPathView`)
 
 A zig-zag road of round stops on white, with only what the learner needs on arrival: the header
-(back, the language and level, a small «ترتيب حر» pill that opens every lesson in any order, and for
-admins «تعديل المسار»), the title «دروسك مع يوزيوا» (24/600), and the road. No stars, stats card,
+(back, the language and level, and for admins «تعديل المسار»), the title «دروسك مع يوزيوا» (24/600),
+and the road. Learners go in order; only an admin opens everything (the «ترتيب حر» pill that let a
+learner do so was removed in Dec 2026). No stars, stats card,
 colour legend or slogan on this page (stars are still kept in the database). Each kind of stop has
 one colour, used for its 4px ring and its small pill: green «PDF + صوت» (a study lesson: guide +
 Uzywa's voice), blue «محادثة» (a conversation lesson), orange «تمارين» (an exercises stop: only its look
@@ -2513,7 +2514,7 @@ level is cut every 5 lessons, quizzes, films and files staying with the lesson b
 - «دليل الوحدة»: a side sheet (from the bottom on phones) with the level's goal and each lesson of the
   unit with its own goals (from the lesson's objectives), done ones ticked.
 - «ارجع لدرسك»: a black pill above the bottom bar while the current lesson is out of sight.
-- «ترتيب حر» shows every unit under a heading card; editing shows the whole level with the unit
+- An admin may open every unit; editing shows the whole level with the unit
   stops as black-ringed stops (tap to rename). Reduced motion: no road, hero, burst or sheet motion.
 
 ## Floating window (study page, `FloatingWindow`)
