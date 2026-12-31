@@ -1,11 +1,14 @@
 import { ARMENIAN_TITLES_EN } from "./path-titles-armenian.ts";
 import { FRENCH_TITLES_EN } from "./path-titles-french.ts";
+import { GERMAN_TITLES_EN } from "./path-titles-german.ts";
 import { JAPANESE_TITLES_EN } from "./path-titles-japanese.ts";
 import { KOREAN_TITLES_EN } from "./path-titles-korean.ts";
 import { SPANISH_TITLES_EN } from "./path-titles-spanish.ts";
 import { hasArabic, splitTitle, type Visit } from "./translate/units.ts";
 
 const TITLES: Record<string, Record<string, string>> = {
+  // German titles in English (learners of German through English).
+  de: GERMAN_TITLES_EN,
   fr: FRENCH_TITLES_EN,
   es: SPANISH_TITLES_EN,
   hy: ARMENIAN_TITLES_EN,
@@ -14,8 +17,8 @@ const TITLES: Record<string, Record<string, string>> = {
 };
 
 /**
- * The title of a path unit or stop as this learner reads it: English for someone who learns French,
- * Spanish, Armenian, Japanese or Korean through English. Every other language's titles, and a title not listed, show as written.
+ * The title of a path unit or stop as this learner reads it: English for someone who learns German,
+ * French, Spanish, Armenian, Japanese or Korean through English. A title not listed shows as written.
  */
 export function pathTitleFor(
   title: string,
