@@ -313,5 +313,15 @@
 }
 ],
 "log": "'SELECTED: ' + String(getSelection())"
+},
+{
+"page": "courses",
+"size": "computer",
+"view": true
+},
+{
+"page": "courses",
+"size": "phone",
+"name": "courses-phone-full"
 }
 ]

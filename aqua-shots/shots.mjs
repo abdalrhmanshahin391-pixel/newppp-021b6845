@@ -36,6 +36,7 @@ await Promise.all(list.map(async (s) => {
   }
   await page.waitForTimeout(300);
   if (!s.view) {
+    await page.addStyleTag({ content: "img { content-visibility: visible !important }" });
     // lazy pictures load as the page is passed over
     await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } window.scrollTo(0, 0); for (const i of document.images) i.loading = 'eager'; });
     await page.waitForTimeout(300);
