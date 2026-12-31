@@ -72,7 +72,7 @@ class RitaGroqLLMService(GroqLLMService):
     it is pushed, so it is never spoken, shown or kept; `on_wait` is then called once the answer
     ends (rita_wait_mark.py).
 
-    `course_marks` (French and Spanish calls): a sentence of that language keeps its own ? and ,.
+    `course_marks` (a course language's ? , and ;): a sentence of that language keeps its own marks.
     """
 
     def __init__(
@@ -81,7 +81,7 @@ class RitaGroqLLMService(GroqLLMService):
         latency_recorder: RitaLatencyRecorder,
         turn_options: Callable[[], dict[str, Any] | None] | None = None,
         on_wait: Callable[[], Awaitable[None]] | None = None,
-        course_marks: bool = False,
+        course_marks: str = "",
         **kwargs,
     ):
         super().__init__(*args, **kwargs)
@@ -90,7 +90,7 @@ class RitaGroqLLMService(GroqLLMService):
         self._retrying = False
         self._on_wait = on_wait
         self._wait_mark = WaitMark() if on_wait is not None else None
-        self._course_marks = CourseMarks() if course_marks else None
+        self._course_marks = CourseMarks(course_marks) if course_marks else None
 
     async def _push_llm_text(self, text: str):
         if self._course_marks is not None:

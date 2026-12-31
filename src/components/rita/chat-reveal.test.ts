@@ -181,3 +181,30 @@ test("each word the worker plays adds to what she has said", () => {
   );
   assert.equal(spokenSoFar({ text: "wie", spoken_status: "new" }, ""), null);
 });
+
+test("Japanese comes in word by word, as the voice reports it in pieces of any length", () => {
+  const text = "いいですね！どんな仕事をしていますか？";
+  const tokens = revealTokens(text);
+  assert.equal(tokens.map((t) => t.value).join(""), text);
+  assert.ok(tokens.length >= 5, "not one block");
+  assert.ok(tokens.every((t) => /\p{L}/u.test(t.value)), "a mark stays with its word");
+  tokens.forEach((token, i) => {
+    if (i > 0) assert.equal(token.start, tokens[i - 1].start + tokens[i - 1].value.length);
+  });
+  let said = "";
+  const counts = ["いいです", "ね！", "どんな", "仕事を", "していますか？"].map((piece) => {
+    said = spokenSoFar({ text: piece, spoken: true }, said) ?? said;
+    return heardTokenCount(tokens, speechWords(said));
+  });
+  assert.equal(said, text, "no spaces between the pieces");
+  assert.deepEqual(counts, [...counts].sort((a, b) => a - b));
+  assert.ok(counts[0] > 0 && counts[2] < tokens.length);
+  assert.equal(counts.at(-1), tokens.length);
+});
+
+test("Korean keeps its spaces and comes in word by word", () => {
+  const tokens = revealTokens("와, 대단하네요! 거기서 일해요?");
+  assert.equal(tokens.length, 4);
+  assert.equal(spokenSoFar({ text: "대단하네요!", spoken: true }, "와,"), "와, 대단하네요!");
+  assert.equal(heardTokenCount(tokens, speechWords("와, 대단하네요!")), 2);
+});

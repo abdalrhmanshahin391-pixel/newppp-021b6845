@@ -32,11 +32,11 @@ from dataclasses import dataclass
 from statistics import mean
 from typing import Any
 
-from rita_course_languages import CourseMarks
+from rita_course_language_base import common_marks, spoken_words
+from rita_course_languages import CourseMarks, course_language
 
 SENTENCE_END = re.compile(r"[.!?؟]+(?:[\"'”»]?)(?:\s|$)")
 QUESTION = re.compile(r"[?؟]")
-WORD = re.compile(r"\S+")
 
 #: A normal reply is a short chat message, as on the lesson page: one reaction or answer, one question
 #: and a phrase in quotes to answer with, about 20 spoken words (the phrase counts as words, not as a
@@ -108,7 +108,7 @@ class Turn:
     no_question: bool = False
     #: plain Arabic chat: no English or German phrase of Uzywa's own in the reply
     arabic: bool = False
-    #: the learner spoke the language they learn: the reply is in it ("fr", "es") or in English ("en")
+    #: the learner spoke the language they learn: the reply is in it ("fr", "ja") or in English ("en")
     reply_in: str = ""
     #: the silent mark the reply starts with ("ok" or "fix")
     mark: str = ""
@@ -132,6 +132,8 @@ EN = {"code": "en", "name": "English", "speechCode": "en"}
 DE = {"code": "de", "name": "German", "speechCode": "de"}
 FR = {"code": "fr", "name": "French", "speechCode": "fr"}
 ES = {"code": "es", "name": "Spanish", "speechCode": "es"}
+JA = {"code": "ja", "name": "Japanese", "speechCode": "ja"}
+KO = {"code": "ko", "name": "Korean", "speechCode": "ko"}
 
 #: The hidden note on a line whose voice stopped mid-thought (rita_pause_note.PAUSE_NOTE).
 PAUSED = "[paused here: this may be unfinished]"
@@ -244,6 +246,63 @@ TALKS: tuple[Talk, ...] = (
         ),
         learner="en",
     ),
+    # Japanese and Korean (Dec 2026): the same turns, in their own letters.
+    Talk(
+        "japanese-ar",
+        "automatic",
+        JA,
+        (
+            Turn("こんにちは、サミです。", sheet="no", lead=True, reply_in="ja", mark="ok"),
+            Turn("家族とアンマンに住んでいます。", sheet="no", lead=True, reply_in="ja", mark="ok"),
+            Turn("昨日、友達とピザを食べます。", sheet="no", reply_in="ja", mark="fix"),
+            Turn("私は昨日。 " + PAUSED, sheet="no", wait=True),
+            Turn("شو يعني もったいない؟", sheet="no", reply_in="ar"),
+            Turn("كيف بقول بدي الحساب لو سمحت بالياباني؟", sheet="no", must=("会計", "勘定")),
+            Turn("「に」と「で」を説明してください。", sheet="yes"),
+            Turn("أعطيني خمس كلمات عن السفر", sheet="yes"),
+            Turn("ありがとうございます。また明日！", sheet="no", reply_in="ja"),
+        ),
+    ),
+    Talk(
+        "korean-ar",
+        "automatic",
+        KO,
+        (
+            Turn("안녕하세요, 저는 사미예요.", sheet="no", lead=True, reply_in="ko", mark="ok"),
+            Turn("가족하고 암만에 살아요.", sheet="no", lead=True, reply_in="ko", mark="ok"),
+            Turn("어제 친구하고 피자를 먹어요.", sheet="no", reply_in="ko", mark="fix"),
+            Turn("저는 어제. " + PAUSED, sheet="no", wait=True),
+            Turn("شو يعني 답답하다؟", sheet="no", reply_in="ar"),
+            Turn("كيف بقول بدي الحساب لو سمحت بالكوري؟", sheet="no", must=("계산",)),
+            Turn("에하고 에서를 설명해 주세요.", sheet="yes"),
+            Turn("أعطيني خمس كلمات عن السفر", sheet="yes"),
+            Turn("고마워요. 내일 봐요!", sheet="no", reply_in="ko"),
+        ),
+    ),
+    Talk(
+        "japanese-en",
+        "automatic",
+        JA,
+        (
+            Turn("Hi, I want to practise some Japanese", sheet="no", lead=True),
+            Turn("昨日の夜、映画館に行きました。", sheet="no", lead=True, reply_in="ja", mark="ok"),
+            Turn("What does もったいない mean?", sheet="no", reply_in="en"),
+            Turn("Can you explain に and で?", sheet="yes"),
+        ),
+        learner="en",
+    ),
+    Talk(
+        "korean-en",
+        "automatic",
+        KO,
+        (
+            Turn("Hi, I want to practise some Korean", sheet="no", lead=True),
+            Turn("어제 밤에 영화관에 갔어요.", sheet="no", lead=True, reply_in="ko", mark="ok"),
+            Turn("What does 답답하다 mean?", sheet="no", reply_in="en"),
+            Turn("Can you explain 에 and 에서?", sheet="yes"),
+        ),
+        learner="en",
+    ),
 )
 
 
@@ -268,13 +327,15 @@ def heard(spoken: str) -> str:
 
 
 #: A phrase in quotes ("I'm from …") is the learner's line to say, not one of Uzywa's sentences.
-QUOTED = re.compile(r"[\"“„«][^\"“”„«»]{1,120}[\"”“»]")
+QUOTED = re.compile(r"[\"“„«][^\"“”„«»]{1,120}[\"”“»]|「[^「」]{1,120}」")
 
 
 def count_sentences(text: str) -> int:
     """Uzywa's own sentences; a quoted phrase counts as part of the sentence around it."""
 
-    bare = QUOTED.sub("PHRASE", text.strip())
+    # Japanese puts no space after a sentence.
+    bare = re.sub(r"([！？。])(?=[^」])", r"\1 ", QUOTED.sub("PHRASE", text.strip()))
+    bare = common_marks(bare)
     parts = [part for part in SENTENCE_END.split(bare) if part.strip() and part.strip() != "PHRASE"]
     return len(parts) or (1 if text.strip() else 0)
 
@@ -287,12 +348,13 @@ def measure(raw: str) -> dict[str, Any]:
     raw = strip.feed(raw) + strip.finish()
     spoken, sheet = split_reply(raw)
     voice = heard(spoken)
+    marked = common_marks(QUOTED.sub("PHRASE", voice))
     sheet_lines = [line for line in sheet.splitlines() if line.strip()]
     return {
-        "words": len(WORD.findall(voice)),
+        "words": spoken_words(voice),
         "sentences": count_sentences(voice),
         # A question mark inside the phrase in quotes ("How are you?") is the learner's line.
-        "questions": len(QUESTION.findall(QUOTED.sub("PHRASE", voice))),
+        "questions": len(QUESTION.findall(marked)),
         "sheet_lines": len(sheet_lines),
         "spoken": voice,
         "sheet": sheet,
@@ -307,7 +369,7 @@ def fold(text: str) -> str:
 
 
 def check_course(turn: Turn, raw: str, spoken: str, code: str) -> list[str]:
-    """The French and Spanish checks: the language of the reply, the mark and the wait."""
+    """The checks of a course language: the language of the reply, the mark and the wait."""
 
     from rita_course_languages import spoken_course_language
     from rita_wait_mark import WaitMark
@@ -381,7 +443,7 @@ def check_turn(turn: Turn, raw: str, site_language: str = "", max_words: int | N
     if site_language == "ar" and not turn.free_language and not ARABIC.search(spoken):
         problems.append("no Arabic for an Arabic speaker")
     if not m["sheet_lines"] and re.search(
-        r"التفاصيل تحت|details below|see below|كتبتلك|I wrote the|t'ai écrit|t’ai écrit|he escrito",
+        r"التفاصيل تحت|details below|see below|كتبتلك|I wrote the|t'ai écrit|t’ai écrit|he escrito|書きました|썼어요",
         spoken,
         re.IGNORECASE,
     ):
@@ -485,8 +547,9 @@ async def play(client, talk: Talk) -> list[dict[str, Any]]:
             response = await client.chat.completions.create(**params)
             choice = response.choices[0]
             raw = (choice.message.content or "").strip()
-            if talk.target in (FR, ES):  # as the live worker does (rita_groq_llm.py)
-                raw = CourseMarks().feed(raw)
+            course = course_language(talk.target["code"])
+            if course:  # as the live worker does (rita_groq_llm.py)
+                raw = CourseMarks(course.marks).feed(raw)
         except Exception as error:  # a network or quota problem fails the turn, never passes it
             out.append({"text": turn.text, "problems": [f"request error: {type(error).__name__}"]})
             break
@@ -496,7 +559,7 @@ async def play(client, talk: Talk) -> list[dict[str, Any]]:
                 "text": turn.text,
                 "type": str(getattr(state.response_type, "value", state.response_type)),
                 "problems": ([] if turn.wait else check_turn(turn, raw, talk.site_language))
-                + (check_course(turn, raw, m["spoken"], talk.target["code"]) if raw and talk.target in (FR, ES) else [])
+                + (check_course(turn, raw, m["spoken"], talk.target["code"]) if raw and course_language(talk.target["code"]) else [])
                 + repeated_phrase(turn, m["spoken"], earlier)
                 + (
                     []

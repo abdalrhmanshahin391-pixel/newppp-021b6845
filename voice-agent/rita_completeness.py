@@ -12,6 +12,7 @@ from __future__ import annotations
 import re
 from enum import StrEnum
 
+from rita_course_language_base import CourseLanguage, common_marks, spoken_words
 from rita_course_languages import course_language
 from rita_dialogue_acts import Act, classify
 
@@ -128,6 +129,22 @@ SHORT_COMPLETE_PHRASES = frozenset(
         "buenas noches",
         "qué tal",
         "cómo estás",
+        "こんにちは",
+        "こんばんは",
+        "おはよう",
+        "おはようございます",
+        "お元気ですか",
+        "元気ですか",
+        "안녕",
+        "안녕하세요",
+        "잘 지냈어요",
+        "잘 지내세요",
+        "어떻게 지내세요",
+        "բարև",
+        "բարև ձեզ",
+        "ողջույն",
+        "ինչպես ես",
+        "ինչպես եք",
     }
 )
 
@@ -220,7 +237,7 @@ class Ending(StrEnum):
 
 
 def _own_words(learning: object) -> tuple[frozenset[str], frozenset[str], frozenset[str]]:
-    """(hanging, soft hanging, thinking) words of the French or Spanish being learned.
+    """(hanging, soft hanging, thinking) words of the course language being learned.
 
     They are read only in that learner's call: "des", "es" or "me" end ordinary German and English
     sentences, so every other call keeps the shared lists above.
@@ -236,20 +253,64 @@ def _own_words(learning: object) -> tuple[frozenset[str], frozenset[str], frozen
 _AFTER_VERB = re.compile(r"\w-(?:le|la|les|tu|je|il|ce|en|y)\W*$", re.IGNORECASE)
 
 
+_ARABIC_LETTER = re.compile("[\u0621-\u064a]")
+_END_MARKS = " .?!,;:…-–—\"'”’»」』)"
+#: One sign ("は") is an answer to an exercise; two already open a sentence (私は).
+MIN_OPEN_LETTERS = 2
+
+
+def _joined_end(cleaned: str, learning: object) -> tuple[CourseLanguage, str] | None:
+    """(the language, the line without its end marks) when the line ends in Japanese or Korean.
+
+    Their small words are written onto the word before, so such a line is read by its last letters.
+    None for every other language, and for an Arabic line that only ends on a word of theirs.
+    """
+
+    course = course_language(learning)
+    if course is None or course.open_end is None or course.letters is None:
+        return None
+    line = cleaned.rstrip(_END_MARKS)
+    if not line or not course.letters.match(line[-1]) or _ARABIC_LETTER.search(line):
+        return None
+    return course, line
+
+
+def _joined_ending(
+    course: CourseLanguage, line: str, cleaned: str, voice_unsure: bool
+) -> Ending:
+    """`ending_of` for a line that ends in Japanese or Korean."""
+
+    if course.thinking_end.search(line):
+        return Ending.THINKING
+    if cleaned.endswith(QUESTION_MARKS + ("!",)):
+        return Ending.OPEN
+    if len(course.letters.findall(line)) < MIN_OPEN_LETTERS:
+        return Ending.OPEN
+    if course.open_end.search(line):
+        return Ending.HANGING
+    if voice_unsure and (course.soft_open_end.search(line) or cleaned.endswith(TRAILING_OFF)):
+        return Ending.HANGING
+    return Ending.OPEN
+
+
 def ending_of(
     text: str, voice_probability: float | None = None, learning: object = None
 ) -> Ending:
     """Read where the learner's turn so far stops. `text` is the whole turn, all its segments.
 
     `voice_probability` is Smart Turn's probability that the voice finished (None when unknown).
-    `learning` is the language being learned: French and Spanish bring their own words.
+    `learning` is the language being learned: the course languages bring their own words.
     A question or an exclamation is never hanging: the recogniser heard it end.
     """
 
-    cleaned = (text or "").strip()
+    cleaned = common_marks(text).strip()
     words = _WORD.findall(cleaned)
     if not words:
         return Ending.OPEN
+    voice_unsure = voice_probability is None or voice_probability < SOFT_HANGING_MAX_PROBABILITY
+    joined = _joined_end(cleaned, learning)
+    if joined:
+        return _joined_ending(*joined, cleaned, voice_unsure)
     hanging, soft_hanging, thinking = _own_words(learning)
     last = words[-1].casefold().rstrip("'")
     if last in STILL_THINKING_WORDS or last in thinking or is_thinking_sound(last):
@@ -262,7 +323,6 @@ def ending_of(
         return Ending.OPEN
     if last in HANGING_WORDS or last in hanging or _ends_on_filler_like(cleaned, words):
         return Ending.HANGING
-    voice_unsure = voice_probability is None or voice_probability < SOFT_HANGING_MAX_PROBABILITY
     if not voice_unsure:
         return Ending.OPEN
     before = words[-2].casefold()
@@ -283,7 +343,7 @@ def _ends_on_filler_like(cleaned: str, words: list[str]) -> bool:
 
 
 def _open_course_word(last: str, learning: object) -> bool:
-    """The line stops on a word of the French or Spanish being learned that rarely ends one."""
+    """The line stops on a word of the course language being learned that rarely ends one."""
 
     return any(last.rstrip("'") in words for words in _own_words(learning))
 
@@ -291,13 +351,24 @@ def _open_course_word(last: str, learning: object) -> bool:
 def looks_complete(text: str, learning: object = None) -> bool:
     """True when the transcript is long enough, punctuated as finished, and not mid-clause."""
 
-    cleaned = (text or "").strip()
-    if len(cleaned) < 3:
+    cleaned = common_marks(text).strip()
+    joined = _joined_end(cleaned, learning)
+    # A whole Korean "yes" is one letter («네.»).
+    if len(cleaned) < (2 if joined else 3):
         return False
     if cleaned.endswith(TRAILING_OFF):
         return False
     if not cleaned.endswith(TERMINAL_MARKS):
         return False
+    if joined:
+        course, line = joined
+        if _joined_ending(course, line, cleaned, voice_unsure=True) is not Ending.OPEN:
+            return False
+        return bool(
+            cleaned.endswith(QUESTION_MARKS + ("!",))
+            or course.closed_end.search(line)
+            or spoken_words(line) >= 2
+        )
 
     words = _WORD.findall(cleaned)
     if not words:
@@ -336,10 +407,19 @@ def looks_complete_unpunctuated(text: str, learning: object = None) -> bool:
 
     Speech recognisers often leave the mark off short Arabic turns. Those turns used to wait for
     the 1.5 s safety net. This is stricter than `looks_complete`: at least three words, nothing
-    trailing off, and not ending on a connective or a thinking sound.
+    trailing off, and not ending on a connective or a thinking sound. In Japanese and Korean the
+    ending says it: one that closes a sentence (です, -요).
     """
 
-    cleaned = (text or "").strip()
+    cleaned = common_marks(text).strip()
+    joined = _joined_end(cleaned, learning)
+    if joined and not cleaned.endswith(TRAILING_OFF + TERMINAL_MARKS):
+        course, line = joined
+        return (
+            len(course.letters.findall(line)) > MIN_OPEN_LETTERS
+            and bool(course.closed_end.search(line))
+            and _joined_ending(course, line, cleaned, voice_unsure=False) is Ending.OPEN
+        )
     if len(cleaned) < 8 or cleaned.endswith(TRAILING_OFF) or cleaned.endswith(TERMINAL_MARKS):
         return False
     words = _WORD.findall(cleaned)
@@ -363,7 +443,7 @@ def looks_complete_short_unpunctuated(text: str) -> bool:
     committing ordinary two-word fragments such as ``بدي أروح``.
     """
 
-    words = [word.casefold() for word in _WORD.findall((text or "").strip())]
+    words = [word.casefold() for word in _WORD.findall(common_marks(text).strip())]
     return _covered_by_greetings(words, MAX_GREETINGS_IN_A_LINE)
 
 
@@ -392,7 +472,7 @@ def reads_finished(text: str) -> bool:
     Such a line never gets the "may be unfinished" note and is never left unanswered.
     """
 
-    cleaned = (text or "").strip()
+    cleaned = common_marks(text).strip()
     if not _WORD.findall(cleaned):
         return False
     if cleaned.endswith(QUESTION_MARKS + ("!",)):

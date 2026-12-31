@@ -178,3 +178,9 @@ test("a turn longer than the limit keeps its most recent words", () => {
   turn.speechStarted("a", "t1");
   assert.equal(turn.addFinal("0123456789", "x", "tx", 5), "56789");
 });
+
+test("the pieces of a Japanese turn join without a space", () => {
+  const turn = new LearnerTurn();
+  turn.addFinal("昨日、", "a", "t");
+  assert.equal(turn.addFinal("友達と映画を見ました。", "b", "t"), "昨日、友達と映画を見ました。");
+});

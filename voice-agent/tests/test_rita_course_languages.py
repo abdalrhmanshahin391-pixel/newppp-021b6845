@@ -172,9 +172,9 @@ def test_the_probe_reads_the_language_the_mark_and_the_wait():
     assert check_course(Turn("x", wait=True), "Oui ?", "Oui ?", "fr")
     assert check_course(Turn("x"), "[[WAIT]]", "", "fr") == ["waited on a finished line"]
     assert measure("[[OK]] Super !")["spoken"] == "Super !"
-    assert {talk.target["code"] for talk in TALKS} == {"en", "de", "fr", "es"}
+    assert {talk.target["code"] for talk in TALKS} == {"en", "de", "fr", "es", "ja", "ko"}
     assert match("L'hôtel, c'est ici.", "l hotel c est ici") == 1
-    assert {line[0] for line in LINES} == {"fr", "es"}
+    assert {line[0] for line in LINES} == {"fr", "es", "ja", "ko"}
 
 
 @pytest.mark.parametrize(

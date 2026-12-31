@@ -181,7 +181,7 @@ def study_talk_prompt(
     language = str((target or {}).get("name") or "English")
     if learner == "en" and explain not in ("en", "de"):
         explain = "en"
-    # French or Spanish: how to speak to the learner, and what is only the recogniser's spelling.
+    # A course language: how to speak to the learner, and what is only the recogniser's spelling.
     course = "".join(course_lines(course_language((target or {}).get("code"))))
     return f"""{IDENTITY_PROMPT}
 

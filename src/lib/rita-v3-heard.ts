@@ -1,3 +1,5 @@
+import { joinSpeech } from "./japanese.ts";
+
 /** Generated text is never proof that an interrupted reply reached the learner. */
 export function committedRitaReply(args: {
   reportedSpokenText: string;
@@ -176,7 +178,7 @@ export class LearnerTurn {
     }
     this.open = true;
     this.assigned = true;
-    this.words = `${this.words} ${piece}`.trim().slice(-maxLength);
+    this.words = joinSpeech(this.words, piece).slice(-maxLength);
     return this.words;
   }
 

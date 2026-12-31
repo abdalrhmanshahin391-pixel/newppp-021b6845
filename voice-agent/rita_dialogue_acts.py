@@ -20,6 +20,8 @@ import unicodedata
 from dataclasses import dataclass
 from enum import StrEnum
 
+from rita_course_language_base import common_marks, spoken_words
+
 
 class Act(StrEnum):
     STOP = "stop"  # stop talking / enough
@@ -95,11 +97,14 @@ STOP_TOKENS = _set(
     "استوب", "بس", "اسكتي", "اسكت", "انسي", "انسى", "بلاش", "خلصنا",
     "stop", "enough", "halt", "stopp", "genug",
     "arrête", "arrêtez", "suffit", "basta", "suficiente", "cállate",
+    "やめて", "止めて", "ストップ", "もういい", "もういいです", "그만", "그만해", "그만해요", "그만하세요",
+    "멈춰", "멈춰요", "스톱", "հերիք", "դադարիր", "կանգնիր",
 )
 STOP_PHRASES = _phrases(
     "مش لازم تكمل", "مش لازم تكملي", "بكفي هيك", "كفاية هيك", "خلص هيك", "that's enough",
     "that is enough", "hör auf", "hor auf", "ok enough", "stop it", "مش محتاج", "مو محتاج",
     "ça suffit", "c'est bon ça suffit", "tais toi", "ya basta", "para ya", "ya está bien",
+    "հերիք է", "բավական է",
 )
 
 # Words which may accompany a real stop command without turning it into a new request.
@@ -113,33 +118,39 @@ REQUEST_OR_QUESTION = _set(
 WAIT_TOKENS = _set(
     "استنى", "استني", "استنوا", "لحظة", "لحظه", "ثانية", "ثانيه", "wait", "moment", "warte",
     "momentchen", "hold", "attends", "attendez", "espera", "espere", "momento",
+    "待って", "待ってください", "ちょっと待って", "ちょっと待ってください", "잠깐", "잠깐만", "잠깐만요", "잠시만요",
+    "기다려", "սպասիր", "սպասեք",
 )
 WAIT_PHRASES = _phrases(
     "hold on", "one moment", "one second", "just a second", "wait a second", "just a moment",
     "un moment", "une seconde", "un instant", "une minute", "un momento", "un segundo",
-    "خليني افكر", "شوي", "بس شوي", "لحظة وحدة", "ثانية وحدة",
+    "خليني افكر", "شوي", "بس شوي", "لحظة وحدة", "ثانية وحدة", "մի րոպե", "մի վայրկյան",
 )
 
 HESITATION_TOKENS = _set(
     "امم", "اممم", "ام", "ايم", "يعني", "هم", "مم", "um", "uh", "er", "erm", "hmm", "hm",
     "ah", "ahm", "ahem", "euh", "heu", "ehm",
+    "えっと", "ええと", "えーと", "うーん", "あのー", "음", "으음", "ըմ", "հըմ",
 )
 
 BACKCHANNEL_TOKENS = _set(
     "اه", "اها", "ايه", "تمام", "طيب", "ماشي", "صح", "يب", "اوكي", "اوك", "اكيد", "حلو",
     "mhm", "mm", "mmhmm", "yeah", "yep", "ok", "okay", "right", "ja", "genau", "uh", "huh",
     "aha", "sure", "ouais", "voilà", "vale", "claro", "bueno",
+    "はい", "うん", "ええ", "そうですね", "なるほど", "네", "예", "응", "그래", "그래요", "맞아요", "հա", "լավ",
 )
 # Said alone these are acknowledgements while Uzywa talks; after a question they are answers.
 AMBIGUOUS_YES = _set("ايه", "اه", "اها", "تمام", "طيب", "ماشي", "اوكي", "اوك", "yeah", "yep",
-                     "ok", "okay", "ja", "sure", "right", "صح", "ouais", "vale", "claro")
+                     "ok", "okay", "ja", "sure", "right", "صح", "ouais", "vale", "claro",
+                     "はい", "うん", "ええ", "네", "예", "응", "그래", "그래요", "հա", "լավ")
 STRONG_YES = _set("ايوه", "ايوا", "نعم", "اجل", "اكيد", "طبعا", "yes", "definitely", "klar",
-                  "certainly", "بالطبع", "oui", "sí")
+                  "certainly", "بالطبع", "oui", "sí", "もちろん", "もちろんです", "물론이죠", "այո", "իհարկե")
 YES_PHRASES = _phrases("ايوه اكيد", "اه اكيد", "اكيد ايوه", "yes please", "ja bitte", "of course",
                        "oui bien sûr", "bien sûr", "d'accord", "sí claro", "por supuesto")
 
 NO_TOKENS = _set("لا", "لاء", "لأ", "نو", "نوب", "ناه", "ابدا", "no", "nope", "nah", "nein",
-                 "nee", "never", "non", "jamais", "nunca")
+                 "nee", "never", "non", "jamais", "nunca",
+                 "いいえ", "いや", "ううん", "아니", "아니요", "아뇨", "아니에요", "ոչ", "չէ")
 NO_PHRASES = _phrases("لا شكرا", "no thanks", "no thank you", "nein danke", "لا والله", "لا ابدا",
                       "non merci", "no gracias")
 
@@ -149,6 +160,7 @@ DONT_KNOW_PHRASES = _phrases(
     "i don't know", "i do not know", "no idea", "not sure", "dunno", "keine ahnung",
     "weiss nicht", "ich weiss nicht",
     "je ne sais pas", "je sais pas", "aucune idée", "no sé", "no lo sé", "ni idea",
+    "知りません", "知らない", "몰라요", "모르겠어요", "잘 모르겠어요", "모르겠습니다", "չգիտեմ",
 )
 
 CORRECTION_STARTS = _phrases(
@@ -205,30 +217,35 @@ NOT_UNDERSTOOD_PHRASES = _phrases(
     "ich versteh nicht", "keine ahnung was das heisst",
     "je ne comprends pas", "je comprends pas", "je n'ai pas compris", "j'ai pas compris",
     "no entiendo", "no lo entiendo", "no entendí", "no he entendido", "no comprendo",
+    "分かりません", "わかりません", "分からない", "わからない", "이해가 안 돼요", "이해 못 했어요",
+    "못 알아들었어요", "չեմ հասկանում", "չհասկացա",
     # "I don't know how it works": a concept the learner is missing, not "how do I say X".
     "ما بعرف كيف حاله", "ما بعرف كيف قاعده", "ما بعرف كيف تشتغل", "ما بعرف كيف يشتغل",
     "ما بعرف كيف استخدم", "ما بعرف شو يعني", "ما بفهم كيف",
 )
 
 CONTINUE_TOKENS = _set("كمل", "كمل", "كملي", "اكمل", "اكملي", "تابع", "تابعي", "continue",
-                       "weiter", "proceed", "continuez", "continúa", "sigue", "siga")
+                       "weiter", "proceed", "continuez", "continúa", "sigue", "siga",
+                       "続けて", "続けてください", "계속", "계속해요", "계속하세요", "շարունակիր", "շարունակեք")
 CONTINUE_PHRASES = _phrases("go on", "go ahead", "keep going", "mach weiter", "كمل كمل",
                              "vas y")
 
 REPEAT_TOKENS = _set("عيد", "عيدي", "اعد", "اعيدي", "repeat", "nochmal", "wiederholen", "شو",
                      "ايش", "هاه", "pardon", "wie", "was", "répète", "répétez", "quoi",
-                     "repite", "repita", "cómo", "perdón")
+                     "repite", "repita", "cómo", "perdón", "もう一度", "もう一度お願いします",
+                     "もう一回", "다시", "뭐라고요", "կրկնիր", "կրկնեք")
 REPEAT_PHRASES = _phrases(
     "مره ثانيه", "مره تانيه", "كمان مره", "ما سمعت", "ما سمعتك", "شو قلت", "say that again",
     "say it again", "once more", "again please", "noch einmal", "what did you say",
     "ما فهمت شو قلتي", "مره اخرى", "encore une fois", "tu peux répéter", "otra vez",
-    "una vez más", "puedes repetir",
+    "una vez más", "puedes repetir", "다시 한번", "다시 말해 주세요", "ևս մեկ անգամ",
 )
 
 UNDERSTOOD_PHRASES = _phrases(
     "فهمت", "فهمنا", "فهمت عليك", "تمام فهمت", "اه فهمت", "اها فهمت", "وضحت", "واضح", "got it",
     "i get it", "i understand", "understood", "verstanden", "ich verstehe", "alles klar",
     "j'ai compris", "je comprends", "compris", "entiendo", "entendido", "lo entiendo", "ya entiendo",
+    "分かりました", "わかりました", "알겠어요", "알겠습니다", "이해했어요", "հասկացա",
 )
 
 # Words that may surround a short command without changing it ("طيب خلص يا يوزيوا").
@@ -313,7 +330,7 @@ def classify(
         return Reading(Act.OTHER, "long utterance")
 
     # A question containing "خلصنا؟" asks for status; it is not a stop command.
-    has_question = (text or "").rstrip().endswith(("?", "؟")) or any(
+    has_question = common_marks(text).rstrip().endswith(("?", "؟")) or any(
         word in REQUEST_OR_QUESTION for word in words
     )
     negated_finished = joined.startswith(("ما خلصنا", "مش خلصنا", "مو خلصنا"))
@@ -421,7 +438,7 @@ def interrupts_speaking_bot(text: str, *, final: bool = True) -> tuple[bool, Rea
         return True, reading
     if reading.act != Act.OTHER:
         return False, reading
-    if len(words) >= 2:
+    if len(words) >= 2 or spoken_words(text) >= 2:
         return True, Reading(Act.OTHER, "two or more words")
     if words and words[0] in QUESTION_INTERRUPTS:
         return True, Reading(Act.OTHER, "question word")
@@ -455,7 +472,7 @@ def parse_last_question(assistant_text: str) -> Question:
     questions, NONE when she did not ask anything.
     """
 
-    spans = _question_spans(assistant_text or "")
+    spans = _question_spans(common_marks(assistant_text))
     spans = [span for span in spans if span]
     if not spans:
         return Question("", Awaiting.NONE)

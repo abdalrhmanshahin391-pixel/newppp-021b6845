@@ -1,4 +1,4 @@
-"""Say French and Spanish with Uzywa's voice and write down what a call's recogniser hears back.
+"""Say French, Spanish, Japanese and Korean with Uzywa's voice and write down what a call's recogniser hears back.
 
 The flag that opens the voice for a language must not go on before both halves of a call hold up in
 it: the voice speaks it clearly, and the recogniser, listening for Arabic, that language and English
@@ -16,6 +16,10 @@ import unicodedata
 from difflib import SequenceMatcher
 from typing import Any
 
+from rita_course_language_base import JAPANESE_LETTER
+from rita_course_languages import course_language
+from rita_voice_parts import spoken_parts
+
 #: The share of the words that must come back (a homophone or a dropped "ne" is not a bad voice).
 MIN_MATCH = 0.8
 
@@ -24,7 +28,8 @@ MIN_MATCH = 0.8
 TIMES = 3
 
 #: (language, the voice setting of that turn, what she says). The last line of each language is an
-#: Arabic answer with one phrase of the language in it, spoken with the Arabic setting.
+#: Arabic answer with one phrase of the language in it, as a call says it: with the Arabic setting,
+#: and a phrase in letters of its own with that language's setting.
 LINES: tuple[tuple[str, str, str], ...] = (
     ("fr", "fr", "Bonjour ! Ça va ? On parle de quoi aujourd'hui ?"),
     ("fr", "fr", "Super ! Et tu fais quoi à l'hôpital ?"),
@@ -36,15 +41,29 @@ LINES: tuple[tuple[str, str, str], ...] = (
     ("es", "es", "Ayer comí una pizza con mis amigos."),
     ("es", "es", "Te he escrito la regla en la pizarra."),
     ("es", "ar", 'بتقول: "La cuenta, por favor."'),
+    ("ja", "ja", "こんにちは！今日は何を話しましょうか？"),
+    ("ja", "ja", "すごいですね！病院でどんな仕事をしていますか？"),
+    ("ja", "ja", "昨日、友達と一緒に映画を見ました。"),
+    ("ja", "ja", "右にルールを書きました。"),
+    ("ja", "ar", 'بتقول: "お会計をお願いします。"'),
+    ("ko", "ko", "안녕하세요! 오늘은 무슨 이야기를 할까요?"),
+    ("ko", "ko", "와, 대단하네요! 병원에서 무슨 일을 해요?"),
+    ("ko", "ko", "어제 친구하고 같이 영화를 봤어요."),
+    ("ko", "ko", "오른쪽에 규칙을 썼어요."),
+    ("ko", "ar", 'بتقول: "계산서 좀 주세요."'),
 )
+
+#: Japanese has no spaces, and where Korean puts them varies: both are compared letter by letter.
+_BY_LETTER = re.compile(rf"{JAPANESE_LETTER.pattern}|[\uac00-\ud7a3]|[^\W\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+")
 
 
 def bare_words(text: str) -> list[str]:
-    """Lower-case words without accents or marks, so spelling alone never fails a line."""
+    """Lower-case words without accents or marks, so spelling alone never fails a line. A Japanese
+    or Korean line is taken letter by letter."""
 
     folded = unicodedata.normalize("NFKD", text.casefold())
     folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
-    return re.findall(r"\w+", folded)
+    return _BY_LETTER.findall(unicodedata.normalize("NFC", folded))
 
 
 def match(said: str, heard: str) -> float:
@@ -76,7 +95,11 @@ async def check_line(http, keys: tuple[str, str], line: tuple[str, str, str]) ->
     language, setting, text = line
     out: dict[str, Any] = {"language": language, "setting": setting, "said": text}
     try:
-        audio = await say(http, keys[0], text, setting)
+        # As a call says it: with its own letters, the language changes inside the line.
+        course = course_language(language)
+        parts = spoken_parts(text, course, setting) if course and course.letters else [(setting, text)]
+        sounds = [await say(http, keys[0], piece, code) for code, piece in parts]
+        audio = b"".join(sounds)
         heard, _ = await _soniox_transcribe_pcm(
             audio, api_key=keys[1], language_hints=["ar", language, "en"]
         )

@@ -110,7 +110,7 @@ from rita_sheet import MARKER_LINE, RitaSheetSplitter
 load_dotenv(override=False)
 
 # Soniox v6 (Nov 2026): API-compatible with v5, stronger on accents and on switching language
-# inside a sentence (Arabic, English and German, French or Spanish in one call).
+# inside a sentence (Arabic, English and the language being learned in one call).
 STT_MODEL = "stt-rt-v6"
 LLM_MODEL = "openai/gpt-oss-120b"
 # The reply and the model's short reasoning share this budget. Keep enough headroom
@@ -466,7 +466,7 @@ async def bot(args: DailyRunnerArguments):
 
 
 def expected_words(target: dict[str, str] | None) -> list[str]:
-    """Words the recogniser is told to expect: French or Spanish ones for their learners, else the
+    """Words the recogniser is told to expect: those of the course language being learned, else the
     German ones every call had before those languages."""
     course = course_language(target["code"]) if target else None
     return list(course.terms) if course else ["German Lab", "Guten Morgen"]
@@ -495,6 +495,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     target = parse_target_language(body)
     # The learner's own language (Settings on the website): "en" learns through English, never Arabic.
     learner = parse_learner_language(body)
+    course = course_language(target["code"]) if target else None
     free_conversation = is_free_talk(body)
     # The chat beside a lesson's guide (the study page) talks and listens like a free conversation,
     # with its own prompt (rita_study_prompt.py).
@@ -538,8 +539,10 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     if learner == "en" and target and not english_practice:
         languages = f"{target['name']} and English"
         speech = (f"A language learner speaking English and {target['name']}, switching between them "
-                  "often, even inside one sentence. Write both in Latin letters, each word in its "
-                  "own language.")
+                  "often, even inside one sentence. "
+                  + (f"Write {target['name']} in its own script and English in Latin letters."
+                     if course and course.letters
+                     else "Write both in Latin letters, each word in its own language."))
     if english_practice:
         languages = "English conversation with occasional Jordanian Arabic"
         speech = ("Accented conversational English. Write English and names in Latin script, "
@@ -599,7 +602,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         turn_options=None if raw_chat else (lambda: explain_options(state)),
         # A line that reads cut off gets [[WAIT]]: Uzywa stays quiet and keeps listening.
         on_wait=(lambda: on_model_wait()) if raw_chat and patience > 0 else None,
-        course_marks=course_language(state.learning) is not None,
+        course_marks=course.marks if course else "",
         settings=GroqLLMService.Settings(
             model=LLM_MODEL,
             temperature=FREE_TALK_SETTINGS["temperature"],
@@ -626,6 +629,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         or body.get("trimLeadingSilence") is True,
         trim_rms_floor=TTS_TRIM_RMS_FLOOR,
         trim_peak_floor=TTS_TRIM_PEAK_FLOOR,
+        course=course,
     )
 
     saved_history = saved_conversation_history(body)
@@ -964,7 +968,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
             # The [[OK]] / [[FIX]] mark for the learner's sentence: read by the page, never spoken.
             RitaGrammarMarkStrip(),
             sheet_splitter,
-            RitaWordJoiner(elision=target is not None and course_language(target["code"]) is not None),
+            RitaWordJoiner(elision=course is not None),
             RitaSpeechCleaner(help_needed=state.help_needed, raw=raw_chat),
             tts,
             # Holds Uzywa's first sound a moment if the learner starts again before it.

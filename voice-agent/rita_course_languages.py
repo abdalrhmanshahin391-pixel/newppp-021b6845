@@ -1,5 +1,6 @@
-"""French and Spanish: what Uzywa's voice needs to know about the languages added after German and
-English (Dec 2026).
+"""What Uzywa's voice needs to know about the languages added after German and English (Dec 2026).
+French and Spanish are written out here; Japanese, Korean and Armenian, which have their own letters,
+in rita_course_own_script.py.
 
 Until now the worker read every Latin-letter turn as English or German: a French sentence was
 answered with the English (or Arabic) voice, a pause after "je voudrais un" ended the turn, and the
@@ -17,40 +18,9 @@ read exactly as before. Plain data, no pipeline imports.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
 
-
-@dataclass(frozen=True)
-class CourseLanguage:
-    code: str
-    name: str
-    #: everyday words that are not English words too ("on", "me", "a", "son" are left out)
-    words: frozenset[str]
-    #: a sentence almost never ends on these: the learner is mid-sentence
-    hanging: frozenset[str]
-    #: a sentence can end on these, but usually has not when the voice did not sound finished
-    soft_hanging: frozenset[str]
-    #: thinking sounds that are words in another language ("eh")
-    thinking: frozenset[str]
-    #: words the recogniser is told to expect
-    terms: tuple[str, ...]
-    #: said when an answer was all board / all sheet and no speech
-    board_look: str
-    see_below: str
-    #: her one spoken line for a rule / for words on the board: beside the chat, in a sheet
-    board_rule: tuple[str, str]
-    board_words: tuple[str, str]
-    #: rules about this language only, for the prompt
-    care: str
-    marking: str
-    #: the prompt's example turns, for an Arabic speaker and for a learner through English
-    examples_ar: str
-    examples_en: str
-
-
-def _words(text: str) -> frozenset[str]:
-    return frozenset(text.split())
-
+from rita_course_language_base import CourseLanguage, _words
+from rita_course_own_script import ARMENIAN, JAPANESE, KOREAN
 
 # --------------------------------------------------------------------------------- French
 
@@ -341,11 +311,13 @@ SPANISH = CourseLanguage(
     examples_en=_SPANISH_EN,
 )
 
-COURSE_LANGUAGES: dict[str, CourseLanguage] = {"fr": FRENCH, "es": SPANISH}
+COURSE_LANGUAGES: dict[str, CourseLanguage] = {
+    language.code: language for language in (FRENCH, SPANISH, JAPANESE, KOREAN, ARMENIAN)
+}
 
 
 def course_language(code: object) -> CourseLanguage | None:
-    """French or Spanish for "fr", "es" or "es-mx"; None for every other language."""
+    """The course language for "fr", "ja" or "es-mx"; None for every other language."""
 
     return COURSE_LANGUAGES.get(str(code or "").strip().lower().split("-")[0])
 
@@ -364,6 +336,7 @@ _ENGLISH = _words(
     "know think understand understood again slowly right wrong question between difference use used"
 )
 _LETTER_WORD = re.compile(r"[^\W\d_]+")
+_LATIN_LETTER = re.compile(r"[a-z]")
 _FRENCH_ELISION = re.compile(r"\b(?:j|l|d|c|n|s|m|t|qu)['’](?=\w)", re.IGNORECASE)
 _OWN_LETTERS = {
     "fr": re.compile(r"[çéèêëàâîïôœùû]", re.IGNORECASE),
@@ -372,10 +345,11 @@ _OWN_LETTERS = {
 
 
 def spoken_course_language(text: str, learning: object) -> str | None:
-    """The language of a Latin-letter line from a French or Spanish learner: "fr"/"es" or "en".
+    """The language of a line from a learner of a course language: that language or "en".
 
     None when they learn another language, or when the line is too short to say. A line with no
-    everyday word of either ("Pizza margherita") is read as the language they are practising.
+    everyday word of either ("Pizza margherita") is read as the language they are practising. A
+    language with its own letters is read by them: «눈치 있어요» is Korean, "What does 눈치 mean?" English.
     """
 
     language = course_language(learning)
@@ -383,6 +357,14 @@ def spoken_course_language(text: str, learning: object) -> str | None:
         return None
     line = (text or "").casefold()
     words = _LETTER_WORD.findall(line)
+    if language.letters is not None:
+        own = len(language.letters.findall(line))
+        own_words = sum(bool(language.letters.search(piece)) for piece in line.split())
+        english = sum(word in _ENGLISH for word in words)
+        latin = len(_LATIN_LETTER.findall(line))
+        if own and not (latin > own and english >= 2 and english > own_words):
+            return language.code
+        return "en" if latin >= 4 else None
     own = sum(word in language.words for word in words)
     if language.code == "fr":
         own += len(_FRENCH_ELISION.findall(line))
@@ -397,12 +379,13 @@ def spoken_course_language(text: str, learning: object) -> str | None:
 class CourseMarks:
     """The Arabic ؟ ، ؛ in a sentence of the language learned, as its own marks: feed the pieces of
     one answer in order. The model sometimes ends "¿Cómo estás" with the Arabic question mark for
-    an Arabic speaker. An answer with an Arabic letter in it so far keeps its marks."""
+    an Arabic speaker. An answer with an Arabic letter in it so far keeps its marks. `marks`: the
+    language's own ?, comma and semicolon (？、； in Japanese)."""
 
-    _SWAP = str.maketrans("؟،؛", "?,;")
     _LETTER = re.compile("[\u0621-\u064a]")
 
-    def __init__(self) -> None:
+    def __init__(self, marks: str = "?,;") -> None:
+        self._swap = str.maketrans("؟،؛", marks)
         self.reset()
 
     def reset(self) -> None:
@@ -413,6 +396,6 @@ class CourseMarks:
             return piece
         found = self._LETTER.search(piece)
         if not found:
-            return piece.translate(self._SWAP)
+            return piece.translate(self._swap)
         self._arabic = True
-        return piece[: found.start()].translate(self._SWAP) + piece[found.start() :]
+        return piece[: found.start()].translate(self._swap) + piece[found.start() :]
