@@ -52,7 +52,7 @@ on:
         type: string
         default: "dev"
       runs:
-        description: "talk-eval only: times the same lines are played (1-3); compare means, not one run"
+        description: "talk-eval and course-voice: times the same lines are played (1-3); compare means, not one run"
         type: string
         default: "1"
       reference:
@@ -233,6 +233,7 @@ jobs:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
       LANGUAGES: ${{ inputs.only || 'fr,es,ja,ko' }}
+      RUNS: ${{ inputs.runs }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -246,4 +247,4 @@ jobs:
       - name: Hold the conversations in these languages inside Modal
         if: always()
         working-directory: voice-agent
-        run: modal run modal_app.py::talk_probe --runs 4 --only "$LANGUAGES"
+        run: modal run modal_app.py::talk_probe --runs "$RUNS" --only "$LANGUAGES"
