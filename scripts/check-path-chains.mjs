@@ -361,7 +361,7 @@ const server = createServer(async (req, res) => {
   const json = JSON.stringify(DATA[kind]).replace(/</g, "\\u003c");
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.end(
-    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind.startsWith("stud") ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind.startsWith("stud") ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off");localStorage.setItem("ritaFreeOrder","1")</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -485,6 +485,8 @@ const LOOKS = {
     same(of(list, true), ["next", "locked", "locked", "locked", "locked"], `${tag}: yellow`);
     same(of(list, false), ["current", "locked", "locked", "locked", "locked"], `${tag}: green`);
     ok(!list.some((stop) => stop.tick), `${tag}: no tick yet`);
+    // The old "free order" choice, still saved on this device, opens nothing and has no button.
+    same(await page.getByText(/ترتيب حر|Free order/).count(), 0, `${tag}: no free order`);
     await toRoad(page);
     await shot(page, tag);
     // A locked yellow stop says which one comes first and stays on the path.

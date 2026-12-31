@@ -29,7 +29,6 @@ import {
   MessageCircle,
   Pencil,
   Plus,
-  Shuffle,
   Sparkles,
   Trophy,
   Trash2,
@@ -135,7 +134,6 @@ const UNIT_ROW = 128;
 const GATE_ROW = 232;
 /** Faint line drawings beside the road: only decoration, nothing about the learner. */
 const PATH_ART = ["story-arch", "paper-plane"] as const;
-const FREE_ORDER_KEY = "ritaFreeOrder";
 const HOLD_MS = 300;
 
 type Look = "study" | "classic" | PathItemKind | ExerciseMode;
@@ -318,9 +316,6 @@ export function LessonPathView({
   const mayOpen = useServiceOpen();
   const lessonStatus = useServerFn(adminSetLessonStatus);
   const [hint, setHint] = useState("");
-  // Free order only relaxes the sequencing (any lesson can be opened); it does
-  // not change what the learner can access.
-  const [freeOrder, setFreeOrder] = useState(false);
   const [editing, setEditing] = useState(false);
   const [content, setContent] = useState<ContentRequest | null>(null);
   const [nodes, setNodes] = useState<Node[]>([]);
@@ -334,23 +329,13 @@ export function LessonPathView({
   const [party, setParty] = useState<PathUnit | null>(null);
   const [away, setAway] = useState<"up" | "down" | null>(null);
 
-  useEffect(() => {
-    setFreeOrder(window.localStorage.getItem(FREE_ORDER_KEY) === "1");
-    return installSoundUnlock();
-  }, []);
+  useEffect(() => installSoundUnlock(), []);
 
   // The server's lists, merged into one road (kept local so a move shows at once).
   useEffect(() => {
     if (!lessons) return;
     setNodes(mergePath(lessons, shownItems) as Node[]);
   }, [lessons, shownItems]);
-
-  function toggleFreeOrder() {
-    setFreeOrder((current) => {
-      window.localStorage.setItem(FREE_ORDER_KEY, current ? "0" : "1");
-      return !current;
-    });
-  }
 
   const { language: learning, languages } = useLearningLanguage();
   const lessonList = lessons ?? [];
@@ -462,10 +447,9 @@ export function LessonPathView({
   );
   const frontier = frontierUnit(units);
   const reached = reachedUnit(units);
-  // An admin (and «ترتيب حر») may open every unit; a learner opens up to the furthest one reached.
-  const openAll = isAdmin || freeOrder;
+  // An admin may open every unit; a learner opens up to the furthest one reached.
   const canOpenUnit = (index: number) =>
-    openAll ? index >= 0 && index < units.length : unitOpen(units, index, reached);
+    isAdmin ? index >= 0 && index < units.length : unitOpen(units, index, reached);
   const [unitChoice, setUnitChoice] = useState<{ level: Level; key: string } | null>(null);
   const [unitMove, setUnitMove] = useState<"next" | "back">("next");
   const chosen =
@@ -706,12 +690,7 @@ export function LessonPathView({
   function open(node: Node) {
     // Without a subscription the path shows, but no stop or lesson opens (admins editing go on).
     if (!editing && !mayOpen()) return;
-    if (
-      !editing &&
-      !freeOrder &&
-      node.type === "item" &&
-      words.states.get(node.item.id) === "locked"
-    ) {
+    if (!editing && node.type === "item" && words.states.get(node.item.id) === "locked") {
       const before = currentWords ? pathItemTitle(currentWords) : "";
       setHint(
         lt(
@@ -758,7 +737,7 @@ export function LessonPathView({
       setSheet(node.item);
       return;
     }
-    if (stateOf(node.lesson) === "locked" && !freeOrder) {
+    if (stateOf(node.lesson) === "locked") {
       if (current?.experience === "study" && node.lesson.experience === "study") {
         const before = current.title || current.title_ar;
         setHint(
@@ -771,8 +750,8 @@ export function LessonPathView({
       }
       setHint(
         lt(
-          "أكمل الدرس الحالي أولاً لفتح هذا الدرس — أو فعّل «ترتيب حر» فوق.",
-          'Finish the current lesson first to open this one, or turn on "Free order" above.',
+          "أكمل الدرس الحالي أولاً لفتح هذا الدرس.",
+          "Finish the current lesson first to open this one.",
         ),
       );
       return;
@@ -1292,25 +1271,6 @@ export function LessonPathView({
           </Link>
           <PathLanguage level={pageLevel} />
           <div className="flex items-center gap-1.5">
-            {!editing && !isAdmin && (
-              <button
-                type="button"
-                onClick={toggleFreeOrder}
-                aria-pressed={freeOrder}
-                title={
-                  freeOrder
-                    ? lt(
-                        "الترتيب الحر شغّال: كل الدروس مفتوحة",
-                        "Free order is on: every lesson is open",
-                      )
-                    : lt("افتح أي درس بترتيب حر", "Open any lesson in any order")
-                }
-                className={`lp-edit ${freeOrder ? "is-on" : ""}`}
-              >
-                <Shuffle size={14} aria-hidden="true" />
-                {lt("ترتيب حر", "Free order")}
-              </button>
-            )}
             {isAdmin && (
               <Link to="/admin/curricula" className="lp-edit">
                 <FolderOpen size={15} /> مصنع الدروس
@@ -1467,7 +1427,7 @@ export function LessonPathView({
                     <span className="lp-continue-title">{pathItemTitle(currentWords)}</span>
                     <ForwardArrow size={18} />
                   </button>
-                ) : nextUnit && nextOpen && (pageDone || openAll) ? (
+                ) : nextUnit && nextOpen && (pageDone || isAdmin) ? (
                   <button type="button" className="lp-continue" onClick={() => goUnit(pageEnd)}>
                     {lt("الصفحة الجاية", "Next page")}
                     <ForwardArrow size={18} />
@@ -1527,10 +1487,10 @@ export function LessonPathView({
 
       {unitMode && pages > 1 && (
         <nav className="lp-units" aria-label={lt("صفحات الوحدات", "Unit pages")}>
-          {Array.from({ length: visiblePages(units, undefined, openAll) }, (_, index) => {
+          {Array.from({ length: visiblePages(units, undefined, isAdmin) }, (_, index) => {
             const span = pageSpan(units, index);
             const list = units.slice(span.start, span.end);
-            const open = pageOpen(units, index, reached, undefined, openAll);
+            const open = pageOpen(units, index, reached, undefined, isAdmin);
             const done = list.every((unit) => unit.lessons > 0 && unitDone(unit));
             const here = list.some((unit) => unit.current);
             const first = list[0];
