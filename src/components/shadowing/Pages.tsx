@@ -40,7 +40,7 @@ export function SmallPage({ items, marks }: { items: ShadowItem[]; marks: Marks 
     bars
       .map((bar, n) => {
         const [from, to] = part(bar);
-        return to - from > 0.01 ? line(n, from * 100 * bar.long, to * 100 * bar.long) : "";
+        return to - from > 0.01 ? line(n, 2 + from * 96 * bar.long, 2 + to * 96 * bar.long) : "";
       })
       .join("");
   return (

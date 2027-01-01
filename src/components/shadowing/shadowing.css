@@ -101,7 +101,7 @@
 .sh :is(.sh-pill, .sh-go):active:not(:disabled) {
   transform: scale(0.97);
 }
-.sh-link {
+.sh .sh-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -124,7 +124,7 @@
   .sh-pill:hover:not(:disabled) {
     background: var(--sh-raise);
   }
-  .sh-link:hover {
+  .sh .sh-link:hover {
     color: var(--sh-ink);
   }
 }
@@ -236,6 +236,17 @@
 .sh-strip::-webkit-scrollbar {
   display: none;
 }
+/* The page before comes out from behind the words. */
+@media (min-width: 980px) {
+  .sh-strip:not([data-one]) {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 64px);
+    mask-image: linear-gradient(to right, transparent, #000 64px);
+  }
+  [dir="rtl"] .sh-strip:not([data-one]) {
+    -webkit-mask-image: linear-gradient(to left, transparent, #000 64px);
+    mask-image: linear-gradient(to left, transparent, #000 64px);
+  }
+}
 .sh-strip[data-one] {
   justify-content: flex-end;
   margin-inline-end: 0;
@@ -318,6 +329,7 @@
 }
 .sh-lines > span {
   display: flex;
+  direction: ltr;
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
@@ -350,6 +362,9 @@
   padding-bottom: 70px;
   -webkit-overflow-scrolling: touch;
 }
+.sh-lines[data-rising][data-few] {
+  padding-bottom: 26px;
+}
 .sh-lines[data-rising] > span {
   animation: sh-rise 420ms ease calc(120ms + var(--n) * 55ms) backwards;
 }
@@ -368,10 +383,10 @@
   fill: none;
   stroke: rgb(255 255 255 / 0.17);
   stroke-linecap: round;
-  stroke-width: 2.6;
+  stroke-width: 1.9;
 }
 .sh-small [data-light="lit"] {
-  stroke: #fff;
+  stroke: rgb(255 255 255 / 0.9);
 }
 .sh-small [data-light="amber"] {
   stroke: var(--sh-amber);
@@ -425,7 +440,7 @@
   height: 62px;
 }
 .sh-kept .sh-small path {
-  stroke-width: 4;
+  stroke-width: 2.6;
 }
 .sh-kept li span {
   flex: 1;
@@ -1252,11 +1267,12 @@ html.sh-open body {
   gap: 10px;
   margin-top: 10px;
 }
-.sh-mine {
+.sh .sh-mine {
   justify-self: center;
   min-height: 44px;
   border: 0;
   background: none;
+  color: var(--sh-muted);
   text-decoration: underline;
   text-decoration-color: rgb(255 255 255 / 0.25);
   text-underline-offset: 6px;
@@ -1567,12 +1583,12 @@ html.sh-open body {
 /* ── The end ── */
 .sh .sh-end h1 {
   font-size: clamp(84px, 13vw, 168px);
-  letter-spacing: -0.06em;
+  letter-spacing: -0.04em;
   line-height: 1;
-  font-variant-numeric: tabular-nums;
 }
 .sh-end h1 span {
   color: #55555f;
+  font-weight: 500;
 }
 .sh-end h1 bdi {
   display: inline-block;

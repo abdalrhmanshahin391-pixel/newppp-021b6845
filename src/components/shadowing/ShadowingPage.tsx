@@ -450,7 +450,7 @@ export function ShadowingPage({
       const parts = sessionsOf(one, board);
       return {
         id: one.id,
-        title: nameOf(one.from, one.kind),
+        ...titleOf(one.from, one.kind),
         used: one.used,
         of: parts.length,
         finished: parts.filter((part) => isFinished(part, marks)).length,

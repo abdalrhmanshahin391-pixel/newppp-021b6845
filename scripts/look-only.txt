@@ -1,1 +1,4 @@
-look-ipad-ar,look-ipad-en,look-phone-ar,look-upright-ar
+look-ipad-ar,look-phone-en,look-laptop-ar,board-ipad,board-phone,samples-ipad,samples-phone-ar,kept-before
+sets-ipad,sets-phone,listen-ipad,listen-phone,device-voice,refused,others,no-voice
+phone-ar,ipad-ar,laptop-en,french-ipad,armenian-phone,japanese-ipad,korean-phone,spanish-phone
+^look|sets-(review|later|end|ten)|ja-slip|(ipad|phone)-ar-end|samples$

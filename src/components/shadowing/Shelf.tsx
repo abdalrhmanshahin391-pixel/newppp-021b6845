@@ -11,7 +11,7 @@ import {
   tickedIn,
   type Session,
 } from "@/lib/shadowing/sets";
-import { dateText, lastText } from "@/lib/shadowing/when";
+import { dateText, dayText, lastText } from "@/lib/shadowing/when";
 import { plainText } from "./CardText";
 import { cardsIn, sessionsCount } from "./count";
 import { lightOf, PageLines, SmallPage, TickMark } from "./Pages";
@@ -244,6 +244,8 @@ export function CardsSheet({
 export type Kept = {
   id: string;
   title: string;
+  /** The subject it is from, when its name is a sub-subject's. */
+  under: string;
   used: number;
   finished: number;
   of: number;
@@ -279,17 +281,22 @@ export function KeptSets({
               <span>
                 <b dir="auto">{set.title}</b>
                 <small>
-                  {set.finished === set.of
-                    ? t("Finished", "خلصت")
-                    : set.of === 1
-                      ? cardsIn(lang, set.items.length)
-                      : t(
-                          `${set.finished} of ${sessionsCount("en", set.of)}`,
-                          `${set.finished} من ${sessionsCount("ar", set.of)}`,
-                        )}
+                  {[
+                    set.under,
+                    set.finished === set.of
+                      ? t("Finished", "خلصت")
+                      : set.of === 1
+                        ? cardsIn(lang, set.items.length)
+                        : t(
+                            `${set.finished} of ${sessionsCount("en", set.of)}`,
+                            `${set.finished} من ${sessionsCount("ar", set.of)}`,
+                          ),
+                  ]
+                    .filter(Boolean)
+                    .join(t(", ", "، "))}
                 </small>
               </span>
-              <time>{lastText(lang, set.used, now)}</time>
+              <time>{dayText(lang, set.used, now)}</time>
               <ArrowLeft aria-hidden="true" />
             </button>
           </li>
@@ -327,7 +334,7 @@ export function Subjects({
       <header>
         <h2>{t("Your subjects", "موادك")}</h2>
         <button type="button" className="sh-link" onClick={onChoose}>
-          {t("Mix your own", "اختار وخلّط")}
+          {t("Several at once", "أكثر من مادة")}
         </button>
       </header>
       <ul>
