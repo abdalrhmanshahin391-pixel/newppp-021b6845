@@ -1,0 +1,36 @@
+name: Lab chat text (never merge)
+on:
+  push:
+    branches: [claude/chat-text-lab]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.56.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - name: Before (main)
+        if: always()
+        run: |
+          git worktree add ../before origin/main
+          ln -s "$PWD/node_modules" ../before/node_modules
+          cd ../before
+          LABEL=before PRINT_PREVIEW=1 PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node "$GITHUB_WORKSPACE/scripts/check-chat-text-look.mjs"
+      - name: Now
+        if: always()
+        run: LOOKS=a,b,c LOOK_CSS="$PWD/scripts/lab-looks.css" PRINT_PREVIEW=1 PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-chat-text-look.mjs
+      - name: WebKit
+        if: always()
+        run: BROWSER=webkit PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-chat-text-look.mjs
+      - name: Types
+        if: always()
+        run: bunx tsc --noEmit

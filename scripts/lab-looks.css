@@ -1,0 +1,8 @@
+/* look B: no boxes, the foreign words in blue */
+[data-look="b"] .uz-rc [data-reply-text] :is(button, bdi).rounded-md { background: none; padding: 0; margin-inline: 0; color: #1d5fd6; font-size: 1em; font-weight: 500; vertical-align: 0; }
+[data-look="b"] .uz-rc [data-reply-text] button.rounded-md svg { display: none; }
+[data-look="b"] .uz-rc .cx-example { color: #1d5fd6; }
+/* look C: no boxes, the foreign words heavier in ink */
+[data-look="c"] .uz-rc [data-reply-text] :is(button, bdi).rounded-md { background: none; padding: 0; margin-inline: 0; color: #121212; font-size: 1em; font-weight: 650; vertical-align: 0; }
+[data-look="c"] .uz-rc [data-reply-text] button.rounded-md svg { display: none; }
+[data-look="c"] .uz-rc .cx-example { font-weight: 650; }
