@@ -22,7 +22,7 @@ was read against the list.
 
 A text that fails 1 to 6 is asked for once more; failing again it is not kept, and the learner reads
 it in English. A language passes when, in its sample, at most 1 text in 50 fails 7 and at most 1 in
-20 fails 8 to 10. "A reader" is not a native speaker unless the sample says so: write down who read. Until it passes, the list marks it "Trial"; when it does, add its code to
+20 fails 8 to 10. "A reader" is not a native speaker unless the sample says so: write down who read. Until it passes, the line under the language list counts it as on trial; when it does, add its code to
 `PASSED` in `src/lib/translate/languages.ts`.
 
 ## The learner's side

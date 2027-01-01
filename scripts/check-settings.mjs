@@ -146,19 +146,6 @@ const css =
   compiler.build([...candidates]) +
   bundle.outputFiles.find((file) => file.path.endsWith(".css")).text +
   ".qa-settings-header{position:fixed;inset:0 0 auto;z-index:20;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#121117;color:#f2f2f5;font:14px Figtree,sans-serif}.qa-settings-header strong{letter-spacing:.2em}.qa-settings-header span{font-size:12px}";
-if (process.argv.includes("--print-bundle")) {
-  const { gzipSync } = await import("node:zlib");
-  for (const [name, text] of [
-    ["js", bundle.outputFiles.find((f) => f.path.endsWith(".js")).text],
-    ["css", css],
-  ])
-    for (const part of gzipSync(text)
-      .toString("base64")
-      .match(/.{1,60000}/g))
-      process.stdout.write(`BUNDLE ${name} ${part}\n`);
-  await new Promise((done) => process.stdout.write("", done));
-  process.exit(0);
-}
 if (process.argv.includes("--build-only")) {
   console.log("Offline Settings bundle compiled.");
   process.exit(0);
