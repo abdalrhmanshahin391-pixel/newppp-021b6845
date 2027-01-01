@@ -1,6 +1,6 @@
 // Emith says thank you (the home page's thanks to Cartesia). She stands on the words, small and whole,
 // with flowers in her hand: she holds them out to her left, where the logo is, bows with a hand on her
-// heart, smells them, lifts them up, and stands as she began. Worked out for a moment t, like her other
+// heart, smells them beside her cheek, lifts them up, and stands as she began. Her face is never covered. Worked out for a moment t, like her other
 // films; (0, 0) is the ground between her shoes.
 import {
   RAD,
@@ -8,7 +8,6 @@ import {
   bump,
   clamp,
   disc,
-  lerp,
   mod,
   rot,
   sheet,
@@ -61,10 +60,12 @@ function flower(
   S.mask(heart, 0.6, fill === "bg" ? "blue" : "white");
   S.line([...heart, heart[0]], 2 * k, 0.6, "ink", 0, 1, 1);
 }
+/** Where her fist closes: on the ribbon, this far down the paper. */
+const GRIP = 15;
 function bouquet(S: Sheet, hand: Pt, turn: number, k: number) {
   const at = ([x, y]: Pt): Pt => {
-    const [u, v] = rot(x, y, turn * RAD);
-    return [hand[0] + u, hand[1] + v - 6];
+    const [u, v] = rot(x, y - GRIP, turn * RAD);
+    return [hand[0] + u, hand[1] + v];
   };
   S.id = 600;
   for (const [x, lean] of [
@@ -122,32 +123,67 @@ const HEART = trace(
 );
 
 /* ---------- the film ---------- */
+/** Her upper arm, and her forearm to the wrist. */
+const BONE = 43;
+/** An arm from the two ways its bones point: degrees outward from straight down. */
+function bones(upper: number, fore: number): { elbow: Pt; wrist: Pt } {
+  const a = upper * RAD,
+    b = fore * RAD,
+    elbow: Pt = [28 + BONE * Math.sin(a), 9 + BONE * Math.cos(a)];
+  return { elbow, wrist: [elbow[0] + BONE * Math.sin(b), elbow[1] + BONE * Math.cos(b)] };
+}
+/** Where her arms are, from the middle of her shoulders, outward and down; `turn` tips the flowers. */
+export type Arms = Record<"holding" | "free", ReturnType<typeof bones>> & { turn: number };
 /** thick: a fuller pen where she is drawn smaller. */
-export function thanksFilm(thick = 1): Film {
+export function thanksFilm(thick = 1): Film & { arms: (t: number) => Arms } {
   const T = THANKS,
     k = thick,
     sp = (keys: Key[], hz: number, d: number) => spring(T, track(T, keys), hz, d);
-  /* hands from the middle of the shoulders, outward and down: [time, left x, y, right x, y] */
-  const HANDS: [number, number, number, number, number][] = [
-    [0, 38, 50, 36, 94],
-    [OFFER - 0.1, 38, 50, 36, 94],
-    [OFFER + 0.45, 74, 22, 30, 78],
-    [BOW, 76, 20, 2, 34],
-    [RISE, 76, 22, 2, 34],
-    [RISE + 0.7, 72, 20, 4, 36],
-    [SMELL - 0.2, 34, 42, 36, 92],
-    [SMELL + 1.3, 32, 38, 36, 92],
-    [CHEER - 0.25, 38, 56, 38, 90],
-    [CHEER + 0.15, 72, 8, 80, -30],
-    [CHEER + 1.1, 72, 8, 80, -30],
-    [REST, 40, 52, 38, 94],
-    [REST + 0.5, 38, 50, 36, 94],
+  /* Her arms move by their bones, not by where the hands are, so they can only fold the way arms do:
+     the elbow swings under the shoulder, and the forearm turns on the elbow. Degrees outward: the upper
+     arms and the free forearm from straight down, the forearm with the flowers, and the flowers
+     themselves, from straight up. */
+  /* the arm with the flowers: [time, upper arm, forearm, flowers] */
+  const ARM: [number, number, number, number][] = [
+    [0, 12, 76, 4],
+    [OFFER - 0.1, 12, 76, 4],
+    [OFFER + 0.5, 44, 80, 14],
+    [RISE + 0.5, 44, 80, 14],
+    [SMELL - 0.1, 14, 62, 16],
+    [SMELL + 1.3, 14, 60, 16],
+    [CHEER - 0.25, 10, 76, 6],
+    [CHEER + 0.2, 52, 36, 14],
+    [CHEER + 1.1, 52, 36, 14],
+    [REST, 12, 74, 4],
+    [REST + 0.5, 12, 76, 4],
   ];
-  const hand = [1, 2, 3, 4].map((j) =>
+  const [upper, fore, flowers] = [1, 2, 3].map((j) =>
     sp(
-      HANDS.map((h): Key => [h[0], h[j]]),
-      3.2,
-      0.66,
+      ARM.map((a): Key => [a[0], a[j]]),
+      2.6,
+      0.72,
+    ),
+  );
+  /* her free arm: [time, upper arm, forearm]; below 0 it goes in front of her */
+  const FREE: [number, number, number][] = [
+    [0, 17, -6],
+    [OFFER + 0.1, 17, -6],
+    [BOW, 22, -112],
+    [RISE + 0.5, 22, -112],
+    [SMELL - 0.1, 17, -6],
+    [CHEER - 0.25, 16, -10],
+    [CHEER + 0.04, 4, 90],
+    [CHEER + 0.34, 46, 166],
+    [CHEER + 1.1, 46, 166],
+    [CHEER + 1.38, 2, 90],
+    [REST + 0.05, 17, -6],
+    [REST + 0.5, 17, -6],
+  ];
+  const [freeUpper, freeFore] = [1, 2].map((j) =>
+    sp(
+      FREE.map((a): Key => [a[0], a[j]]),
+      2.8,
+      0.74,
     ),
   );
   const bow = sp(
@@ -273,7 +309,15 @@ export function thanksFilm(thick = 1): Film {
     5,
     0.7,
   );
-  const sway = spring(T, (t) => clamp(-speed(hand[0], t, 0.03) * 0.1, -20, 20), 2, 0.32),
+  const sway = spring(T, (t) => clamp(-speed(fore, t, 0.03) * 0.05, -10, 10), 2, 0.32),
+    arms = (t: number): Arms => ({
+      holding: bones(upper(t), 180 - fore(t)),
+      free: bones(
+        freeUpper(t),
+        freeFore(t) + 12 * span(t, CHEER + 0.15, CHEER + 1.15, 0.12) * Math.sin(t * TAU * 2.2),
+      ),
+      turn: sway(t) - flowers(t),
+    }),
     bunX = spring(T, (t) => -roll(t - 0.02) * 0.8, 2.6, 0.28),
     bunY = spring(T, (t) => clamp(-speed(pitch, t, 0.03) * 1.6, -12, 12), 3.1, 0.28),
     hem = spring(T, (t) => clamp(speed(crouch, t, 0.03) * 0.5, -4, 8), 3, 0.35);
@@ -295,9 +339,8 @@ export function thanksFilm(thick = 1): Film {
     const foot = (s: number): Pt => [s * 15, -15 - hop];
     const blink = Math.max(...[0.5, 1.15, 4.2, 6.5, 8.6, 9.5].map((a) => bump(t, a, 0.17))),
       shut = span(t, BOW + 0.15, RISE - 0.1, 0.25),
-      glad = span(t, SMELL + 0.25, SMELL + 1.35, 0.15) + span(t, CHEER + 0.05, REST - 0.2, 0.12),
-      wave = span(t, CHEER + 0.15, CHEER + 1.15, 0.12) * Math.sin(t * TAU * 2.2) * 10;
-    const turn = lerp(-8, -24, span(t, OFFER + 0.1, RISE + 0.9, 0.4)) + sway(t);
+      glad = span(t, SMELL + 0.25, SMELL + 1.35, 0.15) + span(t, CHEER + 0.05, REST - 0.2, 0.12);
+    const { holding, free, turn } = arms(t);
     const chin = figure(
       S,
       {
@@ -306,10 +349,8 @@ export function thanksFilm(thick = 1): Film {
         stretch: 1 - 0.05 * clamp(down) - 0.1 * low,
         feet: [foot(-1), foot(1)],
         hang: [hop / 60, hop / 60],
-        hands: [
-          [hand[0](t), hand[1](t)],
-          [hand[2](t) + wave, hand[3](t)],
-        ],
+        hands: [holding.wrist, free.wrist],
+        elbows: [holding.elbow, free.elbow],
         open: [0, span(t, CHEER, REST - 0.3, 0.15)],
         hem: hem(t),
         sit: 0,
@@ -331,7 +372,7 @@ export function thanksFilm(thick = 1): Film {
         },
       },
       k,
-      { hand: 0, draw: (wrist) => bouquet(S, wrist, turn, k) },
+      { hand: 0, draw: (grip) => bouquet(S, grip, turn, k) },
     );
     // while she bows, two small hearts go over to the logo's side
     [0, 0.55].forEach((late, i) => {
@@ -350,5 +391,5 @@ export function thanksFilm(thick = 1): Film {
     });
     return S.layers;
   }
-  return { T, still: 2.75, box: [-196, -412, 310, 420], scene };
+  return { T, still: 2.75, box: [-196, -412, 310, 420], scene, arms };
 }
