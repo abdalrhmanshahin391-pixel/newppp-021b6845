@@ -239,6 +239,7 @@
 /* The page before comes out from behind the words. */
 @media (min-width: 980px) {
   .sh-strip:not([data-one]) {
+    padding-inline-start: 74px;
     -webkit-mask-image: linear-gradient(to right, transparent, #000 64px);
     mask-image: linear-gradient(to right, transparent, #000 64px);
   }
@@ -1476,13 +1477,14 @@ html.sh-open body {
   display: flex;
   align-items: center;
   height: var(--row);
-  transition: transform 360ms var(--sh-ease);
 }
 .sh-queue li[data-now] {
   align-items: flex-start;
   height: auto;
   min-height: var(--row);
   padding-block: 10px 22px;
+  transition: transform 360ms var(--sh-ease);
+  animation: sh-in 260ms ease both;
 }
 .sh-queue button {
   flex: 1;
@@ -1552,6 +1554,8 @@ html.sh-open body {
   }
   .sh-controls button {
     font-size: 12.5px;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
   }
   .sh-how {
     padding-inline: 16px;
@@ -1624,7 +1628,8 @@ html.sh-open body {
   .sh-sheet,
   .sh-how,
   .sh-lines[data-rising] > span,
-  .sh-controls .is-main::after {
+  .sh-controls .is-main::after,
+  .sh-queue li[data-now] {
     animation: none;
   }
   .sh-track span,

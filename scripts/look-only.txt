@@ -1,4 +1,4 @@
-look-ipad-ar,look-phone-en,look-laptop-ar,board-ipad,board-phone,samples-ipad,samples-phone-ar,kept-before
-sets-ipad,sets-phone,listen-ipad,listen-phone,device-voice,refused,others,no-voice
-phone-ar,ipad-ar,laptop-en,french-ipad,armenian-phone,japanese-ipad,korean-phone,spanish-phone
-^look|sets-(review|later|end|ten)|ja-slip|(ipad|phone)-ar-end|samples$
+look-ipad-ar,look-ipad-en,look-phone-ar,look-upright-ar,board-upright,samples-upright,samples-phone,samples-laptop,kept-before
+sets-ipad,sets-upright,sets-laptop,listen-upright,listen-laptop,device-voice,refused,others,no-voice
+phone-ar,ipad-ar,upright-ar,phone-en,french-phone,armenian-ipad,japanese-phone,korean-ipad,spanish-ipad
+film

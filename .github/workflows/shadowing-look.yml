@@ -31,6 +31,12 @@ jobs:
       fail-fast: false
       matrix:
         part: [0, 1, 2]
+        browser: [webkit]
+        include:
+          - { part: 0, browser: chromium }
+          - { part: 1, browser: chromium }
+          - { part: 2, browser: chromium }
+          - { part: 3, browser: chromium }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,5 +45,11 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
-          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps webkit
-      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit PRINT_PREVIEW="$(tail -1 scripts/look-only.txt)" ONLY="$(sed -n "$((${{ matrix.part }} + 1))p" scripts/look-only.txt)" node scripts/check-shadowing.mjs
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps ${{ matrix.browser }}
+      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="${{ matrix.browser == 'webkit' && '(^look|sets-(start|review)|hy-board)' || 'zzz' }}" ONLY="$(sed -n "$((${{ matrix.part }} + 1))p" scripts/look-only.txt)" node scripts/check-shadowing.mjs
+      - if: matrix.part == 3
+        run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          ffmpeg -v error -i output/shadowing/film/*.webm -c:v libx264 -crf 24 -preset slow -pix_fmt yuv420p -movflags +faststart /tmp/film.mp4
+          ls -l /tmp/film.mp4
+          echo "FILM $(base64 -w0 /tmp/film.mp4)"

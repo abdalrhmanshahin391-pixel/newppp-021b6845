@@ -356,7 +356,10 @@ export function ShadowingPage({
     setTurned(null);
     setProblem(null);
     setSheet(null);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    // Once the new page is on the stage, or the browser lets go of the scroll half way.
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "smooth" })),
+    );
   };
 
   if (open?.way === "listen") {
@@ -535,7 +538,7 @@ export function ShadowingPage({
                 <bdi>{title}</bdi>
               </h2>
               <p className="sh-lead" role="status">
-                {[where, state].filter(Boolean).join(t(", ", "، "))}
+                {[where, state].filter(Boolean).join(" · ")}
               </p>
               <div className="sh-do">
                 {hears && (
