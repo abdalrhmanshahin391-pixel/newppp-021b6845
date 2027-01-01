@@ -3,7 +3,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { asRead, fromPause, leadFor, phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
+import {
+  asRead,
+  fromPause,
+  leadFor,
+  phonemesOf,
+  tidy,
+  wordTimes,
+  type VoiceLang,
+} from "./phonemes.ts";
 
 const { default: start } = await import(
   new URL("../../../public/voice-engine/espeak-ng.js", import.meta.url).href
