@@ -2,7 +2,8 @@
 // account or database. Nothing remote is contacted. At phone, iPad (both ways) and laptop sizes,
 // in Arabic and English:
 // - ProHome renders the sections most important first: hero, the owner's film, the
-//   the thank-you to Cartesia (its own check: check-cartesia-support.mjs), the owner's three recordings, the lessons, the library, the games, Emith, Under the hood;
+//   thank-you to Cartesia (its own check: check-cartesia-support.mjs), the owner's three
+//   recordings, the lessons, the library, the games, Emith, Under the hood;
 // - Emith stands between «Meet» and «Uzywa Ultra», moves nothing when she arrives, drops onto the
 //   big cube while the words close up, and comes back to the line;
 // - the lessons card fits and its stops rise in; it links to the lessons;
