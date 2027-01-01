@@ -193,6 +193,8 @@ export type Stance = {
   hang: [number, number];
   /** Hands from the middle of the shoulders: outward and down. */
   hands: [Pt, Pt];
+  /** An elbow's own place, from the same point, where a film moves that arm by its bones. */
+  elbows?: [Pt | null, Pt | null];
   /** How open each hand is: 0 a fist, 1 fingers up. */
   open: [number, number];
   hem: number;
@@ -206,8 +208,20 @@ const TORSO = 82,
   ARM = 45,
   HEAD = 0.62;
 
-/** Something in one hand (0 left, 1 right): drawn in front of her, with her fingers over it. */
-export type Held = { hand: 0 | 1; draw: (wrist: Pt) => void };
+/** Something in one hand (0 left, 1 right): drawn in front of her at the middle of her fist, which closes over it. */
+export type Held = { hand: 0 | 1; draw: (grip: Pt) => void };
+const FIST: Pt[] = [
+  [-8, 3],
+  [-11.5, -5],
+  [-13, -14],
+  [-10.5, -21.5],
+  [-3.5, -24],
+  [4, -24],
+  [10.5, -21.5],
+  [13, -14],
+  [11.5, -5],
+  [8, 3],
+];
 export function figure(S: Sheet, b: Stance, k: number, held?: Held) {
   const lean = b.lean * RAD,
     up = (x: number, y: number, f = 1): Pt => {
@@ -346,9 +360,10 @@ export function figure(S: Sheet, b: Stance, k: number, held?: Held) {
     const [x, y] = b.hands[i],
       P = Q(s * 28, 9),
       W0 = Q(s * x, y),
+      own = b.elbows?.[i],
       far = dist(P, W0) || 1,
       d = clamp(far, 10, ARM * 2 - 0.5),
-      W = far > d ? mix(P, W0, d / far) : W0,
+      W = far > d && !own ? mix(P, W0, d / far) : W0,
       dir: Pt = [(W0[0] - P[0]) / far, (W0[1] - P[1]) / far],
       n: Pt = [dir[1], -dir[0]],
       pole = n[0] * s * 0.7 + n[1] * 0.7,
@@ -356,28 +371,40 @@ export function figure(S: Sheet, b: Stance, k: number, held?: Held) {
         Math.min(Math.sqrt(ARM * ARM - (d * d) / 4), 20 + d * 0.4) *
         Math.sign(pole) *
         smooth(Math.abs(pole) * 3),
-      E: Pt = [(P[0] + W[0]) / 2 + n[0] * bend, (P[1] + W[1]) / 2 + n[1] * bend];
+      E: Pt = own
+        ? Q(s * own[0], own[1])
+        : [(P[0] + W[0]) / 2 + n[0] * bend, (P[1] + W[1]) / 2 + n[1] * bend];
     return {
       s,
       i,
       W,
       E,
-      high: y < 2,
+      high: y < 2 && held?.hand !== i,
       a: sleeve(P, E, W, 12.5, 11.5, 9.5, [Q(s * 15, 1), Q(s * 25, 4)], s),
     };
   });
   const draw = (arm: (typeof arms)[number]) => {
     const { s, i, W, E, a } = arm;
-    if (held?.hand === i) held.draw(W);
-    S.id = 300 + s * 25;
-    S.mask([...a.outer.slice(4), ...a.inner.slice(4).reverse()], 0.42);
-    S.line(a.outer, 3.8 * k, 0.42);
-    S.line(a.inner, 3.7 * k, 0.44);
     const g = Math.atan2(W[1] - E[1], W[0] - E[0]) + Math.PI / 2,
       M = ([x, y]: Pt): Pt => {
         const [u, v] = rot(s * x * 0.92, y * 0.92, g);
         return [W[0] + u, W[1] + v];
-      };
+      },
+      holds = held?.hand === i;
+    if (holds) held.draw(M([0, -11]));
+    S.id = 300 + s * 25;
+    S.mask([...a.outer.slice(4), ...a.inner.slice(4).reverse()], 0.42);
+    S.line(a.outer, 3.8 * k, 0.42);
+    S.line(a.inner, 3.7 * k, 0.44);
+    if (holds) {
+      // a fist round it: the thumb on top, the fingers closed over the stems
+      const fist = through(FIST, 5).map(M);
+      S.mask(fist, 0.5);
+      S.line(fist, 3.4 * k, 0.5);
+      for (const x of [-3.4, 3.6]) S.line([M([x, -21]), M([x + 0.4, -12])], 2.4 * k, 0.52);
+      S.line(cuff(a, 10.2, 0), 3.2 * k, 0.52);
+      return;
+    }
     const o = b.open[i];
     // a mitten that opens into four fingers
     const palm: Pt[] = through(
