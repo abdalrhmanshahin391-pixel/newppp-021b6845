@@ -3,7 +3,7 @@
 // and Arabic. Nothing remote is contacted.
 // - it stands between the film and the first recording, and nothing spills sideways;
 // - the logo is the file the owner sent, byte for byte, whole, sharp, in its own proportions, alone
-//   on its white card, on the left of the words (above them on phones and upright tablets);
+//   on its white card, on the left of the words (above them on phones);
 // - «Thank you» is typed in, and said again in every language on one line, without moving the page;
 //   pressing a language says it;
 // - Emith comes with her flowers, moves, and keeps off the card;
@@ -264,7 +264,7 @@ async function checkSize(size, lang) {
     await page.screenshot({ path: resolve(out, `${engine}-${tag}-${name}.png`) });
     print(`${tag}-${name}`, await page.screenshot({ type: "jpeg", quality: 74 }));
   };
-  await place(page, size.width < 1024 ? 0.06 : 0.16);
+  await place(page, size.width < 768 ? 0.06 : 0.16);
   await page.waitForSelector(".uz-ct-emith[data-film]");
   await page.waitForSelector(".uz-ct-grid[data-shown]");
   // She has drawn herself and holds the flowers out, bowing, over the site's own «thank you».
@@ -288,7 +288,7 @@ async function checkSize(size, lang) {
   assert.ok(Math.abs(at.section.t - at.film.b) < 1, `${tag}: right under the film (${info})`);
   assert.ok(Math.abs(at.next.t - at.section.b) < 1, `${tag}: the recordings follow (${info})`);
   assert.ok(
-    size.width >= 1024 ? at.card.r + 32 <= at.words.l : at.card.b + 32 <= at.words.t,
+    size.width >= 768 ? at.card.r + 32 <= at.words.l : at.card.b + 32 <= at.words.t,
     `${tag}: the logo on the left, the words on the right; or over them (${info})`,
   );
   assert.ok(at.card.l >= 0 && at.words.r <= at.wide, `${tag}: all of it fits (${info})`);
@@ -337,7 +337,7 @@ async function checkSize(size, lang) {
   await place(page, 0.3);
   await page.waitForTimeout(700);
   await shot("4-under-the-film");
-  if (size.width < 1024) {
+  if (size.width < 768) {
     await page.evaluate(() => {
       const r = document.querySelector(".uz-ct-words").getBoundingClientRect();
       scrollTo({ top: scrollY + r.bottom + 40 - innerHeight, behavior: "instant" });

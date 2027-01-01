@@ -211,25 +211,18 @@
   transition-delay: 0.24s;
 }
 
-/* ---- Phones and upright tablets: the logo, then the words under it ------------------------------ */
+/* ---- Upright tablets: the same two sides, smaller ---------------------------------------------- */
 @media (width <= 1023px) {
   .uz-ct {
-    --ct-size: 104px;
+    --ct-size: 64px;
+    --ct-emith: 176px;
   }
-  /* The logo is over the words here: so is its ring. */
-  .uz-ct-field {
-    --ct-side: linear-gradient(#000 480px, rgb(0 0 0 / 0.22) 560px);
-  }
-  .uz-ct-grid {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 72px;
-    max-width: 680px;
-    padding: 96px 24px;
-  }
-  .uz-ct-card {
-    width: 340px;
+  .uz-ct-for {
+    font-size: 26px;
   }
 }
+
+/* ---- Phones: the logo, then the words under it --------------------------------------------------- */
 @media (width <= 767px) {
   .uz-ct {
     --ct-size: clamp(50px, 16.4vw, 84px);
@@ -243,6 +236,7 @@
     --ct-ends: linear-gradient(transparent, #000 48px, #000 calc(100% - 64px), transparent);
   }
   .uz-ct-grid {
+    grid-template-columns: minmax(0, 1fr);
     row-gap: 48px;
     padding: 64px 16px;
   }
