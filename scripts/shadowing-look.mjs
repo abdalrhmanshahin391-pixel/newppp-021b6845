@@ -164,13 +164,45 @@ const MORE = {
     ["مراجعة قبل الامتحان", [58], 0.25],
   ],
 };
-MORE.en = MORE.ar.map(([name, ...rest], n) => [
-  /[\u0600-\u06ff]/.test(name)
-    ? ["Travel", "Food", "Verbs with prepositions", "Shopping", "Weather", "University"][n % 6] +
-      ` ${Math.floor(n / 6) + 1}`
-    : name,
-  ...rest,
-]);
+const ENGLISH = [
+  "Anatomie und Physiologie für das zweite Semester",
+  "Travel and airport",
+  "Food and restaurants",
+  "Hören B2",
+  "Verbs with prepositions",
+  "Shopping",
+  "Weather",
+  "Familie und Freunde",
+  "University and lectures",
+  "Job interview",
+  "Redewendungen",
+  "Body and health",
+  "Time and appointments",
+  "Sport",
+  "News",
+  "Kapitel 1",
+  "Kapitel 2",
+  "Kapitel 3",
+  "Kapitel 4",
+  "Getting around",
+  "Renting a flat",
+  "Bank and post office",
+  "Feelings",
+  "Colours",
+  "Animals",
+  "Nature",
+  "Kitchen and tools",
+  "Clothes",
+  "Pflege: Übergabe und Dokumentation",
+  "Adjectives and opposites",
+  "Numbers",
+  "Asking questions",
+  "كلمات من الكتب",
+  "Sentences for calls",
+  "Lesson ten",
+  "Before the exam",
+];
+MORE.en = MORE.ar.map(([, ...rest], n) => [ENGLISH[n], ...rest]);
 const PARTS = { ar: "الجزء", en: "Part" };
 const rest = (ui) =>
   MORE[ui].flatMap(([name, parts], n) =>

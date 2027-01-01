@@ -24,7 +24,7 @@ jobs:
       - if: always()
         run: bunx eslint src/components/shadowing src/components/tips src/routes/study.index.tsx src/components/common
       - if: always()
-        run: bunx prettier --check src/components/shadowing src/components/common src/components/study src/routes/study.index.tsx scripts/check-shadowing.mjs scripts/shadowing-look.mjs
+        run: bunx prettier --check src/components/shadowing src/components/common src/components/study/flashcards-page.css src/routes/study.index.tsx scripts/check-shadowing.mjs scripts/shadowing-look.mjs
   look:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -32,8 +32,8 @@ jobs:
       fail-fast: false
       matrix:
         jobs:
-          - look-ipad-ar,look-upright-ar,twins-ipad
-          - look-phone-ar,look-laptop-en,twins-phone
+          - look-ipad-en,look-ipad-ar,twins-ipad
+          - look-phone-en,look-upright-en,twins-phone
           - board-ipad,board-phone,sets-ipad,sets-phone
           - samples-phone-ar,samples-ipad,listen-phone,listen-ipad,others,armenian-phone,kept-before,ipad-ar,phone-en
     steps:

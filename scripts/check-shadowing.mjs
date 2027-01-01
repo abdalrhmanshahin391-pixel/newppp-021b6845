@@ -104,7 +104,7 @@ const bundle = await build({
         b.onLoad({ filter: /.*/, namespace: "supabase" }, () => ({
           contents: `const row=t=>t==='rita_path_items'?{title:'W1',language:window.__stop.language}:t==='rita_path_words'?{words:window.__stop.words,sentences:[],exercises:['reverse'],version:'v1'}:null;
 const chain=t=>{const c=new Proxy({},{get:(_,k)=>k==='then'?undefined:k==='maybeSingle'?async()=>({data:row(t),error:null}):()=>c});return c};
-export const supabase={from:chain,auth:{getSession:async()=>({data:{session:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};export async function getLegacySupabase(){return supabase}`,
+export const supabase={from:chain,auth:{getSession:async()=>({data:{session:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};export async function getLegacySupabase(){return supabase}export async function getSupabase(){return supabase}export async function preloadSupabase(){return supabase}`,
         }));
       },
     },
@@ -1513,6 +1513,7 @@ const jobs = {
   "look-ipad-ar": () => look("ipad", "ar"),
   "look-ipad-en": () => look("ipad", "en"),
   "look-upright-ar": () => look("upright", "ar"),
+  "look-upright-en": () => look("upright", "en"),
   "look-phone-ar": () => look("phone", "ar"),
   "look-phone-en": () => look("phone", "en"),
   "look-laptop-ar": () => look("laptop", "ar"),
