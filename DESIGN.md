@@ -60,11 +60,34 @@ used as it is, and in English for every visitor; only the buttons follow the sit
   the film, add the new files under a new name and delete the old ones.
 - **Check:** `scripts/check-intro-video.mjs`.
 
+## Home: Cartesia's support (`CartesiaSupport`)
+
+Right under the introduction film (Jan 2027, the owner's request). One idea: a sentence in Uzywa's
+own voice crosses the page as a sound wave, and the logo stands in the sentence's pause.
+
+- **The wave is real:** «هاد معناها، وهيك بتنلفظ.» (`public/sounds/uzyra/meaning-1.mp3`), recorded
+  once with her call voice (Cartesia's Sonic). She is silent for half a second in the middle; each half
+  is 56 bars of its true loudness (`cartesia-wave.ts`). Ink on white, 3px round bars (2.5px on phones).
+- **The logo** is Cartesia's Startups lockup, the file from cartesia.ai/brand as it is: never redrawn,
+  recoloured, cropped, stacked or given an effect, on plain white, at least 32px from the wave. It only
+  fades in. Write the name «Cartesia», never «Cartesia AI».
+- **Words:** «Supported by» and the logo, then one line on what it means. It is support from their
+  startup program: never «partner», «investor» or anything that sounds as if they vouch for Uzywa.
+  Say the voice is Cartesia's only for live talk; the film, Repeat, Shadowing and the words' sounds
+  are other voices.
+- **Motion:** the first time it is seen the wave is spoken without sound at her own speed, each bar
+  standing up as the voice reaches it, and the logo comes in the pause. Then all is still. «Hear her
+  voice» plays the recording and the bars turn Uzywa's blue as they are heard; a second press stops it.
+- **Layout:** the wave runs from edge to edge with the logo between its halves; at 1023px and under the
+  halves stand above and below the logo. Left to right in Arabic too, as sound is.
+- **Reduced motion:** everything is there at once. Nothing is fetched before the button is pressed.
+- **Check:** `scripts/check-cartesia-support.mjs`.
+
 ## Home order and the real-look sections (Dec 2026)
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's introduction film (`IntroVideo`) → the owner's three screen recordings (`FeatureVideos`) →
+owner's introduction film (`IntroVideo`) → Cartesia's support (`CartesiaSupport`) → the owner's three screen recordings (`FeatureVideos`) →
 lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → Emith → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the

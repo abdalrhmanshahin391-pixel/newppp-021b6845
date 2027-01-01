@@ -9,9 +9,11 @@ on:
       - "src/components/books/library-*.css"
       - "public/book-covers/**"
       - "public/home/**"
+      - "public/sounds/uzyra/meaning-1.mp3"
       - "public/media/home/**"
       - "src/styles.css"
       - "scripts/check-home-page.mjs"
+      - "scripts/check-cartesia-support.mjs"
       - ".github/workflows/home-page-check.yml"
   workflow_dispatch:
 permissions:
@@ -41,11 +43,17 @@ jobs:
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-home-page.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-home-page.mjs
+      - name: Cartesia's support under the film, phone / iPad / computer, English and Arabic
+        run: |
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-cartesia-support.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-cartesia-support.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: home-page-preview
-          path: output/home-page/*.png
+          path: |
+            output/home-page/*.png
+            output/cartesia-support/*.png
           if-no-files-found: ignore
       - name: Production build
         run: bun run build

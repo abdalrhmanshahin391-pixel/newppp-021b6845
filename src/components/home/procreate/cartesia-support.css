@@ -1,0 +1,192 @@
+/*
+ * Cartesia Startups supports Uzywa (`CartesiaSupport`), right under the owner's film. A sentence in
+ * Uzywa's voice runs across the page as a sound wave and the logo stands in its pause. White, ink and
+ * greys; Uzywa's blue only while the voice is heard. The logo's own colours are never touched.
+ */
+.uz-ct {
+  --ct-ink: #121212;
+  --ct-muted: #5d5d62;
+  --ct-blue: #3c82f6;
+  --ct-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  padding: 104px 0 72px;
+  background: #fff;
+  color: var(--ct-ink);
+  font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+  text-align: center;
+  overflow-x: clip;
+}
+
+/* ---- The sentence, and the logo in its pause ------------------------------------------------ */
+/* A voice runs from left to right in every language, so the stage does too. */
+.uz-ct-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  direction: ltr;
+}
+.uz-ct-wave {
+  display: block;
+  width: 100%;
+  height: 208px;
+  overflow: visible;
+}
+.uz-ct-wave path {
+  fill: none;
+  stroke: var(--ct-ink);
+  stroke-width: 3px;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.uz-ct-wave .uz-ct-spoken {
+  stroke: var(--ct-blue);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+.uz-ct-stage[data-playing] .uz-ct-spoken {
+  opacity: 1;
+  transition: none;
+}
+.uz-ct .uz-ct-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  margin: 0;
+  padding: 0 clamp(48px, 5.4vw, 96px);
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 450;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+}
+.uz-ct[lang="ar"] .uz-ct-title {
+  letter-spacing: 0;
+}
+.uz-ct-logo {
+  display: block;
+  width: clamp(340px, 32vw, 480px);
+  max-width: none;
+  height: auto;
+}
+/* It comes in with the silence: a plain fade, nothing done to the logo itself. */
+.uz-ct-title > * {
+  opacity: 0;
+  transition: opacity 0.7s var(--ct-ease);
+}
+.uz-ct-stage[data-ready] .uz-ct-title > * {
+  opacity: 1;
+}
+
+/* ---- What it means, and her voice ----------------------------------------------------------- */
+.uz-ct-words {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 720px;
+  margin: 44px auto 0;
+  padding: 0 24px;
+}
+.uz-ct-lead {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 450;
+  line-height: 1.24;
+  letter-spacing: -0.45px;
+  text-wrap: balance;
+}
+.uz-ct[lang="ar"] .uz-ct-lead {
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.uz-ct-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 176px;
+  min-height: 48px;
+  margin-top: 28px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--ct-ink);
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.uz-ct-play:active {
+  transform: scale(0.97);
+}
+.uz-ct-play:focus-visible {
+  outline: 2px solid var(--ct-ink);
+  outline-offset: 3px;
+}
+.uz-ct-note {
+  margin: 16px 0 0;
+  color: var(--ct-muted);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.uz-ct-note span {
+  color: var(--ct-ink);
+}
+
+/* ---- Phones and upright tablets: the sentence's halves above and below the logo ------------- */
+@media (width <= 1023px) {
+  .uz-ct {
+    padding: 72px 0 56px;
+  }
+  .uz-ct-stage {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 44px;
+  }
+  .uz-ct-wave {
+    height: 148px;
+  }
+  .uz-ct .uz-ct-title {
+    padding: 0 24px;
+  }
+  .uz-ct-logo {
+    width: min(440px, 100%);
+  }
+}
+@media (width <= 767px) {
+  .uz-ct {
+    padding: 48px 0 32px;
+  }
+  .uz-ct-stage {
+    row-gap: 36px;
+  }
+  .uz-ct-wave {
+    height: 104px;
+  }
+  .uz-ct-wave path {
+    stroke-width: 2.5px;
+  }
+  .uz-ct .uz-ct-title {
+    gap: 18px;
+    font-size: 19px;
+  }
+  .uz-ct-logo {
+    width: min(310px, 100%);
+  }
+  .uz-ct-words {
+    margin-top: 36px;
+  }
+  .uz-ct-lead {
+    font-size: 24px;
+    letter-spacing: -0.25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-ct-title > *,
+  .uz-ct-wave .uz-ct-spoken,
+  .uz-ct-play {
+    transition: none;
+  }
+}
