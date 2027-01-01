@@ -19,8 +19,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  # Japanese and Korean take hours on most of the machines: one waits for the other.
-  group: shadowing-voice-${{ inputs.langs == 'ja' && 'ko' || inputs.langs }}
+  # Japanese and Korean take hours on most of the machines: start one after the other.
+  group: shadowing-voice-${{ inputs.langs }}
   cancel-in-progress: ${{ inputs.langs != 'ja' && inputs.langs != 'ko' }}
 env:
   PARTS: 16
