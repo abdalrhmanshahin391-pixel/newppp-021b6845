@@ -1312,7 +1312,7 @@ html.sh-open body {
 @keyframes sh-hear {
   to {
     opacity: 0;
-    transform: scale(1.5);
+    transform: scale(1.28);
   }
 }
 @media (hover: hover) {
