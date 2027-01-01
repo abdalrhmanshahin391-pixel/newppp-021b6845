@@ -58,6 +58,13 @@ const EN = {
   mismatch: "That email and password don't match.",
   wrong: "Something went wrong. Please try again.",
   orEmail: "or with email",
+  // the robot check
+  robotAsk: "Tap the box to show you're not a robot.",
+  robotFailed:
+    "We couldn't check that you're not a robot. Turn off any ad blocker or VPN, then try again.",
+  robotOrGoogle: "Or continue with Google.",
+  robotFailedTitle: "We couldn't check that you're not a robot",
+  robotFailedHint: "Turn off any ad blocker or VPN, then try again.",
   googleOpening: "Opening Google…",
   googleCancelled: "Google sign-in was cancelled. You can try again whenever you like.",
   googlePopup:
@@ -190,6 +197,11 @@ const AR: AuthCopy = {
   mismatch: "الإيميل وكلمة السر ما بيتطابقوا.",
   wrong: "صار خطأ. جرّب مرة ثانية.",
   orEmail: "أو بالإيميل",
+  robotAsk: "اضغط على المربع لنتأكد إنك مش روبوت.",
+  robotFailed: "ما قدرنا نتأكد إنك مش روبوت. وقّف مانع الإعلانات أو الـ VPN، وجرّب مرة ثانية.",
+  robotOrGoogle: "أو كمّل بحساب Google.",
+  robotFailedTitle: "ما قدرنا نتأكد إنك مش روبوت",
+  robotFailedHint: "وقّف مانع الإعلانات أو الـ VPN، وجرّب مرة ثانية.",
   googleOpening: "عم نفتح Google…",
   googleCancelled: "انلغى الدخول بحساب Google. فيك تجرّب مرة ثانية وقت ما بدك.",
   googlePopup: "المتصفح منع نافذة Google. اسمح بالنوافذ المنبثقة لهالموقع وجرّب مرة ثانية.",

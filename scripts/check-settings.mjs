@@ -52,7 +52,7 @@ const bundle = await build({
         b.onResolve(
           {
             filter:
-              /(^@tanstack\/react-start$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]legacy-client$|\.functions$)/,
+              /(^@tanstack\/react-start$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]robot-check-key$|[\\/]legacy-client$|\.functions$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
@@ -63,6 +63,9 @@ const bundle = await build({
             return {
               contents: `export function useAuth(){const q=window.qaData;return {user:q.signedOut?null:q.user,profile:q.signedOut?null:q.profile,loading:false,isRealAdmin:false,isGolden:false,isCommittee:false}};export const refreshAuthProfile=async()=>{};`,
             };
+          // Any key will do: the page that needs one brings its own stand-in for Cloudflare.
+          if (path.endsWith("robot-check-key"))
+            return { contents: "export const ROBOT_CHECK_SITE_KEY='settings-key';" };
           if (path.endsWith("useSiteSettings"))
             return { contents: "export const useSiteSettings=()=>({offers_page_enabled:true});" };
           if (path.endsWith("SiteHeader"))
@@ -77,7 +80,7 @@ const bundle = await build({
             };
           if (path.endsWith("legacy-client"))
             return {
-              contents: `export const supabase={from(){let field,value,payload;const chain={select(){return chain},eq(f,v){field=f;value=v;return chain},neq(){return chain},maybeSingle:async()=>({data:field==='username'&&value==='taken'?{id:'someone-else'}:null,error:null}),upsert:async data=>{if(window.qaData.saveFailed)return {error:{message:'offline failure'}};window.qaData.profile={...window.qaData.profile,...data};return {error:null}},update(data){payload=data;return chain},single:async()=>{window.qaData.profile={...window.qaData.profile,...payload};return {data:{id:window.qaData.user.id},error:null}}};return chain},auth:{resetPasswordForEmail:async(email,options)=>{(window.qaData.resetCalls||(window.qaData.resetCalls=[])).push({email,redirectTo:options&&options.redirectTo});return {error:null}},updateUser:async data=>{window.qaData.authCalls++;return data.current_password==='wrong'?{error:{message:'current password incorrect'}}:{error:null}}}};`,
+              contents: `export const supabase={from(){let field,value,payload;const chain={select(){return chain},eq(f,v){field=f;value=v;return chain},neq(){return chain},maybeSingle:async()=>({data:field==='username'&&value==='taken'?{id:'someone-else'}:null,error:null}),upsert:async data=>{if(window.qaData.saveFailed)return {error:{message:'offline failure'}};window.qaData.profile={...window.qaData.profile,...data};return {error:null}},update(data){payload=data;return chain},single:async()=>{window.qaData.profile={...window.qaData.profile,...payload};return {data:{id:window.qaData.user.id},error:null}}};return chain},auth:{resetPasswordForEmail:async(email,options)=>{(window.qaData.resetCalls||(window.qaData.resetCalls=[])).push({email,redirectTo:options&&options.redirectTo,captchaToken:options&&options.captchaToken});return {error:null}},updateUser:async data=>{window.qaData.authCalls++;return data.current_password==='wrong'?{error:{message:'current password incorrect'}}:{error:null}}}};`,
             };
           const names = [
             "myPlanUsage",
@@ -342,6 +345,14 @@ try {
   await page.getByRole("button", { name: "Change password", exact: true }).click();
   await page.getByRole("status").filter({ hasText: "Your password has been changed." }).waitFor();
   assert.equal(await page.locator("#settings-new-password").inputValue(), "");
+  // The robot check loads only when a reset link is asked for, and its token goes with the request.
+  await page.route("https://challenges.cloudflare.com/**", (route) =>
+    route.fulfill({
+      contentType: "text/javascript",
+      body: "window.turnstile={render:(box,o)=>(setTimeout(()=>o.callback('settings-token'),60),'w'),reset(){},remove(){}}",
+    }),
+  );
+  assert.equal(await page.evaluate(() => "turnstile" in window), false);
   // Forgot your password? emails the account's own reset link and stays on Settings.
   await page.getByRole("button", { name: "Forgot your password?", exact: true }).click();
   await page.getByRole("status").filter({ hasText: "We sent a reset link to" }).waitFor();
@@ -350,6 +361,7 @@ try {
   assert.equal(resets.length, 1);
   assert.equal(resets[0].email, "laith@example.com");
   assert.match(resets[0].redirectTo, /\/reset-password$/);
+  assert.equal(resets[0].captchaToken, "settings-token");
   await screenshot(page, "en-1280-reset-sent");
   await section(page, "billing");
   await page.evaluate(() => {

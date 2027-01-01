@@ -1,0 +1,18 @@
+/* The robot check. Quiet: out of the flow, so the form keeps its exact shape. Cloudflare's box
+   takes its place in the form only when it has something to show. */
+.robot-check {
+  position: relative;
+}
+.robot-check:not([data-open]) {
+  position: absolute;
+  inset-inline: 0;
+}
+.robot-check[data-open] {
+  display: grid;
+  gap: 10px;
+}
+.robot-check-ask {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}

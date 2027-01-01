@@ -24,6 +24,8 @@ import {
   type GoogleProblem,
 } from "@/components/auth/google-sign-in";
 import { useAuthCopy, type AuthCopy } from "@/components/auth/auth-copy";
+import { RobotCheck, type RobotCheckHandle } from "@/components/auth/RobotCheck";
+import { isRobotCheckError } from "@/lib/robot-check";
 
 import { closeAuth, setAuthMode } from "@/lib/auth-dialog";
 import { notifyActualSignIn } from "@/lib/actual-signin";
@@ -254,7 +256,8 @@ function useGoogleSignIn(next: string | undefined, onProblem: (message: string) 
 
 export function SignInPanel({ next }: { next?: string }) {
   const router = useRouter();
-  const { t } = useAuthCopy();
+  const { t, ar } = useAuthCopy();
+  const robot = useRef<RobotCheckHandle>(null);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [remember, setRemember] = useState(true);
@@ -287,18 +290,23 @@ export function SignInPanel({ next }: { next?: string }) {
     }
     setLoading(true);
     try {
-      const { error: signInError } = await supabase.auth.signInWithPassword({
-        email: email.trim().toLowerCase(),
-        password,
-      });
+      const { error: signInError } = await robot.current!.run((captchaToken) =>
+        supabase.auth.signInWithPassword({
+          email: email.trim().toLowerCase(),
+          password,
+          options: { captchaToken },
+        }),
+      );
       if (signInError) {
         const msg = (signInError.message ?? "").toLowerCase();
         setError(
-          msg.includes("fetch") || msg.includes("network")
-            ? t.offline
-            : msg.includes("confirm") || msg.includes("verif")
-              ? t.unverified
-              : t.mismatch,
+          isRobotCheckError(signInError)
+            ? `${t.robotFailed} ${t.robotOrGoogle}`
+            : msg.includes("fetch") || msg.includes("network")
+              ? t.offline
+              : msg.includes("confirm") || msg.includes("verif")
+                ? t.unverified
+                : t.mismatch,
         );
         setLoading(false);
         return;
@@ -413,6 +421,7 @@ export function SignInPanel({ next }: { next?: string }) {
             </div>
           </div>
         </Card>
+        <RobotCheck ref={robot} action="signin" ask={t.robotAsk} language={ar ? "ar" : "en"} />
         <button
           type="submit"
           disabled={loading || google.busy}
@@ -484,7 +493,9 @@ function usernameIdeas(base: string) {
 
 export function SignUpPanel({ next }: { next?: string }) {
   const checkIdentity = useServerFn(checkIdentityAvailability);
-  const { t } = useAuthCopy();
+  const { t, ar } = useAuthCopy();
+  // The last step has one robot check, and the "check your email" card has its own.
+  const robot = useRef<RobotCheckHandle>(null);
   const schema = useMemo(() => makeSignupSchema(t), [t]);
   const [form, setForm] = useState<SignupForm>({
     full_name: "",
@@ -607,18 +618,23 @@ export function SignUpPanel({ next }: { next?: string }) {
 
     setLoading(true);
     try {
-      const { error: signUpError } = await supabase.auth.signUp({
-        email: data.email,
-        password: data.password,
-        options: {
-          emailRedirectTo: `${window.location.origin}/`,
-          data: { full_name: data.full_name, username: data.username, phone: data.phone },
-        },
-      });
+      const { error: signUpError } = await robot.current!.run((captchaToken) =>
+        supabase.auth.signUp({
+          email: data.email,
+          password: data.password,
+          options: {
+            emailRedirectTo: `${window.location.origin}/`,
+            data: { full_name: data.full_name, username: data.username, phone: data.phone },
+            captchaToken,
+          },
+        }),
+      );
       setLoading(false);
       if (signUpError) {
         const msg = signUpError.message.toLowerCase();
-        if (msg.includes("registered") || msg.includes("exists")) {
+        if (isRobotCheckError(signUpError)) {
+          setProblem({ title: t.robotFailedTitle, hint: t.robotFailedHint });
+        } else if (msg.includes("registered") || msg.includes("exists")) {
           goTo(1);
           setProblem({ title: t.emailTaken, hint: t.emailTakenHint, action: "signin" });
         } else if (msg.includes("password")) {
@@ -650,12 +666,15 @@ export function SignUpPanel({ next }: { next?: string }) {
       setError(null);
       setLoading(true);
       try {
-        const { error: resendError } = await supabase.auth.resend({
-          type: "signup",
-          email: verificationEmail,
-          options: { emailRedirectTo: `${window.location.origin}/` },
-        });
-        if (resendError) setError(resendError.message);
+        const { error: resendError } = await robot.current!.run((captchaToken) =>
+          supabase.auth.resend({
+            type: "signup",
+            email: verificationEmail,
+            options: { emailRedirectTo: `${window.location.origin}/`, captchaToken },
+          }),
+        );
+        if (resendError)
+          setError(isRobotCheckError(resendError) ? t.robotFailed : resendError.message);
       } catch {
         setError(t.wrong);
       } finally {
@@ -679,6 +698,13 @@ export function SignUpPanel({ next }: { next?: string }) {
           >
             {t.backToSignin}
           </button>
+          <RobotCheck
+            ref={robot}
+            action="resend"
+            ask={t.robotAsk}
+            language={ar ? "ar" : "en"}
+            lazy
+          />
           <button
             type="button"
             onClick={resendVerification}
@@ -831,6 +857,10 @@ export function SignUpPanel({ next }: { next?: string }) {
           </Card>
         </div>
 
+        {last && (
+          <RobotCheck ref={robot} action="signup" ask={t.robotAsk} language={ar ? "ar" : "en"} />
+        )}
+
         <div className="ua-bar">
           {step > 0 && (
             <button type="button" onClick={() => goTo(step - 1)} className="ua-btn ua-btn--ghost">
@@ -863,7 +893,8 @@ export function SignUpPanel({ next }: { next?: string }) {
 /* ── forgot password ────────────────────────────────────────────────────── */
 
 export function ForgotPanel() {
-  const { t } = useAuthCopy();
+  const { t, ar } = useAuthCopy();
+  const robot = useRef<RobotCheckHandle>(null);
   const [email, setEmail] = useState("");
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -882,13 +913,20 @@ export function ForgotPanel() {
     }
     setLoading(true);
     try {
-      const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), {
-        redirectTo: `${window.location.origin}/reset-password`,
-      });
+      const { error: err } = await robot.current!.run((captchaToken) =>
+        supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), {
+          redirectTo: `${window.location.origin}/reset-password`,
+          captchaToken,
+        }),
+      );
       if (err) {
         const message = (err.message ?? "").toLowerCase();
         setError(
-          message.includes("fetch") || message.includes("network") ? t.resetOffline : err.message,
+          isRobotCheckError(err)
+            ? t.robotFailed
+            : message.includes("fetch") || message.includes("network")
+              ? t.resetOffline
+              : err.message,
         );
         return;
       }
@@ -938,6 +976,7 @@ export function ForgotPanel() {
           placeholder="you@example.com"
         />
       </Card>
+      <RobotCheck ref={robot} action="reset" ask={t.robotAsk} language={ar ? "ar" : "en"} />
       <button
         type="submit"
         disabled={loading}
