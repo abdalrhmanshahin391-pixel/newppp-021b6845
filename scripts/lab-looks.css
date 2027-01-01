@@ -1,8 +1,5 @@
-/* look B: no boxes, the foreign words in blue */
-[data-look="b"] .uz-rc [data-reply-text] :is(button, bdi).rounded-md { background: none; padding: 0; margin-inline: 0; color: #1d5fd6; font-size: 1em; font-weight: 500; vertical-align: 0; }
-[data-look="b"] .uz-rc [data-reply-text] button.rounded-md svg { display: none; }
-[data-look="b"] .uz-rc .cx-example { color: #1d5fd6; }
-/* look C: no boxes, the foreign words heavier in ink */
-[data-look="c"] .uz-rc [data-reply-text] :is(button, bdi).rounded-md { background: none; padding: 0; margin-inline: 0; color: #121212; font-size: 1em; font-weight: 650; vertical-align: 0; }
-[data-look="c"] .uz-rc [data-reply-text] button.rounded-md svg { display: none; }
-[data-look="c"] .uz-rc .cx-example { font-weight: 650; }
+/* look a: the grey tags as they were */
+[data-look="a"] .uz-rc { --cx-foreign: #1f1f1f; }
+[data-look="a"] .uz-rc [data-reply-text] :is(button, bdi).rounded-md { margin-inline: 1px; padding: 0 6px; border-radius: 6px; background: #ececea; color: #1f1f1f; font-size: 0.9em; font-weight: 600; line-height: 1.55; vertical-align: 1px; }
+[data-look="a"] .uz-rc [data-reply-text] button.rounded-md svg { display: inline; color: #8a8a87; }
+[data-look="a"] .uz-rc .uz-rc-you :is(button, bdi).rounded-md { padding: 0 6px; background: rgb(255 255 255 / 0.15); color: #fff; font-size: .9em; }
