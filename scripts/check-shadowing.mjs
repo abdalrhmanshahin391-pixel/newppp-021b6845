@@ -425,13 +425,10 @@ function seed({ board, stops, options }) {
         const text = typeof window.__heard === "function" ? window.__heard() : window.__heard;
         const words = text.split(" ").filter(Boolean);
         words.forEach((_, i) =>
-          setTimeout(
-            () => {
-              if (!this.over)
-                this.onresult?.({ results: [[{ transcript: words.slice(0, i + 1).join(" ") }]] });
-            },
-            (window.__wordMs ?? 40) * i,
-          ),
+          setTimeout(() => {
+            if (!this.over)
+              this.onresult?.({ results: [[{ transcript: words.slice(0, i + 1).join(" ") }]] });
+          }, 40 * i),
         );
       }, 120);
     }
@@ -462,12 +459,7 @@ const only = process.env.ONLY?.split(",");
 let current = "";
 async function open(path, [width, height], options = {}) {
   const job = current;
-  const context = await browser.newContext({
-    viewport: { width, height },
-    ...(options.film
-      ? { recordVideo: { dir: resolve(out, "film"), size: { width, height } } }
-      : {}),
-  });
+  const context = await browser.newContext({ viewport: { width, height } });
   const page = await context.newPage();
   page.job = job;
   const errors = [];
@@ -1403,51 +1395,7 @@ async function look(size, ui) {
   await close();
 }
 
-/** TEMPORARY: a film of the way through, for the owner. */
-async function film() {
-  const board = lookBoard("ar");
-  const now = Date.now();
-  const today = Math.floor((now - new Date().getTimezoneOffset() * 60_000) / 86_400_000);
-  const { page, close } = await open("/shadowing?ui=ar", SIZES.ipad, {
-    board,
-    film: true,
-    progress: lookProgress(board, today, now),
-  });
-  await page.locator(".sh-page").first().waitFor();
-  await page.waitForTimeout(1800);
-  await page.locator(".sh-strip > li").nth(3).locator("button").click();
-  await page.waitForTimeout(1400);
-  await page.locator(".sh-strip > li").nth(2).locator("button").click();
-  await page.waitForTimeout(1400);
-  await page.evaluate(() => scrollTo({ top: 640, behavior: "smooth" }));
-  await page.waitForTimeout(1500);
-  await page.locator(".sh-subjects li button").nth(2).click();
-  await page.waitForTimeout(2200);
-  await page.evaluate(() => {
-    window.__wordMs = 330;
-    let slipped = false;
-    window.__heard = () => {
-      const text = document.querySelector(".sh-line").getAttribute("aria-label");
-      if (!/Lina/.test(text) || slipped) return text;
-      slipped = true;
-      return "ich heiße nina";
-    };
-  });
-  await page.locator(".is-speak").click();
-  await until(page, "judged");
-  await page.waitForTimeout(1900);
-  await press(page, "جرّب", "Try again").click();
-  await page.locator(".sh-end").waitFor({ timeout: 60000 });
-  await page.waitForTimeout(3000);
-  await page.locator(".sh-end button").last().click();
-  await page.waitForTimeout(1500);
-  await page.locator(".is-listen").click();
-  await page.waitForTimeout(6500);
-  await close();
-}
-
 const jobs = {
-  film,
   "look-ipad-ar": () => look("ipad", "ar"),
   "look-ipad-en": () => look("ipad", "en"),
   "look-upright-ar": () => look("upright", "ar"),

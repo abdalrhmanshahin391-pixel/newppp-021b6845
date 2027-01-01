@@ -1,4 +1,0 @@
-look-ipad-ar,look-ipad-en,look-upright-ar,listen-ipad
-look-phone-ar,look-phone-en,listen-phone,sets-phone
-look-laptop-ar,look-laptop-en,board-laptop,samples-phone-ar
-film
