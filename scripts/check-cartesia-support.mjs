@@ -272,7 +272,13 @@ async function checkSize(size, lang) {
   await place(page, size.width < 768 ? 0.06 : 0.16);
   await page.waitForSelector(".uz-ct-emith[data-film]");
   await page.waitForSelector(".uz-ct-grid[data-shown]");
+  // On a small phone the words start under the screen: they are typed when they are reached.
+  await page.locator(".uz-ct-for").evaluate((el) => {
+    const { bottom } = el.getBoundingClientRect();
+    if (bottom > innerHeight) scrollBy({ top: bottom - innerHeight + 24, behavior: "instant" });
+  });
   await typed(page);
+  await place(page, size.width < 768 ? 0.06 : 0.16);
   // She has drawn herself and holds the flowers out, bowing.
   await page.waitForTimeout(3000);
   const at = await layout(page);
