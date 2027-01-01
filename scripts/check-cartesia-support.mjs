@@ -269,10 +269,11 @@ async function checkSize(size, lang) {
   await page.waitForSelector(".uz-ct-grid[data-shown]");
   // She has drawn herself and holds the flowers out, bowing, over the site's own «thank you».
   await page.waitForTimeout(2700);
+  // Pressed in place: a real press scrolls a small phone down to the languages, and she rests there.
   await page
     .locator(".uz-ct-langs button")
     .nth(lang === "ar" ? LANGS - 1 : 0)
-    .click();
+    .evaluate((button) => button.click());
   await page.mouse.move(0, 0);
   await page.waitForTimeout(1400);
   const at = await layout(page);
