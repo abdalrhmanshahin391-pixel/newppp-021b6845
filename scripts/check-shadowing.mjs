@@ -796,6 +796,24 @@ async function listen(size, ui) {
   assert.ok((await page.locator(".sh-queue li").count()) < 40, "the list draws what is seen");
   const before = await settled();
   await shot(page, `${name}-player`);
+  // While the lines move on, none lies on another.
+  const piled = await page.evaluate(async () => {
+    const end = performance.now() + 4000;
+    let worst = 0;
+    while (
+      performance.now() < end &&
+      Number(document.querySelector(".sh-count").textContent.split("/")[0]) < 3
+    ) {
+      const lines = [...document.querySelectorAll(".sh-queue li")].map((li) =>
+        li.getBoundingClientRect(),
+      );
+      lines.sort((a, b) => a.top - b.top);
+      lines.forEach((one, n) => n && (worst = Math.max(worst, lines[n - 1].bottom - one.top)));
+      await new Promise(requestAnimationFrame);
+    }
+    return worst;
+  });
+  assert.ok(piled <= 2, `a line lies ${piled}px on another`);
   await reach(3); // by itself
   assert.ok(Math.abs((await settled()) - before) <= 2, "the line being said stays in its place");
   const sounded = await page.evaluate(

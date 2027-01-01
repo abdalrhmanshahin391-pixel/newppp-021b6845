@@ -1483,7 +1483,6 @@ html.sh-open body {
   height: auto;
   min-height: var(--row);
   padding-block: 10px 22px;
-  transition: transform 360ms var(--sh-ease);
 }
 .sh-queue button {
   flex: 1;
@@ -1633,7 +1632,6 @@ html.sh-open body {
   .sh-track span,
   .sh-pill,
   .sh .sh-go,
-  .sh-queue li,
   .sh-controls button {
     transition: none;
   }

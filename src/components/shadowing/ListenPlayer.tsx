@@ -530,14 +530,19 @@ function Queue({
     size.observe(line);
     return () => size.disconnect();
   }, [at, queue]);
-  // The line being said comes to its place, unless the learner is looking around.
-  const begun = useRef(false);
+  // The line being said comes to its place, unless the learner is looking around. When the one
+  // before it gets small again, the rest stays where it was: nothing jumps and no line lies on another.
+  const before = useRef(-1);
+  const was = useRef(tall);
+  was.current = tall;
   useLayoutEffect(() => {
     const node = box.current;
+    const last = before.current;
+    before.current = at;
     if (!node || performance.now() - touched.current < HANDS_OFF_MS) return;
     const top = at * ROW;
-    const near = begun.current && Math.abs(top - node.scrollTop) < ROW * 4;
-    begun.current = true;
+    const near = last >= 0 && Math.abs(top - node.scrollTop) < ROW * 4;
+    if (near && at === last + 1) node.scrollTop -= was.current - ROW;
     node.scrollTo({ top, behavior: near ? "smooth" : "auto" });
   }, [at, view.height]);
 
