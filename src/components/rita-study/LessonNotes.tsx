@@ -115,7 +115,7 @@ export function LessonNotes({
                 return (
                   <div key={line.id} className="uz-rc-you uz-msg-in">
                     {request && <span className="uz-rc-tag">{request[1]}</span>}
-                    <ChatText text={request ? request[2]! : line.text} />
+                    <ChatText text={request ? request[2]! : line.text} inline />
                   </div>
                 );
               }

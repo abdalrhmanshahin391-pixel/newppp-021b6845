@@ -158,7 +158,7 @@ function YouBubble({
   const request = REQUEST_LINE.exec(text);
   const shown = request ? request[2]! : text;
   const reveal = useLearnerReveal(shown, live);
-  const words = <ChatText text={shown} reveal={reveal} />;
+  const words = <ChatText text={shown} reveal={reveal} inline />;
   const body = (
     <>
       {request && <span className="uz-rc-tag">{request[1]}</span>}
@@ -2661,7 +2661,7 @@ export function RitaRealtimeV3({
                 ),
               )}
               {!freeTalk && live.line && (
-                <ChatText text={live.line} className="uz-rc-you is-live" />
+                <ChatText text={live.line} className="uz-rc-you is-live" inline />
               )}
               {study?.children}
               {error && (
@@ -3192,6 +3192,7 @@ export function RitaRealtimeV3({
                   <ChatText
                     key={message.id}
                     text={message.text}
+                    inline
                     className="ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-[var(--pp-accent-soft)] px-4 py-2 text-[17px] leading-8"
                   />
                 ) : (
@@ -3220,6 +3221,7 @@ export function RitaRealtimeV3({
               ) && (
                 <ChatText
                   text={caption}
+                  inline
                   className="ml-auto w-fit max-w-[80%] px-2 text-[15px] leading-6 text-[var(--pp-muted)]"
                 />
               )}
