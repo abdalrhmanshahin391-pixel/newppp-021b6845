@@ -80,7 +80,9 @@ wave with a button to hear Uzywa's voice, was turned down by the owner: they wan
   for support: never «partner» or «investor».
 - **Emith** (`emith-film/thanks.ts`) stands on the words, whole, 236px tall (196px on upright tablets,
   168px on phones), with a bouquet. A 10-second round: she holds the flowers out to her left, bows with a
-  hand on her heart while two small hearts rise, smells them, hops and waves. She is fetched when the
+  hand on her heart while two small hearts rise, smells them beside her cheek, hops and waves. Her arms
+  move by their bones (shoulder, elbow, wrist), so an elbow never folds backwards, and the flowers never
+  cover her face (the owner turned down a version where they did). She is fetched when the
   section is near, draws herself in over 1.4s, plays 30 pictures a second at most and stops off the
   screen. Hidden from screen readers.
 - **Under 768px** the card stands over the words.

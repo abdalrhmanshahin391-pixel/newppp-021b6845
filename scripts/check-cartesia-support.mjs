@@ -195,8 +195,8 @@ const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright"),
   engine = process.env.BROWSER || "chromium";
 const browser = await pw[engine].launch({ headless: true });
 const errors = [];
-const print = (name, jpg) => {
-  if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
+const print = (name, jpg, from = "chromium") => {
+  if (!process.env.PRINT_PREVIEW || engine !== from) return;
   console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
 };
 /** Puts the section's top `share` of the way down the screen. */
@@ -337,6 +337,33 @@ async function checkSize(size, lang) {
   console.log(`ok ${tag}`);
 }
 
+/** Emith's whole round, enlarged, a picture every 0.4s: for looking at her arms and the flowers. */
+async function wholeRound(size) {
+  const { context, page } = await open(size, "en", { deviceScaleFactor: 3 });
+  await place(page, size.width < 768 ? 0.06 : 0.16);
+  await page.waitForSelector(".uz-ct-emith[data-film]");
+  const emith = page.locator(".uz-ct-emith");
+  await emith.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "instant" }));
+  await page.waitForTimeout(1500);
+  const pictures = new Set(),
+    start = Date.now();
+  for (let n = 0; n < 26; n++) {
+    await page.waitForTimeout(Math.max(0, start + n * 400 - Date.now()));
+    const at = ((Date.now() - start) / 1000).toFixed(2);
+    pictures.add(await emith.locator("g").innerHTML());
+    const name = `${size.name}-round-${String(n).padStart(2, "0")}-${at}s`;
+    const jpg = await emith.screenshot({
+      path: resolve(out, `${engine}-${name}.jpg`),
+      type: "jpeg",
+      quality: 70,
+    });
+    print(name, jpg, "webkit");
+  }
+  assert.ok(pictures.size > 20, `${size.name}: she moves through her whole round`);
+  await context.close();
+  console.log(`ok ${size.name}: her whole round`);
+}
+
 try {
   const jobs = SIZES.flatMap((size) => ["en", "ar"].map((lang) => [size, lang]));
   // Three at a time: quick, and the timings stay true.
@@ -344,6 +371,7 @@ try {
     for (let job = jobs.shift(); job; job = jobs.shift()) await checkSize(...job);
   };
   await Promise.all([worker(), worker(), worker()]);
+  for (const size of [SIZES[3], SIZES[0]]) await wholeRound(size);
 
   const { context, page } = await open(SIZES[4], "en", { reducedMotion: "reduce" });
   await place(page, 0.16);

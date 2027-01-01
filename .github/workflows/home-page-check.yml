@@ -47,7 +47,7 @@ jobs:
       - name: The thank-you to Cartesia under the film, phone / iPad / computer, English and Arabic
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-cartesia-support.mjs
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-cartesia-support.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit PRINT_PREVIEW=1 node scripts/check-cartesia-support.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -55,6 +55,7 @@ jobs:
           path: |
             output/home-page/*.png
             output/cartesia-support/*.png
+            output/cartesia-support/*.jpg
           if-no-files-found: ignore
       - name: Production build
         run: bun run build
