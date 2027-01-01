@@ -184,6 +184,16 @@ function renderSegment(
         {segment.value}
       </bdi>
     );
+  if (segment.kind === "foreign" && (segment.lead || segment.tail)) {
+    const { lead, tail, ...phrase } = segment;
+    return (
+      <span key={index} className="cx-keep">
+        {lead}
+        {renderSegment(phrase, 0, own, onPhrase)}
+        {tail}
+      </span>
+    );
+  }
   if (segment.kind === "foreign")
     return onPhrase ? (
       <button
@@ -277,7 +287,13 @@ function RevealedText({
     }
     const segment: ChatSegment =
       token.kind === "foreign"
-        ? { kind: "foreign", value: token.value, strong: token.strong }
+        ? {
+            kind: "foreign",
+            value: token.value,
+            strong: token.strong,
+            lead: token.lead,
+            tail: token.tail,
+          }
         : { kind: token.kind === "phrase" ? "bold" : token.kind, value: token.value };
     paragraph.pieces.push(
       <span key={index} className={fresh ? "cx-rv-in" : undefined}>

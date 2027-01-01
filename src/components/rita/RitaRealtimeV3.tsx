@@ -2444,7 +2444,7 @@ export function RitaRealtimeV3({
         onChange={(event) => setDraft(event.target.value)}
         placeholder={lt("اكتب ليوزيوا…", "Write to Uzywa…")}
         aria-label={lt("اكتب ليوزيوا", "Write to Uzywa")}
-        dir="auto"
+        dir={draft ? "auto" : lt("rtl", "ltr")}
         className="uz-rc-input"
       />
     );

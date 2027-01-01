@@ -223,12 +223,12 @@ test("an example on its own line comes in word by word; a phrase in the sentence
     [
       ["text", "قول"],
       ["foreign", "Good morning"],
-      ["text", "."],
       ["text", "مثال:"],
       ...["Hello,", "I'm", "Ahmed.", "Nice", "to", "meet", "you."].map((w) => ["example", w]),
     ],
   );
-  assert.equal(heardTokenCount(tokens, speechWords("قول Good morning. مثال: Hello, I'm")), 6);
+  assert.equal(tokens[1].tail, ".", "the full stop comes with the phrase");
+  assert.equal(heardTokenCount(tokens, speechWords("قول Good morning. مثال: Hello, I'm")), 5);
   // The learner's own words never leave their sentence.
   assert.ok(revealTokens(text, true).every((t) => t.kind !== "example"));
 });

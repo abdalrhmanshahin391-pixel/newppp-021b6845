@@ -149,7 +149,11 @@ test("pieces of one Japanese line join without a space, other lines with one", (
 const pieces = (text: string) =>
   layoutMessage(text).paragraphs.map((paragraph) =>
     paragraph.segments.map((segment) =>
-      segment.kind === "foreign" ? (segment.line ? "line:" : "in:") + segment.value : segment.value,
+      segment.kind === "foreign"
+        ? // «|»: the sentence's own marks that stay beside the phrase.
+          (segment.line ? "line:" : "in:") +
+          [segment.lead, segment.value, segment.tail].filter(Boolean).join("|")
+        : segment.value,
     ),
   );
 
@@ -162,16 +166,16 @@ test("the owner's line (Jan 1 2027) reads right to left, phrases whole, the exam
       "قُل ",
       "in:Hello",
       " أو ",
-      "in:Hi",
-      "، بعدين اسأل ",
-      "in:What's your name",
-      "؟، رد ",
+      "in:Hi|،",
+      " بعدين اسأل ",
+      "in:What's your name|؟،",
+      " رد ",
       "in:My name is …",
       " أو ",
-      "in:I'm …",
-      "، وإذا بدك تهجّي قول ",
-      "in:How do you spell that",
-      "؟ وتهجّي الحروف. مثال: ",
+      "in:I'm …|،",
+      " وإذا بدك تهجّي قول ",
+      "in:How do you spell that|؟",
+      " وتهجّي الحروف. مثال: ",
       "line:Hello, I'm Ahmed. How do you spell that? A-H-M-E-D.",
     ],
   ]);
@@ -188,14 +192,14 @@ test("a line that opens in Arabic stays Arabic, however long its foreign example
 
 test("a phrase keeps its own marks and numbers; the sentence keeps its own", () => {
   assert.deepEqual(pieces("قول How are you? بعدين I'm fine, and you."), [
-    ["قول ", "in:How are you?", " بعدين ", "in:I'm fine, and you", "."],
+    ["قول ", "in:How are you?", " بعدين ", "in:I'm fine, and you|."],
   ]);
   assert.deepEqual(pieces("الموعد 5 PM و Hallo (hi) مرحبا"), [
     ["الموعد ", "in:5 PM", " و ", "in:Hallo (hi)", " مرحبا"],
   ]);
   assert.deepEqual(pieces("كرر Hello 3 مرات"), [["كرر ", "in:Hello", " 3 مرات"]]);
   assert.deepEqual(pieces('كلمة "Hallo", "Hi" للتحية'), [
-    ["كلمة ", "in:Hallo", ", ", "in:Hi", " للتحية"],
+    ["كلمة ", "in:Hallo|,", " ", "in:Hi", " للتحية"],
   ]);
 });
 
@@ -206,7 +210,7 @@ test("every taught language: its own question marks and quotes stay with its phr
   // French keeps its fixed space before the question mark.
   assert.deepEqual(pieces("قول Ça va\u00a0? يعني كيفك")[0][1], "in:Ça va\u00a0?");
   assert.deepEqual(pieces("كلمة 食べます。 يعني بوكل")[0][1], "in:食べます。");
-  assert.deepEqual(pieces("التحية「こんにちは」 مرحبا"), [["التحية", "in:こんにちは", " مرحبا"]]);
+  assert.deepEqual(pieces("التحية「こんにちは」 مرحبا"), [["التحية ", "in:こんにちは", " مرحبا"]]);
   assert.deepEqual(pieces("قول 안녕하세요? يعني مرحبا")[0][1], "in:안녕하세요?");
   assert.deepEqual(pieces("قول Բարև ձեզ։ يعني مرحبا")[0][1], "in:Բարև ձեզ։");
 });
@@ -223,6 +227,11 @@ test("whole examples get a line; short phrases and an Arabic question's words do
   // The learner's own bubble keeps everything in the sentence.
   const own = layoutMessage("طيب I want to go to the market with my friends tomorrow صح؟", true);
   assert.ok(own.paragraphs[0].segments.every((s) => s.kind !== "foreign" || !s.line));
+});
+
+test("a mark or bracket touching a short phrase stays beside it", () => {
+  assert.deepEqual(pieces("الفعل (go) شاذ"), [["الفعل ", "in:(|go|)", " شاذ"]]);
+  assert.deepEqual(pieces("شو معنى Guten Morgen؟!"), [["شو معنى ", "in:Guten Morgen|؟!"]]);
 });
 
 test("Arabic words inside a left-to-right sentence are kept together", () => {

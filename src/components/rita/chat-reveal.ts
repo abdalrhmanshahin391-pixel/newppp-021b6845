@@ -17,6 +17,9 @@ export type RevealToken = {
   kind: "text" | "bold" | "foreign" | "phrase" | "aside" | "example";
   value: string;
   strong?: boolean;
+  /** The sentence's marks that go with a foreign phrase (chat-text.ts). */
+  lead?: string;
+  tail?: string;
   /** Which segment of its paragraph the piece is cut from. */
   segment: number;
   /** Where the piece starts, counted in shown characters from the start of the line. */
@@ -80,6 +83,8 @@ export function revealTokens(text: string, inline = false): RevealToken[] {
         : (segment.value.match(/\s*\S+\s*|\s+/g) ?? []).flatMap((piece) =>
             japaneseText(piece) ? cutJapanese(piece) : [piece],
           );
+      const marks =
+        segment.kind === "foreign" ? { lead: segment.lead, tail: segment.tail } : undefined;
       for (const value of pieces) {
         tokens.push({
           paragraph,
@@ -87,11 +92,12 @@ export function revealTokens(text: string, inline = false): RevealToken[] {
           kind: example ? "example" : whole && segment.kind === "bold" ? "phrase" : segment.kind,
           value,
           strong: segment.kind === "foreign" ? segment.strong : undefined,
+          ...marks,
           segment: index,
           start,
           words: speechWords(value),
         });
-        start += value.length;
+        start += value.length + (marks?.lead?.length ?? 0) + (marks?.tail?.length ?? 0);
       }
     });
   });
@@ -101,7 +107,8 @@ export function revealTokens(text: string, inline = false): RevealToken[] {
 /** The number of shown characters in the line (its pieces end to end). */
 export function revealLength(tokens: RevealToken[]): number {
   const last = tokens[tokens.length - 1];
-  return last ? last.start + last.value.length : 0;
+  if (!last) return 0;
+  return last.start + last.value.length + (last.lead?.length ?? 0) + (last.tail?.length ?? 0);
 }
 
 /**
