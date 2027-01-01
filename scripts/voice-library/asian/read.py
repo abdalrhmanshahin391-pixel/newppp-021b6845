@@ -1,4 +1,5 @@
-"""Reads the lines out loud, one reading a run (the voice holds on to more and more memory):
+"""Reads the lines out loud, two hundred a run, since the voice holds on to more and more memory. It ends with
+3 while there are more:
 
     python read.py lines.json <ja|ko> <part> <parts> <take>
 
@@ -13,10 +14,10 @@ import soundfile as sf
 import torch
 from qwen_tts import Qwen3TTSModel
 
-from common import LANG, RATE, VOICE, WORK, good, length, lines, load, rank
+from common import LANG, MODEL, RATE, VOICE, WORK, good, length, lines, load, rank, save
 
 torch.set_num_threads(4)
-BATCH, LETTERS = 8, 260
+BATCH, LETTERS, A_RUN = 8, 180, 200
 take = int(sys.argv[5])
 heard = load("heard.json")
 todo = []
@@ -24,13 +25,16 @@ for line in lines():
     best = min(heard.get(line[0], []), key=rank, default=None)
     if best is None or not good(best, line):
         todo.append(line)
+# A line that gave no sound is not asked for again in this take.
+asked = load(f"asked-{take}.json") or []
+todo = [line for line in todo if line[0] not in asked]
 if not todo:
     print("nothing to read")
     raise SystemExit
 speaker, language = VOICE
 # Asked for this, the voice also adds fewer words of its own than when it is asked for nothing.
 STYLE = "Speak clearly and calmly, at a slightly slow pace, like a friendly language teacher."
-voice = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
+voice = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
 
 
 def spoken(line):
@@ -47,6 +51,7 @@ def trim(sound):
 
 
 todo.sort(key=lambda line: len(line[1]))
+more, todo = len(todo) > A_RUN, todo[:A_RUN]
 groups = []
 for line in todo:
     last = groups[-1] if groups else None
@@ -74,3 +79,5 @@ for n, group in enumerate(groups):
     at += len(group)
     if n % 5 == 0:
         print(f"take {take}: {at} of {len(todo)}, {made:.0f}s of sound in {time.time() - began:.0f}s", flush=True)
+save(f"asked-{take}.json", [*asked, *(line[0] for line in todo)])
+raise SystemExit(3 if more else 0)

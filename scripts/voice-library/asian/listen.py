@@ -15,12 +15,11 @@ import torch
 from faster_whisper import WhisperModel
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 
-from common import LANG, WORK, hiragana, length, letters, lines, load, save, slips
+from common import LANG, SECOND_EAR, WORK, hiragana, length, letters, lines, load, save, slips
 
 heard = load("heard.json")  # {key: [{take, first, second, odd, words, sounds, seconds}]}
 first = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
-name = {"ja": "vumichien/wav2vec2-large-xlsr-japanese-hiragana", "ko": "kresnik/wav2vec2-large-xlsr-korean"}[LANG]
-processor, second = Wav2Vec2Processor.from_pretrained(name), Wav2Vec2ForCTC.from_pretrained(name).eval()
+processor, second = Wav2Vec2Processor.from_pretrained(SECOND_EAR), Wav2Vec2ForCTC.from_pretrained(SECOND_EAR).eval()
 if LANG == "ja":
     import pyopenjtalk
 

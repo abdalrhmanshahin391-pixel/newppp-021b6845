@@ -10,7 +10,9 @@ WORK.mkdir(exist_ok=True)
 LANG, PART, PARTS = sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 RATE = 24000
 # The open voice's own speakers of the two languages (Qwen3-TTS, Apache 2.0).
+MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
 VOICE = {"ja": ("Ono_Anna", "Japanese"), "ko": ("Sohee", "Korean")}[LANG]
+SECOND_EAR = {"ja": "vumichien/wav2vec2-large-xlsr-japanese-hiragana", "ko": "kresnik/wav2vec2-large-xlsr-korean"}[LANG]
 
 
 def lines():
