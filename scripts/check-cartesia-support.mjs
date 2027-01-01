@@ -300,6 +300,13 @@ async function checkSize(size, lang) {
       ? Math.min(at.logo.l - at.before.r, at.after.l - at.logo.r)
       : Math.min(at.logo.t - at.before.b, at.after.t - at.logo.b);
   assert.ok(room >= 32, `${tag}: room around the logo (${room})`);
+  if (size.width >= 1024) {
+    const middle = (b) => (b.t + b.b) / 2;
+    assert.ok(
+      Math.abs(middle(at.logo) - middle(at.before)) < 1,
+      `${tag}: the voice runs through the middle of the logo (${info})`,
+    );
+  }
   assert.equal(at.spill, false, `${tag}: nothing spills sideways`);
   await shot("2-section");
 

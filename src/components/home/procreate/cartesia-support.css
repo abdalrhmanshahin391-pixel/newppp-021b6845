@@ -8,7 +8,7 @@
   --ct-muted: #5d5d62;
   --ct-blue: #3c82f6;
   --ct-ease: cubic-bezier(0.22, 1, 0.36, 1);
-  padding: 104px 0 72px;
+  padding: 104px 0 40px;
   background: #fff;
   color: var(--ct-ink);
   font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
@@ -27,7 +27,7 @@
 .uz-ct-wave {
   display: block;
   width: 100%;
-  height: 208px;
+  height: 256px;
   overflow: visible;
 }
 .uz-ct-wave path {
@@ -68,6 +68,16 @@
   max-width: none;
   height: auto;
 }
+/* Beside the logo the voice runs straight through the middle of it: the words stand over that line. */
+@media (width >= 1024px) {
+  .uz-ct .uz-ct-title {
+    position: relative;
+  }
+  .uz-ct-title > span {
+    position: absolute;
+    inset: auto 0 calc(100% + 22px);
+  }
+}
 /* It comes in with the silence: a plain fade, nothing done to the logo itself. */
 .uz-ct-title > * {
   opacity: 0;
@@ -83,7 +93,7 @@
   flex-direction: column;
   align-items: center;
   max-width: 720px;
-  margin: 44px auto 0;
+  margin: 20px auto 0;
   padding: 0 24px;
 }
 .uz-ct-lead {
@@ -132,13 +142,14 @@
   text-wrap: balance;
 }
 .uz-ct-note span {
+  display: block;
   color: var(--ct-ink);
 }
 
 /* ---- Phones and upright tablets: the sentence's halves above and below the logo ------------- */
 @media (width <= 1023px) {
   .uz-ct {
-    padding: 72px 0 56px;
+    padding: 72px 0 32px;
   }
   .uz-ct-stage {
     grid-template-columns: minmax(0, 1fr);
@@ -153,10 +164,13 @@
   .uz-ct-logo {
     width: min(440px, 100%);
   }
+  .uz-ct-words {
+    margin-top: 44px;
+  }
 }
 @media (width <= 767px) {
   .uz-ct {
-    padding: 48px 0 32px;
+    padding: 48px 0 24px;
   }
   .uz-ct-stage {
     row-gap: 36px;
