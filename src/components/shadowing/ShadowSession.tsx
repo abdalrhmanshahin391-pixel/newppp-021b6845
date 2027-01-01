@@ -1,5 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Check, Pause, Play, RotateCcw, SkipForward, X } from "lucide-react";
+import {
+  Check,
+  Languages,
+  Mic,
+  Pause,
+  Play,
+  RotateCcw,
+  SkipForward,
+  Turtle,
+  X,
+} from "lucide-react";
 import {
   hearingMode,
   LAST_WORDS_MS,
@@ -16,6 +26,7 @@ import type { Outcome } from "@/lib/shadowing/progress";
 import { hasName, soundName, soundTip } from "@/lib/shadowing/tips";
 import { shownWords, spokenLength } from "@/lib/shadowing/words";
 import { CardWords, plainText } from "./CardText";
+import type { Light } from "./Pages";
 
 type Lang = "en" | "ar";
 type Phase = "loading" | "speaking" | "listening" | "judged" | "paused" | "right";
@@ -120,6 +131,8 @@ export function ShadowSession({
   const [download, setDownload] = useState<number | null>(null);
   const [showMeaning, setShowMeaning] = useState(false);
   const [past, setPast] = useState<{ item: ShadowItem; right: boolean } | null>(null);
+  /** How each card that is behind went: the lights at the top. */
+  const [lights, setLights] = useState<Light[]>([]);
 
   const run = useRef<Run | null>(null);
   const slowRef = useRef(false);
@@ -171,6 +184,10 @@ export function ShadowSession({
         setTurns(list);
       }
       setPast({ item, right: isRight(outcome) });
+      setLights((before) => [
+        ...before,
+        isRight(outcome) ? "lit" : outcome === "wrong" ? "amber" : "dim",
+      ]);
       if (at + 1 >= list.length) {
         repeatSounds.finished();
         calls.current.onFinished(results.current, secondsRef.current);
@@ -390,7 +407,13 @@ export function ShadowSession({
   const leave = () => advance(index, tries.current ? "wrong" : "unheard");
 
   return (
-    <div className="sh sh-play" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
+    <div
+      className="sh sh-play"
+      role="region"
+      aria-label={scope}
+      dir={lang === "ar" ? "rtl" : "ltr"}
+      lang={lang}
+    >
       <header className="sh-top">
         <button
           type="button"
@@ -399,30 +422,27 @@ export function ShadowSession({
         >
           <X aria-hidden="true" />
         </button>
-        <span>
-          <bdi>{scope}</bdi>
+        <Lights
+          lights={lights}
+          of={turns.length}
+          done={Math.min(index, total)}
+          total={total}
+          label={t("Cards done", "الكروت اللي خلصت")}
+        />
+        <span className="sh-count" dir="ltr">
+          {Math.min(index + 1, total)}/{total}
         </span>
-        <span className="sh-top-end" aria-hidden="true" />
       </header>
 
       <div className="sh-stage">
-        <p className="sh-past" dir="ltr" data-right={past?.right || undefined}>
-          {past && (
-            <>
-              {past.right && <Check strokeWidth={3} aria-hidden="true" />}
-              <span lang={past.item.lang}>{plainText(past.item.text)}</span>
-            </>
-          )}
-        </p>
         <div className="sh-card" data-phase={phase}>
-          {phase === "right" && (
-            <span className="sh-tick">
-              <Check strokeWidth={3} aria-hidden="true" />
-            </span>
-          )}
-          <p className="sh-label" data-tone={tone} role="status">
-            {phase === "listening" && <span className="sh-mic" aria-hidden="true" />}
-            {label}
+          <p className="sh-past" dir="ltr" data-right={past?.right || undefined}>
+            {past && (
+              <>
+                {past.right && <Check strokeWidth={3} aria-hidden="true" />}
+                <span lang={past.item.lang}>{plainText(past.item.text)}</span>
+              </>
+            )}
           </p>
           <div className="sh-body" key={index}>
             <p className="sh-tags">
@@ -448,14 +468,11 @@ export function ShadowSession({
             {phase === "paused" && problem === "no-voice" && (
               <p className="sh-aside">{noVoice(speech, t)}</p>
             )}
-            {item.meaning &&
-              (showMeaning || phase === "right" ? (
-                <p className="sh-meaning">{item.meaning}</p>
-              ) : (
-                <button type="button" className="sh-show" onClick={() => setShowMeaning(true)}>
-                  {t("Show translation", "إظهار الترجمة")}
-                </button>
-              ))}
+            {item.meaning && (showMeaning || phase === "right") && (
+              <p className="sh-meaning" dir="auto">
+                {item.meaning}
+              </p>
+            )}
             {phase === "judged" && (
               <div className="sh-help">
                 {problem === "denied" ? (
@@ -561,20 +578,15 @@ export function ShadowSession({
       </div>
 
       <footer className="sh-dock">
+        <p className="sh-label" data-tone={tone} role="status">
+          {label}
+        </p>
         <div
           className="sh-controls"
           dir="ltr"
           role="group"
           aria-label={t("Card controls", "تحكم البطاقة")}
         >
-          <button
-            type="button"
-            onClick={sayAgain}
-            disabled={phase === "right"}
-            aria-label={t("Hear it again", "اسمعها كمان مرة")}
-          >
-            <RotateCcw aria-hidden="true" />
-          </button>
           <button
             type="button"
             className="sh-slow"
@@ -586,11 +598,22 @@ export function ShadowSession({
               sayAgain();
             }}
           >
-            {t("Slow", "بطيء")}
+            <Turtle aria-hidden="true" />
+            <span>{t("Slow", "بطيء")}</span>
+          </button>
+          <button
+            type="button"
+            onClick={sayAgain}
+            disabled={phase === "right"}
+            aria-label={t("Hear it again", "اسمعها كمان مرة")}
+          >
+            <RotateCcw aria-hidden="true" />
+            <span>{t("Again", "كمان مرة")}</span>
           </button>
           <button
             type="button"
             className="is-main"
+            data-tone={tone || undefined}
             disabled={phase === "right"}
             onClick={() => {
               if (!retry) {
@@ -606,11 +629,18 @@ export function ShadowSession({
             }}
             aria-label={retry ? t("Try again", "جرّب كمان مرة") : t("Pause", "إيقاف")}
           >
-            {retry ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+            {phase === "right" ? (
+              <Check aria-hidden="true" />
+            ) : phase === "listening" ? (
+              <Mic aria-hidden="true" />
+            ) : phase === "judged" ? (
+              <Mic aria-hidden="true" />
+            ) : retry ? (
+              <Play aria-hidden="true" />
+            ) : (
+              <Pause aria-hidden="true" />
+            )}
           </button>
-          <span className="sh-count" aria-hidden="true">
-            {Math.min(index + 1, total)}/{total}
-          </span>
           <button
             type="button"
             onClick={() => {
@@ -621,19 +651,55 @@ export function ShadowSession({
             aria-label={t("Next card", "الكرت اللي بعده")}
           >
             <SkipForward aria-hidden="true" />
+            <span>{t("Next", "اللي بعده")}</span>
+          </button>
+          <button
+            type="button"
+            className="sh-show"
+            aria-pressed={showMeaning}
+            disabled={!item.meaning || phase === "right"}
+            onClick={() => setShowMeaning(!showMeaning)}
+          >
+            <Languages aria-hidden="true" />
+            <span>{t("Meaning", "المعنى")}</span>
           </button>
         </div>
-        <span
-          className="sh-track"
-          role="progressbar"
-          aria-valuemin={0}
-          aria-valuemax={total}
-          aria-valuenow={Math.min(index, total)}
-          aria-label={t("Cards done", "الكروت اللي خلصت")}
-        >
-          <span style={{ transform: `scaleX(${index / turns.length})` }} />
-        </span>
       </footer>
     </div>
+  );
+}
+
+/** The session's page from above: a light for each card, lit as they are said right. */
+export function Lights({
+  lights,
+  of,
+  done,
+  total,
+  label,
+}: {
+  lights: Light[];
+  of: number;
+  done: number;
+  total: number;
+  label: string;
+}) {
+  return (
+    <span
+      className="sh-lights"
+      role="progressbar"
+      aria-valuemin={0}
+      aria-valuemax={total}
+      aria-valuenow={done}
+      aria-label={label}
+    >
+      {Array.from({ length: of }, (_, n) => (
+        <i
+          key={n}
+          data-light={lights[n]}
+          data-now={n === lights.length || undefined}
+          aria-hidden="true"
+        />
+      ))}
+    </span>
   );
 }

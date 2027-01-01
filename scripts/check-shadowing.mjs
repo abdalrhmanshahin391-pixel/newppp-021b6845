@@ -17,6 +17,7 @@ import { createServer } from "node:http";
 import assert from "node:assert/strict";
 import { textKey } from "../src/lib/shadowing/cards.ts";
 import { KEY_LETTERS } from "../src/lib/voice/voice-files.ts";
+import { lookBoard, lookProgress } from "./shadowing-look.mjs";
 
 const root = process.cwd();
 const out = resolve(root, process.env.OUT_DIR || "output/shadowing");
@@ -108,7 +109,11 @@ for (const file of [
   "src/components/shadowing/ShadowingPage.tsx",
   "src/components/shadowing/ShadowSession.tsx",
   "src/components/shadowing/ShadowPicker.tsx",
-  "src/components/shadowing/ShadowSets.tsx",
+  "src/components/shadowing/Shelf.tsx",
+  "src/components/shadowing/Pages.tsx",
+  "src/components/shadowing/End.tsx",
+  "src/components/shadowing/PickSheet.tsx",
+  "src/components/shadowing/SideSheet.tsx",
   "src/components/shadowing/ListenPlayer.tsx",
   "src/components/shadowing/CardText.tsx",
   "src/components/repeat/RepeatPage.tsx",
@@ -250,6 +255,7 @@ const SAID = [
     .flatMap((one) => [[one.article, one.word].filter(Boolean).join(" "), one.example]),
   "Die Straße ist schön.",
   "Nach der Brücke ist die Kirche.",
+  ...lookBoard("ar").flatMap(([, , cards]) => cards.map((card) => card.front)),
   ...BOARD.flatMap(([, , cards]) => cards.map((card) => card.front)),
 ];
 const listOf = (texts) =>
@@ -331,6 +337,11 @@ function seed({ board, stops, options }) {
     }
     if (subjects.length)
       localStorage.setItem(scoped("rita_study_subjects"), JSON.stringify(subjects));
+  }
+
+  if (options.progress) {
+    localStorage.setItem(scoped("rita_shadowing"), JSON.stringify(options.progress.marks));
+    localStorage.setItem(scoped("rita_shadowing_sets"), JSON.stringify(options.progress.sets));
   }
 
   // ── An iPad's rules ──
@@ -1249,7 +1260,86 @@ async function repeat(size, ui) {
   await close();
 }
 
+/** The whole way in pictures, with real sentences: arriving, picking, speaking, listening, the end. */
+async function look(size, ui) {
+  const ar = ui === "ar";
+  const name = `look-${size}-${ui}`;
+  const board = lookBoard(ui);
+  const now = Date.now();
+  const today = Math.floor((now - new Date().getTimezoneOffset() * 60_000) / 86_400_000);
+  const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size], {
+    board,
+    progress: lookProgress(board, today, now),
+  });
+  const words = () => page.locator(".sh-line").getAttribute("aria-label");
+  await page.locator(".sh-page").first().waitFor();
+  await shot(page, `${name}-1-open`);
+  await shot(page, `${name}-2-whole`, true);
+  await page.locator(".sh-bar button").click();
+  await page.locator(".sh-sheet").waitFor();
+  await shot(page, `${name}-3-pick`);
+  await page.keyboard.press("Escape");
+  await page.locator("[data-on] > .sh-page").click();
+  await page.locator(".sh-cards").waitFor();
+  await shot(page, `${name}-4-cards`);
+  await page.keyboard.press("Escape");
+  await page.locator(".sh-sheet").waitFor({ state: "detached" });
+  await page.locator(".is-listen").click();
+  await page.waitForFunction(() =>
+    document.querySelector(".sh-count")?.textContent.startsWith("4"),
+  );
+  await page.waitForTimeout(600);
+  await shot(page, `${name}-5-listen`);
+  await page.locator(".sh-options").click();
+  await shot(page, `${name}-6-options`);
+  await page.locator(".sh-away").click({ position: { x: 5, y: 5 } });
+  await page.locator(".sh-top button").click();
+
+  // A short one is said from start to end, with one slip.
+  await page
+    .locator(".sh-subjects li button")
+    .filter({ hasText: ar ? "محادثة القهوة" : "Coffee talk" })
+    .click();
+  await page.waitForTimeout(700);
+  await shot(page, `${name}-7-new`);
+  await page.evaluate(() => {
+    window.__heard = () => {
+      const text = document.querySelector(".sh-line").getAttribute("aria-label");
+      return window.__slip?.[text] ?? text;
+    };
+    window.__slip = { "Ich heiße Lina.": "ich heiße nina", "Woher kommst du?": "" };
+  });
+  await page.locator(".is-speak").click();
+  await until(page, "listening");
+  await page.waitForTimeout(130);
+  await shot(page, `${name}-8-say`);
+  await until(page, "right");
+  await shot(page, `${name}-9-right`);
+  await page.waitForFunction(() => /Lina/.test(document.querySelector(".sh-line").ariaLabel));
+  await until(page, "judged");
+  await shot(page, `${name}-10-slip`);
+  assert.match(await words(), /Lina/);
+  await press(page, "الكرت اللي بعده", "Next card").click();
+  await until(page, "listening");
+  await shot(page, `${name}-11-listening`);
+  await page.evaluate(() => (window.__slip = {}));
+  await until(page, "judged");
+  await press(page, "جرّب", "Try again").click();
+  await page.locator(".sh-end").waitFor({ timeout: 60000 });
+  await page.waitForTimeout(900);
+  await shot(page, `${name}-12-end`);
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
 const jobs = {
+  "look-ipad-ar": () => look("ipad", "ar"),
+  "look-ipad-en": () => look("ipad", "en"),
+  "look-upright-ar": () => look("upright", "ar"),
+  "look-phone-ar": () => look("phone", "ar"),
+  "look-phone-en": () => look("phone", "en"),
+  "look-laptop-ar": () => look("laptop", "ar"),
+  "look-laptop-en": () => look("laptop", "en"),
   "board-ipad": () => picker("ipad", "en"),
   "board-upright": () => picker("upright", "en"),
   "board-phone": () => picker("phone", "ar"),
