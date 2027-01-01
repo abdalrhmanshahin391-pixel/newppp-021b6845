@@ -21,11 +21,3 @@ export function lastText(lang: Lang, ms: number, now: number): string {
   const day = lang === "ar" ? (days ? "مبارح" : "اليوم") : days ? "Yesterday" : "Today";
   return `${day}${lang === "ar" ? "، " : ", "}${clock(lang, ms)}`;
 }
-
-/** Only the day: today, yesterday, or its date. */
-export function dayText(lang: Lang, ms: number, now: number): string {
-  const days = Math.round((midnight(now) - midnight(ms)) / 86_400_000);
-  if (days === 0) return lang === "ar" ? "اليوم" : "Today";
-  if (days === 1) return lang === "ar" ? "مبارح" : "Yesterday";
-  return format(lang, ms, { day: "numeric", month: "long" });
-}

@@ -1,15 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import {
-  Check,
-  Languages,
-  Mic,
-  Pause,
-  Play,
-  RotateCcw,
-  SkipForward,
-  Turtle,
-  X,
-} from "lucide-react";
+import { Check, X } from "lucide-react";
 import {
   hearingMode,
   LAST_WORDS_MS,
@@ -26,6 +16,7 @@ import type { Outcome } from "@/lib/shadowing/progress";
 import { hasName, soundName, soundTip } from "@/lib/shadowing/tips";
 import { shownWords, spokenLength } from "@/lib/shadowing/words";
 import { CardWords, plainText } from "./CardText";
+import { PauseMark, PlayMark, VoiceMark } from "./Glyphs";
 import type { Light } from "./Pages";
 
 type Lang = "en" | "ar";
@@ -539,7 +530,7 @@ export function ShadowSession({
                               void sayText(word, speech, { signal: current.abort.signal });
                             }}
                           >
-                            <Play size={14} aria-hidden="true" /> {word}
+                            <PlayMark /> {word}
                           </button>
                         ))}
                       </p>
@@ -598,7 +589,6 @@ export function ShadowSession({
               sayAgain();
             }}
           >
-            <Turtle aria-hidden="true" />
             <span>{t("Slow", "بطيء")}</span>
           </button>
           <button
@@ -607,7 +597,6 @@ export function ShadowSession({
             disabled={phase === "right"}
             aria-label={t("Hear it again", "اسمعها كمان مرة")}
           >
-            <RotateCcw aria-hidden="true" />
             <span>{t("Again", "كمان مرة")}</span>
           </button>
           <button
@@ -630,15 +619,15 @@ export function ShadowSession({
             aria-label={retry ? t("Try again", "جرّب كمان مرة") : t("Pause", "إيقاف")}
           >
             {phase === "right" ? (
-              <Check aria-hidden="true" />
+              <Check strokeWidth={3} aria-hidden="true" />
             ) : phase === "listening" ? (
-              <Mic aria-hidden="true" />
+              <VoiceMark />
             ) : phase === "judged" ? (
-              <Mic aria-hidden="true" />
+              <b>{t("Try", "جرّب")}</b>
             ) : retry ? (
-              <Play aria-hidden="true" />
+              <PlayMark />
             ) : (
-              <Pause aria-hidden="true" />
+              <PauseMark />
             )}
           </button>
           <button
@@ -650,7 +639,6 @@ export function ShadowSession({
             disabled={phase === "right"}
             aria-label={t("Next card", "الكرت اللي بعده")}
           >
-            <SkipForward aria-hidden="true" />
             <span>{t("Next", "اللي بعده")}</span>
           </button>
           <button
@@ -660,7 +648,6 @@ export function ShadowSession({
             disabled={!item.meaning || phase === "right"}
             onClick={() => setShowMeaning(!showMeaning)}
           >
-            <Languages aria-hidden="true" />
             <span>{t("Meaning", "المعنى")}</span>
           </button>
         </div>

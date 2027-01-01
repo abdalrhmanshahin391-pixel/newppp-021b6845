@@ -1,6 +1,5 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { AudioLines, Headphones, Mic, RotateCcw, SlidersHorizontal } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { askForMicrophone, canHear } from "@/components/repeat/repeat-voice";
@@ -50,13 +49,14 @@ import { peekVoice, prepareVoice } from "@/lib/voice/free-voice";
 import { useLettersOf } from "./CardText";
 import { End } from "./End";
 import { ListenPlayer, type QueueItem } from "./ListenPlayer";
-import { Spread } from "./Pages";
 import { cardsFrom, fromOf, idOf, subsFrom, ticksOf } from "./picks";
-import { PickSheet } from "./PickSheet";
+import { PickSheet, type KeptPick } from "./PickSheet";
+import { ReadyCard, type PartId, type ReadyPart } from "./ReadyCard";
 import type { SubjectGroup } from "./ShadowPicker";
-import { cardsIn } from "./count";
-import { CardsSheet, KeptSets, PageStrip, Subjects, type PageId, type StagePage } from "./Shelf";
+import { CardsSheet } from "./CardsSheet";
+import { cardsIn, sessionsCount } from "./count";
 import { ShadowSession, type ShadowResult } from "./ShadowSession";
+import { SubjectList } from "./SubjectList";
 import "./shadowing.css";
 
 type Lang = "en" | "ar";
@@ -67,6 +67,7 @@ type Open =
   | { way: "listen"; id: number; scope: string; items: QueueItem[]; part?: Part };
 /** What is on the stage: a kept set, or a pick that is kept once it is started. */
 type Choice = { id: string } | { from: string[]; kind: Kind };
+const useLayout = typeof window === "undefined" ? useEffect : useLayoutEffect;
 /** A pick that nothing was started from yet. */
 const DRAFT = "draft";
 
@@ -82,10 +83,9 @@ function readPick(deck: string): Set<string> {
 }
 
 /**
- * Shadowing: the cards of the flashcards page out loud. Every session is a page whose lines lie in
- * the shadow, and each card said right lights its line. One page is on the stage, ready to speak or
- * to listen to; the learner's other picks and their subjects are under it, and everything that is
- * not needed every time (several subjects, single sub-subjects, the list of cards) is in a sheet.
+ * Shadowing: the flashcards page's other half, the same cards out loud. It is the same page too: the
+ * subjects one under another, and beside them a card with what is ready and two buttons. A session
+ * then takes the whole screen, in the dark, with the sentence alone.
  */
 export function ShadowingPage({
   subject,
@@ -113,7 +113,7 @@ export function ShadowingPage({
   const [choice, setChoice] = useState<Choice | null>(setId ? { id: setId } : null);
   const [lastPick, setLastPick] = useState<Set<string>>(new Set());
   /** The page on the stage, when the learner turned to one. */
-  const [turned, setTurned] = useState<PageId | null>(null);
+  const [turned, setTurned] = useState<PartId | null>(null);
   const [sheet, setSheet] = useState<null | "pick" | "cards">(null);
   const [sets, setSets] = useState<CardSet[]>([]);
   const [open, setOpen] = useState<Open | null>(null);
@@ -170,15 +170,17 @@ export function ShadowingPage({
     setProblem(null);
   }, [setId]);
   // Coming from a subject or a sub-subject of the flashcards page: that is what is on the stage.
-  const [came, setCame] = useState(false);
+  const met = useRef(false);
+  const [came, setCame] = useState<string | null>(null);
   useEffect(() => {
-    if (!ready || came || !subject) return;
+    if (!ready || met.current || !subject) return;
     const group = subjects.find((one) => one.name === subject);
     if (!group) return;
-    setCame(true);
+    met.current = true;
+    setCame(group.name);
     const one = group.subs.find((inside) => inside.name === sub);
     setChoice({ from: [one && group.subs.length > 1 ? one.id : group.name], kind: "mix" });
-  }, [came, ready, subject, sub, subjects]);
+  }, [ready, subject, sub, subjects]);
 
   const board = useMemo(
     () => new Map(cardsFrom(subjects).map((item) => [shortKey(item.key), item])),
@@ -254,6 +256,16 @@ export function ShadowingPage({
     const kept = n === undefined ? null : keepStage(n);
     return kept && n !== undefined ? { set: kept.id, n } : undefined;
   };
+  /** A session fills the screen; after it the list is where it was. */
+  const scrolled = useRef(0);
+  const begin = (next: Open) => {
+    scrolled.current = window.scrollY;
+    setCame(null);
+    setOpen(next);
+  };
+  useLayout(() => {
+    if (!open && scrolled.current) window.scrollTo({ top: scrolled.current });
+  }, [open]);
   const listen = (items: QueueItem[], name: string, n?: number) => {
     if (!items.length) return;
     wakeAudio(); // inside the tap, before anything waits
@@ -261,7 +273,7 @@ export function ShadowingPage({
     setProblem(null);
     setEnded(null);
     setSheet(null);
-    setOpen({ way: "listen", id: Date.now(), scope: name, items, part: startPart(n) });
+    begin({ way: "listen", id: Date.now(), scope: name, items, part: startPart(n) });
   };
   const speak = async (items: ShadowItem[], name: string, n?: number) => {
     if (!items.length) return;
@@ -283,7 +295,7 @@ export function ShadowingPage({
     setProblem(null);
     setEnded(null);
     setSheet(null);
-    setOpen({ way: "speak", id: Date.now(), scope: name, items, part: startPart(n) });
+    begin({ way: "speak", id: Date.now(), scope: name, items, part: startPart(n) });
   };
 
   const onOutcome = useCallback((item: ShadowItem, outcome: Outcome) => {
@@ -333,7 +345,7 @@ export function ShadowingPage({
       ) as QueueItem[],
     [all, marks, today],
   );
-  const pages: StagePage[] = [
+  const pages: ReadyPart[] = [
     ...(again.length ? [{ id: "review" as const, items: again, done: false }] : []),
     ...sessions.map((one) => ({ id: one.n, items: one.items, done: isFinished(one, marks) })),
   ];
@@ -349,17 +361,13 @@ export function ShadowingPage({
     return () => window.clearTimeout(id);
   }, [first]);
 
-  const nameOfPage = (id: PageId) =>
+  const nameOfPage = (id: PartId) =>
     `${id === "review" ? t("Review", "مراجعة") : t(`Session ${id + 1}`, `الجلسة ${id + 1}`)} · ${name}`;
   const choose = (next: Choice) => {
     setChoice(next);
     setTurned(null);
     setProblem(null);
     setSheet(null);
-    // Once the new page is on the stage, or the browser lets go of the scroll half way.
-    requestAnimationFrame(() =>
-      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "smooth" })),
-    );
   };
 
   if (open?.way === "listen") {
@@ -423,7 +431,7 @@ export function ShadowingPage({
                   }
                 : null
             }
-            home={sessions.length > 1 ? t("Back to my pages", "رجوع لصفحاتي") : t("Done", "خلص")}
+            home={sessions.length > 1 ? t("Back to my subjects", "رجوع لموادي") : t("Done", "خلص")}
             onHome={() => {
               setOpen(null);
               setEnded(null);
@@ -447,20 +455,30 @@ export function ShadowingPage({
           )
         : null;
 
-  const kept = sets
-    .filter((one) => one.id !== set?.id && one.id !== stage?.instead)
-    .map((one) => {
+  // A single subject or sub-subject is on the list, as it was left. Only the other picks need a place.
+  const kept: KeptPick[] = sets
+    .filter((one) => one.kind !== "mix" || one.from.length !== 1)
+    .flatMap((one) => {
       const parts = sessionsOf(one, board);
-      return {
-        id: one.id,
-        ...titleOf(one.from, one.kind),
-        used: one.used,
-        of: parts.length,
-        finished: parts.filter((part) => isFinished(part, marks)).length,
-        items: (nextOf(parts, marks) ?? parts[0])?.items ?? [],
-      };
-    })
-    .filter((one) => one.of);
+      const finished = parts.filter((part) => isFinished(part, marks)).length;
+      if (!parts.length) return [];
+      return [
+        {
+          id: one.id,
+          name: nameOf(one.from, one.kind),
+          state:
+            finished === parts.length
+              ? t("Finished", "خلصت")
+              : parts.length === 1
+                ? cardsIn(lang, parts[0].items.length)
+                : t(
+                    `${finished} of ${sessionsCount("en", parts.length)}`,
+                    `${finished} من ${sessionsCount("ar", parts.length)}`,
+                  ),
+          items: parts.flatMap((part) => part.items),
+        },
+      ];
+    });
 
   let body;
   if (!ready) {
@@ -480,7 +498,6 @@ export function ShadowingPage({
   } else if (!set || !page) {
     body = (
       <div className="sh-empty">
-        <AudioLines size={34} aria-hidden="true" />
         <h2>{t("Your saved cards show up here", "كروتك المحفوظة بتطلع هون")}</h2>
         <p>
           {t(
@@ -517,78 +534,76 @@ export function ShadowingPage({
         : some
           ? t(`${left.length} of ${of} left`, `ضايل ${left.length} من ${of}`)
           : cardsIn(lang, of);
+    const listenAll =
+      sessions.length > 1
+        ? {
+            name: t(`Listen to all ${all.length}`, `اسمع الـ${all.length} ورا بعض`),
+            go: () => listen(all, name),
+          }
+        : null;
+    const [from, one] = set.from.length === 1 ? set.from[0].split("\n") : [];
     body = (
       <>
-        <header className="sh-bar">
-          <h1 dir="ltr">Shadowing</h1>
-          <button type="button" className="sh-pill" onClick={() => setSheet("pick")}>
-            <SlidersHorizontal size={18} aria-hidden="true" />
-            {t("Pick your cards", "اختار كروتك")}
-          </button>
+        <header className="sh-head">
+          {/* The same cards, studied or said: each page names the other, and opens it at this subject. */}
+          <Link to="/study" search={{ subject: from, sub: one }}>
+            Flashcards
+          </Link>
+          <h1>Shadowing</h1>
         </header>
-        <Spread
-          words={
-            <>
-              {under && (
-                <p className="sh-under">
-                  <bdi>{under}</bdi>
-                </p>
-              )}
-              <h2 className="sh-title" data-long={title.length > 26 || undefined}>
-                <bdi>{title}</bdi>
-              </h2>
-              <p className="sh-lead" role="status">
-                {[where, state].filter(Boolean).join(" · ")}
-              </p>
-              <div className="sh-do">
-                {hears && (
-                  <button
-                    type="button"
-                    className="sh-go is-speak"
-                    disabled={starting}
-                    onClick={() => void speak(some ? left : page.items, nameOfPage(page.id), n)}
-                  >
-                    <Mic aria-hidden="true" />
-                    {starting ? t("One moment…", "لحظة…") : t("Speak", "احكي")}
-                  </button>
-                )}
+        {!sets.length && hears && (
+          <p className="sh-hint">
+            {t(
+              "Hear a sentence and say it back. The line under a subject fills up as you say its cards right.",
+              "اسمع الجملة وقولها وراه. الخط اللي تحت المادة بيتعبّى كل ما تحكي كروتها صح.",
+            )}
+          </p>
+        )}
+        <div className="sh-both">
+          <SubjectList
+            lang={lang}
+            subjects={subjects}
+            marks={marks}
+            on={set.kind === "mix" && set.from.length === 1 ? set.from[0] : null}
+            came={came}
+            onPick={(picked) => choose({ from: [picked], kind: "mix" })}
+            onSeveral={
+              subjects.length > 1 || subjects[0].subs.length > 1
+                ? () => setSheet("pick")
+                : undefined
+            }
+          />
+          <ReadyCard
+            lang={lang}
+            title={title}
+            under={under}
+            state={[where, state].filter(Boolean).join(" · ")}
+            parts={pages}
+            at={page.id}
+            onTurn={setTurned}
+            more={
+              <>
                 <button
                   type="button"
-                  className={hears ? "sh-go is-second is-listen" : "sh-go is-listen"}
-                  onClick={() => listen(page.items as QueueItem[], nameOfPage(page.id), n)}
+                  className="sh-link is-cards"
+                  onClick={() => setSheet("cards")}
                 >
-                  <Headphones aria-hidden="true" />
-                  {t("Listen", "اسمع")}
+                  {t("See the sentences", "شوف الجمل")}
                 </button>
-              </div>
-              {(sessions.length > 1 || (again.length > 0 && !review)) && (
-                <p className="sh-more">
-                  {again.length > 0 && !review && (
-                    <button
-                      type="button"
-                      className="sh-link is-review"
-                      onClick={() => setTurned("review")}
-                    >
-                      <RotateCcw size={17} aria-hidden="true" />
-                      {t(`Review ${again.length}`, `راجع ${cardsIn("ar", again.length)}`)}
-                    </button>
-                  )}
-                  {sessions.length > 1 && (
-                    <button
-                      type="button"
-                      className="sh-link is-all"
-                      onClick={() => listen(all, name)}
-                    >
-                      {t(`Listen to all ${all.length}`, `اسمع الـ${all.length} ورا بعض`)}
-                    </button>
-                  )}
-                </p>
-              )}
-              {trouble ? (
-                <p className="sh-note" role="alert">
-                  {trouble}
-                </p>
-              ) : !hears ? (
+                {listenAll && (
+                  <button type="button" className="sh-link is-all" onClick={listenAll.go}>
+                    {listenAll.name}
+                  </button>
+                )}
+              </>
+            }
+          >
+            {trouble ? (
+              <p className="sh-note" role="alert">
+                {trouble}
+              </p>
+            ) : (
+              !hears && (
                 <p className="sh-note" data-calm>
                   {deck === "hy"
                     ? t(
@@ -600,44 +615,28 @@ export function ShadowingPage({
                         "هاد المتصفح ما بيقدر يفحص نطقك بهاللغة. افتح Uzywa على سفاري أو كروم عشان تحكي، أو اسمع هون.",
                       )}
                 </p>
-              ) : (
-                !sets.length && (
-                  <p className="sh-hint">
-                    {t(
-                      "Hear a sentence and say it back. Every line you say right lights up.",
-                      "اسمع الجملة وقولها وراه. كل سطر بتقوله صح بيضوي.",
-                    )}
-                  </p>
-                )
+              )
+            )}
+            <div className="sh-do">
+              {hears && (
+                <button
+                  type="button"
+                  className="sh-go is-speak"
+                  disabled={starting}
+                  onClick={() => void speak(some ? left : page.items, nameOfPage(page.id), n)}
+                >
+                  {starting ? t("One moment…", "لحظة…") : t("Speak", "احكي")}
+                </button>
               )}
-            </>
-          }
-          page={
-            <PageStrip
-              key={set.id}
-              lang={lang}
-              pages={pages}
-              at={page.id}
-              marks={marks}
-              onPick={setTurned}
-              onOpen={() => setSheet("cards")}
-            />
-          }
-        />
-        <div className="sh-shelf">
-          {kept.length > 0 && (
-            <KeptSets lang={lang} sets={kept} marks={marks} onOpen={(id) => choose({ id })} />
-          )}
-          {(subjects.length > 1 || kept.length > 0) && (
-            <Subjects
-              lang={lang}
-              subjects={subjects}
-              marks={marks}
-              on={set.from.length === 1 && set.kind === "mix" ? set.from[0] : null}
-              onPick={(from) => choose({ from: [from], kind: "mix" })}
-              onChoose={() => setSheet("pick")}
-            />
-          )}
+              <button
+                type="button"
+                className={hears ? "sh-go is-second is-listen" : "sh-go is-listen"}
+                onClick={() => listen(page.items as QueueItem[], nameOfPage(page.id), n)}
+              >
+                {t("Listen", "اسمع")}
+              </button>
+            </div>
+          </ReadyCard>
         </div>
         {sheet === "pick" && (
           <PickSheet
@@ -648,6 +647,8 @@ export function ShadowingPage({
             kinds={kinds}
             marks={marks}
             today={today}
+            kept={kept}
+            onKept={(id) => choose({ id })}
             onReady={(ticked, kind) => {
               savePick(ticked);
               choose({ from: fromOf(ticked, subjects), kind });
@@ -666,6 +667,7 @@ export function ShadowingPage({
             marks={marks}
             starting={starting}
             onTick={onTick}
+            listenAll={listenAll}
             onSpeakAll={() => void speak(page.items, nameOfPage(page.id), n)}
             onFinish={(on) => {
               if (n === undefined) return;

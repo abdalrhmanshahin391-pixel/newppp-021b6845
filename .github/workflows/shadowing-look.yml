@@ -9,14 +9,40 @@ concurrency:
   group: shadowing-look
   cancel-in-progress: true
 jobs:
-  mock:
+  types:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bunx tsc --noEmit
+      - if: always()
+        run: node --test src/lib/shadowing/shadowing.test.ts
+      - if: always()
+        run: bunx eslint src/components/shadowing src/components/tips src/routes/study.index.tsx src/components/common
+      - if: always()
+        run: bunx prettier --check src/components/shadowing src/components/common src/components/study src/routes/study.index.tsx scripts/check-shadowing.mjs scripts/shadowing-look.mjs
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        jobs:
+          - look-ipad-ar,look-upright-ar,twins-ipad
+          - look-phone-ar,look-laptop-en,twins-phone
+          - board-ipad,board-phone,sets-ipad,sets-phone
+          - samples-phone-ar,samples-ipad,listen-phone,listen-ipad,others,armenian-phone,kept-before,ipad-ar,phone-en
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
       - run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps webkit
-      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node mock/shoot.mjs
+      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit PRINT_PREVIEW="(^look|^twins|sets-(start|review|ten)|hy-board|samples$|empty|FAILED)" ONLY="${{ matrix.jobs }}" node scripts/check-shadowing.mjs

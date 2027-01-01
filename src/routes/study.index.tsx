@@ -1,9 +1,8 @@
 import { LanguageGate } from "@/components/language/LanguageGate";
 import { LanguageScopeNote } from "@/components/language/LanguageScopeNote";
-import { useMemo, useRef, useState } from "react";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { createFileRoute, Link, useSearch } from "@tanstack/react-router";
 import {
-  AudioLines,
   BookOpen,
   FolderPlus,
   GraduationCap,
@@ -48,7 +47,18 @@ import { useAuth } from "@/hooks/useAuth";
 
 const ACCENT = "#b26b00";
 
+/** `subject` and `sub`: where the Shadowing page sent the learner from. */
+type StudySearch = { subject?: string; sub?: string };
+const nameIn = (value: unknown) =>
+  (typeof value === "string" || typeof value === "number") && String(value).trim()
+    ? String(value).slice(0, 200)
+    : undefined;
+
 export const Route = createFileRoute("/study/")({
+  validateSearch: (search: Record<string, unknown>): StudySearch => ({
+    subject: nameIn(search.subject),
+    sub: nameIn(search.sub),
+  }),
   head: () => ({
     meta: [
       { title: "Flashcards — Uzywa study workspace" },
@@ -100,7 +110,6 @@ function StudyBoard() {
   const [importOpen, setImportOpen] = useState(false);
   const [sessionScope, setSessionScope] = useState<SessionScope>("all");
   const flags = useCardFlags();
-  const navigate = useNavigate();
   const [cardsMode, setCardsMode] = useState<"create" | "gallery">("create");
   const [playing, setPlaying] = useState<{ title: string; cards: FlashCardItem[] } | null>(null);
   const levels = useRef({ input: 0, output: 0 });
@@ -117,6 +126,27 @@ function StudyBoard() {
       })
       .filter(Boolean) as { key: string; si: number; sj: number; subject: string; sub: string }[];
   }, [selected, board.subjects]);
+
+  // Coming from a subject of the Shadowing page: it is open here, and ticked.
+  const from: StudySearch = useSearch({ strict: false });
+  const came = useRef(false);
+  const [reveal, setReveal] = useState<string>();
+  useEffect(() => {
+    const si = board.subjects.findIndex((one) => one.name === from.subject);
+    if (came.current || si < 0) return;
+    came.current = true;
+    const ticked = board.subjects[si].subs.flatMap((one, sj) =>
+      !from.sub || one.name === from.sub ? [keyOf(si, sj)] : [],
+    );
+    setSelected(ticked);
+    setReveal(String(si));
+  }, [board.subjects, from.subject, from.sub]);
+
+  /** What the Shadowing page is to open: the ticked sub-subject, or the subject of several. */
+  const aloud = useMemo((): StudySearch => {
+    if (!picked.length || picked.some((one) => one.si !== picked[0].si)) return {};
+    return { subject: picked[0].subject, sub: picked.length === 1 ? picked[0].sub : undefined };
+  }, [picked]);
 
   /** The sub-subject that "add cards" acts on — the last one you ticked. */
   const target = picked[picked.length - 1] ?? null;
@@ -206,17 +236,6 @@ function StudyBoard() {
   };
 
   const studyRail: RailItem[] = [
-    {
-      label: "Say them out loud",
-      hint: target ? `Shadowing: ${target.sub}` : "Shadowing: all your cards",
-      icon: <AudioLines size={17} />,
-      tone: "sky",
-      onClick: () =>
-        void navigate({
-          to: "/shadowing",
-          search: target ? { subject: target.subject, sub: target.sub } : {},
-        }),
-    },
     {
       label: "Add subject",
       hint: "New",
@@ -347,7 +366,12 @@ function StudyBoard() {
             </span>
             Flashcards
           </p>
-          <h1 className="fc-title">Your flashcards.</h1>
+          <div className="fc-twins">
+            <h1 className="fc-title">Your flashcards.</h1>
+            <Link to="/shadowing" search={aloud} title="Say these cards out loud">
+              Shadowing
+            </Link>
+          </div>
           <p className="fc-lead">Make subjects, add cards, then study them.</p>
         </header>
 
@@ -481,6 +505,7 @@ function StudyBoard() {
                 accent={ACCENT}
                 groups={groups}
                 selected={selected}
+                reveal={reveal}
                 onToggle={toggle}
                 unitNoun="cards"
                 searchPlaceholder="Search subjects and sub-subjects…"

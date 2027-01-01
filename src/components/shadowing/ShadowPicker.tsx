@@ -1,5 +1,5 @@
 import { useMemo, useState, type ReactNode } from "react";
-import { Check, ChevronDown, Minus, Search } from "lucide-react";
+import { Check, ChevronDown, Minus } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { tally, type Marks, type Tally } from "@/lib/shadowing/progress";
 
@@ -65,7 +65,6 @@ export function ShadowPicker({
   return (
     <div className="sh-picker">
       <label className="sh-find">
-        <Search size={19} aria-hidden="true" />
         <input
           type="search"
           value={query}

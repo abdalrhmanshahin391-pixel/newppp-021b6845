@@ -119,8 +119,71 @@ export function lookBoard(ui) {
       ar ? "الجزء الشفهي" : "Speaking part",
       cardsOf([...IN_TOWN.slice(0, 9), ...AT_HOME.slice(0, 12)], "b"),
     ],
+    ...rest(ui),
   ];
 }
+
+// The rest of a big board: name, how many cards in each sub-subject, and how much of it is learned.
+const MORE = {
+  ar: [
+    ["Anatomie und Physiologie für das zweite Semester", [48, 52, 33], 0.12],
+    ["السفر والمطار", [26, 22], 0.33],
+    ["الأكل والمطعم", [34, 40, 30], 0.05],
+    ["Hören B2", [31], 1],
+    ["أفعال مع حروف الجر", [62], 0.42],
+    ["التسوّق", [45], 0],
+    ["الطقس", [18], 0],
+    ["Familie und Freunde", [28], 0.9],
+    ["الجامعة والمحاضرات", [40, 44, 36], 0.2],
+    ["مقابلة الشغل", [33], 0],
+    ["Redewendungen", [19], 0],
+    ["الجسم والصحة", [41, 36], 0.64],
+    ["الوقت والمواعيد", [26], 0.5],
+    ["الرياضة", [18], 0],
+    ["الأخبار", [55], 0],
+    ["Kapitel 1", [40], 1],
+    ["Kapitel 2", [42], 1],
+    ["Kapitel 3", [38], 0.7],
+    ["Kapitel 4", [44], 0.08],
+    ["المواصلات", [36], 0],
+    ["السكن والإيجار", [29], 0],
+    ["البنك والبريد", [25], 0.3],
+    ["المشاعر", [31], 0],
+    ["الألوان", [12], 1],
+    ["الحيوانات", [23], 0],
+    ["الطبيعة", [27], 0.15],
+    ["المطبخ والأدوات", [46], 0],
+    ["الملابس", [35], 0],
+    ["Pflege: Übergabe und Dokumentation", [50, 47], 0.04],
+    ["الصفات وعكسها", [60], 0],
+    ["الأرقام", [20], 1],
+    ["كيف تسأل", [24], 0.2],
+    ["كلمات من الكتب", [110, 64, 36], 0.03],
+    ["جمل للمكالمات", [22], 0],
+    ["كلمات الدرس العاشر", [30], 0],
+    ["مراجعة قبل الامتحان", [58], 0.25],
+  ],
+};
+MORE.en = MORE.ar.map(([name, ...rest], n) => [
+  /[\u0600-\u06ff]/.test(name)
+    ? ["Travel", "Food", "Verbs with prepositions", "Shopping", "Weather", "University"][n % 6] +
+      ` ${Math.floor(n / 6) + 1}`
+    : name,
+  ...rest,
+]);
+const PARTS = { ar: "الجزء", en: "Part" };
+const rest = (ui) =>
+  MORE[ui].flatMap(([name, parts], n) =>
+    parts.map((cards, part) => [
+      name,
+      parts.length > 1 ? `${PARTS[ui]} ${part + 1}` : PARTS[ui],
+      Array.from({ length: cards }, (_, i) => ({
+        id: `x${n}-${part}-${i}`,
+        front: `Das ist Satz ${i + 1} aus Heft ${n + 1}.${part + 1}.`,
+        back: `جملة ${i + 1}`,
+      })),
+    ]),
+  );
 
 /** Where the learner stands: one session done, one half done, and a few picks used before. */
 export function lookProgress(board, today, now) {
@@ -132,6 +195,15 @@ export function lookProgress(board, today, now) {
   say(home, 30, 42, [1, today + 1, 0]);
   for (const n of [7, 19, 34]) marks[home[n]] = [1, today + 1, 1];
   say(keys(2), 0, 6, [1, today + 1, 0]);
+  for (const [name, , share] of MORE.ar) {
+    const list = board.flatMap((one, n) =>
+      one[0] === name || one[0] === MORE.en[MORE.ar.findIndex((other) => other[0] === name)][0]
+        ? keys(n)
+        : [],
+    );
+    say(list, 0, Math.round(list.length * share), [2, today + 3, 0]);
+    if (share > 0.1 && share < 0.6) say(list, 2, 4, [1, today + 1, 1]);
+  }
   const set = (at, from, list, done, hours) => ({
     id: `s${(now - at * 86_400_000).toString(36)}`,
     kind: "mix",
@@ -146,7 +218,7 @@ export function lookProgress(board, today, now) {
     sets: [
       set(6, [board[0][0]], home, "300", 2),
       set(4, [`${board[2][0]}\n${board[2][1]}`], keys(2), "0", 26),
-      set(9, [board[4][0]], keys(4), "0", 74),
+      set(9, [board[2][0], board[4][0]], [...keys(2), ...keys(4)], "00", 74),
     ],
   };
 }

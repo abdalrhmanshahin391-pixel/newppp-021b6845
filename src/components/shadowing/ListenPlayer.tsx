@@ -7,15 +7,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-import {
-  MessageCircle,
-  Pause,
-  Play,
-  SkipBack,
-  SkipForward,
-  SlidersHorizontal,
-  X,
-} from "lucide-react";
+import { X } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { shuffled, type Marks } from "@/lib/shadowing/progress";
 import { isTicked } from "@/lib/shadowing/sets";
@@ -23,6 +15,7 @@ import { playQuiet, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText } from "@/lib/voice/free-voice";
 import { watchDownload } from "@/lib/voice/maker";
 import { CardWords, plainText } from "./CardText";
+import { PauseMark, PlayMark } from "./Glyphs";
 import { bringing, noVoice, useStage } from "./ShadowSession";
 import { TickMark } from "./Pages";
 
@@ -389,7 +382,6 @@ export function ListenPlayer({
             aria-expanded={options}
             onClick={() => setOptions(!options)}
           >
-            <SlidersHorizontal aria-hidden="true" />
             <span>{t("Options", "خيارات")}</span>
           </button>
           <button
@@ -397,7 +389,6 @@ export function ListenPlayer({
             onClick={() => go(at - 1)}
             aria-label={t("Card before", "الكرت اللي قبله")}
           >
-            <SkipBack aria-hidden="true" />
             <span>{t("Back", "اللي قبله")}</span>
           </button>
           <button
@@ -406,14 +397,13 @@ export function ListenPlayer({
             onClick={() => (playing ? stop() : go(at))}
             aria-label={playing ? t("Pause", "إيقاف") : t("Play", "تشغيل")}
           >
-            {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
+            {playing ? <PauseMark /> : <PlayMark />}
           </button>
           <button
             type="button"
             onClick={() => go(at + 1)}
             aria-label={t("Next card", "الكرت اللي بعده")}
           >
-            <SkipForward aria-hidden="true" />
             <span>{t("Next", "اللي بعده")}</span>
           </button>
           <button
@@ -422,7 +412,6 @@ export function ListenPlayer({
             aria-pressed={how.say}
             onClick={() => change({ say: !how.say })}
           >
-            <MessageCircle aria-hidden="true" />
             <span>{t("Time to say it", "وقت تقولها")}</span>
           </button>
         </div>

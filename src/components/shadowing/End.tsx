@@ -117,21 +117,16 @@ export function End({
         </div>
       }
       page={
-        <div className="sh-strip" data-one>
-          <div data-on>
-            <div className="sh-page">
-              <PageLines
-                rising
-                lines={lines.map((r) => ({
-                  key: r.item.key,
-                  text: r.item.text,
-                  lang: r.item.lang,
-                  light: LIGHTS[r.outcome],
-                  note: when[r.outcome],
-                }))}
-              />
-            </div>
-          </div>
+        <div className="sh-page">
+          <PageLines
+            lines={lines.map((r) => ({
+              key: r.item.key,
+              text: r.item.text,
+              lang: r.item.lang,
+              light: LIGHTS[r.outcome],
+              note: when[r.outcome],
+            }))}
+          />
         </div>
       }
     />

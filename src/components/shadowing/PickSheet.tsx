@@ -1,11 +1,16 @@
 import { useMemo, useState } from "react";
+import type { ShadowItem } from "@/lib/shadowing/cards";
 import { tally, type Kind, type Marks } from "@/lib/shadowing/progress";
+import { InkLine } from "./Pages";
 import { ShadowPicker, type SubjectGroup } from "./ShadowPicker";
 import { cardsIn } from "./count";
 import { SideSheet } from "./SideSheet";
 import { cardsFrom, fromOf, subsFrom } from "./picks";
 
 const KINDS: Kind[] = ["mix", "hard", "due", "new"];
+
+/** A pick of several things that the learner started before. */
+export type KeptPick = { id: string; name: string; state: string; items: ShadowItem[] };
 
 /** Picks several subjects, single sub-subjects, or only the hard, due or new cards among them. */
 export function PickSheet({
@@ -16,6 +21,8 @@ export function PickSheet({
   kinds,
   marks,
   today,
+  kept,
+  onKept,
   onReady,
   onClose,
 }: {
@@ -26,6 +33,8 @@ export function PickSheet({
   kinds: Record<Kind, string>;
   marks: Marks;
   today: number;
+  kept: KeptPick[];
+  onKept: (id: string) => void;
   onReady: (ticked: Set<string>, kind: Kind) => void;
   onClose: () => void;
 }) {
@@ -41,7 +50,7 @@ export function PickSheet({
   return (
     <SideSheet
       lang={lang}
-      title={t("Pick your cards", "اختار كروتك")}
+      title={t("Pick several", "أكثر من مادة")}
       onClose={onClose}
       foot={
         <button
@@ -56,6 +65,24 @@ export function PickSheet({
         </button>
       }
     >
+      {kept.length > 0 && (
+        <section className="sh-kept">
+          <h3>{t("Your picks from before", "اخترتها من قبل")}</h3>
+          <ul>
+            {kept.map((one) => (
+              <li key={one.id}>
+                <button type="button" className="sh-row" onClick={() => onKept(one.id)}>
+                  <b>
+                    <bdi>{one.name}</bdi>
+                  </b>
+                  <small>{one.state}</small>
+                  <InkLine items={one.items} marks={marks} />
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <ShadowPicker
         lang={lang}
         subjects={subjects}
