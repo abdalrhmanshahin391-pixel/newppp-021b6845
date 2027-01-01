@@ -4,9 +4,16 @@ import { AudioLines, Headphones, Layers, Mic } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { SplashField } from "@/components/language/SplashField";
-import { askForMicrophone, hearingMode } from "@/components/repeat/repeat-voice";
+import { askForMicrophone, canHear } from "@/components/repeat/repeat-voice";
 import { useActiveLanguage, useLanguageResolved } from "@/lib/language-scope";
-import { once, shadowItems, unsaid, type ShadowItem, type ShadowLang } from "@/lib/shadowing/cards";
+import {
+  isShadowLang,
+  once,
+  shadowItems,
+  unsaid,
+  type ShadowItem,
+  type ShadowLang,
+} from "@/lib/shadowing/cards";
 import {
   dayOf,
   markAfter,
@@ -37,11 +44,12 @@ import {
   withNew,
   type CardSet,
 } from "@/lib/shadowing/sets";
-import { soundName, soundTip } from "@/lib/shadowing/tips";
+import { hasName, soundName, soundTip } from "@/lib/shadowing/tips";
 import { readCards, useCardsVersion } from "@/lib/use-flashcards";
 import { useStudySubjects } from "@/lib/use-study-subjects";
 import { wakeAudio } from "@/lib/voice/audio";
 import { peekVoice, prepareVoice } from "@/lib/voice/free-voice";
+import { plainText, useLettersOf } from "./CardText";
 import { ListenPlayer, type QueueItem } from "./ListenPlayer";
 import { ShadowPicker, type SubjectGroup } from "./ShadowPicker";
 import { KeptSets, sessionsCount, SetBoard } from "./ShadowSets";
@@ -109,7 +117,11 @@ export function ShadowingPage({
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
   const active = useActiveLanguage();
   const resolved = useLanguageResolved();
-  const deck: ShadowLang | null = active === "de" ? "de" : !active || active === "en" ? "en" : null;
+  const deck: ShadowLang | null = !active ? "en" : isShadowLang(active) ? active : null;
+  useLettersOf(deck);
+  // Known once the page is open: whether this browser can hear the learner in this language.
+  const [hears, setHears] = useState(true);
+  useEffect(() => setHears(!deck || deck === "de" || deck === "en" || canHear(deck)), [deck]);
   const study = useStudySubjects();
   const version = useCardsVersion();
   const [ready, setReady] = useState(false);
@@ -140,7 +152,7 @@ export function ShadowingPage({
           name: group.name,
           subs,
           items: once(subs.flatMap((one) => one.items)),
-          unsaid: cards.reduce((n, list) => n + unsaid(list), 0),
+          unsaid: cards.reduce((n, list) => n + unsaid(list, deck), 0),
         };
       })
       .filter((group) => group.items.length);
@@ -239,7 +251,7 @@ export function ShadowingPage({
   const speak = async (items: ShadowItem[], name: string, part?: Part) => {
     if (!items.length) return;
     wakeAudio(); // inside the tap, before anything waits
-    if (hearingMode() === "none") {
+    if (!canHear(items[0].lang)) {
       setProblem("deaf");
       return;
     }
@@ -412,6 +424,7 @@ export function ShadowingPage({
           <SetBoard
             key={set.id}
             lang={lang}
+            speaks={hears}
             name={title}
             made={madeAt(set)}
             sessions={sessions}
@@ -459,13 +472,13 @@ export function ShadowingPage({
     <div className="sh min-h-screen">
       <SiteHeader />
       <main dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
-        <Hero lang={lang} />
+        <Hero lang={lang} speaks={hears} />
         <section className="sh-wrap">
           {!ready ? (
             <div className="sh-wait" role="status" aria-label={t("Loading", "عم نحمّل")} />
           ) : !deck ? (
             <div className="sh-empty">
-              <h2>{t("German and English for now", "للألماني والإنجليزي حاليًا")}</h2>
+              <h2>{t("Not in this language yet", "لسا مش موجودة بهاللغة")}</h2>
               <p>
                 {t(
                   "Shadowing doesn't have a voice for this language yet. Switch your learning language from the menu to practise.",
@@ -523,7 +536,7 @@ export function ShadowingPage({
                       </button>
                     ))}
                   </div>
-                  <div className="sh-act" data-three={many <= 1 || undefined}>
+                  <div className="sh-act" data-three={(many <= 1 && hears) || undefined}>
                     <button
                       type="button"
                       className="sh-go is-sets"
@@ -557,7 +570,7 @@ export function ShadowingPage({
                         </small>
                       </span>
                     </button>
-                    {many <= 1 && (
+                    {many <= 1 && hears && (
                       <button
                         type="button"
                         className="sh-go is-second is-speak"
@@ -580,15 +593,33 @@ export function ShadowingPage({
                   </div>
                   <p className="sh-mix">
                     {many > 1
-                      ? t(
-                          "Listen or speak thirty at a time. Your sessions are kept, so you carry on where you stopped.",
-                          "اسمع أو احكي ثلاثين ثلاثين. جلساتك بتضل محفوظة، وبتكمّل من وين وقفت.",
-                        )
+                      ? !hears
+                        ? t(
+                            "Listen thirty at a time. Your sessions are kept, so you carry on where you stopped.",
+                            "اسمع ثلاثين ثلاثين. جلساتك بتضل محفوظة، وبتكمّل من وين وقفت.",
+                          )
+                        : t(
+                            "Listen or speak thirty at a time. Your sessions are kept, so you carry on where you stopped.",
+                            "اسمع أو احكي ثلاثين ثلاثين. جلساتك بتضل محفوظة، وبتكمّل من وين وقفت.",
+                          )
                       : t(
                           `A session is kept with its ticks, so you can come back to it. With more than ${EACH} cards you get more sessions.`,
                           `الجلسة بتضل محفوظة مع الصح اللي فيها، وبترجعلها أي وقت. وإذا زادوا عن ${EACH} كرت بيصير عندك أكثر من جلسة.`,
                         )}
                   </p>
+                  {!hears && (
+                    <p className="sh-note" data-calm>
+                      {deck === "hy"
+                        ? t(
+                            "Armenian is for listening for now: iPads and iPhones can't check spoken Armenian yet. In the player, turn on “Time to say it” and say each card after the voice.",
+                            "الأرميني للاستماع حاليًا: الآيباد والآيفون لسا ما بيقدروا يفحصوا نطقك بالأرميني. من المشغّل شغّل «وقت تقولها» واحكي كل كرت ورا الصوت.",
+                          )
+                        : t(
+                            "This browser can't check what you say in this language. Open Uzywa in Safari or Chrome to speak, or listen here.",
+                            "هاد المتصفح ما بيقدر يفحص نطقك بهاللغة. افتح Uzywa على سفاري أو كروم عشان تحكي، أو اسمع هون.",
+                          )}
+                    </p>
+                  )}
                   {trouble && (
                     <p className="sh-note" role="alert">
                       {trouble}
@@ -604,7 +635,7 @@ export function ShadowingPage({
   );
 }
 
-function Hero({ lang }: { lang: Lang }) {
+function Hero({ lang, speaks }: { lang: Lang; speaks: boolean }) {
   const title = useRef<HTMLHeadingElement>(null);
   const words = useRef<HTMLDivElement>(null);
   return (
@@ -615,9 +646,13 @@ function Hero({ lang }: { lang: Lang }) {
           Shadowing
         </h1>
         <p>
-          {lang === "ar"
-            ? "اسمع كروتك كلها، أو قولها ورا الصوت واعرف أي صوت بدك تصلّح."
-            : "Listen to all your cards, or say them back and find out which sound to fix."}
+          {speaks
+            ? lang === "ar"
+              ? "اسمع كروتك كلها، أو قولها ورا الصوت واعرف أي صوت بدك تصلّح."
+              : "Listen to all your cards, or say them back and find out which sound to fix."
+            : lang === "ar"
+              ? "اسمع كروتك كلها، وقول كل كرت ورا الصوت."
+              : "Listen to all your cards, and say each one after the voice."}
         </p>
       </div>
     </section>
@@ -677,7 +712,7 @@ function End({
       </p>
       {top && tip && (
         <div className="sh-sound">
-          <strong dir="ltr" data-long={top === "length" || top === "article" || undefined}>
+          <strong dir="ltr" data-long={hasName(top) || undefined}>
             {t(soundName(top).en, soundName(top).ar)}
           </strong>
           <div>
@@ -691,7 +726,7 @@ function End({
           {back.map((r) => (
             <li key={r.item.key}>
               <bdi dir="ltr" lang={r.item.lang}>
-                {r.item.text}
+                {plainText(r.item.text)}
               </bdi>
               <span>{when[r.outcome]}</span>
             </li>

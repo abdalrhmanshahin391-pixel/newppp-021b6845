@@ -40,10 +40,33 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps ${{ matrix.browser }}
       - name: Both pages offline, phone / iPad / laptop, Arabic and English
-        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="samples|sets-later" node scripts/check-shadowing.mjs
+        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="${{ matrix.browser == 'webkit' && '-(fr|es|hy|ja|ko)-' || 'samples|sets-later' }}" node scripts/check-shadowing.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: shadowing-${{ matrix.browser }}
           path: output/shadowing/*.png
           if-no-files-found: ignore
+  own-cards:
+    # Only by hand, since it fetches whole voices: new sentences in French, Spanish and Armenian.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps webkit chromium
+          pip install -q faster-whisper numpy
+      - name: The learner's own device says them, and a listener writes down what it heard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download shadowing-voice-v1 -p en.onnx -p hy.onnx -D "$RUNNER_TEMP"
+          MODELS="$RUNNER_TEMP" PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/voice-engine/check-own-cards.mjs "$RUNNER_TEMP/said"
+          python scripts/voice-engine/check.py "$RUNNER_TEMP/said"

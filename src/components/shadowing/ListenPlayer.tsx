@@ -5,7 +5,9 @@ import { shuffled, type Marks } from "@/lib/shadowing/progress";
 import { isTicked } from "@/lib/shadowing/sets";
 import { playQuiet, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText } from "@/lib/voice/free-voice";
-import { useStage } from "./ShadowSession";
+import { watchDownload } from "@/lib/voice/maker";
+import { CardWords, plainText } from "./CardText";
+import { bringing, noVoice, useStage } from "./ShadowSession";
 import { TickMark } from "./ShadowSets";
 
 export type QueueItem = ShadowItem & {
@@ -16,6 +18,9 @@ export type QueueItem = ShadowItem & {
 const PACES = [1, 1.25, 0.75];
 const TIMES = [1, 2, 3];
 const BETWEEN_MS = 700;
+/** A card that nothing can say stays this long, and after so many in a row the player stops. */
+const READ_MS = 2600;
+const SILENT_CARDS = 3;
 /** How many cards ahead get their voice ready. */
 const AHEAD = 4;
 /** The height of one line of the list; it is drawn only where it is looked at, so 2,000 are fine. */
@@ -78,6 +83,11 @@ export function ListenPlayer({
   const [playing, setPlaying] = useState(true);
   const [mute, setMute] = useState(false);
   const [lit, setLit] = useState(0);
+  /** Nothing on this device can say the card: it is passed over, and the card says why. */
+  const [silent, setSilent] = useState(false);
+  const [waiting, setWaiting] = useState(false);
+  const [download, setDownload] = useState<number | null>(null);
+  useEffect(() => watchDownload(setDownload), []);
   const [how, setHow] = useState<How>(() => read(HOW, usual));
 
   // What the running loop reads, so a change never has to start it over.
@@ -101,19 +111,23 @@ export function ListenPlayer({
       run.current = abort;
       setPlaying(true);
       setMute(false);
+      let passed = 0;
       for (let n = from; !signal.aborted;) {
         const list = now.current.queue;
         const item = list[n];
         setAt(n);
         setLit(0);
+        setSilent(false);
         write(PLACE, { scope, key: item.key });
         for (let said = 0; said < now.current.how.times; said += 1) {
           let began = performance.now();
+          setWaiting(true);
           const heard = await sayText(item.text, item.lang, {
             signal,
             pace: now.current.how.pace,
             onStart: () => {
               began = performance.now();
+              setWaiting(false);
               list
                 .slice(n + 1, n + 1 + AHEAD)
                 .forEach((next) => void prepareVoice(next.text, next.lang));
@@ -121,6 +135,15 @@ export function ListenPlayer({
             onWord: setLit,
           });
           if (signal.aborted) return;
+          setWaiting(false);
+          setSilent(heard === "no-voice");
+          passed = heard === "no-voice" ? passed + 1 : 0;
+          // Card after card without a voice: going on would only flick through them.
+          if (passed === SILENT_CARDS) return stop();
+          if (heard === "no-voice") {
+            await playQuiet(READ_MS, signal);
+            break;
+          }
           if (heard === "blocked") {
             stop();
             setMute(true);
@@ -194,7 +217,7 @@ export function ListenPlayer({
   useEffect(() => {
     if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: item.text,
+      title: plainText(item.text),
       artist: item.meaning,
       album: item.from,
     });
@@ -245,7 +268,6 @@ export function ListenPlayer({
     };
   }, [playing]);
 
-  const words = item.text.split(/\s+/).filter(Boolean);
   const following = <T,>(list: T[], one: T) => list[(list.indexOf(one) + 1) % list.length];
 
   return (
@@ -270,17 +292,16 @@ export function ListenPlayer({
               className="sh-line"
               dir="ltr"
               lang={item.lang}
-              aria-label={item.text}
+              aria-label={plainText(item.text)}
               data-long={item.text.length > 48 || undefined}
             >
-              {words.map((word, n) => (
-                <span key={n} data-look={n < lit ? "on" : undefined}>
-                  {word}
-                  {n < words.length - 1 ? " " : ""}
-                </span>
-              ))}
+              <CardWords text={item.text} look={(n) => (n < lit ? "on" : "")} />
             </p>
             {item.meaning && <p className="sh-meaning">{item.meaning}</p>}
+            {silent && <p className="sh-aside">{noVoice(item.lang, t)}</p>}
+            {waiting && !silent && download !== null && download < 1 && (
+              <p className="sh-aside">{bringing(download, t)}</p>
+            )}
           </div>
         </div>
         <Queue
@@ -445,7 +466,7 @@ function Queue({
               <button type="button" aria-current={n === at || undefined} onClick={() => onPick(n)}>
                 <small>{n + 1}</small>
                 <span>
-                  <b lang={item.lang}>{item.text}</b>
+                  <b lang={item.lang}>{plainText(item.text)}</b>
                   {item.meaning && <bdi>{item.meaning}</bdi>}
                 </span>
               </button>
@@ -453,7 +474,7 @@ function Queue({
                 type="button"
                 role="checkbox"
                 aria-checked={isTicked(marks[item.key])}
-                aria-label={`${tick}: ${item.text}`}
+                aria-label={`${tick}: ${plainText(item.text)}`}
                 onClick={() => onTick(item, !isTicked(marks[item.key]))}
               >
                 <TickMark />

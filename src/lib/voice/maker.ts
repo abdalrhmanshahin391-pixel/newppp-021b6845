@@ -42,9 +42,7 @@ function giveUp(reason: string) {
   broken = true;
   worker?.terminate();
   worker = null;
-  delete open.de;
-  delete open.en;
-  delete open.hy;
+  for (const lang of Object.keys(open) as VoiceLang[]) delete open[lang];
   setShare(null);
   const left = [...waiting.entries()];
   waiting.clear();
@@ -222,7 +220,7 @@ function nextInLine() {
   next?.go(true);
 }
 /** Nothing else on this device can say it: a text waits for this voice, however long it takes. */
-export const onlyThisVoice = (lang: VoiceLang) => needsOwnVoice(lang) && !deviceVoice(lang);
+export const onlyThisVoice = (lang: string) => needsOwnVoice(lang) && !deviceVoice(lang);
 /** The learner hears this one now. */
 export function hurryClip(text: string, lang: VoiceLang): void {
   wanted = nameOf(text, lang);

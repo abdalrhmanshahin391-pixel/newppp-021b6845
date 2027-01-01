@@ -8,12 +8,13 @@
 
 import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { plainJapanese } from "@/lib/japanese";
+import { wordsBegun } from "@/lib/shadowing/words";
 
 /** The language tag speech recognisers and browser voices go by. */
 export const SPEECH_TAG: Record<"en" | "de", string> = { en: "en-US", de: "de-DE" };
 
 /** The same for any language: a course's own tag, else the code as it is. */
-function speechTag(lang: string): string {
+export function speechTag(lang: string): string {
   if (lang === "en" || lang === "de") return SPEECH_TAG[lang];
   const course = courseLanguage(lang);
   return course ? COURSE_LANGUAGES[course].speech : lang;
@@ -345,7 +346,7 @@ export async function browserVoice(
     };
     utterance.onboundary = (event) => {
       if (event.name && event.name !== "word") return;
-      onWord?.(text.slice(0, event.charIndex).split(/\s+/).filter(Boolean).length + 1);
+      onWord?.(wordsBegun(text, event.charIndex));
     };
     utterance.onend = () => finish(started);
     utterance.onerror = () => finish(false);

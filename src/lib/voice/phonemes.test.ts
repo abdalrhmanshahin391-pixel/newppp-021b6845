@@ -3,7 +3,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { fromPause, leadFor, phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
+import {
+  asRead,
+  fromPause,
+  leadFor,
+  phonemesOf,
+  tidy,
+  wordTimes,
+  type VoiceLang,
+} from "./phonemes.ts";
 
 const { default: start } = await import(
   new URL("../../../public/voice-engine/espeak-ng.js", import.meta.url).href
@@ -56,6 +64,40 @@ const armenianDictionary = (text: string) =>
     " ",
   );
 
+// French and Spanish are added in the same way, each to a dictionary of its own.
+for (const [lang, about, lines] of [
+  [
+    "fr",
+    "name French (France)\nlanguage fr-fr\nlanguage fr\n\ndictrules 1\ntunes s3 c3 q3 e3\n",
+    [
+      ["Ma grand-mère est gentille.", "ma ɡʁˈɑ̃mˈɛʁ ɛ ʒɑ̃tˈij."],
+      ["L'eau est froide.", "lˈo ɛ fʁwˈad."],
+      ["Et toi?", "e twˈa?"],
+    ],
+  ],
+  [
+    "es",
+    "name Spanish (Spain)\nlanguage es\ndictrules 1\ntunes s6 c6 q6 e6\n",
+    [["El niño está celoso de su hermana.", "el nˈiɲo estˈa θelˈoso ðe su eɾmˈana."]],
+  ],
+] as const) {
+  const romance = await start();
+  const dict = readFileSync(
+    new URL(`../../../public/voice-engine/${lang}_dict.bin`, import.meta.url),
+  );
+  romance.FS_createPath("/", `${SOUNDS.slice(1)}/lang/roa`, true, true);
+  romance.FS_createDataFile(SOUNDS, `${lang}_dict`, new Uint8Array(dict), true, true, true);
+  const text = new TextEncoder().encode(about);
+  romance.FS_createDataFile(`${SOUNDS}/lang/roa`, lang, text, true, true, true);
+  const voice = new romance.eSpeakNGWorker();
+  voice.set_voice(lang, "", 0, 0, 0);
+  const says = (line: string) =>
+    (voice.synthesize_and_get_phonemes(line, () => false) as string).replace(/\s*\n\s*/g, " ");
+  test(`${lang}: the sounds are the ones the recordings use`, () => {
+    for (const [line, sounds] of lines) assert.equal(phonemesOf(line, lang, says), sounds);
+  });
+}
+
 test("Armenian sounds, in the letters that the voice says best", () => {
   for (const [text, sounds] of [
     ["Քանի՞ տարեկան է քո եղբայրը։", "kʰanˈi tˌaɾekˈan e kʰˈo jeʁbˈajɾə?"],
@@ -98,4 +140,13 @@ test("silence is cut and the loudness evened", () => {
   assert.ok(Math.abs(start - 0.44) < 0.03);
   assert.ok(audio.length / rate < 1.25);
   assert.ok(audio.reduce((n, v) => Math.max(n, Math.abs(v)), 0) > 0.1);
+});
+
+test("French: what the dictionary would read as English is written the way it is said", () => {
+  assert.equal(asRead("J'ai mal au dos.", "fr"), "J'ai mal au dau.");
+  assert.equal(asRead("J'habite à Amman.", "fr"), "J'habite à ammane.");
+  assert.equal(asRead("Tu devrais dormir plus, non?", "fr"), "Tu devrais dormir pluss, non?");
+  for (const same of ["Je ne dors plus.", "de plus en plus", "une dose", "le fils", "Rome"])
+    assert.equal(asRead(same, "fr"), same);
+  assert.equal(asRead("el dos de mayo", "es"), "el dos de mayo");
 });

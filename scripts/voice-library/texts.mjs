@@ -1,34 +1,40 @@
-// Collects every German and English text the shadowing page can be asked to say: the lesson words
-// and their examples, the "sentences" stops, the talk lessons' examples and tables, the Repeat
-// game's sentences and the sample flashcards. Prints { de: [[key, text]], en: [[key, text]] }, and
-// the same of the Armenian lessons as "hy", said by armenian/.
+// Collects every text of the lessons that the shadowing page can be asked to say: the lesson words
+// and their examples, the "sentences" stops, the talk lessons' examples and tables, and for German
+// and English the Repeat game's sentences and the sample flashcards. Prints { de: [[key, text]], … },
+// one list for each language: de, en, fr and es are said by make.py, hy by armenian/, ja and ko by
+// asian/.
 // Run: node scripts/voice-library/texts.mjs > voice-texts.json
 import { readdirSync, readFileSync } from "node:fs";
+import { foldJapanese } from "../../src/lib/japanese.ts";
 import { cleanLine, speakable, textKey } from "../../src/lib/shadowing/cards.ts";
 import { SENTENCES, SENTENCES_DE } from "../../src/lib/repeat/sentences.ts";
+import { asRead } from "../../src/lib/voice/phonemes.ts";
 
 const root = new URL("../../", import.meta.url);
-const found = { de: new Map(), en: new Map(), hy: new Map() };
+const COURSES = {
+  german: "de",
+  english: "en",
+  armenian: "hy",
+  french: "fr",
+  spanish: "es",
+  japanese: "ja",
+  korean: "ko",
+};
+const found = Object.fromEntries(Object.values(COURSES).map((lang) => [lang, new Map()]));
 /** An Armenian line to say out loud: no gap or formula, and no pair of one letter ("Ա ա"). */
 const speakableArmenian = (line) =>
   /\p{Script=Armenian}/u.test(line) &&
   !/[\p{Script=Latin}\p{Script=Arabic}_/\\→←↔=+|<>*#@[\]{}~•·…]|\.{3}/u.test(line) &&
   !/^\p{Lu} \p{Ll}$/u.test(line);
 const add = (lang, raw) => {
-  const text = cleanLine(String(raw ?? ""));
-  if ((lang === "hy" ? speakableArmenian : speakable)(text) && !found[lang].has(textKey(text)))
-    found[lang].set(textKey(text), text);
+  const text = cleanLine(foldJapanese(String(raw ?? "")));
+  const can = lang === "hy" ? speakableArmenian(text) : speakable(text, lang);
+  if (can && !found[lang].has(textKey(text))) found[lang].set(textKey(text), text);
 };
 
 const folder = new URL("supabase/migrations/", root);
 for (const name of readdirSync(folder).sort()) {
-  const lang = /_german_[abc]\d/.test(name)
-    ? "de"
-    : /_english_[abc]\d/.test(name)
-      ? "en"
-      : /_armenian_[abc]\d/.test(name)
-        ? "hy"
-        : null;
+  const lang = COURSES[/_([a-z]+)_[abc]\d/.exec(name)?.[1]];
   if (!lang) continue;
   const sql = readFileSync(new URL(name, folder), "utf8");
   for (const [, body] of sql.matchAll(/\$json\$([\s\S]*?)\$json\$/g)) {
@@ -40,7 +46,8 @@ for (const name of readdirSync(folder).sort()) {
     }
     for (const row of Array.isArray(rows) ? rows : []) {
       for (const word of row.words ?? []) {
-        add(lang, word.article ? `${word.article} ${word.word}` : word.word);
+        const between = word.article?.endsWith("'") ? "" : " ";
+        add(lang, word.article ? word.article + between + word.word : word.word);
         add(lang, word.example);
       }
       for (const sentence of row.sentences ?? []) add(lang, sentence.text);
@@ -68,5 +75,16 @@ for (const [lang, start, end] of [
 }
 
 process.stdout.write(
-  JSON.stringify(Object.fromEntries(Object.entries(found).map(([lang, all]) => [lang, [...all]]))),
+  JSON.stringify(
+    Object.fromEntries(
+      Object.entries(found).map(([lang, all]) => [
+        lang,
+        // [key, text], and the text as the dictionary should see it where that is another.
+        [...all].map(([key, text]) => {
+          const read = asRead(text, lang);
+          return read === text ? [key, text] : [key, text, read];
+        }),
+      ]),
+    ),
+  ),
 );

@@ -1,26 +1,48 @@
 name: Shadowing voice
 # Records the shadowing page's voice (scripts/voice-library) on GitHub's free machines and keeps it
-# as a release, from which the site's /api/voice serves it. Run it by hand when the
-# lessons get new words; nothing here touches the site or its database.
+# as a release, from which the site's /api/voice serves it. Run it by hand when the lessons get new
+# words, for the languages that need it; nothing here touches the site or its database.
 on:
   workflow_dispatch:
+    inputs:
+      langs:
+        description: "Languages to record: some of de, en, fr and es with commas, or ja, or ko"
+        required: true
+        default: "fr,es"
+      old:
+        description: "To record only new or corrected lines of one language (not ja or ko): the release file that has the others"
+        default: ""
+      parts:
+        description: "ja or ko: only these parts, like [3,7], for a run that lost some; the others come from it"
+        default: ""
+      from:
+        description: "With parts: the number of that run"
+        default: ""
+      trial:
+        description: "Only a handful of lines, and nothing kept"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
-  group: shadowing-voice
-  cancel-in-progress: true
+  # Japanese and Korean take hours on most of the machines: start one after the other.
+  group: shadowing-voice-${{ inputs.langs }}${{ inputs.parts }}
+  cancel-in-progress: ${{ inputs.langs != 'ja' && inputs.langs != 'ko' }}
 env:
-  PARTS: 20
+  PARTS: 16
 jobs:
   record:
+    if: inputs.langs != 'ja' && inputs.langs != 'ko'
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        part: ${{ fromJSON(inputs.old && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]') }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -32,40 +54,146 @@ jobs:
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub faster-whisper
           python -m spacy download en_core_web_sm
-      - run: |
+      - env:
+          LANGS: ${{ inputs.langs }}
+          OLD: ${{ inputs.old }}
+        run: |
           node scripts/voice-library/texts.mjs > voice-texts.json
-          python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out
-          cat out/sum-*.json; python -c "import json,glob; [print(d) for f in glob.glob('out/doubts-*') for d in json.load(open(f))[:40]]"
+          [ -n "$OLD" ] && PARTS=1
+          python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out "$LANGS"
+          cat out/sum-*.json
       - uses: actions/upload-artifact@v4
         with:
           name: voice-${{ matrix.part }}
           path: out
-  # The packs become one release, from which the admin page copies them to the site.
+  # Japanese and Korean (voice-library/asian): a bigger voice that is slower to read, and two listeners
+  # that send back what it reads wrongly.
+  asian:
+    if: inputs.langs == 'ja' || inputs.langs == 'ko'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      # Some machines stay free for the other checks.
+      max-parallel: 16
+      matrix:
+        part: ${{ fromJSON(inputs.parts || inputs.trial && '[0]' || inputs.langs == 'ko' && '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 numpy soundfile huggingface_hub faster-whisper
+          if [ "${{ inputs.langs }}" = ja ]; then pip install -q pyopenjtalk; fi
+          node scripts/voice-library/texts.mjs > voice-texts.json
+          node scripts/voice-library/asian/texts.mjs voice-texts.json ${{ inputs.langs }} > lines.json
+      - name: Reading and listening, and the doubtful ones again
+        run: |
+          here=scripts/voice-library/asian
+          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || inputs.langs == 'ko' && 16 || 32 }}"
+          # Whatever the time, something is kept: no new round of doubtful lines after three hours.
+          python $here/fetch.py $part
+          export HF_HUB_OFFLINE=1
+          for take in 0 1 2 3; do [ $SECONDS -gt 10800 ] && break
+            while code=0; python $here/read.py $part $take || code=$?; [ $code = 3 ]; do :; done
+            [ $code = 0 ]
+            python $here/listen.py $part
+          done
+          python $here/pack.py $part out
+      - if: inputs.trial
+        run: for file in $(ls work/*.0.wav | head -12); do ffmpeg -v error -y -i $file -ac 1 -b:a 64k x.mp3; echo "MP3 $(basename $file .wav) $(base64 -w0 x.mp3)"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out
+  # The clips of a language become one file of the release. The site keeps every stretch of it for good
+  # (see src/lib/voice/voice-files.ts), so once its list (public/voice/<lang>.txt) is live, a new
+  # recording needs a new name here and there.
   keep:
-    needs: record
+    needs: [record, asian]
+    # Whole or not at all: a part that broke off is run again before anything is kept.
+    if: always() && !inputs.trial && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
+      actions: read
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
       - uses: actions/download-artifact@v4
         with:
           pattern: voice-*
           merge-multiple: true
           path: out
+      - if: inputs.from != ''
+        uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          merge-multiple: true
+          path: out
+          run-id: ${{ inputs.from }}
+          github-token: ${{ github.token }}
+      - if: inputs.langs == 'ja' || inputs.langs == 'ko'
+        name: Every part is there
+        run: '[ "$(ls out/voice-*.json | wc -l)" = ${{ inputs.langs == ''ko'' && 16 || 32 }} ]'
       - env:
           GH_TOKEN: ${{ github.token }}
+          LANGS: ${{ inputs.langs }}
+          OLD: ${{ inputs.old }}
         run: |
           python3 scripts/voice-library/index.py out
-          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Served by the site through /api/voice."
-          gh release upload shadowing-voice-v1 out/voice-*.json out/index.json out/doubts.json --clobber
-      # The site keeps every stretch for good (see src/lib/voice/voice-files.ts), so the joined files
-      # are left here to be put in under a new name, together with their lists.
-      - run: node scripts/voice-library/pack.mjs out
+          if [ -n "$OLD" ]; then
+            gh release download shadowing-voice-v1 --repo ${{ github.repository }} -p "$OLD" -D old
+            node scripts/voice-library/pack.mjs out "old/$OLD" "$LANGS"
+          else node scripts/voice-library/pack.mjs out; fi
       - uses: actions/upload-artifact@v4
         with:
           name: clips
           path: |
             out/clips-*.bin
+            out/doubts.json
             public/voice/*.txt
+      - name: To the release, where a file of that name is not there yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          there=$(gh release view shadowing-voice-v1 --repo ${{ github.repository }} --json assets --jq '.assets[].name')
+          for file in out/clips-*.bin; do
+            name=$(basename "$file" .bin)
+            if grep -qx "$name.bin" <<< "$there"; then echo "$name.bin is there already: give the new one a new name"; continue; fi
+            # An upload that breaks off leaves its name taken, so the next try has another: VOICE_FILES
+            # (src/lib/voice/voice-files.ts) has to say the one printed here.
+            for more in "" b c; do
+              cp "$file" "$name$more.bin" 2>/dev/null
+              if gh release upload shadowing-voice-v1 "$name$more.bin" --repo ${{ github.repository }}; then echo "KEPT $name$more.bin"; break; fi
+              [ "$more" = c ] && exit 1
+              sleep 20
+            done
+          done
+      - name: The lists, the doubts and the voices' styles, for the log
+        env:
+          LANGS: ${{ inputs.langs }}
+        run: |
+          for lang in ${LANGS//,/ }; do gzip -9c public/voice/$lang.txt | base64 -w 200 | sed "s/^/LIST-$lang /"; done
+          gzip -9c out/doubts.json | base64 -w 200 | sed 's/^/DOUBT /'
+          [[ "$LANGS" = ja || "$LANGS" = ko ]] && exit 0
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy huggingface_hub
+          python scripts/voice-engine/export_style.py public/voice-engine
+          for lang in fr es; do gzip -9c public/voice-engine/$lang.json | base64 -w 200 | sed "s/^/JSON-$lang /"; done

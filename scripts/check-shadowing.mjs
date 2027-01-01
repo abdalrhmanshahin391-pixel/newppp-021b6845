@@ -31,7 +31,7 @@ import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {RepeatPage} from './src/components/repeat/RepeatPage';
 import {PathWordsPage} from './src/components/rita-lessons/words-page/PathWordsPage';
 import {setLanguageScope} from './src/lib/language-scope';
-setLanguageScope({active:'de',legacy:'de'});
+setLanguageScope({active:window.__deck||'de',legacy:window.__deck||'de'});
 const rootRoute=createRootRoute({component:()=> <Outlet/>});
 const page=(path,component)=>createRoute({getParentRoute:()=>rootRoute,path,component});
 const Shadow=()=>{const q=useRouterState({select:s=>s.location.search});return <ShadowingPage subject={q.subject} sub={q.sub} set={q.set}/>};
@@ -46,7 +46,7 @@ const FIXTURES = {
   // An Arabic learner: nothing on the words page is translated.
   useSiteTranslation: `export function useSiteTranslation(){return {language:null,visit:null,waiting:false,waitingMore:false,more(){}}}`,
   maker: `export function hurryClip(){}
-export const onlyThisVoice=()=>false;
+export const onlyThisVoice=(lang)=>/^(hy|ja|ko)$/.test(lang)&&!speechSynthesis.getVoices().some((v)=>v.lang.startsWith(lang));
 export const voiceTrouble=()=>null;
 export const fetchEarly=()=>{};
 export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
@@ -110,6 +110,7 @@ for (const file of [
   "src/components/shadowing/ShadowPicker.tsx",
   "src/components/shadowing/ShadowSets.tsx",
   "src/components/shadowing/ListenPlayer.tsx",
+  "src/components/shadowing/CardText.tsx",
   "src/components/repeat/RepeatPage.tsx",
   "src/components/rita-lessons/words-page/PathWordsPage.tsx",
 ])
@@ -208,6 +209,41 @@ const STOPS = {
     word(7, null, "manger", "ياكل", "Je veux manger."),
   ],
 };
+// The other languages: lesson cards, and as the last one a card that the learner wrote and nobody recorded.
+const OTHERS = {
+  fr: [
+    ["l'eau", "💧 الماء\n\nL'eau est froide.\nالماء بارد."],
+    ["le pain", "🍞 الخبز\n\nLe pain est très bon.\nالخبز زاكي كثير."],
+    ["Ben... et toi, tu vas où ?", "طيب، وإنت، وين رايح؟"],
+  ],
+  es: [
+    ["el centro", "المركز\n\nVivo en el centro.\nأسكن في المركز."],
+    ["el perro", "🐕 الكلب\n\nMi perro es muy grande.\nكلبي كبير كثير."],
+    ["¿Dónde está mi móvil?", "وين تلفوني؟"],
+  ],
+  hy: [
+    ["տուն", "🏠 بيت\n\nԱյս տունը մեծ է։\nهذا البيت كبير."],
+    ["ջուր", "💧 ماء\n\nՋուրը սառն է։\nالماء بارد."],
+    ["Ես ուսանող եմ։", "أنا طالب."],
+  ],
+  ja: [
+    ["信号", "🚦 إشارة\n\n信号\u200bは\u200b\u200b赤\u200bです。\nالإشارة حمراء."],
+    ["おばあさん", "👵 الجدة\n\nおばあさん\u200bは  げんき\u200bです。\nالجدة بخير."],
+    ["明日はイルビドに行きます。", "بكرا رايح على إربد."],
+  ],
+  ko: [
+    ["딸", "👧 ابنة\n\n딸이 학교에 가요.\nابنتي تذهب إلى المدرسة."],
+    ["신호등", "🚦 إشارة\n\n신호등이 빨간색이에요.\nالإشارة حمراء."],
+    ["음... 내일 이르비드에 가요.", "امم، بكرا رايح على إربد."],
+  ],
+};
+/** The second card said back with one slip: what is heard, and the sound the page should name. */
+const SLIPS = {
+  fr: ["le bain est très bon", "p"],
+  es: ["mi pero es muy grande", "rr"],
+  ja: ["おばさんは元気です", "long vowel"],
+  ko: ["신호동이 빨간색이에요", null],
+};
 const SAID = [
   ...STOPS.de
     .filter((one) => one.id !== "word-3")
@@ -230,8 +266,13 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", "text/css");
     return res.end(css);
   }
-  if (/^\/voice\/\w\w\.txt$/.test(url.pathname))
-    return res.end(url.pathname.includes("de") ? listOf(SAID) : "");
+  if (/^\/voice\/\w\w\.txt$/.test(url.pathname)) {
+    const lang = url.pathname.slice(7, 9);
+    const cards = (OTHERS[lang] ?? []).slice(0, -1).map(([, back]) => back.split("\n")[2]);
+    return res.end(
+      listOf(lang === "de" ? SAID : lang === "hy" ? [...cards, "Ես ուսանող եմ։"] : cards),
+    );
+  }
   if (/^\/(api\/)?voice\//.test(url.pathname)) {
     res.setHeader("Content-Type", "audio/mpeg");
     return res.end(clip);
@@ -247,7 +288,10 @@ const server = createServer(async (req, res) => {
     if (name.endsWith(".woff2")) res.setHeader("Content-Type", "font/woff2");
     if (extname(name) === ".svg") res.setHeader("Content-Type", "image/svg+xml");
     try {
-      return res.end(made?.contents ?? (await readFile(resolve(root, "src/assets/fonts", name))));
+      const own = url.pathname.startsWith("/fonts/guides/")
+        ? "public/fonts/guides"
+        : "src/assets/fonts";
+      return res.end(made?.contents ?? (await readFile(resolve(root, own, name))));
     } catch {
       res.statusCode = 404;
       return res.end();
@@ -270,11 +314,12 @@ if (process.argv.includes("--serve")) {
 
 function seed({ board, stops, options }) {
   window.__stop = { language: options.stop ?? "de", words: stops[options.stop ?? "de"] };
-  const scoped = (key) => key.replace("rita_", "rita_@de_");
+  const deck = (window.__deck = options.deck ?? "de");
+  const scoped = (key) => key.replace("rita_", `rita_@${deck}_`);
   const slug = (s) => s.trim().toLowerCase().replace(/\s+/g, "-");
   if (!localStorage.getItem("uzywa_active_language")) {
-    localStorage.setItem("uzywa_active_language", "de");
-    localStorage.setItem("uzywa_legacy_language", "de");
+    localStorage.setItem("uzywa_active_language", deck);
+    localStorage.setItem("uzywa_legacy_language", deck);
     const subjects = [];
     for (const [subject, sub, cards] of board) {
       if (options.fresh) continue; // nothing saved yet: the site puts its own samples there
@@ -326,7 +371,7 @@ function seed({ board, stops, options }) {
     speaking: false,
     pending: false,
     paused: false,
-    getVoices: () => [],
+    getVoices: () => (options.voices ?? []).map((lang) => ({ lang, name: lang, voiceURI: lang })),
     resume() {},
     cancel() {
       const now = this.now;
@@ -413,7 +458,7 @@ async function open(path, [width, height], options = {}) {
     if (!r.url().startsWith(origin) && !/^(data|blob):/.test(r.url()))
       errors.push("remote " + r.url());
   });
-  await page.addInitScript(seed, { board: BOARD, stops: STOPS, options });
+  await page.addInitScript(seed, { board: options.board ?? BOARD, stops: STOPS, options });
   await page.goto(origin + path);
   return { page, errors, close: () => context.close() };
 }
@@ -1086,6 +1131,93 @@ async function frenchStop() {
   await close();
 }
 
+/**
+ * Another language: its cards are recorded but for the last, which the device says. Each is heard, said
+ * back and judged in that language; a slip names its sound. Armenian is only for listening.
+ */
+async function language(deck, size, ui) {
+  const cards = OTHERS[deck].map(([front, back], i) => ({ id: `${deck}${i}`, front, back }));
+  const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size], {
+    deck,
+    board: [[HOME, "البيت", cards]],
+    voices: ["en-US", "ja-JP", "ko-KR"],
+  });
+  const name = `${size}-${ui}-${deck}`;
+  await page.locator(".sh-subject").first().waitFor();
+  assert.equal(await count(page), 3);
+  await shot(page, `${name}-board`);
+  const lines = [];
+  const now = () => page.locator(".sh-line").getAttribute("aria-label");
+  if (deck === "hy") {
+    assert.equal(await page.locator(".sh-act .is-speak").count(), 0, "nobody can check Armenian");
+    await page.locator(".sh-note[data-calm]").waitFor();
+    await page.locator(".is-sets").click();
+    await page.locator(".sh-inside .sh-go").waitFor();
+    assert.equal(await page.locator(".sh-inside .sh-go").count(), 1);
+    await shot(page, `${name}-set`);
+    await page.locator(".sh-inside .sh-go").click();
+    for (const n of [1, 2, 3]) {
+      await page.locator("p.sh-count", { hasText: `${n} / 3` }).waitFor({ timeout: 15000 });
+      lines.push(await now());
+      if (n === 2) await shot(page, `${name}-listen`);
+    }
+    await noRuleBroken(page, errors, name);
+    return close();
+  }
+  await page.evaluate(() => {
+    Math.random = () => 0.999; // The cards stay in their order, since each has its part here.
+    window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label");
+  });
+  await page.locator(".sh-act .is-speak").click();
+  await until(page, "right");
+  lines.push(await now());
+  const [slip, sound] = SLIPS[deck];
+  await page.evaluate((slip) => (window.__heard = slip), slip);
+  await page.locator("span.sh-count", { hasText: "2/3" }).waitFor();
+  await until(page, "judged");
+  lines.push(await now());
+  const help = await page.locator(".sh-help").innerText();
+  if (sound && ui === "en") assert.match(help, new RegExp(sound), "the sound to fix");
+  await shot(page, `${name}-slip`);
+  await page.evaluate(
+    () => (window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label")),
+  );
+  await page.locator(".sh-controls .is-main").click();
+  await page.locator("span.sh-count", { hasText: "3/3" }).waitFor({ timeout: 15000 });
+  await page.locator(".sh-aside").waitFor({ timeout: 15000 });
+  lines.push(await now());
+  await shot(page, `${name}-own-card`);
+  await page.locator(".sh-end").waitFor({ timeout: 60000 });
+  const spoken = await page.evaluate(() => window.__spoken);
+  assert.deepEqual(
+    spoken.map((one) => one.lang.slice(0, 2)),
+    [deck],
+    "only the card that nobody recorded is said by the device",
+  );
+  assert.ok(
+    lines.every((line) => !line.includes("\u200b")),
+    "no unseen signs in what is read out",
+  );
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
+/** A device without a Japanese voice says so for the card that nobody recorded, and goes on. */
+async function noVoiceHere() {
+  const cards = OTHERS.ja.map(([front, back], i) => ({ id: `n${i}`, front, back })).slice(1);
+  const { page, errors, close } = await open("/shadowing?ui=en", SIZES.ipad, {
+    deck: "ja",
+    board: [[HOME, "البيت", cards]],
+    voices: ["en-US", "zh-CN"],
+  });
+  await page.locator(".sh-act .is-listen").click();
+  await page.locator(".sh-aside", { hasText: "no voice" }).waitFor({ timeout: 20000 });
+  await shot(page, "ipad-en-ja-no-voice");
+  assert.deepEqual(await page.evaluate(() => window.__spoken), [], "a Chinese voice never tries");
+  await noRuleBroken(page, errors, "no voice");
+  await close();
+}
+
 async function repeat(size, ui) {
   const { page, errors, close } = await open(`/repeat?ui=${ui}`, SIZES[size]);
   await page.locator(".rp-start").waitFor();
@@ -1150,6 +1282,17 @@ const jobs = {
   "words-phone": () => wordsStop("phone", "ar"),
   "words-laptop": () => wordsStop("laptop", "en"),
   "words-french": frenchStop,
+  "french-ipad": () => language("fr", "ipad", "en"),
+  "french-phone": () => language("fr", "phone", "ar"),
+  "spanish-ipad": () => language("es", "ipad", "ar"),
+  "spanish-phone": () => language("es", "phone", "en"),
+  "armenian-ipad": () => language("hy", "ipad", "en"),
+  "armenian-phone": () => language("hy", "phone", "ar"),
+  "japanese-ipad": () => language("ja", "ipad", "en"),
+  "japanese-phone": () => language("ja", "phone", "ar"),
+  "korean-ipad": () => language("ko", "ipad", "ar"),
+  "korean-phone": () => language("ko", "phone", "en"),
+  "no-voice": noVoiceHere,
   "repeat-ipad": () => repeat("ipad", "en"),
   "repeat-phone": () => repeat("phone", "ar"),
   "repeat-laptop": () => repeat("laptop", "ar"),

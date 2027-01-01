@@ -23,6 +23,7 @@ import {
   type Session,
 } from "@/lib/shadowing/sets";
 import { dateText, lastText } from "@/lib/shadowing/when";
+import { plainText } from "./CardText";
 
 type Lang = "en" | "ar";
 type Way = "listen" | "speak";
@@ -133,6 +134,7 @@ export function KeptSets({
  */
 export function SetBoard({
   lang,
+  speaks,
   name,
   made,
   sessions,
@@ -148,6 +150,8 @@ export function SetBoard({
   onBack,
 }: {
   lang: Lang;
+  /** The learner can be heard in this language here; otherwise the sessions are for listening. */
+  speaks: boolean;
   name: string;
   made: number | null;
   sessions: Session<ShadowItem>[];
@@ -257,15 +261,17 @@ export function SetBoard({
           >
             <Headphones size={18} aria-hidden="true" />
           </button>
-          <button
-            type="button"
-            className="sh-pill"
-            disabled={starting}
-            onClick={() => onReview("speak")}
-            aria-label={t("Speak the review", "احكي المراجعة")}
-          >
-            <Mic size={18} aria-hidden="true" />
-          </button>
+          {speaks && (
+            <button
+              type="button"
+              className="sh-pill"
+              disabled={starting}
+              onClick={() => onReview("speak")}
+              aria-label={t("Speak the review", "احكي المراجعة")}
+            >
+              <Mic size={18} aria-hidden="true" />
+            </button>
+          )}
         </div>
       )}
 
@@ -347,7 +353,7 @@ export function SetBoard({
               </button>
               {isOpen && (
                 <div className="sh-inside">
-                  <div className="sh-two">
+                  <div className="sh-two" data-one={speaks ? undefined : ""}>
                     <button
                       type="button"
                       className="sh-go"
@@ -359,22 +365,24 @@ export function SetBoard({
                         <small>{cardsIn(lang, of)}</small>
                       </span>
                     </button>
-                    <button
-                      type="button"
-                      className="sh-go is-second"
-                      disabled={starting}
-                      onClick={() => onStart("speak", one, some ? left : one.items)}
-                    >
-                      <Mic aria-hidden="true" />
-                      <span>
-                        {t("Speak", "احكي")}
-                        <small>
-                          {some
-                            ? t(`the ${left.length} left`, `الـ${left.length} اللي ضايلين`)
-                            : cardsIn(lang, of)}
-                        </small>
-                      </span>
-                    </button>
+                    {speaks && (
+                      <button
+                        type="button"
+                        className="sh-go is-second"
+                        disabled={starting}
+                        onClick={() => onStart("speak", one, some ? left : one.items)}
+                      >
+                        <Mic aria-hidden="true" />
+                        <span>
+                          {t("Speak", "احكي")}
+                          <small>
+                            {some
+                              ? t(`the ${left.length} left`, `الـ${left.length} اللي ضايلين`)
+                              : cardsIn(lang, of)}
+                          </small>
+                        </span>
+                      </button>
+                    )}
                   </div>
                   <div className="sh-row">
                     <button
@@ -388,7 +396,7 @@ export function SetBoard({
                         ? t("Hide the cards", "خبّي الكروت")
                         : t("Show the cards", "شوف الكروت")}
                     </button>
-                    {some && (
+                    {some && speaks && (
                       <button
                         type="button"
                         className="sh-pill"
@@ -426,7 +434,7 @@ export function SetBoard({
                               <TickMark />
                               <span>
                                 <bdi dir="ltr" lang={item.lang}>
-                                  {item.text}
+                                  {plainText(item.text)}
                                 </bdi>
                                 {item.meaning && <small>{item.meaning}</small>}
                               </span>
@@ -443,10 +451,15 @@ export function SetBoard({
         })}
       </ol>
       <p className="sh-mix">
-        {t(
-          `Each session is up to ${EACH} cards. A card said right gets its tick by itself, and a tap ticks it by hand.`,
-          `كل جلسة لحد ${EACH} كرت. الكرت اللي بتحكيه صح بينحط عليه صح لحاله، وبكبسة بتحط الصح بإيدك.`,
-        )}
+        {speaks
+          ? t(
+              `Each session is up to ${EACH} cards. A card said right gets its tick by itself, and a tap ticks it by hand.`,
+              `كل جلسة لحد ${EACH} كرت. الكرت اللي بتحكيه صح بينحط عليه صح لحاله، وبكبسة بتحط الصح بإيدك.`,
+            )
+          : t(
+              `Each session is up to ${EACH} cards. Tap a card you know to tick it.`,
+              `كل جلسة لحد ${EACH} كرت. اضغط على الكرت اللي بتعرفه عشان تحط عليه صح.`,
+            )}
       </p>
     </section>
   );

@@ -3,32 +3,12 @@
 // can hold anything on either side, so the words decide. Pure: no DOM.
 import { japaneseText, plainJapanese } from "./japanese.ts";
 import { koreanText } from "./korean.ts";
-import { cleanLine, languageOf } from "./shadowing/cards.ts";
+import { cleanLine, languageOf, looksLike } from "./shadowing/cards.ts";
 
 export type CardSpeech = { text: string; language: string };
 
 const ARABIC = /[\u0600-\u06ff\u0750-\u077f]+/g;
 const hasArabic = (line: string) => /[\u0600-\u06ff\u0750-\u077f]/.test(line);
-
-/** Letters and small words that show a line is French or Spanish and not English. */
-const SIGNS: Record<string, { letters: RegExp; words: Set<string> }> = {
-  fr: {
-    letters: /[çœèêëàùûîïô]/i,
-    words: new Set(
-      "le la les un une des du est et je tu il elle nous vous ils elles ce cette mon ma ses pas que qui dans avec sur chez bonjour merci".split(
-        " ",
-      ),
-    ),
-  },
-  es: {
-    letters: /[ñ¿¡áíóú]/i,
-    words: new Set(
-      "el la los las un una unos unas y es está son yo tú ella nosotros mi su que por para con muy del buenos buenas hola gracias".split(
-        " ",
-      ),
-    ),
-  },
-};
 
 /** Whether the line's own words show that it is in the language ("Haus" alone shows nothing). */
 function shows(line: string, language: string): boolean {
@@ -36,10 +16,7 @@ function shows(line: string, language: string): boolean {
   if (language === "hy") return /\p{Script=Armenian}/u.test(line);
   if (language === "ja") return japaneseText(line);
   if (language === "ko") return koreanText(line);
-  const signs = SIGNS[language];
-  if (!signs) return false;
-  const words = line.toLowerCase().match(/\p{L}+/gu) ?? [];
-  return signs.letters.test(line) || words.some((word) => signs.words.has(word));
+  return looksLike(line, language);
 }
 
 /** A line without its Arabic part ("Haus = بيت" says "Haus"); "" when nothing is left to say. */

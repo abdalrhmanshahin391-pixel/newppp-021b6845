@@ -4,6 +4,9 @@
 // word-audio storage (see `keep` in that route), for the day the repository is not public.
 import type { VoiceLang } from "./phonemes.ts";
 
+/** The languages that the site has recordings in; Japanese and Korean are not made on a device. */
+export type RecordedLang = VoiceLang | "ja" | "ko";
+
 export const VOICE_RELEASE =
   "https://github.com/abdalrhmanshahin391-pixel/newppp-021b6845/releases/download/shadowing-voice-v1";
 
@@ -15,6 +18,10 @@ export const VOICE_FILES: Record<string, string> = {
   "clips-de": "clips-de.bin",
   "clips-en": "clips-en.bin",
   "clips-hy": "clips-hy.bin",
+  "clips-fr": "clips-fr-3.bin",
+  "clips-es": "clips-es.bin",
+  "clips-ja": "clips-ja.bin",
+  "clips-ko": "clips-ko.bin",
   "model-de": "de.onnx",
   "model-en": "en.onnx",
   "model-hy": "hy.onnx",
@@ -33,8 +40,11 @@ export function readStretch(range: string): [number, number] | null {
 }
 
 const stretchUrl = (file: string, from: number, to: number) => `/api/voice/${file}/${from}-${to}`;
+/** French and Spanish are said by the same model as English, in a voice of their own. */
+export type Model = "de" | "en" | "hy";
+export const modelOf = (lang: VoiceLang): Model => (lang === "fr" || lang === "es" ? "en" : lang);
 export const modelUrl = (lang: VoiceLang, from: number, to: number) =>
-  stretchUrl(`model-${lang}`, from, to);
+  stretchUrl(`model-${modelOf(lang)}`, from, to);
 
 // ── Which clip is where ──
 /** textKey() is cut to this many letters in the list of clips. */
@@ -58,9 +68,9 @@ export function readClips(list: string): Clips {
   return clips;
 }
 
-const lists = new Map<VoiceLang, Promise<Clips>>();
+const lists = new Map<RecordedLang, Promise<Clips>>();
 /** The address of a text's recording, or null when nobody recorded it. */
-export async function clipUrl(key: string, lang: VoiceLang): Promise<string | null> {
+export async function clipUrl(key: string, lang: RecordedLang): Promise<string | null> {
   let list = lists.get(lang);
   if (!list) {
     list = fetch(`/voice/${lang}.txt`).then(async (response) => {

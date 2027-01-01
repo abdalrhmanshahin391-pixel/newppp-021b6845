@@ -9,6 +9,7 @@ import {
   unsaid,
   speakable,
   textKey,
+  type ShadowLang,
 } from "./cards.ts";
 import { judge } from "./judge.ts";
 import {
@@ -373,4 +374,110 @@ test("dates are written plainly, with today and yesterday by name", () => {
   assert.match(lastText("en", at(21, 23), now), /^21 December, 11:05/);
   assert.match(dateText("en", at(23, 8), now), /^23 December, 8:05/);
   assert.match(dateText("en", new Date(2025, 0, 2, 8).getTime(), now), /^2 January 2025/);
+});
+
+// ── The other languages ──
+const { loadReadings } = await import("../japanese.ts");
+const { shownWords, spokenLength, wordsBegun, betweenWords } = await import("./words.ts");
+await loadReadings();
+const other = (text: string, heard: string, lang: ShadowLang) => {
+  const judged = judge(text, heard, lang);
+  return `${judged.verdict}: ${judged.words
+    .map((w) => w.state + (w.sound ? `(${w.sound})` : ""))
+    .join(" ")}`;
+};
+
+test("a lesson card of every language is said inside its example", () => {
+  for (const [deck, front, back, said] of [
+    ["fr", "l'eau", "💧 الماء\n\nL'eau est froide.\nالماء بارد.", "L'eau est froide."],
+    ["es", "el centro", "المركز\n\nVivo en el centro.\nأسكن في المركز.", "Vivo en el centro."],
+    ["hy", "տուն", "🏠 بيت\n\nԱյս տունը մեծ է։\nهذا البيت كبير.", "Այս տունը մեծ է։"],
+    ["ko", "신호등", "إشارة\n\n신호등이 빨간색이에요.\nالإشارة حمراء.", "신호등이 빨간색이에요."],
+    [
+      "ja",
+      "信号",
+      "إشارة\n\n信号\u200bは\u200b\u200b赤\u200bです。\nالإشارة حمراء.",
+      "信号\u200bは\u200b\u200b赤\u200bです。",
+    ],
+  ] as const) {
+    const item = shadowItem({ front, back }, deck);
+    assert.equal(item?.text, said);
+    assert.equal(item?.lang, deck);
+    assert.equal(item?.word, front);
+  }
+});
+
+test("a card of another language says its own side, whichever side it is on", () => {
+  assert.equal(shadowItem({ front: "the house", back: "la maison" }, "fr")?.text, "la maison");
+  assert.equal(shadowItem({ front: "the station", back: "駅" }, "ja")?.text, "駅");
+  assert.equal(shadowItem({ front: "先生（せんせい）", back: "teacher" }, "ja")?.text, "先生");
+  assert.equal(shadowItem({ front: "No me gusta.", back: "ما بحبه" }, "es")?.lang, "es");
+  assert.equal(shadowItem({ front: "only English", back: "English too" }, "ko"), null);
+});
+
+test("Japanese is named the same with and without its unseen signs, and cut into phrases", () => {
+  const signed = "わたし\u200bは  がくせい\u200bです。";
+  assert.equal(textKey(signed), textKey("わたしはがくせいです。"));
+  assert.deepEqual(shownWords(signed), ["わたしは", "がくせいです。"]);
+  assert.equal(betweenWords("信号\u200bは\u200b\u200b赤\u200bです。"), "");
+  assert.equal(shownWords("先生に電話をかけました。").join(""), "先生に電話をかけました。");
+  assert.equal(wordsBegun(signed, 6), 2);
+  assert.ok(spokenLength("今日の論点は三つある。") >= 3);
+});
+
+test("French: what is written otherwise and said the same is right, and the sound to fix has a name", () => {
+  assert.equal(other("Il veut parler.", "il veut parlé", "fr"), "right: ok ok ok");
+  assert.equal(other("Ils parlent.", "il parle", "fr"), "right: ok ok");
+  assert.equal(other("Il est dix-sept heures.", "il est 17h", "fr"), "right: ok ok ok ok");
+  assert.equal(other("C'est au-dessus.", "c'est au-dessous", "fr"), "close: ok near(u)");
+  assert.equal(other("Le pain est bon.", "le bain est bon", "fr"), "close: ok near(p) ok ok");
+});
+
+test("Spanish: b and v are one sound; rr, ñ and the strong syllable are not let pass", () => {
+  assert.equal(other("Vivo en el centro.", "bibo en el sentro", "es"), "right: ok ok ok ok");
+  assert.equal(other("Mi perro es grande.", "mi pero es grande", "es"), "close: ok near(rr) ok ok");
+  assert.equal(other("Ayer habló mucho.", "ayer hablo mucho", "es"), "close: ok near(stress) ok");
+});
+
+test("Korean: spacing and digits do not matter, one letter off is named", () => {
+  assert.equal(
+    other("저는 창가 자리를 좋아해요.", "저는 창가자리를 좋아해요", "ko"),
+    "right: ok ok ok ok",
+  );
+  assert.equal(other("세 시에 만나요.", "3시에 만나요", "ko"), "right: ok ok ok");
+  assert.equal(other("딸이 있어요.", "달이 있어요", "ko"), "close: near(tight) ok");
+});
+
+test("Japanese: kanji or kana, it is the sound that counts; what cannot be read is let pass", () => {
+  assert.equal(other("わたし\u200bは  がくせい\u200bです。", "私は学生です", "ja"), "right: ok ok");
+  assert.equal(other("コーヒーを 飲みます。", "珈琲を飲みます", "ja"), "right: ok ok");
+  assert.equal(
+    other("おばあさんは 元気です。", "おばさんは元気です", "ja"),
+    "close: near(long) ok",
+  );
+  assert.equal(other("切手を 買います。", "来てを買います", "ja"), "close: near(っ) ok");
+  assert.match(other("今日は いい 天気ですね。", "さようなら", "ja"), /^other/);
+  const [first] = judge("おばあさんは  げんきです。", "おばさんは元気です", "ja").words;
+  assert.equal(first.heard, "おばさんは");
+});
+
+test("talk: a sentence that trails off or takes a breath is said, a grammar line's gap is not", () => {
+  const said = (front: string, deck: ShadowLang) => shadowItem({ front, back: "م" }, deck)?.text;
+  assert.equal(
+    said("C'est vrai que... je préfère rester.", "fr"),
+    "C'est vrai que, je préfère rester.",
+  );
+  assert.equal(
+    said("えっと、まだ決めていないんですけど…", "ja"),
+    "えっと、まだ決めていないんですけど",
+  );
+  assert.equal(said("음... 아직 잘 모르겠어요.", "ko"), "음, 아직 잘 모르겠어요.");
+  for (const [gap, deck] of [
+    ["ne … pas", "fr"],
+    ["Je ... demain.", "fr"],
+    ["ni ... ni", "es"],
+    ["…たことがある", "ja"],
+  ] as const)
+    assert.equal(said(gap, deck), undefined, gap);
+  assert.equal(said("Ich weiß nicht...", "de"), undefined);
 });
