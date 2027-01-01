@@ -295,6 +295,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
         </SettingsRow>
       )}
       <SettingsRow
+        wrap
         icon={MailCheck}
         label={
           hasPassword

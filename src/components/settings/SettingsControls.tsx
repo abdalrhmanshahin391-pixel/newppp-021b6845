@@ -67,6 +67,7 @@ export function SettingsRow({
   disabled,
   busy,
   popup,
+  wrap,
 }: RowProps & {
   onClick?: () => void;
   link?: Target;
@@ -74,6 +75,8 @@ export function SettingsRow({
   busy?: boolean;
   /** The row opens a window (said to screen readers). */
   popup?: boolean;
+  /** On a phone its button goes under the text. */
+  wrap?: boolean;
 }) {
   const opens = !!onClick || !!link;
   const inside = (
@@ -98,7 +101,10 @@ export function SettingsRow({
       )}
     </>
   );
-  const row = { className: "set-row", "data-danger": danger || undefined };
+  const row = {
+    className: wrap ? "set-row set-row-wrap" : "set-row",
+    "data-danger": danger || undefined,
+  };
   return (
     <div className="set-item">
       {link ? (

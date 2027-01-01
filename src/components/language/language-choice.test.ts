@@ -15,7 +15,7 @@ import {
 import { BY_USE, countryOfClock, flagOf, placesOf } from "./language-facts.ts";
 import { isNewAccount } from "./language-hint-seen.ts";
 
-const codes = (list: { code: string }[]) => list.map((language) => language.code);
+const codes = (list: readonly { code: string }[]) => list.map((language) => language.code);
 
 test("a device's language is found on the list, with its own form when there is one", () => {
   const same: Record<string, string | null> = {

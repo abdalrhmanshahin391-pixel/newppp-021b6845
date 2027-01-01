@@ -148,8 +148,14 @@ const css =
   ".qa-settings-header{position:fixed;inset:0 0 auto;z-index:20;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#121117;color:#f2f2f5;font:14px Figtree,sans-serif}.qa-settings-header strong{letter-spacing:.2em}.qa-settings-header span{font-size:12px}";
 if (process.argv.includes("--print-bundle")) {
   const { gzipSync } = await import("node:zlib");
-  for (const [name, text] of [["js", bundle.outputFiles.find((f) => f.path.endsWith(".js")).text], ["css", css]])
-    for (const part of gzipSync(text).toString("base64").match(/.{1,60000}/g)) process.stdout.write(`BUNDLE ${name} ${part}\n`);
+  for (const [name, text] of [
+    ["js", bundle.outputFiles.find((f) => f.path.endsWith(".js")).text],
+    ["css", css],
+  ])
+    for (const part of gzipSync(text)
+      .toString("base64")
+      .match(/.{1,60000}/g))
+      process.stdout.write(`BUNDLE ${name} ${part}\n`);
   await new Promise((done) => process.stdout.write("", done));
   process.exit(0);
 }
@@ -238,7 +244,9 @@ const tab = (page, key, lang = "en") =>
   page.locator(".set-tabs a").filter({ hasText: tabs[key][lang === "ar" ? 1 : 0] });
 async function open(page, key, lang = "en") {
   await tab(page, key, lang).click();
-  await page.locator(`.set-tabs a[aria-current="page"]`, { hasText: tabs[key][lang === "ar" ? 1 : 0] }).waitFor();
+  await page
+    .locator(`.set-tabs a[aria-current="page"]`, { hasText: tabs[key][lang === "ar" ? 1 : 0] })
+    .waitFor();
   await page.waitForFunction(
     () => document.querySelectorAll(".set-groups .settings-loading").length === 0,
   );
@@ -255,122 +263,255 @@ async function screenshot(page, name) {
   // download the artifact.
   if (
     process.env.PRINT_PREVIEW &&
-    /-(languages|usage|security|reset-sent)$/.test(name) &&
+    /-(languages|window|plan|account|billing|reset-sent)$/.test(name) &&
     engine === "chromium"
   ) {
     const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: true });
     console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
   }
 }
-try {
-  for (const width of [390, 768, 1280])
-    // The site is always in English (no site-language switch since Dec 20 2026).
-    for (const lang of ["en"]) {
-      const page = await browser.newPage({
-        viewport: { width, height: 900 },
-        reducedMotion: "reduce",
-      });
-      const errors = [],
-        remote = [];
-      page.on("pageerror", (error) => errors.push(error.message));
-      page.on("request", (req) => {
-        if (!req.url().startsWith(origin) && !req.url().startsWith("data:")) remote.push(req.url());
-      });
-      await page.goto(origin + "/settings?section=account&lang=" + lang);
-      await page.locator("#settings-name").waitFor();
-      for (const key of Object.keys(names)) {
-        if (key !== "account") await section(page, key, lang);
-        if (key === "security") {
-          const input = page.locator("#settings-current-password");
-          const control = page.locator(".settings-password").first().getByRole("button");
-          await input.fill("fixture-visible-password");
-          await control.click();
-          assert.equal(await input.getAttribute("type"), "text");
-          const fieldBox = await input.boundingBox(),
-            buttonBox = await control.boundingBox();
-          assert.ok(buttonBox.x > fieldBox.x + fieldBox.width / 2);
-          assert.ok(
-            await input.evaluate((el) => parseFloat(getComputedStyle(el).paddingRight) >= 48),
-          );
-          await screenshot(page, `${lang}-${width}-visible-password`);
-          await control.click();
-          await input.fill("");
-        }
-        assert.equal(
-          await page.locator(".settings-content").getAttribute("dir"),
-          lang === "ar" ? "rtl" : "ltr",
-        );
-        assert.equal(
-          await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
-          false,
-          `${engine} ${lang} ${width} ${key} overflow`,
-        );
-        if (width >= 900) {
-          const side = await page.locator(".settings-sidebar").boundingBox(),
-            main = await page.locator(".settings-content").boundingBox();
-          assert.ok(side.x < main.x, "sidebar stays left in both languages");
-        }
-        await screenshot(page, `${lang}-${width}-${key}`);
-        if (key === "billing" && width === 390) {
-          await page
-            .getByRole("button", { name: lang === "ar" ? "إزالة" : "Remove", exact: true })
-            .click();
-          await page.getByRole("alertdialog").waitFor();
-          await screenshot(page, `${lang}-${width}-confirmation`);
-          await page
-            .getByRole("alertdialog")
-            .getByRole("button", { name: lang === "ar" ? "رجوع" : "Go back", exact: true })
-            .click();
-        }
-      }
-      assert.deepEqual(errors, []);
-      assert.deepEqual(remote, [], "fixtures stay offline");
-      findings.push({ width, lang, errors });
-      await page.close();
-    }
+const SIZES = [
+  ["phone", { viewport: { width: 390, height: 844 }, hasTouch: true }],
+  ["ipad", { viewport: { width: 1194, height: 834 }, hasTouch: true }],
+  ["ipad-portrait", { viewport: { width: 834, height: 1194 }, hasTouch: true }],
+  ["computer", { viewport: { width: 1440, height: 900 } }],
+];
+/** Every tab at one size: nothing wider than the screen, rows big enough to tap, nothing fetched. */
+async function looks([size, view], lang) {
+  const page = await browser.newPage({
+    ...view,
+    reducedMotion: "reduce",
+    timezoneId: "Asia/Amman",
+  });
+  const tag = `${lang}-${size}`;
+  const errors = [],
+    remote = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  page.on("request", (req) => {
+    if (!req.url().startsWith(origin) && !req.url().startsWith("data:")) remote.push(req.url());
+  });
+  await page.goto(`${origin}/settings?section=account&lang=${lang}`);
+  await page.locator(".set-row").first().waitFor();
+  for (const key of Object.keys(tabs)) {
+    await open(page, key, lang);
+    const found = await page.evaluate(() => ({
+      wide: document.documentElement.scrollWidth - innerWidth,
+      dir: document.querySelector("main").getAttribute("dir"),
+      small: [...document.querySelectorAll(".set-tabs a, .set-row:is(a, button), .set-row button")]
+        .filter((node) => node.getBoundingClientRect().height < 44)
+        .map((node) => node.textContent),
+      cut: [...document.querySelectorAll(".set-row, .set-tabs a")]
+        .filter((node) => node.scrollWidth > node.clientWidth + 1)
+        .map((node) => node.textContent),
+    }));
+    assert.ok(found.wide <= 1, `${engine} ${tag} ${key}: ${found.wide}px too wide`);
+    assert.equal(found.dir, lang === "ar" ? "rtl" : "ltr");
+    assert.deepEqual(found.small, [], `${tag} ${key}: too small to tap`);
+    assert.deepEqual(found.cut, [], `${tag} ${key}: runs out of its row`);
+    await screenshot(page, `${tag}-${key}`);
+  }
+  // The three languages, each with its window.
+  await open(page, "languages", lang);
+  for (const [at, name] of ["yours", "explains", "learning"].entries()) {
+    await page.locator(".set-row").nth(at).click();
+    const list = page.getByRole("dialog");
+    await list.waitFor();
+    const rows = await list.locator('[role="option"]').evaluateAll((all) =>
+      all.map((node) => ({
+        code: node.dataset.value,
+        height: node.getBoundingClientRect().height,
+      })),
+    );
+    assert.ok(
+      rows.every((one) => one.height >= 56),
+      `${tag} ${name}: rows to tap`,
+    );
+    assert.equal(await list.locator('[aria-selected="true"]').count(), 1, `${tag}: one is chosen`);
+    const box = await list.boundingBox();
+    assert.ok(box.x >= 0 && box.y >= 0 && box.x + box.width <= view.viewport.width, tag);
+    assert.ok(box.y + box.height <= view.viewport.height + 1, `${tag} ${name}: inside the screen`);
+    if (at < 2) assert.ok(rows.length > 130, `${tag}: every language`);
+    await screenshot(page, `${tag}-${name}-window`);
+    await page.keyboard.press("Escape");
+    await list.waitFor({ state: "detached" });
+  }
+  assert.deepEqual(errors, []);
+  assert.deepEqual(remote, [], "fixtures stay offline");
+  findings.push({ tag, errors });
+  await page.close();
+}
+
+async function languages() {
+  const page = await browser.newPage({
+    viewport: { width: 1194, height: 834 },
+    reducedMotion: "reduce",
+    timezoneId: "Asia/Amman",
+  });
+  await page.goto(origin + "/settings?section=languages");
+  const list = page.getByRole("dialog");
+  const first = () =>
+    list
+      .locator('[role="option"]')
+      .evaluateAll((all) => all.slice(0, 3).map((node) => node.dataset.value));
+  // The most common first; an Arabic speaker in Jordan sees the Jordanian flag.
+  await row(page, "Your language").click();
+  assert.deepEqual(await first(), ["ar", "en", "fr"]);
+  assert.match(
+    await list.locator('[data-value="ar"] img').getAttribute("src"),
+    /\/flags\/round\/jo\.webp$/,
+  );
+  // One tap chooses, saves and closes, and the focus is back on the row.
+  await list.locator('[data-value="tr"]').click();
+  await list.waitFor({ state: "detached" });
+  assert.equal(await valueOf(page, "Your language"), "Türkçe");
+  assert.equal(await stored(page, "rita_learner_language"), "tr");
+  assert.equal(await stored(page, "rita_explanation_language"), "tr");
+  assert.equal(await valueOf(page, "Uzywa explains in"), "Türkçe");
+  assert.ok(await page.evaluate(() => document.activeElement?.classList.contains("set-row")));
+  // The explanation language is its own choice: any language, or as the learner speaks.
+  await row(page, "Uzywa explains in").click();
+  assert.equal((await first())[0], "automatic");
+  // By the keyboard alone: type, arrows, Enter.
+  const search = page.getByRole("combobox", { name: "Search languages" });
+  const active = () =>
+    page.evaluate(
+      () =>
+        document.getElementById(
+          document.querySelector('[role="combobox"]').getAttribute("aria-activedescendant"),
+        )?.dataset.value ?? null,
+    );
+  await search.fill("spansh");
+  const before = await active();
+  assert.match(before, /^es/);
+  await search.press("ArrowDown");
+  assert.notEqual(await active(), before);
+  await search.press("ArrowUp");
+  assert.equal(await active(), before);
+  await search.fill("فرنسي");
+  assert.equal(await active(), "fr");
+  await search.press("Enter");
+  await list.waitFor({ state: "detached" });
+  assert.equal(await stored(page, "rita_explanation_language"), "fr");
+  assert.equal(await stored(page, "rita_learner_language"), "tr", "the learner's own stays");
+  // It opens at the language chosen, however far down it is; Escape changes nothing.
+  await row(page, "Your language").click();
+  await search.fill("Gàidhlig");
+  await search.press("Enter");
+  await list.waitFor({ state: "detached" });
+  await row(page, "Your language").click();
+  await list.locator('[data-value="gd"]').waitFor();
+  const seen = await list.evaluate((box) => {
+    const at = box.querySelector('[data-value="gd"]').getBoundingClientRect();
+    const view = box.querySelector(".uz-lw-list").getBoundingClientRect();
+    return at.top >= view.top && at.bottom <= view.bottom + 1;
+  });
+  assert.ok(seen, "the chosen language is in view");
+  await search.fill("zzzz");
+  await list.getByText(/No language found/).waitFor();
+  await page.keyboard.press("Escape");
+  await list.waitFor({ state: "detached" });
+  assert.equal(await stored(page, "rita_learner_language"), "gd");
+  // The language being learned: a short list, by the arrows; never the learner's own.
+  await row(page, "Learning").click();
+  assert.equal(await list.locator('[role="option"]').count(), 7);
+  assert.equal(await page.getByRole("combobox").count(), 0, "seven languages need no search");
+  await page.waitForFunction(() => document.activeElement?.dataset.value === "de");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await list.waitFor({ state: "detached" });
+  assert.equal(await valueOf(page, "Learning"), "Español");
+  assert.deepEqual(await page.evaluate(() => window.qaData.learns), ["es"]);
+  await page.evaluate(() => (window.qaData.inCall = true));
+  await row(page, "Learning").click();
+  await list.locator('[data-value="fr"]').click();
+  await page.getByRole("alert").filter({ hasText: "End your conversation" }).waitFor();
+  assert.equal(await valueOf(page, "Learning"), "Español");
+  await list.waitFor({ state: "detached" });
+  await row(page, "Your language").click();
+  await list.locator('[data-value="de"]').click();
+  await list.waitFor({ state: "detached" });
+  await page.reload();
+  assert.equal(await valueOf(page, "Your language"), "Deutsch", "kept after a reload");
+  await row(page, "Learning").click();
+  await list.waitFor();
+  assert.equal(await list.locator('[data-value="de"]').count(), 0, "nobody learns their own");
+  await page.close();
+}
+
+async function account() {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   await page.goto(origin + "/profile");
-  await page.locator("#settings-name").waitFor();
+  await page.locator(".set-row").first().waitFor();
   assert.match(page.url(), /settings\?section=account/);
-  await page.locator("#settings-name").fill("Unsaved draft");
-  // The Emith top-up row names every pack with its price.
-  await section(page, "plan");
-  await page
-    .getByText(
-      "250 for $2.50, 500 for $3.50, 1,000 for $5.50, 2,000 for $8.50 ($0.50 service fee included)",
-    )
-    .waitFor();
-  await section(page, "usage");
-  // Only Uzywa's own allowances: call time and Emith requests, none of the old study meters.
-  assert.equal(await page.locator(".settings-usage-row").count(), 2);
-  assert.equal(await page.getByText("Flashcards", { exact: true }).count(), 0);
-  await section(page, "account");
-  assert.equal(await page.locator("#settings-name").inputValue(), "Unsaved draft");
-  await page.getByRole("link", { name: "Back to site", exact: true }).click();
-  await page.getByRole("alertdialog").waitFor();
-  await page.getByRole("button", { name: "Go back", exact: true }).click();
-  assert.match(page.url(), /settings/);
-  await page.getByRole("button", { name: "Save changes", exact: true }).click();
-  await page.getByRole("status").filter({ hasText: "Your profile has been saved." }).waitFor();
-  await page.locator("#settings-username").fill("taken");
-  await page.getByRole("button", { name: "Save changes", exact: true }).click();
-  await page.getByRole("alert").filter({ hasText: "That username is already taken" }).waitFor();
-  await page.locator("#settings-username").fill("laith");
-  assert.equal(
-    await page.getByRole("button", { name: "Save changes", exact: true }).isDisabled(),
-    true,
+  const box = page.getByRole("dialog");
+  const field = page.locator("#settings-field");
+  const save = page.getByRole("button", { name: "Save", exact: true });
+  // Each detail in its own window; nothing to save until something changes.
+  for (const [name, value, column] of [
+    ["Full name", "Laith A. Ahmad", "full_name"],
+    ["Username", "laith.a", "username"],
+    ["Phone number", "+962791111111", "phone"],
+    ["About you", "أتعلّم الألمانية", "bio"],
+  ]) {
+    await row(page, name).click();
+    assert.equal(await save.isDisabled(), true, name);
+    await field.fill(value);
+    // A tap outside does not throw away what was typed.
+    await page.mouse.click(20, 700);
+    assert.equal(await field.inputValue(), value);
+    await save.click();
+    await box.waitFor({ state: "detached" });
+    await page.getByRole("status").filter({ hasText: "Your profile has been saved." }).waitFor();
+    assert.equal(await valueOf(page, name), value);
+    assert.equal(await page.evaluate((key) => window.qaData.profile[key], column), value);
+  }
+  const kept = await page.evaluate(() => window.qaData.profile);
+  assert.deepEqual(
+    [kept.full_name, kept.username, kept.phone, kept.bio],
+    ["Laith A. Ahmad", "laith.a", "+962791111111", "أتعلّم الألمانية"],
+    "changing one keeps the others",
   );
-  await section(page, "security");
-  await page.locator("#settings-current-password").fill("fixture-current");
+  await row(page, "Username").click();
+  await field.fill("taken");
+  await save.click();
+  await page.getByRole("alert").filter({ hasText: "That username is already taken" }).waitFor();
+  await page.keyboard.press("Escape");
+  await box.waitFor({ state: "detached" });
+  assert.equal(await valueOf(page, "Username"), "laith.a");
+  await page.evaluate(() => (window.qaData.saveFailed = true));
+  await row(page, "Full name").click();
+  await field.fill("Not saved");
+  await save.click();
+  await page.getByRole("alert").filter({ hasText: "wasn’t saved" }).waitFor();
+  await page.keyboard.press("Escape");
+  assert.equal(await valueOf(page, "Full name"), "Laith A. Ahmad");
+
+  // The password, in one window.
+  await row(page, "Password").click();
+  const current = page.locator("#settings-current-password");
+  const eye = page.locator(".settings-password").first().getByRole("button");
+  await current.fill("fixture-current");
+  await eye.click();
+  assert.equal(await current.getAttribute("type"), "text");
+  await eye.click();
   await page.locator("#settings-new-password").fill("fixture-password");
   await page.locator("#settings-confirm-password").fill("different-password");
-  await page.getByRole("button", { name: "Change password", exact: true }).click();
+  const change = box.getByRole("button", { name: "Change password", exact: true });
+  await change.click();
   await page.getByRole("alert").filter({ hasText: "don’t match" }).waitFor();
   assert.equal(await page.evaluate(() => window.qaData.authCalls), 0);
   await page.locator("#settings-confirm-password").fill("fixture-password");
-  await page.getByRole("button", { name: "Change password", exact: true }).click();
+  await current.fill("wrong");
+  await change.click();
+  await page.getByRole("alert").filter({ hasText: "isn’t correct" }).waitFor();
+  await current.fill("fixture-current");
+  await change.click();
   await page.getByRole("status").filter({ hasText: "Your password has been changed." }).waitFor();
+  await box.waitFor({ state: "detached" });
+  await row(page, "Password").click();
   assert.equal(await page.locator("#settings-new-password").inputValue(), "");
+  await page.keyboard.press("Escape");
+
   // The robot check loads only when a reset link is asked for, and its token goes with the request.
   await page.route("https://challenges.cloudflare.com/**", (route) =>
     route.fulfill({
@@ -380,7 +521,7 @@ try {
   );
   assert.equal(await page.evaluate(() => "turnstile" in window), false);
   // Forgot your password? emails the account's own reset link and stays on Settings.
-  await page.getByRole("button", { name: "Forgot your password?", exact: true }).click();
+  await page.getByRole("button", { name: "Email me a link", exact: true }).click();
   await page.getByRole("status").filter({ hasText: "We sent a reset link to" }).waitFor();
   assert.match(page.url(), /settings/);
   const resets = await page.evaluate(() => window.qaData.resetCalls);
@@ -389,97 +530,115 @@ try {
   assert.match(resets[0].redirectTo, /\/reset-password$/);
   assert.equal(resets[0].captchaToken, "settings-token");
   await screenshot(page, "en-1280-reset-sent");
-  await section(page, "billing");
-  await page.evaluate(() => {
-    window.qaData.billingFailure = "provider_failed";
-  });
-  await page.getByRole("button", { name: "Cancel subscription", exact: true }).click();
+  await page.close();
+}
+
+async function planAndBilling() {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await page.goto(origin + "/my-plan");
+  await page.locator('.set-tabs a[aria-current="page"]', { hasText: "Plan" }).waitFor();
+  assert.match(page.url(), /section=plan/);
+  // The Emith top-up row names every pack with its price.
   await page
-    .getByRole("alertdialog")
-    .getByRole("button", { name: "Yes, cancel subscription", exact: true })
-    .click();
+    .getByText(
+      "250 for $2.50, 500 for $3.50, 1,000 for $5.50, 2,000 for $8.50 ($0.50 service fee included)",
+    )
+    .waitFor();
+  await row(page, "Call time").getByText("00:25:00").waitFor();
+  await row(page, "Emith requests").getByText("880 left").waitFor();
+  await row(page, "Next renewal").getByText("1 December 2030").waitFor();
+  // An old link to Usage lands on what is left, and one to Security on the password.
+  await page.setViewportSize({ width: 390, height: 600 });
+  for (const [section, id] of [
+    ["usage", "settings-usage"],
+    ["security", "settings-security"],
+  ]) {
+    await page.goto(`${origin}/settings?section=${section}`);
+    await page.waitForFunction((wanted) => {
+      const top = document.getElementById(wanted)?.getBoundingClientRect().top;
+      return top !== undefined && top > 60 && top < 400;
+    }, id);
+  }
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(origin + "/settings?section=billing");
+  await row(page, "Cancel subscription").waitFor();
+  const confirm = page.getByRole("alertdialog");
+  const yes = confirm.getByRole("button", { name: "Yes, cancel subscription", exact: true });
+  await page.evaluate(() => (window.qaData.billingFailure = "provider_failed"));
+  await row(page, "Cancel subscription").click();
+  await yes.click();
   await page.getByRole("alert").filter({ hasText: "could not confirm" }).waitFor();
   await screenshot(page, "billing-provider-failure");
   assert.equal(await page.evaluate(() => window.qaData.subscription.cancel_at_period_end), false);
-  await page.evaluate(() => {
-    window.qaData.billingFailure = null;
-  });
-  await page.getByRole("button", { name: "Cancel subscription", exact: true }).click();
-  await page
-    .getByRole("alertdialog")
-    .getByRole("button", { name: "Yes, cancel subscription", exact: true })
-    .click();
+  await page.evaluate(() => (window.qaData.billingFailure = null));
+  await row(page, "Cancel subscription").click();
+  await yes.click();
   await page.getByRole("status").filter({ hasText: "Your subscription is cancelled." }).waitFor();
+  await row(page, "Resume subscription").click();
+  await page.getByRole("status").filter({ hasText: "Your subscription is back on" }).waitFor();
   await page.getByRole("button", { name: "Remove", exact: true }).click();
-  await page
-    .getByRole("alertdialog")
-    .getByRole("button", { name: "Remove card", exact: true })
-    .click();
+  await confirm.getByRole("button", { name: "Remove card", exact: true }).click();
   await page.getByRole("status").filter({ hasText: "Your card was removed" }).waitFor();
   assert.deepEqual(await page.evaluate(() => Object.keys(window.qaData.lastRemoveInput)), [
     "cardId",
   ]);
-  await page.getByRole("button", { name: "Edit billing details", exact: true }).click();
+  await row(page, "Billing address").click();
   await page.getByRole("heading", { name: "Offline payment portal", exact: true }).waitFor();
   await page.close();
-  const search = await browser.newPage({ viewport: { width: 390, height: 900 } });
-  await search.goto(origin + "/settings");
-  await search.locator("#settings-search").fill("فاتورة");
-  await search.locator(".settings-search input").press("Enter");
-  await search
-    .getByRole("heading", { level: 2, name: "Billing & invoices", exact: true })
-    .waitFor();
-  await search.close();
-  const free = await browser.newPage({ viewport: { width: 390, height: 900 } });
-  await free.goto(origin + "/settings?section=billing&scenario=free");
+}
+
+async function states() {
+  const visit = async (query, view = { width: 390, height: 844 }) => {
+    const page = await browser.newPage({ viewport: view, reducedMotion: "reduce" });
+    await page.goto(`${origin}/settings?${query}`);
+    return page;
+  };
+  const free = await visit("section=billing&scenario=free");
   await free.getByText("No cards saved on your account.", { exact: false }).waitFor();
-  assert.equal(
-    await free.getByRole("button", { name: "Cancel subscription", exact: true }).count(),
-    0,
-  );
+  assert.equal(await row(free, "Cancel subscription").count(), 0);
   await screenshot(free, "free-empty");
+  await open(free, "plan");
+  await free.getByText("Top-ups are for subscribers.").waitFor();
   await free.close();
-  const failure = await browser.newPage();
-  await failure.goto(origin + "/settings?section=plan&scenario=error");
-  await failure.getByRole("alert").waitFor();
+  const oauth = await visit("section=security&scenario=oauth");
+  await oauth.getByText("You sign in with another service.").waitFor();
+  assert.equal(await oauth.getByText("Change your password").count(), 0);
+  await screenshot(oauth, "oauth");
+  await oauth.close();
+  const failure = await visit("section=plan&scenario=error");
+  await failure.getByRole("alert").first().waitFor();
   await screenshot(failure, "error");
-  await failure.evaluate(() => {
-    window.qaData.fail = [];
-  });
-  await failure.getByRole("button", { name: "Try again", exact: true }).click();
-  await failure.locator(".settings-plan-card").waitFor();
+  await failure.evaluate(() => (window.qaData.fail = []));
+  await failure.getByRole("button", { name: "Try again", exact: true }).first().click();
+  await row(failure, "Student Plus").waitFor();
   await failure.close();
-  const loading = await browser.newPage();
-  await loading.goto(origin + "/settings?section=plan&scenario=loading");
+  const loading = await visit("section=plan&scenario=loading");
   await loading.locator(".settings-loading").waitFor();
-  assert.equal(await loading.locator(".settings-plan-card").count(), 0);
   await screenshot(loading, "loading");
   await loading.close();
-  const long = await browser.newPage({
-    viewport: { width: 390, height: 900 },
-    reducedMotion: "reduce",
-  });
-  await long.goto(origin + "/settings?section=plan&scenario=long&lang=en");
-  await long.locator(".settings-plan-card").waitFor();
-  assert.equal(
-    await long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
-    false,
-  );
+  const long = await visit("section=plan&scenario=long");
+  await row(long, "Student membership").waitFor();
+  const wide = () => long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+  assert.equal(await wide(), false);
   await screenshot(long, "long");
+  await open(long, "account");
+  assert.equal(await wide(), false);
   await long.close();
-  const signedOut = await browser.newPage();
-  await signedOut.goto(origin + "/settings?section=billing&scenario=signedout");
+  const signedOut = await visit("section=billing&scenario=signedout");
   await signedOut.getByRole("heading", { name: "Preview sign in", exact: true }).waitFor();
   assert.deepEqual(await signedOut.evaluate(() => window.qaData.calls), []);
   await signedOut.close();
-  const alias = await browser.newPage();
-  await alias.goto(origin + "/my-plan");
-  await alias.getByRole("heading", { level: 2, name: "My plan", exact: true }).waitFor();
-  assert.match(alias.url(), /section=plan/);
-  await alias.close();
+}
+
+try {
+  // Side by side, a few at a time.
+  await Promise.all(SIZES.map((size) => looks(size, "en")));
+  // The site is in English; the Arabic words are kept right, from the right.
+  await Promise.all(SIZES.slice(0, 2).map((size) => looks(size, "ar")));
+  await Promise.all([languages(), account(), planAndBilling(), states()]);
   await writeFile(resolve(out, engine + "-checks.json"), JSON.stringify(findings, null, 2));
   console.log(
-    engine + ": Settings sections, RTL, drafts, search, aliases and safe billing feedback passed.",
+    engine + ": Settings rows, language windows, saving, old links and billing feedback passed.",
   );
 } catch (error) {
   for (const context of browser.contexts())

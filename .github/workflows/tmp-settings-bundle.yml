@@ -16,5 +16,6 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - run: bunx tsc --noEmit || true
-      - run: bunx eslint src/components/settings src/components/language src/lib/settings.ts || true
+      - run: bunx eslint --fix src/components/settings src/components/language src/lib/settings.ts scripts/check-settings.mjs || true
+      - run: git diff
       - run: node scripts/check-settings.mjs --print-bundle

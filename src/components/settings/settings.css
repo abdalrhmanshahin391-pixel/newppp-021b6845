@@ -105,9 +105,23 @@
 }
 .settings-button,
 .settings-icon-button {
-  width: 44px;
-  padding: 8px;
-  color: var(--pp-muted, #6a697c);
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 120ms ease;
 }
 .settings-button-primary {
   background: var(--pp-accent, #2b6df0);
@@ -120,22 +134,9 @@
   color: var(--pp-ink, #121117);
 }
 .settings-icon-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 9px 16px;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.6;
-  cursor: pointer;
-  transition:
-    background-color 150ms ease,
-    border-color 150ms ease,
-    transform 120ms ease;
+  width: 44px;
+  padding: 8px;
+  color: var(--pp-muted, #6a697c);
 }
 .settings-button-danger {
   background: #a32a36;
