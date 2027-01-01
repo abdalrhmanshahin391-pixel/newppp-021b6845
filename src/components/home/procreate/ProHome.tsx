@@ -21,8 +21,8 @@ const UnderTheHood = lazy(() =>
 
 /**
  * Home page, most important first (owner's order, Dec 2026): Uzywa's top, then the owner's film
- * that introduces Uzywa (it took the place of the drawn Uzywa Ultra film, `IntroCard`), Cartesia
- * Startups' support right under it (`CartesiaSupport`, Jan 2027), the owner's three screen
+ * that introduces Uzywa (it took the place of the drawn Uzywa Ultra film, `IntroCard`), the
+ * thank-you to Cartesia right under it (`CartesiaSupport`, Jan 2027), the owner's three screen
  * recordings (free talk, flashcards and questions made from it), the lessons (drawn
  * for the home page, at the owner's wish), the library in its own black with the books that are
  * really in it and real screenshots of a book, the games (a real Wordcraft round and the cards of
@@ -40,7 +40,7 @@ export function ProHome() {
       <noscript>
         <style>
           {
-            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.uz-hl .bk-item,.uz-ls-path li,.uz-ct-title>*{opacity:1!important;translate:none!important;transform:none!important}"
+            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.uz-hl .bk-item,.uz-ls-path li,.uz-ct-card,.uz-ct-title,.uz-ct-langs{opacity:1!important;translate:none!important;transform:none!important}"
           }
         </style>
       </noscript>

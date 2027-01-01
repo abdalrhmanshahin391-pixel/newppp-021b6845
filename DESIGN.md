@@ -60,34 +60,38 @@ used as it is, and in English for every visitor; only the buttons follow the sit
   the film, add the new files under a new name and delete the old ones.
 - **Check:** `scripts/check-intro-video.mjs`.
 
-## Home: Cartesia's support (`CartesiaSupport`)
+## Home: thank you, Cartesia (`CartesiaSupport`)
 
-Right under the introduction film (Jan 2027, the owner's request). One idea: a sentence in Uzywa's
-own voice crosses the page as a sound wave, and the logo stands in the sentence's pause.
+Right under the introduction film (Jan 2027, the owner's request): Uzywa thanks Cartesia for its
+support. The owner's layout: their logo on the left, the words on the right. (A first version, a sound
+wave with a button to hear Uzywa's voice, was turned down by the owner: they wanted a thank-you.)
 
-- **The wave is real:** «هاد معناها، وهيك بتنلفظ.» (`public/sounds/uzyra/meaning-1.mp3`), recorded
-  once with her call voice (Cartesia's Sonic). She is silent for half a second in the middle; each half
-  is 56 bars of its true loudness (`cartesia-wave.ts`). Ink on white, 3px round bars (2.5px on phones).
-- **The logo** is Cartesia's Startups lockup, the file from cartesia.ai/brand as it is: never redrawn,
-  recoloured, cropped, stacked or given an effect, on plain white, at least 32px from the wave. It only
-  fades in. Write the name «Cartesia», never «Cartesia AI».
-- **Words:** «Supported by» and the logo, then one line on what it means. It is support from their
-  startup program: never «partner», «investor» or anything that sounds as if they vouch for Uzywa.
-  Say the voice is Cartesia's only for live talk; the film, Repeat, Shadowing and the words' sounds
-  are other voices.
-- **Motion:** the first time it is seen the wave is spoken without sound at her own speed, each bar
-  standing up as the voice reaches it, and the logo comes in the pause. Then all is still. «Hear her
-  voice» plays the recording and the bars turn Uzywa's blue as they are heard; a second press stops it.
-- **Layout:** the wave runs from edge to edge with the logo between its halves; at 1023px and under the
-  halves stand above and below the logo. Left to right in Arabic too, as sound is.
-- **Reduced motion:** everything is there at once. Nothing is fetched before the button is pressed.
-- **Check:** `scripts/check-cartesia-support.mjs`.
+- **The logo** is the symbol the owner sent (`public/home/cartesia/cartesia-symbol.png`), byte for byte:
+  never redrawn, recoloured, turned, cropped or given an effect. It stands alone on a plain white square
+  card (400px, corners 36px; 340px on upright tablets, 64vw up to 260px and 28px on phones), 58% of its
+  width. Nothing of ours touches the card.
+- **The field** of the home top gathers in a ring round the card (`useDotField`, measured by
+  `.uz-ct-middle`) and follows the pointer.
+- **The words:** «Thank you, Cartesia» at 7.3vw (72 to 112px; 104px on upright tablets, 16.4vw on
+  phones), then «for supporting Uzywa.». «Thank you» is typed in, stays 2.1s, is taken back and said in
+  the next language: English, German, French, Spanish, Armenian, Japanese, Korean, Arabic. The pills
+  under it name the languages; the black one is being said, and a press says it and holds it for 7s. Long
+  words are smaller (`fit`), so every one keeps to one line and nothing under it moves. Blue caret.
+  It is thanks for support: never «partner» or «investor».
+- **Emith** (`emith-film/thanks.ts`) stands on the words, 196px tall (158px on phones), whole, with a
+  bouquet. A 10-second round: she holds the flowers out to her left, bows with a hand on her heart while
+  two small hearts rise, smells them, hops and waves. She is fetched when the section is near, draws
+  herself in over 1.4s, plays 30 pictures a second at most and stops off the screen. Hidden from screen
+  readers.
+- **Under 1024px** the card stands over the words.
+- **Reduced motion:** one word, one picture, a still field; the languages still work.
+- **Check:** `scripts/check-cartesia-support.mjs` and `thanks.test.ts`.
 
 ## Home order and the real-look sections (Dec 2026)
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's introduction film (`IntroVideo`) → Cartesia's support (`CartesiaSupport`) → the owner's three screen recordings (`FeatureVideos`) →
+owner's introduction film (`IntroVideo`) → the thank-you to Cartesia (`CartesiaSupport`) → the owner's three screen recordings (`FeatureVideos`) →
 lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → Emith → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
