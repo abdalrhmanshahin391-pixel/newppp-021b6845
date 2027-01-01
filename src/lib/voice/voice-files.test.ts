@@ -24,7 +24,7 @@ test("the list gives each clip its place, with the room before a cut left out", 
 });
 
 test("every recording that the site lists can be asked for", () => {
-  for (const lang of ["de", "en", "fr", "es", "hy"]) {
+  for (const lang of ["de", "en", "fr", "es", "hy", "ja"]) {
     const file = new URL(`../../../public/voice/${lang}.txt`, import.meta.url);
     assert.ok(existsSync(file));
     const clips = readClips(readFileSync(file, "utf8"));
