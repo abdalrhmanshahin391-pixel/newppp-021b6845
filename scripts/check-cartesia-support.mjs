@@ -267,8 +267,14 @@ async function checkSize(size, lang) {
   await place(page, size.width < 1024 ? 0.06 : 0.16);
   await page.waitForSelector(".uz-ct-emith[data-film]");
   await page.waitForSelector(".uz-ct-grid[data-shown]");
-  // She has drawn herself and holds the flowers out; the first word has changed by then or is about to.
-  await page.waitForTimeout(4300);
+  // She has drawn herself and holds the flowers out, bowing, over the site's own «thank you».
+  await page.waitForTimeout(2700);
+  await page
+    .locator(".uz-ct-langs button")
+    .nth(lang === "ar" ? LANGS - 1 : 0)
+    .click();
+  await page.mouse.move(0, 0);
+  await page.waitForTimeout(1400);
   const at = await layout(page);
   const info = JSON.stringify(at);
   assert.equal(at.natural, 600, `${tag}: the logo loads`);

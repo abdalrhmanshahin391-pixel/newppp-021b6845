@@ -71,14 +71,14 @@ wave with a button to hear Uzywa's voice, was turned down by the owner: they wan
   card (400px, corners 36px; 340px on upright tablets, 64vw up to 260px and 28px on phones), 58% of its
   width. Nothing of ours touches the card.
 - **The field** of the home top gathers in a ring round the card (`useDotField`, measured by
-  `.uz-ct-middle`) and follows the pointer.
+  `.uz-ct-middle`) and follows the pointer. It is faint behind the words and fades out at the section's edges.
 - **The words:** «Thank you, Cartesia» at 7.3vw (72 to 112px; 104px on upright tablets, 16.4vw on
-  phones), then «for supporting Uzywa.». «Thank you» is typed in, stays 2.1s, is taken back and said in
+  phones), then «for supporting Uzywa.». «Thank you» is typed in, stays 2.4s, is taken back and said in
   the next language: English, German, French, Spanish, Armenian, Japanese, Korean, Arabic. The pills
   under it name the languages; the black one is being said, and a press says it and holds it for 7s. Long
   words are smaller (`fit`), so every one keeps to one line and nothing under it moves. Blue caret.
   It is thanks for support: never «partner» or «investor».
-- **Emith** (`emith-film/thanks.ts`) stands on the words, 196px tall (158px on phones), whole, with a
+- **Emith** (`emith-film/thanks.ts`) stands on the words, 208px tall (158px on phones), whole, with a
   bouquet. A 10-second round: she holds the flowers out to her left, bows with a hand on her heart while
   two small hearts rise, smells them, hops and waves. She is fetched when the section is near, draws
   herself in over 1.4s, plays 30 pictures a second at most and stops off the screen. Hidden from screen

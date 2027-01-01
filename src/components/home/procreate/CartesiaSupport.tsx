@@ -23,7 +23,7 @@ const THANKS = [
   { lang: "hy", name: "Հայերեն", word: "Շնորհակալություն,", fit: 0.56 },
   { lang: "ja", name: "日本語", word: "ありがとう、", fit: 0.8 },
   { lang: "ko", name: "한국어", word: "감사합니다,", fit: 0.84 },
-  { lang: "ar", name: "العربية", word: "شكراً،" },
+  { lang: "ar", name: "العربية", word: "شكراً،", fit: 0.86 },
 ] as const;
 
 const WORDS = {
@@ -46,7 +46,7 @@ const WORDS = {
 /** Milliseconds: a letter typed, a letter taken back, and a word left standing. */
 const TYPE = 62;
 const ERASE = 30;
-const STAY = 2100;
+const STAY = 2400;
 /** After a press on a language, its word stays longer. */
 const STAY_PICKED = 7000;
 
