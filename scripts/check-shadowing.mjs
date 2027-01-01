@@ -820,6 +820,12 @@ async function listen(size, ui) {
   assert.equal(await page.evaluate(() => window.__played.at(-1).pace), 1.25);
   await page.locator(".sh-how .sh-kinds").nth(1).locator("button").nth(1).click();
   await shot(page, `${name}-options`);
+  const seen = await page.evaluate(() =>
+    [".sh-how", ".sh-queue li[data-now]"].map(
+      (one) => Number(getComputedStyle(document.querySelector(one)).opacity) >= 0.25,
+    ),
+  );
+  assert.deepEqual(seen, [true, true], "the options and the line being said are in sight");
   const away = () => page.locator(".sh-away").click({ position: { x: 4, y: 4 } });
   await away();
   await page.locator(".sh-how").waitFor({ state: "detached" });

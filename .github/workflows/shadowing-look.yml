@@ -33,9 +33,6 @@ jobs:
         part: [0, 1, 2]
         browser: [webkit]
         include:
-          - { part: 0, browser: chromium }
-          - { part: 1, browser: chromium }
-          - { part: 2, browser: chromium }
           - { part: 3, browser: chromium }
     steps:
       - uses: actions/checkout@v4

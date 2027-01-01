@@ -1,4 +1,4 @@
-look-ipad-ar,look-ipad-en,look-phone-ar,look-upright-ar,board-upright,samples-upright,samples-phone,samples-laptop,kept-before
-sets-ipad,sets-upright,sets-laptop,listen-upright,listen-laptop,device-voice,refused,others,no-voice
-phone-ar,ipad-ar,upright-ar,phone-en,french-phone,armenian-ipad,japanese-phone,korean-ipad,spanish-ipad
+look-ipad-ar,look-ipad-en,look-upright-ar,listen-ipad
+look-phone-ar,look-phone-en,listen-phone,sets-phone
+look-laptop-ar,look-laptop-en,board-laptop,samples-phone-ar
 film

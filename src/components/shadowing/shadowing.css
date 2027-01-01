@@ -684,7 +684,7 @@
 }
 @keyframes sh-from-side {
   from {
-    opacity: 0;
+    opacity: 0.3;
     transform: translateX(28px);
   }
 }
@@ -693,13 +693,13 @@
 }
 @keyframes sh-from-side-rtl {
   from {
-    opacity: 0;
+    opacity: 0.3;
     transform: translateX(-28px);
   }
 }
 @keyframes sh-from-foot {
   from {
-    opacity: 0;
+    opacity: 0.3;
     transform: translateY(40px);
   }
 }
@@ -1172,7 +1172,7 @@ html.sh-open body {
 }
 @keyframes sh-in {
   from {
-    opacity: 0;
+    opacity: 0.25;
   }
 }
 .sh .sh-tags {
@@ -1484,7 +1484,6 @@ html.sh-open body {
   min-height: var(--row);
   padding-block: 10px 22px;
   transition: transform 360ms var(--sh-ease);
-  animation: sh-in 260ms ease both;
 }
 .sh-queue button {
   flex: 1;
@@ -1628,8 +1627,7 @@ html.sh-open body {
   .sh-sheet,
   .sh-how,
   .sh-lines[data-rising] > span,
-  .sh-controls .is-main::after,
-  .sh-queue li[data-now] {
+  .sh-controls .is-main::after {
     animation: none;
   }
   .sh-track span,
