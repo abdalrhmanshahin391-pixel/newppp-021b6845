@@ -19,8 +19,9 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: shadowing-voice-${{ inputs.langs }}
-  cancel-in-progress: true
+  # Japanese and Korean take hours on most of the machines: one waits for the other.
+  group: shadowing-voice-${{ inputs.langs == 'ja' && 'ko' || inputs.langs }}
+  cancel-in-progress: ${{ inputs.langs != 'ja' && inputs.langs != 'ko' }}
 env:
   PARTS: 16
 jobs:
@@ -67,8 +68,10 @@ jobs:
     timeout-minutes: 345
     strategy:
       fail-fast: false
+      # Some machines stay free for the other checks.
+      max-parallel: 16
       matrix:
-        part: ${{ fromJSON(inputs.trial && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]') }}
+        part: ${{ fromJSON(inputs.trial && '[0]' || inputs.langs == 'ko' && '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -89,9 +92,9 @@ jobs:
       - name: Reading and listening, and the doubtful ones again
         run: |
           here=scripts/voice-library/asian
-          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || env.PARTS }}"
-          # Whatever the time, something is kept: no new round of doubtful lines after four hours.
-          for take in 0 1 2 3; do [ $SECONDS -gt 14400 ] && break; python $here/read.py $part $take; python $here/listen.py $part; done
+          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || inputs.langs == 'ko' && 16 || 32 }}"
+          # Whatever the time, something is kept: no new round of doubtful lines after three hours.
+          for take in 0 1 2 3; do [ $SECONDS -gt 10800 ] && break; python $here/read.py $part $take; python $here/listen.py $part; done
           python $here/pack.py $part out
       - if: inputs.trial
         run: for file in $(ls work/*.0.wav | head -12); do ffmpeg -v error -y -i $file -ac 1 -b:a 64k x.mp3; echo "MP3 $(basename $file .wav) $(base64 -w0 x.mp3)"; done
