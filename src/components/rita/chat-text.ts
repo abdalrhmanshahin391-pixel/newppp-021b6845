@@ -36,7 +36,7 @@ const RTL_BLOCK = "\\u0590-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB1D-\\uFDFF\
 const LETTERS =
   "A-Za-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u1E00-\\u1EFF\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff\\uac00-\\ud7a3\\u3131-\\u318e";
 const LATIN_LETTER = new RegExp(`[${LETTERS}]`, "g");
-const WORD = `[${LETTERS}][${LETTERS}\\u0300-\\u036F0-9'\\u2019-]*`;
+const WORD = `[${LETTERS}][\\u0300-\\u036F${LETTERS}0-9'\\u2019-]*`;
 const LATIN_WORDS = new RegExp(WORD, "g");
 
 function count(text: string, pattern: RegExp) {
