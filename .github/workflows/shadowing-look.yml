@@ -49,7 +49,5 @@ jobs:
       - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="${{ matrix.browser == 'webkit' && '(^look|sets-(start|review)|hy-board)' || 'zzz' }}" ONLY="$(sed -n "$((${{ matrix.part }} + 1))p" scripts/look-only.txt)" node scripts/check-shadowing.mjs
       - if: matrix.part == 3
         run: |
-          sudo apt-get install -y -q ffmpeg >/dev/null
-          ffmpeg -v error -i output/shadowing/film/*.webm -c:v libx264 -crf 24 -preset slow -pix_fmt yuv420p -movflags +faststart /tmp/film.mp4
-          ls -l /tmp/film.mp4
-          echo "FILM $(base64 -w0 /tmp/film.mp4)"
+          ls -l output/shadowing/film
+          echo "FILM $(base64 -w0 output/shadowing/film/*.webm)"
