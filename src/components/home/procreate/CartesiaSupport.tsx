@@ -107,16 +107,18 @@ function EmithThanks() {
  * card, with the home hero's field of marks gathered in a ring round it; on the right the words, typed
  * in once, and Emith on top of them with flowers, bowing. Reduced motion: the words, one picture.
  */
+const NIGHT = typeof window !== "undefined" && window.location.search.includes("night");
+if (NIGHT) Object.assign(PAINT, { ink: "#33333f", bg: "#fafaf8", blue: "#3c82f6", sky: "#9dbcff" });
 export function CartesiaSupport() {
   const section = useRef<HTMLElement>(null);
   const field = useRef<HTMLCanvasElement>(null);
   const middle = useRef<HTMLSpanElement>(null);
   const [shown, setShown] = useState(false);
   const grid = useOnceInView<HTMLDivElement>(0.8, () => setShown(true));
-  useDotField(section, field, "#121117", middle);
+  useDotField(section, field, NIGHT ? "#fff" : "#121117", middle);
 
   return (
-    <section ref={section} className="uz-ct" dir="ltr" lang="en" aria-labelledby="uz-ct-title">
+    <section ref={section} className="uz-ct" data-night={NIGHT || undefined} dir="ltr" lang="en" aria-labelledby="uz-ct-title">
       <canvas ref={field} className="uz-ct-field" aria-hidden="true" />
       <div ref={grid} className="uz-ct-grid" data-shown={shown || undefined}>
         <div className="uz-ct-card">

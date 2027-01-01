@@ -340,6 +340,15 @@ try {
   };
   await Promise.all([worker(), worker(), worker()]);
 
+  for (const size of [SIZES[4], SIZES[0]]) {
+    const night = await open(size, "en");
+    await night.page.goto(`${origin}/?lang=en&night=1`);
+    await place(night.page, size.width < 768 ? 0.06 : 0.16);
+    await night.page.waitForSelector(".uz-ct-emith[data-film]");
+    await night.page.waitForTimeout(4300);
+    print(`night-${size.name}`, await night.page.screenshot({ type: "jpeg", quality: 74 }));
+    await night.context.close();
+  }
   const { context, page } = await open(SIZES[4], "en", { reducedMotion: "reduce" });
   await place(page, 0.16);
   await page.waitForSelector(".uz-ct-emith[data-film]");

@@ -172,3 +172,15 @@
     transition: none;
   }
 }
+
+.uz-ct[data-night] {
+  background: #0c0c10;
+  color: #fff;
+}
+.uz-ct[data-night] .uz-ct-for {
+  color: #b9b9c4;
+}
+.uz-ct[data-night] .uz-ct-card {
+  background: #000;
+  box-shadow: 0 0 0 1px #2a2a33;
+}
