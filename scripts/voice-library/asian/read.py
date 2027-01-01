@@ -12,6 +12,7 @@ import time
 import numpy as np
 import soundfile as sf
 import torch
+from huggingface_hub import snapshot_download
 from qwen_tts import Qwen3TTSModel
 
 from common import LANG, MODEL, RATE, VOICE, WORK, good, length, lines, load, rank, save
@@ -34,7 +35,7 @@ if not todo:
 speaker, language = VOICE
 # Asked for this, the voice also adds fewer words of its own than when it is asked for nothing.
 STYLE = "Speak clearly and calmly, at a slightly slow pace, like a friendly language teacher."
-voice = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
+voice = Qwen3TTSModel.from_pretrained(snapshot_download(MODEL), device_map="cpu", dtype=torch.float32)
 
 
 def spoken(line):
