@@ -912,6 +912,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
+.sh-two[data-one] {
+  grid-template-columns: 1fr;
+}
 .sh .sh-two .sh-go {
   gap: 12px;
   min-height: 66px;

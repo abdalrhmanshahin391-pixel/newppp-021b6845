@@ -353,7 +353,7 @@ export function SetBoard({
               </button>
               {isOpen && (
                 <div className="sh-inside">
-                  <div className={speaks ? "sh-two" : undefined}>
+                  <div className="sh-two" data-one={speaks ? undefined : ""}>
                     <button
                       type="button"
                       className="sh-go"

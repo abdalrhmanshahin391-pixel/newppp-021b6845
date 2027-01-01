@@ -1,8 +1,10 @@
 // The free voice that says the learner's cards, the lessons' words and the Repeat game's sentences:
-// Thorsten for German, Heart for English, Michael for Armenian, @@ (all open models). Three places, in order:
+// Thorsten for German, Heart for English, Siwis for French, Dora for Spanish, Michael for Armenian, Ono
+// Anna for Japanese and Sohee for Korean (all open models). Three places, in order:
 // 1. recorded once by scripts/voice-library: /api/voice, or beside the site for Repeat's sentences;
 // 2. made on the learner's own device by the very same voice, once that voice is on it (maker.ts);
-//    Armenian by another one, since Michael's is too heavy for a phone;
+//    Armenian by another one, since Michael's is too heavy for a phone, and Japanese and Korean never,
+//    since theirs are far too heavy;
 // 3. the browser's own voice, at once, while the free voice is still on its way or cannot come. Most
 //    devices have none for Armenian: there the learner waits for 2, and the page says so.
 // No paid voice is ever asked.

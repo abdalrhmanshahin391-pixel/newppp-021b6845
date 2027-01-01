@@ -1160,9 +1160,10 @@ async function language(deck, size, ui) {
     await noRuleBroken(page, errors, name);
     return close();
   }
-  await page.evaluate(
-    () => (window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label")),
-  );
+  await page.evaluate(() => {
+    Math.random = () => 0.999; // The cards stay in their order, since each has its part here.
+    window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label");
+  });
   await page.locator(".sh-act .is-speak").click();
   await until(page, "right");
   lines.push(await now());

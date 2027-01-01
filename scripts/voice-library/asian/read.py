@@ -28,6 +28,8 @@ if not todo:
     print("nothing to read")
     raise SystemExit
 speaker, language = VOICE
+# Asked for this, the voice also adds fewer words of its own than when it is asked for nothing.
+STYLE = "Speak clearly and calmly, at a slightly slow pace, like a friendly language teacher."
 voice = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map="cpu", dtype=torch.float32)
 
 
@@ -57,7 +59,7 @@ for n, group in enumerate(groups):
     torch.manual_seed(1000 * take + at)
     said = [spoken(line) for line in group]
     try:
-        sounds, rate = voice.generate_custom_voice(text=said, speaker=speaker, language=language, temperature=0.6, max_new_tokens=max(map(len, said)) * 4 + 40)
+        sounds, rate = voice.generate_custom_voice(text=said, speaker=speaker, language=language, instruct=STYLE, temperature=0.6, max_new_tokens=max(map(len, said)) * 4 + 40)
         assert rate == RATE
     except Exception as problem:  # one bad group must not lose the others
         print("failed", said, repr(problem)[:200], flush=True)
