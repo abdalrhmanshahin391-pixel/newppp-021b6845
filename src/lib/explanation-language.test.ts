@@ -31,6 +31,9 @@ test("a call is told Arabic or English; the choices are the learner's own langua
   assert.deepEqual(explanationChoices("ar"), ["automatic", "ar", "en"]);
   assert.deepEqual(explanationChoices("hi"), ["automatic", "hi", "en"]);
   assert.deepEqual(explanationChoices("en"), ["automatic", "ar", "en"]);
+  // One picked in Settings that is neither stands beside them, so the choice always shows.
+  assert.deepEqual(explanationChoices("ar", "fr"), ["automatic", "ar", "en", "fr"]);
+  assert.deepEqual(explanationChoices("ar", "en"), ["automatic", "ar", "en"]);
   assert.equal(explanationLabel("hi", "en"), "हिन्दी");
 });
 

@@ -149,7 +149,8 @@ const css =
 if (process.argv.includes("--print-bundle")) {
   const { gzipSync } = await import("node:zlib");
   for (const [name, text] of [["js", bundle.outputFiles.find((f) => f.path.endsWith(".js")).text], ["css", css]])
-    for (const part of gzipSync(text).toString("base64").match(/.{1,60000}/g)) console.log(`BUNDLE ${name} ${part}`);
+    for (const part of gzipSync(text).toString("base64").match(/.{1,60000}/g)) process.stdout.write(`BUNDLE ${name} ${part}\n`);
+  await new Promise((done) => process.stdout.write("", done));
   process.exit(0);
 }
 if (process.argv.includes("--build-only")) {
