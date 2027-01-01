@@ -283,7 +283,11 @@ export function UsageSettings({ lang }: { lang: SettingsLang }) {
             ? [
                 t(lang, `${format(r.used ?? 0)} used`, `${format(r.used ?? 0)} مستخدم`),
                 givenOnce(r)
-                  ? t(lang, `${format(r.limit!)} free, once`, `${format(r.limit!)} مجانًا، مرة وحدة`)
+                  ? t(
+                      lang,
+                      `${format(r.limit!)} free, once`,
+                      `${format(r.limit!)} مجانًا، مرة وحدة`,
+                    )
                   : t(lang, `${format(r.limit!)} a month`, `${format(r.limit!)} بالشهر`),
                 boughtLeft(r) > 0 &&
                   t(

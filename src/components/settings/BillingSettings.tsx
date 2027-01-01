@@ -324,7 +324,9 @@ export function BillingSettings({
               link={{ to: "/pricing" }}
               end={
                 <span className="set-row-go">
-                  {active ? t(lang, "Change plan", "غيّر الخطة") : t(lang, "See plans", "شوف الخطط")}
+                  {active
+                    ? t(lang, "Change plan", "غيّر الخطة")
+                    : t(lang, "See plans", "شوف الخطط")}
                 </span>
               }
             />
