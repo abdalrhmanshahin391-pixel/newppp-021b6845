@@ -599,6 +599,10 @@ Page `#fff`; dark device screen `linear-gradient(162deg, #26252e, #121117)`.
 - Body 16px minimum for anything the learner reads or types (no smaller inputs: iOS zooms).
   Helper text 12–14px only for secondary notes.
 - Direction follows the content: `dir="auto"` on user/Uzywa text, per paragraph.
+- Uzywa's lines that mix Arabic with another language go through `ChatText` (`chat-text.ts` decides):
+  a line that opens in Arabic is right to left; a foreign phrase stays whole with its own marks, in
+  blue (#1d5fd6) in the chat, with no box; a whole example («مثال: …», two sentences or a long one)
+  goes on its own line, left to right, with a thin rule. Checked by `scripts/check-chat-text-look.mjs`.
 
 ## Shape and spacing
 
@@ -2015,7 +2019,7 @@ table, examples, and "فهمت، يلا نتمرن" / "عندي سؤال". The q
   is finished, and the server never sends it earlier. A spelling item shows a clue, not the word.
 - End of a part: "4 من 5", "صح من أول مرة، بدون مساعدة", one sentence and one button.
 - Motion: 200–240ms rise (phone) or 220ms scale from 0.97 (wide), fade only under reduced motion.
-- Arabic text with English words uses `ChatText`, so the words get the same chips as in the chat.
+- Arabic text with English words uses `ChatText`, so the words keep the same order as in the chat.
 
 Admins make the exercises on `/admin/curricula` → lesson → "التمارين" (`ExercisesPanel`): one button
 writes them from the lesson's pages, a second review lists warnings (amber, with the question id),
