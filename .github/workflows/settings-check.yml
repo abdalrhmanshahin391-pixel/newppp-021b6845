@@ -4,6 +4,8 @@ on:
     paths:
       - "src/components/settings/**"
       - "src/lib/settings*"
+      - "src/components/auth/RobotCheck.tsx"
+      - "src/lib/robot-check*"
       - "src/lib/learner-language*"
       - "src/hooks/useLearnerLanguage.ts"
       - "src/components/language/**"

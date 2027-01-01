@@ -9,6 +9,7 @@ on:
       - "src/routes/forgot-password.tsx"
       - "src/routes/reset-password.tsx"
       - "src/components/language/SplashField.tsx"
+      - "src/lib/robot-check*"
       - "scripts/check-auth-look.mjs"
       - ".github/workflows/auth-look-check.yml"
   workflow_dispatch:
@@ -28,14 +29,18 @@ jobs:
       - name: Types, lint and Google return tests
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/auth src/routes/start.tsx src/routes/login.tsx src/routes/register.tsx src/routes/forgot-password.tsx src/routes/reset-password.tsx scripts/check-auth-look.mjs
-          bun test src/components/auth/google-return.test.ts
+          bunx eslint src/components/auth src/routes/start.tsx src/routes/login.tsx src/routes/register.tsx src/routes/forgot-password.tsx src/routes/reset-password.tsx src/lib/robot-check.ts src/lib/robot-check-key.ts scripts/check-auth-look.mjs
+          bun test src/components/auth/google-return.test.ts src/lib/robot-check.test.ts
       - name: Every page and flow offline, in Chromium and WebKit, at 390 / 834 / 1194 / 1280
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-auth-look.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-auth-look.mjs
+      - name: The robot check with Cloudflare's own script and test keys
+        run: |
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" ROBOT=real PRINT_PREVIEW=1 node scripts/check-auth-look.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" ROBOT=real BROWSER=webkit node scripts/check-auth-look.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
