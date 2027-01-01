@@ -8,6 +8,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { foldJapanese } from "../../src/lib/japanese.ts";
 import { cleanLine, speakable, textKey } from "../../src/lib/shadowing/cards.ts";
 import { SENTENCES, SENTENCES_DE } from "../../src/lib/repeat/sentences.ts";
+import { asRead } from "../../src/lib/voice/phonemes.ts";
 
 const root = new URL("../../", import.meta.url);
 const COURSES = {
@@ -74,5 +75,16 @@ for (const [lang, start, end] of [
 }
 
 process.stdout.write(
-  JSON.stringify(Object.fromEntries(Object.entries(found).map(([lang, all]) => [lang, [...all]]))),
+  JSON.stringify(
+    Object.fromEntries(
+      Object.entries(found).map(([lang, all]) => [
+        lang,
+        // [key, text], and the text as the dictionary should see it where that is another.
+        [...all].map(([key, text]) => {
+          const read = asRead(text, lang);
+          return read === text ? [key, text] : [key, text, read];
+        }),
+      ]),
+    ),
+  ),
 );

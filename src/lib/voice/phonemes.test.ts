@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { fromPause, leadFor, phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
+import { asRead, fromPause, leadFor, phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
 
 const { default: start } = await import(
   new URL("../../../public/voice-engine/espeak-ng.js", import.meta.url).href
@@ -132,4 +132,13 @@ test("silence is cut and the loudness evened", () => {
   assert.ok(Math.abs(start - 0.44) < 0.03);
   assert.ok(audio.length / rate < 1.25);
   assert.ok(audio.reduce((n, v) => Math.max(n, Math.abs(v)), 0) > 0.1);
+});
+
+test("French: what the dictionary would read as English is written the way it is said", () => {
+  assert.equal(asRead("J'ai mal au dos.", "fr"), "J'ai mal au dau.");
+  assert.equal(asRead("J'habite à Amman.", "fr"), "J'habite à ammane.");
+  assert.equal(asRead("Tu devrais dormir plus, non?", "fr"), "Tu devrais dormir pluss, non?");
+  for (const same of ["Je ne dors plus.", "de plus en plus", "une dose", "le fils", "Rome"])
+    assert.equal(asRead(same, "fr"), same);
+  assert.equal(asRead("el dos de mayo", "es"), "el dos de mayo");
 });

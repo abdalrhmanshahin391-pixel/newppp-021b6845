@@ -3,6 +3,9 @@ Dora, all free and open.
 
     python make.py voice-texts.json <part> <parts> <output folder> [de,en,fr,es]
 
+A line of the texts may hold a third part, the text as the dictionary should see it ("dos" as "dau").
+With OLD set, only those lines and the ones that have no clip yet are recorded.
+
 Each text becomes one small MP3 whose tag holds when every word starts and ends, and each part is
 written as one pack, {"de/<key>": "<mp3 in base64>"}, which the admin page copies to the site.
 Every sentence is then listened to by a speech recogniser; what it heard differently is listed in
@@ -10,6 +13,7 @@ Every sentence is then listened to by a speech recogniser; what it heard differe
 """
 import base64
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -34,7 +38,11 @@ texts_file, part, parts, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), 
 langs = (sys.argv[5] if len(sys.argv) > 5 else "de,en").split(",")
 out.mkdir(parents=True, exist_ok=True)
 texts = json.loads(pathlib.Path(texts_file).read_text(encoding="utf-8"))
-todo = [(lang, key, text) for lang in langs for key, text in texts[lang]][part::parts]
+todo = [(lang, *line) for lang in langs for line in texts[lang]]
+if os.environ.get("OLD"):  # Only what has no clip yet, and what the dictionary is told to read in another way.
+    there = {lang: {line.split()[0] for line in open(f"public/voice/{lang}.txt")} for lang in langs}
+    todo = [(lang, key, *line) for lang, key, *line in todo if len(line) > 1 or key[:7] not in there[lang]]
+todo = todo[part::parts]
 
 
 def spoken(text):
@@ -140,9 +148,9 @@ pcm = lambda file: np.frombuffer(
     subprocess.run(["ffmpeg", "-v", "error", "-i", file, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32
 )
 made, doubts, seconds, timed = {}, [], 0.0, 0
-for n, (lang, key, text) in enumerate(todo):
+for n, (lang, key, text, *read) in enumerate(todo):
     try:
-        audio, phonemes, frames, unknown = say[lang](text)
+        audio, phonemes, frames, unknown = say[lang](read[0] if read else text)
         mp3, length, has_times = pack(text, audio, phonemes, frames)
     except Exception as problem:  # one bad text must not lose the other thousands
         doubts.append({"lang": lang, "key": key, "text": text, "failed": str(problem)})

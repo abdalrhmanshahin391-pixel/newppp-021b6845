@@ -9,6 +9,9 @@ on:
         description: "Languages to record: some of de, en, fr and es with commas, or ja, or ko"
         required: true
         default: "fr,es"
+      old:
+        description: "To record only new or corrected lines of one language (not ja or ko): the release file that has the others"
+        default: ""
       trial:
         description: "Only a handful of lines, and nothing kept"
         type: boolean
@@ -28,7 +31,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        part: ${{ fromJSON(inputs.old && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,8 +49,10 @@ jobs:
           python -m spacy download en_core_web_sm
       - env:
           LANGS: ${{ inputs.langs }}
+          OLD: ${{ inputs.old }}
         run: |
           node scripts/voice-library/texts.mjs > voice-texts.json
+          [ -n "$OLD" ] && PARTS=1
           python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out "$LANGS"
           cat out/sum-*.json
       - uses: actions/upload-artifact@v4
@@ -120,9 +125,16 @@ jobs:
           pattern: voice-*
           merge-multiple: true
           path: out
-      - run: |
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          LANGS: ${{ inputs.langs }}
+          OLD: ${{ inputs.old }}
+        run: |
           python3 scripts/voice-library/index.py out
-          node scripts/voice-library/pack.mjs out
+          if [ -n "$OLD" ]; then
+            gh release download shadowing-voice-v1 --repo ${{ github.repository }} -p "$OLD" -D old
+            node scripts/voice-library/pack.mjs out "old/$OLD" "$LANGS"
+          else node scripts/voice-library/pack.mjs out; fi
       - uses: actions/upload-artifact@v4
         with:
           name: clips

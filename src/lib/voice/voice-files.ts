@@ -18,7 +18,7 @@ export const VOICE_FILES: Record<string, string> = {
   "clips-de": "clips-de.bin",
   "clips-en": "clips-en.bin",
   "clips-hy": "clips-hy.bin",
-  "clips-fr": "clips-fr.bin",
+  "clips-fr": "clips-fr-2.bin",
   "clips-es": "clips-es.bin",
   "clips-ja": "clips-ja.bin",
   "clips-ko": "clips-ko.bin",

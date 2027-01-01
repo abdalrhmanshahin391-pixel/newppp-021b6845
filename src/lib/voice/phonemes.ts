@@ -77,8 +77,73 @@ const plainMarks = (text: string) =>
     .replace(/։/g, ".")
     .replace(/՝/g, ",");
 
+/**
+ * French words that the dictionary reads as if they were English ("dos", "pull"), by a rule that does
+ * not hold for them ("tempérament") or without their meaning ("dormir plus"): written the way they are
+ * said. Found by holding every word of the lessons against Wiktionary's pronunciations. A word stays one
+ * word, since the page lights the words up one by one.
+ */
+const FRENCH: [RegExp, string][] = (
+  [
+    ["allons-y", "allonzi"],
+    ["vas-y", "vazi"],
+    ["dos", "dau"],
+    ["pulls?", "pule"],
+    ["football", "foutebole"],
+    ["rythmes?", "ritme"],
+    ["dilemme(s?)", "dilème$1"],
+    ["scoops?", "scoupe"],
+    ["stress", "stresse"],
+    ["tempéraments?", "tempéramant"],
+    ["écosystème(s?)", "écossistème$1"],
+    ["algorithme(s?)", "algoritme$1"],
+    ["cursus", "curçusse"],
+    ["laids?", "laie"],
+    ["maths", "mates"],
+    ["menthe", "mante"],
+    ["mythe(s?)", "mite$1"],
+    ["métis", "métisse"],
+    ["parkings?", "parkinngue"],
+    ["placebo(s?)", "placébo$1"],
+    ["polyvalents?", "polyvalant"],
+    ["égyptien(ne)?(s?)", "égypcien$1$2"],
+    ["bruns", "brun"],
+    ["habitions", "habityons"],
+    ["jeun", "j'un"],
+    ["toast(s?)", "toste$1"],
+    ["emprunts?", "emprun"],
+    ["assieds-toi", "assié-toi"],
+    ["joues", "joue"],
+    ["cumulent", "cumule"],
+    ["imposent", "impose"],
+    ["stimulent", "stimule"],
+    ["véhiculent", "véhicule"],
+    ["pathos", "patosse"],
+    ["week-end(s?)", "ouikènde$1"],
+    ["greenwashing", "grine-ouachinngue"],
+    ["co2", "cé-o-deux"],
+    ["xiv", "quatorze"],
+    ["xviie", "dix-septième"],
+    ["amman", "ammane"],
+    ["jérash", "jérache"],
+    ["wadi", "ouadi"],
+    ["rum", "roum"],
+    ["nasser", "nassère"],
+    ["versailles", "versaille"],
+    ["fils(?= d['’])", "fisse"],
+    ["tous(?= ceux)", "tout"],
+    // "More", which is said to its last letter, and not "no more".
+    ["(?<=(?<!en )de |le |au |fois |nettement |dormir |gagne )plus(?=\\s*(?:[.,!?:;]|$))", "pluss"],
+    ["(?<=exporter |compte )plus", "pluss"],
+  ] as const
+).map(([word, said]) => [new RegExp(`(?<![\\p{L}\\d])${word}(?![\\p{L}\\d])`, "giu"), said]);
+
+/** A text as the dictionary should see it. */
+export const asRead = (text: string, lang: string): string =>
+  lang === "fr" ? FRENCH.reduce((line, [word, said]) => line.replace(word, said), text) : text;
+
 export function phonemesOf(text: string, lang: VoiceLang, dictionary: Dictionary): string {
-  const parts = asSpoken(lang === "hy" ? plainMarks(text) : text).split(
+  const parts = asSpoken(lang === "hy" ? plainMarks(text) : asRead(text, lang)).split(
     /(\s*[;:,.!?¡¿—…"«»“”()]+\s*)/,
   );
   let out = parts
