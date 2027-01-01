@@ -172,7 +172,7 @@ export function LessonNotes({
               placeholder={tl("اكتب سؤالك عن الدرس…", "Ask about the lesson…")}
               aria-label={tl("اكتب سؤالك عن الدرس", "Ask about the lesson")}
               maxLength={MAX_QUESTION_CHARS}
-              dir="auto"
+              dir={draft ? "auto" : tl("rtl", "ltr")}
               className="uz-rc-input"
             />
             <button

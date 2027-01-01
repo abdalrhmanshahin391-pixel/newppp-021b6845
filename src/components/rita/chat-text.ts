@@ -11,7 +11,16 @@ export type ChatSegment =
   | { kind: "bold"; value: string }
   // A word or phrase in another script inside an Arabic sentence (e.g. German). `line`: a whole
   // example (or a long sentence), set on a line of its own under the Arabic words.
-  | { kind: "foreign"; value: string; strong?: boolean; line?: boolean }
+  // `lead` and `tail` are the sentence's own marks touching the phrase («(», «؟،»): they never
+  // part from it at the end of a line.
+  | {
+      kind: "foreign";
+      value: string;
+      strong?: boolean;
+      line?: boolean;
+      lead?: string;
+      tail?: string;
+    }
   // Arabic words inside a left-to-right sentence: kept together in their own order.
   | { kind: "aside"; value: string };
 
@@ -88,9 +97,18 @@ export function splitParagraphs(text: string): string[] {
 const STRETCH = new RegExp(`[^${RTL_BLOCK}]+`, "g");
 /** Between two quoted phrases ("Hello", "Hi"): each stays a phrase of its own. */
 const BETWEEN_QUOTES = /(["\u201D\u00BB]\s*[,/\u2013-]?\s*)(?=["\u201C\u00AB])/;
-const PAIRS = ["()", "[]", "\u00AB\u00BB", "\u201C\u201D", "\u300C\u300D", "\u300E\u300F", "\uFF08\uFF09"];
+const PAIRS = [
+  "()",
+  "[]",
+  "\u00AB\u00BB",
+  "\u201C\u201D",
+  "\u300C\u300D",
+  "\u300E\u300F",
+  "\uFF08\uFF09",
+];
 /** Dots, ? and ! written right after the phrase are its own. A single full stop is the sentence's. */
-const OWN_MARKS = /^(?:[ \u00A0\u202F]?(?:\.{2,}|\u2026)|[ \u00A0\u202F]?[?!]+|[\u3002\uFF01\uFF1F\u0589]+)+/;
+const OWN_MARKS =
+  /^(?:[ \u00A0\u202F]?(?:\.{2,}|\u2026)|[ \u00A0\u202F]?[?!]+|[\u3002\uFF01\uFF1F\u0589]+)+/;
 const OWN_NUMBER = /^ ?\d+(?:[.:,]\d+)*[%\u20AC$]?/;
 
 /** Where the foreign phrase inside `stretch` starts and ends, or null when it has no letter. */
@@ -104,7 +122,9 @@ function phraseIn(stretch: string, next: string): [number, number] | null {
   // "5 PM", "... and you?", "¿Qué?": what stands right before the first letter and is read with it.
   const before = stretch.slice(0, start);
   const opening =
-    /(^|[\s(\u00AB\u201C"])(\d+(?:[.:,]\d+)* ?|(?:\.{2,}|\u2026) ?|[\u00BF\u00A1#@$\u20AC\u00A3]+)$/.exec(before);
+    /(^|[\s(\u00AB\u201C"])(\d+(?:[.:,]\d+)* ?|(?:\.{2,}|\u2026) ?|[\u00BF\u00A1#@$\u20AC\u00A3]+)$/.exec(
+      before,
+    );
   // Dots stuck to the Arabic word before them are that word's.
   if (opening && (opening[1] || !/^[.\u2026]/.test(before))) start -= opening[2].length;
 
@@ -220,8 +240,9 @@ function dropQuotesAroundChips(segments: ChatSegment[]): ChatSegment[] {
     const after = out[index + 1];
     if (before?.kind !== "text" || after?.kind !== "text") return;
     if (!OPEN_QUOTE.test(before.value) || !CLOSE_QUOTE.test(after.value)) return;
-    before.value = before.value.replace(OPEN_QUOTE, "");
-    after.value = after.value.replace(CLOSE_QUOTE, "");
+    // A quote written against the word beside it leaves a space there.
+    before.value = before.value.replace(OPEN_QUOTE, "").replace(/([\p{L}\p{M}\p{N}])$/u, "$1 ");
+    after.value = after.value.replace(CLOSE_QUOTE, "").replace(/^(?=[\p{L}\p{N}])/u, " ");
   });
   return out.filter((segment) => segment.value !== "");
 }
@@ -299,6 +320,30 @@ function setExamplesApart(segments: ChatSegment[]): ChatSegment[] {
   return out.filter((segment) => segment.value !== "");
 }
 
+/** A longer phrase may break over two lines, and its marks follow it freely. */
+const KEEP_CHARS = 30;
+
+/** The marks that touch a short phrase go with it, so a line never starts with a lone «؟،». */
+function keepMarks(segments: ChatSegment[]): ChatSegment[] {
+  const out = segments.map((segment) => ({ ...segment }));
+  out.forEach((segment, index) => {
+    if (segment.kind !== "foreign" || segment.line || segment.value.length > KEEP_CHARS) return;
+    const before = out[index - 1];
+    const after = out[index + 1];
+    const lead = before?.kind === "text" ? /[([\u00AB\u201C"]+$/.exec(before.value)?.[0] : "";
+    const tail = after?.kind === "text" ? /^[^\s\p{L}\p{M}\p{N}]+/u.exec(after.value)?.[0] : "";
+    if (lead && before?.kind === "text") {
+      segment.lead = lead;
+      before.value = before.value.slice(0, -lead.length);
+    }
+    if (tail && after?.kind === "text") {
+      segment.tail = tail;
+      after.value = after.value.slice(tail.length);
+    }
+  });
+  return out.filter((segment) => segment.value !== "");
+}
+
 /**
  * A whole message as the chat sets it out: every paragraph with its direction and its pieces. The
  * finished line and the one being written (chat-reveal.ts) both come from here, so they match.
@@ -321,7 +366,9 @@ export function layoutMessage(
       count(line, ARABIC_LETTER) === 0 &&
       count(line, LATIN_LETTER) > 0;
     if (example) {
-      const value = line.replace(/\*\*/g, "").replace(/^["\u201C\u00AB]([^"\u201C\u201D\u00AB\u00BB]*)["\u201D\u00BB]$/, "$1");
+      const value = line
+        .replace(/\*\*/g, "")
+        .replace(/^["\u201C\u00AB]([^"\u201C\u201D\u00AB\u00BB]*)["\u201D\u00BB]$/, "$1");
       paragraphs.push({ direction: "rtl", segments: [{ kind: "foreign", value, line: true }] });
       return;
     }
@@ -329,7 +376,7 @@ export function layoutMessage(
     const segments = parseParagraph(line, own);
     paragraphs.push({
       direction: own,
-      segments: inline || own === "ltr" ? segments : setExamplesApart(segments),
+      segments: keepMarks(inline || own === "ltr" ? segments : setExamplesApart(segments)),
     });
   });
   return { direction, paragraphs };
