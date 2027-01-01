@@ -1,185 +1,275 @@
-import { useCallback, useEffect, useRef, useState } from "react";
-import { Play, Square } from "lucide-react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { useDotField } from "@/components/page-hero/useDotField";
+import type { Fill } from "@/components/rita/emith-film/pen";
+import { painter } from "@/components/rita/emith-film/play";
 import { useOnceInView, useReducedMotion } from "./ag-hooks";
-import { LINE, wavePath, type Half } from "./cartesia-wave";
 import "./cartesia-support.css";
 
 /**
- * Cartesia's own Startups lockup, the file from cartesia.ai/brand exactly as they give it: never
- * redrawn, recoloured, cropped or given an effect, and always on plain white with room around it.
+ * Cartesia's own symbol, the file the owner sent, as it is: never redrawn, recoloured, turned,
+ * cropped or given an effect. It stands alone on a plain white card; everything else keeps off it.
  */
-const LOGO = "/home/cartesia/cartesia-startups-primary.svg";
+const LOGO = "/home/cartesia/cartesia-symbol.png";
+
+/**
+ * «Thank you», in the site's languages. `fit` keeps the long and the square ones on one line.
+ */
+const THANKS = [
+  { lang: "en", name: "English", word: "Thank you," },
+  { lang: "de", name: "Deutsch", word: "Danke," },
+  { lang: "fr", name: "Français", word: "Merci," },
+  { lang: "es", name: "Español", word: "Gracias," },
+  { lang: "hy", name: "Հայերեն", word: "Շնորհակալություն,", fit: 0.56 },
+  { lang: "ja", name: "日本語", word: "ありがとう、", fit: 0.8 },
+  { lang: "ko", name: "한국어", word: "감사합니다,", fit: 0.84 },
+  { lang: "ar", name: "العربية", word: "شكراً،" },
+] as const;
 
 const WORDS = {
   ar: {
-    by: "بدعم من",
-    lead: "لما تحكي مع يوزيوا مباشرة، الصوت اللي بيجاوبك من Cartesia.",
-    play: "اسمع صوتها",
-    stop: "وقّف",
-    line: "«هاد معناها، وهيك بتنلفظ.»",
-    note: "الموجة فوق هي هالجملة، بصوت يوزيوا.",
+    all: "شكراً Cartesia على دعم يوزيوا.",
+    to: "Cartesia",
+    for: "على دعم يوزيوا.",
+    pick: "قول شكراً بلغة ثانية",
+    logo: "شعار Cartesia",
   },
   en: {
-    by: "Supported by",
-    lead: "When you talk with Uzywa live, the voice that answers you is made with Cartesia.",
-    play: "Hear her voice",
-    stop: "Stop",
-    line: "“This is what it means, and this is how you say it.”",
-    note: "The wave above is that sentence, in Uzywa’s voice and Jordanian Arabic.",
+    all: "Thank you, Cartesia, for supporting Uzywa.",
+    to: "Cartesia",
+    for: "for supporting Uzywa.",
+    pick: "Say thank you in another language",
+    logo: "Cartesia’s logo",
   },
 } as const;
 
-function Wave({ half }: { half: Half }) {
-  const d = wavePath(half);
+/** Milliseconds: a letter typed, a letter taken back, and a word left standing. */
+const TYPE = 62;
+const ERASE = 30;
+const STAY = 2100;
+/** After a press on a language, its word stays longer. */
+const STAY_PICKED = 7000;
+
+/** White paper and Uzywa's blue, as at the top of the page. */
+const PAINT: Record<Fill, string> = {
+  ink: "#121117",
+  bg: "#fff",
+  blue: "#2b6df0",
+  white: "#fff",
+  sky: "#8fb2ff",
+  mist: "#cfdfff",
+};
+/** Seconds Emith takes to draw herself in, and the least time between two of her pictures (ms). */
+const DRAW_IN = 1.4;
+const STEP = 30;
+
+/** Emith with her flowers (emith-film/thanks.ts), fetched when the section is near. */
+function EmithThanks() {
+  const art = useRef<SVGSVGElement>(null);
+  const lines = useRef<SVGGElement>(null);
+  useEffect(() => {
+    const svg = art.current;
+    const group = lines.current;
+    if (!svg || !group) return;
+    let gone = false;
+    let request = 0;
+    let watch: IntersectionObserver | undefined;
+    const start = async () => {
+      const { thanksFilm } = await import("@/components/rita/emith-film/thanks");
+      if (gone) return;
+      const film = thanksFilm(1.25);
+      const paint = painter(group, PAINT);
+      svg.dataset.film = "on";
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        paint(film.scene(film.still));
+        return;
+      }
+      let clock = 0;
+      let last = 0;
+      const tick = (now: number) => {
+        request = requestAnimationFrame(tick);
+        const step = last ? now - last : 0;
+        if (last && step < STEP) return;
+        last = now;
+        clock += Math.min(step, 100) / 1000;
+        // The pen's wobble, about nine times a second.
+        const seed = Math.floor(clock * 8.7) % 6;
+        paint(film.scene(Math.max(0, clock - DRAW_IN), seed, Math.min(1, clock / DRAW_IN)));
+      };
+      watch = new IntersectionObserver(
+        (entries) => {
+          cancelAnimationFrame(request);
+          last = 0;
+          if (entries[entries.length - 1].isIntersecting) request = requestAnimationFrame(tick);
+        },
+        { threshold: 0.3 },
+      );
+      watch.observe(svg);
+    };
+    // If the drawing can't be fetched, the words and the logo say it by themselves.
+    const near = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        near.disconnect();
+        start().catch(() => undefined);
+      },
+      { rootMargin: "600px 0px" },
+    );
+    near.observe(svg);
+    return () => {
+      gone = true;
+      near.disconnect();
+      watch?.disconnect();
+      cancelAnimationFrame(request);
+      group.replaceChildren();
+      delete svg.dataset.film;
+    };
+  }, []);
   return (
     <svg
-      className="uz-ct-wave"
-      data-half={half}
-      viewBox="0 0 56 100"
-      preserveAspectRatio="none"
+      ref={art}
+      className="uz-ct-emith"
+      viewBox="-196 -412 310 420"
       aria-hidden="true"
       focusable="false"
     >
-      <path className="uz-ct-bars" d={d} />
-      <path className="uz-ct-spoken" d="" />
+      <g ref={lines} />
     </svg>
   );
 }
 
 /**
- * Right under the owner's film: Cartesia Startups supports Uzywa. A real sentence in Uzywa's voice
- * crosses the page as a sound wave, and the logo stands in the sentence's own pause: the wave falls
- * silent, the logo has its quiet, and the voice goes on behind it. The first time it is seen, the
- * wave is «spoken» without sound, at the speed she said it, and the logo appears in the pause. The
- * button plays the recording and the wave turns blue as she speaks. On phones and upright tablets
- * the two halves stand above and below the logo.
+ * Right under the owner's film: thank you, Cartesia, for supporting Uzywa (the owner's words, Jan
+ * 2027). Their logo on the left, alone on a white card, with the home hero's field of marks gathered
+ * in a ring round it; on the right «Thank you, Cartesia», typed in and said again in each of the
+ * site's languages, and Emith on top of the words with flowers, bowing. Pressing a language says it.
  *
- * Nothing moves once the sentence is over, and nothing is fetched before the button is pressed.
- * Reduced motion: everything is there at once.
+ * It types only on screen and in a visible tab. Reduced motion: one word, one picture, no typing;
+ * the languages still work.
  */
 export function CartesiaSupport() {
-  const lang = useUiLanguage();
-  const words = WORDS[lang];
+  const ui = useUiLanguage();
+  const words = WORDS[ui];
   const reduced = useReducedMotion();
-  const sound = useRef<HTMLAudioElement | null>(null);
-  const frame = useRef(0);
-  const [seen, setSeen] = useState(false);
-  const [ready, setReady] = useState(false);
-  const [playing, setPlaying] = useState(false);
-  const stage = useOnceInView<HTMLDivElement>(0.72, () => setSeen(true));
-
-  const draw = useCallback(
-    (name: "bars" | "spoken", now: number) => {
-      for (const half of ["before", "after"] as const) {
-        stage.current
-          ?.querySelector(`[data-half="${half}"] .uz-ct-${name}`)
-          ?.setAttribute("d", wavePath(half, now, name === "bars" ? "grown" : "spoken"));
-      }
-    },
-    [stage],
-  );
-
-  // The first time: the sentence is spoken without sound, and the logo comes in its pause.
-  useEffect(() => {
-    if (reduced) {
-      draw("bars", Infinity);
-      setReady(true);
-      return;
-    }
-    if (!seen) {
-      draw("bars", 0);
-      return;
-    }
-    let raf = 0;
-    let start = 0;
-    const tick = (time: number) => {
-      start ||= time;
-      const now = LINE.before.from + (time - start) / 1000;
-      draw("bars", now);
-      if (now >= LINE.before.to - 0.1) setReady(true);
-      if (now < LINE.end + 0.4) raf = requestAnimationFrame(tick);
-      else draw("bars", Infinity);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [seen, reduced, draw]);
-
-  const stop = useCallback(() => {
-    cancelAnimationFrame(frame.current);
-    sound.current?.pause();
-    setPlaying(false);
-  }, []);
+  const first = ui === "ar" ? THANKS.length - 1 : 0;
+  const section = useRef<HTMLElement>(null);
+  const field = useRef<HTMLCanvasElement>(null);
+  const middle = useRef<HTMLSpanElement>(null);
+  const [now, setNow] = useState<number>(first);
+  /** How many letters of the word stand; all of them until the typing starts. */
+  const [letters, setLetters] = useState(Infinity);
+  const [erasing, setErasing] = useState(false);
+  const [picked, setPicked] = useState(false);
+  const [live, setLive] = useState(false);
+  const [shown, setShown] = useState(false);
+  const grid = useOnceInView<HTMLDivElement>(0.8, () => setShown(true));
+  useDotField(section, field, "#121117", middle);
 
   useEffect(() => {
-    const onHide = () => document.hidden && stop();
-    document.addEventListener("visibilitychange", onHide);
+    setNow(first);
+    setLetters(Infinity);
+    setErasing(false);
+  }, [first]);
+
+  useEffect(() => {
+    const el = section.current;
+    if (!el || reduced) {
+      setLive(false);
+      return;
+    }
+    let inView = false;
+    const update = () => setLive(inView && !document.hidden);
+    const seen = new IntersectionObserver(
+      ([entry]) => {
+        inView = entry.isIntersecting;
+        update();
+      },
+      { threshold: 0.3 },
+    );
+    seen.observe(el);
+    document.addEventListener("visibilitychange", update);
     return () => {
-      document.removeEventListener("visibilitychange", onHide);
-      cancelAnimationFrame(frame.current);
-      sound.current?.pause();
+      seen.disconnect();
+      document.removeEventListener("visibilitychange", update);
     };
-  }, [stop]);
+  }, [reduced]);
 
-  const press = () => {
-    if (playing) {
-      stop();
-      return;
-    }
-    const audio = (sound.current ??= new Audio(LINE.src));
-    audio.currentTime = 0;
-    draw("spoken", 0);
-    setPlaying(true);
-    const follow = () => {
-      draw("spoken", audio.currentTime);
-      if (audio.ended || audio.currentTime >= LINE.end) stop();
-      else frame.current = requestAnimationFrame(follow);
-    };
-    audio.play().then(() => {
-      if (!audio.paused) frame.current = requestAnimationFrame(follow);
-    }, stop);
+  const said = THANKS[now];
+  const all = [...said.word];
+  useEffect(() => {
+    if (!live) return;
+    const full = letters >= all.length;
+    const wait = erasing ? ERASE : full ? (picked ? STAY_PICKED : STAY) : TYPE;
+    const timer = window.setTimeout(() => {
+      if (erasing) {
+        if (letters > 0) {
+          setLetters(Math.min(letters, all.length) - 1);
+          return;
+        }
+        setErasing(false);
+        setNow((now + 1) % THANKS.length);
+      } else if (full) {
+        setPicked(false);
+        setErasing(true);
+      } else setLetters(letters + 1);
+    }, wait);
+    return () => window.clearTimeout(timer);
+  }, [live, letters, erasing, picked, now, all.length]);
+
+  const say = (index: number) => {
+    setNow(index);
+    setErasing(false);
+    setPicked(true);
+    setLetters(reduced ? Infinity : 0);
   };
 
+  const ar = ui === "ar";
   return (
-    <section
-      className="uz-ct"
-      dir={lang === "ar" ? "rtl" : "ltr"}
-      lang={lang}
-      aria-labelledby="uz-ct-title"
-    >
-      <div
-        ref={stage}
-        className="uz-ct-stage"
-        data-ready={ready || undefined}
-        data-playing={playing || undefined}
-      >
-        <Wave half="before" />
-        <h2 id="uz-ct-title" className="uz-ct-title">
-          <span>{words.by}</span>{" "}
+    <section ref={section} className="uz-ct" lang={ui} aria-labelledby="uz-ct-title">
+      <canvas ref={field} className="uz-ct-field" aria-hidden="true" />
+      <div ref={grid} className="uz-ct-grid" data-shown={shown || undefined}>
+        <div className="uz-ct-card">
+          <span ref={middle} className="uz-ct-middle" aria-hidden="true" />
           <img
             className="uz-ct-logo"
             src={LOGO}
-            alt="Cartesia Startups"
+            alt={words.logo}
             width={600}
-            height={100}
+            height={600}
             decoding="async"
           />
-        </h2>
-        <Wave half="after" />
-      </div>
-      <div className="uz-ct-words">
-        <p className="uz-ct-lead">{words.lead}</p>
-        <button type="button" className="uz-ct-play" onClick={press}>
-          {playing ? (
-            <Square size={15} fill="currentColor" strokeWidth={0} aria-hidden="true" />
-          ) : (
-            <Play size={17} fill="currentColor" strokeWidth={0} aria-hidden="true" />
-          )}
-          {playing ? words.stop : words.play}
-        </button>
-        <p className="uz-ct-note">
-          <span>{words.line}</span> {words.note}
-        </p>
+        </div>
+        <div className="uz-ct-words" dir={ar ? "rtl" : "ltr"}>
+          <EmithThanks />
+          <h2 id="uz-ct-title" className="uz-ct-title">
+            <span className="uz-ct-sr">{words.all}</span>
+            <span aria-hidden="true">
+              <span
+                className="uz-ct-thanks"
+                lang={said.lang}
+                data-live={live || undefined}
+                style={{ "--fit": "fit" in said ? said.fit : 1 } as CSSProperties}
+              >
+                <bdi>{all.slice(0, letters).join("")}</bdi>
+              </span>
+              <span className="uz-ct-to">{words.to}</span>
+              <span className="uz-ct-for">{words.for}</span>
+            </span>
+          </h2>
+          <div className="uz-ct-langs" role="group" aria-label={words.pick}>
+            {THANKS.map((one, i) => (
+              <button
+                key={one.lang}
+                type="button"
+                lang={one.lang}
+                aria-pressed={i === now}
+                onClick={() => say(i)}
+              >
+                {one.name}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

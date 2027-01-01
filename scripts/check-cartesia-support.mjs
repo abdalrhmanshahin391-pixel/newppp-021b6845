@@ -1,13 +1,13 @@
-// Cartesia's support on the home page, right under the owner's film: the real components served
-// locally with no account or database, at phone, iPad (both ways) and computer sizes, English and
-// Arabic. Nothing remote is contacted.
+// The thank-you to Cartesia on the home page, right under the owner's film: the real components
+// served locally with no account or database, at phone, iPad (both ways) and computer sizes, English
+// and Arabic. Nothing remote is contacted.
 // - it stands between the film and the first recording, and nothing spills sideways;
-// - the logo is the official file, whole, in its own proportions, and the wave leaves it room;
-// - the wave is spoken once by itself, the logo comes in its pause, then everything is still;
-// - the button plays the real recording, the wave turns blue, and a second press stops it;
-// - nothing of the recording is fetched before the press; reduced motion shows all of it at once.
-// While the official logo file is not in the repository, a box that says so stands in for the
-// pictures, and the check fails at the end: the page must never ship without the real file.
+// - the logo is the file the owner sent, byte for byte, whole, sharp, in its own proportions, alone
+//   on its white card, on the left of the words (above them on phones and upright tablets);
+// - «Thank you» is typed in, and said again in every language on one line, without moving the page;
+//   pressing a language says it;
+// - Emith comes with her flowers, moves, and keeps off the card;
+// - reduced motion: one word, one picture, and the languages still work.
 // Screenshots go to output/cartesia-support/. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
@@ -16,14 +16,20 @@ import { readFile, readdir, mkdir, writeFile, stat } from "node:fs/promises";
 import { createReadStream, existsSync } from "node:fs";
 import { resolve, relative, extname, normalize } from "node:path";
 import { createServer } from "node:http";
+import { createHash } from "node:crypto";
 
 const root = process.cwd(),
   out = resolve(root, "output/cartesia-support");
 await mkdir(out, { recursive: true });
 
-const LOGO = "/home/cartesia/cartesia-startups-primary.svg";
-const official = existsSync(resolve(root, "public" + LOGO));
-const PLACEHOLDER = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="100"><rect x="2" y="2" width="596" height="96" rx="14" fill="#fff" stroke="#9a9aa0" stroke-width="2" stroke-dasharray="9 8"/><text x="300" y="44" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="25" font-weight="600" fill="#47474a">Cartesia Startups logo goes here</text><text x="300" y="74" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="19" fill="#6d6d73">placeholder, waiting for the official file</text></svg>`;
+const LOGO = "/home/cartesia/cartesia-symbol.png";
+assert.equal(
+  createHash("sha256")
+    .update(await readFile(resolve(root, "public" + LOGO)))
+    .digest("hex"),
+  "5b4e86688c6dc9e37791f1bb49f872f9edb059dfd6f22a5334953889e25d4ac5",
+  "Cartesia's logo is the file the owner sent, unchanged",
+);
 
 const homeSource = await readFile(
   resolve(root, "src/components/home/procreate/ProHome.tsx"),
@@ -115,7 +121,6 @@ const types = {
   ".svg": "image/svg+xml",
   ".mp4": "video/mp4",
   ".webm": "video/webm",
-  ".mp3": "audio/mpeg",
 };
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
@@ -134,10 +139,6 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", types[extname(asset.path)] || "application/octet-stream");
     return res.end(asset.contents);
   }
-  if (url.pathname === LOGO && !official) {
-    res.setHeader("Content-Type", "image/svg+xml");
-    return res.end(PLACEHOLDER);
-  }
   if (url.pathname.startsWith("/assets/fonts/")) {
     const name = url.pathname.slice("/assets/fonts/".length);
     try {
@@ -151,7 +152,7 @@ const server = createServer(async (req, res) => {
     }
   }
   if (
-    ["/fonts/", "/home/", "/book-covers/", "/media/", "/art/", "/sounds/"].some((p) =>
+    ["/fonts/", "/home/", "/book-covers/", "/media/", "/art/"].some((p) =>
       url.pathname.startsWith(p),
     )
   ) {
@@ -193,22 +194,18 @@ if (process.argv.includes("--serve")) {
 
 const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright"),
   engine = process.env.BROWSER || "chromium";
-const browser = await pw[engine].launch({
-  headless: true,
-  args: engine === "chromium" ? ["--autoplay-policy=no-user-gesture-required"] : [],
-});
+const browser = await pw[engine].launch({ headless: true });
 const errors = [];
 const print = (name, jpg) => {
   if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
   console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
 };
-/** The section in the middle of the screen; `lift` moves it up (more of what follows). */
-const center = (page, lift = 0) =>
-  page.evaluate((lift) => {
-    const r = document.querySelector(".uz-ct").getBoundingClientRect();
-    const top = scrollY + r.top + r.height / 2 - innerHeight / 2 + lift;
-    scrollTo({ top, behavior: "instant" });
-  }, lift);
+/** Puts the section's top `share` of the way down the screen. */
+const place = (page, share) =>
+  page.evaluate((share) => {
+    const top = scrollY + document.querySelector(".uz-ct").getBoundingClientRect().top;
+    scrollTo({ top: top - innerHeight * share, behavior: "instant" });
+  }, share);
 
 const SIZES = [
   { name: "phone", width: 390, height: 844, touch: true },
@@ -218,6 +215,7 @@ const SIZES = [
   { name: "laptop", width: 1440, height: 900, touch: false },
   { name: "desktop", width: 1920, height: 1080, touch: false },
 ];
+const LANGS = 8;
 
 /** Where everything is, in page pixels. */
 const layout = (page) =>
@@ -231,16 +229,16 @@ const layout = (page) =>
       film: box(".uz-intro"),
       section: box(".uz-ct"),
       next: box("section.uz-fv"),
+      card: box(".uz-ct-card"),
       logo: box(".uz-ct-logo"),
-      before: box('[data-half="before"]'),
-      after: box('[data-half="after"]'),
-      natural: [img.naturalWidth, img.naturalHeight],
+      words: box(".uz-ct-words"),
+      emith: box(".uz-ct-emith"),
+      natural: img.naturalWidth,
       spill: document.documentElement.scrollWidth > innerWidth + 1,
       wide: innerWidth,
     };
   });
-const bars = (page) =>
-  page.locator(".uz-ct-bars").evaluateAll((p) => p.map((x) => x.getAttribute("d")));
+const word = (page) => page.locator(".uz-ct-thanks bdi").innerText();
 
 async function open(size, lang, extra = {}) {
   const context = await browser.newContext({
@@ -252,98 +250,94 @@ async function open(size, lang, extra = {}) {
     ...extra,
   });
   const page = await context.newPage();
-  const asked = [];
-  page.on("request", (r) => asked.push(new URL(r.url()).pathname));
   page.on("pageerror", (e) => errors.push(`${size.name}-${lang}: ${e.message}`));
   await page.goto(`${origin}/?lang=${lang}`);
   await page.waitForSelector(".uz-ct-logo", { state: "attached" });
   await page.evaluate(() => document.fonts.ready);
-  return { context, page, asked };
+  return { context, page };
 }
 
 async function checkSize(size, lang) {
   const tag = `${size.name}-${lang}`;
-  const { context, page, asked } = await open(size, lang);
+  const { context, page } = await open(size, lang);
   const shot = async (name) => {
     await page.screenshot({ path: resolve(out, `${engine}-${tag}-${name}.png`) });
-    print(`${tag}-${name}`, await page.screenshot({ type: "jpeg", quality: 72 }));
+    print(`${tag}-${name}`, await page.screenshot({ type: "jpeg", quality: 74 }));
   };
-  await center(page);
-  await page.waitForSelector(".uz-ct-stage:not([data-ready])", { state: "attached" });
-  if (lang === "en") {
-    await page.waitForTimeout(700);
-    await shot("1-speaking");
-  }
-  await page.waitForSelector(".uz-ct-stage[data-ready]");
-  await page.waitForTimeout(3000);
-  const settled = await bars(page);
-  await page.waitForTimeout(400);
-  assert.deepEqual(await bars(page), settled, `${tag}: still once the sentence is over`);
-  assert.ok(
-    settled.every((d) => d.split("M").length === 57),
-    `${tag}: every bar is drawn`,
-  );
-
+  await place(page, size.width < 1024 ? 0.06 : 0.16);
+  await page.waitForSelector(".uz-ct-emith[data-film]");
+  await page.waitForSelector(".uz-ct-grid[data-shown]");
+  // She has drawn herself and holds the flowers out; the first word has changed by then or is about to.
+  await page.waitForTimeout(4300);
   const at = await layout(page);
   const info = JSON.stringify(at);
-  assert.ok(at.natural[0] > 0, `${tag}: the logo loads`);
-  const shape = (at.logo.r - at.logo.l) / (at.logo.b - at.logo.t);
+  assert.equal(at.natural, 600, `${tag}: the logo loads`);
+  const [w, h] = [at.logo.r - at.logo.l, at.logo.b - at.logo.t];
+  assert.ok(Math.abs(w - h) < 1 && w <= 300, `${tag}: the logo's own shape, and sharp (${info})`);
   assert.ok(
-    Math.abs(shape / (at.natural[0] / at.natural[1]) - 1) < 0.01,
-    `${tag}: the logo keeps its proportions (${info})`,
+    Math.min(at.logo.l - at.card.l, at.card.r - at.logo.r, at.logo.t - at.card.t) >= 32,
+    `${tag}: room around the logo (${info})`,
   );
   assert.ok(Math.abs(at.section.t - at.film.b) < 1, `${tag}: right under the film (${info})`);
   assert.ok(Math.abs(at.next.t - at.section.b) < 1, `${tag}: the recordings follow (${info})`);
-  assert.ok(at.logo.l >= 16 && at.logo.r <= at.wide - 16, `${tag}: the logo is whole (${info})`);
-  const room =
-    size.width >= 1024
-      ? Math.min(at.logo.l - at.before.r, at.after.l - at.logo.r)
-      : Math.min(at.logo.t - at.before.b, at.after.t - at.logo.b);
-  assert.ok(room >= 32, `${tag}: room around the logo (${room})`);
-  if (size.width >= 1024) {
-    const middle = (b) => (b.t + b.b) / 2;
-    assert.ok(
-      Math.abs(middle(at.logo) - middle(at.before)) < 1,
-      `${tag}: the voice runs through the middle of the logo (${info})`,
-    );
-  }
+  assert.ok(
+    size.width >= 1024 ? at.card.r + 32 <= at.words.l : at.card.b + 32 <= at.words.t,
+    `${tag}: the logo on the left, the words on the right; or over them (${info})`,
+  );
+  assert.ok(at.card.l >= 0 && at.words.r <= at.wide, `${tag}: all of it fits (${info})`);
   assert.equal(at.spill, false, `${tag}: nothing spills sideways`);
-  await shot("2-section");
+  await shot("1-offers");
 
-  // Nothing of the recording before the press; then the voice, in blue, and a second press stops it.
-  assert.ok(!asked.includes("/sounds/uzyra/meaning-1.mp3"), `${tag}: no sound fetched before`);
-  const button = page.locator(".uz-ct-play");
-  const size48 = await button.evaluate((b) => [b.offsetWidth, b.offsetHeight]);
-  assert.ok(size48[1] >= 48, `${tag}: a full-size button (${size48})`);
-  if (engine === "chromium") {
-    await button.click();
-    await page.waitForSelector(".uz-ct-stage[data-playing]");
+  const picture = () => page.locator(".uz-ct-emith g").innerHTML();
+  const before = await picture();
+  await page.waitForTimeout(400);
+  assert.notEqual(await picture(), before, `${tag}: Emith moves`);
+
+  // Every language on one line, inside, and nothing under it moves.
+  const names = page.locator(".uz-ct-langs button");
+  assert.equal(await names.count(), LANGS, `${tag}: every language`);
+  const heights = new Set();
+  for (let i = 0; i < LANGS; i += 1) {
+    await names.nth(i).click();
+    const said = names.nth(i);
+    assert.equal(await said.getAttribute("aria-pressed"), "true", `${tag}: language ${i}`);
     await page.waitForFunction(
-      () =>
-        document.querySelector('[data-half="after"] .uz-ct-spoken').getAttribute("d").length > 200,
+      () => /[,،、]$/.test(document.querySelector(".uz-ct-thanks bdi").textContent),
       undefined,
-      { timeout: 10000 },
+      { timeout: 6000 },
     );
-    await shot("3-playing");
-    assert.ok(asked.includes("/sounds/uzyra/meaning-1.mp3"), `${tag}: the real recording`);
-    assert.deepEqual(
-      await button.evaluate((b) => [b.offsetWidth, b.offsetHeight]),
-      size48,
-      `${tag}: the button keeps its size`,
-    );
-    await page.waitForSelector(".uz-ct-stage:not([data-playing])", { timeout: 10000 });
-    await button.click();
-    await page.waitForSelector(".uz-ct-stage[data-playing]");
-    await button.click();
-    await page.waitForSelector(".uz-ct-stage:not([data-playing])");
+    const fits = await page.evaluate(() => {
+      const text = document.querySelector(".uz-ct-thanks bdi").getBoundingClientRect();
+      const line = document.querySelector(".uz-ct-thanks").getBoundingClientRect();
+      const grid = document.querySelector(".uz-ct-grid").getBoundingClientRect();
+      return {
+        in: text.left >= 8 && text.right <= Math.min(innerWidth - 8, grid.right),
+        one: text.height < line.height * 1.6,
+        box: [text.left, text.right, text.height, line.height].map(Math.round),
+      };
+    });
+    assert.ok(fits.in && fits.one, `${tag}: «${await word(page)}» fits (${fits.box})`);
+    const now = await layout(page);
+    heights.add(Math.round(now.section.b - now.section.t));
+    if (i === 1 && lang === "en") await shot("2-danke");
+    if (i === 4 && lang === "en" && size.width < 800) await shot("3-armenian");
   }
-  // In its place: the end of the film over it, and the first recording under it.
-  await page.evaluate(() => {
-    const r = document.querySelector(".uz-ct").getBoundingClientRect();
-    scrollTo({ top: scrollY + r.top - innerHeight * 0.3, behavior: "instant" });
-  });
-  await page.waitForTimeout(1500);
+  assert.equal(heights.size, 1, `${tag}: the page stays still (${[...heights]})`);
+  const box = await names.first().boundingBox();
+  assert.ok(box.height >= (size.width < 768 ? 44 : 36), `${tag}: easy to press (${box.height})`);
+
+  // In its place: the end of the film over it.
+  await place(page, 0.3);
+  await page.waitForTimeout(700);
   await shot("4-under-the-film");
+  if (size.width < 1024) {
+    await page.evaluate(() => {
+      const r = document.querySelector(".uz-ct-words").getBoundingClientRect();
+      scrollTo({ top: scrollY + r.bottom + 40 - innerHeight, behavior: "instant" });
+    });
+    await page.waitForTimeout(500);
+    await shot("5-words");
+  }
   await context.close();
   console.log(`ok ${tag}`);
 }
@@ -357,24 +351,18 @@ try {
   await Promise.all([worker(), worker(), worker()]);
 
   const { context, page } = await open(SIZES[4], "en", { reducedMotion: "reduce" });
-  await page.waitForSelector(".uz-ct-stage[data-ready]", { state: "attached" });
-  await center(page);
-  const whole = await bars(page);
-  await page.waitForTimeout(500);
-  assert.deepEqual(await bars(page), whole, "reduced motion: still");
-  assert.equal(
-    await page.locator(".uz-ct-logo").evaluate((el) => getComputedStyle(el).opacity),
-    "1",
-    "reduced motion: the logo is there at once",
-  );
+  await place(page, 0.16);
+  await page.waitForSelector(".uz-ct-emith[data-film]");
+  const still = await page.locator(".uz-ct-emith g").innerHTML();
+  await page.waitForTimeout(3000);
+  assert.equal(await page.locator(".uz-ct-emith g").innerHTML(), still, "reduced motion: still");
+  assert.equal(await word(page), "Thank you,", "reduced motion: one word");
+  await page.locator(".uz-ct-langs button").nth(2).click();
+  assert.equal(await word(page), "Merci,", "reduced motion: a language is said at once");
   await context.close();
   assert.deepEqual(errors, [], "no page errors");
 } finally {
   await browser.close();
   server.close();
 }
-assert.ok(
-  official,
-  `public${LOGO} is missing: add Cartesia's own Startups lockup from cartesia.ai/brand, unchanged`,
-);
-console.log("Cartesia's support: all checks passed");
+console.log("The thank-you to Cartesia: all checks passed");

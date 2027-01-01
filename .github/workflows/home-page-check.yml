@@ -9,7 +9,6 @@ on:
       - "src/components/books/library-*.css"
       - "public/book-covers/**"
       - "public/home/**"
-      - "public/sounds/uzyra/meaning-1.mp3"
       - "public/media/home/**"
       - "src/styles.css"
       - "scripts/check-home-page.mjs"
@@ -37,13 +36,15 @@ jobs:
         run: node --test --experimental-strip-types src/components/rita/emith-film/visit.test.ts
       - name: Emith on her pile of books, every moment of it
         run: node --test --experimental-strip-types src/components/rita/emith-film/summit.test.ts
+      - name: Emith's thank-you, every moment of it
+        run: node --test --experimental-strip-types src/components/rita/emith-film/thanks.test.ts
       - name: The home page, phone / iPad / laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-home-page.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-home-page.mjs
-      - name: Cartesia's support under the film, phone / iPad / computer, English and Arabic
+      - name: The thank-you to Cartesia under the film, phone / iPad / computer, English and Arabic
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-cartesia-support.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-cartesia-support.mjs
