@@ -1,7 +1,8 @@
-// French and Spanish cards that nobody recorded, said by the learner's own device: the site's real
-// worker, runtime, dictionaries and voices in real browser engines. Both languages speak with one
-// model, so the second must not fetch or open it again. Keeps what was said for check.py to judge.
-//   MODEL=en.onnx PLAYWRIGHT_MODULE=… node scripts/voice-engine/check-romance.mjs <output folder>
+// Sentences that a learner brings from a conversation, which nobody recorded, said by the learner's own
+// device: the site's real worker, runtime, dictionaries and voices in real browser engines. French and
+// Spanish speak with one model, so the second must not fetch or open it again. Keeps what was said for
+// check.py to judge.
+//   MODELS=<folder with en.onnx and hy.onnx> PLAYWRIGHT_MODULE=… node scripts/voice-engine/check-own-cards.mjs <output folder>
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -11,14 +12,20 @@ import { build } from "esbuild";
 const root = process.cwd();
 const out = resolve(root, process.argv[2]);
 await mkdir(out, { recursive: true });
-const model = await readFile(process.env.MODEL);
+const models = {
+  en: await readFile(resolve(process.env.MODELS, "en.onnx")),
+  hy: await readFile(resolve(process.env.MODELS, "hy.onnx")),
+};
 const LINES = [
-  ["fr", "Et toi, tu vas où demain soir?"],
-  ["fr", "J'étudie la médecine depuis cinq ans."],
-  ["fr", "la grenouille"],
-  ["es", "¿Dónde está mi móvil nuevo?"],
-  ["es", "Estudio medicina desde hace cinco años."],
-  ["es", "la jirafa"],
+  ["fr", "Je travaille dans un hôpital depuis deux ans."],
+  ["fr", "C'est vrai que, enfin, je préfère rester chez moi."],
+  ["fr", "J'ai mal au dos, tu peux m'aider?"],
+  ["es", "Me gustaría que me explicaras otra vez lo del examen."],
+  ["es", "Pues no sé, ¿y tú qué piensas?"],
+  ["es", "Quedamos a las ocho en la puerta del cine."],
+  ["hy", "Վաղը քննություն ունեմ, շատ եմ նյարդայնանում։"],
+  ["hy", "Ես սովորում եմ բժշկական համալսարանում։"],
+  ["hy", "Իսկ դու որտե՞ղ ես ապրում։"],
 ];
 const worker = await build({
   bundle: true,
@@ -32,13 +39,13 @@ let fetched = 0;
 const server = createServer(async (request, response) => {
   const { pathname } = new URL(request.url, "http://x");
   const send = (type, body) => response.setHeader("content-type", type).end(body);
-  const stretch = /^\/api\/voice\/model-en\/(\d+)-(\d+)$/.exec(pathname);
+  const stretch = /^\/api\/voice\/model-(en|hy)\/(\d+)-(\d+)$/.exec(pathname);
   try {
     if (pathname === "/") return send("text/html", "<!doctype html><title>voice</title>");
     if (pathname === "/worker.js") return send("text/javascript", worker.outputFiles[0].text);
     if (stretch) {
       fetched += 1;
-      return send("application/octet-stream", model.subarray(+stretch[1], +stretch[2] + 1));
+      return send("application/octet-stream", models[stretch[1]].subarray(+stretch[2], +stretch[3] + 1));
     }
     const file = await readFile(resolve(root, `public${pathname}`));
     return send(types[extname(pathname)] ?? "application/octet-stream", file);
@@ -74,7 +81,7 @@ for (const engine of ["webkit", "chromium"]) {
     assert.equal(said.kind, "done", `${engine}: ${text}: ${said.reason}`);
     const seconds = said.audio.length / said.rate;
     assert.ok(seconds > 0.4 && seconds < 8, `${engine}: ${text} is ${seconds}s long`);
-    if (i) assert.equal(fetched, before, `${engine}: the voice is fetched once for both languages`);
+    if (i && lang !== "hy") assert.equal(fetched, before, `${engine}: one voice for both languages`);
     const samples = Int16Array.from(said.audio, (x) => Math.max(-1, Math.min(1, x)) * 32767);
     const name = resolve(out, `${lang}-${engine}-${i}`);
     await writeFile(`${name}.s16`, Buffer.from(samples.buffer));

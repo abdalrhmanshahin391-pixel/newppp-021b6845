@@ -48,7 +48,7 @@ jobs:
           path: output/shadowing/*.png
           if-no-files-found: ignore
   own-cards:
-    # Only by hand, since it fetches the whole voice: French and Spanish cards that nobody recorded.
+    # Only by hand, since it fetches whole voices: new sentences in French, Spanish and Armenian.
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -67,6 +67,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download shadowing-voice-v1 -p en.onnx -D "$RUNNER_TEMP"
-          MODEL="$RUNNER_TEMP/en.onnx" PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/voice-engine/check-romance.mjs "$RUNNER_TEMP/said"
+          gh release download shadowing-voice-v1 -p en.onnx -p hy.onnx -D "$RUNNER_TEMP"
+          MODELS="$RUNNER_TEMP" PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/voice-engine/check-own-cards.mjs "$RUNNER_TEMP/said"
           python scripts/voice-engine/check.py "$RUNNER_TEMP/said"

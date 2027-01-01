@@ -214,7 +214,7 @@ const OTHERS = {
   fr: [
     ["l'eau", "💧 الماء\n\nL'eau est froide.\nالماء بارد."],
     ["le pain", "🍞 الخبز\n\nLe pain est très bon.\nالخبز زاكي كثير."],
-    ["Et toi, tu vas où ?", "وإنت، وين رايح؟"],
+    ["Ben... et toi, tu vas où ?", "طيب، وإنت، وين رايح؟"],
   ],
   es: [
     ["el centro", "المركز\n\nVivo en el centro.\nأسكن في المركز."],
@@ -234,7 +234,7 @@ const OTHERS = {
   ko: [
     ["딸", "👧 ابنة\n\n딸이 학교에 가요.\nابنتي تذهب إلى المدرسة."],
     ["신호등", "🚦 إشارة\n\n신호등이 빨간색이에요.\nالإشارة حمراء."],
-    ["내일 이르비드에 가요.", "بكرا رايح على إربد."],
+    ["음... 내일 이르비드에 가요.", "امم، بكرا رايح على إربد."],
   ],
 };
 /** The second card said back with one slip: what is heard, and the sound the page should name. */

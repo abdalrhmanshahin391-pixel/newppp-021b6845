@@ -460,3 +460,18 @@ test("Japanese: kanji or kana, it is the sound that counts; what cannot be read 
   const [first] = judge("おばあさんは  げんきです。", "おばさんは元気です", "ja").words;
   assert.equal(first.heard, "おばさんは");
 });
+
+test("talk: a sentence that trails off or takes a breath is said, a grammar line's gap is not", () => {
+  const said = (front: string, deck: ShadowLang) => shadowItem({ front, back: "م" }, deck)?.text;
+  assert.equal(said("C'est vrai que... je préfère rester.", "fr"), "C'est vrai que, je préfère rester.");
+  assert.equal(said("えっと、まだ決めていないんですけど…", "ja"), "えっと、まだ決めていないんですけど");
+  assert.equal(said("음... 아직 잘 모르겠어요.", "ko"), "음, 아직 잘 모르겠어요.");
+  for (const [gap, deck] of [
+    ["ne … pas", "fr"],
+    ["Je ... demain.", "fr"],
+    ["ni ... ni", "es"],
+    ["…たことがある", "ja"],
+  ] as const)
+    assert.equal(said(gap, deck), undefined, gap);
+  assert.equal(said("Ich weiß nicht...", "de"), undefined);
+});

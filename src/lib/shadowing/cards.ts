@@ -195,6 +195,19 @@ export function shadowItem(
   return item && { ...item, lang: spokenIn(item.text, deck) };
 }
 
+/**
+ * Talk is full of "…": a sentence that trails off, or takes a breath on its way. Both are said, while
+ * the gap of a grammar line ("ne … pas") is not. German and English cards keep their own, older rule.
+ */
+function breathe(line: string, deck: ShadowLang): string {
+  if (deck === "de" || deck === "en") return line;
+  const whole = line.replace(/\s*(?:…|\.{3,})+([!?։。！？]?)$/, "$1");
+  if (/(?:^|\s)(?:…|\.{3})/.test(whole)) return line; // a gap stands apart, a breath right after a word
+  const talk = ENDS.test(whole) || wordsOf(whole).length >= 3 || /[ぁ-ん]{4}/.test(whole);
+  if (!talk) return line;
+  return whole.replace(/,?\s*(?:…|\.{3,})+\s*/g, deck === "ja" ? "、" : ", ");
+}
+
 function whatToSay(
   card: { front: string; back: string },
   deck: ShadowLang,
@@ -204,7 +217,7 @@ function whatToSay(
       // A reading or a note in the wide brackets of Japanese is not said, like one in ours.
       .replace(/（[^）]*）/g, " ")
       .split("\n")
-      .map(cleanLine)
+      .map((line) => cleanLine(breathe(line.trim(), deck)))
       .filter(Boolean);
   const can = (line: string) => speakable(line, deck);
   const front = linesOf(card.front);
