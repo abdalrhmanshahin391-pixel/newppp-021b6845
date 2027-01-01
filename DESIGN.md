@@ -60,11 +60,38 @@ used as it is, and in English for every visitor; only the buttons follow the sit
   the film, add the new files under a new name and delete the old ones.
 - **Check:** `scripts/check-intro-video.mjs`.
 
+## Home: thank you, Cartesia (`CartesiaSupport`)
+
+Right under the introduction film (Jan 2027, the owner's request): Uzywa thanks Cartesia for its
+support. The owner's layout: their logo on the left, the words on the right. (A first version, a sound
+wave with a button to hear Uzywa's voice, was turned down by the owner: they wanted a thank-you.)
+
+- **The logo** is Cartesia's symbol, the file the owner sent (`public/home/cartesia/cartesia-symbol.png`),
+  byte for byte: never redrawn, recoloured, turned, cropped or given an effect. It stands alone on a plain
+  white square card (the file's own background is white; the owner saw it on black too and kept the
+  white; 400px, corners 36px; 64vw up to 260px and corners 28px on phones), 58% of its width. Nothing of
+  ours touches the card.
+- **The field** of the home top gathers in a ring round the card (`useDotField`, measured by
+  `.uz-ct-middle`) and follows the pointer. It is faint behind the words and fades out at the
+  section's edges.
+- **The words,** in English for every visitor (the owner's wish; a version that said it in eight
+  languages was turned down): «Thank you, Cartesia» on two lines at 8.6vw (84 to 128px; 74px on upright
+  tablets, 18.6vw on phones), typed in once with a blue caret, then «for supporting Uzywa.». It is thanks
+  for support: never «partner» or «investor».
+- **Emith** (`emith-film/thanks.ts`) stands on the words, whole, 236px tall (196px on upright tablets,
+  168px on phones), with a bouquet. A 10-second round: she holds the flowers out to her left, bows with a
+  hand on her heart while two small hearts rise, smells them, hops and waves. She is fetched when the
+  section is near, draws herself in over 1.4s, plays 30 pictures a second at most and stops off the
+  screen. Hidden from screen readers.
+- **Under 768px** the card stands over the words.
+- **Reduced motion:** the words at once, one picture, a still field.
+- **Check:** `scripts/check-cartesia-support.mjs` and `thanks.test.ts`.
+
 ## Home order and the real-look sections (Dec 2026)
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's introduction film (`IntroVideo`) → the owner's three screen recordings (`FeatureVideos`) →
+owner's introduction film (`IntroVideo`) → the thank-you to Cartesia (`CartesiaSupport`) → the owner's three screen recordings (`FeatureVideos`) →
 lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → Emith → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the

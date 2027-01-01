@@ -2,7 +2,8 @@
 // account or database. Nothing remote is contacted. At phone, iPad (both ways) and laptop sizes,
 // in Arabic and English:
 // - ProHome renders the sections most important first: hero, the owner's film, the
-//   owner's three recordings, the lessons, the library, the games, Emith, Under the hood;
+//   thank-you to Cartesia (its own check: check-cartesia-support.mjs), the owner's three
+//   recordings, the lessons, the library, the games, Emith, Under the hood;
 // - Emith stands between «Meet» and «Uzywa Ultra», moves nothing when she arrives, drops onto the
 //   big cube while the words close up, and comes back to the line;
 // - the lessons card fits and its stops rise in; it links to the lessons;
@@ -32,6 +33,7 @@ const homeSource = await readFile(
 const ORDER = [
   "UltraHero",
   "IntroVideo",
+  "CartesiaSupport",
   "FeatureVideos",
   "HomeLessons",
   "HomeLibrary",
@@ -65,13 +67,14 @@ import React from 'react';import {createRoot} from 'react-dom/client';
 import {createRootRoute, createRouter, RouterProvider, createMemoryHistory} from '@tanstack/react-router';
 import {UltraHero} from './src/components/home/procreate/UltraHero';
 import {IntroVideo} from './src/components/home/procreate/IntroVideo';
+import {CartesiaSupport} from './src/components/home/procreate/CartesiaSupport';
 import {FeatureVideos} from './src/components/home/procreate/FeatureVideos';
 import {HomeLessons} from './src/components/home/procreate/HomeLessons';
 import {HomeLibrary} from './src/components/home/procreate/HomeLibrary';
 import {HomeGames} from './src/components/home/procreate/HomeGames';
 import {EmithShowcase} from './src/components/home/procreate/EmithShowcase';
 import {UnderTheHood} from './src/components/home/procreate/UnderTheHood';
-function Home(){return <main className="uz-home rita-cream edith-light edith-premium relative min-h-screen overflow-clip bg-black text-white" style={{fontFamily:'var(--font-grotesk)'}}><UltraHero/><IntroVideo/><FeatureVideos/><HomeLessons/><HomeLibrary/><HomeGames/><EmithShowcase/><UnderTheHood/><div className="qa-tail">Uzywa · Learn at your pace</div></main>}
+function Home(){return <main className="uz-home rita-cream edith-light edith-premium relative min-h-screen overflow-clip bg-black text-white" style={{fontFamily:'var(--font-grotesk)'}}><UltraHero/><IntroVideo/><CartesiaSupport/><FeatureVideos/><HomeLessons/><HomeLibrary/><HomeGames/><EmithShowcase/><UnderTheHood/><div className="qa-tail">Uzywa · Learn at your pace</div></main>}
 const router = createRouter({routeTree: createRootRoute({component: Home}), history: createMemoryHistory({initialEntries:['/']})});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
@@ -265,6 +268,7 @@ try {
         [
           ".uz-ultra",
           ".uz-intro",
+          ".uz-ct",
           "section.uz-fv",
           ".uz-ls",
           ".uz-hl",
