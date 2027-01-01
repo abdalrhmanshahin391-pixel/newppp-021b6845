@@ -63,7 +63,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ${{ fromJSON(inputs.trial && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]') }}
+        part: ${{ fromJSON(inputs.trial && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -84,7 +84,7 @@ jobs:
       - name: Reading and listening, and the doubtful ones again
         run: |
           here=scripts/voice-library/asian
-          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || 20 }}"
+          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || env.PARTS }}"
           for take in 0 1 2 3; do python $here/read.py $part $take; python $here/listen.py $part; done
           python $here/pack.py $part out
       - if: inputs.trial
