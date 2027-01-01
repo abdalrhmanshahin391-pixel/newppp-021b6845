@@ -40,7 +40,7 @@ export function ProHome() {
       <noscript>
         <style>
           {
-            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.uz-hl .bk-item,.uz-ls-path li,.uz-ct-card,.uz-ct-title,.uz-ct-langs{opacity:1!important;translate:none!important;transform:none!important}"
+            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.uz-hl .bk-item,.uz-ls-path li,.uz-ct-card,.uz-ct-for{opacity:1!important;translate:none!important;transform:none!important}"
           }
         </style>
       </noscript>

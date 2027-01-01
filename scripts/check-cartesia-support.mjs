@@ -2,12 +2,13 @@
 // served locally with no account or database, at phone, iPad (both ways) and computer sizes, English
 // and Arabic. Nothing remote is contacted.
 // - it stands between the film and the first recording, and nothing spills sideways;
-// - the logo is the file the owner sent, byte for byte, whole, sharp, in its own proportions, alone
-//   on its white card, on the left of the words (above them on phones);
-// - «Thank you» is typed in, and said again in every language on one line, without moving the page;
-//   pressing a language says it;
+// - the logo is the owner's transparent file, whole, sharp, in its own proportions, alone on its
+//   black card, on the left of the words (above them on phones);
+// - «Thank you, Cartesia» is typed in once on two lines, in English for every visitor;
 // - Emith comes with her flowers, moves, and keeps off the card;
-// - reduced motion: one word, one picture, and the languages still work.
+// - reduced motion: the words are there at once, and one still picture.
+// While that file is not in the repository, a box that says so stands in for the pictures, and the
+// check fails at the end: the page must never ship without it.
 // Screenshots go to output/cartesia-support/. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
@@ -16,20 +17,15 @@ import { readFile, readdir, mkdir, writeFile, stat } from "node:fs/promises";
 import { createReadStream, existsSync } from "node:fs";
 import { resolve, relative, extname, normalize } from "node:path";
 import { createServer } from "node:http";
-import { createHash } from "node:crypto";
 
 const root = process.cwd(),
   out = resolve(root, "output/cartesia-support");
 await mkdir(out, { recursive: true });
 
 const LOGO = "/home/cartesia/cartesia-symbol.png";
-assert.equal(
-  createHash("sha256")
-    .update(await readFile(resolve(root, "public" + LOGO)))
-    .digest("hex"),
-  "5b4e86688c6dc9e37791f1bb49f872f9edb059dfd6f22a5334953889e25d4ac5",
-  "Cartesia's logo is the file the owner sent, unchanged",
-);
+const file = resolve(root, "public" + LOGO);
+const official = existsSync(file);
+const PLACEHOLDER = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600"><rect x="30" y="54" width="540" height="490" rx="40" fill="none" stroke="#8d8d98" stroke-width="5" stroke-dasharray="26 20"/><text x="300" y="290" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="54" font-weight="600" fill="#fff">Cartesia’s logo</text><text x="300" y="350" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="34" fill="#b4b4be">waiting for the</text><text x="300" y="394" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="34" fill="#b4b4be">transparent file</text></svg>`;
 
 const homeSource = await readFile(
   resolve(root, "src/components/home/procreate/ProHome.tsx"),
@@ -139,6 +135,10 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", types[extname(asset.path)] || "application/octet-stream");
     return res.end(asset.contents);
   }
+  if (url.pathname === LOGO && !official) {
+    res.setHeader("Content-Type", "image/svg+xml");
+    return res.end(PLACEHOLDER);
+  }
   if (url.pathname.startsWith("/assets/fonts/")) {
     const name = url.pathname.slice("/assets/fonts/".length);
     try {
@@ -215,7 +215,6 @@ const SIZES = [
   { name: "laptop", width: 1440, height: 900, touch: false },
   { name: "desktop", width: 1920, height: 1080, touch: false },
 ];
-const LANGS = 8;
 
 /** Where everything is, in page pixels. */
 const layout = (page) =>
@@ -238,7 +237,13 @@ const layout = (page) =>
       wide: innerWidth,
     };
   });
-const word = (page) => page.locator(".uz-ct-thanks bdi").innerText();
+const typed = (page) =>
+  page.waitForFunction(
+    () =>
+      getComputedStyle(document.querySelector(".uz-ct-big .uz-ag-last")).visibility === "visible",
+    undefined,
+    { timeout: 8000 },
+  );
 
 async function open(size, lang, extra = {}) {
   const context = await browser.newContext({
@@ -267,15 +272,9 @@ async function checkSize(size, lang) {
   await place(page, size.width < 768 ? 0.06 : 0.16);
   await page.waitForSelector(".uz-ct-emith[data-film]");
   await page.waitForSelector(".uz-ct-grid[data-shown]");
-  // She has drawn herself and holds the flowers out, bowing, over the site's own «thank you».
-  await page.waitForTimeout(2700);
-  // Pressed in place: a real press scrolls a small phone down to the languages, and she rests there.
-  await page
-    .locator(".uz-ct-langs button")
-    .nth(lang === "ar" ? LANGS - 1 : 0)
-    .evaluate((button) => button.click());
-  await page.mouse.move(0, 0);
-  await page.waitForTimeout(1400);
+  await typed(page);
+  // She has drawn herself and holds the flowers out, bowing.
+  await page.waitForTimeout(3000);
   const at = await layout(page);
   const info = JSON.stringify(at);
   assert.equal(at.natural, 600, `${tag}: the logo loads`);
@@ -300,38 +299,22 @@ async function checkSize(size, lang) {
   await page.waitForTimeout(400);
   assert.notEqual(await picture(), before, `${tag}: Emith moves`);
 
-  // Every language on one line, inside, and nothing under it moves.
-  const names = page.locator(".uz-ct-langs button");
-  assert.equal(await names.count(), LANGS, `${tag}: every language`);
-  const heights = new Set();
-  for (let i = 0; i < LANGS; i += 1) {
-    await names.nth(i).click();
-    const said = names.nth(i);
-    assert.equal(await said.getAttribute("aria-pressed"), "true", `${tag}: language ${i}`);
-    await page.waitForFunction(
-      () => /[,،、]$/.test(document.querySelector(".uz-ct-thanks bdi").textContent),
-      undefined,
-      { timeout: 6000 },
-    );
-    const fits = await page.evaluate(() => {
-      const text = document.querySelector(".uz-ct-thanks bdi").getBoundingClientRect();
-      const line = document.querySelector(".uz-ct-thanks").getBoundingClientRect();
-      const grid = document.querySelector(".uz-ct-grid").getBoundingClientRect();
-      return {
-        in: text.left >= 8 && text.right <= Math.min(innerWidth - 8, grid.right),
-        one: text.height < line.height * 1.6,
-        box: [text.left, text.right, text.height, line.height].map(Math.round),
-      };
-    });
-    assert.ok(fits.in && fits.one, `${tag}: «${await word(page)}» fits (${fits.box})`);
-    const now = await layout(page);
-    heights.add(Math.round(now.section.b - now.section.t));
-    if (i === 1 && lang === "en") await shot("2-danke");
-    if (i === 4 && lang === "en" && size.width < 800) await shot("3-armenian");
-  }
-  assert.equal(heights.size, 1, `${tag}: the page stays still (${[...heights]})`);
-  const box = await names.first().boundingBox();
-  assert.ok(box.height >= (size.width < 768 ? 44 : 36), `${tag}: easy to press (${box.height})`);
+  const words = await page.evaluate(() => {
+    const name = document.querySelector(".uz-ct-big");
+    const letters = [...name.querySelectorAll(".uz-ag-ch")].map((el) => el.getBoundingClientRect());
+    return {
+      lang: document.querySelector(".uz-ct").lang,
+      text: document.querySelector(".uz-ct-title").innerText.replace(/\s+/g, " "),
+      lines: new Set(letters.map((r) => Math.round(r.top))).size,
+      right: Math.max(...letters.map((r) => r.right)),
+      name: getComputedStyle(document.querySelector(".uz-ct-card")).backgroundColor,
+    };
+  });
+  assert.equal(words.lang, "en", `${tag}: in English for everyone`);
+  assert.match(words.text, /Thank you, Cartesia.*for supporting Uzywa\.$/, `${tag}: ${words.text}`);
+  assert.equal(words.lines, 2, `${tag}: two lines`);
+  assert.ok(words.right <= size.width - 12, `${tag}: the big words fit (${words.right})`);
+  assert.equal(words.name, "rgb(18, 17, 23)", `${tag}: the card is black`);
 
   // In its place: the end of the film over it.
   await place(page, 0.3);
@@ -363,13 +346,29 @@ try {
   const still = await page.locator(".uz-ct-emith g").innerHTML();
   await page.waitForTimeout(3000);
   assert.equal(await page.locator(".uz-ct-emith g").innerHTML(), still, "reduced motion: still");
-  assert.equal(await word(page), "Thank you,", "reduced motion: one word");
-  await page.locator(".uz-ct-langs button").nth(2).click();
-  assert.equal(await word(page), "Merci,", "reduced motion: a language is said at once");
+  assert.ok(
+    await page.locator(".uz-ct-big .uz-ag-ch, .uz-ct-for").evaluateAll((els) =>
+      els.every((el) => {
+        const css = getComputedStyle(el);
+        return css.visibility === "visible" && css.opacity === "1";
+      }),
+    ),
+    "reduced motion: the words are there",
+  );
   await context.close();
   assert.deepEqual(errors, [], "no page errors");
 } finally {
   await browser.close();
   server.close();
 }
+assert.ok(
+  official,
+  `public${LOGO} is missing: add Cartesia's symbol with a transparent background`,
+);
+// Transparent: a PNG with alpha (colour type 4 or 6), or a palette with a transparency table.
+const png = await readFile(file);
+assert.ok(
+  [4, 6].includes(png[25]) || png.includes(Buffer.from("tRNS")),
+  "the logo's own background is transparent: a white one would show as a square on the black card",
+);
 console.log("The thank-you to Cartesia: all checks passed");
