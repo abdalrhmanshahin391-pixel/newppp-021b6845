@@ -362,7 +362,7 @@ function RepeatGame({
         },
         onEnd: (why) => {
           if (!live()) return;
-          if (why !== "ended") setProblem(why);
+          if (why !== "ended") setProblem(why === "language" ? "failed" : why);
           setPhase((p) => (p === "listening" ? "missed" : p));
         },
       });
