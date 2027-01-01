@@ -7,15 +7,21 @@
 // never cut into pieces (that would break Arabic's joined shapes) and never drawn half way.
 
 import { japaneseText, japaneseWords, joinSpeech } from "../../lib/japanese.ts";
-import { parseParagraph, splitParagraphs, textDirection, type TextDirection } from "./chat-text.ts";
+import { layoutMessage, type TextDirection } from "./chat-text.ts";
 
-/** One piece that appears at once: a word (with the space after it) or a whole foreign chip. */
+/** One piece that appears at once: a word (with the space after it) or a whole foreign phrase. */
 export type RevealToken = {
   paragraph: number;
   direction: TextDirection;
-  kind: "text" | "bold" | "foreign" | "phrase";
+  /** `example`: one word of a foreign example on its own line (ChatText draws them as one). */
+  kind: "text" | "bold" | "foreign" | "phrase" | "aside" | "example";
   value: string;
   strong?: boolean;
+  /** The sentence's marks that go with a foreign phrase (chat-text.ts). */
+  lead?: string;
+  tail?: string;
+  /** Which segment of its paragraph the piece is cut from. */
+  segment: number;
   /** Where the piece starts, counted in shown characters from the start of the line. */
   start: number;
   /** Its words as the voice says them (see speechWords); empty for punctuation alone. */
@@ -55,47 +61,45 @@ function cutJapanese(piece: string): string[] {
 
 /**
  * The line cut into the pieces it appears in, in reading order. Plain and bold words come one at
- * a time; a foreign chip (and a bold phrase in a left-to-right line, which can be a button) comes
- * whole. Uses the same paragraphs and segments as ChatText, so the pieces match what is drawn.
+ * a time, and so do the words of an example on its own line (it reads left to right from the line's
+ * start, so a new word never moves the ones before it). A foreign phrase inside the sentence (and a
+ * bold phrase in a left-to-right line, which can be a button) comes whole. Uses the same layout as
+ * ChatText, so the pieces match what is drawn.
  */
-export function revealTokens(text: string): RevealToken[] {
+export function revealTokens(text: string, inline = false): RevealToken[] {
   const tokens: RevealToken[] = [];
-  const paragraphs = splitParagraphs(text);
-  const direction = textDirection(text);
   let start = 0;
-  paragraphs.forEach((paragraph, paragraphIndex) => {
-    const own = paragraphs.length > 1 ? textDirection(paragraph) : direction;
-    for (const segment of parseParagraph(paragraph, own)) {
-      const whole = segment.kind === "foreign" || (segment.kind === "bold" && own === "ltr");
-      if (whole) {
-        tokens.push({
-          paragraph: paragraphIndex,
-          direction: own,
-          kind: segment.kind === "foreign" ? "foreign" : "phrase",
-          value: segment.value,
-          strong: segment.kind === "foreign" ? segment.strong : undefined,
-          start,
-          words: speechWords(segment.value),
-        });
-        start += segment.value.length;
-        continue;
-      }
+  layoutMessage(text, inline).paragraphs.forEach(({ direction, segments }, paragraph) => {
+    segments.forEach((segment, index) => {
+      const example = segment.kind === "foreign" && segment.line;
+      const whole =
+        !example &&
+        (segment.kind === "foreign" ||
+          segment.kind === "aside" ||
+          (segment.kind === "bold" && direction === "ltr"));
       // Each word keeps the spaces after it; spaces before the first word go with that word.
-      const pieces = (segment.value.match(/\s*\S+\s*|\s+/g) ?? []).flatMap((piece) =>
-        japaneseText(piece) ? cutJapanese(piece) : [piece],
-      );
-      for (const piece of pieces) {
+      const pieces = whole
+        ? [segment.value]
+        : (segment.value.match(/\s*\S+\s*|\s+/g) ?? []).flatMap((piece) =>
+            japaneseText(piece) ? cutJapanese(piece) : [piece],
+          );
+      const marks =
+        segment.kind === "foreign" ? { lead: segment.lead, tail: segment.tail } : undefined;
+      for (const value of pieces) {
         tokens.push({
-          paragraph: paragraphIndex,
-          direction: own,
-          kind: segment.kind,
-          value: piece,
+          paragraph,
+          direction,
+          kind: example ? "example" : whole && segment.kind === "bold" ? "phrase" : segment.kind,
+          value,
+          strong: segment.kind === "foreign" ? segment.strong : undefined,
+          ...marks,
+          segment: index,
           start,
-          words: speechWords(piece),
+          words: speechWords(value),
         });
-        start += piece.length;
+        start += value.length + (marks?.lead?.length ?? 0) + (marks?.tail?.length ?? 0);
       }
-    }
+    });
   });
   return tokens;
 }
@@ -103,7 +107,8 @@ export function revealTokens(text: string): RevealToken[] {
 /** The number of shown characters in the line (its pieces end to end). */
 export function revealLength(tokens: RevealToken[]): number {
   const last = tokens[tokens.length - 1];
-  return last ? last.start + last.value.length : 0;
+  if (!last) return 0;
+  return last.start + last.value.length + (last.lead?.length ?? 0) + (last.tail?.length ?? 0);
 }
 
 /**

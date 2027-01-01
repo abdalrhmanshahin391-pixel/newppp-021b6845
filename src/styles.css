@@ -6316,25 +6316,6 @@ html.rita-app,
   font-weight: 600;
   line-height: 1.6;
 }
-/* Words in the language being learned: small grey tags, like the reference's source tags. */
-.uz-rc [data-reply-text] :is(button, bdi).rounded-md,
-.uz-rc-you :is(button, bdi).rounded-md {
-  margin-inline: 1px;
-  padding: 0 6px;
-  border-radius: 6px;
-  background: #ececea;
-  color: #1f1f1f;
-  font-size: 0.9em;
-  font-weight: 600;
-  line-height: 1.55;
-  vertical-align: 1px;
-}
-.uz-rc [data-reply-text] button.rounded-md:hover {
-  background: #e2e2df;
-}
-.uz-rc [data-reply-text] button.rounded-md svg {
-  color: #8a8a87;
-}
 .uz-rc-flag {
   display: inline-grid;
   place-items: center;

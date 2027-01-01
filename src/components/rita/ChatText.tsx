@@ -1,28 +1,23 @@
 import { Volume2 } from "lucide-react";
-import type { ReactNode } from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import { splitSheet } from "@/lib/rita-sheet";
 import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
-import {
-  parseParagraph,
-  rtlLanguage,
-  splitParagraphs,
-  textDirection,
-  type ChatSegment,
-} from "./chat-text";
-import { revealTokens } from "./chat-reveal";
+import { exampleSentences, layoutMessage, rtlLanguage, type ChatSegment } from "./chat-text";
+import { revealTokens, type RevealToken } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./chat-reveal.css";
+import "./chat-text.css";
 
 /** A line being written: how many of its pieces show, and from which piece on they fade in
  *  (pieces already there when the line first showed do not fade in again). */
 export type ChatReveal = { visible: number; animateFrom: number };
 
 /**
- * One chat message, set out cleanly: it reads in the direction of its main
- * language, **bold** shows as bold, and foreign words inside an Arabic sentence
- * (German, English) are set apart as small pink chips so the word being
- * taught stands out and keeps its own letter order.
+ * One chat message, set out cleanly (chat-text.ts decides how): each paragraph reads in the
+ * direction of its language, **bold** shows as bold, a foreign phrase inside an Arabic sentence
+ * (German, English) stands out and stays whole in its own order, and a whole foreign example goes
+ * on a line of its own, left to right.
  */
 export function ChatText({
   text,
@@ -30,6 +25,7 @@ export function ChatText({
   onPhrase,
   interruptedAt,
   reveal,
+  inline = false,
 }: {
   text: string;
   className?: string;
@@ -41,6 +37,8 @@ export function ChatText({
    * (chat-reveal.ts). Not for a line with a sheet or a stop mark: those are shown whole.
    */
   reveal?: ChatReveal;
+  /** The learner's own words: every phrase stays inside the sentence, whatever its length. */
+  inline?: boolean;
 }) {
   const ui = useUiLanguage();
   // A long answer: the spoken sentence, then the written sheet laid out like the guide.
@@ -49,7 +47,12 @@ export function ChatText({
     return (
       <div className={className}>
         {speech.trim() && (
-          <ChatText text={speech.trim()} onPhrase={onPhrase} interruptedAt={interruptedAt} />
+          <ChatText
+            text={speech.trim()}
+            onPhrase={onPhrase}
+            interruptedAt={interruptedAt}
+            inline={inline}
+          />
         )}
         {sheet && <RitaSheet sheet={sheet} onPhrase={onPhrase} />}
       </div>
@@ -60,39 +63,109 @@ export function ChatText({
     const unheard = text.slice(Math.max(0, interruptedAt));
     return (
       <div className={className}>
-        {heard && <ChatText text={heard} onPhrase={onPhrase} />}
+        {heard && <ChatText text={heard} onPhrase={onPhrase} inline={inline} />}
         <div className="mt-1 border-l-2 border-[var(--pp-line)] pl-3 opacity-45">
           <span className="mb-1 block text-xs font-semibold">
             {ui === "ar" ? "توقفت هنا" : "Stopped here"}
           </span>
-          <ChatText text={unheard} onPhrase={onPhrase} />
+          <ChatText text={unheard} onPhrase={onPhrase} inline={inline} />
         </div>
       </div>
     );
   }
   if (reveal)
-    return <RevealedText text={text} className={className} onPhrase={onPhrase} reveal={reveal} />;
-  const direction = textDirection(text);
-  const paragraphs = splitParagraphs(text);
+    return (
+      <RevealedText
+        text={text}
+        className={className}
+        onPhrase={onPhrase}
+        reveal={reveal}
+        inline={inline}
+      />
+    );
+  const { direction, paragraphs } = layoutMessage(text, inline);
   return (
     <div
       dir={direction}
       lang={direction === "rtl" ? rtlLanguage(currentSpokenLanguage()) : undefined}
       className={className}
     >
-      {paragraphs.map((paragraph, paragraphIndex) => {
-        // Each paragraph reads in its own direction (an Arabic line and an
-        // English line can share a message).
-        const own = paragraphs.length > 1 ? textDirection(paragraph) : direction;
+      {paragraphs.map((paragraph, paragraphIndex) => (
+        // Each paragraph reads in its own direction (an Arabic line and an English line can share
+        // a message).
+        <p
+          key={paragraphIndex}
+          dir={paragraph.direction}
+          className={paragraphIndex > 0 ? "mt-2" : undefined}
+        >
+          {paragraph.segments.map((segment, index) =>
+            renderSegment(segment, index, paragraph.direction, onPhrase),
+          )}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * A foreign example on its own line. Each of its sentences opens the word window by itself. While
+ * it is being written `words` are the ones said so far.
+ */
+function ExampleLine({
+  value,
+  onPhrase,
+  words,
+}: {
+  value: string;
+  onPhrase?: (phrase: string) => void;
+  words?: { key: number; value: string; fresh: boolean }[];
+}) {
+  const shown = words ? words.reduce((total, word) => total + word.value.length, 0) : value.length;
+  let start = 0;
+  let at = 0;
+  let next = 0;
+  return (
+    <span className="cx-example" dir="ltr">
+      {exampleSentences(value).map((sentence, index) => {
+        const from = start;
+        const end = (start += sentence.length);
+        if (from >= shown) return null;
+        const pieces: ReactNode[] = [];
+        if (words)
+          for (; next < words.length && at < end; next += 1) {
+            const word = words[next];
+            at += word.value.length;
+            pieces.push(
+              <span key={word.key} className={word.fresh ? "cx-rv-in" : undefined}>
+                {word.value}
+              </span>,
+            );
+          }
+        const said = sentence.trim();
+        const body = words ? pieces : sentence;
+        if (!onPhrase) return <span key={index}>{body}</span>;
+        const open = () => {
+          if (!document.getSelection()?.toString()) onPhrase(said);
+        };
         return (
-          <p key={paragraphIndex} dir={own} className={paragraphIndex > 0 ? "mt-2" : undefined}>
-            {parseParagraph(paragraph, own).map((segment, index) =>
-              renderSegment(segment, index, own, onPhrase),
-            )}
-          </p>
+          <span
+            key={index}
+            role="button"
+            tabIndex={0}
+            aria-label={`${said}: translation and pronunciation`}
+            className="cx-sentence"
+            onClick={open}
+            onKeyDown={(event: KeyboardEvent) => {
+              if (event.key !== "Enter" && event.key !== " ") return;
+              event.preventDefault();
+              onPhrase(said);
+            }}
+          >
+            {body}
+          </span>
         );
       })}
-    </div>
+    </span>
   );
 }
 
@@ -103,6 +176,24 @@ function renderSegment(
   own: "rtl" | "ltr",
   onPhrase?: (phrase: string) => void,
 ): ReactNode {
+  if (segment.kind === "foreign" && segment.line)
+    return <ExampleLine key={index} value={segment.value} onPhrase={onPhrase} />;
+  if (segment.kind === "aside")
+    return (
+      <bdi key={index} dir="rtl">
+        {segment.value}
+      </bdi>
+    );
+  if (segment.kind === "foreign" && (segment.lead || segment.tail)) {
+    const { lead, tail, ...phrase } = segment;
+    return (
+      <span key={index} className="cx-keep">
+        {lead}
+        {renderSegment(phrase, 0, own, onPhrase)}
+        {tail}
+      </span>
+    );
+  }
   if (segment.kind === "foreign")
     return onPhrase ? (
       <button
@@ -158,29 +249,58 @@ function RevealedText({
   className,
   onPhrase,
   reveal,
+  inline,
 }: {
   text: string;
   className: string;
   onPhrase?: (phrase: string) => void;
   reveal: ChatReveal;
+  inline: boolean;
 }) {
-  const direction = textDirection(text);
-  const tokens = revealTokens(text).slice(0, Math.max(0, reveal.visible));
+  const { direction, paragraphs: full } = layoutMessage(text, inline);
+  const tokens = revealTokens(text, inline).slice(0, Math.max(0, reveal.visible));
   const { animateFrom } = reveal;
 
   const paragraphs: { direction: "rtl" | "ltr"; pieces: ReactNode[] }[] = [];
-  tokens.forEach((token, index) => {
+  for (let index = 0; index < tokens.length; index += 1) {
+    const token = tokens[index];
     const paragraph = (paragraphs[token.paragraph] ??= { direction: token.direction, pieces: [] });
+    const fresh = index >= animateFrom;
+    if (token.kind === "example") {
+      // The words of one example so far, together on their line.
+      const words = [];
+      const same = (other: RevealToken | undefined) =>
+        other?.paragraph === token.paragraph && other.segment === token.segment;
+      const key = index;
+      for (; same(tokens[index]); index += 1)
+        words.push({ key: index, value: tokens[index].value, fresh: index >= animateFrom });
+      index -= 1;
+      paragraph.pieces.push(
+        <ExampleLine
+          key={key}
+          value={full[token.paragraph].segments[token.segment].value}
+          onPhrase={onPhrase}
+          words={words}
+        />,
+      );
+      continue;
+    }
     const segment: ChatSegment =
       token.kind === "foreign"
-        ? { kind: "foreign", value: token.value, strong: token.strong }
+        ? {
+            kind: "foreign",
+            value: token.value,
+            strong: token.strong,
+            lead: token.lead,
+            tail: token.tail,
+          }
         : { kind: token.kind === "phrase" ? "bold" : token.kind, value: token.value };
     paragraph.pieces.push(
-      <span key={index} className={index >= animateFrom ? "cx-rv-in" : undefined}>
+      <span key={index} className={fresh ? "cx-rv-in" : undefined}>
         {token.kind === "text" ? token.value : renderSegment(segment, 0, token.direction, onPhrase)}
       </span>,
     );
-  });
+  }
   return (
     <div
       dir={direction}

@@ -115,7 +115,7 @@ export function LessonNotes({
                 return (
                   <div key={line.id} className="uz-rc-you uz-msg-in">
                     {request && <span className="uz-rc-tag">{request[1]}</span>}
-                    <ChatText text={request ? request[2]! : line.text} />
+                    <ChatText text={request ? request[2]! : line.text} inline />
                   </div>
                 );
               }
@@ -172,7 +172,7 @@ export function LessonNotes({
               placeholder={tl("اكتب سؤالك عن الدرس…", "Ask about the lesson…")}
               aria-label={tl("اكتب سؤالك عن الدرس", "Ask about the lesson")}
               maxLength={MAX_QUESTION_CHARS}
-              dir="auto"
+              dir={draft ? "auto" : tl("rtl", "ltr")}
               className="uz-rc-input"
             />
             <button

@@ -481,10 +481,6 @@ main.uz-rc-shell .uz-rc-back {
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
-.uz-rc-page .uz-rc-you :is(button, bdi).rounded-md {
-  background: rgb(255 255 255 / 0.15);
-  color: #fff;
-}
 .uz-rc-page .uz-rc-you .uz-rc-tag {
   background: rgb(255 255 255 / 0.16);
   color: rgb(255 255 255 / 0.88);

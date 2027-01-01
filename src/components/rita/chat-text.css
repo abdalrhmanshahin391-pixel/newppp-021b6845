@@ -1,0 +1,61 @@
+/* A foreign example on its own line (ChatText.tsx): left to right from the line's own start, with a
+   quiet rule beside it, so nothing of the Arabic around it can cross into it. */
+.cx-example {
+  display: block;
+  margin-block: 6px;
+  padding: 2px 0 2px 14px;
+  border-left: 2px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+  font-weight: 500;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+/* A short phrase with the marks that touch it: they stay on one line. */
+.cx-keep {
+  white-space: nowrap;
+}
+.cx-sentence {
+  border-radius: 4px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cx-sentence:focus-visible {
+  outline: 2px solid var(--pp-ink, currentColor);
+  outline-offset: 2px;
+}
+
+/* In Uzywa's chat the foreign words stand out by colour alone: blue words in ink Arabic, no boxes
+   and no sound mark inside the sentence. A tap still opens the word window. */
+.uz-rc {
+  --cx-foreign: #1d5fd6;
+}
+.uz-rc-you {
+  --cx-foreign: #a9cbff;
+}
+.uz-rc [data-reply-text] :is(button, bdi).rounded-md,
+.uz-rc .uz-rc-you :is(button, bdi).rounded-md {
+  margin-inline: 0;
+  padding: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--cx-foreign);
+  font-size: 1em;
+  font-weight: 500;
+  line-height: inherit;
+  vertical-align: baseline;
+}
+.uz-rc [data-reply-text] button.rounded-md svg {
+  display: none;
+}
+.uz-rc .cx-example {
+  color: var(--cx-foreign);
+}
+@media (hover: hover) and (pointer: fine) {
+  .uz-rc [data-reply-text] button.rounded-md:hover,
+  .uz-rc .cx-sentence:hover {
+    background: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+}
