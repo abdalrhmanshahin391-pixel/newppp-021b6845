@@ -151,11 +151,16 @@ jobs:
         run: |
           there=$(gh release view shadowing-voice-v1 --repo ${{ github.repository }} --json assets --jq '.assets[].name')
           for file in out/clips-*.bin; do
-            if grep -qx "$(basename "$file")" <<< "$there"; then echo "$(basename "$file") is there already: give the new one a new name"
-            else
-              # An upload that broke off is tried again over what is left of it.
-              for try in 1 2 3; do gh release upload shadowing-voice-v1 "$file" --clobber --repo ${{ github.repository }} && break; [ $try = 3 ] && exit 1; sleep 20; done
-            fi
+            name=$(basename "$file" .bin)
+            if grep -qx "$name.bin" <<< "$there"; then echo "$name.bin is there already: give the new one a new name"; continue; fi
+            # An upload that breaks off leaves its name taken, so the next try has another: VOICE_FILES
+            # (src/lib/voice/voice-files.ts) has to say the one printed here.
+            for more in "" b c; do
+              cp "$file" "$name$more.bin" 2>/dev/null
+              if gh release upload shadowing-voice-v1 "$name$more.bin" --repo ${{ github.repository }}; then echo "KEPT $name$more.bin"; break; fi
+              [ "$more" = c ] && exit 1
+              sleep 20
+            done
           done
       - name: The lists, the doubts and the voices' styles, for the log
         env:
