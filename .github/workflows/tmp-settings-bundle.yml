@@ -37,5 +37,5 @@ jobs:
           node scripts/check-learner-languages.mjs & A=$!
           node scripts/check-practice-save-look.mjs & B=$!
           node --test src/components/language/language-list.browser.test.ts & C=$!
-          node --test src/lib/study/study-practice.test.ts src/components/language/language-choice.test.ts & D=$!
+          bun test src/lib/study/study-practice.test.ts src/components/language/language-choice.test.ts src/lib/settings.test.ts src/lib/explanation-language.test.ts src/lib/learner-language.test.ts src/components/SiteFooterView.test.tsx & D=$!
           R=0; wait $A || { echo "FAILED learners"; R=1; }; wait $B || { echo "FAILED practice"; R=1; }; wait $C || { echo "FAILED list"; R=1; }; wait $D || { echo "FAILED units"; R=1; }; exit $R

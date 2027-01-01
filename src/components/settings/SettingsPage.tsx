@@ -50,8 +50,13 @@ export function SettingsPage({ section }: { section: SettingsSection }) {
   // A link to Security or Usage lands on that group, once what stands above it has its height.
   const signedIn = !!user;
   useEffect(() => {
-    if (signedIn && settled && section !== tab)
-      document.getElementById(`settings-${section}`)?.scrollIntoView({ block: "start" });
+    if (!signedIn || !settled || section === tab) return;
+    // After the router, which puts a page just opened at its top.
+    const timer = window.setTimeout(
+      () => document.getElementById(`settings-${section}`)?.scrollIntoView({ block: "start" }),
+      60,
+    );
+    return () => window.clearTimeout(timer);
   }, [signedIn, settled, section, tab]);
 
   return (

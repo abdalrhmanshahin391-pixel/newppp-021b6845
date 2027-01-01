@@ -487,7 +487,7 @@ async function account() {
   assert.equal(await valueOf(page, "Full name"), "Laith A. Ahmad");
 
   // The password, in one window.
-  await row(page, "Password").click();
+  await row(page, /^Password$/).click();
   const current = page.locator("#settings-current-password");
   const eye = page.locator(".settings-password").first().getByRole("button");
   await current.fill("fixture-current");
@@ -508,7 +508,7 @@ async function account() {
   await change.click();
   await page.getByRole("status").filter({ hasText: "Your password has been changed." }).waitFor();
   await box.waitFor({ state: "detached" });
-  await row(page, "Password").click();
+  await row(page, /^Password$/).click();
   assert.equal(await page.locator("#settings-new-password").inputValue(), "");
   await page.keyboard.press("Escape");
 
