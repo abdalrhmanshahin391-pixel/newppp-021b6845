@@ -171,9 +171,9 @@ setLanguageScope({active:'de',legacy:'en'});
 // The site itself is always in English.
 i18n.use(initReactI18next).init({lng:window.__ui||'en',fallbackLng:'en',resources:{en:{translation:{}}},interpolation:{escapeValue:false}});
 const kind=window.__kind,d=window.__data;
-const Settings=()=>{const [open,setOpen]=useState(false);return <div className="settings-page rita-app"><div className="settings-wrap" style={{paddingTop:24}}>
+const Settings=()=>{const [open,setOpen]=useState(false);return <div className="settings-page rita-app"><div className="set-page" style={{padding:24}}>
  <div id="bar" style={{display:'flex',justifyContent:'flex-end'}}><LanguageMenu open={open} onOpenChange={setOpen}/></div>
- <main className="settings-content"><h1>Languages</h1><LanguageSettings lang="en"/></main></div></div>;};
+ <main><h1>Languages</h1><LanguageSettings lang="en"/></main></div></div>;};
 const Control=()=><div style={{padding:16,maxWidth:420}}><ExplanationLanguageControl live={false}/><div style={{height:24}}/><ExplanationLanguageControl live={false} variant="segmented"/></div>;
 let settings={enabled:true,dailyUsd:2,todayUsd:0.0312,monthUsd:1.27,languages:[{code:'hi',texts:1240},{code:'es-mx',texts:310}]};
 const answer=async()=>window.__noTables?{ok:false,message:lessonTranslationsProblem({message:'Could not find the function public.translation_admin_read without parameters in the schema cache'})}:{ok:true,view:readLessonTranslations(settings)};
@@ -399,10 +399,10 @@ const ARABIC = /[\u0600-\u06ff]/;
 const LOADING =
   '[data-wait], [aria-busy="true"], [class*="skel"], [class*="-wait"], .animate-pulse';
 
-const mine = (page) => page.getByRole("radiogroup", { name: "Your language" });
-const sheet = (page) => page.getByRole("dialog", { name: "Your language" });
-/** The language the card on top says hello in, and the hello itself. */
-const hello = (page) => page.getByRole("dialog").locator(".uz-lh-hello");
+const sheet = (page) => page.getByRole("dialog");
+const row = (page, name) => page.locator(".set-row").filter({ hasText: name });
+/** What «Your language» is set to in Settings. */
+const own = (page) => row(page, "Your language").locator(".set-row-value bdi").getAttribute("lang");
 const active = (page) =>
   page.evaluate(() => {
     const id = document.querySelector('[role="combobox"]').getAttribute("aria-activedescendant");
@@ -411,7 +411,7 @@ const active = (page) =>
 
 /** Finds a language in the full list by typing and picks it with the keyboard. */
 async function choose(page, tag, typed, code) {
-  await page.getByRole("button", { name: /Another language/ }).click();
+  await row(page, "Your language").click();
   await sheet(page).waitFor();
   const search = page.getByRole("combobox", { name: "Search languages" });
   await search.fill("zzzz");
@@ -421,19 +421,15 @@ async function choose(page, tag, typed, code) {
   same(await search.inputValue(), "zzzz", `${tag}: the search stays after no result`);
   await search.fill(typed);
   same(await active(page), code, `${tag}: «${typed}» finds it first`);
-  same(await hello(page).getAttribute("lang"), code, `${tag}: the card says hello in it`);
+  await sheet(page)
+    .getByText(/are on trial: a page is written the first time/)
+    .waitFor();
   await shot(page, `${tag}-search-${code}`);
-  // Once down and up again: the arrows move, and Enter picks what they are on.
-  await search.press("ArrowDown");
-  await search.press("ArrowUp");
-  same(await active(page), code, `${tag}: the arrows come back to it`);
   await search.press("Enter");
   await sheet(page).waitFor({ state: "detached" });
   same(await stored(page), code, `${tag}: kept`);
-  await mine(page).locator(`[data-value="${code}"][aria-checked="true"]`).waitFor();
   await page.reload();
-  await mine(page).locator(`[data-value="${code}"][aria-checked="true"]`).waitFor();
-  same(await mine(page).locator('[aria-checked="true"]').count(), 1, `${tag}: one is ticked`);
+  same(await own(page), code, `${tag}: still there after a reload`);
 }
 
 async function wordsStop(page, tag, code) {
@@ -559,16 +555,9 @@ const LOOKS = [
     {},
     async (page, tag) => {
       await open(page, "settings");
-      await mine(page).waitFor({ timeout: 15000 });
-      ok(
-        await mine(page).locator('[data-value="ar"][aria-checked="true"]').count(),
-        `${tag}: Arabic until the learner picks`,
-      );
+      await row(page, "Your language").waitFor({ timeout: 15000 });
+      same(await own(page), "ar", `${tag}: Arabic until the learner picks`);
       await choose(page, tag, "hind", "hi");
-      await page
-        .getByText(/are on trial: a page is written the first time/)
-        .first()
-        .waitFor();
       await shot(page, `${tag}-settings-hi`);
       await open(page, "words");
       await wordsStop(page, `${tag}-words-hi`, "hi");
@@ -577,14 +566,14 @@ const LOOKS = [
       await open(page, "settings");
       await choose(page, tag, "mexic", "es-mx");
       // A Spanish speaker is not offered Spanish to learn.
+      await row(page, "Learning").click();
       same(
-        await page
-          .getByRole("radiogroup", { name: "Learning language" })
-          .locator("bdi")
-          .allInnerTexts(),
+        await sheet(page).locator('[role="option"] bdi').allInnerTexts(),
         ["English", "Deutsch"],
         `${tag}: what a Mexican can learn`,
       );
+      await page.keyboard.press("Escape");
+      await sheet(page).waitFor({ state: "detached" });
       await shot(page, `${tag}-settings-es-mx`);
       await open(page, "words");
       await wordsStop(page, `${tag}-words-es-mx`, "es-mx");
@@ -634,16 +623,7 @@ const LOOKS = [
     { locale: "es-MX" },
     async (page, tag) => {
       await open(page, "settings");
-      await mine(page).waitFor({ timeout: 15000 });
-      const codes = () =>
-        mine(page)
-          .getByRole("radio")
-          .evaluateAll((rows) => rows.map((row) => row.dataset.value));
-      same(
-        (await codes()).slice(0, 3),
-        ["es-mx", "ar", "en"],
-        `${tag}: the device's language first`,
-      );
+      await row(page, "Your language").waitFor({ timeout: 15000 });
       same(await stored(page), null, `${tag}: nothing is chosen for the learner`);
       await shot(page, tag);
       // From the top bar too; Escape closes the list and gives the focus back.
@@ -654,27 +634,24 @@ const LOOKS = [
       await shot(page, `${tag}-list`);
       const box = await sheet(page).boundingBox();
       ok(box.height > 300 && box.width >= 340, `${tag}: the list has room`);
-      const cards = sheet(page).locator('[role="option"]');
-      same(await cards.count(), 8, `${tag}: a few languages, not a wall of them`);
-      same(await cards.first().getAttribute("data-value"), "es-mx", `${tag}: its own first`);
-      same(await hello(page).innerText(), "Hola", `${tag}: the card says hello in it`);
-      // Every language is one step away, under its part of the world.
-      const all = new Set();
-      const parts = sheet(page).locator("[data-region]");
-      for (let part = 1; part < (await parts.count()); part += 1) {
-        await parts.nth(part).click();
-        for (const code of await cards.evaluateAll((list) => list.map((one) => one.dataset.value)))
-          all.add(code);
-        same(await hello(page).innerText(), "Hola", `${tag}: the card waits for a choice`);
-        if (part === 3) await shot(page, `${tag}-region`);
-      }
-      ok(all.size > 130, `${tag}: every language is under a part of the world (${all.size})`);
-      await parts.first().click();
-      const small = await sheet(page)
+      const rows = await sheet(page)
         .locator('[role="option"]')
-        .evaluateAll((all) => all.filter((row) => row.getBoundingClientRect().height < 44).length);
-      same(small, 0, `${tag}: cards are big enough to tap`);
-      same(await sheet(page).locator("img").count(), 0, `${tag}: no flags`);
+        .evaluateAll((all) =>
+          all.map((one) => ({
+            code: one.dataset.value,
+            height: one.getBoundingClientRect().height,
+          })),
+        );
+      same(
+        rows.slice(0, 4).map((one) => one.code),
+        ["es-mx", "ar", "en", "fr"],
+        `${tag}: the device's language, then the most common ones`,
+      );
+      ok(rows.length > 130, `${tag}: every language in one list (${rows.length})`);
+      ok(
+        rows.every((one) => one.height >= 56),
+        `${tag}: rows are big enough to tap`,
+      );
       await page.keyboard.press("ArrowDown");
       ok(
         await page.evaluate(() => document.activeElement?.getAttribute("role") === "combobox"),
@@ -686,9 +663,11 @@ const LOOKS = [
         await page.evaluate(() => document.activeElement?.hasAttribute("data-rh-trigger")),
         `${tag}: the focus goes back to the top bar`,
       );
-      await mine(page).locator('[data-value="es-mx"]').click();
-      await mine(page).locator('[data-value="es-mx"][aria-checked="true"]').waitFor();
+      await row(page, "Your language").click();
+      await sheet(page).locator('[data-value="es-mx"]').click();
+      await sheet(page).waitFor({ state: "detached" });
       same(await stored(page), "es-mx", `${tag}: one tap is enough`);
+      same(await own(page), "es-mx", `${tag}: and the row shows it`);
     },
   ],
   // The first page of a new account asks once; Skip changes nothing and is remembered.
@@ -705,15 +684,14 @@ const LOOKS = [
       await open(page, "path", "", "&made=170");
       await page.getByRole("button", { name: "Use Mexican Spanish" }).waitFor({ timeout: 15000 });
       await shot(page, `${tag}-line`);
-      // A new one: its own language is offered in one button, and first among the cards.
+      // A new one: its own language is the first row.
       await open(page, "first", "", "&made=0.1");
       await asks.waitFor({ timeout: 15000 });
       await page.waitForTimeout(300);
       await shot(page, tag);
       const first = asks.locator('[role="option"]').first();
       same(await first.getAttribute("data-value"), "es-mx", `${tag}: the device's language first`);
-      same(await hello(page).innerText(), "Hola", `${tag}: the card says hello in it`);
-      same(await asks.getByText("Trial", { exact: true }).count(), 1, `${tag}: marked as a trial`);
+      await asks.getByText(/are on trial: a page is written the first time/).waitFor();
       await asks.getByRole("button", { name: "Skip" }).click();
       await asks.waitFor({ state: "detached" });
       same(await stored(page), null, `${tag}: skipping chooses nothing`);
@@ -728,9 +706,7 @@ const LOOKS = [
       await page.evaluate(() => localStorage.removeItem("uz_own_language_hint"));
       await open(page, "first", "", "&made=0.1");
       await asks.waitFor({ timeout: 15000 });
-      await asks.getByRole("button", { name: "Choose Mexican Spanish" }).click();
-      await asks.locator(".uz-lh[data-done]").waitFor();
-      await shot(page, `${tag}-done`);
+      await asks.locator('[data-value="es-mx"]').click();
       await asks.waitFor({ state: "detached" });
       same(await stored(page), "es-mx", `${tag}: one tap chooses it`);
     },
@@ -743,11 +719,11 @@ const LOOKS = [
     async (page, tag) => {
       const asks = page.getByRole("dialog");
       const search = page.getByRole("combobox");
-      const cards = asks.locator('[role="option"]');
+      const rows = asks.locator('[role="option"]');
       await open(page, "first", "", "&made=0.1");
       await asks.waitFor({ timeout: 15000 });
       await page.waitForTimeout(300);
-      same(await hello(page).innerText(), "Բարև", `${tag}: Armenian in Armenia`);
+      same(await rows.first().getAttribute("data-value"), "hy", `${tag}: Armenian in Armenia`);
       await shot(page, `${tag}-armenia`);
       for (const [typed, code] of [
         ["spansh", "es"],
@@ -762,24 +738,27 @@ const LOOKS = [
       await shot(page, `${tag}-india`);
       await search.press("ArrowDown");
       ok((await active(page)) !== "hi", `${tag}: the arrow moves in the answers`);
+      // Nothing typed: the first arrow lights up the first row, the next ones move.
       await search.fill("");
-      await search.press("ArrowRight");
-      same(await active(page), await cards.nth(1).getAttribute("data-value"), `${tag}: right`);
-      await search.press("ArrowLeft");
+      await search.press("Enter");
+      same(await stored(page), null, `${tag}: Enter alone chooses nothing`);
+      await search.press("ArrowDown");
+      same(await active(page), "hy", `${tag}: the first row`);
+      await search.press("ArrowDown");
+      await search.press("ArrowUp");
       await search.press("Enter");
       await asks.waitFor({ state: "detached" });
-      same(await stored(page), "hy", `${tag}: Enter chooses what the card says`);
+      same(await stored(page), "hy", `${tag}: Enter chooses the lit row`);
       await open(page, "settings", "hi", "&ui=ar");
-      await page.getByRole("radiogroup", { name: "لغتك" }).waitFor({ timeout: 15000 });
+      await row(page, "لغتك").waitFor({ timeout: 15000 });
       await page.evaluate(() => (document.documentElement.dir = "rtl"));
       await page.waitForTimeout(200);
       await shot(page, `${tag}-settings-arabic`);
-      await page.getByRole("button", { name: /لغة ثانية/ }).click();
+      await row(page, "لغتك").click();
       await asks.waitFor();
       await page.waitForTimeout(250);
       await shot(page, `${tag}-arabic`);
-      await search.press("ArrowLeft");
-      same(await active(page), await cards.nth(1).getAttribute("data-value"), `${tag}: left`);
+      same(await asks.getAttribute("dir"), "rtl", `${tag}: from the right`);
       await page.keyboard.press("Escape");
       await asks.waitFor({ state: "detached" });
     },

@@ -1,4 +1,4 @@
-import { useId, type ComponentProps, type ReactNode } from "react";
+import { useId, type ComponentProps, type ReactNode, type RefObject } from "react";
 import { Link } from "@tanstack/react-router";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ChevronRight, Loader2, X, type LucideIcon } from "lucide-react";
@@ -69,7 +69,8 @@ export function SettingsRow({
   popup,
   wrap,
 }: RowProps & {
-  onClick?: () => void;
+  /** Gets the row itself, so the focus can come back to it. */
+  onClick?: (row: HTMLButtonElement) => void;
   link?: Target;
   disabled?: boolean;
   busy?: boolean;
@@ -115,7 +116,7 @@ export function SettingsRow({
         <button
           type="button"
           {...row}
-          onClick={onClick}
+          onClick={(event) => onClick(event.currentTarget)}
           disabled={disabled || busy}
           aria-busy={busy || undefined}
           aria-haspopup={popup ? "dialog" : undefined}
@@ -138,6 +139,7 @@ export function SettingsWindow({
   hint,
   busy,
   keep,
+  from,
   lang,
   children,
 }: {
@@ -148,6 +150,8 @@ export function SettingsWindow({
   busy?: boolean;
   /** Something was typed: a tap outside does not throw it away. */
   keep?: boolean;
+  /** The row that opened it: the focus goes back there. */
+  from: RefObject<HTMLElement | null>;
   lang: SettingsLang;
   children: ReactNode;
 }) {
@@ -161,6 +165,10 @@ export function SettingsWindow({
           {...(hint ? {} : { "aria-describedby": undefined })}
           onEscapeKeyDown={(event) => busy && event.preventDefault()}
           onPointerDownOutside={(event) => (busy || keep) && event.preventDefault()}
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            from.current?.focus({ preventScroll: true });
+          }}
         >
           <div className="settings-window-head">
             <Dialog.Title className="settings-confirm-title">{title}</Dialog.Title>

@@ -38,6 +38,7 @@ export function ProfileSettings({ lang }: { lang: SettingsLang }) {
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const guard = useRef(false);
+  const from = useRef<HTMLElement | null>(null);
 
   const FIELDS: Record<Field, { icon: LucideIcon; label: string; add: string; hint?: string }> = {
     name: {
@@ -67,7 +68,8 @@ export function ProfileSettings({ lang }: { lang: SettingsLang }) {
     },
   };
 
-  function open(next: Field) {
+  function open(next: Field, row: HTMLElement) {
+    from.current = row;
     setDraft(now[next]);
     setError(null);
     setDone(false);
@@ -150,7 +152,7 @@ export function ProfileSettings({ lang }: { lang: SettingsLang }) {
         )
       }
       popup
-      onClick={() => open(key)}
+      onClick={(from) => open(key, from)}
     />
   );
   const shared = {
@@ -196,6 +198,7 @@ export function ProfileSettings({ lang }: { lang: SettingsLang }) {
       )}
       <SettingsWindow
         open={field !== null}
+        from={from}
         onClose={() => setField(null)}
         title={field ? FIELDS[field].label : ""}
         hint={field ? FIELDS[field].hint : undefined}

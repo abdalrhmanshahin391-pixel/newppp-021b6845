@@ -9,6 +9,7 @@ on:
       - "src/lib/learner-language*"
       - "src/hooks/useLearnerLanguage.ts"
       - "src/components/language/**"
+      - "public/flags/**"
       - "src/components/LanguageProvider.tsx"
       - "src/lib/ui-language.ts"
       - "src/lib/subscription*"

@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { useMemo, useRef, useState, type ReactNode } from "react";
 import { Mic } from "lucide-react";
 import { SettingsGroup, SettingsRow } from "@/components/settings/SettingsControls";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
@@ -35,6 +35,21 @@ function Name({ code, children }: { code: string; children: ReactNode }) {
   );
 }
 
+/** A row's window; closing it puts the focus back on the row (Safari does not focus what is tapped). */
+function useRowWindow() {
+  const [open, setOpen] = useState(false);
+  const from = useRef<HTMLElement | null>(null);
+  return {
+    open,
+    setOpen,
+    show: (row: HTMLElement) => {
+      from.current = row;
+      setOpen(true);
+    },
+    back: () => from.current?.focus({ preventScroll: true }),
+  };
+}
+
 /** What changed, for a screen reader; the row itself shows it. */
 const Said = ({ children }: { children: string }) => (
   <p role="status" aria-live="polite" className="sr-only">
@@ -50,7 +65,7 @@ export function YourLanguageRow({ firstTime = false }: { firstTime?: boolean }) 
   const text = useText();
   const country = useDeviceCountry();
   const { code, chosen, choose, announce, busy } = useLearnerChoice();
-  const [open, setOpen] = useState(false);
+  const { open, setOpen, show, back } = useRowWindow();
   const unasked = firstTime && !chosen;
   const language = spokenLanguage(code)!;
   const title = text("Your language", "لغتك");
@@ -68,12 +83,13 @@ export function YourLanguageRow({ firstTime = false }: { firstTime?: boolean }) 
         }
         popup
         disabled={busy}
-        onClick={() => setOpen(true)}
+        onClick={show}
       />
       <Said>{announce}</Said>
       <SpokenLanguageWindow
         open={open}
         onOpenChange={setOpen}
+        onReturnFocus={back}
         title={title}
         value={unasked ? null : code}
         onChoose={(next) => {
@@ -90,7 +106,7 @@ export function ExplainsInRow() {
   const text = useText();
   const country = useDeviceCountry();
   const { value, setValue } = useExplanationLanguage();
-  const [open, setOpen] = useState(false);
+  const { open, setOpen, show, back } = useRowWindow();
   const title = text("Uzywa explains in", "يوزيوا بتشرح بـ");
   const language = spokenLanguage(value);
   const automatic = useMemo<LanguageOption>(
@@ -123,11 +139,12 @@ export function ExplainsInRow() {
           language ? <Name code={value}>{language.native}</Name> : explanationLabel("automatic", ui)
         }
         popup
-        onClick={() => setOpen(true)}
+        onClick={show}
       />
       <SpokenLanguageWindow
         open={open}
         onOpenChange={setOpen}
+        onReturnFocus={back}
         title={title}
         hint={text(
           "Her written answers come in it. In calls she explains in Arabic or English.",
@@ -156,7 +173,7 @@ export function LearningRow() {
   } = useLearningLanguage();
   // Nobody is taught their own language: an English speaker learns German here (lib/learner-language).
   const { code: learner } = useLearnerLanguage();
-  const [open, setOpen] = useState(false);
+  const { open, setOpen, show, back } = useRowWindow();
   const [announce, setAnnounce] = useState("");
   const options = useMemo(
     () =>
@@ -204,7 +221,7 @@ export function LearningRow() {
         popup
         busy={pending !== null}
         disabled={!ready || !options.length}
-        onClick={() => setOpen(true)}
+        onClick={show}
       >
         {error ? (
           <p role="alert" className="settings-inline-error">
@@ -224,6 +241,7 @@ export function LearningRow() {
       <LanguageWindow
         open={open}
         onOpenChange={setOpen}
+        onReturnFocus={back}
         title={title}
         hint={text(
           "Cards, lessons and conversations stay separate for each language.",

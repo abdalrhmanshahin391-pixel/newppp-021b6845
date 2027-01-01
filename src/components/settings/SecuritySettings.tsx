@@ -73,6 +73,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
   const [busy, setBusy] = useState(false);
   const [invalid, setInvalid] = useState<string | null>(null);
   const guard = useRef(false);
+  const from = useRef<HTMLElement | null>(null);
   const [message, setMessage] = useState<{ kind: "error" | "success"; text: string } | null>(null);
   const [reset, setReset] = useState<{ kind: "error" | "success"; text: string } | null>(null);
   const [sendingReset, setSendingReset] = useState(false);
@@ -284,7 +285,8 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
           label={t(lang, "Password", "كلمة المرور")}
           value={t(lang, "Change your password", "غيّر كلمة المرور")}
           popup
-          onClick={() => {
+          onClick={(row) => {
+            from.current = row;
             setMessage(null);
             setOpen(true);
           }}
@@ -338,6 +340,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
       </SettingsRow>
       <SettingsWindow
         open={open}
+        from={from}
         onClose={close}
         busy={busy}
         keep={!!(current || password || confirmation)}

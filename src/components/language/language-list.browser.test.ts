@@ -13,7 +13,8 @@ const ROOT = fileURLToPath(new URL("../../../", import.meta.url));
 const ORIGIN = "http://uzywa.test";
 const MENU = "[data-rh-trigger]";
 const TOP_BAR = "#bar [role=radio] .rh-lang-native";
-const SETTINGS = "#settings [role=radio] bdi";
+const LEARNING = "#settings .set-item:last-of-type .set-row";
+const OPTIONS = "[role=dialog] [role=option] bdi";
 
 type Route = { fulfill: (options: { contentType: string; body: string }) => Promise<void> };
 type Page = {
@@ -220,8 +221,12 @@ test("the learning languages come from the database once the account is known", 
       (css: string) => [...document.querySelectorAll(css)].map((item) => item.textContent),
       selector as never,
     );
-  /** The picker lists in Settings: the learner's own language first, then the one to learn. */
-  const settings = async (page: Page) => (await names(page, SETTINGS)).slice(-3);
+  /** What Settings offers to learn, in the window its row opens. */
+  const settings = async (page: Page) => {
+    await page.click(LEARNING);
+    await page.waitForSelector(OPTIONS);
+    return names(page, OPTIONS);
+  };
   const settled = `v.signedIn && v.ready`;
 
   try {
@@ -231,7 +236,8 @@ test("the learning languages come from the database once the account is known", 
       await page.click(MENU);
       await page.waitForSelector(TOP_BAR);
       assert.deepEqual(await names(page, TOP_BAR), ["Deutsch", "Français"]);
-      assert.ok((await names(page, SETTINGS)).includes("Français"), "Settings lists French");
+      await page.click(MENU);
+      assert.deepEqual(await settings(page), ["Deutsch", "Français"], "Settings lists French");
     });
 
     await t.test("an Arabic speaker finds French too, and can pick it", async () => {
@@ -240,10 +246,10 @@ test("the learning languages come from the database once the account is known", 
       await page.click(MENU);
       await page.waitForSelector(TOP_BAR);
       assert.deepEqual(await names(page, TOP_BAR), ["English", "Deutsch", "Français"]);
-      assert.deepEqual(await settings(page), ["English", "Deutsch", "Français"]);
       await page.click("#bar [role=radio]:nth-child(3)");
       await until(page, `v.code === "fr" && v.name === "French"`);
       assert.deepEqual((await database(page)).saves, ["fr"]);
+      assert.deepEqual(await settings(page), ["English", "Deutsch", "Français"]);
     });
 
     await t.test("a French learner stays on French while the list loads", async () => {
