@@ -20,27 +20,45 @@ await mkdir(out, { recursive: true });
 const PICTURE =
   "قُل Hello أو Hi، بعدين اسأل\u202fWhat's your name؟، رد\u202fMy name is … أو\u202fI'm …، وإذا بدك تهجّي قول\u202fHow do you spell that؟ وتهجّي الحروف. مثال: Hello, I'm Ahmed. How do you spell that? A\u2011H\u2011M\u2011E\u2011D.\n\nأنا تمام، وإنت؟\n\nالجو اليوم جميل.\u202fخلّينا نرجع للدرس.";
 const CASES = {
-  picture: [["you", "كيف اعبر عن نفسي"], ["rita", PICTURE]],
+  picture: [
+    ["you", "كيف اعبر عن نفسي"],
+    ["rita", PICTURE],
+  ],
   hard: [
     ["you", "شو الفرق بين I go و I'm going؟"],
-    ["rita", "I go للعادة، و I'm going لإشي بصير هلأ. بتقول I go to school every day، بس هلأ بتقول I'm going home."],
+    [
+      "rita",
+      "I go للعادة، و I'm going لإشي بصير هلأ. بتقول I go to school every day، بس هلأ بتقول I'm going home.",
+    ],
     ["you", "طيب I want to go to the market with my friends tomorrow صح؟"],
-    ["rita", 'آه صح! الصح كمان: "I\'d like to go to the market with my friends tomorrow." وهاي ألطف شوي.'],
+    [
+      "rita",
+      'آه صح! الصح كمان: "I\'d like to go to the market with my friends tomorrow." وهاي ألطف شوي.',
+    ],
     ["rita", "Ahmed (أحمد) بتنكتب A-H-M-E-D، والموعد 5 PM أو at 7:30، يعني 3 مرات بالأسبوع."],
     ["rita", "مثال:\nHello, I'm Ahmed. Nice to meet you."],
   ],
   languages: [
-    ["rita", "بالألماني بتقول Guten Morgen، وبعدها Wie geht es Ihnen? والرد: Mir geht es gut, danke. Und Ihnen?"],
+    [
+      "rita",
+      "بالألماني بتقول Guten Morgen، وبعدها Wie geht es Ihnen? والرد: Mir geht es gut, danke. Und Ihnen?",
+    ],
     ["rita", "بالفرنسي Ça va\u00a0? معناها كيفك، وبتنقال «\u00a0Bonjour\u00a0» للتحية."],
     ["rita", "بالإسباني ¿Cómo te llamas? معناها شو اسمك، والرد Me llamo Ahmed."],
-    ["rita", "بالياباني 食べます。 معناها بوكل، والتحية「こんにちは」. مثال: 私は学生です。毎日日本語を勉強します。"],
+    [
+      "rita",
+      "بالياباني 食べます。 معناها بوكل، والتحية「こんにちは」. مثال: 私は学生です。毎日日本語を勉強します。",
+    ],
     ["rita", "بالكوري 안녕하세요? معناها مرحبا، ومثال: 저는 학생입니다. 만나서 반갑습니다."],
     ["rita", "بالأرمني Բարև ձեզ։ معناها مرحبا، و Ինչպե՞ս եք معناها كيفك؟"],
   ],
   learners: [
     ["rita", "انگریزی میں کہیں: How are you today? پھر جواب دیں I'm fine, thank you."],
     ["rita", "תגיד Good morning, ואז How are you? לחבר שלך."],
-    ["rita", "Say Guten Morgen in the morning. Example: Guten Morgen, Frau Weber! Wie geht es Ihnen?"],
+    [
+      "rita",
+      "Say Guten Morgen in the morning. Example: Guten Morgen, Frau Weber! Wie geht es Ihnen?",
+    ],
     ["rita", "Your friend said مرحبا 3 times, and it means hello."],
   ],
 };
@@ -161,7 +179,9 @@ function wrongOrder() {
       if (!next || !word.box || !next.box) return;
       if (Math.abs(word.box.bottom - next.box.bottom) > word.box.height * 0.6) return;
       const same = word.phrase && word.phrase === next.phrase;
-      const left = same ? arabic.test(word.phrase.textContent) : rtl || (arabic.test(word.text) && arabic.test(next.text));
+      const left = same
+        ? arabic.test(word.phrase.textContent)
+        : rtl || (arabic.test(word.text) && arabic.test(next.text));
       const ok = left ? next.box.right <= word.box.left + 2 : next.box.left >= word.box.right - 2;
       if (!ok) wrong.push(`${word.text} → ${next.text}`);
     });
@@ -222,9 +242,11 @@ try {
       if (heard === 9 || heard === all.length - 9) await shoot(page, `saying${heard}-${device}`);
       const places = await page.evaluate(() =>
         Object.fromEntries(
-          [...document.querySelectorAll("[data-reply-text] p > span > span, [data-reply-text] p > span:not(.cx-example)")].map(
-            (el, i) => [`${i}:${el.textContent}`, Math.round(el.getBoundingClientRect().left)],
-          ),
+          [
+            ...document.querySelectorAll(
+              "[data-reply-text] p > span > span, [data-reply-text] p > span:not(.cx-example)",
+            ),
+          ].map((el, i) => [`${i}:${el.textContent}`, Math.round(el.getBoundingClientRect().left)]),
         ),
       );
       for (const [word, left] of Object.entries(before))

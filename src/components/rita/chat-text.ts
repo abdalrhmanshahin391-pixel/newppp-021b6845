@@ -88,9 +88,18 @@ export function splitParagraphs(text: string): string[] {
 const STRETCH = new RegExp(`[^${RTL_BLOCK}]+`, "g");
 /** Between two quoted phrases ("Hello", "Hi"): each stays a phrase of its own. */
 const BETWEEN_QUOTES = /(["\u201D\u00BB]\s*[,/\u2013-]?\s*)(?=["\u201C\u00AB])/;
-const PAIRS = ["()", "[]", "\u00AB\u00BB", "\u201C\u201D", "\u300C\u300D", "\u300E\u300F", "\uFF08\uFF09"];
+const PAIRS = [
+  "()",
+  "[]",
+  "\u00AB\u00BB",
+  "\u201C\u201D",
+  "\u300C\u300D",
+  "\u300E\u300F",
+  "\uFF08\uFF09",
+];
 /** Dots, ? and ! written right after the phrase are its own. A single full stop is the sentence's. */
-const OWN_MARKS = /^(?:[ \u00A0\u202F]?(?:\.{2,}|\u2026)|[ \u00A0\u202F]?[?!]+|[\u3002\uFF01\uFF1F\u0589]+)+/;
+const OWN_MARKS =
+  /^(?:[ \u00A0\u202F]?(?:\.{2,}|\u2026)|[ \u00A0\u202F]?[?!]+|[\u3002\uFF01\uFF1F\u0589]+)+/;
 const OWN_NUMBER = /^ ?\d+(?:[.:,]\d+)*[%\u20AC$]?/;
 
 /** Where the foreign phrase inside `stretch` starts and ends, or null when it has no letter. */
@@ -104,7 +113,9 @@ function phraseIn(stretch: string, next: string): [number, number] | null {
   // "5 PM", "... and you?", "¿Qué?": what stands right before the first letter and is read with it.
   const before = stretch.slice(0, start);
   const opening =
-    /(^|[\s(\u00AB\u201C"])(\d+(?:[.:,]\d+)* ?|(?:\.{2,}|\u2026) ?|[\u00BF\u00A1#@$\u20AC\u00A3]+)$/.exec(before);
+    /(^|[\s(\u00AB\u201C"])(\d+(?:[.:,]\d+)* ?|(?:\.{2,}|\u2026) ?|[\u00BF\u00A1#@$\u20AC\u00A3]+)$/.exec(
+      before,
+    );
   // Dots stuck to the Arabic word before them are that word's.
   if (opening && (opening[1] || !/^[.\u2026]/.test(before))) start -= opening[2].length;
 
@@ -321,7 +332,9 @@ export function layoutMessage(
       count(line, ARABIC_LETTER) === 0 &&
       count(line, LATIN_LETTER) > 0;
     if (example) {
-      const value = line.replace(/\*\*/g, "").replace(/^["\u201C\u00AB]([^"\u201C\u201D\u00AB\u00BB]*)["\u201D\u00BB]$/, "$1");
+      const value = line
+        .replace(/\*\*/g, "")
+        .replace(/^["\u201C\u00AB]([^"\u201C\u201D\u00AB\u00BB]*)["\u201D\u00BB]$/, "$1");
       paragraphs.push({ direction: "rtl", segments: [{ kind: "foreign", value, line: true }] });
       return;
     }
