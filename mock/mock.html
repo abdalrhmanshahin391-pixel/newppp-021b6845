@@ -1,0 +1,55 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:UA;src:url(../src/assets/fonts/graphik-arabic-400.woff2);font-weight:400;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:UA;src:url(../src/assets/fonts/graphik-arabic-700.woff2);font-weight:700;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:GS;src:url(../src/assets/fonts/google-sans-flex-latin.woff2);font-weight:1 1000}
+*{box-sizing:border-box}body{margin:0;font:400 16px/1.5 UA,GS,sans-serif;--ink:#121212;--muted:#5f5f67;--line:#e4e4e7;--soft:#f4f4f5;--bg:#fff;--amber:#e08a00;background:var(--bg);color:var(--ink)}
+body.dark{--ink:#f5f5f7;--muted:#a4a4ae;--line:#2a2a31;--soft:#17171d;--bg:#0c0c10;--amber:#f5b84b}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.top{height:64px;display:flex;align-items:center;padding:0 24px;background:#fff;color:#111;font-weight:700;letter-spacing:.3em;font-size:15px;border-bottom:1px solid #eee}
+.wrap{max-width:1344px;margin:0 auto;padding:30px 32px 90px}
+.tabs{display:flex;gap:26px;align-items:baseline;direction:ltr;justify-content:flex-end;font:450 44px/1.1 GS;letter-spacing:-.03em}
+.tabs span{color:#a9a9b1;font-size:44px}.dark .tabs span{color:#55555f}
+.tools{display:flex;gap:10px;margin:24px 0 10px}
+.search{flex:1;height:48px;border-radius:99px;background:var(--soft);display:flex;align-items:center;padding:0 20px;color:var(--muted)}
+.pill{height:48px;border-radius:99px;border:1px solid var(--line);padding:0 20px;font-weight:500}
+.go{height:52px;border-radius:99px;background:var(--ink);color:var(--bg);padding:0 30px;font-weight:700;font-size:17px}
+.go2{height:52px;border-radius:99px;border:1.5px solid var(--ink);padding:0 30px;font-weight:700;font-size:17px}
+.cont{display:flex;align-items:center;gap:14px;background:var(--soft);border-radius:22px;padding:14px 22px;margin-top:22px}
+.cont div{flex:1;min-width:0}.cont b{font-size:20px}.cont small{display:block;color:var(--muted);font-size:15px}
+.row{position:relative;border-bottom:1px solid var(--line)}
+.row>button{display:flex;align-items:baseline;gap:12px;width:100%;min-height:56px;padding:13px 0;text-align:start}
+.row b{font-size:18px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row small{color:var(--muted);font-size:15px;flex:1;white-space:nowrap}
+.row svg{width:16px;height:16px;color:#9a9aa3;align-self:center;flex:none}
+.ink{position:absolute;bottom:-1.5px;inset-inline:0;height:2.5px;display:flex;pointer-events:none}
+.ink i{background:var(--ink)}.ink u{background:var(--amber)}
+.in{padding:0 0 18px}
+.open>button b{font-size:32px;letter-spacing:-.02em;line-height:1.3}
+.ses{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+.ses button{min-width:46px;height:46px;border-radius:99px;border:1px solid var(--line);color:var(--muted);font:500 16px GS}
+.ses .d{color:var(--ink);border-color:var(--ink)}.ses .o{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.do{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.do p{margin:0;margin-inline-start:10px;color:var(--muted)}.q{color:var(--muted);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line)}
+.subs{margin-top:16px;padding-inline-start:28px}.subs .row>button{min-height:48px;padding:10px 0}.subs b{font-size:16.5px;font-weight:500}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 352px;gap:36px;align-items:start;margin-top:8px}
+.card{position:sticky;top:24px;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 18px 40px -24px rgb(18 18 18/.22);margin-top:20px}
+.card h2{margin:0;font-size:32px;line-height:1.25}.card .go,.card .go2{width:100%;height:56px;margin-top:10px}.card p{color:var(--muted);margin:6px 0 18px}
+.row.on b{font-weight:700}.row.on{background:var(--soft);border-radius:12px;padding-inline:14px}
+@media(max-width:700px){.wrap{padding:20px 16px}.tabs,.tabs span{font-size:31px}.tabs{gap:18px}.cont{flex-wrap:wrap}.cont div{flex:1 0 100%}.cont .go,.cont .go2,.do .go,.do .go2{flex:1}.grid{display:block}.do p{width:100%;margin:4px 0 0}}
+</style><body><div class="top"><span style="margin-inline-end:auto">UZYWA</span></div><div class="wrap" id="w"></div>
+<script>
+const q=new URLSearchParams(location.search);const v=q.get('v')||'A';if(q.get('d'))document.body.classList.add('dark');
+const N=`بيت ومدينة|شغل ومستشفى|محادثة القهوة|امتحان B1|Anatomie und Physiologie für das zweite Semester|السفر والمطار|عند الدكتور|الأكل والمطعم بكلمات أطول من المعتاد|Hören B2|أفعال مع حروف الجر|التسوّق|الطقس|Familie und Freunde|العيلة والأصحاب|الجامعة|مقابلة الشغل|Redewendungen|الجسم والصحة|الوقت والمواعيد|الرياضة|الأخبار|Kapitel 1|Kapitel 2|Kapitel 3|Kapitel 4|المواصلات|السكن والإيجار|البنك والبريد|المشاعر|الألوان|الحيوانات|الطبيعة|المطبخ|الملابس|Pflege: Übergabe und Dokumentation|القواعد|الصفات|الأرقام|الأسئلة|كلمات من الكتب`.split('|');
+const n=i=>[72,10,6,21,133,48,84,104,31,62,45,50,28,39,120,33,19,77,26,18,55,40,42,38,44,36,29,25,31,12,23,27,46,35,97,60,52,20,24,210][i];
+const p=i=>[.57,.6,1,0,.12,.33,0,.05,1,.4,.1,0,.9,.02,.2,0,0,.64,.5,0,0,1,1,.7,.08,0,0,.3,0,0,0,.15,0,0,.04,0,.2,1,0,.01][i];
+const am=i=>i%5==0?.05:0;const ch='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
+const ink=i=>`<span class="ink"><i style="width:${p(i)*100-am(i)*100}%"></i><u style="width:${am(i)*100}%"></u></span>`;
+const ses='<div class="ses"><button class="d">1</button><button class="o">2</button><button>3</button></div>';
+const subs='<div class="subs">'+['بالبيت|37|.9','بالمدينة|35|.25'].map(s=>{const[a,b,c]=s.split('|');return `<div class="row"><button><b>${a}</b><small>${b} كرت</small></button><span class="ink"><i style="width:${c*100}%"></i></span></div>`}).join('')+'</div>';
+const row=(x,i)=>{const o=v=='A'&&q.get('o')==i;return `<div class="row ${o?'open':''} ${v=='B'&&i==0?'on':''}"><button><b dir="auto">${x}</b><small>${n(i)} كرت</small>${v=='A'?ch:''}</button>${o?`<div class="in">${ses}<div class="do"><button class="go">احكي</button><button class="go2">اسمع</button><p>ضايل 19 من 30</p></div>${subs}</div>`:''}${ink(i)}</div>`};
+const tabs='<div class="tabs"><span>Flashcards</span>Shadowing</div>';const tools='<div class="tools"><div class="search">دوّر على مادة أو قسم</div><button class="pill">أكثر من مادة</button></div>';
+const list=N.map(row).join('');
+w.innerHTML=v=='A'?tabs+`<div class="cont"><div><b>بيت ومدينة</b><small>الجلسة 2 من 3، ضايل 19 من 30</small></div><button class="go">احكي</button><button class="go2">اسمع</button></div>`+tools+list
+:tabs+`<div class="grid"><div>${tools}${list}</div><aside class="card"><h2>بيت ومدينة</h2><p>الجلسة 2 من 3، ضايل 19 من 30</p>${ses}<button class="go">احكي</button><button class="go2">اسمع</button></aside></div>`;
+</script>
