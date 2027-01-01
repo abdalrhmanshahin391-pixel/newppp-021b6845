@@ -26,7 +26,7 @@ export const REFUND_DAYS = 14;
 export const LEGAL_UPDATED = "24 December 2026";
 /** The Terms alone: the free account (Dec 28 2026). */
 export const TERMS_UPDATED = "28 December 2026";
-export const PRIVACY_UPDATED = "24 December 2026";
+export const PRIVACY_UPDATED = "1 January 2027";
 
 const RESELLER =
   "Our order process is conducted by our online reseller Dodo Payments. Dodo Payments is the Merchant of Record for all our orders. Dodo Payments handles billing, payment, tax and receipts, and processes refunds.";
@@ -209,6 +209,7 @@ If you choose "Continue with Google", Google shares with us only your name, your
 We share personal data only with service providers that help us run ${SITE_NAME}, under contracts that require them to protect it:
 - our database, authentication and file storage provider;
 - our website hosting and network security provider;
+- Cloudflare, whose Turnstile check tells people from robots when you sign in, create an account or ask for a password link. It reads technical signals such as your IP address and browser details, and Cloudflare handles them under its own Turnstile Privacy Addendum;
 - the AI providers that power calls, Emith and the book tools;
 - our email and push-notification providers;
 - Dodo Payments, for payments, invoices, tax and refunds.

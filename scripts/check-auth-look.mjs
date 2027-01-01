@@ -5,6 +5,9 @@
 // opened without its link, Google blocked), in English and Arabic, and saves screenshots at 390,
 // 834, 1194 and 1280 to output/auth-preview. It fails on page errors, sideways scrolling, remote
 // requests, a missing Emith, a light page, or a flow that does not end where it should.
+// The robot check (Cloudflare Turnstile) is walked with a stand-in script that passes, asks for a
+// tap, fails or does not load. ROBOT=real walks it with Cloudflare's own script and its published
+// test keys instead (needs the network).
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-auth-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -39,18 +42,31 @@ const FIXTURES = {
   "auth.functions": `export async function checkIdentityAvailability({data}){await new Promise(r=>setTimeout(r,150));return {username:data.username==='taken',phone:false}}`,
   "google-sign-in": `export async function startGoogleSignIn(){await new Promise(r=>setTimeout(r,150));return {status:'failed',problem:'popup'}}
 export function takeGoogleProblem(){return null}`,
+  // A page sets its own key before it loads; Uzywa's real key never runs in this check.
+  "robot-check-key": "export const ROBOT_CHECK_SITE_KEY=window.qaRobotKey??'';",
+  // With window.qaGuard the account service turns away a missing or used token, as Supabase does.
   "legacy-client": `
+const used=new Set();
+window.qaTokens=[];
+const guard=(call,options)=>{
+  const token=options?.captchaToken;
+  window.qaTokens.push([call,token??null]);
+  if(!window.qaGuard)return null;
+  const again=used.has(token)&&!String(token).includes('DUMMY');
+  used.add(token);
+  return token&&!again?null:{code:'captcha_failed',message:'captcha protection: request disallowed ('+(token?'timeout-or-duplicate':'no captcha_token found')+')'};
+};
 const wait=(ms=250)=>new Promise(r=>setTimeout(r,ms));
 const q=()=>{const c={select:()=>c,eq:()=>c,maybeSingle:async()=>({data:null,error:null})};return c};
 export const supabase={
   from:()=>q(),
   auth:{
-    async signInWithPassword({password}){await wait();return password==='right-password'?{data:{},error:null}:{data:{},error:{message:'Invalid login credentials'}}},
+    async signInWithPassword({password,options}){await wait();const no=guard('signin',options);if(no)return {data:{},error:no};return password==='right-password'?{data:{},error:null}:{data:{},error:{message:'Invalid login credentials'}}},
     async getSession(){return {data:{session:window.qaSession??null}}},
     async getUser(){return {data:{user:null}}},
-    async signUp(){await wait();return {data:{},error:null}},
-    async resend(){await wait();return {error:null}},
-    async resetPasswordForEmail(){await wait();return {error:null}},
+    async signUp({options}){await wait();return {data:{},error:guard('signup',options)}},
+    async resend({options}){await wait();return {error:guard('resend',options)}},
+    async resetPasswordForEmail(email,options){await wait();return {error:guard('reset',options)}},
     async updateUser(){await wait();return {error:null}},
     async signOut(){return {error:null}},
     onAuthStateChange(){return {data:{subscription:{unsubscribe(){}}}}},
@@ -75,7 +91,7 @@ const bundle = await build({
         b.onResolve(
           {
             filter:
-              /(^@tanstack\/react-start$|^react-i18next$|[\\/]useAuth$|[\\/]auth\.functions$|[\\/]google-sign-in$|[\\/]legacy-client$)/,
+              /(^@tanstack\/react-start$|^react-i18next$|[\\/]useAuth$|[\\/]auth\.functions$|[\\/]google-sign-in$|[\\/]robot-check-key$|[\\/]legacy-client$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
@@ -168,12 +184,44 @@ const SIZES = [
   [1280, 800],
 ];
 
-async function open(width, height) {
+// Turnstile's own address, answered here: the key says how the check goes.
+const CLOUDFLARE = "https://challenges.cloudflare.com/";
+const STAND_IN = `(()=>{let made=0;const widgets=new Map();
+const go=w=>{clearTimeout(w.timer);w.box.replaceChildren();w.timer=setTimeout(()=>{
+  const pass=()=>w.o.callback('token-'+(++made));
+  if(w.o.sitekey==='tap'){w.o['before-interactive-callback']();const b=document.createElement('button');
+    b.type='button';b.className='qa-tap';b.textContent='Verify you are human';
+    b.style.cssText='height:65px;width:'+(w.o.size==='compact'?'150px':'100%');
+    b.onclick=()=>{b.remove();w.o['after-interactive-callback']();pass()};w.box.append(b)}
+  else if(w.o.sitekey==='fail')w.o['error-callback']('300030');
+  else pass();},60)};
+window.turnstile={render(box,o){const id='w'+widgets.size;const w={box,o};widgets.set(id,w);go(w);return id},
+  reset(id){go(widgets.get(id))},remove(id){clearTimeout(widgets.get(id).timer);widgets.get(id).box.replaceChildren()}}})()`;
+
+/** `robot`: the check's key; `guard`: the account service insists on it; `load`: the script loads. */
+async function open(width, height, { robot, guard = false, load = true } = {}) {
   const page = await browser.newPage({ viewport: { width, height } });
+  page.load = load;
+  if (robot) {
+    await page.addInitScript(
+      ([key, on]) => {
+        window.qaRobotKey = key;
+        window.qaGuard = on;
+      },
+      [robot, guard],
+    );
+    if (process.env.ROBOT !== "real")
+      await page.route(CLOUDFLARE + "**", (route) =>
+        page.load
+          ? route.fulfill({ contentType: "text/javascript", body: STAND_IN })
+          : route.abort(),
+      );
+  }
   const errors = [],
     remote = [];
   page.on("pageerror", (error) => errors.push(error.message));
   page.on("request", (r) => {
+    if (robot && /^(blob:)?https:\/\/challenges\.cloudflare\.com\//.test(r.url())) return;
     if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
   });
   page.done = () => {
@@ -232,7 +280,210 @@ async function looks(page, label) {
   assert.equal(facts.text, "rgb(245, 245, 247)", `${label}: white headline`);
 }
 
+/** Types an email and a password on the sign-in page and presses the button. */
+async function signIn(page, password) {
+  await page.locator("input[type=email]").fill("learner@example.com");
+  await page.locator("input[autocomplete=current-password]").fill(password);
+  await page.locator("form button[type=submit]").click();
+}
+const tokens = (page) => page.evaluate(() => window.qaTokens);
+const sideways = (page) =>
+  page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+const NOT_CHECKED = /couldn't check that you're not a robot|ما قدرنا نتأكد إنك مش روبوت/;
+
+/** Walks the three sign-up steps to the last one, ready to create the account. */
+async function toLastStep(page) {
+  const at = (n) =>
+    page.waitForFunction(
+      (want) => document.querySelector(".ua-progress")?.getAttribute("aria-valuenow") === want,
+      n,
+    );
+  await page.locator("input[autocomplete=name]").fill("Shady Test");
+  await page.locator("input[autocomplete=username]").fill("shady_t");
+  await page.locator("form button[type=submit]").click();
+  await at("2");
+  await page.locator("input[type=email]").fill("learner@example.com");
+  await page.locator("input[type=tel]").fill("0791234567");
+  await page.locator("form button[type=submit]").click();
+  await at("3");
+  await page.locator("input[autocomplete=new-password]").fill("long-enough-1");
+  await page.locator(".ua-check").check();
+}
+
+/** The robot check with the stand-in: every form, and every way the check can go. */
+async function robotStandIn() {
+  // Passing: nothing shows, the form keeps its exact shape, and every try has its own token.
+  let page = await open(390, 844);
+  await page.goto(`${origin}/login`);
+  await settle(page);
+  const before = await page.locator("form button[type=submit]").boundingBox();
+  await page.done();
+  page = await open(390, 844, { robot: "pass", guard: true });
+  await page.goto(`${origin}/login`);
+  await settle(page);
+  assert.deepEqual(
+    await page.locator("form button[type=submit]").boundingBox(),
+    before,
+    "a passing check does not move the form",
+  );
+  await signIn(page, "nope");
+  await page.locator(".ua-alert", { hasText: "don't match" }).waitFor();
+  await signIn(page, "nope");
+  await page.waitForFunction(() => window.qaTokens.length === 2);
+  await page.locator(".ua-alert", { hasText: "don't match" }).waitFor();
+  const tries = (await tokens(page)).map(([, token]) => token);
+  assert.ok(tries.every(Boolean), "every try carries a token");
+  assert.equal(new Set(tries).size, 2, "a wrong password gets a fresh token");
+  await signIn(page, "right-password");
+  await page.waitForURL("**/learn");
+
+  // Sign-up, sending its email again twice, and the reset link.
+  await page.goto(`${origin}/register`);
+  await settle(page);
+  await toLastStep(page);
+  await page.locator("form button[type=submit]").click();
+  await page.locator(".ua-sent").waitFor();
+  for (const n of [2, 3]) {
+    await page.locator(".ua-sent .ua-btn--ghost").click();
+    await page.waitForFunction((want) => window.qaTokens.length === want, n);
+    await page.locator(".ua-sent .ua-btn--ghost:not([disabled])").waitFor();
+  }
+  assert.equal(await page.locator(".ua-alert").count(), 0);
+  const sent = await tokens(page);
+  assert.deepEqual(
+    sent.map(([call]) => call),
+    ["signup", "resend", "resend"],
+  );
+  assert.equal(new Set(sent.map(([, token]) => token)).size, 3, "one token each");
+  await page.goto(`${origin}/forgot-password`);
+  await settle(page);
+  await page.locator("input[type=email]").fill("learner@example.com");
+  await page.locator("form button[type=submit]").click();
+  await page.locator(".ua-sent").waitFor();
+  assert.ok((await tokens(page))[0][1], "the reset link asks with a token");
+  await page.done();
+
+  // Asking for a tap: pressing the button first waits for it, then carries on by itself.
+  for (const width of [320, 390]) {
+    page = await open(width, 844, { robot: "tap", guard: true });
+    await page.goto(`${origin}/login`);
+    await settle(page);
+    await page.locator(".robot-check-ask").waitFor();
+    assert.equal(await sideways(page), false, `${width}: the box fits`);
+    await signIn(page, "right-password");
+    await page.waitForTimeout(600);
+    assert.deepEqual(await tokens(page), [], "nothing is sent before the tap");
+    await page.locator(".qa-tap").click();
+    await page.waitForURL("**/learn");
+    await page.done();
+  }
+
+  // The script is blocked. The form says so, and the same button works once it is not.
+  for (const lang of ["en", "ar"]) {
+    page = await open(390, 844, { robot: "pass", guard: true, load: false });
+    await page.goto(`${origin}/login?lang=${lang}`);
+    await settle(page);
+    await signIn(page, "right-password");
+    await page.locator(".ua-alert", { hasText: NOT_CHECKED }).waitFor();
+    await shot(page, `${lang}-robot-blocked`);
+    page.load = true;
+    await page.locator("form button[type=submit]").click();
+    await page.waitForURL("**/learn");
+    await page.done();
+  }
+  page = await open(390, 844, { robot: "fail", guard: true });
+  await page.goto(`${origin}/register`);
+  await settle(page);
+  await toLastStep(page);
+  await page.locator("form button[type=submit]").click();
+  await page.locator(".ua-alert", { hasText: NOT_CHECKED }).waitFor();
+  await page.goto(`${origin}/forgot-password`);
+  await settle(page);
+  await page.locator("input[type=email]").fill("learner@example.com");
+  await page.locator("form button[type=submit]").click();
+  await page.locator(".ua-alert", { hasText: NOT_CHECKED }).waitFor();
+  await page.done();
+
+  // While the account service does not insist, nobody is locked out by a check that cannot run.
+  page = await open(390, 844, { robot: "pass", load: false });
+  await page.goto(`${origin}/login`);
+  await settle(page);
+  await signIn(page, "right-password");
+  await page.waitForURL("**/learn");
+  await page.done();
+}
+
+/** The same with Cloudflare's own script and published test keys: pass, fail, and ask for a tap. */
+async function robotReal() {
+  let page = await open(390, 844, { robot: "1x00000000000000000000AA", guard: true });
+  await page.goto(`${origin}/login`);
+  await settle(page);
+  await signIn(page, "nope");
+  await page.locator(".ua-alert", { hasText: "don't match" }).waitFor({ timeout: 30_000 });
+  assert.match((await tokens(page))[0][1], /DUMMY/);
+  await shot(page, "real-pass-wrong-password");
+  await signIn(page, "right-password");
+  await page.waitForURL("**/learn");
+  await page.done();
+
+  page = await open(390, 844, { robot: "2x00000000000000000000AB", guard: true });
+  await page.goto(`${origin}/login`);
+  await settle(page);
+  await signIn(page, "right-password");
+  await page.locator(".ua-alert", { hasText: NOT_CHECKED }).waitFor({ timeout: 30_000 });
+  await page.waitForTimeout(500);
+  await shot(page, "real-fail");
+  await page.done();
+
+  for (const [width, height] of [[320, 700], ...SIZES]) {
+    page = await open(width, height, { robot: "3x00000000000000000000FF", guard: true });
+    await page.goto(`${origin}/login`);
+    await settle(page);
+    await page.locator(".robot-check-ask").waitFor({ timeout: 30_000 });
+    await page.waitForTimeout(1500);
+    assert.equal(await sideways(page), false, `${width}: Cloudflare's box fits`);
+    await page.locator(".robot-check").scrollIntoViewIfNeeded();
+    await shot(page, `real-tap-${width}x${height}-login`);
+    await signIn(page, "right-password");
+    await page.waitForTimeout(800);
+    assert.deepEqual(await tokens(page), [], "nothing is sent before the tap");
+    // Cloudflare's box is closed to scripts, so the tap is a tap: on the square at its start.
+    const box = await page.locator(".robot-check > div").last().boundingBox();
+    assert.ok(box.height > 60, `${width}: Cloudflare's box is on the page`);
+    await page.mouse.click(box.x + 30, box.y + (box.height > 100 ? 40 : box.height / 2));
+    await page.waitForURL("**/learn", { timeout: 30_000 });
+    await page.done();
+  }
+  page = await open(390, 844, { robot: "3x00000000000000000000FF", guard: true });
+  await page.goto(`${origin}/register`);
+  await settle(page);
+  await toLastStep(page);
+  await page.locator(".robot-check-ask").waitFor({ timeout: 30_000 });
+  await page.waitForTimeout(1500);
+  await shot(page, "real-tap-390x844-register");
+  await page.goto(`${origin}/login?lang=ar`);
+  await settle(page);
+  await page.locator(".robot-check-ask").waitFor({ timeout: 30_000 });
+  await page.waitForTimeout(1500);
+  await shot(page, "real-tap-390x844-login-ar");
+  await page.done();
+}
+
 try {
+  if (process.env.ROBOT === "real") {
+    await robotReal();
+    console.log(`Cloudflare's own robot check walked in ${engine}.`);
+  } else {
+    await robotStandIn();
+    await everyPage();
+    console.log(`Sign-in pages checked in ${engine}; screenshots in output/auth-preview.`);
+  }
+} finally {
+  await browser.close();
+  server.close();
+}
+
+async function everyPage() {
   // 1. Every page at every size, in both languages.
   for (const lang of ["ar", "en"])
     for (const [width, height] of SIZES) {
@@ -382,8 +633,4 @@ try {
 
     await page.done();
   }
-  console.log(`Sign-in pages checked in ${engine}; screenshots in output/auth-preview.`);
-} finally {
-  await browser.close();
-  server.close();
 }

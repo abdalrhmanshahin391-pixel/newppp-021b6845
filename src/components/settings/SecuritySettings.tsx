@@ -1,7 +1,9 @@
 import { useRef, useState, type FormEvent } from "react";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
+import { RobotCheck, type RobotCheckHandle } from "@/components/auth/RobotCheck";
 import { supabase } from "@/integrations/supabase/legacy-client";
+import { isRobotCheckError } from "@/lib/robot-check";
 import { settingsText as t, type SettingsLang } from "@/lib/settings";
 import { SettingsNotice, SettingsRow } from "./SettingsControls";
 
@@ -73,6 +75,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
   const [message, setMessage] = useState<{ kind: "error" | "success"; text: string } | null>(null);
   const [reset, setReset] = useState<{ kind: "error" | "success"; text: string } | null>(null);
   const [sendingReset, setSendingReset] = useState(false);
+  const robot = useRef<RobotCheckHandle>(null);
   // Signed in already: send the reset link to this account's own address right here. The
   // stand-alone reset page is for signed-out visitors and sends signed-in ones back to the app.
   async function sendResetLink() {
@@ -92,9 +95,12 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
     }
     setSendingReset(true);
     try {
-      const { error } = await supabase.auth.resetPasswordForEmail(email, {
-        redirectTo: `${window.location.origin}/reset-password`,
-      });
+      const { error } = await robot.current!.run((captchaToken) =>
+        supabase.auth.resetPasswordForEmail(email, {
+          redirectTo: `${window.location.origin}/reset-password`,
+          captchaToken,
+        }),
+      );
       if (error) throw error;
       setReset({
         kind: "success",
@@ -108,17 +114,23 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
       const detail = (error as { message?: string } | null)?.message?.toLowerCase() ?? "";
       setReset({
         kind: "error",
-        text: /rate|seconds|too many/.test(detail)
+        text: isRobotCheckError(error as { code?: string; message?: string } | null)
           ? t(
               lang,
-              "A reset link was sent a moment ago. Please wait a minute before asking for another.",
-              "انبعت رابط قبل شوي. استنى دقيقة قبل ما تطلب رابط ثاني.",
+              "We couldn’t check that you’re not a robot. Turn off any ad blocker or VPN, then try again.",
+              "ما قدرنا نتأكد إنك مش روبوت. وقّف مانع الإعلانات أو الـ VPN، وجرّب مرة ثانية.",
             )
-          : t(
-              lang,
-              "We couldn’t send the reset link. Please try again.",
-              "ما قدرنا نبعت رابط إعادة التعيين. جرّب مرة ثانية.",
-            ),
+          : /rate|seconds|too many/.test(detail)
+            ? t(
+                lang,
+                "A reset link was sent a moment ago. Please wait a minute before asking for another.",
+                "انبعت رابط قبل شوي. استنى دقيقة قبل ما تطلب رابط ثاني.",
+              )
+            : t(
+                lang,
+                "We couldn’t send the reset link. Please try again.",
+                "ما قدرنا نبعت رابط إعادة التعيين. جرّب مرة ثانية.",
+              ),
       });
     } finally {
       setSendingReset(false);
@@ -134,6 +146,20 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
     >
       {sendingReset ? t(lang, "Sending…", "جاري الإرسال…") : label}
     </button>
+  );
+  const robotCheck = (
+    <RobotCheck
+      ref={robot}
+      action="settings-reset"
+      ask={t(
+        lang,
+        "Tap the box to show you’re not a robot.",
+        "اضغط على المربع لنتأكد إنك مش روبوت.",
+      )}
+      language={lang}
+      theme="light"
+      lazy
+    />
   );
   const resetNotice = reset && (
     <SettingsNotice id="settings-reset-message" kind={reset.kind}>
@@ -241,6 +267,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
           "settings-button settings-button-secondary",
           t(lang, "Email me a password link", "ابعتلي رابط كلمة المرور"),
         )}
+        {robotCheck}
         {resetNotice}
       </SettingsRow>
     );
@@ -308,6 +335,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
           {message.text}
         </SettingsNotice>
       )}
+      {robotCheck}
       {resetNotice}
       <div className="settings-actions">
         {resetButton("settings-text-link", t(lang, "Forgot your password?", "نسيت كلمة المرور؟"))}
