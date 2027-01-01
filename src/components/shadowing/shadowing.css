@@ -400,6 +400,12 @@
   background: #1f1a10;
   color: #ffdf9f;
 }
+/* Something to know, not something wrong. */
+.sh .sh-note[data-calm] {
+  border-color: var(--sh-line);
+  background: none;
+  color: var(--sh-muted);
+}
 .sh-empty {
   max-width: 460px;
   margin: 0 auto;
@@ -1146,6 +1152,22 @@ html.sh-open body {
   line-height: 1.22;
   overflow-wrap: anywhere;
   text-wrap: balance;
+}
+/* Japanese breaks between its phrases and Korean between its words, in letters of their own. */
+.sh [lang="ja"] {
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif;
+  letter-spacing: 0;
+  line-break: strict;
+  word-break: keep-all;
+}
+.sh [lang="ko"] {
+  font-family:
+    "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  letter-spacing: 0;
+  word-break: keep-all;
+}
+.sh .sh-line:is([lang="ja"], [lang="ko"]) {
+  line-height: 1.35;
 }
 .sh .sh-line[data-long] {
   font-size: clamp(23px, 4vw, 34px);

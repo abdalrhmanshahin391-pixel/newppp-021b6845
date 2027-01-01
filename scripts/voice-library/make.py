@@ -1,6 +1,7 @@
-"""Records the shadowing page's voice: German by Thorsten, English by Heart, both free and open.
+"""Records the shadowing page's voice: German by Thorsten, English by Heart, French by Siwis, Spanish by
+Dora, all free and open.
 
-    python make.py voice-texts.json <part> <parts> <output folder>
+    python make.py voice-texts.json <part> <parts> <output folder> [de,en,fr,es]
 
 Each text becomes one small MP3 whose tag holds when every word starts and ends, and each part is
 written as one pack, {"de/<key>": "<mp3 in base64>"}, which the admin page copies to the site.
@@ -30,9 +31,10 @@ RATE = 24000
 FIXES = {"vɛɡlˈeːɡən": "vˈɛklˌeːɡən", "kɾˈankən": "kɾˈaŋkən"}
 
 texts_file, part, parts, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), pathlib.Path(sys.argv[4])
+langs = (sys.argv[5] if len(sys.argv) > 5 else "de,en").split(",")
 out.mkdir(parents=True, exist_ok=True)
 texts = json.loads(pathlib.Path(texts_file).read_text(encoding="utf-8"))
-todo = [(lang, key, text) for lang in ("de", "en") for key, text in texts[lang]][part::parts]
+todo = [(lang, key, text) for lang in langs for key, text in texts[lang]][part::parts]
 
 
 def spoken(text):
@@ -79,6 +81,23 @@ def english():
     return say
 
 
+def romance(dictionary, voice):
+    """French and Spanish: the same model as English, in a voice and with the sounds of their own."""
+    model = KModel(repo_id=BASE).eval()
+    style = torch.load(hf_hub_download(BASE, f"voices/{voice}.pt"), map_location="cpu", weights_only=True)
+    g2p = EspeakG2P(language=dictionary)
+
+    def say(text):
+        # French sets its marks apart ("Et toi ?"): the space would be read as a word of its own.
+        phonemes = g2p(re.sub(r"\s+([?!;:,.])", r"\1", spoken(text)))[0]
+        with torch.no_grad():
+            made = model(phonemes, style[len(phonemes) - 1], 1.0, return_output=True)
+        known = [p for p in phonemes if p in model.vocab]
+        return made.audio.numpy(), known, made.pred_dur, sorted({p for p in phonemes if p not in model.vocab})
+
+    return say
+
+
 def pack(text, audio, phonemes, frames):
     """Even loudness, a short lead, and the time of every word when the counts agree."""
     frame = int(RATE * 0.02)
@@ -109,8 +128,18 @@ def pack(text, audio, phonemes, frames):
 
 
 same = lambda t: re.sub(r"[^\w]+", "", t.lower().replace("ß", "ss"))
-say = {"de": german(), "en": english()}
+VOICES = {
+    "de": german,
+    "en": english,
+    "fr": lambda: romance("fr-fr", "ff_siwis"),
+    "es": lambda: romance("es", "ef_dora"),
+}
+say = {lang: VOICES[lang]() for lang in langs}
 ears = WhisperModel("small", device="cpu", compute_type="int8")
+# The listener's own way of reading files does not fit every version of its library: it gets the sound.
+pcm = lambda file: np.frombuffer(
+    subprocess.run(["ffmpeg", "-v", "error", "-i", file, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32
+)
 made, doubts, seconds, timed = {}, [], 0.0, 0
 for n, (lang, key, text) in enumerate(todo):
     try:
@@ -126,7 +155,7 @@ for n, (lang, key, text) in enumerate(todo):
     if unknown:
         note["unknown"] = unknown
     if len(text.split()) >= 3:
-        heard = " ".join(s.text for s in ears.transcribe("clip.mp3", language=lang, beam_size=1, vad_filter=False)[0])
+        heard = " ".join(s.text for s in ears.transcribe(pcm("clip.mp3"), language=lang, beam_size=1, vad_filter=False)[0])
         if same(heard) != same(text):
             note["heard"] = heard.strip()
     if note:

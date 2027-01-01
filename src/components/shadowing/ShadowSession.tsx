@@ -9,16 +9,21 @@ import {
 } from "@/components/repeat/repeat-voice";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText, SLOW, type SaidBy } from "@/lib/voice/free-voice";
-import { watchDownload } from "@/lib/voice/maker";
+import { voiceTrouble, watchDownload } from "@/lib/voice/maker";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { judge, type Judged, type JudgedWord } from "@/lib/shadowing/judge";
 import type { Outcome } from "@/lib/shadowing/progress";
-import { soundName, soundTip } from "@/lib/shadowing/tips";
+import { hasName, soundName, soundTip } from "@/lib/shadowing/tips";
+import { shownWords, spokenLength } from "@/lib/shadowing/words";
+import { CardWords, plainText } from "./CardText";
 
 type Lang = "en" | "ar";
 type Phase = "loading" | "speaking" | "listening" | "judged" | "paused" | "right";
-/** "mute": the voice would not sound, and the browser wants a tap before it does. */
-type Problem = null | "denied" | "off" | "failed" | "mute";
+/**
+ * "mute": the voice would not sound, and the browser wants a tap before it does. "no-voice": nothing
+ * on this device can say the card. "language": the device cannot hear the language.
+ */
+type Problem = null | "denied" | "off" | "failed" | "mute" | "no-voice" | "language";
 
 /** How one card of the session went: its result, and the sound that gave trouble. */
 export type ShadowResult = { item: ShadowItem; outcome: Outcome; sound: string | null };
@@ -48,6 +53,31 @@ export function useStage() {
       restAudio();
     };
   }, []);
+}
+
+type Say = (en: string, ar: string) => string;
+/** The voice's one download, while a card waits for it. */
+export const bringing = (share: number, t: Say) =>
+  t(
+    `Only the first time: bringing the voice to your device, ${Math.round(share * 100)}%`,
+    `أول مرة بس: عم ننزّل الصوت على جهازك، ${Math.round(share * 100)}%`,
+  );
+/** Why a card cannot be heard here, and what the learner can do about it. */
+export function noVoice(lang: ShadowItem["lang"], t: Say): string {
+  if (lang === "ja" || lang === "ko")
+    return t(
+      "Nobody recorded this text, and your device has no voice for this language. You can add one in its settings.",
+      "هالنص مش مسجّل، وجهازك ما فيه صوت لهاللغة. بتقدر تضيفه من إعدادات الجهاز.",
+    );
+  return voiceTrouble() === "line"
+    ? t(
+        "Nobody recorded this text. Our voice can say it, but it is a big file: open this page once on Wi-Fi.",
+        "هالنص مش مسجّل. صوتنا بيقدر يحكيه، بس ملفه كبير: افتح الصفحة مرة على واي فاي.",
+      )
+    : t(
+        "Nobody recorded this text, and we could not get our voice ready on your device.",
+        "هالنص مش مسجّل، وما قدرنا نجهّز صوتنا على جهازك.",
+      );
 }
 
 /** The word a hint can talk about: the first one that came out close. */
@@ -204,11 +234,11 @@ export function ShadowSession({
       };
       current.hearing = listen({
         lang: speech,
-        maxMs: 3000 + text.split(" ").length * 800,
+        maxMs: 3000 + spokenLength(text) * 800,
         onHeard: (words) => {
           if (settled || !live()) return;
           if (words !== heard && hearingMode() === "live") {
-            const all = words.split(/\s+/).length >= text.split(/\s+/).length;
+            const all = spokenLength(words) >= spokenLength(text);
             silence(all ? ALL_SAID_MS : AFTER_WORD_MS);
           }
           heard = words;
@@ -250,8 +280,8 @@ export function ShadowSession({
       }).then((how) => {
         if (run.current !== current || current.abort.signal.aborted) return;
         // Nothing was heard, so there is nothing to say back yet.
-        if (how === "blocked") {
-          setProblem("mute");
+        if (how === "blocked" || how === "no-voice") {
+          setProblem(how === "blocked" ? "mute" : "no-voice");
           setPhase("paused");
         } else hear(at);
       });
@@ -295,7 +325,7 @@ export function ShadowSession({
 
   const { item, again } = turns[index];
   const speech = item.lang;
-  const shown = useMemo(() => item.text.split(/\s+/).filter(Boolean), [item.text]);
+  const shown = useMemo(() => shownWords(item.text), [item.text]);
   const total = items.length;
   const verdict = phase === "judged" ? judged?.verdict : null;
   const close = verdict === "close" || verdict === "missing" ? closeWord(judged) : null;
@@ -331,10 +361,14 @@ export function ShadowSession({
             : phase === "paused"
               ? problem === "mute"
                 ? t("Tap ▶ to hear it", "اضغط ▶ عشان تسمعها")
-                : t("Paused", "متوقف")
+                : problem === "no-voice"
+                  ? t("No voice for this card here", "ما في صوت لهالكرت هون")
+                  : t("Paused", "متوقف")
               : problem === "denied" || problem === "off"
                 ? t("The microphone is off", "المايك مسكّر")
-                : verdict === "close"
+                : problem === "language"
+                  ? t("This device can't hear this language", "هالجهاز ما بيسمع هاللغة")
+                  : verdict === "close"
                   ? t("Very close", "قريب كثير")
                   : verdict === "silent" || problem === "failed"
                     ? t("I didn't hear you well", "ما سمعتك منيح")
@@ -376,7 +410,7 @@ export function ShadowSession({
           {past && (
             <>
               {past.right && <Check strokeWidth={3} aria-hidden="true" />}
-              <span lang={past.item.lang}>{past.item.text}</span>
+              <span lang={past.item.lang}>{plainText(past.item.text)}</span>
             </>
           )}
         </p>
@@ -397,7 +431,7 @@ export function ShadowSession({
                 <span>
                   {t("Your word", "كلمتك")}{" "}
                   <bdi dir="ltr" lang={speech}>
-                    {item.word}
+                    {plainText(item.word)}
                   </bdi>
                 </span>
               )}
@@ -406,16 +440,14 @@ export function ShadowSession({
               className="sh-line"
               dir="ltr"
               lang={speech}
-              aria-label={item.text}
+              aria-label={plainText(item.text)}
               data-long={item.text.length > 48 || undefined}
             >
-              {shown.map((word, n) => (
-                <span key={n} data-look={lookOf(n) || undefined}>
-                  {word}
-                  {n < shown.length - 1 ? " " : ""}
-                </span>
-              ))}
+              <CardWords text={item.text} look={lookOf} />
             </p>
+            {phase === "paused" && problem === "no-voice" && (
+              <p className="sh-aside">{noVoice(speech, t)}</p>
+            )}
             {item.meaning &&
               (showMeaning || phase === "right" ? (
                 <p className="sh-meaning">{item.meaning}</p>
@@ -440,6 +472,13 @@ export function ShadowSession({
                       "فعّل الإملاء (Dictation) من إعدادات الجهاز: عام، وبعدها لوحة المفاتيح، وبعدين اضغط ▶.",
                     )}
                   </p>
+                ) : problem === "language" ? (
+                  <p>
+                    {t(
+                      "You can still listen to your cards: go back and choose Listen.",
+                      "بتقدر تسمع كروتك: ارجع واختار «اسمع».",
+                    )}
+                  </p>
                 ) : verdict === "silent" || problem ? (
                   <p>
                     {t(
@@ -458,7 +497,7 @@ export function ShadowSession({
                     {tip && close.sound && (
                       <p>
                         <b>
-                          {close.sound === "length" || close.sound === "article" ? (
+                          {hasName(close.sound) ? (
                             t(soundName(close.sound).en, soundName(close.sound).ar)
                           ) : (
                             <>
@@ -505,7 +544,10 @@ export function ShadowSession({
               </div>
             )}
           </div>
-          {saidBy === "browser" && (
+          {phase === "loading" && download !== null && download < 1 && (
+            <p className="sh-aside">{bringing(download, t)}</p>
+          )}
+          {saidBy === "browser" && phase !== "loading" && (
             <p className="sh-aside">
               {download !== null
                 ? t(

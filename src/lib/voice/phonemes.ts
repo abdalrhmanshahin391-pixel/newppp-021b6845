@@ -3,7 +3,10 @@
 // recorded one. Pure: the pronunciation dictionary itself runs in maker.worker.ts.
 import type { WordTimes } from "../shadowing/clip.ts";
 
-export type VoiceLang = "de" | "en" | "hy";
+/** The languages that a learner's own device can say in the site's voice. */
+export type VoiceLang = "de" | "en" | "hy" | "fr" | "es";
+export const isVoiceLang = (lang: string): lang is VoiceLang =>
+  ["de", "en", "hy", "fr", "es"].includes(lang);
 
 /** Says one stretch of text without punctuation: sounds joined by "_", words by spaces. */
 export type Dictionary = (text: string, lang: VoiceLang) => string;
@@ -56,7 +59,7 @@ function sound(unit: string, lang: VoiceLang): string {
   const bare = unit.slice(stress.length);
   if (lang === "hy") return stress + (ARMENIAN[bare] ?? JOINED[bare] ?? bare);
   if (JOINED[bare]) return stress + JOINED[bare];
-  if (lang === "de") return unit;
+  if (lang !== "en") return unit;
   return stress + (ENGLISH[bare] ?? bare.replace(/ː|\u0303|\u0329|ʲ/g, ""));
 }
 

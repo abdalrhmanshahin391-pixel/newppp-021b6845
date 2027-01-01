@@ -3,7 +3,7 @@
 // and what the model knows) and /api/voice (the voice model, about 115 MB, kept on the device after
 // the first time; a download that broke off goes on where it stopped). Nothing the learner wrote leaves the device.
 import type { MakerReply, MakerRequest } from "./maker-messages.ts";
-import { modelUrl, PIECE } from "./voice-files.ts";
+import { modelOf, modelUrl, PIECE, type Model } from "./voice-files.ts";
 import {
   fromPause,
   leadFor,
@@ -56,8 +56,10 @@ const reply = (message: MakerReply, move: Transferable[] = []) =>
 const load = <T>(address: string) => import(/* @vite-ignore */ address) as Promise<T>;
 
 let runtime: Promise<Runtime> | null = null;
-const dictionaries = new Map<"hy" | "others", Promise<Dictionary>>();
+const dictionaries = new Map<VoiceLang | "others", Promise<Dictionary>>();
 const voices = new Map<VoiceLang, Promise<Voice>>();
+/** One opened model for every voice that speaks with it: it is by far the biggest thing in memory. */
+const sessions = new Map<Model, Promise<Session>>();
 
 function theRuntime(): Promise<Runtime> {
   runtime ??= load<Runtime>(`${ENGINE}/ort.wasm.min.mjs`).then((ort) => {
@@ -69,20 +71,34 @@ function theRuntime(): Promise<Runtime> {
 }
 
 const SOUNDS = "/usr/share/espeak-ng-data";
-/** Armenian's own files, which the dictionary's package here does not hold. */
-async function addArmenian(espeak: Espeak): Promise<void> {
-  const response = await fetch(`${ENGINE}/hy_dict.bin`);
+/** The languages that the dictionary's package here does not hold: each one's family, and what it is. */
+const ADDED: Partial<Record<VoiceLang, [family: string, about: string]>> = {
+  hy: ["ine", "name Armenian (East Armenia)\nlanguage hy\n"],
+  fr: [
+    "roa",
+    "name French (France)\nlanguage fr-fr\nlanguage fr\n\ndictrules 1\ntunes s3 c3 q3 e3\n",
+  ],
+  es: ["roa", "name Spanish (Spain)\nlanguage es\ndictrules 1\ntunes s6 c6 q6 e6\n"],
+};
+async function addLanguage(espeak: Espeak, lang: VoiceLang): Promise<void> {
+  const added = ADDED[lang];
+  if (!added) return;
+  const [family, about] = added;
+  const response = await fetch(`${ENGINE}/${lang}_dict.bin`);
   if (!response.ok) throw new Error(`voice model ${response.status}`);
   const words = new Uint8Array(await response.arrayBuffer());
-  const about = new TextEncoder().encode("name Armenian (East Armenia)\nlanguage hy\n");
-  espeak.FS_createPath("/", `${SOUNDS.slice(1)}/lang/ine`, true, true);
-  espeak.FS_createDataFile(SOUNDS, "hy_dict", words, true, true, true);
-  espeak.FS_createDataFile(`${SOUNDS}/lang/ine`, "hy", about, true, true, true);
+  espeak.FS_createPath("/", `${SOUNDS.slice(1)}/lang/${family}`, true, true);
+  espeak.FS_createDataFile(SOUNDS, `${lang}_dict`, words, true, true, true);
+  const text = new TextEncoder().encode(about);
+  espeak.FS_createDataFile(`${SOUNDS}/lang/${family}`, lang, text, true, true, true);
 }
 
-/** Armenian has a dictionary to itself: after another language, one would read its numbers wrongly. */
+/**
+ * An added language has a dictionary to itself: after another language, one would read its numbers
+ * wrongly. German and English share theirs.
+ */
 function theDictionary(lang: VoiceLang): Promise<Dictionary> {
-  const group = lang === "hy" ? "hy" : "others";
+  const group = ADDED[lang] ? lang : "others";
   const known = dictionaries.get(group);
   if (known) return known;
   const dictionary = (async () => {
@@ -90,7 +106,7 @@ function theDictionary(lang: VoiceLang): Promise<Dictionary> {
       `${ENGINE}/espeak-ng.js`,
     );
     const espeak = await start({ locateFile: (file: string) => `${ENGINE}/${file}` });
-    if (group === "hy") await addArmenian(espeak);
+    await addLanguage(espeak, lang);
     const speaker = new espeak.eSpeakNGWorker();
     let now = "";
     return (text: string, lang: VoiceLang) => {
@@ -147,6 +163,26 @@ async function fetchVoice(lang: VoiceLang): Promise<void> {
 
 async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
   const about = await aboutVoice(lang);
+  const model = modelOf(lang);
+  let session = sessions.get(model);
+  if (!session) {
+    session = openModel(lang, about, progress);
+    sessions.set(model, session);
+    session.catch(() => sessions.delete(model));
+  }
+  return {
+    session: await session,
+    vocab: about.vocab,
+    style: about.style,
+    scale: about.scale,
+  };
+}
+
+async function openModel(
+  lang: VoiceLang,
+  about: About,
+  progress: (share: number) => void,
+): Promise<Session> {
   const model = new Uint8Array(about.bytes);
   let next = 0;
   let got = 0;
@@ -164,8 +200,7 @@ async function openVoice(lang: VoiceLang, progress: (share: number) => void): Pr
     }),
   );
   const ort = await theRuntime();
-  const session = await ort.InferenceSession.create(model, { executionProviders: ["wasm"] });
-  return { session, vocab: about.vocab, style: about.style, scale: about.scale };
+  return ort.InferenceSession.create(model, { executionProviders: ["wasm"] });
 }
 
 async function make(request: MakerRequest): Promise<void> {

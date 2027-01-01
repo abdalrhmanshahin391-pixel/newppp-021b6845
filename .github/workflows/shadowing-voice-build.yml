@@ -1,16 +1,21 @@
 name: Shadowing voice
 # Records the shadowing page's voice (scripts/voice-library) on GitHub's free machines and keeps it
-# as a release, from which the site's /api/voice serves it. Run it by hand when the
-# lessons get new words; nothing here touches the site or its database.
+# as a release, from which the site's /api/voice serves it. Run it by hand when the lessons get new
+# words, for the languages that need it; nothing here touches the site or its database.
 on:
   workflow_dispatch:
+    inputs:
+      langs:
+        description: "Languages to record: de, en, fr, es, with commas"
+        required: true
+        default: "fr,es"
 permissions:
   contents: read
 concurrency:
   group: shadowing-voice
   cancel-in-progress: true
 env:
-  PARTS: 20
+  PARTS: 16
 jobs:
   record:
     runs-on: ubuntu-24.04
@@ -18,9 +23,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -32,15 +39,19 @@ jobs:
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub faster-whisper
           python -m spacy download en_core_web_sm
-      - run: |
+      - env:
+          LANGS: ${{ inputs.langs }}
+        run: |
           node scripts/voice-library/texts.mjs > voice-texts.json
-          python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out
-          cat out/sum-*.json; python -c "import json,glob; [print(d) for f in glob.glob('out/doubts-*') for d in json.load(open(f))[:40]]"
+          python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out "$LANGS"
+          cat out/sum-*.json
       - uses: actions/upload-artifact@v4
         with:
           name: voice-${{ matrix.part }}
           path: out
-  # The packs become one release, from which the admin page copies them to the site.
+  # The clips of a language become one file of the release. The site keeps every stretch of it for good
+  # (see src/lib/voice/voice-files.ts), so once its list (public/voice/<lang>.txt) is live, a new
+  # recording needs a new name here and there.
   keep:
     needs: record
     runs-on: ubuntu-24.04
@@ -49,23 +60,45 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
       - uses: actions/download-artifact@v4
         with:
           pattern: voice-*
           merge-multiple: true
           path: out
-      - env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
+      - run: |
           python3 scripts/voice-library/index.py out
-          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Served by the site through /api/voice."
-          gh release upload shadowing-voice-v1 out/voice-*.json out/index.json out/doubts.json --clobber
-      # The site keeps every stretch for good (see src/lib/voice/voice-files.ts), so the joined files
-      # are left here to be put in under a new name, together with their lists.
-      - run: node scripts/voice-library/pack.mjs out
+          node scripts/voice-library/pack.mjs out
       - uses: actions/upload-artifact@v4
         with:
           name: clips
           path: |
             out/clips-*.bin
+            out/doubts.json
             public/voice/*.txt
+      - name: To the release, where a file of that name is not there yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          there=$(gh release view shadowing-voice-v1 --repo ${{ github.repository }} --json assets --jq '.assets[].name')
+          for file in out/clips-*.bin; do
+            if grep -qx "$(basename "$file")" <<< "$there"; then echo "$(basename "$file") is there already: give the new one a new name"
+            else gh release upload shadowing-voice-v1 "$file" --repo ${{ github.repository }}; fi
+          done
+      - name: The lists, the doubts and the voices' styles, for the log
+        env:
+          LANGS: ${{ inputs.langs }}
+        run: |
+          for lang in ${LANGS//,/ }; do gzip -9c public/voice/$lang.txt | base64 -w 200 | sed "s/^/LIST-$lang /"; done
+          gzip -9c out/doubts.json | base64 -w 200 | sed 's/^/DOUBT /'
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy huggingface_hub
+          python scripts/voice-engine/export_style.py public/voice-engine
+          for lang in fr es; do gzip -9c public/voice-engine/$lang.json | base64 -w 200 | sed "s/^/JSON-$lang /"; done

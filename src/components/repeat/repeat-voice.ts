@@ -5,8 +5,8 @@
 // end instead.
 import { recogniser, type Recognition } from "@/lib/browser-speech-recogniser";
 import { ttsHeaders } from "@/lib/tts-auth";
-import { audio, holdMic, SPEECH_TAG } from "@/lib/voice/audio";
-import type { RepeatLang } from "@/lib/repeat/match";
+import { audio, holdMic, speechTag } from "@/lib/voice/audio";
+import type { ShadowLang } from "@/lib/shadowing/cards";
 
 // ---------- Game sounds ----------------------------------------------------------------------
 
@@ -62,6 +62,16 @@ export function hearingMode(): HearingMode {
   return "none";
 }
 
+/**
+ * Whether the learner can be heard in this language here. A clip is written down by a paid service
+ * that only German and English use, and no recogniser we know of on an iPad or iPhone hears Armenian.
+ */
+export function canHear(lang: ShadowLang): boolean {
+  const mode = hearingMode();
+  if (mode !== "live") return mode === "clip" && (lang === "de" || lang === "en");
+  return lang !== "hy";
+}
+
 let allowed = false;
 /** Asks for the microphone once a visit, from the "Start" tap. False when it was refused. */
 export async function askForMicrophone(): Promise<boolean> {
@@ -96,8 +106,11 @@ export type Hearing = {
   stop(): void;
 };
 
-/** "off": the device's own dictation is switched off, which the browser's recogniser needs. */
-export type HearingEnd = "ended" | "denied" | "off" | "failed";
+/**
+ * "off": the device's own dictation is switched off, which the browser's recogniser needs.
+ * "language": the recogniser of this device does not know the language.
+ */
+export type HearingEnd = "ended" | "denied" | "off" | "failed" | "language";
 
 /**
  * Listens to the learner. `onHeard` gets everything heard so far (again with every change);
@@ -109,7 +122,7 @@ export function listen(opts: {
   /** For the clip mode: how long to record at most. */
   maxMs: number;
   /** The language the learner speaks. */
-  lang?: RepeatLang;
+  lang?: ShadowLang;
 }): Hearing {
   const Live = recogniser();
   if (Live) return listenLive(Live, opts);
@@ -121,7 +134,7 @@ export const LAST_WORDS_MS = 700;
 
 function listenLive(
   Live: new () => Recognition,
-  opts: { onHeard: (text: string) => void; onEnd: (why: HearingEnd) => void; lang?: RepeatLang },
+  opts: { onHeard: (text: string) => void; onEnd: (why: HearingEnd) => void; lang?: ShadowLang },
 ): Hearing {
   let stopped = false;
   let ended = false;
@@ -138,7 +151,7 @@ function listenLive(
   const begin = () => {
     const rec = new Live();
     current = rec;
-    rec.lang = SPEECH_TAG[opts.lang ?? "en"];
+    rec.lang = speechTag(opts.lang ?? "en");
     rec.continuous = true;
     rec.interimResults = true;
     rec.maxAlternatives = 1;
@@ -152,6 +165,9 @@ function listenLive(
       if (error === "not-allowed" || error === "service-not-allowed") {
         stopped = true;
         end(error === "not-allowed" ? "denied" : "off");
+      } else if (error === "language-not-supported") {
+        stopped = true;
+        end("language");
       } else if (error === "audio-capture" || error === "network") {
         stopped = true;
         end("failed");
@@ -208,7 +224,7 @@ function listenClip(opts: {
   onHeard: (text: string) => void;
   onEnd: (why: HearingEnd) => void;
   maxMs: number;
-  lang?: RepeatLang;
+  lang?: ShadowLang;
 }): Hearing {
   let recorder: MediaRecorder | null = null;
   let stream: MediaStream | null = null;

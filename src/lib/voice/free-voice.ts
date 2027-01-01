@@ -1,5 +1,5 @@
 // The free voice that says the learner's cards, the lessons' words and the Repeat game's sentences:
-// Thorsten for German, Heart for English, Michael for Armenian (all open models). Three places, in order:
+// Thorsten for German, Heart for English, Michael for Armenian, @@ (all open models). Three places, in order:
 // 1. recorded once by scripts/voice-library: /api/voice, or beside the site for Repeat's sentences;
 // 2. made on the learner's own device by the very same voice, once that voice is on it (maker.ts);
 //    Armenian by another one, since Michael's is too heavy for a phone;
@@ -8,11 +8,12 @@
 // No paid voice is ever asked.
 import { textKey } from "@/lib/shadowing/cards";
 import { clipWords, guessWords, type WordTimes } from "@/lib/shadowing/clip";
+import { shownWords } from "@/lib/shadowing/words";
 import { browserVoice, playClip, playInCall, wavFile } from "./audio";
 import { BUNDLED } from "./bundled";
 import { hurryClip, makeClip, onlyThisVoice } from "./maker";
-import type { VoiceLang } from "./phonemes";
-import { clipUrl } from "./voice-files";
+import { isVoiceLang } from "./phonemes";
+import { clipUrl, type RecordedLang } from "./voice-files";
 
 export const SLOW = 0.75;
 /** The recordings are MP3 of 48 kbit a second. */
@@ -25,7 +26,7 @@ type Clip = { address: string; words: WordTimes };
 const clips = new Map<string, Promise<Clip | null>>();
 
 function clipOf(text: string, file: Blob, seconds: number, times: WordTimes | null): Clip {
-  const fits = times?.length === text.split(/\s+/).filter(Boolean).length;
+  const fits = times?.length === shownWords(text).length;
   return {
     address: URL.createObjectURL(file),
     words: fits && times ? times : guessWords(text, seconds),
@@ -33,10 +34,11 @@ function clipOf(text: string, file: Blob, seconds: number, times: WordTimes | nu
 }
 
 /** Whether the clip ships with the site itself (the Repeat game's sentences). */
-const bundled = (key: string, lang: VoiceLang) => lang !== "hy" && BUNDLED[lang].includes(key);
+const bundled = (key: string, lang: RecordedLang) =>
+  (lang === "de" || lang === "en") && BUNDLED[lang].includes(key);
 
 /** The recording's address. A card may write an Armenian word with a capital or a full stop. */
-async function recordedAt(text: string, lang: VoiceLang): Promise<string | null> {
+async function recordedAt(text: string, lang: RecordedLang): Promise<string | null> {
   const key = textKey(text);
   if (bundled(key, lang)) return `/voice/${lang}/${key}.mp3`;
   const bare = text.trim().replace(/[։:.]$/, "");
@@ -48,7 +50,7 @@ async function recordedAt(text: string, lang: VoiceLang): Promise<string | null>
   return null;
 }
 
-async function recorded(text: string, lang: VoiceLang): Promise<Clip | null> {
+async function recorded(text: string, lang: RecordedLang): Promise<Clip | null> {
   try {
     const address = await recordedAt(text, lang);
     if (!address) return null;
@@ -62,7 +64,8 @@ async function recorded(text: string, lang: VoiceLang): Promise<Clip | null> {
   }
 }
 
-async function made(text: string, lang: VoiceLang, bring: boolean): Promise<Clip | null> {
+async function made(text: string, lang: RecordedLang, bring: boolean): Promise<Clip | null> {
+  if (!isVoiceLang(lang)) return null; // the device's own voice reads Japanese and Korean better
   const clip = await makeClip(text, lang, bring);
   if (!clip) return null;
   const file = wavFile(clip.audio, clip.rate);
@@ -75,7 +78,7 @@ type Bring = { bring?: boolean };
 /** Starts getting a text's voice ready (call for the next cards while this one plays). */
 export function prepareVoice(
   text: string,
-  lang: VoiceLang,
+  lang: RecordedLang,
   { bring = true }: Bring = {},
 ): Promise<Clip | null> {
   const id = `${lang}:${text}`;
@@ -102,7 +105,7 @@ export function prepareVoice(
 }
 
 /** Before a tap: fetches the text only if it was recorded, so looking at a page costs very little. */
-export async function peekVoice(text: string, lang: VoiceLang): Promise<void> {
+export async function peekVoice(text: string, lang: RecordedLang): Promise<void> {
   if (await recordedAt(text, lang)) await prepareVoice(text, lang);
 }
 
@@ -120,7 +123,7 @@ export type SaidBy = "voice" | "browser";
  */
 export async function sayText(
   text: string,
-  lang: VoiceLang,
+  lang: RecordedLang,
   opts: {
     signal: AbortSignal;
     pace?: number;
@@ -133,7 +136,7 @@ export async function sayText(
 ): Promise<Said> {
   const { signal, pace = 1, onStart, onWord, bring, inCall = false } = opts;
   const job = prepareVoice(text, lang, { bring });
-  hurryClip(text, lang);
+  if (isVoiceLang(lang)) hurryClip(text, lang);
   const only = onlyThisVoice(lang);
   const clip = await Promise.race([
     job,
@@ -158,7 +161,7 @@ export async function sayText(
         if (started !== last) onWord?.((last = started));
       },
     });
-  } else if (only) {
+  } else if (onlyThisVoice(lang)) {
     return "no-voice"; // another language's voice would only guess at the letters
   } else {
     onStart?.("browser");

@@ -4,6 +4,9 @@
 // Unlike Repeat's matcher (match.ts), one letter off is not forgiven when it is a sound Arabic
 // speakers mix up ("schon" for "schön"): that slip is the very thing the learner came to fix.
 import type { ShadowLang } from "./cards.ts";
+import { japaneseWordsHeard } from "./judge-japanese.ts";
+import { slipBetween, soundsOf } from "./sounds.ts";
+import { shownWords } from "./words.ts";
 
 export type WordState = "ok" | "near" | "miss";
 /** The sound to work on: a letter group, or "length" (Hüte / Hütte), or "article" (der / die). */
@@ -17,17 +20,29 @@ export type JudgedWord = {
 export type Verdict = "right" | "close" | "missing" | "other" | "silent";
 export type Judged = { verdict: Verdict; words: JudgedWord[] };
 
-const NUMBERS: Record<ShadowLang, string[]> = {
+/** German and English are compared by their letters, with the lists below; the others in sounds.ts. */
+type ByLetters = "de" | "en";
+const byLetters = (lang: ShadowLang): lang is ByLetters => lang === "de" || lang === "en";
+const bySounds = (lang: ShadowLang): lang is "fr" | "es" | "ko" =>
+  lang === "fr" || lang === "es" || lang === "ko";
+
+const NUMBERS: Partial<Record<ShadowLang, string[]>> = {
   de: "null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig".split(
     " ",
   ),
   en: "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(
     " ",
   ),
+  fr: "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt".split(
+    " ",
+  ),
+  es: "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte".split(
+    " ",
+  ),
 };
 
 /** Written differently, spoken the same (or too alike for a recogniser): never a mistake. */
-const SAME: Record<ShadowLang, string[][]> = {
+const SAME: Record<ByLetters, string[][]> = {
   de: [
     ["das", "dass"],
     ["seid", "seit"],
@@ -93,13 +108,19 @@ const SHORT_EN: [RegExp, string][] = [
 export function heardWords(text: string, lang: ShadowLang): string[] {
   let t = text.toLowerCase().replace(/[’‘`´]/g, "'");
   if (lang === "en") for (const [from, to] of SHORT_EN) t = t.replace(from, to);
-  else t = t.replace(/ß/g, "ss").replace(/\b(geht|gibt|ist|war|wie|hab)'s\b/g, "$1 es");
+  else if (lang === "de")
+    t = t.replace(/ß/g, "ss").replace(/\b(geht|gibt|ist|war|wie|hab)'s\b/g, "$1 es");
+  // French: "l'eau" is two words that run into each other, and so is "grand-mère".
+  else t = t.normalize("NFC").replace(/'/g, " ").replace(/(\d+) ?h\b(?! ?\d)/g, "$1 heures");
   return t
     .replace(/'/g, "")
     .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .split(/\s+/)
     .filter(Boolean)
-    .map((w) => (/^\d+$/.test(w) && Number(w) <= 20 ? NUMBERS[lang][Number(w)] : w));
+    .flatMap((w) => {
+      const number = /^\d+$/.test(w) ? NUMBERS[lang]?.[Number(w)] : undefined;
+      return number ? number.split("-") : [w];
+    });
 }
 
 function distance(a: string, b: string): number {
@@ -117,7 +138,7 @@ function distance(a: string, b: string): number {
 }
 
 /** Sounds Arabic speakers mix up: [the sound, as the wanted word writes it, as it was heard]. */
-const SWAPS: Record<ShadowLang, [string, string, string][]> = {
+const SWAPS: Record<ByLetters, [string, string, string][]> = {
   de: [
     ["ü", "ü", "u"],
     ["ü", "ü", "i"],
@@ -170,6 +191,8 @@ const bare = (w: string) => w.replace(/dt/g, "t").replace(/([bcdfgklmnprtz])\1/g
 
 /** Which sound turns the wanted word into the heard one, if one does. */
 export function soundBetween(wanted: string, heard: string, lang: ShadowLang): string | null {
+  if (bySounds(lang)) return slipBetween(wanted, heard, lang);
+  if (!byLetters(lang)) return null;
   for (const [name, from, to] of SWAPS[lang])
     for (let at = wanted.indexOf(from); at >= 0; at = wanted.indexOf(from, at + 1)) {
       const changed = wanted.slice(0, at) + to + wanted.slice(at + from.length);
@@ -183,16 +206,27 @@ export function soundBetween(wanted: string, heard: string, lang: ShadowLang): s
 type Step = Omit<JudgedWord, "text">;
 const ARTICLES = ["der", "die", "das"];
 
+/** Written one way or another, the same to the ear. */
+function soundsSame(wanted: string, heard: string, lang: ShadowLang): boolean {
+  if (wanted === heard) return true;
+  if (byLetters(lang)) return SAME[lang].some((g) => g.includes(wanted) && g.includes(heard));
+  if (!bySounds(lang)) return false;
+  const came = soundsOf(heard, lang);
+  return soundsOf(wanted, lang).some((said) => said !== "" && came.includes(said));
+}
+
 function compare(wanted: string, heard: string, lang: ShadowLang): Step {
-  if (wanted === heard) return { state: "ok" };
-  if (SAME[lang].some((g) => g.includes(wanted) && g.includes(heard))) return { state: "ok" };
+  // Spanish writes which syllable is strong, and that one is heard.
+  const same = soundsSame(wanted, heard, lang);
+  if (same && !(lang === "es" && slipBetween(wanted, heard, lang) === "stress"))
+    return { state: "ok" };
   if (lang === "de" && ARTICLES.includes(wanted) && ARTICLES.includes(heard))
     return { state: "near", sound: "article", heard };
   const sound = soundBetween(wanted, heard, lang);
   if (sound) return { state: "near", sound, heard };
   const off = distance(wanted, heard);
   // One letter off in a long word, and no known sound explains it: the recogniser's slip.
-  if (wanted.length >= 7 && off === 1) return { state: "ok" };
+  if (byLetters(lang) && wanted.length >= 7 && off === 1) return { state: "ok" };
   if (off <= Math.max(1, Math.floor(wanted.length / 3)))
     return { state: "near", sound: null, heard };
   return { state: "miss" };
@@ -203,6 +237,10 @@ type Cell = { cost: number; from?: Cell; steps?: Step[] };
 
 /** Lines the wanted words up with the heard ones, in order, at the least cost. */
 export function judge(text: string, heardText: string, lang: ShadowLang): Judged {
+  if (lang === "ja") {
+    const words = japaneseWordsHeard(text, heardText);
+    return words ? verdictOf(words) : silent(shownWords(text));
+  }
   // A shown word can be two spoken ones ("I'm"), so every spoken word remembers its shown one.
   const shown: string[] = [];
   const wanted: string[] = [];
@@ -217,11 +255,7 @@ export function judge(text: string, heardText: string, lang: ShadowLang): Judged
     shown.push(word);
   }
   const heard = heardWords(heardText, lang);
-  const nothing: Judged = {
-    verdict: "silent",
-    words: shown.map((word) => ({ text: word, state: "miss" })),
-  };
-  if (!heard.length || !wanted.length) return nothing;
+  if (!heard.length || !wanted.length) return silent(shown);
 
   const n = wanted.length;
   const m = heard.length;
@@ -243,7 +277,7 @@ export function judge(text: string, heardText: string, lang: ShadowLang): Judged
         take(i + 1, j + 1, here, COST[step.state], [step]);
       }
       // Two wanted words written as one ("Kindfieber"): both were said.
-      if (i + 1 < n && j < m && wanted[i] + wanted[i + 1] === heard[j])
+      if (i + 1 < n && j < m && soundsSame(wanted[i] + wanted[i + 1], heard[j], lang))
         take(i + 2, j + 1, here, 0, [{ state: "ok" }, { state: "ok" }]);
       // One wanted word written as two ("Brücken Straße").
       if (i < n && j + 1 < m) {
@@ -260,11 +294,20 @@ export function judge(text: string, heardText: string, lang: ShadowLang): Judged
     const word = words[owner[i]];
     if (rank.indexOf(step.state) > rank.indexOf(word.state)) Object.assign(word, step);
   });
+  return verdictOf(words);
+}
+
+const silent = (shown: string[]): Judged => ({
+  verdict: "silent",
+  words: shown.map((word) => ({ text: word, state: "miss" })),
+});
+
+function verdictOf(words: JudgedWord[]): Judged {
   const count = (state: WordState) => words.filter((w) => w.state === state).length;
   const total = words.length;
   // A word or two said into a poor microphone often comes back as a stock phrase that has nothing
   // to do with it. With nothing in common, the honest answer is "I did not hear you", not "wrong".
-  if (total <= 2 && count("miss") === total) return nothing;
+  if (total <= 2 && count("miss") === total) return silent(words.map((word) => word.text));
   const verdict: Verdict =
     count("ok") === total
       ? "right"

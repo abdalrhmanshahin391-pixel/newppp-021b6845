@@ -1,5 +1,7 @@
 // What a recorded clip carries besides its sound. Pure: no DOM.
 
+import { shownWords } from "./words.ts";
+
 /** [start, end] of each word, in seconds from the start of the clip. */
 export type WordTimes = [number, number][];
 
@@ -19,7 +21,7 @@ export function clipWords(data: ArrayBuffer): WordTimes | null {
 
 /** For a voice without word times: each word gets its share of the clip by its length. */
 export function guessWords(text: string, seconds: number): WordTimes {
-  const words = text.split(/\s+/).filter(Boolean);
+  const words = shownWords(text);
   const weight = words.map((w) => w.length + 1.5);
   const total = weight.reduce((a, b) => a + b, 0) || 1;
   let at = 0;
