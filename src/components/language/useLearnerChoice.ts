@@ -56,6 +56,3 @@ export function useLearnerChoice() {
 
   return { code, chosen, choose, announce, busy: learning.pending !== null };
 }
-
-/** True for the languages the model writes in (Arabic and English have their own written lessons). */
-export const isWrittenForYou = (code: string) => code !== "ar" && code !== "en";

@@ -6,9 +6,9 @@ import {
   getMySubscription,
   listMyInvoices,
 } from "@/lib/subscription.functions";
-import type { SettingsSection } from "@/lib/settings";
+import type { SettingsTab } from "@/lib/settings";
 
-export function useSettingsData(userId: string | undefined, section: SettingsSection) {
+export function useSettingsData(userId: string | undefined, tab: SettingsTab) {
   const planFn = useServerFn(myPlanUsage);
   const subscriptionFn = useServerFn(getMySubscription);
   const cardsFn = useServerFn(getMySavedPaymentMethods);
@@ -16,25 +16,25 @@ export function useSettingsData(userId: string | undefined, section: SettingsSec
   const plan = useQuery({
     queryKey: ["my-plan-usage", userId ?? "anon"],
     queryFn: () => planFn({}) as Promise<PlanUsage>,
-    enabled: !!userId && section === "plan",
+    enabled: !!userId && tab === "plan",
     staleTime: 60_000,
   });
   const subscription = useQuery({
     queryKey: ["my-subscription", userId],
     queryFn: () => subscriptionFn(),
-    enabled: !!userId && (section === "plan" || section === "billing"),
+    enabled: !!userId && (tab === "plan" || tab === "billing"),
     staleTime: 30_000,
   });
   const cards = useQuery({
     queryKey: ["my-payment-methods", userId],
     queryFn: () => cardsFn(),
-    enabled: !!userId && section === "billing",
+    enabled: !!userId && tab === "billing",
     staleTime: 30_000,
   });
   const invoices = useQuery({
     queryKey: ["my-invoices", userId],
     queryFn: () => invoicesFn(),
-    enabled: !!userId && section === "billing",
+    enabled: !!userId && tab === "billing",
     staleTime: 60_000,
   });
   return { plan, subscription, cards, invoices };

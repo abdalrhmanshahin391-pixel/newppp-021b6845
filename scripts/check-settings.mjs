@@ -52,13 +52,31 @@ const bundle = await build({
         b.onResolve(
           {
             filter:
-              /(^@tanstack\/react-start$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]robot-check-key$|[\\/]legacy-client$|\.functions$)/,
+              /(^@tanstack\/react-start$|[\\/]useLearningLanguage$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]robot-check-key$|[\\/]legacy-client$|\.functions$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
+        // The site is always in English; ?lang=ar shows the Arabic words, right to left.
+        b.onLoad({ filter: /[\\/]lib[\\/]ui-language\.ts$/ }, async ({ path }) => ({
+          loader: "ts",
+          contents: (await readFile(path, "utf8")).replace(
+            'SITE_LANGUAGE: UiLanguage = "en"',
+            'SITE_LANGUAGE: UiLanguage = new URLSearchParams(location.search).get("lang") === "ar" ? "ar" : "en"',
+          ),
+        }));
         b.onLoad({ filter: /.*/, namespace: "fixture" }, ({ path }) => {
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
+          // The languages a learner can pick, as an admin keeps them in the database.
+          if (path.endsWith("useLearningLanguage"))
+            return {
+              resolveDir: root,
+              contents: `import {useState} from 'react';
+const row=(code,name_en,name_native,name_ar,flag_country,sort)=>({code,name_en,name_native,name_ar,flag_country,sort,direction:'ltr',speech_code:code,voice_enabled:true,enabled:true});
+const all=[row('en','English','English','الإنجليزية','gb',10),row('de','German','Deutsch','الألمانية','de',20),row('es','Spanish','Español','الإسبانية','es',30),row('fr','French','Français','الفرنسية','fr',40),row('hy','Armenian','Հայերեն','الأرمنية','am',50),row('ja','Japanese','日本語','اليابانية','jp',60),row('ko','Korean','한국어','الكورية','kr',70)];
+export const VOICE_SESSION_ERROR='voice-session-active';export const LANGUAGES_QUERY_KEY=['learning-languages'];
+export const useLearningLanguage=()=>{const [code,set]=useState('de');const [error,setError]=useState(null);return {code,language:all.find(one=>one.code===code)??null,languages:all,pending:null,error,ready:true,setLanguage:async next=>{if(window.qaData.inCall){setError(VOICE_SESSION_ERROR);return false}setError(null);set(next);(window.qaData.learns??=[]).push(next);return true}}};`,
+            };
           if (path.endsWith("useAuth"))
             return {
               contents: `export function useAuth(){const q=window.qaData;return {user:q.signedOut?null:q.user,profile:q.signedOut?null:q.profile,loading:false,isRealAdmin:false,isGolden:false,isCommittee:false}};export const refreshAuthProfile=async()=>{};`,
@@ -117,16 +135,23 @@ const bundle = await build({
 const source = await readFile(resolve(root, "src/styles.css"), "utf8");
 const compiler = await compile(source, { base: root, onDependency: () => {} });
 const candidates = new Set();
-for (const name of await readdir(resolve(root, "src/components/settings")))
-  if (name.endsWith(".tsx"))
-    for (const token of (
-      await readFile(resolve(root, "src/components/settings", name), "utf8")
-    ).match(/[\w!:/.[\]#%(),+-]+/g) ?? [])
-      candidates.add(token);
+for (const folder of ["src/components/settings", "src/components/language"])
+  for (const name of await readdir(resolve(root, folder)))
+    if (name.endsWith(".tsx"))
+      for (const token of (await readFile(resolve(root, folder, name), "utf8")).match(
+        /[\w!:/.[\]#%(),+-]+/g,
+      ) ?? [])
+        candidates.add(token);
 const css =
   compiler.build([...candidates]) +
   bundle.outputFiles.find((file) => file.path.endsWith(".css")).text +
   ".qa-settings-header{position:fixed;inset:0 0 auto;z-index:20;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#121117;color:#f2f2f5;font:14px Figtree,sans-serif}.qa-settings-header strong{letter-spacing:.2em}.qa-settings-header span{font-size:12px}";
+if (process.argv.includes("--print-bundle")) {
+  const { gzipSync } = await import("node:zlib");
+  for (const [name, text] of [["js", bundle.outputFiles.find((f) => f.path.endsWith(".js")).text], ["css", css]])
+    for (const part of gzipSync(text).toString("base64").match(/.{1,60000}/g)) console.log(`BUNDLE ${name} ${part}`);
+  process.exit(0);
+}
 if (process.argv.includes("--build-only")) {
   console.log("Offline Settings bundle compiled.");
   process.exit(0);
@@ -165,6 +190,7 @@ const server = createServer(async (req, res) => {
     }
   }
   if (
+    url.pathname.startsWith("/flags/") ||
     url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/brand/") ||
     url.pathname.startsWith("/images/")
@@ -176,7 +202,8 @@ const server = createServer(async (req, res) => {
       return res.end();
     }
     try {
-      res.setHeader("Content-Type", extname(path) === ".woff2" ? "font/woff2" : "image/png");
+      const types = { ".woff2": "font/woff2", ".webp": "image/webp", ".svg": "image/svg+xml" };
+      res.setHeader("Content-Type", types[extname(path)] ?? "image/png");
       return res.end(await readFile(path));
     } catch {
       res.statusCode = 404;
@@ -199,29 +226,27 @@ if (process.argv.includes("--serve")) {
 const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright");
 const engine = process.env.BROWSER || "chromium";
 const browser = await pw[engine].launch({ headless: true });
-const names = {
-  account: ["Profile", "الملف الشخصي"],
-  security: ["Security", "الأمان"],
-  plan: ["My plan", "خطتي"],
-  usage: ["Usage", "الاستخدام"],
-  billing: ["Billing & invoices", "الدفع والفواتير"],
+const tabs = {
+  account: ["Account", "الحساب"],
+  languages: ["Languages", "اللغات"],
+  plan: ["Plan", "الخطة"],
+  billing: ["Billing", "الدفع"],
 };
 const findings = [];
-async function section(page, key, lang = "en") {
-  if (page.viewportSize().width < 900)
-    await page.locator(".settings-mobile-picker select").selectOption(key);
-  else
-    await page
-      .locator(".settings-nav-link")
-      .filter({ hasText: names[key][lang === "ar" ? 1 : 0] })
-      .click();
-  await page
-    .getByRole("heading", { level: 2, name: names[key][lang === "ar" ? 1 : 0], exact: true })
-    .waitFor();
+const tab = (page, key, lang = "en") =>
+  page.locator(".set-tabs a").filter({ hasText: tabs[key][lang === "ar" ? 1 : 0] });
+async function open(page, key, lang = "en") {
+  await tab(page, key, lang).click();
+  await page.locator(`.set-tabs a[aria-current="page"]`, { hasText: tabs[key][lang === "ar" ? 1 : 0] }).waitFor();
   await page.waitForFunction(
-    () => document.querySelectorAll(".settings-content .settings-loading").length === 0,
+    () => document.querySelectorAll(".set-groups .settings-loading").length === 0,
   );
 }
+/** A row by its bold name, and what it is set to. */
+const row = (page, name) =>
+  page.locator(".set-row").filter({ has: page.locator(".set-row-label", { hasText: name }) });
+const valueOf = (page, name) => row(page, name).locator(".set-row-value").innerText();
+const stored = (page, key) => page.evaluate((k) => JSON.parse(localStorage.getItem(k)), key);
 async function screenshot(page, name) {
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: resolve(out, engine + "-" + name + ".png"), fullPage: true });

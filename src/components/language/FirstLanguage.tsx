@@ -3,10 +3,11 @@ import { useAuth } from "@/hooks/useAuth";
 import { useLearningLanguage } from "@/hooks/useLearningLanguage";
 import { isNewAccount, languageAsked, rememberLanguageAsked } from "./language-hint-seen";
 import { useLearnerChoice } from "./useLearnerChoice";
+import { useUiLanguage } from "./useUiLanguage";
 
 // The list is fetched only by the few who are asked.
-const LanguageSheet = lazy(() =>
-  import("./LanguageSheet").then((m) => ({ default: m.LanguageSheet })),
+const SpokenLanguageWindow = lazy(() =>
+  import("./LanguageWindow").then((m) => ({ default: m.SpokenLanguageWindow })),
 );
 
 /**
@@ -16,13 +17,14 @@ const LanguageSheet = lazy(() =>
  * learned, which is picked quietly (AutoLearningLanguage), so the two never write at once.
  */
 export function FirstLanguage() {
+  const ui = useUiLanguage();
   const { user } = useAuth();
   const { chosen, choose } = useLearnerChoice();
   const { ready, code } = useLearningLanguage();
   const [asked, setAsked] = useState(languageAsked);
   const [picked, setPicked] = useState(false);
   const wanted = !chosen && ready && code !== null && isNewAccount(user?.created_at);
-  // Once a language is picked the list says hello in it, then closes by itself.
+  // Once a language is picked its circle fills, then the window closes by itself.
   const open = !asked && (wanted || picked);
 
   const done = () => {
@@ -32,8 +34,9 @@ export function FirstLanguage() {
   if (!open) return null;
   return (
     <Suspense fallback={null}>
-      <LanguageSheet
-        firstTime
+      <SpokenLanguageWindow
+        skip
+        title={ui === "ar" ? "شو لغتك؟" : "Which language do you speak?"}
         open
         onOpenChange={(next) => !next && done()}
         value={null}

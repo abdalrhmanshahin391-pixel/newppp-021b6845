@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight } from "lucide-react";
+import { CalendarDays, Clock, Crown, Gift, MessagesSquare, RotateCw, Sparkles } from "lucide-react";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import {
   subscriptionLabel,
@@ -26,7 +26,7 @@ function arabicHours(seconds: number): string {
   const hours = h === 1 ? "ساعة" : h === 2 ? "ساعتين" : h <= 10 ? `${h} ساعات` : `${h} ساعة`;
   return m ? `${hours} و${m} دقيقة` : hours;
 }
-import { SettingsFailure, SettingsLoading, SettingsNotice, SettingsRow } from "./SettingsControls";
+import { SettingsFailure, SettingsGroup, SettingsLoading, SettingsRow } from "./SettingsControls";
 
 export function PlanSettings({
   lang,
@@ -81,148 +81,125 @@ export function PlanSettings({
           : "active";
   const minutes = Math.round((plan.free_talk_seconds ?? 0) / 60);
   const number = (n: number) => n.toLocaleString(lang === "ar" ? "ar-JO" : "en-US");
-  const figures: { value: string; label: string }[] = [];
+  // What the plan gives, in a few words beside its price.
+  const gives: string[] = [];
   if (minutes > 0)
-    figures.push({
-      value: t(lang, `${number(minutes)} min`, `${number(minutes)} دقيقة`),
-      label:
-        plan.free_talk_period === "daily"
-          ? t(lang, "of calls with Uzywa every day", "مكالمات مع يوزيوا كل يوم")
-          : plan.free_talk_period === "lifetime"
-            ? t(lang, "of calls to try Uzywa", "مكالمات لتجربة يوزيوا")
-            : t(lang, "of calls a month", "مكالمات بالشهر"),
-    });
+    gives.push(
+      plan.free_talk_period === "daily"
+        ? t(
+            lang,
+            `${number(minutes)} min of calls a day`,
+            `${number(minutes)} دقيقة مكالمات باليوم`,
+          )
+        : plan.free_talk_period === "lifetime"
+          ? t(
+              lang,
+              `${number(minutes)} min of calls to try`,
+              `${number(minutes)} دقيقة مكالمات للتجربة`,
+            )
+          : t(
+              lang,
+              `${number(minutes)} min of calls a month`,
+              `${number(minutes)} دقيقة مكالمات بالشهر`,
+            ),
+    );
   if (typeof extra.max_emith_requests === "number")
-    figures.push({
-      value: number(extra.max_emith_requests),
-      label:
-        extra.emith_period === "lifetime"
-          ? t(lang, "Emith requests to try", "طلب من Emith للتجربة")
-          : t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
-    });
+    gives.push(
+      extra.emith_period === "lifetime"
+        ? t(
+            lang,
+            `${number(extra.max_emith_requests)} Emith requests to try`,
+            `${number(extra.max_emith_requests)} طلب من Emith للتجربة`,
+          )
+        : t(
+            lang,
+            `${number(extra.max_emith_requests)} Emith requests a month`,
+            `${number(extra.max_emith_requests)} طلب من Emith بالشهر`,
+          ),
+    );
   return (
-    <>
-      <section className="settings-plan-card" aria-label={t(lang, "Your plan", "خطتك")}>
-        <div className="settings-plan-card-top">
-          <div>
-            <span className="settings-hint">{t(lang, "Your current plan", "خطتك الحالية")}</span>
-            <h3>{plan.name}</h3>
-            <p className="settings-plan-price" dir="auto">
-              {price}
-            </p>
-          </div>
-          <span className="settings-status" data-state={state}>
-            {state === "free"
-              ? t(lang, "Free plan", "الخطة المجانية")
-              : subscription.isPending
-                ? "…"
-                : subscriptionLabel(sub, lang)}
+    <SettingsGroup title={t(lang, "Your plan", "خطتك")}>
+      <SettingsRow
+        icon={Crown}
+        label={
+          <>
+            <span dir="auto">{plan.name}</span>
+            <span className="set-badge" data-state={state}>
+              {state === "free"
+                ? t(lang, "Free plan", "الخطة المجانية")
+                : subscription.isPending
+                  ? "…"
+                  : subscriptionLabel(sub, lang)}
+            </span>
+          </>
+        }
+        value={[price, ...gives].join(" · ")}
+        link={{ to: "/pricing" }}
+        end={
+          <span className="set-row-go">
+            {free ? t(lang, "Upgrade", "رقّي خطتك") : t(lang, "Change plan", "غيّر الخطة")}
           </span>
-        </div>
-        {figures.length > 0 && (
-          <ul className="settings-plan-figures">
-            {figures.map((f) => (
-              <li key={f.label}>
-                <b>{f.value}</b>
-                <span>{f.label}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-        <div className="settings-plan-actions">
-          <Link to="/pricing" className="settings-button settings-button-primary">
-            {free
-              ? t(lang, "Upgrade your plan", "رقّي خطتك")
-              : t(lang, "Change plan", "غيّر الخطة")}
-          </Link>
-          {!free && (
-            <Link
-              to="/settings"
-              search={{ section: "billing" }}
-              className="settings-button settings-button-secondary"
-            >
-              {t(lang, "Billing & invoices", "الدفع والفواتير")}
-            </Link>
-          )}
-          <Link to="/pricing" className="settings-text-link">
-            {t(lang, "Explore plans & packs", "استعراض الخطط والباقات")}
-            <ArrowUpRight size={15} aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
+        }
+      />
       {subscription.isError ? (
         <SettingsFailure lang={lang} onRetry={() => void subscription.refetch()} />
       ) : subscription.isPending ? (
         <SettingsLoading lang={lang} />
       ) : (
-        <SettingsRow
-          label={
-            ended
-              ? t(lang, "Billing period ends", "نهاية فترة الاشتراك")
-              : sub?.cancel_at_period_end
-                ? t(lang, "Access until", "الوصول متاح حتى")
-                : t(lang, "Next renewal", "التجديد القادم")
-          }
-          hint={
-            !free && !lifetime && !ended && !sub?.cancel_at_period_end && renewal
-              ? t(
-                  lang,
-                  `We charge ${price} to your card on this date unless you cancel before then.`,
-                  `بنخصم ${price} من بطاقتك بهاد التاريخ، إلا إذا ألغيت الاشتراك قبلها.`,
-                )
-              : undefined
-          }
-        >
-          <p>
-            {renewal ??
-              (free
-                ? t(lang, "Free plan · no renewal", "خطة مجانية · بدون تجديد")
-                : lifetime
-                  ? t(lang, "One-time purchase", "شراء لمرة واحدة")
-                  : t(lang, "Date not available", "التاريخ غير متاح"))}
-          </p>
-        </SettingsRow>
+        !free && (
+          <SettingsRow
+            icon={CalendarDays}
+            label={
+              lifetime
+                ? t(lang, "One-time purchase", "شراء لمرة واحدة")
+                : ended
+                  ? t(lang, "Billing period ends", "نهاية فترة الاشتراك")
+                  : sub?.cancel_at_period_end
+                    ? t(lang, "Access until", "الوصول متاح حتى")
+                    : t(lang, "Next renewal", "التجديد القادم")
+            }
+            value={
+              lifetime
+                ? t(lang, "No renewal", "بدون تجديد")
+                : !renewal
+                  ? t(lang, "Date not available", "التاريخ غير متاح")
+                  : ended || sub?.cancel_at_period_end
+                    ? renewal
+                    : t(
+                        lang,
+                        `${renewal}. We charge ${price} to your card then, unless you cancel before.`,
+                        `${renewal}. بنخصم ${price} من بطاقتك وقتها، إلا إذا ألغيت قبلها.`,
+                      )
+            }
+          />
+        )
       )}
-      <EmithTopUpRow lang={lang} />
-      <SettingsRow label={t(lang, "Allowances", "رصيد الخدمات")}>
-        <Link to="/settings" search={{ section: "usage" }} className="settings-text-link">
-          {extra.emith_period === "lifetime"
-            ? t(lang, "See what is left", "شوف شو ضايل")
-            : t(lang, "See what is left this month", "شوف شو ضايل هالشهر")}
-        </Link>
-      </SettingsRow>
       {data.offer_name && (
-        <SettingsRow label={t(lang, "Your offer", "العرض على حسابك")}>
-          <p dir="auto">{data.offer_name}</p>
-          <p className="settings-hint">
-            {offerActive
-              ? t(lang, `Available until ${expires}`, `متاح حتى ${expires}`)
-              : expires
-                ? t(lang, "This offer has ended.", "انتهت مدة هذا العرض.")
-                : t(lang, "Expiry date not available.", "تاريخ الانتهاء غير متاح.")}
-          </p>
-          {site.offers_page_enabled && (
-            <Link to="/offers" className="settings-text-link">
-              {t(lang, "View offers", "عرض العروض")}
-            </Link>
-          )}
-        </SettingsRow>
+        <SettingsRow
+          icon={Gift}
+          label={t(lang, "Your offer", "العرض على حسابك")}
+          value={
+            <>
+              <span dir="auto">{data.offer_name}</span>
+              {" · "}
+              {offerActive
+                ? t(lang, `Available until ${expires}`, `متاح حتى ${expires}`)
+                : expires
+                  ? t(lang, "This offer has ended.", "انتهت مدة هذا العرض.")
+                  : t(lang, "Expiry date not available.", "تاريخ الانتهاء غير متاح.")}
+            </>
+          }
+          link={site.offers_page_enabled ? { to: "/offers" } : undefined}
+        />
       )}
-      <SettingsRow
-        label={t(lang, "Manage subscription", "إدارة الاشتراك")}
-        hint={t(
-          lang,
-          "Change or remove your card, cancel or resume your subscription, and download invoices.",
-          "غيّر بطاقتك أو احذفها، ألغِ اشتراكك أو رجّعه، ونزّل فواتيرك.",
-        )}
-      >
-        <Link to="/settings" search={{ section: "billing" }} className="settings-text-link">
-          {t(lang, "Manage billing", "إدارة الدفع والفواتير")}
-        </Link>
-      </SettingsRow>
-    </>
+    </SettingsGroup>
   );
 }
+
+/**
+ * What is left of the plan's two allowances, as of this page load: call time (calls and the
+ * whiteboard's voice) and this month's Emith requests (written answers), with the Emith top-up.
+ */
 export function UsageSettings({ lang }: { lang: SettingsLang }) {
   const voice = useVoiceTime();
   const requests = useGroqRequests();
@@ -231,64 +208,63 @@ export function UsageSettings({ lang }: { lang: SettingsLang }) {
     new Intl.NumberFormat(lang === "ar" ? "ar-JO" : "en-GB", { maximumFractionDigits: 0 }).format(
       number,
     );
+  const r = requests.data;
+  const capped = !!r && !r.unlimited && r.limit !== null && r.left !== null;
+  const noTime = !!voice.data && !voice.data.unlimited && !voice.data.limitSeconds;
+  // Extra call time bought on top of the plan (used after the plan's own minutes).
+  const extraTime = Math.max(0, Number(voice.data?.boughtSeconds ?? 0) || 0);
+  const renews = (date: string) =>
+    `${t(lang, "Renews", "بتتجدد")} ${settingsDate(date, lang) ?? ""}`;
   return (
-    <>
-      <p className="settings-section-note">
-        {t(
-          lang,
-          "These are your account’s current allowances, including additional packs. They are not a billing statement.",
-          "هذه حدود الخدمات الفعلية على حسابك، وتشمل رصيد الباقات الإضافية.",
-        )}
-      </p>
-      <div className="settings-usage-list">
-        <PlanAllowances lang={lang} format={format} />
-      </div>
-      <div className="settings-actions">
+    <SettingsGroup
+      id="settings-usage"
+      title={t(lang, "What’s left", "شو ضايل")}
+      action={
         <button
           type="button"
-          className="settings-button settings-button-secondary"
+          className="set-group-action"
           disabled={refreshing}
           onClick={() => {
             void voice.refetch();
             void requests.refetch();
           }}
         >
+          <RotateCw size={15} aria-hidden="true" />
           {refreshing
             ? t(lang, "Refreshing…", "جاري التحديث…")
             : t(lang, "Refresh balance", "تحديث الرصيد")}
         </button>
-        <Link to="/pricing" className="settings-text-link">
-          {t(lang, "Explore extra packs", "استعراض الباقات الإضافية")}
-        </Link>
-      </div>
-    </>
-  );
-}
-
-/**
- * The plan's two allowances, as of this page load: call time (calls and the whiteboard's voice)
- * and this month's Emith requests (written answers).
- */
-function PlanAllowances({
-  lang,
-  format,
-}: {
-  lang: SettingsLang;
-  format: (number: number) => string;
-}) {
-  const voice = useVoiceTime();
-  const requests = useGroqRequests();
-  const r = requests.data;
-  const capped = !!r && !r.unlimited && r.limit !== null && r.left !== null;
-  const noTime = !!voice.data && !voice.data.unlimited && !voice.data.limitSeconds;
-  // Extra call time bought on top of the plan (used after the plan's own minutes).
-  const extraTime = Math.max(0, Number(voice.data?.boughtSeconds ?? 0) || 0);
-  return (
-    <>
-      <div className="settings-usage-row">
-        <div className="settings-usage-heading">
-          <h3>{t(lang, "Call time", "وقت المكالمات")}</h3>
-          <span dir="ltr">
+      }
+      note={t(
+        lang,
+        "With your extra packs counted in. This is not a billing statement.",
+        "محسوبة معها الباقات الإضافية. هاي مش فاتورة.",
+      )}
+    >
+      <SettingsRow
+        icon={Clock}
+        label={t(lang, "Call time", "وقت المكالمات")}
+        value={[
+          t(
+            lang,
+            "Calls and the whiteboard’s voice share it",
+            "المكالمات وصوت السبورة بياخدوا منه",
+          ),
+          voice.data?.resetsAt && !noTime && renews(voice.data.resetsAt),
+          voice.data?.period === "lifetime" &&
+            !noTime &&
+            t(lang, "Free, once per account", "مجانًا، مرة لكل حساب"),
+          extraTime > 0 &&
+            t(
+              lang,
+              `${hoursWords(extraTime)} of extra time`,
+              `${arabicHours(extraTime)} وقت إضافي`,
+            ),
+        ]
+          .filter(Boolean)
+          .join(" · ")}
+        end={
+          <b className="set-figure" dir="ltr">
             {voice.isError
               ? t(lang, "Not available", "غير متاح")
               : voice.seconds === undefined
@@ -296,37 +272,43 @@ function PlanAllowances({
                 : noTime
                   ? t(lang, "Not in your plan", "مش ضمن خطتك")
                   : voiceTimeLabel(voice.seconds)}
-          </span>
-        </div>
-        <p className="settings-hint">
-          {t(
-            lang,
-            "Calls and the whiteboard's voice share this time.",
-            "المكالمات وصوت السبورة بياخدوا من نفس الوقت.",
-          )}
-          {voice.data?.resetsAt &&
-            !noTime &&
-            ` · ${t(lang, "Renews", "يتجدد")} ${settingsDate(voice.data.resetsAt, lang)}`}
-          {voice.data?.period === "lifetime" &&
-            !noTime &&
-            ` · ${t(lang, "Free, once per account", "مجانًا، مرة لكل حساب")}`}
-          {extraTime > 0 &&
-            ` · ${t(lang, `${hoursWords(extraTime)} of extra time`, `${arabicHours(extraTime)} وقت إضافي`)}`}
-        </p>
-      </div>
-      <div className="settings-usage-row">
-        <div className="settings-usage-heading">
-          <h3>{t(lang, "Emith requests", "طلبات Emith")}</h3>
-          <span>
+          </b>
+        }
+      />
+      <SettingsRow
+        icon={MessagesSquare}
+        label={t(lang, "Emith requests", "طلبات Emith")}
+        value={
+          capped
+            ? [
+                t(lang, `${format(r.used ?? 0)} used`, `${format(r.used ?? 0)} مستخدم`),
+                givenOnce(r)
+                  ? t(lang, `${format(r.limit!)} free, once`, `${format(r.limit!)} مجانًا، مرة وحدة`)
+                  : t(lang, `${format(r.limit!)} a month`, `${format(r.limit!)} بالشهر`),
+                boughtLeft(r) > 0 &&
+                  t(
+                    lang,
+                    `${format(boughtLeft(r))} from top-ups`,
+                    `${format(boughtLeft(r))} مشحونة`,
+                  ),
+                r.resetsAt && renews(r.resetsAt),
+              ]
+                .filter(Boolean)
+                .join(" · ")
+            : undefined
+        }
+        end={
+          <b className="set-figure">
             {requests.isError
               ? t(lang, "Not available", "غير متاح")
               : !r
                 ? "…"
                 : !capped
                   ? t(lang, "Unlimited", "غير محدود")
-                  : t(lang, `${format(r.left!)} remaining`, `${format(r.left!)} متبقي`)}
-          </span>
-        </div>
+                  : t(lang, `${format(r.left!)} left`, `${format(r.left!)} باقي`)}
+          </b>
+        }
+      >
         {capped && r.limit! > 0 && (
           <div
             className="settings-meter"
@@ -341,19 +323,9 @@ function PlanAllowances({
             />
           </div>
         )}
-        {capped && (
-          <p className="settings-hint">
-            {t(lang, `${format(r.used ?? 0)} used`, `${format(r.used ?? 0)} مستخدم`)} ·{" "}
-            {givenOnce(r)
-              ? t(lang, `${format(r.limit!)} free, once`, `${format(r.limit!)} مجانًا، مرة وحدة`)
-              : t(lang, `${format(r.limit!)} a month`, `${format(r.limit!)} بالشهر`)}
-            {boughtLeft(r) > 0 &&
-              ` · ${t(lang, `${format(boughtLeft(r))} from top-ups`, `${format(boughtLeft(r))} مشحونة`)}`}
-            {r.resetsAt && ` · ${t(lang, "Renews", "بتتجدد")} ${settingsDate(r.resetsAt, lang)}`}
-          </p>
-        )}
-      </div>
-    </>
+      </SettingsRow>
+      <EmithTopUpRow lang={lang} />
+    </SettingsGroup>
   );
 }
 
@@ -373,46 +345,38 @@ function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
     packs.map((p) => `${format(p.requests)} ${en ? "for " : "بـ"}${packPrice(p)}`);
   const fee = packFeeParts(pack)?.fee;
   const level = groqRequestLevel(r);
-  const bought = boughtLeft(r);
   return (
     <SettingsRow
+      icon={Sparkles}
       label={t(lang, "Emith top-up", "شحن طلبات Emith")}
-      hint={t(
-        lang,
-        `Emith requests: ${list(true).join(", ")}${fee ? ` (${fee} service fee included)` : ""}. Pick one, and buy again as often as you like. Used after your monthly ones; they don't expire while you're subscribed.`,
-        `طلبات Emith: ${list(false).join("، ")}${fee ? ` (شامل ${fee} رسوم خدمة)` : ""}. اختار وحدة، وارجع اشحن كل ما بدك. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
-      )}
-    >
-      <p>
-        {givenOnce(r)
-          ? t(lang, `${format(r.left)} free ones left`, `${format(r.left)} مجانية باقية`)
-          : t(lang, `${format(r.left)} left this month`, `${format(r.left)} باقية هالشهر`)}
-        {bought > 0 &&
-          ` · ${t(lang, `${format(bought)} from top-ups`, `${format(bought)} مشحونة`)}`}
-      </p>
-      {level !== "ok" && (
-        <p className="settings-hint settings-danger-text">
-          {level === "out"
-            ? t(lang, "Your Emith requests are used up.", "خلصت طلبات Emith تبعتك.")
-            : t(lang, "You're running low on Emith requests.", "قرّبت تخلص طلبات Emith تبعتك.")}
-        </p>
-      )}
-      {paid ? (
-        <Link
-          to="/checkout"
-          search={{ pack: pack.slug } as never}
-          className="settings-button settings-button-primary settings-top-up"
-        >
-          {t(lang, "Top up Emith", "اشحن طلبات Emith")}
-        </Link>
-      ) : (
-        <p className="settings-hint">
-          {t(lang, "Top-ups are for subscribers. ", "الشحن للمشتركين بس. ")}
-          <Link to="/pricing" className="settings-text-link">
-            {t(lang, "See the plans", "شوف الخطط")}
-          </Link>
-        </p>
-      )}
-    </SettingsRow>
+      value={
+        <>
+          {level !== "ok" && (
+            <span className="settings-danger-text">
+              {level === "out"
+                ? t(lang, "Your Emith requests are used up. ", "خلصت طلبات Emith تبعتك. ")
+                : t(
+                    lang,
+                    "You’re running low on Emith requests. ",
+                    "قرّبت تخلص طلبات Emith تبعتك. ",
+                  )}
+            </span>
+          )}
+          {paid
+            ? t(
+                lang,
+                `${list(true).join(", ")}${fee ? ` (${fee} service fee included)` : ""}. Used after your monthly ones; they don’t expire while you’re subscribed.`,
+                `${list(false).join("، ")}${fee ? ` (شامل ${fee} رسوم خدمة)` : ""}. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
+              )
+            : t(
+                lang,
+                "Top-ups are for subscribers. See the plans.",
+                "الشحن للمشتركين بس. شوف الخطط.",
+              )}
+        </>
+      }
+      link={paid ? { to: "/checkout", search: { pack: pack.slug } as never } : { to: "/pricing" }}
+      end={paid && <span className="set-row-go">{t(lang, "Top up", "اشحن")}</span>}
+    />
   );
 }

@@ -1,0 +1,20 @@
+name: tmp settings bundle
+on:
+  push:
+    branches: ["claude/settings-and-language-picker-c6luyj"]
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bunx tsc --noEmit || true
+      - run: bunx eslint src/components/settings src/components/language src/lib/settings.ts || true
+      - run: node scripts/check-settings.mjs --print-bundle

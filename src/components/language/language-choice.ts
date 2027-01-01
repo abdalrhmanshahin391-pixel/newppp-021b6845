@@ -1,10 +1,9 @@
 import {
-  baseCode,
   SPOKEN_LANGUAGES,
   spokenLanguage,
   type SpokenLanguage,
 } from "../../lib/translate/languages.ts";
-import { ALSO, MOST_SPOKEN, REGIONS, placesOf } from "./language-facts.ts";
+import { ALSO, BY_USE, MOST_SPOKEN, placesOf } from "./language-facts.ts";
 
 /*
  * What the «Your language» list offers and in which order. Pure: the browser's own languages are
@@ -94,38 +93,23 @@ export function languagesOf(country: string): SpokenLanguage[] {
   );
 }
 
-/** Shown when the device says little, so the first cards are never only two. */
-const COMMON = ["es-419", "fr", "hi", "tr", "ru", "pt-br", "id", "zh"];
-const SHOWN = 8;
+const RANK = new Map(BY_USE.map((code, at) => [code, at]));
+
+/** Every language, the most common first (BY_USE). */
+const COMMON_FIRST: readonly SpokenLanguage[] = [...SPOKEN_LANGUAGES].sort(
+  (a, b) => (RANK.get(a.code) ?? BY_USE.length) - (RANK.get(b.code) ?? BY_USE.length),
+);
 
 /**
- * The few shown first: the likely one, the device's own, Arabic and English (what the lessons are
- * written in), the languages of the learner's country, then the most common ones up to eight.
+ * The whole list in the order it is shown: the language this device most likely belongs to and its
+ * own ones (nobody in Armenia scrolls to the middle for Armenian), then the most common first.
  */
-export function suggestedLanguages(
+export function listedLanguages(
   device: readonly SpokenLanguage[],
   country: string | null,
-  chosen: string | null,
 ): SpokenLanguage[] {
-  const codes = [
-    likelyLanguage(device, country, chosen).code,
-    ...device.slice(0, 3).map(({ code }) => code),
-    "ar",
-    "en",
-    ...(country ? languagesOf(country).slice(0, 3) : []).map(({ code }) => code),
-  ];
-  // One Spanish is enough here: the learner's own when it is already among them.
-  const bases = new Set(codes.map(baseCode));
-  codes.push(...COMMON.filter((code) => !bases.has(baseCode(code))));
-  return [...new Set(codes)].slice(0, SHOWN).flatMap((code) => spokenLanguage(code) ?? []);
-}
-
-/** The languages of a part of the world, by English name. */
-export function regionLanguages(id: string): SpokenLanguage[] {
-  const places = new Set<string>(REGIONS.find((region) => region.id === id)?.places.split(" "));
-  return SPOKEN_LANGUAGES.filter(({ code }) =>
-    placesOf(code).some((place) => places.has(place)),
-  ).sort((a, b) => a.en.localeCompare(b.en, "en"));
+  const first = [likelyLanguage(device, country, null), ...device.slice(0, 2)];
+  return [...new Map([...first, ...COMMON_FIRST].map((one) => [one.code, one])).values()];
 }
 
 // ---- search ---------------------------------------------------------------------------------------
@@ -259,23 +243,12 @@ export function foundLanguages(typed: string): SpokenLanguage[] {
   );
 }
 
-/**
- * Where an arrow key goes among cards `columns` to a row; any other key is not ours. In a list read
- * from the right the left arrow goes forward.
- */
-export function nextOption(
-  at: number,
-  key: string,
-  count: number,
-  columns = 1,
-  rtl = false,
-): number | null {
+/** Where a key takes the highlight in the list; null for any other key. */
+export function nextOption(at: number, key: string, count: number): number | null {
   if (!count) return null;
-  if (key === "ArrowDown" || key === "ArrowUp") {
-    const to = at + (key === "ArrowDown" ? columns : -columns);
-    if (columns === 1) return (to + count) % count;
-    return to >= 0 && to < count ? to : key === "ArrowDown" ? count - 1 : 0;
-  }
-  const step = key === "ArrowRight" ? 1 : key === "ArrowLeft" ? -1 : 0;
-  return step ? (at + (rtl ? -step : step) + count) % count : null;
+  if (key === "ArrowDown") return at < 0 ? 0 : Math.min(at + 1, count - 1);
+  if (key === "ArrowUp") return Math.max(at - 1, 0);
+  if (key === "PageDown") return Math.min(Math.max(at, 0) + 8, count - 1);
+  if (key === "PageUp") return Math.max(at - 8, 0);
+  return null;
 }

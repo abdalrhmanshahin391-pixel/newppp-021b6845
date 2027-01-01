@@ -13,9 +13,16 @@ import { spokenLanguage } from "./translate/languages.ts";
 /** "automatic", or the code of any language on the list (translate/languages.ts). */
 export type ExplanationLanguage = "automatic" | "ar" | "en" | (string & {});
 
-/** The choices a learner is shown: as they speak, their own language, and English beside it. */
-export function explanationChoices(learner: string): ExplanationLanguage[] {
-  return learner === "en" ? ["automatic", "ar", "en"] : [...new Set(["automatic", learner, "en"])];
+/**
+ * The few a learner is shown in a conversation: as they speak, their own language, and English
+ * beside it, and the one they picked in Settings (any language of the list) when it is another.
+ */
+export function explanationChoices(
+  learner: string,
+  current: ExplanationLanguage = "automatic",
+): ExplanationLanguage[] {
+  const few = learner === "en" ? ["automatic", "ar", "en"] : ["automatic", learner, "en"];
+  return [...new Set([...few, current])];
 }
 
 /** What a call understands. */

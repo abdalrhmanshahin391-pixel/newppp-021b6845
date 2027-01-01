@@ -1,14 +1,18 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { matchingSettings, settingsDate, settingsSection } from "./settings.ts";
+import {
+  SETTINGS_SECTIONS,
+  SETTINGS_TABS,
+  settingsDate,
+  settingsSection,
+  settingsTab,
+} from "./settings.ts";
 
-test("settings search finds destinations in either language and rejects unknown sections", () => {
-  assert.deepEqual(matchingSettings("كلمة السر"), ["security"]);
-  assert.deepEqual(matchingSettings("فاتورة"), ["billing"]);
-  assert.deepEqual(matchingSettings("password"), ["security"]);
-  assert.deepEqual(matchingSettings("receipt"), ["billing"]);
-  assert.deepEqual(matchingSettings("call time"), ["usage"]);
-  assert.deepEqual(matchingSettings("nothing-like-this"), []);
+test("every section's address opens a tab, and an unknown one opens the account", () => {
+  const tabs = SETTINGS_TABS.map((tab) => tab.section);
+  for (const section of SETTINGS_SECTIONS) assert.ok(tabs.includes(settingsTab(section)), section);
+  assert.equal(settingsTab("security"), "account");
+  assert.equal(settingsTab("usage"), "plan");
   assert.equal(settingsSection("billing"), "billing");
   assert.equal(settingsSection(["billing"]), "account");
   assert.equal(settingsSection("__proto__"), "account");

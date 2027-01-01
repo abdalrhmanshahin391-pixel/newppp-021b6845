@@ -1,148 +1,163 @@
 /*
- * Small facts the «Your language» picker needs about each language of the list: how people say
- * hello in it, and the countries where it is spoken, its main one first. Names of countries are not
- * kept here: the browser knows them in English and Arabic (Intl.DisplayNames). A greeting that is
- * not certain is left empty, and the language's own name stands in its place.
+ * Small facts the language window needs about each language of the list: the order they are shown
+ * in, the countries where each is spoken (its main one first) and its flag. Names of countries are
+ * not kept here: the browser knows them in English and Arabic (Intl.DisplayNames).
  */
 
-/** code: "greeting | countries" */
-const FACTS: Record<string, string> = {
-  ar: "مرحبًا | SA EG JO SY LB PS IQ AE KW QA BH OM YE SD LY TN DZ MA MR",
-  en: "Hello | GB US CA AU NZ IE",
-  es: "Hola | ES",
-  "es-mx": "Hola | MX US",
-  "es-419": "Hola | CO AR PE VE CL EC GT CU BO DO HN PY SV NI CR PA UY PR US",
-  fr: "Bonjour | FR BE CH LU MC CI SN CM CD ML BF NE MG GN TD BJ TG CG GA",
-  "pt-br": "Olá | BR",
-  pt: "Olá | PT AO MZ CV GW ST TL",
-  de: "Hallo | DE AT CH LI LU",
-  it: "Ciao | IT CH SM VA",
-  tr: "Merhaba | TR CY",
-  ru: "Привет | RU BY KZ KG",
-  uk: "Привіт | UA",
-  fa: "سلام | IR",
-  ur: "السلام علیکم | PK IN",
-  hi: "नमस्ते | IN",
-  bn: "হ্যালো | BD IN",
-  id: "Halo | ID",
-  ms: "Helo | MY BN SG",
-  zh: "你好 | CN SG",
-  "zh-hant": "你好 | TW HK MO",
-  ja: "こんにちは | JP",
-  ko: "안녕하세요 | KR KP",
-  vi: "Xin chào | VN",
-  th: "สวัสดี | TH",
-  fil: "Kumusta | PH",
-  pl: "Cześć | PL",
-  ro: "Salut | RO MD",
-  nl: "Hallo | NL BE SR",
-  el: "Γεια σου | GR CY",
-  cs: "Ahoj | CZ",
-  sk: "Ahoj | SK",
-  hu: "Szia | HU",
-  sv: "Hej | SE FI",
-  da: "Hej | DK GL",
-  no: "Hei | NO",
-  fi: "Hei | FI",
-  bg: "Здравей | BG",
-  sr: "Здраво | RS BA ME",
-  hr: "Bok | HR BA",
-  bs: "Zdravo | BA",
-  sl: "Živjo | SI",
-  mk: "Здраво | MK",
-  sq: "Përshëndetje | AL XK MK",
-  lt: "Labas | LT",
-  lv: "Sveiki | LV",
-  et: "Tere | EE",
-  hy: "Բարև | AM",
-  ka: "გამარჯობა | GE",
-  az: "Salam | AZ",
-  kk: "Сәлем | KZ",
-  uz: "Salom | UZ",
-  ky: "Салам | KG",
-  tg: "Салом | TJ",
-  mn: "Сайн уу | MN",
-  he: "שלום | IL",
-  ku: "Silav | TR SY",
-  ckb: "سڵاو | IQ IR",
-  ps: "سلام | AF PK",
-  pa: "ਸਤ ਸ੍ਰੀ ਅਕਾਲ | IN",
-  gu: "નમસ્તે | IN",
-  mr: "नमस्कार | IN",
-  ne: "नमस्ते | NP",
-  ta: "வணக்கம் | IN LK SG",
-  te: "నమస్కారం | IN",
-  kn: "ನಮಸ್ಕಾರ | IN",
-  ml: "നമസ്കാരം | IN",
-  si: "ආයුබෝවන් | LK",
-  km: "សួស្តី | KH",
-  lo: "ສະບາຍດີ | LA",
-  my: "မင်္ဂလာပါ | MM",
-  sw: "Hujambo | TZ KE UG CD",
-  am: "ሰላም | ET",
-  so: " | SO DJ ET KE",
-  ha: "Sannu | NG NE",
-  yo: "Ẹ n lẹ | NG BJ",
-  ig: "Ndewo | NG",
-  zu: "Sawubona | ZA",
-  af: "Hallo | ZA NA",
-  ca: "Hola | ES AD",
-  "fr-ca": "Bonjour | CA",
-  "sr-latn": "Zdravo | RS ME BA",
-  nn: "Hei | NO",
-  "fa-af": "سلام | AF",
-  "uz-cyrl": "Салом | UZ",
-  hyw: "Բարեւ | LB SY TR",
-  jv: "Halo | ID",
-  su: "Sampurasun | ID",
-  ceb: "Kumusta | PH",
-  ilo: "Kumusta | PH",
-  or: "ନମସ୍କାର | IN",
-  as: "নমস্কাৰ | IN",
-  mai: "प्रणाम | IN NP",
-  sd: "سلام | PK",
-  om: "Akkam | ET",
-  ti: "ሰላም | ER ET",
-  rw: "Muraho | RW",
-  rn: "Amahoro | BI",
-  lg: " | UG",
-  ny: "Moni | MW ZM",
-  sn: "Mhoro | ZW",
-  xh: "Molo | ZA",
-  st: "Dumela | LS ZA",
-  nso: "Dumela | ZA",
-  tn: "Dumela | BW ZA",
-  ts: "Avuxeni | ZA",
-  ss: "Sawubona | SZ ZA",
-  mg: "Salama | MG",
-  ln: "Mbote | CD CG",
-  wo: "Salaam aleekum | SN GM",
-  bm: "I ni ce | ML",
-  tw: " | GH",
-  ee: " | GH TG",
-  kab: "Azul | DZ",
-  be: "Прывітанне | BY",
-  eu: "Kaixo | ES FR",
-  gl: "Ola | ES",
-  cy: "Helo | GB",
-  ga: "Dia duit | IE",
-  gd: "Halò | GB",
-  is: "Halló | IS",
-  fo: " | FO",
-  lb: "Moien | LU",
-  mt: " | MT",
-  yi: "שלום | US IL",
-  tk: "Salam | TM",
-  ug: " | CN KZ",
-  tt: "Сәлам | RU",
-  ba: "Сәләм | RU",
-  ce: " | RU",
-  ht: "Bonjou | HT",
-  qu: "Rimaykullayki | PE BO EC",
-  gn: "Mba'éichapa | PY",
-  mi: "Kia ora | NZ",
-  sm: "Talofa | WS",
+/** code: the countries where it is spoken, its home first. */
+const PLACES: Record<string, string> = {
+  ar: "SA EG JO SY LB PS IQ AE KW QA BH OM YE SD LY TN DZ MA MR",
+  en: "GB US CA AU NZ IE",
+  es: "ES",
+  "es-mx": "MX US",
+  "es-419": "CO AR PE VE CL EC GT CU BO DO HN PY SV NI CR PA UY PR US",
+  fr: "FR BE CH LU MC CI SN CM CD ML BF NE MG GN TD BJ TG CG GA",
+  "pt-br": "BR",
+  pt: "PT AO MZ CV GW ST TL",
+  de: "DE AT CH LI LU",
+  it: "IT CH SM VA",
+  tr: "TR CY",
+  ru: "RU BY KZ KG",
+  uk: "UA",
+  fa: "IR",
+  ur: "PK IN",
+  hi: "IN",
+  bn: "BD IN",
+  id: "ID",
+  ms: "MY BN SG",
+  zh: "CN SG",
+  "zh-hant": "TW HK MO",
+  ja: "JP",
+  ko: "KR KP",
+  vi: "VN",
+  th: "TH",
+  fil: "PH",
+  pl: "PL",
+  ro: "RO MD",
+  nl: "NL BE SR",
+  el: "GR CY",
+  cs: "CZ",
+  sk: "SK",
+  hu: "HU",
+  sv: "SE FI",
+  da: "DK GL",
+  no: "NO",
+  fi: "FI",
+  bg: "BG",
+  sr: "RS BA ME",
+  hr: "HR BA",
+  bs: "BA",
+  sl: "SI",
+  mk: "MK",
+  sq: "AL XK MK",
+  lt: "LT",
+  lv: "LV",
+  et: "EE",
+  hy: "AM",
+  ka: "GE",
+  az: "AZ",
+  kk: "KZ",
+  uz: "UZ",
+  ky: "KG",
+  tg: "TJ",
+  mn: "MN",
+  he: "IL",
+  ku: "TR SY",
+  ckb: "IQ IR",
+  ps: "AF PK",
+  pa: "IN",
+  gu: "IN",
+  mr: "IN",
+  ne: "NP",
+  ta: "IN LK SG",
+  te: "IN",
+  kn: "IN",
+  ml: "IN",
+  si: "LK",
+  km: "KH",
+  lo: "LA",
+  my: "MM",
+  sw: "TZ KE UG CD",
+  am: "ET",
+  so: "SO DJ ET KE",
+  ha: "NG NE",
+  yo: "NG BJ",
+  ig: "NG",
+  zu: "ZA",
+  af: "ZA NA",
+  ca: "ES AD",
+  "fr-ca": "CA",
+  "sr-latn": "RS ME BA",
+  nn: "NO",
+  "fa-af": "AF",
+  "uz-cyrl": "UZ",
+  hyw: "LB SY TR",
+  jv: "ID",
+  su: "ID",
+  ceb: "PH",
+  ilo: "PH",
+  or: "IN",
+  as: "IN",
+  mai: "IN NP",
+  sd: "PK",
+  om: "ET",
+  ti: "ER ET",
+  rw: "RW",
+  rn: "BI",
+  lg: "UG",
+  ny: "MW ZM",
+  sn: "ZW",
+  xh: "ZA",
+  st: "LS ZA",
+  nso: "ZA",
+  tn: "BW ZA",
+  ts: "ZA",
+  ss: "SZ ZA",
+  mg: "MG",
+  ln: "CD CG",
+  wo: "SN GM",
+  bm: "ML",
+  tw: "GH",
+  ee: "GH TG",
+  kab: "DZ",
+  be: "BY",
+  eu: "ES FR",
+  gl: "ES",
+  cy: "GB",
+  ga: "IE",
+  gd: "GB",
+  is: "IS",
+  fo: "FO",
+  lb: "LU",
+  mt: "MT",
+  yi: "US IL",
+  tk: "TM",
+  ug: "CN KZ",
+  tt: "RU",
+  ba: "RU",
+  ce: "RU",
+  ht: "HT",
+  qu: "PE BO EC",
+  gn: "PY",
+  mi: "NZ",
+  sm: "WS",
 };
+
+/**
+ * The order of the list: the most common languages first, the least used last. Arabic and English
+ * (what the lessons are written in), then by how many people speak each one, from the population
+ * tables of Unicode's CLDR 49 (territoryInfo), weighted to who learns here: times 4 for the
+ * languages around Arabic speakers (French, Turkish, Persian, Urdu, Kurdish, German and the Spanish
+ * of Spain), times 2 for the other languages of Europe, a quarter for a language that is not the
+ * official one of any country. Each form of a language (Mexico, Quebec) counts its own speakers.
+ */
+export const BY_USE: readonly string[] = (
+  "ar en fr zh ur hi de ru tr bn fa es-419 pt-br sw es id it ja es-mx pt vi ta pl ko fil nl ps " +
+  "th uk ro am zh-hant my ms uz yo ku sv mg cs te mr hu el jv ckb ne fa-af ny so ca gu sr-latn " +
+  "bg km si da sr sn sk sq hr kk wo kn rw qu fi ml or fr-ca no ti pa tg ha sd az om ht he hy ka " +
+  "rn su ig bs tk ceb st tn be lo uz-cyrl gn mai lt as sl zu tw mk mn ky ilo xh bm af ss lv ug " +
+  "et lg nso nn ee ts ga ln kab tt gl mt lb ce is ba eu sm hyw cy yi mi fo gd"
+).split(" ");
 
 /** Other names people look for a language by, beside its own and its English one. */
 export const ALSO: Record<string, string> = {
@@ -179,13 +194,33 @@ export const ALSO: Record<string, string> = {
   he: "Ivrit",
 };
 
-const fact = (code: string, part: 0 | 1) => (FACTS[code] ?? "|").split("|")[part].trim();
-
-/** "Hello" in a language; "" when it is not kept. */
-export const helloIn = (code: string): string => fact(code, 0);
-
 /** The countries a language is spoken in, its main one first ("MX", "US"). */
-export const placesOf = (code: string): string[] => fact(code, 1).split(" ").filter(Boolean);
+export const placesOf = (code: string): string[] => (PLACES[code] ?? "").split(" ").filter(Boolean);
+
+/** Flags that are not the one of the language's first country (ISO codes, public/flags/round). */
+const FLAGS: Record<string, string | null> = {
+  ca: "es-ct",
+  gl: "es-ga",
+  eu: "es-pv",
+  cy: "gb-wls",
+  gd: "gb-sct",
+  ku: "iq-kr",
+  ckb: "iq-kr",
+  hyw: "am",
+  // No flag of its own: its first letter stands there.
+  ug: null,
+  yi: null,
+};
+
+/** One language of many countries: a learner sees the flag of their own country, when it is one. */
+const MANY_HOMES = new Set(["ar", "en", "es-419"]);
+
+/** The round flag beside a language ("sa"), or null for a letter. `country` is the device's. */
+export function flagOf(code: string, country: string | null = null): string | null {
+  const places = placesOf(code);
+  if (country && MANY_HOMES.has(code) && places.includes(country)) return country.toLowerCase();
+  return code in FLAGS ? FLAGS[code] : (places[0]?.toLowerCase() ?? null);
+}
 
 /** Where the home of a language does not say which ones most people there speak. */
 export const MOST_SPOKEN: Record<string, string> = {
@@ -202,54 +237,6 @@ export const MOST_SPOKEN: Record<string, string> = {
   US: "en es-mx",
   ZA: "zu xh af",
 };
-
-/** The parts of the world the list is looked through by; a country may stand in two. */
-export const REGIONS = [
-  {
-    id: "middle-east",
-    en: "Middle East",
-    ar: "الشرق الأوسط",
-    places: "SA EG JO SY LB PS IQ AE KW QA BH OM YE IR TR IL AM AZ GE CY",
-  },
-  {
-    id: "europe",
-    en: "Europe",
-    ar: "أوروبا",
-    places:
-      "GB IE FR BE CH LU MC DE AT LI IT SM ES AD PT NL PL RO MD GR CY CZ SK HU SE FI DK NO BG RS BA ME HR SI MK AL XK LT LV EE UA BY RU IS FO MT AM GE AZ TR",
-  },
-  {
-    id: "south-asia",
-    en: "South Asia",
-    ar: "جنوب آسيا",
-    places: "IN PK BD NP LK AF",
-  },
-  {
-    id: "east-asia",
-    en: "East Asia",
-    ar: "شرق آسيا",
-    places: "CN TW HK MO JP KR KP VN TH KH LA MM MY SG BN ID PH TL MN",
-  },
-  {
-    id: "central-asia",
-    en: "Central Asia",
-    ar: "آسيا الوسطى",
-    places: "KZ UZ KG TJ TM AF MN",
-  },
-  {
-    id: "africa",
-    en: "Africa",
-    ar: "أفريقيا",
-    places:
-      "EG SD LY TN DZ MA MR CI SN CM CD ML BF NE MG GN TD BJ TG CG GA AO MZ CV GW ST TZ KE UG ET SO DJ NG ZA NA ER RW BI MW ZM ZW LS BW SZ GM GH",
-  },
-  {
-    id: "americas",
-    en: "Americas & Pacific",
-    ar: "الأمريكيتين والمحيط",
-    places: "US CA MX CO AR PE VE CL EC GT CU BO DO HN PY SV NI CR PA UY PR BR HT SR GL AU NZ WS",
-  },
-] as const;
 
 /**
  * The country of a clock, where people often keep their phone in English: what tells a phone in

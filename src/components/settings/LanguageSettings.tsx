@@ -1,36 +1,24 @@
-import { LanguagePicker } from "@/components/language/LanguagePicker";
-import { LearnerLanguagePicker } from "@/components/language/LearnerLanguagePicker";
+import { ExplainsInRow, LearningRow, YourLanguageRow } from "@/components/language/LanguageRows";
 import { settingsText as t, type SettingsLang } from "@/lib/settings";
-import { SettingsRow } from "./SettingsControls";
+import { SettingsGroup } from "./SettingsControls";
 
 /**
- * Settings → Languages: the learner's own language («لغتك», what Uzywa explains and translates
- * in) and the language being learned. The site itself is always in English (no switch). Each saves on its own,
- * the moment it is picked, so this section has nothing to save and never blocks leaving.
+ * Settings → Languages: the language the learner speaks («لغتك»), the one Uzywa explains in and the
+ * one being learned. The site itself is always in English (no switch). Each saves on its own, the
+ * moment it is picked, so there is nothing to save here.
  */
 export function LanguageSettings({ lang }: { lang: SettingsLang }) {
   return (
-    <div>
-      <SettingsRow
-        label={t(lang, "Your language", "لغتك")}
-        hint={t(
-          lang,
-          "Uzywa explains, translates and builds your flashcards in it. Words in the language you learn stay as they are.",
-          "يوزيوا بتشرح وبتترجم وبتعمل بطاقاتك فيها. الكلمات باللغة اللي بتتعلمها بتضل زي ما هي.",
-        )}
-      >
-        <LearnerLanguagePicker />
-      </SettingsRow>
-      <SettingsRow
-        label={t(lang, "Learning", "بتتعلّم")}
-        hint={t(
-          lang,
-          "Your cards, lessons and conversations stay separate for each language.",
-          "بطاقاتك ودروسك ومحادثاتك بتنفصل لكل لغة.",
-        )}
-      >
-        <LanguagePicker />
-      </SettingsRow>
-    </div>
+    <SettingsGroup
+      note={t(
+        lang,
+        "Lessons, books and translations come in your language. Uzywa’s own answers come in the one she explains in.",
+        "الدروس والكتب والترجمة بتطلع بلغتك. أجوبة يوزيوا نفسها بتطلع باللغة اللي بتشرح فيها.",
+      )}
+    >
+      <YourLanguageRow />
+      <ExplainsInRow />
+      <LearningRow />
+    </SettingsGroup>
   );
 }

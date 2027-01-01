@@ -1,11 +1,11 @@
 import { useRef, useState, type FormEvent } from "react";
-import { Eye, EyeOff, Loader2 } from "lucide-react";
+import { Eye, EyeOff, KeyRound, Loader2, MailCheck } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { RobotCheck, type RobotCheckHandle } from "@/components/auth/RobotCheck";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { isRobotCheckError } from "@/lib/robot-check";
 import { settingsText as t, type SettingsLang } from "@/lib/settings";
-import { SettingsNotice, SettingsRow } from "./SettingsControls";
+import { SettingsGroup, SettingsNotice, SettingsRow, SettingsWindow } from "./SettingsControls";
 
 function PasswordField({
   id,
@@ -66,6 +66,7 @@ function PasswordField({
 }
 export function SecuritySettings({ lang }: { lang: SettingsLang }) {
   const { user } = useAuth();
+  const [open, setOpen] = useState(false);
   const [current, setCurrent] = useState("");
   const [password, setPassword] = useState("");
   const [confirmation, setConfirmation] = useState("");
@@ -136,17 +137,6 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
       setSendingReset(false);
     }
   }
-  const resetButton = (className: string, label: string) => (
-    <button
-      type="button"
-      className={className}
-      disabled={sendingReset}
-      aria-busy={sendingReset || undefined}
-      onClick={() => void sendResetLink()}
-    >
-      {sendingReset ? t(lang, "Sending…", "جاري الإرسال…") : label}
-    </button>
-  );
   const robotCheck = (
     <RobotCheck
       ref={robot}
@@ -227,6 +217,7 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
         setCurrent("");
         setPassword("");
         setConfirmation("");
+        setOpen(false);
         setMessage({
           kind: "success",
           text: t(lang, "Your password has been changed.", "تم تغيير كلمة المرور."),
@@ -246,106 +237,153 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
       setBusy(false);
     }
   }
-  if (!hasPassword)
-    return (
-      <SettingsRow
-        label={t(lang, "Sign-in method", "طريقة تسجيل الدخول")}
-        hint={t(
-          lang,
-          "Your account uses a connected sign-in provider.",
-          "حسابك يستخدم مزوّد تسجيل دخول مرتبطًا.",
-        )}
-      >
-        <p>
-          {t(
-            lang,
-            "We can email you a link to set a password for email sign-in.",
-            "منبعتلك رابط على بريدك لتحط كلمة مرور للدخول بالبريد.",
-          )}
+  function close() {
+    setOpen(false);
+    setCurrent("");
+    setPassword("");
+    setConfirmation("");
+    setMessage(null);
+    setInvalid(null);
+  }
+  const field = (
+    id: string,
+    label: string,
+    value: string,
+    change: (value: string) => void,
+    hint?: string,
+  ) => (
+    <div className="settings-field">
+      <label htmlFor={id} className="settings-label">
+        {label}
+      </label>
+      <PasswordField
+        id={id}
+        value={value}
+        onChange={(next) => {
+          change(next);
+          setMessage(null);
+          setInvalid(null);
+        }}
+        invalid={invalid === id}
+        current={id === "settings-current-password"}
+        busy={busy}
+        lang={lang}
+      />
+      {hint && (
+        <p className="settings-hint" id={`${id}-hint`}>
+          {hint}
         </p>
-        {resetButton(
-          "settings-button settings-button-secondary",
-          t(lang, "Email me a password link", "ابعتلي رابط كلمة المرور"),
-        )}
-        {robotCheck}
-        {resetNotice}
-      </SettingsRow>
-    );
-  return (
-    <form onSubmit={submit}>
-      <SettingsRow
-        id="settings-current-password"
-        label={t(lang, "Current password", "كلمة المرور الحالية")}
-      >
-        <PasswordField
-          id="settings-current-password"
-          value={current}
-          onChange={(value) => {
-            setCurrent(value);
-            setMessage(null);
-            setInvalid(null);
-          }}
-          invalid={invalid === "settings-current-password"}
-          current
-          busy={busy}
-          lang={lang}
-        />
-      </SettingsRow>
-      <SettingsRow
-        id="settings-new-password"
-        label={t(lang, "New password", "كلمة المرور الجديدة")}
-        hint={t(
-          lang,
-          "Use at least 6 characters and choose a password unique to this account.",
-          "استخدم 6 أحرف على الأقل وكلمة مرور خاصة بهذا الحساب.",
-        )}
-      >
-        <PasswordField
-          id="settings-new-password"
-          busy={busy}
-          value={password}
-          onChange={(value) => {
-            setPassword(value);
-            setMessage(null);
-            setInvalid(null);
-          }}
-          invalid={invalid === "settings-new-password"}
-          lang={lang}
-        />
-      </SettingsRow>
-      <SettingsRow
-        id="settings-confirm-password"
-        label={t(lang, "Confirm new password", "تأكيد كلمة المرور الجديدة")}
-      >
-        <PasswordField
-          id="settings-confirm-password"
-          busy={busy}
-          value={confirmation}
-          onChange={(value) => {
-            setConfirmation(value);
-            setMessage(null);
-            setInvalid(null);
-          }}
-          invalid={invalid === "settings-confirm-password"}
-          lang={lang}
-        />
-      </SettingsRow>
-      {message && (
-        <SettingsNotice id="settings-security-message" kind={message.kind}>
-          {message.text}
-        </SettingsNotice>
       )}
-      {robotCheck}
-      {resetNotice}
-      <div className="settings-actions">
-        {resetButton("settings-text-link", t(lang, "Forgot your password?", "نسيت كلمة المرور؟"))}
-        <button type="submit" className="settings-button settings-button-primary" disabled={busy}>
-          {busy && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
-          {busy
-            ? t(lang, "Updating…", "جاري التحديث…")
-            : t(lang, "Change password", "تغيير كلمة المرور")}
-        </button>
-      </div>
-    </form>
+    </div>
+  );
+  return (
+    <SettingsGroup id="settings-security" title={t(lang, "Security", "الأمان")}>
+      {hasPassword && (
+        <SettingsRow
+          icon={KeyRound}
+          label={t(lang, "Password", "كلمة المرور")}
+          value={t(lang, "Change your password", "غيّر كلمة المرور")}
+          popup
+          onClick={() => {
+            setMessage(null);
+            setOpen(true);
+          }}
+        >
+          {message?.kind === "success" && (
+            <SettingsNotice kind="success">{message.text}</SettingsNotice>
+          )}
+        </SettingsRow>
+      )}
+      <SettingsRow
+        icon={MailCheck}
+        label={
+          hasPassword
+            ? t(lang, "Forgot your password?", "نسيت كلمة المرور؟")
+            : t(lang, "Set a password", "حط كلمة مرور")
+        }
+        value={
+          hasPassword
+            ? t(
+                lang,
+                "We email you a link to choose a new one.",
+                "منبعتلك رابط على بريدك تختار فيه وحدة جديدة.",
+              )
+            : t(
+                lang,
+                "You sign in with another service. We can email you a link to set a password too.",
+                "إنت بتدخل بخدمة ثانية. منبعتلك رابط على بريدك لتحط كلمة مرور كمان.",
+              )
+        }
+        end={
+          <button
+            type="button"
+            className="settings-button settings-button-secondary"
+            disabled={sendingReset}
+            aria-busy={sendingReset || undefined}
+            onClick={() => void sendResetLink()}
+          >
+            {sendingReset
+              ? t(lang, "Sending…", "جاري الإرسال…")
+              : t(lang, "Email me a link", "ابعتلي رابط")}
+          </button>
+        }
+      >
+        {robotCheck}
+        {reset && (
+          <SettingsNotice id="settings-reset-message" kind={reset.kind}>
+            {reset.text}
+          </SettingsNotice>
+        )}
+      </SettingsRow>
+      <SettingsWindow
+        open={open}
+        onClose={close}
+        busy={busy}
+        keep={!!(current || password || confirmation)}
+        title={t(lang, "Change password", "تغيير كلمة المرور")}
+        lang={lang}
+      >
+        <form onSubmit={submit}>
+          {field(
+            "settings-current-password",
+            t(lang, "Current password", "كلمة المرور الحالية"),
+            current,
+            setCurrent,
+          )}
+          {field(
+            "settings-new-password",
+            t(lang, "New password", "كلمة المرور الجديدة"),
+            password,
+            setPassword,
+            t(
+              lang,
+              "At least 6 characters, and only for this account.",
+              "6 أحرف على الأقل، وبس لهذا الحساب.",
+            ),
+          )}
+          {field(
+            "settings-confirm-password",
+            t(lang, "Confirm new password", "تأكيد كلمة المرور الجديدة"),
+            confirmation,
+            setConfirmation,
+          )}
+          {message?.kind === "error" && (
+            <p id="settings-security-message" className="settings-inline-error" role="alert">
+              {message.text}
+            </p>
+          )}
+          <button
+            type="submit"
+            className="settings-button settings-button-primary settings-window-save"
+            disabled={busy}
+          >
+            {busy && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
+            {busy
+              ? t(lang, "Updating…", "جاري التحديث…")
+              : t(lang, "Change password", "تغيير كلمة المرور")}
+          </button>
+        </form>
+      </SettingsWindow>
+    </SettingsGroup>
   );
 }

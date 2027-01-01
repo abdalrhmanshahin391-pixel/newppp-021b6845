@@ -53,8 +53,7 @@ export function ExplanationLanguageControl({
   const segmented = variant === "segmented";
   const { value, setValue } = useExplanationLanguage();
   const { code } = useLearnerLanguage();
-  const choices = explanationChoices(code);
-  // A choice from before the learner changed their language may not be one of these.
+  const choices = explanationChoices(code, value);
   const at = choices.indexOf(value);
   const labelId = useId();
   const hintId = useId();
