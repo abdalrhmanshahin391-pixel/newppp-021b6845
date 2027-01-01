@@ -88,8 +88,7 @@ def romance(dictionary, voice):
     g2p = EspeakG2P(language=dictionary)
 
     def say(text):
-        # French sets its marks apart ("Et toi ?"): the space would be read as a word of its own.
-        phonemes = g2p(re.sub(r"\s+([?!;:,.])", r"\1", spoken(text)))[0]
+        phonemes = g2p(spoken(text))[0]
         with torch.no_grad():
             made = model(phonemes, style[len(phonemes) - 1], 1.0, return_output=True)
         known = [p for p in phonemes if p in model.vocab]

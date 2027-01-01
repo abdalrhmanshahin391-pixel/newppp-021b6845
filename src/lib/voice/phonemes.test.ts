@@ -56,6 +56,40 @@ const armenianDictionary = (text: string) =>
     " ",
   );
 
+// French and Spanish are added in the same way, each to a dictionary of its own.
+for (const [lang, about, lines] of [
+  [
+    "fr",
+    "name French (France)\nlanguage fr-fr\nlanguage fr\n\ndictrules 1\ntunes s3 c3 q3 e3\n",
+    [
+      ["Ma grand-mère est gentille.", "ma ɡʁˈɑ̃mˈɛʁ ɛ ʒɑ̃tˈij."],
+      ["L'eau est froide.", "lˈo ɛ fʁwˈad."],
+      ["Et toi?", "e twˈa?"],
+    ],
+  ],
+  [
+    "es",
+    "name Spanish (Spain)\nlanguage es\ndictrules 1\ntunes s6 c6 q6 e6\n",
+    [["El niño está celoso de su hermana.", "el nˈiɲo estˈa θelˈoso ðe su eɾmˈana."]],
+  ],
+] as const) {
+  const romance = await start();
+  const dict = readFileSync(
+    new URL(`../../../public/voice-engine/${lang}_dict.bin`, import.meta.url),
+  );
+  romance.FS_createPath("/", `${SOUNDS.slice(1)}/lang/roa`, true, true);
+  romance.FS_createDataFile(SOUNDS, `${lang}_dict`, new Uint8Array(dict), true, true, true);
+  const text = new TextEncoder().encode(about);
+  romance.FS_createDataFile(`${SOUNDS}/lang/roa`, lang, text, true, true, true);
+  const voice = new romance.eSpeakNGWorker();
+  voice.set_voice(lang, "", 0, 0, 0);
+  const says = (line: string) =>
+    (voice.synthesize_and_get_phonemes(line, () => false) as string).replace(/\s*\n\s*/g, " ");
+  test(`${lang}: the sounds are the ones the recordings use`, () => {
+    for (const [line, sounds] of lines) assert.equal(phonemesOf(line, lang, says), sounds);
+  });
+}
+
 test("Armenian sounds, in the letters that the voice says best", () => {
   for (const [text, sounds] of [
     ["Քանի՞ տարեկան է քո եղբայրը։", "kʰanˈi tˌaɾekˈan e kʰˈo jeʁbˈajɾə?"],

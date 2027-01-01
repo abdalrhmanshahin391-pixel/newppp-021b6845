@@ -6,18 +6,23 @@ on:
   workflow_dispatch:
     inputs:
       langs:
-        description: "Languages to record: de, en, fr, es, with commas"
+        description: "Languages to record: some of de, en, fr and es with commas, or ja, or ko"
         required: true
         default: "fr,es"
+      trial:
+        description: "Only a handful of lines, and nothing kept"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
-  group: shadowing-voice
+  group: shadowing-voice-${{ inputs.langs }}
   cancel-in-progress: true
 env:
   PARTS: 16
 jobs:
   record:
+    if: inputs.langs != 'ja' && inputs.langs != 'ko'
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     strategy:
@@ -49,11 +54,52 @@ jobs:
         with:
           name: voice-${{ matrix.part }}
           path: out
+  # Japanese and Korean (voice-library/asian): a bigger voice that is slower to read, and two listeners
+  # that send back what it reads wrongly.
+  asian:
+    if: inputs.langs == 'ja' || inputs.langs == 'ko'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.trial && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 numpy soundfile huggingface_hub faster-whisper
+          if [ "${{ inputs.langs }}" = ja ]; then pip install -q pyopenjtalk; fi
+          node scripts/voice-library/texts.mjs > voice-texts.json
+          node scripts/voice-library/asian/texts.mjs voice-texts.json ${{ inputs.langs }} > lines.json
+      - name: Reading and listening, and the doubtful ones again
+        run: |
+          here=scripts/voice-library/asian
+          part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || 20 }}"
+          for take in 0 1 2 3; do python $here/read.py $part $take; python $here/listen.py $part; done
+          python $here/pack.py $part out
+      - if: inputs.trial
+        run: for file in $(ls work/*.0.wav | head -12); do ffmpeg -v error -y -i $file -ac 1 -b:a 64k x.mp3; echo "MP3 $(basename $file .wav) $(base64 -w0 x.mp3)"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out
   # The clips of a language become one file of the release. The site keeps every stretch of it for good
   # (see src/lib/voice/voice-files.ts), so once its list (public/voice/<lang>.txt) is live, a new
   # recording needs a new name here and there.
   keep:
-    needs: record
+    needs: [record, asian]
+    # Whole or not at all: a part that broke off is run again before anything is kept.
+    if: always() && !inputs.trial && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -98,6 +144,7 @@ jobs:
         run: |
           for lang in ${LANGS//,/ }; do gzip -9c public/voice/$lang.txt | base64 -w 200 | sed "s/^/LIST-$lang /"; done
           gzip -9c out/doubts.json | base64 -w 200 | sed 's/^/DOUBT /'
+          [[ "$LANGS" = ja || "$LANGS" = ko ]] && exit 0
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q numpy huggingface_hub
           python scripts/voice-engine/export_style.py public/voice-engine
