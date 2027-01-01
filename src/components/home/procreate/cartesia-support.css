@@ -115,12 +115,13 @@
     opacity 0.7s var(--ct-ease),
     translate 0.7s var(--ct-ease);
 }
-.uz-ct-grid[data-shown] :is(.uz-ct-card, .uz-ct-for) {
+.uz-ct-grid[data-shown] .uz-ct-card,
+.uz-ct-big[data-typing] ~ .uz-ct-for {
   opacity: 1;
   translate: none;
 }
 /* «for supporting Uzywa.» comes when the name is typed. */
-.uz-ct-grid[data-shown] .uz-ct-for {
+.uz-ct-big[data-typing] ~ .uz-ct-for {
   transition-delay: 1.15s;
 }
 
