@@ -99,9 +99,10 @@ def slips(a, b):
         last, row[0] = row[0], i
         for j, y in enumerate(b, 1): last, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, last + (x != y))
     return row[-1]
+pcm = lambda f: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-af", "apad=pad_dur=0.5", "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
 total = {}
 for name, (v, t, sec, took, p) in made.items():
-    heard = "".join(x.text for x in ears.transcribe(str(out / f"{name}.mp3"), language=lang, beam_size=5, condition_on_previous_text=False)[0]).strip()
+    heard = "".join(x.text for x in ears.transcribe(pcm(out / f"{name}.mp3"), language=lang, beam_size=5, condition_on_previous_text=False)[0]).strip()
     a, b = bare(t), bare(heard); n = slips(a, b)
     w = total.setdefault(v, dict(slips=0, letters=0, clean=0, n=0, sec=0, took=0, sentence_slips=0, sentence_letters=0))
     w["slips"] += n; w["letters"] += len(a); w["clean"] += n == 0; w["n"] += 1; w["sec"] += sec; w["took"] += took
