@@ -76,7 +76,6 @@ const CASES=${JSON.stringify(CASES)};
 const q=new URLSearchParams(location.search);
 i18n.use(initReactI18next).init({lng:'ar',fallbackLng:'en',resources:{ar:{translation:{}},en:{translation:{}}},interpolation:{escapeValue:false}});
 document.documentElement.dir='rtl';
-if(q.get('look'))document.documentElement.dataset.look=q.get('look');
 const root=createRoot(document.getElementById('app'));
 window.phrases=[];
 if(q.has('say')){
@@ -126,9 +125,7 @@ for (const folder of ["rita", "rita-study"])
     for (const token of text.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
   }
 const css =
-  compiler.build([...tokens]) +
-  result.outputFiles.find((f) => f.path.endsWith(".css")).text +
-  (process.env.LOOK_CSS ? await readFile(process.env.LOOK_CSS, "utf8") : "");
+  compiler.build([...tokens]) + result.outputFiles.find((f) => f.path.endsWith(".css")).text;
 
 const server = createServer(async (req, res) => {
   const { pathname } = new URL(req.url, "http://localhost");
@@ -177,7 +174,10 @@ function wrongOrder() {
     words.forEach((word, i) => {
       const next = words[i + 1];
       if (!next || !word.box || !next.box) return;
-      if (Math.abs(word.box.bottom - next.box.bottom) > word.box.height * 0.6) return;
+      if (Math.abs(word.box.bottom - next.box.bottom) > word.box.height * 0.6) {
+        if (!/[\p{L}\p{N}]/u.test(next.text)) wrong.push(`${next.text} alone on a new line`);
+        return;
+      }
       const same = word.phrase && word.phrase === next.phrase;
       const left = same
         ? arabic.test(word.phrase.textContent)
@@ -191,19 +191,16 @@ function wrongOrder() {
 
 const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright");
 const engine = process.env.BROWSER || "chromium";
-const label = process.env.LABEL || "now";
-const strict = label === "now";
 const browser = await pw[engine].launch({ headless: true });
 const widths = { phone: [390, 844], ipad: [820, 1000], computer: [1100, 820] };
 const problems = [];
 async function shoot(page, name) {
-  await page.screenshot({ path: resolve(out, `${engine}-${label}-${name}.png`) });
+  await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
   if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
   const jpg = await page.screenshot({ type: "jpeg", quality: 82 });
-  console.log(`PREVIEW ${label}-${name}.jpg ${jpg.toString("base64")}`);
+  console.log(`PREVIEW ${name}.jpg ${jpg.toString("base64")}`);
 }
 try {
-  const looks = (process.env.LOOKS || "").split(",");
   for (const [device, [width, height]] of Object.entries(widths)) {
     const context = await browser.newContext({
       viewport: { width, height },
@@ -225,14 +222,13 @@ try {
       if (wrong.length) problems.push(`${device} ${name}: ${wrong.join(" | ")}`);
       if (spill > 0) problems.push(`${device} ${name}: ${spill}px sideways`);
     };
-    for (const look of looks)
-      for (const name of Object.keys(CASES)) {
-        await open(`case=${name}&look=${look}`);
-        await check(name + look);
-        if (name === "picture" || device !== "ipad") await shoot(page, `${name}${look}-${device}`);
-      }
+    for (const name of Object.keys(CASES)) {
+      await open(`case=${name}`);
+      await check(name);
+      if (name === "picture" || device !== "ipad") await shoot(page, `${name}-${device}`);
+    }
     // While she says it: every word so far stands in its place, and none moves when the next comes.
-    await open(`say=1&look=${looks.at(-1)}`);
+    await open(`say=1`);
     const all = PICTURE.split("\n")[0].split(/\s+/);
     let before = {};
     for (let heard = 1; heard <= all.length; heard += 1) {
@@ -244,9 +240,13 @@ try {
         Object.fromEntries(
           [
             ...document.querySelectorAll(
-              "[data-reply-text] p > span > span, [data-reply-text] p > span:not(.cx-example)",
+              "[data-reply-text] p > span:not(.cx-example), [data-reply-text] .cx-sentence > span",
             ),
-          ].map((el, i) => [`${i}:${el.textContent}`, Math.round(el.getBoundingClientRect().left)]),
+          ].map((el, i) => {
+            // The side a word starts from (the space after it folds away at the end of a line).
+            const side = getComputedStyle(el).direction === "rtl" ? "right" : "left";
+            return [`${i}:${el.textContent}`, Math.round(el.getBoundingClientRect()[side])];
+          }),
         ),
       );
       for (const [word, left] of Object.entries(before))
@@ -257,7 +257,7 @@ try {
     await page.evaluate((words) => window.say(words, false), all);
     await page.waitForTimeout(500);
     await check("said");
-    if (strict && device === "phone") {
+    if (device === "phone") {
       await page.locator(".cx-sentence").nth(1).click();
       assert.deepEqual(await page.evaluate(() => window.phrases), ["How do you spell that?"]);
     }
@@ -267,6 +267,6 @@ try {
   await browser.close();
   server.close();
 }
-console.log(`${engine} ${label}: ${problems.length} problems`);
+console.log(`${engine}: ${problems.length} problems`);
 for (const problem of problems.slice(0, 40)) console.log(" -", problem);
-if (strict) assert.equal(problems.length, 0);
+assert.equal(problems.length, 0);
