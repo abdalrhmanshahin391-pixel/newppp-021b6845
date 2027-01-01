@@ -480,6 +480,7 @@
     flex-direction: row;
     flex-wrap: nowrap;
     grid-area: do;
+    justify-content: flex-end;
   }
   .sh-ready:not(:has(.sh-parts)) .sh-do {
     grid-column: 1 / -1;

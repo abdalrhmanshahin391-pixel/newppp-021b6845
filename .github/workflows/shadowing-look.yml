@@ -32,7 +32,8 @@ jobs:
       fail-fast: false
       matrix:
         jobs:
-          - listen-ipad,listen-phone,twins-ipad
+          - listen-ipad,listen-phone
+          - twins-ipad,twins-phone,look-upright-en
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

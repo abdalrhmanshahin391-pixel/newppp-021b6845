@@ -1473,7 +1473,7 @@ async function look(size, ui) {
 
 /** The two halves name each other: a subject goes from one to the other and back. */
 async function twins(size) {
-  const board = lookBoard("ar");
+  const board = lookBoard("en");
   const now = Date.now();
   const { page, errors, close } = await open("/study?ui=en", SIZES[size], {
     board,
@@ -1500,6 +1500,7 @@ async function twins(size) {
   await tile(page, board[0][0]).click();
   await inner(page, board[1][1]).click();
   await page.evaluate(() => window.scrollTo(0, 0));
+  await shot(page, `${name}-other-half`);
   await page.locator(".sh-head a").click();
   await page.locator(".fc-picked-list button", { hasText: board[1][1] }).waitFor();
   assert.equal(await page.locator(".fc-picked-list button").count(), 1);
