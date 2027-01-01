@@ -1,0 +1,178 @@
+/*
+ * Thank you, Cartesia (`CartesiaSupport`), right under the owner's film: their logo on the left, alone
+ * on a white card inside the ring of the home hero's field; the thank-you on the right. White, ink and
+ * greys, and Uzywa's blue only in Emith and the caret. Nothing touches the logo or its card.
+ */
+.uz-ct {
+  --ct-ink: #121117;
+  --ct-muted: #47474a;
+  --ct-line: #e4e4e6;
+  --ct-blue: #2b6df0;
+  --ct-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* The big words, and Emith on top of them. */
+  --ct-size: clamp(84px, 8.6vw, 128px);
+  --ct-emith: 236px;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  color: var(--ct-ink);
+  font-family: "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+}
+/* The ring is round the logo: it fades before the words, and into the page above and below. */
+.uz-ct-field {
+  --ct-side: linear-gradient(90deg, #000 42%, rgb(0 0 0 / 0.22) 52%);
+  --ct-ends: linear-gradient(transparent, #000 96px, #000 calc(100% - 96px), transparent);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  -webkit-mask-image: var(--ct-side), var(--ct-ends);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--ct-side), var(--ct-ends);
+  mask-composite: intersect;
+}
+.uz-ct-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  column-gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 88px 24px 112px;
+}
+
+/* ---- Their logo ------------------------------------------------------------------------------ */
+.uz-ct-card {
+  position: relative;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(100%, 400px);
+  aspect-ratio: 1;
+  border: 1px solid var(--ct-line);
+  border-radius: 36px;
+  /* The white of the logo's own file. */
+  background: #fff;
+  box-shadow: 0 32px 64px -36px rgb(18 18 18 / 0.28);
+}
+/* What the ring is measured by: it runs clear outside the card's corners. */
+.uz-ct-middle {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 84%;
+  height: 1px;
+  transform: translateX(-50%);
+  visibility: hidden;
+}
+.uz-ct-logo {
+  display: block;
+  width: 58%;
+  height: auto;
+}
+
+/* ---- The thank-you ---------------------------------------------------------------------------- */
+.uz-ct-words {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+.uz-ct-emith {
+  display: block;
+  height: var(--ct-emith);
+  width: calc(var(--ct-emith) * 310 / 420);
+  margin-inline-start: 4px;
+  margin-bottom: calc(var(--ct-size) * -0.02);
+}
+.uz-ct .uz-ct-title {
+  margin: 0;
+  font-family: inherit;
+  font-weight: 450;
+}
+/* Two lines: «Thank you,» and the name under it. Typed in once, a little slower than elsewhere. */
+.uz-ct-big {
+  --type: 0.055s !important;
+  display: block;
+  max-width: 5.6em;
+  font-size: var(--ct-size);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+.uz-ct-big .uz-ag-ch::after {
+  background: var(--ct-blue);
+}
+.uz-ct-for {
+  display: block;
+  margin-top: 22px;
+  color: var(--ct-muted);
+  font-size: 36px;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+}
+/* The card, then the words, rise in once. */
+.uz-ct-card,
+.uz-ct-for {
+  opacity: 0;
+  translate: 0 20px;
+  transition:
+    opacity 0.7s var(--ct-ease),
+    translate 0.7s var(--ct-ease);
+}
+.uz-ct-grid[data-shown] .uz-ct-card,
+.uz-ct-big[data-typing] ~ .uz-ct-for {
+  opacity: 1;
+  translate: none;
+}
+/* «for supporting Uzywa.» comes when the name is typed. */
+.uz-ct-big[data-typing] ~ .uz-ct-for {
+  transition-delay: 1.15s;
+}
+
+/* ---- Upright tablets: the same two sides, smaller ---------------------------------------------- */
+@media (width <= 1023px) {
+  .uz-ct {
+    --ct-size: 74px;
+    --ct-emith: 196px;
+  }
+  .uz-ct-for {
+    font-size: 28px;
+  }
+}
+
+/* ---- Phones: the logo, then the words under it --------------------------------------------------- */
+@media (width <= 767px) {
+  .uz-ct {
+    --ct-size: clamp(54px, 18.6vw, 100px);
+    --ct-emith: 168px;
+  }
+  .uz-ct-field {
+    --ct-side: linear-gradient(
+      #000 calc(64px + min(64vw, 260px)),
+      rgb(0 0 0 / 0.22) calc(130px + min(64vw, 260px))
+    );
+    --ct-ends: linear-gradient(transparent, #000 48px, #000 calc(100% - 64px), transparent);
+  }
+  .uz-ct-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 48px;
+    padding: 64px 16px;
+  }
+  .uz-ct-card {
+    width: min(64vw, 260px);
+    border-radius: 28px;
+  }
+  .uz-ct-for {
+    margin-top: 12px;
+    font-size: 24px;
+    letter-spacing: -0.25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-ct-card,
+  .uz-ct-for {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}

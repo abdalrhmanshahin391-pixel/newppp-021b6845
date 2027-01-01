@@ -197,7 +197,7 @@ export function ReplyReveal({
  */
 export function useLearnerReveal(text: string, live: boolean): ChatReveal | undefined {
   const reduced = useReducedMotion();
-  const tokens = useMemo(() => revealTokens(text), [text]);
+  const tokens = useMemo(() => revealTokens(text, true), [text]);
   return useWordReveal({
     tokens,
     live,

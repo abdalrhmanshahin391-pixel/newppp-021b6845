@@ -19,6 +19,7 @@ on:
       - "src/components/rita/useLearningTray.ts"
       - "src/components/language/**"
       - "src/components/rita/**"
+      - "scripts/check-chat-text-look.mjs"
       - "src/lib/study/**"
       - "src/lib/lecture-lab.functions.ts"
       - "src/routes/study.index.tsx"
@@ -292,6 +293,10 @@ jobs:
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps webkit
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
             node --test src/components/rita/chat-reveal.browser.test.ts
+      - name: Arabic mixed with another language reads in order (Chromium, WebKit)
+        run: |
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-chat-text-look.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-chat-text-look.mjs
       - name: Build site
         run: bun run build
 

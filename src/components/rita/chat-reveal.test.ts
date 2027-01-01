@@ -187,7 +187,10 @@ test("Japanese comes in word by word, as the voice reports it in pieces of any l
   const tokens = revealTokens(text);
   assert.equal(tokens.map((t) => t.value).join(""), text);
   assert.ok(tokens.length >= 5, "not one block");
-  assert.ok(tokens.every((t) => /\p{L}/u.test(t.value)), "a mark stays with its word");
+  assert.ok(
+    tokens.every((t) => /\p{L}/u.test(t.value)),
+    "a mark stays with its word",
+  );
   tokens.forEach((token, i) => {
     if (i > 0) assert.equal(token.start, tokens[i - 1].start + tokens[i - 1].value.length);
   });
@@ -197,7 +200,10 @@ test("Japanese comes in word by word, as the voice reports it in pieces of any l
     return heardTokenCount(tokens, speechWords(said));
   });
   assert.equal(said, text, "no spaces between the pieces");
-  assert.deepEqual(counts, [...counts].sort((a, b) => a - b));
+  assert.deepEqual(
+    counts,
+    [...counts].sort((a, b) => a - b),
+  );
   assert.ok(counts[0] > 0 && counts[2] < tokens.length);
   assert.equal(counts.at(-1), tokens.length);
 });
@@ -207,4 +213,22 @@ test("Korean keeps its spaces and comes in word by word", () => {
   assert.equal(tokens.length, 4);
   assert.equal(spokenSoFar({ text: "대단하네요!", spoken: true }, "와,"), "와, 대단하네요!");
   assert.equal(heardTokenCount(tokens, speechWords("와, 대단하네요!")), 2);
+});
+
+test("an example on its own line comes in word by word; a phrase in the sentence comes whole", () => {
+  const text = "قول Good morning. مثال: Hello, I'm Ahmed. Nice to meet you.";
+  const tokens = revealTokens(text);
+  assert.deepEqual(
+    tokens.map((t) => [t.kind, t.value.trim()]),
+    [
+      ["text", "قول"],
+      ["foreign", "Good morning"],
+      ["text", "مثال:"],
+      ...["Hello,", "I'm", "Ahmed.", "Nice", "to", "meet", "you."].map((w) => ["example", w]),
+    ],
+  );
+  assert.equal(tokens[1].tail, ".", "the full stop comes with the phrase");
+  assert.equal(heardTokenCount(tokens, speechWords("قول Good morning. مثال: Hello, I'm")), 5);
+  // The learner's own words never leave their sentence.
+  assert.ok(revealTokens(text, true).every((t) => t.kind !== "example"));
 });

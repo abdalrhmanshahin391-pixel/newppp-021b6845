@@ -183,7 +183,7 @@ function bubble(
 }
 
 /* ---------- her body, from any pose ---------- */
-type Stance = {
+export type Stance = {
   /** The middle of her hips, and the way her back leans (degrees). */
   hip: Pt;
   lean: number;
@@ -206,7 +206,9 @@ const TORSO = 82,
   ARM = 45,
   HEAD = 0.62;
 
-function figure(S: Sheet, b: Stance, k: number) {
+/** Something in one hand (0 left, 1 right): drawn in front of her, with her fingers over it. */
+export type Held = { hand: 0 | 1; draw: (wrist: Pt) => void };
+export function figure(S: Sheet, b: Stance, k: number, held?: Held) {
   const lean = b.lean * RAD,
     up = (x: number, y: number, f = 1): Pt => {
       const [u, v] = rot(x, y * b.stretch, lean * f);
@@ -366,6 +368,7 @@ function figure(S: Sheet, b: Stance, k: number) {
   });
   const draw = (arm: (typeof arms)[number]) => {
     const { s, i, W, E, a } = arm;
+    if (held?.hand === i) held.draw(W);
     S.id = 300 + s * 25;
     S.mask([...a.outer.slice(4), ...a.inner.slice(4).reverse()], 0.42);
     S.line(a.outer, 3.8 * k, 0.42);
