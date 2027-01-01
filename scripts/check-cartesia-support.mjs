@@ -2,30 +2,33 @@
 // served locally with no account or database, at phone, iPad (both ways) and computer sizes, English
 // and Arabic. Nothing remote is contacted.
 // - it stands between the film and the first recording, and nothing spills sideways;
-// - the logo is the owner's transparent file, whole, sharp, in its own proportions, alone on its
-//   black card, on the left of the words (above them on phones);
+// - the logo is the file the owner sent, byte for byte, whole, sharp, in its own proportions, alone
+//   on its white card, on the left of the words (above them on phones);
 // - «Thank you, Cartesia» is typed in once on two lines, in English for every visitor;
 // - Emith comes with her flowers, moves, and keeps off the card;
 // - reduced motion: the words are there at once, and one still picture.
-// While that file is not in the repository, a box that says so stands in for the pictures, and the
-// check fails at the end: the page must never ship without it.
 // Screenshots go to output/cartesia-support/. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
-import { readFile, readdir, mkdir, writeFile, stat } from "node:fs/promises";
+import { readFile, readdir, mkdir, stat } from "node:fs/promises";
 import { createReadStream, existsSync } from "node:fs";
 import { resolve, relative, extname, normalize } from "node:path";
 import { createServer } from "node:http";
+import { createHash } from "node:crypto";
 
 const root = process.cwd(),
   out = resolve(root, "output/cartesia-support");
 await mkdir(out, { recursive: true });
 
 const LOGO = "/home/cartesia/cartesia-symbol.png";
-const file = resolve(root, "public" + LOGO);
-const official = existsSync(file);
-const PLACEHOLDER = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600"><rect x="30" y="54" width="540" height="490" rx="40" fill="none" stroke="#8d8d98" stroke-width="5" stroke-dasharray="26 20"/><text x="300" y="290" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="54" font-weight="600" fill="#fff">Cartesia’s logo</text><text x="300" y="350" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="34" fill="#b4b4be">waiting for the</text><text x="300" y="394" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="34" fill="#b4b4be">transparent file</text></svg>`;
+assert.equal(
+  createHash("sha256")
+    .update(await readFile(resolve(root, "public" + LOGO)))
+    .digest("hex"),
+  "5b4e86688c6dc9e37791f1bb49f872f9edb059dfd6f22a5334953889e25d4ac5",
+  "Cartesia's logo is the file the owner sent, unchanged",
+);
 
 const homeSource = await readFile(
   resolve(root, "src/components/home/procreate/ProHome.tsx"),
@@ -134,10 +137,6 @@ const server = createServer(async (req, res) => {
   if (asset) {
     res.setHeader("Content-Type", types[extname(asset.path)] || "application/octet-stream");
     return res.end(asset.contents);
-  }
-  if (url.pathname === LOGO && !official) {
-    res.setHeader("Content-Type", "image/svg+xml");
-    return res.end(PLACEHOLDER);
   }
   if (url.pathname.startsWith("/assets/fonts/")) {
     const name = url.pathname.slice("/assets/fonts/".length);
@@ -313,14 +312,14 @@ async function checkSize(size, lang) {
       text: document.querySelector(".uz-ct-title").innerText.replace(/\s+/g, " "),
       lines: new Set(letters.map((r) => Math.round(r.top))).size,
       right: Math.max(...letters.map((r) => r.right)),
-      name: getComputedStyle(document.querySelector(".uz-ct-card")).backgroundColor,
+      card: getComputedStyle(document.querySelector(".uz-ct-card")).backgroundColor,
     };
   });
   assert.equal(words.lang, "en", `${tag}: in English for everyone`);
   assert.match(words.text, /Thank you, Cartesia.*for supporting Uzywa\.$/, `${tag}: ${words.text}`);
   assert.equal(words.lines, 2, `${tag}: two lines`);
   assert.ok(words.right <= size.width - 12, `${tag}: the big words fit (${words.right})`);
-  assert.equal(words.name, "rgb(18, 17, 23)", `${tag}: the card is black`);
+  assert.equal(words.card, "rgb(255, 255, 255)", `${tag}: the card is white`);
 
   // In its place: the end of the film over it.
   await place(page, 0.3);
@@ -367,14 +366,4 @@ try {
   await browser.close();
   server.close();
 }
-assert.ok(
-  official,
-  `public${LOGO} is missing: add Cartesia's symbol with a transparent background`,
-);
-// Transparent: a PNG with alpha (colour type 4 or 6), or a palette with a transparency table.
-const png = await readFile(file);
-assert.ok(
-  [4, 6].includes(png[25]) || png.includes(Buffer.from("tRNS")),
-  "the logo's own background is transparent: a white one would show as a square on the black card",
-);
 console.log("The thank-you to Cartesia: all checks passed");

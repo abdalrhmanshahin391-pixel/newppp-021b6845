@@ -8,8 +8,8 @@ import "./cartesia-support.css";
 
 /**
  * Cartesia's own symbol, the file the owner sent, as it is: never redrawn, recoloured, turned,
- * cropped or given an effect. It stands alone on a plain black card (the owner's wish), so the file
- * has to be a transparent one; everything else keeps off the card.
+ * cropped or given an effect. It stands alone on a plain white card, as white as the file's
+ * own background; everything else keeps off the card.
  */
 const LOGO = "/home/cartesia/cartesia-symbol.png";
 
@@ -103,7 +103,7 @@ function EmithThanks() {
 
 /**
  * Right under the owner's film: thank you, Cartesia, for supporting Uzywa (the owner's words, Jan
- * 2027; in English for every visitor, at the owner's wish). Their logo on the left, alone on a black
+ * 2027; in English for every visitor, at the owner's wish). Their logo on the left, alone on a white
  * card, with the home hero's field of marks gathered in a ring round it; on the right the words, typed
  * in once, and Emith on top of them with flowers, bowing. Reduced motion: the words, one picture.
  */

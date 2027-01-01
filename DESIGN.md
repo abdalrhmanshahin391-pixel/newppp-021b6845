@@ -66,11 +66,11 @@ Right under the introduction film (Jan 2027, the owner's request): Uzywa thanks 
 support. The owner's layout: their logo on the left, the words on the right. (A first version, a sound
 wave with a button to hear Uzywa's voice, was turned down by the owner: they wanted a thank-you.)
 
-- **The logo** is Cartesia's symbol, their own transparent file
-  (`public/home/cartesia/cartesia-symbol.png`) as it is: never redrawn, recoloured, turned, cropped or
-  given an effect. It stands alone on a plain black square card (`#121117`, the owner's wish after seeing
-  it on white; 400px, corners 36px; 64vw up to 260px and corners 28px on phones), 58% of its width.
-  Nothing of ours touches the card.
+- **The logo** is Cartesia's symbol, the file the owner sent (`public/home/cartesia/cartesia-symbol.png`),
+  byte for byte: never redrawn, recoloured, turned, cropped or given an effect. It stands alone on a plain
+  white square card (the file's own background is white; the owner saw it on black too and kept the
+  white; 400px, corners 36px; 64vw up to 260px and corners 28px on phones), 58% of its width. Nothing of
+  ours touches the card.
 - **The field** of the home top gathers in a ring round the card (`useDotField`, measured by
   `.uz-ct-middle`) and follows the pointer. It is faint behind the words and fades out at the
   section's edges.
