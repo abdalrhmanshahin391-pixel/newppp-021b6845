@@ -11,17 +11,24 @@
   --ct-ease: cubic-bezier(0.22, 1, 0.36, 1);
   /* The big words, and Emith on top of them. */
   --ct-size: clamp(72px, 7.3vw, 112px);
-  --ct-emith: 196px;
+  --ct-emith: 208px;
   position: relative;
   overflow: hidden;
   background: #fff;
   color: var(--ct-ink);
   font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
 }
+/* The ring is round the logo: it fades before the words, and into the page above and below. */
 .uz-ct-field {
+  --ct-side: linear-gradient(90deg, #000 42%, rgb(0 0 0 / 0.22) 52%);
+  --ct-ends: linear-gradient(transparent, #000 96px, #000 calc(100% - 96px), transparent);
   position: absolute;
   inset: 0;
   pointer-events: none;
+  -webkit-mask-image: var(--ct-side), var(--ct-ends);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--ct-side), var(--ct-ends);
+  mask-composite: intersect;
 }
 /* The logo is on the left in every language. */
 .uz-ct-grid {
@@ -47,7 +54,7 @@
   border: 1px solid var(--ct-line);
   border-radius: 36px;
   background: #fff;
-  box-shadow: 0 50px 90px -50px rgb(18 18 18 / 0.35);
+  box-shadow: 0 32px 64px -36px rgb(18 18 18 / 0.28);
 }
 /* What the ring is measured by: it runs clear outside the card's corners. */
 .uz-ct-middle {
@@ -147,6 +154,8 @@
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+  /* Four and four. */
+  max-width: 380px;
   margin: 28px 0 0 -2px;
 }
 .uz-ct-langs button {
@@ -207,6 +216,10 @@
   .uz-ct {
     --ct-size: 104px;
   }
+  /* The logo is over the words here: so is its ring. */
+  .uz-ct-field {
+    --ct-side: linear-gradient(#000 480px, rgb(0 0 0 / 0.22) 560px);
+  }
   .uz-ct-grid {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 72px;
@@ -221,6 +234,13 @@
   .uz-ct {
     --ct-size: clamp(50px, 16.4vw, 84px);
     --ct-emith: 158px;
+  }
+  .uz-ct-field {
+    --ct-side: linear-gradient(
+      #000 calc(64px + min(64vw, 260px)),
+      rgb(0 0 0 / 0.22) calc(130px + min(64vw, 260px))
+    );
+    --ct-ends: linear-gradient(transparent, #000 48px, #000 calc(100% - 64px), transparent);
   }
   .uz-ct-grid {
     row-gap: 48px;
