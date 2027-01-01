@@ -18,6 +18,28 @@ const AT_HOME = [
   ["Wir essen meistens um acht.", "غالبًا بنتعشى الساعة ثمانية."],
   ["Stell die Teller auf den Tisch.", "حط الصحون على الطاولة."],
   ["Die Heizung funktioniert nicht.", "التدفئة مش شغالة."],
+  ["Ich trinke morgens immer Kaffee.", "الصبح دايمًا بشرب قهوة."],
+  ["Kommst du zum Essen?", "جاي على الأكل؟"],
+  ["Der Müll muss noch raus.", "لسا لازم نطلّع الزبالة."],
+  ["Wer hat an der Tür geklingelt?", "مين دق الباب؟"],
+  ["Wir brauchen Brot und Milch.", "بدنا خبز وحليب."],
+  ["Mein Bruder schläft noch.", "أخوي لسا نايم."],
+  ["Ruf mich an, wenn du da bist.", "رن علي لما توصل."],
+  ["Das Internet ist heute langsam.", "النت اليوم بطيء."],
+  ["Ich habe meine Brille verloren.", "ضيعت نظارتي."],
+  ["Lass uns einen Film schauen.", "خلينا نحضر فيلم."],
+  ["Die Kinder spielen im Garten.", "الأولاد بيلعبوا بالحديقة."],
+  ["Am Abend lese ich ein Buch.", "بالليل بقرأ كتاب."],
+  ["Hilfst du mir beim Aufräumen?", "بتساعدني بالترتيب؟"],
+  ["Es ist kalt, zieh eine Jacke an.", "الجو برد، البس جاكيت."],
+  ["Meine Mutter backt einen Kuchen.", "أمي بتخبز كيكة."],
+  ["Um zehn gehe ich ins Bett.", "الساعة عشرة بنام."],
+  ["Der Tee ist noch zu heiß.", "الشاي لسا سخن كثير."],
+  ["Wir feiern morgen Geburtstag.", "بكرا بنحتفل بعيد ميلاد."],
+  ["Hast du den Herd ausgemacht?", "طفيت الغاز؟"],
+  ["Ich bin gleich wieder da.", "هلأ برجع."],
+  ["Dein Handy liegt auf dem Sofa.", "تلفونك على الكنباية."],
+  ["Schlaf gut und bis morgen!", "نوم الهنا، لبكرا!"],
 ];
 const IN_TOWN = [
   ["Einen schönen Tag noch!", "يومك سعيد!"],
@@ -35,6 +57,26 @@ const IN_TOWN = [
   ["Wir treffen uns vor dem Rathaus.", "بنلتقي قدام البلدية."],
   ["Das Museum öffnet erst um zehn.", "المتحف بيفتح الساعة عشرة."],
   ["Wie komme ich zum Flughafen?", "كيف بوصل على المطار؟"],
+  ["Der Markt ist jeden Samstag.", "السوق كل سبت."],
+  ["Was kostet das Hemd hier?", "قديش هالقميص؟"],
+  ["Haben Sie das auch in Blau?", "عندكم إياه بالأزرق كمان؟"],
+  ["Ich hätte gern einen Kaffee.", "بدي قهوة لو سمحت."],
+  ["Die Rechnung, bitte!", "الحساب لو سمحت!"],
+  ["Hier darf man nicht parken.", "ممنوع الوقوف هون."],
+  ["An der Ampel rechts abbiegen.", "عند الإشارة لف يمين."],
+  ["Das Kino ist gleich um die Ecke.", "السينما عند اللفة."],
+  ["Wann fährt der letzte Bus?", "متى آخر باص؟"],
+  ["Ich habe mich verlaufen.", "ضعت بالطريق."],
+  ["Gibt es hier einen Geldautomaten?", "في صراف آلي هون؟"],
+  ["Der Park ist im Frühling schön.", "الحديقة حلوة بالربيع."],
+  ["Wir nehmen lieber die U-Bahn.", "خلينا ناخذ المترو أحسن."],
+  ["Bitte einmal volltanken.", "عبّيها فل لو سمحت."],
+  ["Die Post schließt um sechs.", "البريد بيسكر الساعة ستة."],
+  ["Kennen Sie ein gutes Restaurant?", "بتعرف مطعم منيح؟"],
+  ["Ich warte am Eingang auf dich.", "بستناك عند المدخل."],
+  ["Das Hotel ist leider voll.", "للأسف الفندق مليان."],
+  ["Zwei Kugeln Eis, bitte.", "بولتين بوظة لو سمحت."],
+  ["Bis zum nächsten Mal!", "للمرة الجاي!"],
 ];
 const AT_WORK = [
   ["Wo tut es Ihnen weh?", "وين بوجعك؟"],
@@ -48,27 +90,17 @@ const AT_WORK = [
   ["Haben Sie Erfahrung mit Patienten?", "عندك خبرة مع المرضى؟"],
   ["Der Patient liegt in Zimmer zwölf.", "المريض بغرفة اثنعش."],
 ];
-/** More of the same with other times and places, so that the sessions fill up. */
-const more = (list, n) =>
-  Array.from({ length: n }, (_, i) => {
-    const [front, back] = list[i % list.length];
-    const turn = Math.floor(i / list.length);
-    if (!turn) return [front, back];
-    const before = ["Morgen sagt sie:", "Er fragt oft:", "Gestern hieß es:", "Sie meint:"][
-      turn - 1
-    ];
-    return [`${before} ${front}`, back];
-  }).map(([front, back], i) => ({ id: `${list[0][0].slice(0, 3)}${i}`, front, back }));
+const cardsOf = (list, tag) => list.map(([front, back], i) => ({ id: `${tag}${i}`, front, back }));
 
 export function lookBoard(ui) {
   const ar = ui === "ar";
   return [
-    [ar ? "بيت ومدينة" : "Home and town", ar ? "بالبيت" : "At home", more(AT_HOME, 62)],
-    [ar ? "بيت ومدينة" : "Home and town", ar ? "بالمدينة" : "In town", more(IN_TOWN, 58)],
+    [ar ? "بيت ومدينة" : "Home and town", ar ? "بالبيت" : "At home", cardsOf(AT_HOME, "h")],
+    [ar ? "بيت ومدينة" : "Home and town", ar ? "بالمدينة" : "In town", cardsOf(IN_TOWN, "t")],
     [
       ar ? "شغل ومستشفى" : "Work and hospital",
       ar ? "عند الدكتور" : "At the doctor's",
-      more(AT_WORK, 44),
+      cardsOf(AT_WORK, "w"),
     ],
     [
       ar ? "محادثة القهوة" : "Coffee talk",
@@ -85,7 +117,7 @@ export function lookBoard(ui) {
     [
       ar ? "امتحان B1" : "Exam B1",
       ar ? "الجزء الشفهي" : "Speaking part",
-      more(AT_WORK.slice().reverse(), 27),
+      cardsOf([...IN_TOWN.slice(0, 9), ...AT_HOME.slice(0, 12)], "b"),
     ],
   ];
 }
@@ -98,9 +130,8 @@ export function lookProgress(board, today, now) {
   const home = [...keys(0), ...keys(1)];
   say(home, 0, 30, [2, today + 3, 0]);
   say(home, 30, 42, [1, today + 1, 0]);
-  for (const n of [7, 19, 33]) marks[home[n]] = [1, today + 1, 1];
-  say(keys(2), 0, 11, [1, today + 1, 0]);
-  say(keys(4), 0, 19, [3, today + 7, 0]);
+  for (const n of [7, 19, 34]) marks[home[n]] = [1, today + 1, 1];
+  say(keys(2), 0, 6, [1, today + 1, 0]);
   const set = (at, from, list, done, hours) => ({
     id: `s${(now - at * 86_400_000).toString(36)}`,
     kind: "mix",
@@ -113,8 +144,8 @@ export function lookProgress(board, today, now) {
   return {
     marks,
     sets: [
-      set(6, [board[0][0]], home, "3000", 2),
-      set(4, [`${board[2][0]}\n${board[2][1]}`], keys(2), "00", 26),
+      set(6, [board[0][0]], home, "300", 2),
+      set(4, [`${board[2][0]}\n${board[2][1]}`], keys(2), "0", 26),
       set(9, [board[4][0]], keys(4), "0", 74),
     ],
   };

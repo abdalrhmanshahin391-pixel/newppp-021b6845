@@ -13,7 +13,7 @@ export const lightOf = (mark: Mark | undefined): Light =>
   !mark ? "dim" : mark[2] ? "amber" : "lit";
 
 /** How many lines a small page can hold. */
-const LINES = 24;
+const LINES = 30;
 type Bar = { long: number; lit: number; amber: number };
 
 /** The cards as the lines of a small page; with more cards than lines, a line stands for several. */
@@ -35,7 +35,7 @@ function barsOf(items: ShadowItem[], marks: Marks): Bar[] {
 /** A page from afar: its sentences as lines as long as they are, lit as far as they are learned. */
 export function SmallPage({ items, marks }: { items: ShadowItem[]; marks: Marks }) {
   const bars = barsOf(items, marks);
-  const line = (n: number, from: number, to: number) => `M${from} ${n * 8 + 4}H${to}`;
+  const line = (n: number, from: number, to: number) => `M${from} ${n * 5 + 2}H${to}`;
   const draw = (part: (bar: Bar) => [number, number]) =>
     bars
       .map((bar, n) => {
@@ -46,8 +46,8 @@ export function SmallPage({ items, marks }: { items: ShadowItem[]; marks: Marks 
   return (
     <svg
       className="sh-small"
-      viewBox={`0 0 100 ${LINES * 8}`}
-      preserveAspectRatio="xMidYMin meet"
+      viewBox={`0 0 100 ${LINES * 5}`}
+      preserveAspectRatio="xMinYMin meet"
       aria-hidden="true"
     >
       <path d={draw(() => [0, 1])} data-light="dim" />
@@ -57,6 +57,8 @@ export function SmallPage({ items, marks }: { items: ShadowItem[]; marks: Marks 
   );
 }
 
+/** So few sentences are written larger, and the page is only as tall as they are. */
+const FEW = 8;
 export type PageLine = {
   key: string;
   text: string;
@@ -69,7 +71,11 @@ export type PageLine = {
 /** The page close by: the sentences themselves. What does not fit fades out at its foot. */
 export function PageLines({ lines, rising }: { lines: PageLine[]; rising?: boolean }) {
   return (
-    <span className="sh-lines" data-rising={rising || undefined}>
+    <span
+      className="sh-lines"
+      data-rising={rising || undefined}
+      data-few={lines.length <= FEW || undefined}
+    >
       {lines.map((line, n) => (
         <span
           key={line.key}

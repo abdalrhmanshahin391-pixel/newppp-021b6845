@@ -490,7 +490,7 @@ async function shot(page, name, fullPage = false) {
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`), fullPage });
   // Copies printed into the job's log, for a reader who can't download the artifact.
   if (process.env.PRINT_PREVIEW && new RegExp(process.env.PRINT_PREVIEW).test(name)) {
-    const jpg = await page.screenshot({ type: "jpeg", quality: 72 });
+    const jpg = await page.screenshot({ type: "jpeg", quality: 72, fullPage });
     console.log(`PREVIEW ${engine}-${name} ${jpg.toString("base64")}`);
   }
 }

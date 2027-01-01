@@ -24,13 +24,14 @@
   line-height: 1.55;
   overflow-x: clip;
 }
-.sh :is(h1, h2, h3, p, ul, ol, dl, dd) {
+.sh :where(h1, h2, p, ul, ol, dl, dd) {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .sh :is(h1, h2) {
   color: var(--sh-ink);
+  font-family: inherit;
   font-weight: 600;
 }
 .sh bdi {
@@ -103,6 +104,8 @@
 .sh-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 44px;
   gap: 8px;
   min-height: 44px;
   padding: 0;
@@ -249,6 +252,19 @@
 }
 .sh-strip[data-one] > [data-on] {
   width: min(560px, 100%);
+}
+/* Few sentences: larger, on a page only as tall as they are. */
+.sh-strip > [data-on]:has(.sh-lines[data-few]) {
+  height: auto;
+}
+.sh-lines[data-few] {
+  padding-bottom: 26px;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.sh .sh-lines[data-few] > span {
+  font-size: clamp(19px, 2vw, 23px);
+  line-height: 2.3;
 }
 .sh-page {
   display: flex;
@@ -754,6 +770,7 @@
   align-items: center;
   justify-content: center;
   gap: 7px;
+  min-width: 48px;
   min-height: 44px;
   padding: 0 16px;
   border: 0;
@@ -1449,7 +1466,7 @@ html.sh-open body {
   align-items: flex-start;
   height: auto;
   min-height: var(--row);
-  padding-bottom: 18px;
+  padding-block: 10px 22px;
 }
 .sh-queue button {
   flex: 1;

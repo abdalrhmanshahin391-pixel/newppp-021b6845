@@ -13,24 +13,12 @@ import {
 } from "@/lib/shadowing/sets";
 import { dateText, lastText } from "@/lib/shadowing/when";
 import { plainText } from "./CardText";
+import { cardsIn, sessionsCount } from "./count";
 import { lightOf, PageLines, SmallPage, TickMark } from "./Pages";
 import type { SubjectGroup } from "./ShadowPicker";
 import { SideSheet } from "./SideSheet";
 
 type Lang = "en" | "ar";
-export const cardsIn = (lang: Lang, n: number) =>
-  lang === "ar" ? `${n} كرت` : `${n} ${n === 1 ? "card" : "cards"}`;
-
-/** "3 sessions", counted the Arabic way: one, two, three to ten, more. */
-export const sessionsCount = (lang: Lang, n: number) =>
-  lang === "en"
-    ? `${n} ${n === 1 ? "session" : "sessions"}`
-    : n === 1
-      ? "جلسة وحدة"
-      : n === 2
-        ? "جلستين"
-        : `${n} ${n <= 10 ? "جلسات" : "جلسة"}`;
-
 const useLayout = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 /** Which page is on the stage: one of the sessions, or the cards that are due for a review. */
@@ -100,8 +88,12 @@ export function PageStrip({
               onClick={() => (on ? onOpen() : onPick(page.id))}
             >
               <span className="sh-folio">
-                <b>{page.id === "review" ? t("Review", "مراجعة") : page.id + 1}</b>
-                {page.done && page.id !== "review" ? (
+                {page.id === "review" ? (
+                  <b>{t("Review", "مراجعة")}</b>
+                ) : (
+                  pages.length > 1 && <b>{page.id + 1}</b>
+                )}
+                {page.done ? (
                   <Check strokeWidth={2.6} aria-hidden="true" />
                 ) : (
                   on && (

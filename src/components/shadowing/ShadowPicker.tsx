@@ -3,6 +3,8 @@ import { Check, ChevronDown, Minus, Search } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { tally, type Marks, type Tally } from "@/lib/shadowing/progress";
 
+import { cardsIn } from "./count";
+
 export type SubGroup = { id: string; name: string; items: ShadowItem[] };
 export type SubjectGroup = { name: string; subs: SubGroup[]; items: ShadowItem[]; unsaid: number };
 
@@ -52,7 +54,7 @@ export function ShadowPicker({
     ids.forEach((id) => (on ? next.add(id) : next.delete(id)));
     onPick(next);
   };
-  const cards = (n: number) => t(`${n} ${n === 1 ? "card" : "cards"}`, `${n} كرت`);
+  const cards = (n: number) => cardsIn(lang, n);
   const status = (mine: Tally) =>
     [
       mine.hard ? t(`${mine.hard} hard`, `${mine.hard} صعبة`) : "",

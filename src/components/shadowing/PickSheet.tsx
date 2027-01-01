@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { tally, type Kind, type Marks } from "@/lib/shadowing/progress";
 import { ShadowPicker, type SubjectGroup } from "./ShadowPicker";
-import { cardsIn } from "./Shelf";
+import { cardsIn } from "./count";
 import { SideSheet } from "./SideSheet";
 import { cardsFrom, fromOf, subsFrom } from "./picks";
 

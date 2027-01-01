@@ -54,15 +54,8 @@ import { Spread } from "./Pages";
 import { cardsFrom, fromOf, idOf, subsFrom, ticksOf } from "./picks";
 import { PickSheet } from "./PickSheet";
 import type { SubjectGroup } from "./ShadowPicker";
-import {
-  cardsIn,
-  CardsSheet,
-  KeptSets,
-  PageStrip,
-  Subjects,
-  type PageId,
-  type StagePage,
-} from "./Shelf";
+import { cardsIn } from "./count";
+import { CardsSheet, KeptSets, PageStrip, Subjects, type PageId, type StagePage } from "./Shelf";
 import { ShadowSession, type ShadowResult } from "./ShadowSession";
 import "./shadowing.css";
 
@@ -574,7 +567,7 @@ export function ShadowingPage({
                       onClick={() => setTurned("review")}
                     >
                       <RotateCcw size={17} aria-hidden="true" />
-                      {t(`Review ${again.length}`, `راجع ${again.length}`)}
+                      {t(`Review ${again.length}`, `راجع ${cardsIn("ar", again.length)}`)}
                     </button>
                   )}
                   {sessions.length > 1 && (
