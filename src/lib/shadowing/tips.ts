@@ -192,12 +192,12 @@ const TIPS: Partial<Record<ShadowLang, Record<string, Tip>>> = {
 const NAMES: Record<string, Tip> = {
   length: { en: "long or short", ar: "طويل ولا قصير" },
   article: { en: "der, die, das", ar: "der, die, das" },
-  stress: { en: "the strong syllable", ar: "المقطع القوي" },
+  stress: { en: "The strong syllable", ar: "المقطع القوي" },
   plain: { en: "ㄱ ㄷ ㅂ ㅈ", ar: "ㄱ ㄷ ㅂ ㅈ" },
   tight: { en: "ㄲ ㄸ ㅃ ㅆ ㅉ", ar: "ㄲ ㄸ ㅃ ㅆ ㅉ" },
   breath: { en: "ㅋ ㅌ ㅍ ㅊ", ar: "ㅋ ㅌ ㅍ ㅊ" },
-  batchim: { en: "the last consonant", ar: "الحرف الأخير" },
-  long: { en: "the long vowel", ar: "الصوت الممدود" },
+  batchim: { en: "The last consonant", ar: "الحرف الأخير" },
+  long: { en: "The long vowel", ar: "الصوت الممدود" },
   voice: { en: "か or が", ar: "か ولا が" },
 };
 export const hasName = (sound: string): boolean => Object.hasOwn(NAMES, sound);

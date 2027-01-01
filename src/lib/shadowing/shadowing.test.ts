@@ -457,4 +457,6 @@ test("Japanese: kanji or kana, it is the sound that counts; what cannot be read 
   );
   assert.equal(other("切手を 買います。", "来てを買います", "ja"), "close: near(っ) ok");
   assert.match(other("今日は いい 天気ですね。", "さようなら", "ja"), /^other/);
+  const [first] = judge("おばあさんは  げんきです。", "おばさんは元気です", "ja").words;
+  assert.equal(first.heard, "おばさんは");
 });

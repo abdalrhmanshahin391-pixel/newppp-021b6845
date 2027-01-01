@@ -35,7 +35,8 @@ function numberKana(n: number): string {
   );
 }
 
-type Sound = { sign: string; owner: number };
+/** `written` is the sign as it stands, for the learner to read. */
+type Sound = { sign: string; written: string; owner: number };
 /** One sign as it is heard: small letters apart, katakana as hiragana, a long vowel as its vowel twice. */
 function sounds(text: string, owners: number[]): Sound[] {
   const out: Sound[] = [];
@@ -49,15 +50,16 @@ function sounds(text: string, owners: number[]): Sound[] {
       // おう is said おお, and えい is said ええ.
       if (sign === "う" && before === "o") sign = "お";
       if (sign === "い" && before === "e") sign = "え";
-      if (sign) out.push({ sign, owner });
+      if (sign) out.push({ sign, written: raw, owner });
     }
   };
   let at = 0;
   for (const piece of readPieces(text)) {
     if (piece.reading) add(piece.reading, owners[at]);
     else
-      for (const [run] of piece.text.matchAll(/\d+|[^\d]/gu)) {
-        const owner = owners[at + piece.text.indexOf(run)] ?? owners[at];
+      for (const found of piece.text.matchAll(/\d+|[^\d]/gu)) {
+        const run = found[0];
+        const owner = owners[at + found.index];
         if (/^\d+$/.test(run)) add(run.length < 5 ? numberKana(Number(run)) : run, owner);
         else if (/[\p{L}\p{N}ー]/u.test(run)) add(run, owner);
       }
@@ -142,14 +144,15 @@ export function japaneseWordsHeard(text: string, heardText: string): JudgedWord[
     // What was heard between two words counts for the one before it.
     const owner = (wanted[toI > i ? i : Math.max(0, i - 1)] ?? wanted[n - 1]).owner;
     const word = words[owner];
-    const came = heard
-      .slice(j, toJ)
-      .map((one) => one.sign)
-      .join("");
-    word.said += came;
+    const came = heard.slice(j, toJ);
+    word.said += came.map((one) => one.written).join("");
     if (!right) {
       word.wrong += 1;
-      word.sound ??= slipName(toI > i ? wanted[i].sign : "", came, wanted[i - 1]?.sign ?? "");
+      word.sound ??= slipName(
+        toI > i ? wanted[i].sign : "",
+        came.map((one) => one.sign).join(""),
+        wanted[i - 1]?.sign ?? "",
+      );
     }
     [i, j] = [toI, toJ];
   }
