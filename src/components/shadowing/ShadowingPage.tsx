@@ -611,8 +611,8 @@ export function ShadowingPage({
                     <p className="sh-note" data-calm>
                       {deck === "hy"
                         ? t(
-                            "Armenian is for listening for now: phones and tablets can't check spoken Armenian yet. In the player, turn on “Time to say it” and say each card after the voice.",
-                            "الأرميني للاستماع حاليًا: الأجهزة لسا ما بتقدر تفحص نطقك بالأرميني. من المشغّل شغّل «وقت تقولها» واحكي كل كرت ورا الصوت.",
+                            "Armenian is for listening for now: iPads and iPhones can't check spoken Armenian yet. In the player, turn on “Time to say it” and say each card after the voice.",
+                            "الأرميني للاستماع حاليًا: الآيباد والآيفون لسا ما بيقدروا يفحصوا نطقك بالأرميني. من المشغّل شغّل «وقت تقولها» واحكي كل كرت ورا الصوت.",
                           )
                         : t(
                             "This browser can't check what you say in this language. Open Uzywa in Safari or Chrome to speak, or listen here.",
