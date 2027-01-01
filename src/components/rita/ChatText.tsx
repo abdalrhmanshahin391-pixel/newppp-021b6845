@@ -109,7 +109,7 @@ export function ChatText({
 
 /**
  * A foreign example on its own line. Each of its sentences opens the word window by itself. While
- * it is being written `words` are the ones said so far; a sentence's sound mark comes with its end.
+ * it is being written `words` are the ones said so far.
  */
 function ExampleLine({
   value,
