@@ -19,16 +19,17 @@ out = pathlib.Path(sys.argv[5])
 out.mkdir(parents=True, exist_ok=True)
 heard = load("heard.json")
 made, doubts, seconds, fine = {}, [], 0.0, 0
-for key, text, kana in lines():
+for line in lines():
+    key, text, _ = line
     best = min(heard.get(key, []), key=rank, default=None)
     if best is None:
         doubts.append({"lang": LANG, "key": key, "text": text, "failed": "never read"})
         continue
-    fine += good(best)
+    fine += good(best, line)
     if best["odd"] or (best["first"] > 0.25 and best["second"] > 0.4):
         doubts.append({"lang": LANG, "key": key, "text": text, **best, "failed": "left out"})
         continue
-    if not good(best):
+    if not good(best, line):
         doubts.append({"lang": LANG, "key": key, "text": text, **best})
     sound, rate = sf.read(WORK / f"{key}.{best['take']}.wav", dtype="float32")
     frame = int(rate * 0.02)

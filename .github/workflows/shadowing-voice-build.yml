@@ -85,7 +85,8 @@ jobs:
         run: |
           here=scripts/voice-library/asian
           part="lines.json ${{ inputs.langs }} ${{ matrix.part }} ${{ inputs.trial && 240 || env.PARTS }}"
-          for take in 0 1 2 3; do python $here/read.py $part $take; python $here/listen.py $part; done
+          # Whatever the time, something is kept: no new round of doubtful lines after four hours.
+          for take in 0 1 2 3; do [ $SECONDS -gt 14400 ] && break; python $here/read.py $part $take; python $here/listen.py $part; done
           python $here/pack.py $part out
       - if: inputs.trial
         run: for file in $(ls work/*.0.wav | head -12); do ffmpeg -v error -y -i $file -ac 1 -b:a 64k x.mp3; echo "MP3 $(basename $file .wav) $(base64 -w0 x.mp3)"; done

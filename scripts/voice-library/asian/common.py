@@ -51,9 +51,11 @@ def length(key_text_kana):
     return max(1, len(hiragana(kana)) if LANG == "ja" else 2 * len(letters(text)))
 
 
-def good(reading):
+def good(reading, line):
     """Nothing to read again: the first listener heard the very words, and the second nearly so."""
-    return not reading["odd"] and reading["first"] == 0 and reading["second"] <= 0.34
+    # The second one hears little in a Korean word of a few letters, which the first writes as it is said.
+    few = LANG == "ko" and len(letters(line[1])) <= 5
+    return not reading["odd"] and reading["first"] == 0 and (few or reading["second"] <= 0.34)
 
 
 def rank(reading):

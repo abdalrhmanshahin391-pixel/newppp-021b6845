@@ -22,7 +22,7 @@ heard = load("heard.json")
 todo = []
 for line in lines():
     best = min(heard.get(line[0], []), key=rank, default=None)
-    if best is None or not good(best):
+    if best is None or not good(best, line):
         todo.append(line)
 if not todo:
     print("nothing to read")
