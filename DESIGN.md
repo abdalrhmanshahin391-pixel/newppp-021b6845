@@ -1136,7 +1136,8 @@ One main action per panel, hierarchy by weight instead of by frame:
   Ink borders (1.5px on the calm scale) are for things you press: buttons, mode tabs, subject rows, menus. The page board itself has no frame
   (`StudyLayout framed={false}`); other study pages keep the framed board.
 - **`/study` itself (Nov 2026, the home page's look, `flashcards-page.css`):** «[cube] Flashcards», a light
-  headline «Your flashcards.» (Google Sans Flex 450) and a muted lead; one toolbar under it: a «Study | Edit»
+  headline «Your flashcards.» (Google Sans Flex 450) with «Shadowing» in grey beside it, the way to the same
+  cards out loud (Jan 2027; it opens there what is ticked here), and a muted lead; one toolbar under it: a «Study | Edit»
   switch (black pill for the open one) and the actions as hairline pills (Remove in red); then the list and one
   session card (white, 24px corners, soft shadow): «N cards ready», From and Flagged, an «All cards | Flagged»
   switch, and one black «Study · N cards» button (56px), with the ticked sub-subjects as pills under it. On the

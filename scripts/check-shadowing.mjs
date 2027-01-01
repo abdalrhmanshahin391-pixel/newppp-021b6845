@@ -546,6 +546,7 @@ const inner = (page, name) => page.locator(".sh-list ul ul .sh-row").filter({ ha
 /** Every session one after another: on a phone it waits in the sheet of sentences. */
 const listenAll = async (page) => {
   const here = page.locator(".sh-ready .is-all");
+  await here.waitFor({ state: "attached" });
   if (await here.isVisible()) return here.click();
   await cardsSheet(page);
   await page.locator(".sh-sheet .is-all").click();

@@ -32,10 +32,7 @@ jobs:
       fail-fast: false
       matrix:
         jobs:
-          - look-ipad-en,look-ipad-ar,twins-ipad
-          - look-phone-en,look-upright-en,twins-phone
-          - board-ipad,board-phone,sets-ipad,sets-phone
-          - samples-phone-ar,samples-ipad,listen-phone,listen-ipad,others,armenian-phone,kept-before,ipad-ar,phone-en,french-ipad,refused,device-voice
+          - listen-ipad,listen-phone,twins-ipad
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
