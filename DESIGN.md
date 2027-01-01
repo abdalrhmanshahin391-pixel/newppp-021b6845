@@ -1246,39 +1246,44 @@ A speaking game on `/games` (`src/components/repeat`, matching and sentences in 
 
 ## Shadowing (`/shadowing`)
 
-The owner asked (Jan 2027) for an arrangement of Uzywa's own: calm, one thing at a time, nothing
-crowded, above all going into a session. Code: `src/components/shadowing`.
+The owner asked (Jan 2027) for an arrangement of Uzywa's own: simple, calm, the subjects one under
+another in little room, and close to the flashcards page so that nobody gets lost. Code:
+`src/components/shadowing`. (A first version, one large page on a stage with the subjects as cards
+with line drawings, was turned down by the owner: too much at once, too much room for each subject,
+and ugly microphone and headphones icons.)
 
-- **The idea: from the shadow to the light.** A session is a **page** and its sentences are the
-  page's lines. A line lies in the shadow (grey) until its card is said right or ticked, then it is
-  lit (white); amber is a card that went wrong and comes back. The same three everywhere: the pages,
-  the lights at the top of a session, the words of a sentence as they are said, the lists. Green is
-  only the moment a card is right, and the «on» of a switch. No other colour but the blue while the
-  microphone listens.
-- **Arriving:** one page on the **stage**, ready to start: what was used last, at its first
-  unfinished session. The words on one side (the name very large, one line of where it stands, a
-  white «Speak» and an outlined «Listen»; under them, only when there is something, «Review 3» in
-  amber and «Listen to all 72»), the page on the other, with its real sentences fading at its foot.
-  The other sessions stand beside it as small pages (`SmallPage`: each sentence a line as long as it
-  is), running to the window's edge; a tap brings one to the stage, a tap on the page itself opens
-  its cards. There is no separate page of sessions. Nothing is kept until something is started.
-- **Under the stage:** «Where you left off» (rows with a hairline between them, three, then «Show
-  all») and «Your subjects» (each a small page of its own). A tap on either changes the stage.
-- **Out of the way, in a sheet** (`SideSheet`, from the side, from the bottom on a phone): picking
-  several subjects, single sub-subjects, and only the hard, due or new cards; and a page's cards with
-  their ticks, dates, «I finished it» and «Speak all 30».
-- **A session and the player** fill the screen with the sentence alone: no box around it, nothing but
-  a ×, the lights and the count above. Five places at the bottom, the same in both: Slow, Again, the
-  big round button, Next, Meaning; Options, Back, the big button, Next, Time to say it. The word for
-  what is happening stands right over the big button, which turns blue while it listens. In the
-  player the cards are lines one under the other; the one being said is large and always at the same
-  height, and the lines move past it.
-- **The end** is the stage again: how many were right as the biggest thing on the page, and the page
-  with its lines lighting up one after another (55 ms apart), those that come back first.
+- **The flashcards page's twin.** White, the same widths, the same search field, the same subjects in
+  the same order, and a card beside them. On top stand both names in one size, «Flashcards» and
+  «Shadowing»: black is where you are, grey leads to the other, and it opens at the subject that is
+  ready here or ticked there (`?subject=…&sub=…` both ways). `/study` shows the same pair.
+- **A subject is one slim row** (50px): its name, how many cards, and a line under it. **The line is
+  its progress:** it is inked as far as its cards are said right, and amber is what comes back. It
+  takes no room of its own, since a row has a line anyway. A tap makes the subject ready, and shows its
+  sub-subjects (46px rows) when it has several. Made for forty subjects: about ten are in sight on an
+  iPad. The search comes with more than seven rows.
+- **The ready card** (`ReadyCard`) has the name, where it stands, its sessions as numbers (outlined in
+  ink when finished, «Review 3» in amber before them), a black «Speak» and an outlined «Listen». Beside
+  the list from 980px; under that it stands at the foot of the screen, always in reach. On arriving it
+  holds what was used last. Nothing is kept until something is started.
+- **Words, not icons.** No microphone, headphones, turtle or bubbles: the owner finds them ugly, and a
+  word is clearer. The only marks are our own (`Glyphs.tsx`): a solid play and pause, and the five
+  strokes of the learner's voice, which move while it is heard.
+- **In a sheet** (`SideSheet`, from the side, from the bottom on a phone): picking several subjects,
+  only the hard, due or new cards, and picks from before; and a session's sentences with their ticks,
+  dates, «I finished it» and «Speak all 30».
+- **A session and the player are in the dark** (`.sh-play`, #0c0c10) and fill the screen with the
+  sentence alone: a ×, the lights and the count above, five places at the bottom, the same in both:
+  Slow, Again, the big round button, Next, Meaning; Options, Back, the big button, Next, Time to say
+  it. What is happening stands right over the big button, which turns blue while it listens. A word is
+  grey, then lit white as it is said; amber went wrong; green is only the moment a card is right. In the
+  player the line being said is large and always at the same height, and the others move past it.
+- **The end** is out of the dark again: how many were right as the biggest thing on the page, and the
+  session's sentences inked one after another (55 ms apart), those that come back first.
 - Emith's tip never comes on this page (`BUSY_PAGE` in `EmithTipsGate`): it covered the buttons.
 - Target-language text is always left to right; a meaning takes its own direction (`dir="auto"`).
 - `scripts/check-shadowing.mjs` walks all of it at phone, iPad (both ways) and laptop sizes; its
-  `look-…` jobs take the pictures with real sentences (`scripts/shadowing-look.mjs`).
+  `look-…` jobs take the pictures with real sentences on a board of forty subjects
+  (`scripts/shadowing-look.mjs`), and `twins-…` goes from one page to the other and back.
 
 ## Wordcraft (`/wordcraft`)
 

@@ -617,10 +617,10 @@ async function picker(size, ui) {
     "mixed",
   );
   await shot(page, `${name}-picked`);
-  await page.locator(".sh-find input").fill("knoch");
+  await page.locator(".sh-sheet .sh-find input").fill("knoch");
   assert.equal(await page.locator(".sh-one").count(), 1);
   await page.locator(".sh-one").click();
-  await page.locator(".sh-find input").fill("");
+  await page.locator(".sh-sheet .sh-find input").fill("");
   assert.equal(await count(page), 154 + 96 + 33);
   await ready(page);
   await onStage(page, 1, 10);

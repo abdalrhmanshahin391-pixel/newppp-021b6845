@@ -555,7 +555,7 @@ export function ShadowingPage({
           <p className="sh-hint">
             {t(
               "Hear a sentence and say it back. The line under a subject fills up as you say its cards right.",
-              "اسمع الجملة وقولها وراه. الخط اللي تحت المادة بيتعبّى كل ما تحكي كروتها صح.",
+              "اسمع الجملة وقولها وراه. الخط اللي تحت المادة بيتعبى كل ما تحكي كروتها صح.",
             )}
           </p>
         )}

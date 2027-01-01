@@ -94,7 +94,7 @@ export function SubjectList({
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder={t("Search subjects and sub-subjects", "دوّر على مادة أو قسم")}
+                placeholder={t("Search subjects", "دور على مادة أو قسم")}
                 aria-label={t("Search subjects and sub-subjects", "دوّر على مادة أو قسم")}
               />
             </label>

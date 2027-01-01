@@ -136,7 +136,7 @@
 .sh main {
   max-width: 84rem;
   margin: 0 auto;
-  padding: 36px 32px 96px;
+  padding: 28px 32px 96px;
 }
 .sh-head {
   display: flex;
@@ -172,7 +172,7 @@
   grid-template-columns: minmax(0, 1fr) 22rem;
   align-items: start;
   gap: 36px;
-  margin-top: 26px;
+  margin-top: 22px;
 }
 .sh-list {
   min-width: 0;
@@ -185,6 +185,7 @@
 }
 .sh-tools .sh-find {
   flex: 1;
+  min-width: 0;
   margin: 0;
 }
 /* A row: the name, how many cards, and the line under it, inked as far as its cards are learned. */
@@ -194,8 +195,8 @@
   align-items: center;
   gap: 12px;
   width: 100%;
-  min-height: 56px;
-  padding: 8px 0;
+  min-height: 50px;
+  padding: 6px 0;
   border: 0;
   background: none;
   text-align: start;
@@ -259,17 +260,16 @@
   padding-inline-start: 28px;
 }
 .sh-list ul ul .sh-row {
-  min-height: 50px;
+  min-height: 46px;
 }
 .sh-list ul ul b {
   font-size: 16.5px;
   font-weight: 500;
 }
 @media (hover: hover) {
-  .sh-row:hover b {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 5px;
+  .sh-row:hover small,
+  .sh-row:hover > svg {
+    color: var(--sh-ink);
   }
 }
 
@@ -1272,28 +1272,31 @@ html.sh-open body {
   height: 34px;
 }
 .sh-voice i {
-  width: 5px;
-  height: 100%;
-  border-radius: 5px;
+  width: 5.5px;
+  height: 34%;
+  border-radius: 6px;
   background: currentColor;
-  transform: scaleY(0.3);
-  animation: sh-voice 900ms ease-in-out infinite alternate;
+  animation: sh-voice 700ms ease-in-out infinite alternate;
 }
 .sh-voice i:nth-child(2) {
-  animation-duration: 620ms;
+  height: 70%;
+  animation-duration: 560ms;
 }
 .sh-voice i:nth-child(3) {
-  animation-duration: 760ms;
+  height: 100%;
+  animation-duration: 820ms;
 }
 .sh-voice i:nth-child(4) {
-  animation-duration: 540ms;
+  height: 58%;
+  animation-duration: 480ms;
 }
 .sh-voice i:nth-child(5) {
-  animation-duration: 840ms;
+  height: 28%;
+  animation-duration: 640ms;
 }
 @keyframes sh-voice {
   to {
-    transform: scaleY(1);
+    transform: scaleY(0.55);
   }
 }
 /* It is hearing you. */
