@@ -92,7 +92,8 @@ const ONES = " 한 두 세 네 다섯 여섯 일곱 여덟 아홉".split(" ");
 /** A number under a thousand the two ways that Korean counts: 이십 and 스물 (스무 before a noun). */
 function koreanNumbers(n: number): string[] {
   const [hundreds, tens, ones] = [Math.floor(n / 100), Math.floor(n / 10) % 10, n % 10];
-  const part = (digit: number, sign: string) => (digit > 1 ? SINO[digit] : "") + (digit ? sign : "");
+  const part = (digit: number, sign: string) =>
+    (digit > 1 ? SINO[digit] : "") + (digit ? sign : "");
   const sino = part(hundreds, "백") + part(tens, "십") + SINO[ones] || "영";
   if (hundreds || !n) return [sino];
   return [sino, (n === 20 ? "스무" : TENS[tens]) + ONES[ones]];
@@ -113,7 +114,12 @@ export function soundsOf(word: string, lang: "fr" | "es" | "ko"): string[] {
   return lang === "fr" ? french(word) : lang === "es" ? spanish(word) : korean(word);
 }
 
-const both = (name: string, one: string, other: string, back = name): [string, string, string][] => [
+const both = (
+  name: string,
+  one: string,
+  other: string,
+  back = name,
+): [string, string, string][] => [
   [name, one, other],
   [back, other, one],
 ];
@@ -177,7 +183,9 @@ function koreanSlip(wanted: string, heard: string): string | null {
     if (other.length !== 1) return null;
     if (other[0] === 2) name = "batchim";
     else if (other[0] === 0) {
-      const row = THREES.find((three) => three.includes(FIRST[a[0]]) && three.includes(FIRST[b[0]]));
+      const row = THREES.find(
+        (three) => three.includes(FIRST[a[0]]) && three.includes(FIRST[b[0]]),
+      );
       if (!row) return null;
       name = PLAIN[row.indexOf(FIRST[a[0]])];
     } else {
@@ -190,7 +198,11 @@ function koreanSlip(wanted: string, heard: string): string | null {
 }
 
 /** Which sound turns the wanted word into the heard one, if one does. */
-export function slipBetween(wanted: string, heard: string, lang: "fr" | "es" | "ko"): string | null {
+export function slipBetween(
+  wanted: string,
+  heard: string,
+  lang: "fr" | "es" | "ko",
+): string | null {
   if (lang === "ko") return koreanSlip(wanted, heard);
   if (lang === "es" && stressMoved(wanted, heard)) return "stress";
   for (const said of soundsOf(wanted, lang))

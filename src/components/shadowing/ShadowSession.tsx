@@ -369,10 +369,10 @@ export function ShadowSession({
                 : problem === "language"
                   ? t("This device can't hear this language", "هالجهاز ما بيسمع هاللغة")
                   : verdict === "close"
-                  ? t("Very close", "قريب كثير")
-                  : verdict === "silent" || problem === "failed"
-                    ? t("I didn't hear you well", "ما سمعتك منيح")
-                    : t("Some words didn't come through", "في كلام ما انسمع");
+                    ? t("Very close", "قريب كثير")
+                    : verdict === "silent" || problem === "failed"
+                      ? t("I didn't hear you well", "ما سمعتك منيح")
+                      : t("Some words didn't come through", "في كلام ما انسمع");
   const tone =
     phase === "right"
       ? "good"

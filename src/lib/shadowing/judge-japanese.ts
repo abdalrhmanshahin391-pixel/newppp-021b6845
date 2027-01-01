@@ -25,7 +25,11 @@ function numberKana(n: number): string {
     digit ? (odd[digit] ?? (digit > 1 ? DIGITS[digit] : "") + sign) : "";
   return (
     part(Math.floor(n / 1000), "せん", { 3: "さんぜん", 8: "はっせん" }) +
-    part(Math.floor(n / 100) % 10, "ひゃく", { 3: "さんびゃく", 6: "ろっぴゃく", 8: "はっぴゃく" }) +
+    part(Math.floor(n / 100) % 10, "ひゃく", {
+      3: "さんびゃく",
+      6: "ろっぴゃく",
+      8: "はっぴゃく",
+    }) +
     part(Math.floor(n / 10) % 10, "じゅう", {}) +
     (n % 10 ? DIGITS[n % 10] : "")
   );
@@ -67,8 +71,19 @@ const unknown = (sign: string) => KANJI.test(sign) || !KANA.test(sign);
 /** An unknown sign stands for at most this many kana. */
 const REACH = 5;
 
-const VOICED = ["かが", "きぎ", "くぐ", "けげ", "こご", "さざ", "しじ", "すず", "せぜ", "そぞ", "ただ"]
-  .concat(["てで", "とど", "はばぱ", "ひびぴ", "ふぶぷ", "へべぺ", "ほぼぽ"]);
+const VOICED = [
+  "かが",
+  "きぎ",
+  "くぐ",
+  "けげ",
+  "こご",
+  "さざ",
+  "しじ",
+  "すず",
+  "せぜ",
+  "そぞ",
+  "ただ",
+].concat(["てで", "とど", "はばぱ", "ひびぴ", "ふぶぷ", "へべぺ", "ほぼぽ"]);
 function slipName(wanted: string, heard: string, before: string): string | null {
   if (!wanted || !heard) {
     const one = wanted || heard;
@@ -116,13 +131,21 @@ export function japaneseWordsHeard(text: string, heardText: string): JudgedWord[
 
   const steps: Required<Cell>["step"][] = [];
   for (let at = best[n][m]; at?.from; at = at.from) if (at.step) steps.unshift(at.step);
-  const words = shown.map((word) => ({ text: word, wrong: 0, said: "", sound: null as string | null }));
+  const words = shown.map((word) => ({
+    text: word,
+    wrong: 0,
+    said: "",
+    sound: null as string | null,
+  }));
   let [i, j] = [0, 0];
   for (const [toI, toJ, right] of steps) {
     // What was heard between two words counts for the one before it.
     const owner = (wanted[toI > i ? i : Math.max(0, i - 1)] ?? wanted[n - 1]).owner;
     const word = words[owner];
-    const came = heard.slice(j, toJ).map((one) => one.sign).join("");
+    const came = heard
+      .slice(j, toJ)
+      .map((one) => one.sign)
+      .join("");
     word.said += came;
     if (!right) {
       word.wrong += 1;

@@ -440,7 +440,10 @@ test("Spanish: b and v are one sound; rr, ñ and the strong syllable are not let
 });
 
 test("Korean: spacing and digits do not matter, one letter off is named", () => {
-  assert.equal(other("저는 창가 자리를 좋아해요.", "저는 창가자리를 좋아해요", "ko"), "right: ok ok ok ok");
+  assert.equal(
+    other("저는 창가 자리를 좋아해요.", "저는 창가자리를 좋아해요", "ko"),
+    "right: ok ok ok ok",
+  );
   assert.equal(other("세 시에 만나요.", "3시에 만나요", "ko"), "right: ok ok ok");
   assert.equal(other("딸이 있어요.", "달이 있어요", "ko"), "close: near(tight) ok");
 });
@@ -448,7 +451,10 @@ test("Korean: spacing and digits do not matter, one letter off is named", () => 
 test("Japanese: kanji or kana, it is the sound that counts; what cannot be read is let pass", () => {
   assert.equal(other("わたし\u200bは  がくせい\u200bです。", "私は学生です", "ja"), "right: ok ok");
   assert.equal(other("コーヒーを 飲みます。", "珈琲を飲みます", "ja"), "right: ok ok");
-  assert.equal(other("おばあさんは 元気です。", "おばさんは元気です", "ja"), "close: near(long) ok");
+  assert.equal(
+    other("おばあさんは 元気です。", "おばさんは元気です", "ja"),
+    "close: near(long) ok",
+  );
   assert.equal(other("切手を 買います。", "来てを買います", "ja"), "close: near(っ) ok");
   assert.match(other("今日は いい 天気ですね。", "さようなら", "ja"), /^other/);
 });

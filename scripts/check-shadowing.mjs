@@ -269,7 +269,9 @@ const server = createServer(async (req, res) => {
   if (/^\/voice\/\w\w\.txt$/.test(url.pathname)) {
     const lang = url.pathname.slice(7, 9);
     const cards = (OTHERS[lang] ?? []).slice(0, -1).map(([, back]) => back.split("\n")[2]);
-    return res.end(listOf(lang === "de" ? SAID : lang === "hy" ? [...cards, "Ես ուսանող եմ։"] : cards));
+    return res.end(
+      listOf(lang === "de" ? SAID : lang === "hy" ? [...cards, "Ես ուսանող եմ։"] : cards),
+    );
   }
   if (/^\/(api\/)?voice\//.test(url.pathname)) {
     res.setHeader("Content-Type", "audio/mpeg");
@@ -286,7 +288,9 @@ const server = createServer(async (req, res) => {
     if (name.endsWith(".woff2")) res.setHeader("Content-Type", "font/woff2");
     if (extname(name) === ".svg") res.setHeader("Content-Type", "image/svg+xml");
     try {
-      const own = url.pathname.startsWith("/fonts/guides/") ? "public/fonts/guides" : "src/assets/fonts";
+      const own = url.pathname.startsWith("/fonts/guides/")
+        ? "public/fonts/guides"
+        : "src/assets/fonts";
       return res.end(made?.contents ?? (await readFile(resolve(root, own, name))));
     } catch {
       res.statusCode = 404;
@@ -1190,7 +1194,10 @@ async function language(deck, size, ui) {
     [deck],
     "only the card that nobody recorded is said by the device",
   );
-  assert.ok(lines.every((line) => !line.includes("\u200b")), "no unseen signs in what is read out");
+  assert.ok(
+    lines.every((line) => !line.includes("\u200b")),
+    "no unseen signs in what is read out",
+  );
   await noRuleBroken(page, errors, name);
   await close();
 }

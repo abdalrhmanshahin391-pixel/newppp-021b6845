@@ -33,8 +33,7 @@ function phrases(text: string): string[] {
       KANA_ONLY.test(bare) &&
       !/[、。！？]$/.test(before) &&
       (bare.length === 1 || JOINED.test(bare) || /[\u4e00-\u9fff]$/.test(before));
-    if (belongs)
-      out[out.length - 1] += piece;
+    if (belongs) out[out.length - 1] += piece;
     else if (piece) out.push(piece);
   });
   return out.length ? out : [text];

@@ -28,8 +28,7 @@ const speakableArmenian = (line) =>
 const add = (lang, raw) => {
   const text = cleanLine(foldJapanese(String(raw ?? "")));
   const can = lang === "hy" ? speakableArmenian(text) : speakable(text, lang);
-  if (can && !found[lang].has(textKey(text)))
-    found[lang].set(textKey(text), text);
+  if (can && !found[lang].has(textKey(text))) found[lang].set(textKey(text), text);
 };
 
 const folder = new URL("supabase/migrations/", root);

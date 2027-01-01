@@ -111,7 +111,11 @@ export function heardWords(text: string, lang: ShadowLang): string[] {
   else if (lang === "de")
     t = t.replace(/ß/g, "ss").replace(/\b(geht|gibt|ist|war|wie|hab)'s\b/g, "$1 es");
   // French: "l'eau" is two words that run into each other, and so is "grand-mère".
-  else t = t.normalize("NFC").replace(/'/g, " ").replace(/(\d+) ?h\b(?! ?\d)/g, "$1 heures");
+  else
+    t = t
+      .normalize("NFC")
+      .replace(/'/g, " ")
+      .replace(/(\d+) ?h\b(?! ?\d)/g, "$1 heures");
   return t
     .replace(/'/g, "")
     .replace(/[^\p{L}\p{N}\s]/gu, " ")

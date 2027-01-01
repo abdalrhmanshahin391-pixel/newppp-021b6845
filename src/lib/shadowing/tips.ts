@@ -167,7 +167,10 @@ const JA: Record<string, Tip> = {
     en: "This vowel is long: hold it for two beats.",
     ar: "انتبه لطول الصوت: الممدود بياخذ دقّتين.",
   },
-  っ: { en: "A small っ is a silent beat: stop, then go on.", ar: "っ الصغيرة سكتة: وقّف دقّة وكمّل." },
+  っ: {
+    en: "A small っ is a silent beat: stop, then go on.",
+    ar: "っ الصغيرة سكتة: وقّف دقّة وكمّل.",
+  },
   ん: { en: "ん is a whole beat of its own.", ar: "ん بتاخذ دقّة كاملة لحالها." },
   つ: { en: "“ts” together, as in “cats”.", ar: "تاء وسين مع بعض: «تس»." },
   voice: {
