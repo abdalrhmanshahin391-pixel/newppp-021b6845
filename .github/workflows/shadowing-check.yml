@@ -40,7 +40,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps ${{ matrix.browser }}
       - name: Both pages offline, phone / iPad / laptop, Arabic and English
-        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="samples|sets-later" node scripts/check-shadowing.mjs
+        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=${{ matrix.browser }} PRINT_PREVIEW="${{ matrix.browser == 'webkit' && '-(fr|es|hy|ja|ko)-' || 'samples|sets-later' }}" node scripts/check-shadowing.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
