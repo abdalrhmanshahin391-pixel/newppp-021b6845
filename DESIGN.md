@@ -984,34 +984,34 @@ through the existing header dismissal behavior.
 
 ## Learning home (`/learn`)
 
-Redrawn Jan 2027 (owner: in the spirit of the AquaQBank dashboard, not a copy, easier to use; then,
-on seeing a drawing of Emith in each place: «I want it to be serious here»). **Every place on one
-screen**, no sections to switch between, no cards and no drawings or icons on the places. Files:
-`LearnHome.tsx` (data), `LearnHomeView.tsx` (look), `learn-home.css` (scope `.lh`, comes with the page),
-`src/lib/learn-home.ts` (next lesson, levels, part of day, nearest exam; tested).
+Redrawn Jan 2027. The owner's words, over three rounds: in the spirit of the AquaQBank dashboard but not
+a copy; «I want it to be serious here» (no drawing in each place); the places to learn belong **at the
+side**, not in a list on the page; no small Emith; the rest «much simpler and much cooler», in layers.
+Files: `LearnHome.tsx` (data), `LearnHomeView.tsx` (menu and sheets), `LearnStack.tsx` (the layers),
+`LearnLines.tsx` (the drawings), `learn-home.css` (scope `.lh`, comes with the page),
+`src/lib/learn-home.ts` (next lesson, levels, part of day, nearest exam, order of the sheets; tested).
 
-- **From 1024px, a white side bar** the full height of the screen: the logo, Start learning (black pill),
-  Games, Library, Blog, Pricing; then a line, the tour, Settings and Log out (guests: Sign in). The
-  page's **only small Emith** sits on that line (garden in the morning, reading in the afternoon and
-  evening, asleep at night). The site's own top bar floats beside the greeting with its tools only
-  (streak, credits, inbox, language, account). Below 1024px the normal top bar stays, without a side bar.
-- **The greeting is one line** («Good afternoon, Sara.»; guests: «Talk, learn and practise.»).
-- **One photograph, for free talk:** a library at night with hanging lamps, half the page wide and as
-  tall as the list beside it. Its words and the page's only blue button stand on the dark floor of the
-  picture, under a gradient, never on the lamps (`public/media/learn/library-*.webp`, 27 and 51 KB).
-- **Beside it, a page of contents:** Lessons (the next lesson by name, a black button, the path's levels
-  on one line with the learner's own under a blue stretch, and how many lessons are done), then seven
-  rows between hairlines under "My study space" and "Together". A row is a name and, at its end, what
-  waits there in blue («23 due», «3 for today», «Anatomy in 4 days»), otherwise what the place is for in
-  grey. Only real numbers, never invented.
-- **Sizes follow the height of the screen:** the rows share the photograph's height (44 to 68px each), so
-  an iPad on its side shows the whole page without scrolling. Side by side from 740px, one under the
-  other on a phone.
+- **The site's own top bar stays as everywhere** (Library, Blog, Pricing and the rest are reached there).
+- **The side menu holds the places to learn and nothing else:** Free talk, Lessons; Flashcards, Shadowing,
+  Lecture Lab, To-do, Exams, Games; Shared cards, Classrooms. Plain names, no icons and no lines of
+  explanation; a small blue number where something waits (23, 3, 4 days). Only real numbers. On a phone
+  the same menu lies under the sheets, two names to a line.
+- **In front of you, three sheets, one behind another**, each showing its edge: talking to Uzywa (ink), the
+  next lesson by name (blue), and the one thing that waits today (pale blue: cards to review, else today's
+  tasks, else the nearest exam; no third sheet when nothing waits). Press an edge and the sheets before it
+  drop away and come back in behind (620ms, transforms only). A sheet has one line of large type
+  (Google Sans Flex 450, up to 92px), one button, and can be pressed anywhere.
+- **One drawing on each, in the same fine lines:** a ribbon that moves like a voice (2D canvas, draws only
+  while its sheet is in front, on screen and in a visible tab, with the site's frame pacer), the path's
+  levels as a climb of arcs with the learner's own in white, a deck opened like a fan. No photographs, no
+  characters, no microphones.
+- **From 740px everything is on one screen** (the page is as tall as the window). Arabic mirrors the menu,
+  the arcs and the fan.
 - Retired tools (`RETIRED_TOOLS` in `site-tools.ts`) stay off the page; their addresses still work. Old
   `#study`, `#plan` or `#german` links simply open the page.
-- **Emith's tip card** moves to the corner away from the side bar here.
+- **Emith's tip card** moves to the corner away from the menu here.
 - Check: `scripts/check-learn-navigation.mjs` (Chromium and WebKit; iPad both ways, phone, computer,
-  320px, Arabic, new member, guest, long names), with pictures of each.
+  320px, Arabic, new member, guest, long names, every sheet in front), with pictures of each.
 
 ## Learning language (chooser and switcher)
 

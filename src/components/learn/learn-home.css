@@ -94,6 +94,7 @@
 .lh-sheet {
   --sheet: #0d0f1a;
   --on: #fff;
+  --shade: rgb(4 24 92 / 0.34);
   position: absolute;
   inset: 0 0 auto;
   display: flex;
@@ -120,6 +121,7 @@
 .lh-sheet[data-sheet="today"] {
   --sheet: #dde7fc;
   --on: #10214a;
+  --shade: rgb(52 98 200 / 0.24);
   background: linear-gradient(160deg, #e8effd, #cfddfa);
 }
 
@@ -127,9 +129,9 @@
 .lh-sheet::after {
   position: absolute;
   z-index: 1;
-  inset: calc(var(--lh-edge) * 0.35) 0 auto;
-  height: calc(var(--lh-edge) * 0.9);
-  background: linear-gradient(to bottom, transparent, rgb(9 16 46 / 0.3) 72%);
+  inset: calc(var(--lh-edge) * 0.55) 0 auto;
+  height: calc(var(--lh-edge) * 0.66);
+  background: linear-gradient(to bottom, transparent, var(--shade) 78%);
   opacity: 1;
   content: "";
   pointer-events: none;
@@ -161,7 +163,7 @@
   cursor: pointer;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
-  transition: opacity 260ms ease 120ms;
+  transition: opacity 220ms ease 300ms;
 }
 .lh-edge > span:first-child {
   overflow: hidden;
@@ -338,6 +340,15 @@ svg.lh-lines {
   font-size: 16px;
 }
 
+/* On a phone the drawing keeps to the upper part of its sheet, and fades before the words. */
+@media (max-width: 739px) {
+  svg.lh-lines {
+    inset: 34px 0 auto;
+    height: 52%;
+    mask-image: linear-gradient(to bottom, #000 72%, transparent);
+  }
+}
+
 /* ---- From a tablet up: the menu at the side, everything on one screen -------------------------------- */
 @media (min-width: 740px) {
   .lh {
@@ -396,7 +407,7 @@ svg.lh-lines {
     flex: 1;
     height: auto;
     min-height: 0;
-    max-height: 900px;
+    max-height: 1100px;
     border-radius: 28px;
   }
   .lh-sheet {
@@ -419,6 +430,9 @@ svg.lh-lines {
   }
   .edith-premium .lh-title.lh-title {
     font-size: clamp(64px, 7vw, 92px) !important;
+  }
+  .edith-premium .lh-title.lh-title[data-size] {
+    max-width: 66%;
   }
   .edith-premium .lh-title.lh-title[data-size="long"] {
     font-size: clamp(50px, 5.2vw, 70px) !important;
