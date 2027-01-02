@@ -6839,8 +6839,8 @@ html.rita-app,
 }
 
 /* ===========================================================================
-   The learning home (/learn). Flat monochrome cards, immediate local navigation.
-   Visited panels reuse their DOM/images; one finite 150ms transition per selection.
+   The games (/games) and their cards. The home page shows the same cards (HomeGames).
+   The learning home has its own file: src/components/learn/learn-home.css.
    =========================================================================== */
 .uz-learn {
   --uz-ink: var(--pp-ink, #121117);
@@ -6852,94 +6852,13 @@ html.rita-app,
   color: var(--uz-ink);
   font-family: "Uzyra Arabic", "Figtree", Helvetica, Arial, sans-serif;
 }
-.uz-learn-main {
-  max-width: 1240px;
-  margin: 0 auto;
-  padding: 32px 16px 96px;
-}
-.uz-learn-grid {
-  display: grid;
-  gap: 24px;
-}
-.uz-panels {
-  min-width: 0;
-  min-height: calc(100svh - 220px);
-}
-.uz-panel[hidden] {
-  display: none !important;
-}
-.uz-panel:not([hidden]) {
-  animation: uz-section-in 150ms var(--uz-out) both;
-}
-@keyframes uz-section-in {
-  from {
-    opacity: 0.85;
-    transform: translateY(2px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-.uz-rail {
-  display: flex;
-  gap: 8px;
-  margin: 0 -16px;
-  padding: 0 16px 4px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-}
-.uz-rail-item {
-  display: inline-flex;
-  align-items: center;
-  /* 44px stays: the touch target for a finger (scripts/check-learn-navigation.mjs checks it). */
-  min-height: 44px;
-  flex-shrink: 0;
-  padding: 0 15px;
-  border-radius: 999px;
-  color: var(--uz-quiet);
-  /* The home page's face for the words around the cards (the cards keep their own). */
-  font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
-  font-size: 15px;
-  font-weight: 500;
-  white-space: nowrap;
-  text-decoration: none;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  -webkit-user-select: none;
-  transition:
-    background-color 120ms ease,
-    color 120ms ease,
-    transform 100ms var(--uz-out);
-}
-.uz-rail-item[aria-current="page"] {
-  background: var(--uz-ink);
-  color: var(--uz-paper);
-}
-.uz-rail-item:active {
-  transform: scale(0.98);
-}
-.uz-learn :is(.uz-rail-item, .uz-play):focus-visible {
+.uz-learn .uz-play:focus-visible {
   outline: 2px solid var(--uz-ink);
   outline-offset: 4px;
 }
-.edith-premium .uz-section-title {
-  margin: 0 0 20px;
-  font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
-  font-size: 30px !important;
-  font-weight: 450;
-  line-height: 1.15 !important;
-  letter-spacing: -0.02em;
-}
-.uz-rita {
-  display: grid;
-  gap: 16px;
-}
-/* The two Uzywa cards (talk and lessons), in the game-card look: one solid blue (white text on it
-   is 4.9:1), a big centred title, one line, the drawing at the bottom, and a white button with a
-   6px lip that sits over the bottom of the drawing. */
+/* A game card: one solid colour (white text on it is 4.9:1), a big centred title, one line, the
+   drawing at the bottom, and a white button with a 6px lip that sits over the bottom of the
+   drawing. */
 .uz-play {
   --play: #2b73c7;
   --play-lip: #d5d9e3;
@@ -6981,24 +6900,6 @@ html.rita-app,
   font-size: 16px;
   line-height: 1.5;
   text-wrap: balance;
-  overflow-wrap: anywhere;
-}
-.uz-play-pills {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-  max-width: 100%;
-  margin-top: 10px;
-}
-.uz-play-pill {
-  max-width: 100%;
-  padding: 3px 12px;
-  border-radius: 999px;
-  background: #fff;
-  color: var(--play);
-  font-size: 13px;
-  font-weight: 700;
   overflow-wrap: anywhere;
 }
 .uz-play-art {
@@ -7091,77 +6992,6 @@ html.rita-app,
   .uz-play:hover .uz-play-art svg,
   .uz-play:active .uz-play-btn {
     transform: none;
-  }
-}
-.uz-tiles {
-  display: grid;
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.uz-tiles > li {
-  min-width: 0;
-}
-@media (min-width: 640px) {
-  .uz-tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .uz-tiles > [data-lead] {
-    grid-column: 1 / -1;
-  }
-}
-@media (min-width: 768px) {
-  .uz-learn-main {
-    padding: 36px 28px 96px;
-  }
-}
-@media (min-width: 1024px) {
-  .uz-learn-grid {
-    grid-template-columns: 11.5rem minmax(0, 1fr);
-    gap: 32px;
-  }
-  .uz-rail {
-    position: sticky;
-    top: 88px;
-    flex-direction: column;
-    align-self: start;
-    gap: 4px;
-    margin: 0;
-    padding: 0;
-    overflow: visible;
-  }
-}
-@media (min-width: 1180px) {
-  .uz-rita {
-    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
-  }
-  .uz-tiles {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .uz-tiles > [data-lead] {
-    grid-column: span 2;
-  }
-}
-/* The study space (four) and Together (two): equal cards, two to a row at every width from a
-   tablet up, so a section never ends with one lonely card. */
-@media (min-width: 640px) {
-  .uz-tiles[data-even] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-@media (hover: hover) and (pointer: fine) {
-  .uz-rail-item:not([aria-current="page"]):hover {
-    background: var(--uz-card);
-    color: var(--uz-ink);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .uz-panel:not([hidden]) {
-    animation: none;
-  }
-  .uz-learn :is(.uz-rail-item) {
-    transition: none;
   }
 }
 

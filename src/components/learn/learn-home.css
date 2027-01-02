@@ -219,8 +219,11 @@
   color: var(--lh-muted);
   font-size: 13.5px;
 }
+.lh-path > span:last-child {
+  display: flex;
+  gap: 8px;
+}
 .lh-path b {
-  margin-inline-end: 8px;
   color: var(--lh-ink);
   font-weight: 700;
 }
@@ -337,10 +340,17 @@
 }
 /* An exam's day is never cut, however long its name is. */
 .lh-exam {
-  display: block;
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+.lh-exam > bdi {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+.lh-exam > span {
+  flex: none;
 }
 .lh-line {
   display: -webkit-box;
@@ -354,6 +364,7 @@
   -webkit-line-clamp: 2;
 }
 .lh-line[data-live] {
+  display: block;
   color: #1d5fd6;
   font-weight: 600;
 }
@@ -380,6 +391,10 @@
   }
   .lh-title {
     font-size: 26px;
+  }
+  /* One line, over the free room above the drawing. */
+  .lh-title {
+    white-space: nowrap;
   }
   .lh-talk .lh-say {
     max-width: 24ch;
@@ -435,6 +450,10 @@
   }
   .lh-row[data-group="study"] .lh-words {
     padding: 9px 7px 8px;
+  }
+  .lh-exam {
+    flex-direction: column;
+    gap: 0;
   }
 }
 
@@ -555,7 +574,7 @@
     height: var(--lh-pic);
   }
   .lh-pic .lh-scene {
-    width: min(100% - 4px, var(--lh-pic) - 14px);
+    width: min(100% - 4px, var(--lh-pic) - 24px);
     margin-bottom: 5px;
   }
   .lh-row .lh-words.lh-words {
@@ -641,5 +660,16 @@
   .lh *,
   .lh-h1[data-shown] {
     transition: none;
+  }
+}
+
+/* Emith's tip card sits in the corner away from the side bar here, so it never covers Settings and
+   Log out. Everywhere else it keeps its own corner (emith-tips.css). */
+@media (min-width: 1024px) {
+  html:has(.lh) .uz-tip {
+    inset: auto 24px 24px auto;
+  }
+  html:has(.lh) .uz-tip[dir="rtl"] {
+    inset: auto auto 24px 24px;
   }
 }

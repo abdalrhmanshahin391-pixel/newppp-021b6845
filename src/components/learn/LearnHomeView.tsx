@@ -229,9 +229,9 @@ export function LearnPage(props: LearnPageProps) {
     flashcards: due > 0 ? t(`${due} due`, `${due} مستحقة`) : null,
     todo: tasks > 0 ? t(`${tasks} for today`, `${tasks} لليوم`) : null,
     exams: exam ? (
-      <>
-        <bdi className="lh-exam">{exam.title}</bdi> <span>{examDay(exam.days, lang)}</span>
-      </>
+      <span className="lh-exam">
+        <bdi>{exam.title}</bdi> <span>{examDay(exam.days, lang)}</span>
+      </span>
     ) : null,
   };
   const row = (group: "study" | "together") => (

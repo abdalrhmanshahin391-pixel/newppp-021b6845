@@ -153,7 +153,7 @@ const server = createServer(async (req, res) => {
       }));
   send(
     "text/html; charset=utf-8",
-    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__who=${JSON.stringify(who)};window.__stress=${stress};window.__name=${JSON.stringify(name)};localStorage.setItem("rita_todo_tasks",${JSON.stringify(JSON.stringify(tasks))});</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__who=${JSON.stringify(who)};window.__stress=${stress};window.__name=${JSON.stringify(name)};localStorage.setItem("uz-tour-strip-closed-v1","1");localStorage.setItem("rita_todo_tasks",${JSON.stringify(JSON.stringify(tasks))});</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
