@@ -809,15 +809,15 @@ requests once per payment (`emith_pack_grant`) and leaves the plan as it is. The
 brought to the price shown, by the checkout itself when a learner who may buy asks for the pack
 (`dodo-products.server.ts`), so a pack never waits for «Send plans to Dodo».
 
-## Learn (`/learn`) and Games (`/games`): the home page's frame
+## Games (`/games`): the home page's frame
 
-Since Nov 2026 both pages open with `PageHero` (`src/components/page-hero/`): the home hero's field
-of black marks (`useDotField`, the same field as the home, on a 2D canvas, fading out downwards),
-«[cube] page name» at 17px, a Google Sans Flex headline at weight 450 (64px, 40px on phones) whose
-words come in one after another with a caret, and a 19px muted lead. /learn: «Talk, learn and
-practise.»; /games: «Play with words.». The section rail and the section titles use the same face
-(rail 15px/500 with the black pill for the open section; titles 30px/450). The game cards keep their
-own colours, drawings and buttons. Reduced motion: the field is drawn once and the words show at once.
+The page opens with `PageHero` (`src/components/page-hero/`): the home hero's field of black marks
+(`useDotField`, the same field as the home, on a 2D canvas, fading out downwards), «[cube] page name»
+at 17px, a Google Sans Flex headline at weight 450 (64px, 40px on phones) whose words come in one after
+another with a caret, and a 19px muted lead: «Play with words.». Under it, the game cards one under the
+other (`.uz-play` in `styles.css`, also on the home page): one solid colour, a big centred title, a flat
+drawing and a white button with a 6px lip (`PlayCardArt.tsx`: Repeat, Pairs, Wordcraft). Reduced motion:
+the field is drawn once and the words show at once. The learning home no longer opens this way (below).
 
 ## Classrooms and study groups (`/spaces`, `/spaces/:id`, `/join/:code`)
 
@@ -984,57 +984,34 @@ through the existing header dismissal behavior.
 
 ## Learning home (`/learn`)
 
-One section at a time, three sections: Talk to Uzywa (free talk and Lessons), My study space
-(Flashcards, Lecture Lab, To-do and Exams: four equal cards, two to a row from 640px, one below)
-and Together (Shared decks and Spaces, the same two-to-a-row grid). Memory Lab, PDF summary, All
-in one, Question bank and the German section are retired from the hub, the header menu and the
-footer (`RETIRED_TOOLS` in `site-tools.ts`); their pages and saved work stay at their own
-addresses. An old `#plan` or `#german` link opens the first section. From 1024px, a sticky section rail
-sits beside the content; below it, a horizontal strip with 44px targets. Arabic mirrors the
-layout. Real due-card and lesson counts remain optional account data, never invented.
+Redrawn Jan 2027. The owner's words, over three rounds: in the spirit of the AquaQBank dashboard but not
+a copy; «I want it to be serious here» (no drawing in each place); the places to learn belong **at the
+side**, not in a list on the page; no small Emith; the rest «much simpler and much cooler», in layers.
+Files: `LearnHome.tsx` (data), `LearnHomeView.tsx` (menu and sheets), `LearnStack.tsx` (the layers),
+`LearnLines.tsx` (the drawings), `learn-home.css` (scope `.lh`, comes with the page),
+`src/lib/learn-home.ts` (next lesson, levels, part of day, nearest exam, order of the sheets; tested).
 
-- **Monochrome:** flat black cards (`--uz-tile-bg: #000`, matching the existing monochrome WebP
-  artwork), soft-white foreground (`--uz-paper: #f2f2f5`) and readable neutral secondary copy
-  (`--uz-on-tile-muted: #b9b9c2`). The selected rail entry uses the existing ink token and white
-  text. This exception is local to `/learn`; other screens retain their existing action colour.
-  No gradients, image blending, animated shadows or continuous decorative motion.
-- **The two Uzywa cards (game-card look, first pair of the card redesign):** "Free talk with Uzywa"
-  and Lessons are solid blue cards (`#2b73c7`, one colour, no gradient; white text 4.9:1), 32px
-  corners, a big centred title (30–40px, 700), one line, a flat drawing at the bottom and a white
-  button with 16px corners and a 6px `#d5d9e3` lip over the bottom of the drawing. The drawings
-  (`PlayCardArt.tsx`) use the Uzywa mark as the hero: in a white speech bubble with two "typing"
-  bubbles (yellow, green), and on a yellow book cover with a pink ribbon. No characters, no
-  microphone, no stars. Second round, same blue and button: Flashcards (a fanned stack, the mark on
-  the white front card), Memory Lab (a 2 × 2 memory board, two tiles turned to show the mark) and
-  Pairs (a white and a yellow card with the mark leaning together under a green tick). Drawings keep
-  their important parts above the button. Third round: Wordcraft (a letter board, a found word in
-  green, the mark on the middle tile), PDF summary (a page with the mark, highlighted lines and a red
-  PDF label), All in one (a yellow box with the mark, a card, a page and a question coming out) and
-  Question bank (the mark in a question bubble, three answers, one green with a tick), and Lecture
-  Lab (a slide on an easel with the mark and a yellow question note). Last round: To-do (a
-  clipboard with the mark, two tasks ticked), Exams (a calendar page with the mark on its red band, a
-  day circled, an A+), Shared decks (three cards and a share arrow), Classrooms (a yellow folder with
-  the mark and a members badge) and German Lab (a "Hallo!" card with the mark, the flag's colours
-  and a "Danke" bubble). Every /learn card is now a game card; the monochrome tiles and their
-  pictures are gone. Text drawn in the pictures stays left to right in Arabic.
-- **Hierarchy:** the conversation stage and Lessons sit together; the other sections are even
-  grids of equal cards (no wide leading card), so no section ends with a lone card. Every destination, description and AI
-  marker stays. Cards have 24px corners; button styling reuses the existing system in monochrome.
-- **Navigation:** selection is immediate, followed by one interruptible-by-replacement 150ms
-  entrance (opacity .85 to 1, translateY 2px to 0); no tile delays. Reduced motion removes it.
-  Previously visited content stays mounted with `hidden` and `inert`, so its images and DOM are
-  reused without making hidden links reachable. Unvisited content is not rendered or fetched.
-  This cache is bounded by five small sections (13 existing images in total).
-- **Address and scroll:** `#study` and other section fragments survive reload and browser
-  back/forward. Panel IDs have a prefix to avoid native anchor jumps. Selecting a shorter panel
-  after scrolling positions its top beneath the header; height is not animated. A minimum
-  content area keeps the footer below the working area on short sections.
-- **Images:** existing 512px monochrome WebPs, explicit dimensions/aspect ratios, eager loading
-  for the leading visible illustration and lazy loading for the rest. No new image/font assets.
-  Data hooks stay in `LearnHome`; local selection and reusable UI live in `LearnHomeView`.
-- Verify Arabic/English at 390, 768, 1180 and 1280px, long count labels, 320px and the CSS viewport
-  equivalent of 200% zoom, rapid navigation, keyboard, slow images and reduced motion. Isolated
-  Chromium/WebKit checks and comparison captures: `scripts/check-learn-navigation.mjs`.
+- **The site's own top bar stays as everywhere** (Library, Blog, Pricing and the rest are reached there).
+- **The side menu holds the places to learn and nothing else:** Free talk, Lessons; Flashcards, Shadowing,
+  Lecture Lab, To-do, Exams, Games; Shared cards, Classrooms. Plain names, no icons and no lines of
+  explanation; a small blue number where something waits (23, 3, 4 days). Only real numbers. On a phone
+  the same menu lies under the sheets, two names to a line.
+- **In front of you, three sheets, one behind another**, each showing its edge: talking to Uzywa (ink), the
+  next lesson by name (blue), and the one thing that waits today (pale blue: cards to review, else today's
+  tasks, else the nearest exam; no third sheet when nothing waits). Press an edge and the sheets before it
+  drop away and come back in behind (620ms, transforms only). A sheet has one line of large type
+  (Google Sans Flex 450, up to 92px), one button, and can be pressed anywhere.
+- **One drawing on each, in the same fine lines:** a ribbon that moves like a voice (2D canvas, draws only
+  while its sheet is in front, on screen and in a visible tab, with the site's frame pacer), the path's
+  levels as a climb of arcs with the learner's own in white, a deck opened like a fan. No photographs, no
+  characters, no microphones.
+- **From 740px everything is on one screen** (the page is as tall as the window). Arabic mirrors the menu,
+  the arcs and the fan.
+- Retired tools (`RETIRED_TOOLS` in `site-tools.ts`) stay off the page; their addresses still work. Old
+  `#study`, `#plan` or `#german` links simply open the page.
+- **Emith's tip card** moves to the corner away from the menu here.
+- Check: `scripts/check-learn-navigation.mjs` (Chromium and WebKit; iPad both ways, phone, computer,
+  320px, Arabic, new member, guest, long names, every sheet in front), with pictures of each.
 
 ## Learning language (chooser and switcher)
 
@@ -1065,13 +1042,13 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   screen reader hears the name, its English name and whether it is chosen.
 - **After a change** a polite status line says "Now learning Deutsch. Your other languages stay
   saved." Errors say what failed in plain words and keep the previous language.
-- **`/learn`** shows "Learning Deutsch · Change" under the greeting (Change links to the Settings card).
+- **`/learn`** has no language line of its own: the top bar's language button changes it there too.
 - **Never** hide a language's content by deleting it: switching only changes what is shown.
 - **Gates** (`LanguageGate`, `GermanOnlyGate`): a signed-in learner who has not chosen a language sees the
   chooser card in place of flashcards, Memory Lab, lessons and shared decks. A learner of another
   language who opens the German Lab sees a short notice with "Switch to Deutsch" and "Back to learning"
-  (title in `rh-app-title`, grey panel, no dead end). Guests see the pages as before. The German section,
-  its side-list item on `/learn` and the footer link were retired (the German Lab page itself stays).
+  (title in `rh-app-title`, grey panel, no dead end). Guests see the pages as before. The German section
+  on `/learn` and the footer link were retired (the German Lab page itself stays).
 - **Admin** (`/admin/languages`, Arabic, RTL): one card per language with its flag, "visible to learners",
   "Uzywa voice" and a country menu for the flag (names from `Intl.DisplayNames`), up/down order, counts,
   and an add form with a live flag preview. A language that has content is
@@ -1123,11 +1100,10 @@ English and German content side by side, switches back and forth in Chromium and
 language sees only its own cards, subjects and tray words, and that a save sends no other language's
 word.
 
-## Study rooms (/learn and the room pages)
+## Study rooms (the room pages)
 
 Same system as the home page, inside `.edith-premium`: white page, Inter Tight titles, one
-blue action. `/learn` shows the three rooms as one dark, one grey and one wide white card, each
-with its tools as small sticker chips. Inside a room, each column is a grey panel; every tool is
+blue action. Inside a room, each column is a grey panel; every tool is
 a white card with a 2px ink border, a bare ink icon, its name, one line and an "Open" row. No
 photos or illustrations, no coloured strips, no labels above titles. Locked tools and rooms are
 dashed and say "Coming soon". The Tutorial page was removed (`/tutorial` and `/tour` redirect
@@ -2350,16 +2326,6 @@ the user's zoom are never changed.
 - Calm motion and no-JS show the finished window flat. Replay is a 44px button.
 - Content is sample content and says so ("Sample screen", "Sample lessons and words"). No counts, no users, no testimonials.
 - Decorative for assistive tech: `aria-hidden` plus a one-paragraph `sr-only` description.
-
-## Learning home scale (`/learn`, `.uz-learn`)
-
-The same calm scale as the home page: the heavy pieces smaller and lighter, nothing shrunk below
-reading size. The header takes the home page's lower bar (60px, 14px links, 38px buttons). Rail:
-14px/600 pills (still 44px tall, the touch target), an 11.5rem column from 1024px. Section titles 22/600. "Talk to Uzywa" stage:
-30px title on phones, 36px from 768px (weight 600), 15px line, 42px button, 320/340px tall, orb
-100px. Tiles: names 16/600 (the lead tile 20), lines 14px, tags 11.5px, 22px corners, 32px go
-button, 40px light buttons. Measured at 1180px: stage title 46 to 36, rail 16 to 14, tile name 19 to
-16, header 64 to 60.
 
 ### Home hero words
 

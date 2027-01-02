@@ -1,307 +1,327 @@
-import { memo, useMemo, useRef, type ComponentType, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import {
-  ExamsCardArt,
-  FlashcardsCardArt,
-  LectureCardArt,
-  LessonsCardArt,
-  RepeatCardArt,
-  SharedCardArt,
-  SpacesCardArt,
-  TalkCardArt,
-  TodoCardArt,
-} from "./PlayCardArt";
-import { useLearnSection } from "./useLearnSection";
-import { TOOLS, type ToolDef } from "@/lib/site-tools";
+import { ArrowRight } from "lucide-react";
+import type { DayPart } from "@/lib/learn-home";
+import { TOOLS } from "@/lib/site-tools";
+import { DeckLines, LevelLines, VoiceLines } from "./LearnLines";
+import { LearnStack, type Sheet } from "./LearnStack";
+import "./learn-home.css";
 
 type Lang = "en" | "ar";
-export type Bi = { en: string; ar: string };
+type Bi = { en: string; ar: string };
 
-type Row = {
-  key: string;
-  name: Bi;
-  line: Bi;
-  to: string;
-  params?: Record<string, string>;
-  search?: Record<string, string>;
-  ai?: boolean;
-  chip?: Bi | null;
+type Exam = { title: string; days: number };
+type Lesson = {
+  done: number;
+  total: number;
+  title: string | null;
+  level: string | null;
+  /** The path's levels, in order. */
+  levels: string[];
 };
+/** Flashcards due now, tasks waiting for today, the nearest exam. */
+type Waiting = { due: number; tasks: number; exam: Exam | null };
 
-type SectionDef = { id: string; title: Bi; rows: Row[] };
-
-const SECTION_IDS = ["rita", "study", "together"] as const;
-
-function rowOf(tool: ToolDef): Row {
-  return {
-    key: tool.key,
-    name: tool.name,
-    line: tool.line,
-    to: tool.to,
-    params: tool.params,
-    ai: tool.column === "ai",
-  };
+/** The places that are pages of their own, not study tools (those are in site-tools.ts). */
+const PAGES: Record<string, string> = {
+  "rita-conversations": "/rita-conversations",
+  "rita-lessons": "/rita-lessons",
+  games: "/games",
+};
+/** Where a place is, and the line that says what it is for. */
+function placeOf(key: string) {
+  const tool = TOOLS.find((one) => one.key === key);
+  return { to: PAGES[key] ?? tool!.to, params: tool?.params as never, line: tool?.line };
 }
 
-const tool = (key: string) => TOOLS.find((t) => t.key === key)!;
+/* ---- The menu: every place to learn ---------------------------------------------------------------- */
 
-/**
- * Every destination in one list, in three sections: Uzywa, the learner's own study space (cards,
- * lectures and their plan, four equal cards) and studying with others.
- */
-function buildSections(chips: { flashcards: Bi | null; lessons: Bi | null }): SectionDef[] {
-  return [
-    {
-      id: "rita",
-      title: { en: "Talk to Uzywa", ar: "تحدث مع يوزيوا" },
-      rows: [
-        {
-          key: "rita-conversations",
-          name: { en: "Free conversation", ar: "محادثة حرة" },
-          line: {
-            en: "Talk about anything. Uzywa answers out loud and corrects you gently.",
-            ar: "تحدث عن أي شيء. يوزيوا ترد بصوتها وتصحح لك بلطف.",
-          },
-          to: "/rita-conversations",
-        },
-        {
-          key: "rita-lessons",
-          name: { en: "Lessons", ar: "الدروس" },
-          line: {
-            en: "Short lessons with clear goals. Earn stars as you reach them.",
-            ar: "دروس قصيرة بأهداف واضحة. اكسب نجومًا كلما حققتها.",
-          },
-          to: "/rita-lessons",
-          chip: chips.lessons,
-        },
-      ],
-    },
-    {
-      id: "study",
-      title: { en: "Study and plan with your own material", ar: "ادرس ونظّم وقتك بمادتك الخاصة" },
-      rows: [
-        { ...rowOf(tool("flashcards")), chip: chips.flashcards },
-        rowOf(tool("shadowing")),
-        rowOf(tool("lecture-lab")),
-        rowOf(tool("todo")),
-        rowOf(tool("exams")),
-      ],
-    },
-    {
-      id: "together",
-      title: { en: "Study together", ar: "ادرس مع غيرك" },
-      rows: [rowOf(tool("shared-decks")), rowOf(tool("spaces"))],
-    },
-  ];
-}
-
-const RAIL: { id: (typeof SECTION_IDS)[number]; label: Bi }[] = [
-  { id: "rita", label: { en: "Talk to Uzywa", ar: "تحدث مع يوزيوا" } },
-  { id: "study", label: { en: "My study space", ar: "مساحتي الدراسية" } },
-  { id: "together", label: { en: "Together", ar: "مع غيري" } },
+const PLACES: { key: string; name: Bi }[][] = [
+  [
+    { key: "rita-conversations", name: { en: "Free talk", ar: "محادثة حرة" } },
+    { key: "rita-lessons", name: { en: "Lessons", ar: "الدروس" } },
+  ],
+  [
+    { key: "flashcards", name: { en: "Flashcards", ar: "بطاقاتي" } },
+    { key: "shadowing", name: { en: "Shadowing", ar: "شادوينق" } },
+    { key: "lecture-lab", name: { en: "Lecture Lab", ar: "المحاضرات" } },
+    { key: "todo", name: { en: "To-do list", ar: "المهام" } },
+    { key: "exams", name: { en: "Exams", ar: "الامتحانات" } },
+    { key: "games", name: { en: "Games", ar: "الألعاب" } },
+  ],
+  [
+    { key: "shared-decks", name: { en: "Shared cards", ar: "كروت مشتركة" } },
+    { key: "spaces", name: { en: "Classrooms", ar: "الصفوف" } },
+  ],
 ];
 
-function SideList({
-  lang,
-  rail,
-  active,
-  onChoose,
-}: {
-  lang: Lang;
-  rail: typeof RAIL;
-  active: string;
-  onChoose: (id: string) => void;
-}) {
+/** How far an exam is, as short as the menu needs it. */
+function shortDay(days: number, lang: Lang): string {
+  if (lang === "ar") {
+    if (days === 0) return "اليوم";
+    if (days === 1) return "بكرا";
+    if (days === 2) return "يومين";
+    return `${days} ${days <= 10 ? "أيام" : "يوم"}`;
+  }
+  if (days === 0) return "today";
+  return days === 1 ? "1 day" : `${days} days`;
+}
+
+export function LearnMenu({ lang, due, tasks, exam }: { lang: Lang } & Waiting) {
+  const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
+  /** What waits in a place: the little number, and the same in words for a screen reader. */
+  const live: Record<string, [string, string] | null> = {
+    flashcards:
+      due > 0 ? [due > 999 ? "999+" : String(due), t(`${due} due`, `${due} مستحقة`)] : null,
+    todo: tasks > 0 ? [String(tasks), t(`${tasks} for today`, `${tasks} لليوم`)] : null,
+    exams: exam ? [shortDay(exam.days, lang), `${exam.title}, ${shortDay(exam.days, lang)}`] : null,
+  };
   return (
-    <nav aria-label={lang === "ar" ? "أقسام التعلم" : "Learning sections"} className="uz-rail">
-      {rail.map(({ id, label }) => (
-        <a
-          key={id}
-          href={`#${id}`}
-          onClick={(event) => {
-            event.preventDefault();
-            onChoose(id);
-          }}
-          aria-current={active === id ? "page" : undefined}
-          aria-controls={`learn-panel-${id}`}
-          className="uz-rail-item"
-        >
-          {label[lang]}
-        </a>
+    <nav className="lh-menu" aria-label={t("Places to learn", "أماكن التعلّم")}>
+      {PLACES.map((group) => (
+        <ul key={group[0].key}>
+          {group.map((place) => {
+            const { to, params, line } = placeOf(place.key);
+            const waiting = live[place.key];
+            return (
+              <li key={place.key}>
+                <Link to={to} params={params} data-learn-row={place.key} title={line?.[lang]}>
+                  <span className="lh-name">{place.name[lang]}</span>
+                  {waiting ? (
+                    <span className="lh-count" aria-label={waiting[1]}>
+                      {waiting[0]}
+                    </span>
+                  ) : null}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       ))}
     </nav>
   );
 }
 
-type Play = { Art: ComponentType; go: Bi; line?: Bi };
+/* ---- What to do now: sheets, one behind another ------------------------------------------------------ */
 
-/**
- * Destinations already redesigned as game cards (two or three at a time). The rest keep the
- * monochrome tile until their turn.
- */
-/** A destination added later, before its own drawing is made. */
-const FALLBACK: Play = { Art: FlashcardsCardArt, go: { en: "Open", ar: "افتح" } };
-
-const PLAY: Record<string, Play> = {
-  "rita-conversations": {
-    Art: TalkCardArt,
-    go: { en: "Start talking", ar: "ابدأ الحديث" },
-  },
-  "rita-lessons": {
-    Art: LessonsCardArt,
-    go: { en: "Start", ar: "ابدأ" },
-    line: { en: "Short lessons with clear goals.", ar: "دروس قصيرة بأهداف واضحة." },
-  },
-  flashcards: { Art: FlashcardsCardArt, go: { en: "Study", ar: "ادرس" } },
-  shadowing: { Art: RepeatCardArt, go: { en: "Practise", ar: "تدرّب" } },
-  "lecture-lab": { Art: LectureCardArt, go: { en: "Start", ar: "ابدأ" } },
-  todo: { Art: TodoCardArt, go: { en: "Plan", ar: "خطّط" } },
-  exams: { Art: ExamsCardArt, go: { en: "Open", ar: "افتح" } },
-  "shared-decks": { Art: SharedCardArt, go: { en: "Browse", ar: "تصفّح" } },
-  spaces: { Art: SpacesCardArt, go: { en: "Open", ar: "افتح" } },
+const HELLO: Record<DayPart, Bi> = {
+  morning: { en: "Good morning", ar: "صباح الخير" },
+  afternoon: { en: "Good afternoon", ar: "مساء الخير" },
+  evening: { en: "Good evening", ar: "مساء الخير" },
+  night: { en: "Good evening", ar: "مساء الخير" },
 };
 
-/**
- * A game card: one solid colour, a big centred title, one line, the drawing at the bottom and a
- * white button with a lip over the bottom of the drawing.
- */
-function PlayCard({
-  row,
-  play,
-  lang,
-  lead = false,
-  title,
-}: {
-  row: Row;
-  play: Play;
-  lang: Lang;
-  lead?: boolean;
-  title?: ReactNode;
-}) {
-  return (
-    <Link
-      to={row.to}
-      params={row.params as never}
-      search={row.search as never}
-      data-learn-row={row.key}
-      data-lead={lead || undefined}
-      className="uz-play"
-    >
-      {title ?? <span className="uz-play-title">{row.name[lang]}</span>}
-      <span className="uz-play-line">{(play.line ?? row.line)[lang]}</span>
-      {row.ai || row.chip ? (
-        <span className="uz-play-pills">
-          {row.ai ? <span className="uz-play-pill">AI</span> : null}
-          {row.chip ? <span className="uz-play-pill">{row.chip[lang]}</span> : null}
-        </span>
-      ) : null}
-      <span className="uz-play-art" aria-hidden="true">
-        <play.Art />
-      </span>
-      <span className="uz-play-btn">{play.go[lang]}</span>
-    </Link>
-  );
-}
-
-/** One destination, as its game card (the first of a section is wider). */
-function ToolTile({ row, lang, lead }: { row: Row; lang: Lang; lead: boolean }) {
-  return <PlayCard row={row} play={PLAY[row.key] ?? FALLBACK} lang={lang} lead={lead} />;
-}
-
-/** Uzywa's two cards: free talk (the section's heading) and lessons. */
-function RitaStage({ section, lang }: { section: SectionDef; lang: Lang }) {
-  const talk = section.rows.find((row) => row.key === "rita-conversations");
-  const lessons = section.rows.find((row) => row.key === "rita-lessons");
-  return (
-    <section aria-labelledby="rita-title" className="uz-pane uz-rita">
-      {talk ? (
-        <PlayCard
-          row={talk}
-          play={PLAY[talk.key]}
-          lang={lang}
-          title={
-            <h2 id="rita-title" className="uz-play-title">
-              {lang === "ar" ? "محادثة حرة مع يوزيوا" : "Free talk with Uzywa"}
-            </h2>
-          }
-        />
-      ) : null}
-      {lessons ? <ToolTile row={lessons} lang={lang} lead={false} /> : null}
-    </section>
-  );
-}
-
-const Section = memo(function Section({ section, lang }: { section: SectionDef; lang: Lang }) {
-  if (section.id === "rita") return <RitaStage section={section} lang={lang} />;
-  return (
-    <section aria-labelledby={`${section.id}-title`} className="uz-pane">
-      <h2 id={`${section.id}-title`} className="uz-section-title">
-        {section.title[lang]}
-      </h2>
-      {/* Equal cards, two to a row: no wide first card, so the grid stays even. */}
-      <ul className="uz-tiles" data-count={section.rows.length} data-even="">
-        {section.rows.map((row) => (
-          <li key={row.key}>
-            <ToolTile row={row} lang={lang} lead={false} />
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
-});
-
-// Keep visited panels mounted: returning to a section reuses its decoded images and DOM.
-// Only the current panel is visible or keyboard reachable.
-export function LearnSections({
-  lang,
-  chips,
-}: {
-  lang: Lang;
-  chips: { flashcards: Bi | null; lessons: Bi | null };
-}) {
-  const sections = useMemo(() => buildSections(chips), [chips]);
-  const rail = RAIL;
-  const ids: readonly string[] = SECTION_IDS;
-  const { active, visited, choose } = useLearnSection(ids);
-  const content = useRef<HTMLDivElement>(null);
-
-  function select(id: string) {
-    if (id === active) return;
-    // A shorter section must not leave a scrolled page looking at its footer.
-    // Read once before changing the panel; no animated height or competing smooth scroll.
-    const top = content.current?.getBoundingClientRect().top;
-    const header = content.current?.closest(".uz-learn")?.querySelector("header");
-    const offset = (header?.getBoundingClientRect().height ?? 64) + 24;
-    if (top != null && top < offset) {
-      window.scrollTo({ top: Math.max(0, window.scrollY + top - offset), behavior: "instant" });
-    }
-    choose(id);
+/** When an exam is, in words. */
+function examDay(days: number, lang: Lang): string {
+  if (lang === "ar") {
+    if (days === 0) return "اليوم";
+    if (days === 1) return "بكرا";
+    if (days === 2) return "بعد يومين";
+    return `بعد ${days} ${days <= 10 ? "أيام" : "يوم"}`;
   }
+  if (days === 0) return "today";
+  return days === 1 ? "tomorrow" : `in ${days} days`;
+}
 
+export type LearnPageProps = {
+  lang: Lang;
+  member: boolean | null;
+  name: string;
+  part: DayPart | null;
+  lesson: Lesson | null;
+  notice?: ReactNode;
+} & Waiting;
+
+export function LearnPage(props: LearnPageProps) {
+  const { lang, member, name, part, lesson, notice } = props;
+  const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
+  const sheets = [
+    {
+      id: "talk",
+      name: t("Free talk", "محادثة حرة"),
+      head: <Hello lang={lang} member={member} name={name} part={part} />,
+      body: (front: boolean) => (
+        <>
+          <VoiceLines live={front} />
+          <Words
+            title={
+              lang === "ar" ? (
+                <>
+                  احكي مع
+                  <br />
+                  يوزيوا.
+                </>
+              ) : (
+                <>
+                  Talk with
+                  <br />
+                  Uzywa.
+                </>
+              )
+            }
+            go={t("Start talking", "ابدأ الحديث")}
+            tool="rita-conversations"
+          />
+        </>
+      ),
+    },
+    lessonSheet(lang, lesson),
+    todaySheet(lang, props),
+  ].filter((sheet): sheet is Sheet => Boolean(sheet));
   return (
-    <div className="uz-learn-grid" ref={content} dir={lang === "ar" ? "rtl" : "ltr"}>
-      <SideList lang={lang} rail={rail} active={active} onChoose={select} />
-      <div className="uz-panels">
-        {sections
-          .filter((section) => ids.includes(section.id))
-          .map((section) => {
-            const current = section.id === active;
-            return (
-              <div
-                key={section.id}
-                id={`learn-panel-${section.id}`}
-                className="uz-panel"
-                hidden={!current}
-                inert={!current}
-                aria-hidden={!current}
-              >
-                {visited.has(section.id) || current ? (
-                  <Section section={section} lang={lang} />
-                ) : null}
-              </div>
-            );
-          })}
-      </div>
+    <main className="lh-main">
+      {notice ? <div className="lh-notice">{notice}</div> : null}
+      <LearnStack sheets={sheets} label={t("What to do now", "شو تعمل هسا")} />
+    </main>
+  );
+}
+
+/** A member is greeted by name; a visitor reads what the page is for. Nothing flashes in between. */
+function Hello({
+  lang,
+  member,
+  name,
+  part,
+}: Pick<LearnPageProps, "lang" | "member" | "name" | "part">) {
+  const hello = member && part ? HELLO[part][lang] : null;
+  return (
+    <h1 className="lh-h1" data-shown={hello || member === false ? "" : undefined}>
+      {hello ? (
+        <>
+          {hello}
+          {name ? (
+            <>
+              {lang === "ar" ? "،" : ","} <bdi>{name}</bdi>
+            </>
+          ) : null}
+          .
+        </>
+      ) : lang === "ar" ? (
+        "احكي، تعلّم، وتدرّب."
+      ) : (
+        "Talk, learn and practise."
+      )}
+    </h1>
+  );
+}
+
+/** The few words on a sheet: what it is, large, and one button. The whole sheet can be pressed. */
+function Words({
+  title,
+  note,
+  go,
+  tool,
+  size,
+}: {
+  title: ReactNode;
+  note?: string;
+  go: string;
+  tool: string;
+  size?: "long" | "longer";
+}) {
+  const { to, params } = placeOf(tool);
+  return (
+    <div className="lh-words">
+      <h2 className="lh-title" data-size={size} dir="auto">
+        {title}
+      </h2>
+      <p className="lh-foot">
+        <Link to={to} params={params} className="lh-go">
+          {go}
+          <ArrowRight size={19} strokeWidth={2.2} aria-hidden="true" className="lh-turn" />
+        </Link>
+        {note ? <span className="lh-note">{note}</span> : null}
+      </p>
     </div>
   );
+}
+
+function lessonSheet(lang: Lang, lesson: Lesson | null): Sheet {
+  const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
+  const title = lesson?.title ?? t("Short lessons with clear goals.", "دروس قصيرة بأهداف واضحة.");
+  const levels = lesson && lesson.levels.length > 1 ? lesson.levels : ["A1", "A2", "B1", "B2"];
+  return {
+    id: "lesson",
+    name: lesson?.title ?? t("Lessons", "الدروس"),
+    fact: lesson?.title ? t("Next lesson", "درسك الجاي") : null,
+    head: <p className="lh-head">{lesson?.title ? t("Next lesson", "درسك الجاي") : null}</p>,
+    body: () => (
+      <>
+        <LevelLines levels={levels} level={lesson?.level ?? null} rtl={lang === "ar"} />
+        <Words
+          title={title}
+          size={title.length > 60 ? "longer" : title.length > 16 ? "long" : undefined}
+          note={
+            lesson
+              ? t(
+                  `${lesson.done} of ${lesson.total} done`,
+                  `أنهيت ${lesson.done} من ${lesson.total}`,
+                )
+              : undefined
+          }
+          go={lesson && lesson.done > 0 ? t("Continue", "كمّل") : t("Start", "ابدأ")}
+          tool="rita-lessons"
+        />
+      </>
+    ),
+  };
+}
+
+/** The one thing that waits today: cards to review, else today's tasks, else the nearest exam. */
+function todaySheet(lang: Lang, { due, tasks, exam }: Waiting): Sheet | null {
+  const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
+  const sheet = (
+    name: string,
+    fact: string,
+    title: ReactNode,
+    go: string,
+    tool: string,
+  ): Sheet => ({
+    id: "today",
+    name,
+    fact,
+    head: <p className="lh-head">{t("Waiting today", "بستناك اليوم")}</p>,
+    body: () => (
+      <>
+        <DeckLines rtl={lang === "ar"} />
+        <Words title={title} go={go} tool={tool} size={tool === "exams" ? "long" : undefined} />
+      </>
+    ),
+  });
+  const two = (first: string, second: string) => (
+    <>
+      {first}
+      <br />
+      {second}
+    </>
+  );
+  if (due > 0)
+    return sheet(
+      t("Flashcards", "بطاقاتي"),
+      t(`${due} due`, `${due} مستحقة`),
+      lang === "ar"
+        ? two(`${due} بطاقة`, "للمراجعة.")
+        : two(`${due} ${due === 1 ? "card" : "cards"}`, "to review."),
+      t("Review", "راجع"),
+      "flashcards",
+    );
+  if (tasks > 0)
+    return sheet(
+      t("To-do list", "المهام"),
+      t(`${tasks} for today`, `${tasks} لليوم`),
+      lang === "ar"
+        ? two(`${tasks} مهام`, "لليوم.")
+        : two(`${tasks} ${tasks === 1 ? "task" : "tasks"}`, "for today."),
+      t("Open", "افتح"),
+      "todo",
+    );
+  if (exam)
+    return sheet(
+      t("Exams", "الامتحانات"),
+      examDay(exam.days, lang),
+      two(exam.title, `${examDay(exam.days, lang)}.`),
+      t("Open", "افتح"),
+      "exams",
+    );
+  return null;
 }
