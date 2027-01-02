@@ -21,6 +21,7 @@ import {
   lessonsDone,
   nextExam,
   nextLesson,
+  pathLevels,
   tasksWaiting,
   type DayPart,
   type ExamLite,
@@ -89,6 +90,7 @@ export function LearnHome() {
   const exams = useExams(signedIn);
   const path = lessonsDone(lessons);
   const next = nextLesson(lessons);
+  const levels = pathLevels(lessons);
 
   async function logOut() {
     await (await getSupabase()).auth.signOut();
@@ -120,6 +122,7 @@ export function LearnHome() {
                   ...path,
                   title: next ? pathTitleIn(next.title, reader, course, null) : null,
                   level: next?.level ?? null,
+                  levels,
                 }
               : null
           }

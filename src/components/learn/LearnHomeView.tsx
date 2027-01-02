@@ -1,4 +1,4 @@
-import { useRef, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -13,7 +13,6 @@ import {
   Tag,
 } from "lucide-react";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
-import { RitaCube } from "@/components/rita-study/RitaCube";
 import { BRAND_NAME } from "@/lib/brand";
 import { openUzywaTour } from "@/lib/uzywa-tour";
 import type { DayPart } from "@/lib/learn-home";
@@ -23,39 +22,14 @@ import "./learn-home.css";
 type Lang = "en" | "ar";
 export type Bi = { en: string; ar: string };
 
-/** The height of a scene's drawing, in its own pixels; each is 128 wide and kept at four times its size. */
-const TALL: Record<string, number> = {
-  talk: 138,
-  steps: 154,
-  garden: 132,
-  reading: 118,
-  night: 144,
-};
-
-/** One of Emith's small pixel scenes, drawn for this page: one for each place. */
-function Scene({ name }: { name: string }) {
-  return (
-    <img
-      src={`/media/learn/${name}.webp`}
-      alt=""
-      aria-hidden="true"
-      className="lh-scene"
-      width={128}
-      height={TALL[name] ?? 130}
-      decoding="async"
-      draggable={false}
-    />
-  );
-}
-
 /* ---- The side bar (from 1024px; below that the site's own top bar does its work) ---------------- */
 
-/** What Emith is up to at this hour, sitting on the side bar's line. */
-const AT_HOME: Record<DayPart, string> = {
-  morning: "garden",
-  afternoon: "reading",
-  evening: "reading",
-  night: "night",
+/** What Emith is up to at this hour, sitting on the side bar's line: the page's one drawing. */
+const AT_HOME: Record<DayPart, { name: string; height: number }> = {
+  morning: { name: "garden", height: 132 },
+  afternoon: { name: "reading", height: 118 },
+  evening: { name: "reading", height: 118 },
+  night: { name: "night", height: 144 },
 };
 
 export function LearnSide({
@@ -101,7 +75,16 @@ export function LearnSide({
         </Link>
       </nav>
       <div className="lh-perch" aria-hidden="true">
-        {part ? <Scene name={AT_HOME[part]} /> : null}
+        {part ? (
+          <img
+            src={`/media/learn/${AT_HOME[part].name}.webp`}
+            alt=""
+            width={128}
+            height={AT_HOME[part].height}
+            decoding="async"
+            draggable={false}
+          />
+        ) : null}
       </div>
       <nav className="lh-nav lh-nav-end" aria-label={t("Account", "الحساب")}>
         <button type="button" onClick={openUzywaTour}>
@@ -141,7 +124,14 @@ const HELLO: Record<DayPart, Bi> = {
 };
 
 type Exam = { title: string; days: number };
-type Lesson = { done: number; total: number; title: string | null; level: string | null };
+type Lesson = {
+  done: number;
+  total: number;
+  title: string | null;
+  level: string | null;
+  /** The path's levels, in order. */
+  levels: string[];
+};
 
 /** When an exam is, in words. */
 function examDay(days: number, lang: Lang): string {
@@ -155,54 +145,47 @@ function examDay(days: number, lang: Lang): string {
   return days === 1 ? "tomorrow" : `in ${days} days`;
 }
 
-/** The seven places around the two Uzywa cards: their names and lines are short, to be read at a glance. */
-const PLACES: { key: string; group: "study" | "together"; scene: string; name: Bi; line: Bi }[] = [
+/** The seven places beside the talk and the lessons: their names and lines are short, to be read at a glance. */
+const PLACES: { key: string; group: "study" | "together"; name: Bi; line: Bi }[] = [
   {
     key: "flashcards",
     group: "study",
-    scene: "cards",
     name: { en: "Flashcards", ar: "بطاقاتي" },
     line: { en: "Your own words", ar: "كلماتك إنت" },
   },
   {
     key: "shadowing",
     group: "study",
-    scene: "shadow",
     name: { en: "Shadowing", ar: "شادوينق" },
     line: { en: "Say it out loud", ar: "احكيها بصوتك" },
   },
   {
     key: "lecture-lab",
     group: "study",
-    scene: "lab",
     name: { en: "Lecture Lab", ar: "المحاضرات" },
     line: { en: "Lectures into questions", ar: "محاضرتك بتصير أسئلة" },
   },
   {
     key: "todo",
     group: "study",
-    scene: "todo",
     name: { en: "To-do list", ar: "المهام" },
     line: { en: "Plan your day", ar: "رتّب يومك" },
   },
   {
     key: "exams",
     group: "study",
-    scene: "exam",
     name: { en: "Exams", ar: "الامتحانات" },
     line: { en: "See what is next", ar: "شوف شو الجاي" },
   },
   {
     key: "shared-decks",
     group: "together",
-    scene: "share",
     name: { en: "Shared cards", ar: "كروت مشتركة" },
     line: { en: "Swap with others", ar: "انشر وخذ من غيرك" },
   },
   {
     key: "spaces",
     group: "together",
-    scene: "group",
     name: { en: "Classrooms", ar: "الصفوف" },
     line: { en: "Study with a group", ar: "ادرس مع مجموعة" },
   },
@@ -248,14 +231,9 @@ export function LearnPage(props: LearnPageProps) {
               title={tool.line[lang]}
               className="lh-place"
             >
-              <span className="lh-pic">
-                <Scene name={place.scene} />
-              </span>
-              <span className="lh-words">
-                <span className="lh-name">{place.name[lang]}</span>
-                <span className="lh-line" data-live={waiting ? "" : undefined}>
-                  {waiting || place.line[lang]}
-                </span>
+              <span className="lh-name">{place.name[lang]}</span>
+              <span className="lh-line" data-live={waiting ? "" : undefined}>
+                {waiting || place.line[lang]}
               </span>
             </Link>
           </li>
@@ -268,23 +246,23 @@ export function LearnPage(props: LearnPageProps) {
     <main className="lh-main">
       <Hello lang={lang} member={member} name={name} part={part} />
       {notice ? <div className="lh-notice">{notice}</div> : null}
-      <section aria-label={t("Talk to Uzywa", "تحدث مع يوزيوا")} id="rita" className="lh-uzywa">
+      <div className="lh-spread" id="rita">
         <TalkCard lang={lang} />
-        <LessonCard lang={lang} lesson={lesson} />
-      </section>
-      <div className="lh-places">
-        <section aria-labelledby="lh-study" id="study">
-          <h2 id="lh-study" className="lh-h2">
-            {t("My study space", "مساحتي الدراسية")}
-          </h2>
-          {row("study")}
-        </section>
-        <section aria-labelledby="lh-together" id="together">
-          <h2 id="lh-together" className="lh-h2">
-            {t("Together", "مع غيري")}
-          </h2>
-          {row("together")}
-        </section>
+        <div className="lh-desk">
+          <LessonBlock lang={lang} lesson={lesson} />
+          <section aria-labelledby="lh-study" id="study">
+            <h2 id="lh-study" className="lh-h2">
+              {t("My study space", "مساحتي الدراسية")}
+            </h2>
+            {row("study")}
+          </section>
+          <section aria-labelledby="lh-together" id="together">
+            <h2 id="lh-together" className="lh-h2">
+              {t("Together", "مع غيري")}
+            </h2>
+            {row("together")}
+          </section>
+        </div>
       </div>
     </main>
   );
@@ -320,70 +298,83 @@ function Hello({
   );
 }
 
+/** Talking to Uzywa: the one photograph, the one blue button. */
 function TalkCard({ lang }: { lang: Lang }) {
-  const levels = useRef({ input: 0, output: 0 });
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
   return (
     <Link to="/rita-conversations" data-learn-row="rita-conversations" className="lh-talk">
-      <span className="lh-card-words">
-        <span className="lh-title" role="heading" aria-level={2}>
-          {t("Free talk with Uzywa", "محادثة حرة مع يوزيوا")}
-        </span>
-        <span className="lh-say">
-          {t(
-            "Talk about anything. Uzywa answers out loud and corrects you gently.",
-            "احكي عن أي شي. يوزيوا بترد بصوتها وبتصحح لك بلطف.",
-          )}
-        </span>
-        <span className="lh-btn">
-          {t("Start talking", "ابدأ الحديث")}
-          <ArrowRight size={18} strokeWidth={2.4} aria-hidden="true" className="lh-turn" />
-        </span>
+      <img
+        src="/media/learn/library-1400.webp"
+        srcSet="/media/learn/library-800.webp 800w, /media/learn/library-1400.webp 1400w"
+        sizes="(min-width: 740px) 700px, 420px"
+        alt=""
+        width={1400}
+        height={1294}
+        fetchPriority="high"
+        decoding="async"
+        draggable={false}
+      />
+      <span className="lh-title" role="heading" aria-level={2}>
+        {t("Free talk with Uzywa", "محادثة حرة مع يوزيوا")}
       </span>
-      <span className="lh-pair" aria-hidden="true">
-        <Scene name="talk" />
-        <span className="lh-cube">
-          <RitaCube levelsRef={levels} mode="idle" label="" />
-        </span>
+      <span className="lh-say">
+        {t(
+          "Talk about anything. Uzywa answers out loud and corrects you gently.",
+          "احكي عن أي شي. يوزيوا بترد بصوتها وبتصحح لك بلطف.",
+        )}
+      </span>
+      <span className="lh-btn">
+        {t("Start talking", "ابدأ الحديث")}
+        <ArrowRight size={18} strokeWidth={2.4} aria-hidden="true" className="lh-turn" />
       </span>
     </Link>
   );
 }
 
-function LessonCard({ lang, lesson }: { lang: Lang; lesson: Lesson | null }) {
+/** The next lesson by name, and where it stands between the path's first level and its last. */
+function LessonBlock({ lang, lesson }: { lang: Lang; lesson: Lesson | null }) {
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
   const begun = Boolean(lesson && lesson.done > 0);
   return (
     <Link to="/rita-lessons" data-learn-row="rita-lessons" className="lh-lesson">
-      <span className="lh-card-words">
-        <span className="lh-title" role="heading" aria-level={2}>
-          {t("Lessons", "الدروس")}
-        </span>
-        <span className="lh-say" dir="auto">
-          {lesson?.title ?? t("Short lessons with clear goals.", "دروس قصيرة بأهداف واضحة.")}
-        </span>
-        {lesson ? (
-          <span className="lh-path">
-            <span className="lh-bar" aria-hidden="true">
-              <i style={{ inlineSize: `${(100 * lesson.done) / lesson.total}%` }} />
-            </span>
-            <span>
-              {lesson.level ? <b dir="ltr">{lesson.level}</b> : null}
-              <bdi>
-                {t(
-                  `${lesson.done} of ${lesson.total} done`,
-                  `${lesson.done} من ${lesson.total} منجزة`,
-                )}
-              </bdi>
-            </span>
+      <span className="lh-lesson-top">
+        <span className="lh-lesson-words">
+          <span className="lh-title" role="heading" aria-level={2}>
+            {t("Lessons", "الدروس")}
           </span>
-        ) : null}
+          <span className="lh-say" dir="auto">
+            {lesson?.title ?? t("Short lessons with clear goals.", "دروس قصيرة بأهداف واضحة.")}
+          </span>
+        </span>
         <span className="lh-btn lh-btn-quiet">
           {begun ? t("Continue", "كمّل") : t("Start", "ابدأ")}
           <ArrowRight size={18} strokeWidth={2.4} aria-hidden="true" className="lh-turn" />
         </span>
       </span>
-      <Scene name="steps" />
+      {lesson ? (
+        <>
+          {lesson.level && lesson.levels.length > 1 ? (
+            <span className="lh-levels">
+              {lesson.levels.map((level) => (
+                <span
+                  key={level}
+                  dir="ltr"
+                  data-now={level === lesson.level ? "" : undefined}
+                  aria-hidden={level === lesson.level ? undefined : true}
+                >
+                  {level}
+                </span>
+              ))}
+            </span>
+          ) : null}
+          <span className="lh-done">
+            {t(
+              `${lesson.done} of ${lesson.total} lessons done`,
+              `أنهيت ${lesson.done} من ${lesson.total} درس`,
+            )}
+          </span>
+        </>
+      ) : null}
     </Link>
   );
 }

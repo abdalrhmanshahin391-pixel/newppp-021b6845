@@ -22,6 +22,11 @@ export function nextLesson(lessons: LessonLite[] | null): LessonLite | null {
   return open.find((lesson) => lesson.in_progress) ?? open[0] ?? null;
 }
 
+/** The path's levels in the order it teaches them, each once. */
+export function pathLevels(lessons: LessonLite[] | null): string[] {
+  return [...new Set((lessons ?? []).flatMap((lesson) => lesson.level || []))];
+}
+
 export type DayPart = "morning" | "afternoon" | "evening" | "night";
 
 export function dayPart(hour: number): DayPart {

@@ -33,7 +33,7 @@ const STUBS = {
   "@/components/language/FirstLanguage": `export const FirstLanguage=()=>null;`,
   "@/components/language/AutoLearningLanguage": `export const useAutoLanguageFailed=()=>false;`,
   "@/lib/language-scope": `export const useActiveLanguage=()=>'de';export const langKey=(k)=>k;`,
-  "@/components/learn/useLessonPath": `const LONG='Die Steigerung der Adjektive und der Vergleich mit Donaudampfschifffahrtsgesellschaften';const lesson=(id,state,title,in_progress=false)=>({id:String(id),state,title,title_ar:title,in_progress,level:id<40?'A1':'A2'});const path=[...Array(12)].map((_,i)=>lesson(i,'done','x')).concat([lesson(12,'current',window.__stress?LONG:window.__lang==='ar'?'المفعول به مع الأكل والشرب':'Ordering food and drinks',true)],[...Array(383)].map((_,i)=>lesson(13+i,'locked','y')));const fresh=path.map((l,i)=>({...l,state:i?'locked':'current',in_progress:false,title:i?l.title:window.__lang==='ar'?'التحية والتعارف':'Hello and goodbye'}));export const useLessonPath=(on)=>on&&window.__who!=='empty'?{status:'ready',lessons:window.__who==='new'?fresh:path}:{status:'idle',lessons:null};`,
+  "@/components/learn/useLessonPath": `const LONG='Die Steigerung der Adjektive und der Vergleich mit Donaudampfschifffahrtsgesellschaften';const lesson=(id,state,title,in_progress=false)=>({id:String(id),state,title,title_ar:title,in_progress,level:['A1','A2','B1','B2','C1'][Math.min(4,Math.floor(id/80))]});const path=[...Array(12)].map((_,i)=>lesson(i,'done','x')).concat([lesson(12,'current',window.__stress?LONG:window.__lang==='ar'?'المفعول به مع الأكل والشرب':'Ordering food and drinks',true)],[...Array(383)].map((_,i)=>lesson(13+i,'locked','y')));const fresh=path.map((l,i)=>({...l,state:i?'locked':'current',in_progress:false,title:i?l.title:window.__lang==='ar'?'التحية والتعارف':'Hello and goodbye'}));export const useLessonPath=(on)=>on&&window.__who!=='empty'?{status:'ready',lessons:window.__who==='new'?fresh:path}:{status:'idle',lessons:null};`,
   "@/lib/use-review": `export const useStudyOverview=()=>({data:['guest','loading','new','empty'].includes(window.__who)?undefined:{due:window.__stress?100000:23}});`,
   "@tanstack/react-query": `const exams=[{id:'1',title:window.__stress?'Donaudampfschifffahrtselektrizitätenhauptbetriebswerk Pathologie':window.__lang==='ar'?'التشريح':'Anatomy',starts_at:'2027-01-06T09:00:00+03:00'}];export const useQuery=({queryKey})=>({data:queryKey[0]==='study-exams'&&!['guest','loading','new','empty'].includes(window.__who)?exams:undefined});export const useQueryClient=()=>({});export const useMutation=()=>({});`,
   "react-i18next": `export const useTranslation=()=>({t:(k)=>({'nav.settings':'Settings','cms.header.logout':'Log out','cms.header.roleAdmin':'Admin','cms.header.roleUser':'Member'}[k]||k),i18n:{language:window.__lang||'en'}});`,
@@ -239,22 +239,34 @@ function findings(page) {
       if (seen(el) && hit(title, el.getBoundingClientRect()))
         bad.push("the greeting runs into the bar");
     }
-    for (const card of document.querySelectorAll(".lh-talk, .lh-lesson")) {
-      const box = card.getBoundingClientRect();
-      const btn = card.querySelector(".lh-btn").getBoundingClientRect();
-      if (btn.bottom > box.bottom || btn.left < box.left || btn.right > box.right)
-        bad.push("a button leaves its card: " + card.className);
-      for (const img of card.querySelectorAll("img, .lh-cube")) {
-        if (!seen(img)) continue;
-        if (hit(btn, img.getBoundingClientRect()))
-          bad.push("a drawing covers the button: " + card.className);
-        for (const words of card.querySelectorAll(".lh-title, .lh-say, .lh-path")) {
-          const range = document.createRange();
-          range.selectNodeContents(words);
-          if ([...range.getClientRects()].some((r) => hit(r, img.getBoundingClientRect())))
-            bad.push("a drawing covers words: " + words.textContent);
-        }
-      }
+    // Inside a card or a row, no two things touch, and nothing leaves it.
+    const words = (el) => {
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      return [...range.getClientRects()].filter((r) => r.width > 0);
+    };
+    for (const box of document.querySelectorAll(".lh-talk, .lh-lesson, .lh-place")) {
+      const edge = box.getBoundingClientRect();
+      const parts = [
+        ...box.querySelectorAll(
+          ".lh-title, .lh-say, .lh-btn, .lh-levels, .lh-done, .lh-name, .lh-line",
+        ),
+      ].map((el) => ({
+        el,
+        // A shortened name is cut with dots inside its own box, so its box is what counts.
+        rects: el.matches(".lh-btn, .lh-line, .lh-lesson .lh-say")
+          ? [el.getBoundingClientRect()]
+          : words(el),
+      }));
+      for (const { el, rects } of parts)
+        if (rects.some((r) => r.left < edge.left - 1 || r.right > edge.right + 1))
+          bad.push("runs out of its row: " + el.textContent);
+      parts.forEach((one, i) =>
+        parts.slice(i + 1).forEach((two) => {
+          if (one.rects.some((a) => two.rects.some((b) => hit(a, b))))
+            bad.push(`"${one.el.textContent}" touches "${two.el.textContent}"`);
+        }),
+      );
     }
     for (const img of document.querySelectorAll(".lh img"))
       if (!img.naturalWidth) bad.push("a picture is missing: " + img.src);

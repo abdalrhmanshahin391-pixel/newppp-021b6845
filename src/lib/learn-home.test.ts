@@ -6,6 +6,7 @@ import {
   lessonsDone,
   nextExam,
   nextLesson,
+  pathLevels,
   tasksWaiting,
   type LessonLite,
 } from "./learn-home.ts";
@@ -92,4 +93,17 @@ test("nextExam takes the nearest from today on, in calendar days", () => {
   });
   assert.equal(nextExam([{ title: "x", starts_at: "no" }], now), null);
   assert.equal(nextExam(null, now), null);
+});
+
+test("pathLevels names each level once, in the path's order", () => {
+  const at = (level?: string) => ({
+    id: "x",
+    title: "",
+    title_ar: "",
+    state: "locked" as const,
+    in_progress: false,
+    level,
+  });
+  assert.deepEqual(pathLevels([at("A1"), at("A1"), at(), at("A2"), at("B1")]), ["A1", "A2", "B1"]);
+  assert.deepEqual(pathLevels(null), []);
 });
