@@ -225,8 +225,8 @@
   transition: opacity 420ms ease 120ms;
 }
 canvas.lh-lines {
-  inset: 2% 0 auto;
-  height: 66%;
+  inset: 1% 0 auto;
+  height: 62%;
 }
 svg.lh-lines {
   fill: none;
@@ -345,7 +345,10 @@ svg.lh-lines {
   svg.lh-lines {
     inset: 34px 0 auto;
     height: 52%;
-    mask-image: linear-gradient(to bottom, #000 72%, transparent);
+    mask-image: linear-gradient(to bottom, #000 80%, transparent);
+  }
+  .lh-lines text {
+    font-size: 27px;
   }
 }
 

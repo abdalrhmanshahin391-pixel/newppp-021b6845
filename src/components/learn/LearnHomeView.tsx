@@ -250,7 +250,7 @@ function lessonSheet(lang: Lang, lesson: Lesson | null): Sheet {
         <LevelLines levels={levels} level={lesson?.level ?? null} rtl={lang === "ar"} />
         <Words
           title={title}
-          size={title.length > 60 ? "longer" : title.length > 24 ? "long" : undefined}
+          size={title.length > 60 ? "longer" : title.length > 16 ? "long" : undefined}
           note={
             lesson
               ? t(
