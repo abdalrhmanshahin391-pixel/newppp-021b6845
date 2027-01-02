@@ -238,7 +238,7 @@ try {
     assert.ok(stillEmith.length > 1000 && (await emith()) === stillEmith, "offscreen Emith pauses");
     await page.evaluate(() => scrollTo(0, 0));
     await page.getByRole("link", { name: "Learn", exact: true }).click();
-    await page.locator(".lh-places").waitFor();
+    await page.locator(".lh-desk").waitFor();
     await page.screenshot({
       path: resolve(out, engine + "-learn-" + width + "-" + lang + ".png"),
       fullPage: false,
