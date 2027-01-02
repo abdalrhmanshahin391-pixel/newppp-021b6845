@@ -1,10 +1,7 @@
 import { useMemo, useRef, useState, type ReactNode } from "react";
-import { Mic } from "lucide-react";
 import { SettingsGroup, SettingsRow } from "@/components/settings/SettingsControls";
-import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { VOICE_SESSION_ERROR, useLearningLanguage } from "@/hooks/useLearningLanguage";
-import { explanationLabel } from "@/lib/explanation-language";
 import { flagCountryFor } from "@/lib/language-flags";
 import { learnableLanguages } from "@/lib/learner-language";
 import { languageLabel } from "@/lib/learning-language";
@@ -58,8 +55,8 @@ const Said = ({ children }: { children: string }) => (
 );
 
 /**
- * «لغتك»: the language the learner speaks. Lessons, books and translations come in it, and so do
- * Uzywa's explanations until they pick another one for them.
+ * «لغتك»: the language the learner speaks. Lessons, books and translations come in it, and Uzywa
+ * starts her answers in it, then follows the language they speak to her.
  */
 export function YourLanguageRow({ firstTime = false }: { firstTime?: boolean }) {
   const text = useText();
@@ -95,64 +92,6 @@ export function YourLanguageRow({ firstTime = false }: { firstTime?: boolean }) 
         onChoose={(next) => {
           if (next !== code || !chosen) void choose(next);
         }}
-      />
-    </>
-  );
-}
-
-/** «يوزيوا بتشرح بـ»: the language of Uzywa's own answers; the same setting as in a conversation. */
-export function ExplainsInRow() {
-  const ui = useUiLanguage();
-  const text = useText();
-  const country = useDeviceCountry();
-  const { value, setValue } = useExplanationLanguage();
-  const { open, setOpen, show, back } = useRowWindow();
-  const title = text("Uzywa explains in", "يوزيوا بتشرح بـ");
-  const language = spokenLanguage(value);
-  const automatic = useMemo<LanguageOption>(
-    () => ({
-      code: "automatic",
-      name: explanationLabel("automatic", ui),
-      also:
-        ui === "ar"
-          ? "يوزيوا بترد باللغة اللي بتحكي فيها"
-          : "Uzywa answers in the language you speak",
-      rtl: ui === "ar",
-      icon: <Mic size={20} />,
-    }),
-    [ui],
-  );
-  return (
-    <>
-      <SettingsRow
-        media={
-          language ? (
-            <RoundFlag flag={flagOf(value, country)} name={language.native} />
-          ) : (
-            <span className="uz-flag uz-flag-icon" aria-hidden="true">
-              <Mic size={20} />
-            </span>
-          )
-        }
-        label={title}
-        value={
-          language ? <Name code={value}>{language.native}</Name> : explanationLabel("automatic", ui)
-        }
-        popup
-        onClick={show}
-      />
-      <SpokenLanguageWindow
-        open={open}
-        onOpenChange={setOpen}
-        onReturnFocus={back}
-        title={title}
-        hint={text(
-          "Her written answers come in it. In calls she explains in Arabic or English.",
-          "أجوبتها المكتوبة بتطلع فيها. بالمكالمات بتشرح بالعربي أو الإنجليزي.",
-        )}
-        before={automatic}
-        value={value}
-        onChoose={(next) => next !== value && setValue(next)}
       />
     </>
   );

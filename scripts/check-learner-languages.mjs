@@ -162,7 +162,8 @@ import {LanguageSettings} from '@/components/settings/LanguageSettings';
 import {LanguageMenu} from '@/components/language/LanguageMenu';
 import {FirstLanguage} from '@/components/language/FirstLanguage';
 import {OwnLanguageHint} from '@/components/language/OwnLanguageHint';
-import {ExplanationLanguageControl} from '@/components/rita/ExplanationLanguageControl';
+import {useExplanationLanguage} from '@/hooks/useExplanationLanguage';
+import {useLearnerLanguage} from '@/hooks/useLearnerLanguage';
 import {LessonTranslations} from '@/components/admin/LessonTranslations';
 import {lessonTranslationsProblem,readLessonTranslations} from '@/lib/lesson-translations-admin';
 import '@/components/settings/settings.css';
@@ -174,7 +175,8 @@ const kind=window.__kind,d=window.__data;
 const Settings=()=>{const [open,setOpen]=useState(false);return <div className="settings-page rita-app"><div className="set-page" style={{padding:24}}>
  <div id="bar" style={{display:'flex',justifyContent:'flex-end'}}><LanguageMenu open={open} onOpenChange={setOpen}/></div>
  <main><h1>Languages</h1><LanguageSettings lang="en"/></main></div></div>;};
-const Control=()=><div style={{padding:16,maxWidth:420}}><ExplanationLanguageControl live={false}/><div style={{height:24}}/><ExplanationLanguageControl live={false} variant="segmented"/></div>;
+const Explains=()=>{const {value,setValue}=useExplanationLanguage();return <><output id="explains">{value}</output><button onClick={()=>setValue('en')}>wheel</button></>};
+const Control=()=>{const {setValue}=useLearnerLanguage(),[on,setOn]=useState(true);return <div>{on?<Explains/>:null}<button onClick={()=>setOn(!on)}>leave</button><button onClick={()=>setValue('fr')}>own</button></div>};
 let settings={enabled:true,dailyUsd:2,todayUsd:0.0312,monthUsd:1.27,languages:[{code:'hi',texts:1240},{code:'es-mx',texts:310}]};
 const answer=async()=>window.__noTables?{ok:false,message:lessonTranslationsProblem({message:'Could not find the function public.translation_admin_read without parameters in the schema cache'})}:{ok:true,view:readLessonTranslations(settings)};
 const saveSettings=async next=>{window.__saved=next;settings={...settings,...next};return answer();};
@@ -763,37 +765,27 @@ const LOOKS = [
       await asks.waitFor({ state: "detached" });
     },
   ],
-  // "Uzywa explains in": three choices, long names inside their buttons.
+  // Uzywa follows the learner: a choice stored by the old setting is not read, the wheel's lasts as
+  // long as the page it was made on, and a new «Your language» takes it back.
   [
     "explains",
     {},
     async (page, tag) => {
-      for (const [code, count] of [
-        ["en", 3],
-        ["pt", 3],
-        ["hyw", 3],
-        ["ur", 3],
-      ]) {
-        await open(page, "control", code);
-        const groups = page.getByRole("radiogroup", { name: "Uzywa explains in" });
-        await groups.first().waitFor({ timeout: 15000 });
-        for (const group of await groups.all()) {
-          same(await group.getByRole("radio").count(), count, `${tag}-${code}: choices`);
-          const cut = await group
-            .getByRole("radio")
-            .evaluateAll((all) =>
-              all.filter((node) => node.scrollWidth > node.clientWidth + 1).map((n) => n.innerText),
-            );
-          same(cut, [], `${tag}-${code}: every name fits`);
-        }
-        await shot(page, `${tag}-${code}`);
-        const group = groups.first();
-        await group.locator(`[data-value="${code}"]`).focus();
-        await page.keyboard.press("ArrowRight");
-        await group
-          .locator(`[data-value="${code === "en" ? "automatic" : "en"}"][aria-checked="true"]`)
-          .waitFor();
-      }
+      await open(page, "control", "pt");
+      const press = (name) => page.getByRole("button", { name }).click();
+      const is = async (value, when) => {
+        await page.locator("#explains").waitFor({ timeout: 15000 });
+        same(await page.locator("#explains").innerText(), value, `${tag}: ${when}`);
+      };
+      await is("automatic", "an old stored choice");
+      await press("wheel");
+      await is("en", "switched on the wheel");
+      await press("leave");
+      await press("leave");
+      await is("automatic", "back on the page");
+      await press("wheel");
+      await press("own");
+      await is("automatic", "a new own language");
     },
   ],
   // The admin's card, before and after its SQL file has run.

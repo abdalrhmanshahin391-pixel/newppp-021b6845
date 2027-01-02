@@ -92,13 +92,13 @@ import { courseLanguage } from "@/lib/course-language";
 import { fillerLanguage } from "@/lib/filler-language";
 import { dbLanguage, getActiveLanguage, setVoiceSessionActive } from "@/lib/language-scope";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { currentLearnerLanguage, currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
-import { learnerText as lt } from "@/lib/learner-language";
 import {
-  settingsMessage,
-  spokenExplanation,
-  type ExplanationLanguage,
-} from "@/lib/explanation-language";
+  currentLearnerLanguage,
+  currentSpokenLanguage,
+  useLearnerLanguage,
+} from "@/hooks/useLearnerLanguage";
+import { learnerText as lt } from "@/lib/learner-language";
+import { callExplanation, settingsMessage } from "@/lib/explanation-language";
 import { ledgerMetadata } from "@/lib/rita-turn-ledger";
 import { issueReportRow, type IssueCategory } from "@/lib/rita-issue-report";
 import { ReplyReport } from "@/components/rita/ReplyReport";
@@ -112,7 +112,6 @@ import {
   type VoicePhase,
 } from "@/lib/rita-voice-connection";
 import { MetricQueue } from "@/lib/metric-queue";
-import { ExplanationLanguageControl } from "@/components/rita/ExplanationLanguageControl";
 import { CallStage, FreeTalkIntro } from "@/components/rita/FreeTalk";
 import type { RitaConversationDelivery, RitaConversationSource } from "@/lib/rita-conversation";
 import { ASSISTANT_NAME_AR, BRAND_NAME, FREE_CONVERSATION_OPENER } from "@/lib/brand";
@@ -560,11 +559,13 @@ export function RitaRealtimeV3({
   // The natural defaults. The page no longer asks the learner to pick these.
   const personality: Persona = "kind";
   const mode: LessonMode = "free_conversation";
-  // How Uzywa is asked to explain (Arabic, English or like the learner speaks); a ref, so a change
-  // during a conversation never rebuilds the callbacks that talk to the call.
+  // The language Uzywa explains in: as the learner speaks, unless the study wheel was switched for a
+  // while (lib/explanation-language). In a ref below, so a change during a conversation never
+  // rebuilds the callbacks that talk to the call.
   const explanation = useExplanationLanguage();
+  const { code: ownLanguage } = useLearnerLanguage();
   // What the call is told: it is held in Arabic or English, whatever the learner reads.
-  const spoken = spokenExplanation(explanation.value);
+  const spoken = callExplanation(explanation.value, ownLanguage, Boolean(lessonId || sample));
   // A lesson with exercises during a call: steps go to Uzywa, and what she hears comes back as
   // lesson signals (answers are graded by the server, never by her).
   const sendToRita = useCallback((type: string, data?: unknown) => {
@@ -2145,8 +2146,8 @@ export function RitaRealtimeV3({
         // be correlated with browser events before a Daily bot response exists.
         requestData: {
           personality,
-          // A free conversation answers in the language the learner speaks; the choice is for
-          // lessons and books.
+          // A free conversation answers in the language the learner speaks, like a lesson's call
+          // (callExplanation says which calls are held in the learner's own).
           language: freeTalkCall ? "automatic" : languageRef.current,
           // The learner's own language («لغتك»): Uzywa explains and translates in it, and a
           // free conversation's boards pair the language learned with it (lib/learner-language).
@@ -2224,29 +2225,21 @@ export function RitaRealtimeV3({
   }
 
   // A sure way to interrupt: it does not depend on the microphone or on what was heard.
-  // The learner changed "Uzywa explains in" while talking: tell the worker, which applies it from
-  // Uzywa's next answer. Before a conversation starts the value is simply sent with the start.
-  const explanationChanged = useCallback(
-    (value: ExplanationLanguage) => {
-      if (!activeRef.current) return;
-      try {
-        const { type, data } = settingsMessage(value);
-        client.current?.sendClientMessage(type, data);
-      } catch {
-        // The next conversation starts with the new choice anyway.
-      }
-      void metric("explanation_language", undefined, { value });
-    },
-    [metric],
-  );
-  // On the study page the language is chosen from the circle (the shared setting): tell a running
-  // call when it changes there.
-  const lastExplanation = useRef(explanation.value);
+  // The wheel was switched, or the learner's own language changed, during a lesson's call: tell the
+  // worker, which applies it from Uzywa's next answer. Before a call the value goes with the start.
+  const toldExplanation = useRef(spoken);
   useEffect(() => {
-    if (!studyLessonId || lastExplanation.current === explanation.value) return;
-    lastExplanation.current = explanation.value;
-    explanationChanged(explanation.value);
-  }, [explanation.value, explanationChanged, studyLessonId]);
+    if (toldExplanation.current === spoken) return;
+    toldExplanation.current = spoken;
+    if (!studyLessonId || !activeRef.current) return;
+    try {
+      const { type, data } = settingsMessage(spoken);
+      client.current?.sendClientMessage(type, data);
+    } catch {
+      // The next conversation starts with the new choice anyway.
+    }
+    void metric("explanation_language", undefined, { value: spoken });
+  }, [metric, spoken, studyLessonId]);
 
   const stopRita = useCallback(() => {
     cancelFiller();
@@ -3120,7 +3113,6 @@ export function RitaRealtimeV3({
               ) : null}
             </p>
           ) : null}
-          <ExplanationLanguageControl live={active} onChange={explanationChanged} />
           {active && mood === "talking" && (
             <button
               type="button"

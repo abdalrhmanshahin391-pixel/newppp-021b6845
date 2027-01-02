@@ -615,7 +615,7 @@ Page `#fff`; dark device screen `linear-gradient(162deg, #26252e, #121117)`.
 - Buttons: 2px ink border, blue fill, white text, `.rita-btn` / `.rita-btn-primary` /
   `.rita-btn-secondary`, small `.rita-btn-sm` (40px). Selects: `.rita-select` (48px). On the
   home page and the app pages the calm scale applies (see "App pages": 42px / 1.5px / 15px).
-- Small choice of two to four options (the live page's "Uzywa explains in"): `.rita-choice`, radio
+- Small choice of two to four options (a book's kind, a report's reason): `.rita-choice`, radio
   buttons in one row, 44px high, 8px radius, hairline border; the chosen one has a 2px
   `--pp-accent` border, `--pp-accent-soft` fill and `--pp-accent-text`. Arrow keys move the
   choice. Use it instead of a select when every option should stay visible.
@@ -1080,7 +1080,11 @@ free conversation, shared decks). Do not call it "language" on its own: the site
 - **Your language** (`YourLanguageRow`, `SpokenLanguageWindow`): what lessons are explained in, any of the
   list in `lib/translate/languages.ts`, in the same window with a search field on top that takes a
   language's name in its own writing, English or Arabic, or a country, and forgives a small slip.
-  «Uzywa explains in» (`ExplainsInRow`) is the same window with «Like I speak» first.
+- **The language Uzywa answers in** is not a setting. What is written (lessons, books, the board) comes in
+  «Your language»; her own answers start in it and follow the language the learner speaks or writes
+  (`lib/explanation-language.ts`). The study wheel can switch the explanations while the learner stays on
+  the page, and asking her aloud works in any call. Two calls are held in the learner's own language until
+  they ask: one of a learner who does not speak Arabic (in English, as calls are), and a lesson of exercises.
 - **Order:** the device's own languages, then `BY_USE` in `language-facts.ts`, one list with no
   headings: Arabic and English, then by speakers (Unicode CLDR 49), with the languages around our
   learners raised and those official in no country lowered. Searching never reorders by anything else.
@@ -1110,7 +1114,7 @@ Kept per language, so switching shows the other language's own copy (nothing is 
 
 Shared by every language, on purpose: the to-do list, exams, study spaces, Lecture Lab (they belong
 to the learner's studies, not to a language), the streak and study days (one learner, one habit), and
-the explanation language (Arabic or English, the site's own language).
+the learner's own language («Your language»).
 
 The flashcards page says whose cards are on screen in one quiet line under the board's top
 (`LanguageScopeNote`: flag, "Your German cards · each language keeps its own"). Cards made before

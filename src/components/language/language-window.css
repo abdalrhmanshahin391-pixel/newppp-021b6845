@@ -23,9 +23,6 @@
   border-radius: 50%;
   box-shadow: inset 0 0 0 1px rgb(18 17 23 / 0.12);
 }
-.uz-flag-icon::after {
-  content: none;
-}
 .uz-flag img {
   display: block;
   width: 100%;

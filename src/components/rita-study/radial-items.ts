@@ -357,7 +357,7 @@ export function languageItems(
   current: ExplanationLanguage,
   learner: string = wheelLearner(),
 ): RadialItem[] {
-  const [automatic, ...languages] = explanationChoices(ownCode(learner), current);
+  const [automatic, ...languages] = explanationChoices(ownCode(learner));
   const order = [...languages, automatic];
   return [
     ...order.map((value) => ({

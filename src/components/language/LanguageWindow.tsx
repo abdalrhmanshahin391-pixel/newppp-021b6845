@@ -6,7 +6,6 @@ import {
   useRef,
   useState,
   type KeyboardEvent,
-  type ReactNode,
   type RefObject,
 } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -30,8 +29,6 @@ export type LanguageOption = {
   also?: string;
   rtl?: boolean;
   flag?: string | null;
-  /** In place of a flag, for a choice that is not a language («Like I speak»). */
-  icon?: ReactNode;
 };
 
 type ListProps = {
@@ -295,15 +292,9 @@ function LanguageList({
               <span className="uz-lw-radio" aria-hidden="true">
                 <Check size={15} strokeWidth={3.2} />
               </span>
-              {option.icon ? (
-                <span className="uz-flag uz-flag-icon" aria-hidden="true">
-                  {option.icon}
-                </span>
-              ) : (
-                <RoundFlag flag={option.flag ?? null} name={option.name} />
-              )}
+              <RoundFlag flag={option.flag ?? null} name={option.name} />
               <span className="uz-lw-names">
-                <bdi lang={option.icon ? undefined : option.code} dir={option.rtl ? "rtl" : "ltr"}>
+                <bdi lang={option.code} dir={option.rtl ? "rtl" : "ltr"}>
                   {option.name}
                 </bdi>
                 {option.also && option.also !== option.name && <small>{option.also}</small>}
@@ -328,16 +319,10 @@ function LanguageList({
 
 const TRIALS = SPOKEN_LANGUAGES.filter(({ code }) => isTrial(code)).length;
 
-/**
- * The window with every language a learner can speak, the most common first (BY_USE), for «Your
- * language» and for the language Uzywa explains in (`before` adds its «Like I speak»).
- */
-export function SpokenLanguageWindow({
-  before,
-  ...rest
-}: Omit<Parameters<typeof LanguageWindow>[0], "options" | "find" | "note"> & {
-  before?: LanguageOption;
-}) {
+/** The window with every language a learner can speak, the most common first (BY_USE). */
+export function SpokenLanguageWindow(
+  props: Omit<Parameters<typeof LanguageWindow>[0], "options" | "find" | "note">,
+) {
   const ui = useUiLanguage();
   const device = useDeviceLanguages();
   const country = useDeviceCountry();
@@ -349,15 +334,14 @@ export function SpokenLanguageWindow({
       rtl: language.rtl,
       flag: flagOf(language.code, country),
     });
-    const all = listedLanguages(device, country).map(row);
     return {
-      options: before ? [before, ...all] : all,
+      options: listedLanguages(device, country).map(row),
       find: (typed: string) => foundLanguages(typed).map(row),
     };
-  }, [before, device, country]);
+  }, [device, country]);
   return (
     <LanguageWindow
-      {...rest}
+      {...props}
       options={options}
       find={find}
       note={

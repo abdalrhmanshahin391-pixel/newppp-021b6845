@@ -297,9 +297,10 @@ async function looks([size, view], lang) {
     assert.deepEqual(found.cut, [], `${tag} ${key}: runs out of its row`);
     await screenshot(page, `${tag}-${key}`);
   }
-  // The three languages, each with its window.
+  // The two languages, each with its window.
   await open(page, "languages", lang);
-  for (const [at, name] of ["yours", "explains", "learning"].entries()) {
+  assert.equal(await page.locator(".set-row").count(), 2, "no row for how Uzywa explains");
+  for (const [at, name] of ["yours", "learning"].entries()) {
     await page.locator(".set-row").nth(at).click();
     const list = page.getByRole("dialog");
     await list.waitFor();
@@ -317,7 +318,7 @@ async function looks([size, view], lang) {
     const box = await list.boundingBox();
     assert.ok(box.x >= 0 && box.y >= 0 && box.x + box.width <= view.viewport.width, tag);
     assert.ok(box.y + box.height <= view.viewport.height + 1, `${tag} ${name}: inside the screen`);
-    if (at < 2) assert.ok(rows.length > 130, `${tag}: every language`);
+    if (name === "yours") assert.ok(rows.length > 130, `${tag}: every language`);
     await screenshot(page, `${tag}-${name}-window`);
     await page.keyboard.press("Escape");
     await list.waitFor({ state: "detached" });
@@ -352,13 +353,9 @@ async function languages() {
   await list.waitFor({ state: "detached" });
   assert.equal(await valueOf(page, "Your language"), "Türkçe");
   assert.equal(await stored(page, "rita_learner_language"), "tr");
-  assert.equal(await stored(page, "rita_explanation_language"), "tr");
-  assert.equal(await valueOf(page, "Uzywa explains in"), "Türkçe");
   assert.ok(await page.evaluate(() => document.activeElement?.classList.contains("set-row")));
-  // The explanation language is its own choice: any language, or as the learner speaks.
-  await row(page, "Uzywa explains in").click();
-  assert.equal((await first())[0], "automatic");
   // By the keyboard alone: type, arrows, Enter.
+  await row(page, "Your language").click();
   const search = page.getByRole("combobox", { name: "Search languages" });
   const active = () =>
     page.evaluate(
@@ -378,8 +375,7 @@ async function languages() {
   assert.equal(await active(), "fr");
   await search.press("Enter");
   await list.waitFor({ state: "detached" });
-  assert.equal(await stored(page, "rita_explanation_language"), "fr");
-  assert.equal(await stored(page, "rita_learner_language"), "tr", "the learner's own stays");
+  assert.equal(await stored(page, "rita_learner_language"), "fr");
   // It opens at the language chosen, however far down it is; Escape changes nothing.
   await row(page, "Your language").click();
   await search.fill("Gàidhlig");

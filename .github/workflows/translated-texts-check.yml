@@ -14,7 +14,7 @@ on:
       - "src/hooks/useLearnerLanguage.ts"
       - "src/components/language/**"
       - "src/components/settings/LanguageSettings.tsx"
-      - "src/components/rita/ExplanationLanguageControl.tsx"
+      - "src/hooks/useExplanationLanguage.ts"
       - "src/components/admin/LessonTranslations.tsx"
       - "src/components/rita-study/**"
       - "src/components/rita-lessons/**"
