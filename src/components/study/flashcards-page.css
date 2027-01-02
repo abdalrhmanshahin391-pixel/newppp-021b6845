@@ -47,6 +47,29 @@
   line-height: 1.05 !important;
   letter-spacing: -0.03em;
 }
+/* The page's name, and its other half's beside it: the same pair stands on top of /shadowing. */
+.fc-twins {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5em;
+  font-size: clamp(36px, 4.4vw, 56px);
+}
+.fc-twins a {
+  color: #8b8b94;
+  font-weight: 450;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+.fc-twins a:hover {
+  color: var(--fc-ink);
+}
+.fc-twins a:focus-visible {
+  outline: 2px solid var(--fc-ink);
+  outline-offset: 4px;
+}
 .fc-lead {
   margin: 12px 0 0;
   color: var(--fc-muted);
@@ -400,6 +423,12 @@
   }
   .fc-lead {
     font-size: 16px;
+  }
+  .fc-twins a {
+    min-height: 44px;
+    font-size: 21px;
+    line-height: 44px;
+    letter-spacing: -0.01em;
   }
   .fc-toolbar {
     gap: 10px;

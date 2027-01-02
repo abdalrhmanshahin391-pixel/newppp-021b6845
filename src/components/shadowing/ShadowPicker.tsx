@@ -1,7 +1,9 @@
-import { useMemo, useState } from "react";
-import { Check, ChevronDown, Minus, Search } from "lucide-react";
+import { useMemo, useState, type ReactNode } from "react";
+import { Check, ChevronDown, Minus } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { tally, type Marks, type Tally } from "@/lib/shadowing/progress";
+
+import { cardsIn } from "./count";
 
 export type SubGroup = { id: string; name: string; items: ShadowItem[] };
 export type SubjectGroup = { name: string; subs: SubGroup[]; items: ShadowItem[]; unsaid: number };
@@ -17,6 +19,7 @@ export function ShadowPicker({
   marks,
   today,
   onPick,
+  children,
 }: {
   lang: "en" | "ar";
   subjects: SubjectGroup[];
@@ -24,6 +27,8 @@ export function ShadowPicker({
   marks: Marks;
   today: number;
   onPick: (next: Set<string>) => void;
+  /** Stands between the search and the board: which cards of it. */
+  children?: ReactNode;
 }) {
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
   const [query, setQuery] = useState("");
@@ -49,37 +54,26 @@ export function ShadowPicker({
     ids.forEach((id) => (on ? next.add(id) : next.delete(id)));
     onPick(next);
   };
-  const cards = (n: number) => t(`${n} ${n === 1 ? "card" : "cards"}`, `${n} كرت`);
+  const cards = (n: number) => cardsIn(lang, n);
   const status = (mine: Tally) =>
     [
       mine.hard ? t(`${mine.hard} hard`, `${mine.hard} صعبة`) : "",
       mine.due ? t(`${mine.due} to review`, `${mine.due} للمراجعة`) : "",
-      mine.mastered ? t(`${mine.mastered} mastered`, `${mine.mastered} متقنة`) : "",
     ].filter(Boolean);
   const comma = t(", ", "، ");
 
   return (
     <div className="sh-picker">
-      <div className="sh-find">
-        <label>
-          <Search size={18} aria-hidden="true" />
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder={t("Search subjects", "دوّر على مادة أو قسم")}
-            aria-label={t("Search subjects", "دوّر على مادة أو قسم")}
-          />
-        </label>
-        <button
-          type="button"
-          className="sh-pill"
-          aria-pressed={picked.size === 0}
-          onClick={() => onPick(new Set())}
-        >
-          {t("All subjects", "كل المواد")}
-        </button>
-      </div>
+      <label className="sh-find">
+        <input
+          type="search"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder={t("Search subjects", "دوّر على مادة أو قسم")}
+          aria-label={t("Search subjects", "دوّر على مادة أو قسم")}
+        />
+      </label>
+      {children}
       {list.length === 0 && (
         <p className="sh-none">{t("Nothing matches that.", "ما في إشي بهالاسم.")}</p>
       )}
@@ -89,7 +83,6 @@ export function ShadowPicker({
         const on = ids.filter((id) => picked.has(id)).length;
         const all = on === ids.length;
         const isOpen = Boolean(wanted) || open.has(group.name);
-        const mine = tally(whole.items, marks, today);
         return (
           <section key={group.name} className="sh-subject" data-on={on > 0 || undefined}>
             <header>
@@ -135,7 +128,6 @@ export function ShadowPicker({
                     ].join(comma)}
                   </small>
                 </span>
-                <Known mine={mine} />
                 <ChevronDown aria-hidden="true" />
               </button>
             </header>
@@ -162,7 +154,6 @@ export function ShadowPicker({
                           </b>
                           <small>{[cards(has.total), ...status(has)].join(comma)}</small>
                         </span>
-                        <Known mine={has} />
                       </button>
                     </li>
                   );
@@ -181,16 +172,5 @@ export function ShadowPicker({
         );
       })}
     </div>
-  );
-}
-
-/** How much of it is mastered (white) and started (grey), at a glance. */
-function Known({ mine }: { mine: Tally }) {
-  const part = (n: number) => `${Math.round((n / Math.max(1, mine.total)) * 100)}%`;
-  return (
-    <span className="sh-known" aria-hidden="true">
-      <i style={{ width: part(mine.total - mine.new) }} />
-      <i style={{ width: part(mine.mastered) }} />
-    </span>
   );
 }

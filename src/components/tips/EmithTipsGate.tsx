@@ -10,6 +10,8 @@ const EmithTipCard = lazy(() =>
 
 /** How long after the page opens the card comes in, so it never lands with the first paint. */
 const ARRIVE_MS = 1200;
+/** Nothing lies over the page where the learner listens and speaks: the tip waits for another page. */
+const BUSY_PAGE = "/shadowing";
 /** An admin's corner announcement holds the card back while it is on screen. */
 const CORNER_BUSY = ".ritax-in, dialog.uz-cookies[open]";
 
@@ -57,7 +59,13 @@ export function EmithTipsGate() {
   }, [loading, user, visit]);
 
   const wanted =
-    arrived && !!user && !!visit?.show && !visit.closed && !cookieOpen && bannerMayShow(pathname);
+    arrived &&
+    !!user &&
+    !!visit?.show &&
+    !visit.closed &&
+    !cookieOpen &&
+    pathname !== BUSY_PAGE &&
+    bannerMayShow(pathname);
 
   // Something else in the corner (an announcement, the cookie banner): look again shortly.
   useEffect(() => {
