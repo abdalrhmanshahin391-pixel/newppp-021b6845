@@ -2,7 +2,7 @@
  * The learner's own language («لغتك»): the language everything is explained and translated into,
  * any of the world's languages on the list (translate/languages.ts). It is separate from the
  * language being learned (learning-language.ts) and from the language the site is shown in, and
- * it sets the default of "Uzywa explains in" (explanation-language.ts).
+ * it is the language Uzywa starts her own answers in (explanation-language.ts).
  *
  * Two readings of the one choice:
  * - `readSpokenLanguage` / `code`: the language itself ("hi"), for lessons, books and Emith;
@@ -10,7 +10,7 @@
  *   Arabic speaker starts from the Arabic; everyone else starts from the English, and what a lesson
  *   has only in Arabic is translated (translate/translate.server.ts).
  *
- * Like the explanation language, the choice is a `rita_*` key in localStorage, which the cloud
+ * The choice is a `rita_*` key in localStorage, which the cloud
  * sync mirrors to the account, so it follows the learner to another device without a database
  * change. A missing key means Arabic, so every learner from before this setting keeps what they had.
  */

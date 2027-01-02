@@ -2,7 +2,18 @@ import { useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { Link } from "@tanstack/react-router";
-import { CreditCard, Download, ExternalLink, Loader2 } from "lucide-react";
+import {
+  Ban,
+  CreditCard,
+  Download,
+  FileText,
+  LifeBuoy,
+  Loader2,
+  MapPinHouse,
+  Repeat,
+  RotateCcw,
+  RotateCw,
+} from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import {
   cancelSubscription,
@@ -23,6 +34,7 @@ import {
 import {
   SettingsConfirm,
   SettingsFailure,
+  SettingsGroup,
   SettingsLoading,
   SettingsNotice,
   SettingsRow,
@@ -269,241 +281,232 @@ export function BillingSettings({
   }
   const active = !!sub && sub.status !== "canceled" && !!sub.paddle_subscription_id;
   const hasBillingAccount = !!sub?.paddle_customer_id || !!invoices.data?.length;
+  const stopping = !!sub?.cancel_at_period_end;
+  const over = sub?.status === "canceled" || sub?.status === "paused";
   return (
     <>
       {message && <SettingsNotice kind={message.kind}>{message.text}</SettingsNotice>}
-      {subscription.isError ? (
-        <SettingsFailure lang={lang} onRetry={() => void subscription.refetch()} />
-      ) : subscription.isPending ? (
-        <SettingsLoading lang={lang} />
-      ) : (
-        <section
-          className="settings-billing-summary"
-          aria-label={t(lang, "Your subscription", "اشتراكك")}
-        >
-          <div className="settings-billing-summary-top">
-            <div>
-              <span className="settings-hint">{t(lang, "Subscription", "الاشتراك")}</span>
-              <p className="settings-billing-summary-state">{subscriptionLabel(sub, lang)}</p>
-              {end && (
-                <p className="settings-hint">
-                  {sub?.status === "canceled" || sub?.status === "paused"
-                    ? t(lang, `Billing period ended: ${end}`, `انتهت فترة الاشتراك: ${end}`)
-                    : sub?.cancel_at_period_end
-                      ? t(
-                          lang,
-                          `You keep access until ${end}. You won’t be charged again.`,
-                          `الخدمة متاحة لك حتى ${end}، وما رح ننخصم منك مرة ثانية.`,
-                        )
-                      : t(lang, `Renews on ${end}`, `بيتجدد بتاريخ ${end}`)}
-                </p>
-              )}
-            </div>
-          </div>
-          <div className="settings-plan-actions">
-            <Link to="/pricing" className="settings-button settings-button-secondary">
-              {active ? t(lang, "Change plan", "غيّر الخطة") : t(lang, "See plans", "شوف الخطط")}
-            </Link>
-            {active && !sub?.cancel_at_period_end && (
-              <button
-                type="button"
-                className="settings-button settings-button-quiet settings-danger-text"
-                disabled={locked}
-                onClick={() => setConfirm("cancel")}
-              >
-                {t(lang, "Cancel subscription", "إلغاء الاشتراك")}
-              </button>
-            )}
-            {active && sub?.cancel_at_period_end && (
-              <button
-                type="button"
-                className="settings-button settings-button-primary"
-                disabled={locked}
-                onClick={() => void resume()}
-              >
-                {t(lang, "Resume subscription", "رجّع الاشتراك")}
-              </button>
-            )}
-          </div>
-        </section>
-      )}
-      {active && (
-        <SettingsRow
-          label={t(lang, "Card for your subscription", "بطاقة اشتراكك")}
-          hint={t(
-            lang,
-            "The card we charge when your plan renews. Visa, Mastercard and other debit or credit cards are accepted.",
-            "البطاقة اللي بنخصم منها لما تتجدد خطتك. بنقبل فيزا وماستركارد وبطاقات الخصم والائتمان.",
-          )}
-        >
+      <SettingsGroup
+        title={t(lang, "Subscription", "الاشتراك")}
+        action={
           <button
             type="button"
-            className="settings-button settings-button-secondary"
-            disabled={locked}
-            onClick={() => void updateCard()}
+            className="set-group-action"
+            disabled={cards.isFetching || subscription.isFetching || invoices.isFetching || busy}
+            onClick={() => void refresh()}
           >
-            {cardBusy ? (
-              <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
-            ) : (
-              <CreditCard size={16} aria-hidden="true" />
-            )}
-            {cardBusy
-              ? t(lang, "Opening…", "جاري الفتح…")
-              : t(lang, "Replace card", "تغيير البطاقة")}
+            <RotateCw size={15} aria-hidden="true" />
+            {t(lang, "Refresh details", "تحديث المعلومات")}
           </button>
-        </SettingsRow>
-      )}
-      <SettingsRow
-        label={t(lang, "Saved cards", "البطاقات المحفوظة")}
-        hint={t(
-          lang,
-          "Cards saved on your account. Removing a card also cancels any subscription paid with it.",
-          "البطاقات المحفوظة على حسابك. حذف البطاقة بيلغي كمان أي اشتراك مدفوع فيها.",
+        }
+      >
+        {subscription.isError ? (
+          <SettingsFailure lang={lang} onRetry={() => void subscription.refetch()} />
+        ) : subscription.isPending ? (
+          <SettingsLoading lang={lang} />
+        ) : (
+          <>
+            <SettingsRow
+              icon={Repeat}
+              label={subscriptionLabel(sub, lang)}
+              value={
+                end &&
+                (over
+                  ? t(lang, `Billing period ended: ${end}`, `انتهت فترة الاشتراك: ${end}`)
+                  : stopping
+                    ? t(
+                        lang,
+                        `You keep access until ${end}. You won’t be charged again.`,
+                        `الخدمة متاحة لك حتى ${end}، وما رح ننخصم منك مرة ثانية.`,
+                      )
+                    : t(lang, `Renews on ${end}`, `بيتجدد بتاريخ ${end}`))
+              }
+              link={{ to: "/pricing" }}
+              end={
+                <span className="set-row-go">
+                  {active
+                    ? t(lang, "Change plan", "غيّر الخطة")
+                    : t(lang, "See plans", "شوف الخطط")}
+                </span>
+              }
+            />
+            {active && (
+              <SettingsRow
+                icon={CreditCard}
+                label={t(lang, "Card for your subscription", "بطاقة اشتراكك")}
+                value={t(
+                  lang,
+                  "We charge it when your plan renews. Tap to replace it.",
+                  "بنخصم منها لما تتجدد خطتك. اضغط لتغيّرها.",
+                )}
+                onClick={() => void updateCard()}
+                disabled={locked}
+                busy={cardBusy}
+              />
+            )}
+            {active && !stopping && (
+              <SettingsRow
+                icon={Ban}
+                danger
+                label={t(lang, "Cancel subscription", "إلغاء الاشتراك")}
+                value={t(
+                  lang,
+                  "You keep access until the end of the period.",
+                  "بتضل عندك الخدمة لنهاية الفترة.",
+                )}
+                popup
+                onClick={() => setConfirm("cancel")}
+                disabled={locked}
+              />
+            )}
+            {active && stopping && (
+              <SettingsRow
+                icon={RotateCcw}
+                label={t(lang, "Resume subscription", "رجّع الاشتراك")}
+                value={t(lang, "It renews on its usual date again.", "بيرجع يتجدد بموعده المعتاد.")}
+                onClick={() => void resume()}
+                disabled={locked}
+                busy={busy}
+              />
+            )}
+          </>
         )}
+      </SettingsGroup>
+      <SettingsGroup
+        title={t(lang, "Saved cards", "البطاقات المحفوظة")}
+        note={
+          cards.data?.length
+            ? t(
+                lang,
+                "Removing a card also cancels any subscription paid with it.",
+                "حذف البطاقة بيلغي كمان أي اشتراك مدفوع فيها.",
+              )
+            : undefined
+        }
       >
         {cards.isError ? (
           <SettingsFailure lang={lang} onRetry={() => void cards.refetch()} />
         ) : cards.isPending ? (
           <SettingsLoading lang={lang} />
         ) : cards.data?.length ? (
-          <ul className="settings-card-list">
-            {cards.data.map((card) => (
-              <li key={card.id}>
-                <div className="settings-card-details">
-                  <CreditCard size={21} aria-hidden="true" />
-                  <div>
-                    <p dir="ltr">
-                      {card.card_brand.toUpperCase()} ···· {card.card_last4}
-                    </p>
-                    {card.card_exp_month && card.card_exp_year && (
-                      <p className="settings-hint">
-                        {t(lang, "Expires", "تنتهي في")}{" "}
-                        <bdi>
-                          {String(card.card_exp_month).padStart(2, "0")}/{card.card_exp_year}
-                        </bdi>
-                      </p>
-                    )}
-                  </div>
-                </div>
+          cards.data.map((card) => (
+            <SettingsRow
+              key={card.id}
+              icon={CreditCard}
+              label={
+                <bdi dir="ltr">
+                  {card.card_brand.toUpperCase()} ···· {card.card_last4}
+                </bdi>
+              }
+              value={
+                card.card_exp_month &&
+                card.card_exp_year && (
+                  <>
+                    {t(lang, "Expires", "تنتهي في")}{" "}
+                    <bdi>
+                      {String(card.card_exp_month).padStart(2, "0")}/{card.card_exp_year}
+                    </bdi>
+                  </>
+                )
+              }
+              end={
                 <button
                   type="button"
-                  className="settings-button settings-button-quiet"
+                  className="settings-button settings-button-secondary"
                   onClick={() => setConfirm(card)}
                   disabled={locked || subscription.isPending || subscription.isError}
                 >
                   {t(lang, "Remove", "إزالة")}
                 </button>
-              </li>
-            ))}
-          </ul>
+              }
+            />
+          ))
         ) : (
-          <p className="settings-hint">
+          <p className="set-empty">
             {t(lang, "No cards saved on your account.", "ما في بطاقات محفوظة على حسابك.")}
           </p>
         )}
-      </SettingsRow>
-      <SettingsRow
-        label={t(lang, "Invoices", "الفواتير")}
-        hint={t(
-          lang,
-          "Every payment, with a PDF invoice you can download.",
-          "كل دفعة، مع فاتورة PDF بتقدر تنزّلها.",
-        )}
-      >
+      </SettingsGroup>
+      <SettingsGroup title={t(lang, "Invoices", "الفواتير")}>
         {invoices.isError ? (
           <SettingsFailure lang={lang} onRetry={() => void invoices.refetch()} />
         ) : invoices.isPending ? (
           <SettingsLoading lang={lang} />
         ) : invoices.data?.length ? (
-          <ul className="settings-invoice-list">
-            {invoices.data.map((invoice) => (
-              <li key={invoice.id}>
-                <div className="settings-invoice-main">
-                  <p dir="auto">{invoice.description}</p>
-                  <p className="settings-hint">
-                    {settingsDate(invoice.date, lang) ??
-                      t(lang, "Date not available", "التاريخ غير متاح")}
-                    {invoice.invoiceNumber && (
-                      <>
-                        {" · "}
-                        <bdi>{invoice.invoiceNumber}</bdi>
-                      </>
-                    )}
-                  </p>
-                </div>
-                <div className="settings-invoice-side">
-                  <bdi className="settings-invoice-amount">{invoiceAmount(invoice, lang)}</bdi>
-                  <span className="settings-tag" data-state={invoice.status}>
+          invoices.data.map((invoice) => (
+            <SettingsRow
+              key={invoice.id}
+              icon={FileText}
+              label={
+                <>
+                  <bdi className="set-amount">{invoiceAmount(invoice, lang)}</bdi>
+                  <span className="set-badge" data-state={invoice.status}>
                     {invoiceStatus(invoice.status, lang)}
                   </span>
-                  <button
-                    type="button"
-                    className="settings-button settings-button-quiet"
-                    disabled={!!invoiceBusy}
-                    onClick={() => void downloadInvoice(invoice.id)}
-                    aria-label={t(
-                      lang,
-                      `Download invoice ${invoice.invoiceNumber ?? ""}`.trim(),
-                      `تنزيل الفاتورة ${invoice.invoiceNumber ?? ""}`.trim(),
-                    )}
-                  >
-                    {invoiceBusy === invoice.id ? (
-                      <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
-                    ) : (
-                      <Download size={16} aria-hidden="true" />
-                    )}
-                    PDF
-                  </button>
-                </div>
-              </li>
-            ))}
-          </ul>
+                </>
+              }
+              value={
+                <>
+                  <span dir="auto">{invoice.description}</span>
+                  {" · "}
+                  {settingsDate(invoice.date, lang) ??
+                    t(lang, "Date not available", "التاريخ غير متاح")}
+                  {invoice.invoiceNumber && (
+                    <>
+                      {" · "}
+                      <bdi>{invoice.invoiceNumber}</bdi>
+                    </>
+                  )}
+                </>
+              }
+              end={
+                <button
+                  type="button"
+                  className="settings-button settings-button-secondary"
+                  disabled={!!invoiceBusy}
+                  onClick={() => void downloadInvoice(invoice.id)}
+                  aria-label={t(
+                    lang,
+                    `Download invoice ${invoice.invoiceNumber ?? ""}`.trim(),
+                    `تنزيل الفاتورة ${invoice.invoiceNumber ?? ""}`.trim(),
+                  )}
+                >
+                  {invoiceBusy === invoice.id ? (
+                    <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
+                  ) : (
+                    <Download size={16} aria-hidden="true" />
+                  )}
+                  PDF
+                </button>
+              }
+            />
+          ))
         ) : (
-          <p className="settings-hint">{t(lang, "No payments yet.", "ما في دفعات لسا.")}</p>
+          <p className="set-empty">{t(lang, "No payments yet.", "ما في دفعات لسا.")}</p>
         )}
-      </SettingsRow>
-      {hasBillingAccount && (
-        <SettingsRow
-          label={t(lang, "Billing address & tax details", "عنوان الفوترة وبيانات الضريبة")}
-          hint={t(
-            lang,
-            "The name, address and tax number printed on your invoices.",
-            "الاسم والعنوان والرقم الضريبي اللي بيطلعوا على فواتيرك.",
-          )}
-        >
-          <button
-            type="button"
-            className="settings-button settings-button-secondary"
-            disabled={locked}
-            onClick={() => void portal()}
-          >
-            {portalBusy ? (
-              <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
-            ) : (
-              <ExternalLink size={16} aria-hidden="true" />
+      </SettingsGroup>
+      <SettingsGroup>
+        {hasBillingAccount && (
+          <SettingsRow
+            icon={MapPinHouse}
+            label={t(lang, "Billing address & tax details", "عنوان الفوترة وبيانات الضريبة")}
+            value={t(
+              lang,
+              "The name, address and tax number printed on your invoices.",
+              "الاسم والعنوان والرقم الضريبي اللي بيطلعوا على فواتيرك.",
             )}
-            {portalBusy
-              ? t(lang, "Opening…", "جاري الفتح…")
-              : t(lang, "Edit billing details", "تعديل بيانات الفوترة")}
-          </button>
-        </SettingsRow>
-      )}
-      <div className="settings-actions">
-        <span className="settings-hint">
-          {t(lang, "Questions about a payment?", "عندك سؤال عن دفعة؟")}{" "}
-          <Link to="/contact" className="settings-text-link">
-            {t(lang, "Contact support", "تواصل مع الدعم")}
-          </Link>
-        </span>
-        <button
-          type="button"
-          className="settings-text-link"
-          disabled={cards.isFetching || subscription.isFetching || invoices.isFetching || busy}
-          onClick={() => void refresh()}
-        >
-          {t(lang, "Refresh details", "تحديث المعلومات")}
-        </button>
-      </div>
+            onClick={() => void portal()}
+            disabled={locked}
+            busy={portalBusy}
+          />
+        )}
+        <SettingsRow
+          icon={LifeBuoy}
+          label={t(lang, "Contact support", "تواصل مع الدعم")}
+          value={t(lang, "Questions about a payment?", "عندك سؤال عن دفعة؟")}
+          link={{ to: "/contact" }}
+        />
+      </SettingsGroup>
       <SettingsConfirm
         open={!!confirm}
         onClose={() => setConfirm(null)}

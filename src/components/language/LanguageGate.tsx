@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useAutoLanguageFailed } from "@/components/language/AutoLearningLanguage";
-import { LanguageChooserCard } from "@/components/language/LanguagePicker";
+import { LanguageChooserCard } from "@/components/language/LanguageRows";
 import { useAuth } from "@/hooks/useAuth";
 import { useLearningLanguage } from "@/hooks/useLearningLanguage";
 

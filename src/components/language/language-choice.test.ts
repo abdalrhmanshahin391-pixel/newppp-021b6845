@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import test from "node:test";
+import { FLAG_COUNTRIES } from "../../lib/language-flags.ts";
 import { SPOKEN_LANGUAGES } from "../../lib/translate/languages.ts";
 import {
   deviceLanguage,
@@ -7,14 +9,13 @@ import {
   foundLanguages,
   lettersApart,
   likelyLanguage,
+  listedLanguages,
   nextOption,
-  regionLanguages,
-  suggestedLanguages,
 } from "./language-choice.ts";
-import { REGIONS, countryOfClock, placesOf } from "./language-facts.ts";
+import { BY_USE, countryOfClock, flagOf, placesOf } from "./language-facts.ts";
 import { isNewAccount } from "./language-hint-seen.ts";
 
-const codes = (list: { code: string }[]) => list.map((language) => language.code);
+const codes = (list: readonly { code: string }[]) => list.map((language) => language.code);
 
 test("a device's language is found on the list, with its own form when there is one", () => {
   const same: Record<string, string | null> = {
@@ -65,28 +66,51 @@ test("one language is offered first: the choice, the device's, or the country's 
   assert.equal(likely([], null), "ar");
 });
 
-test("a few come first, once each: the device's, Arabic and English, then the country's", () => {
-  const few = codes(suggestedLanguages(device("en-GB"), "NG", null));
-  assert.deepEqual(few.slice(0, 5), ["ha", "en", "ar", "yo", "ig"]);
-  for (const list of [few, codes(suggestedLanguages([], null, null))]) {
-    assert.equal(list.length, 8);
-    assert.equal(new Set(list).size, 8);
-  }
-  assert.equal(codes(suggestedLanguages(device("ar"), "JO", "hy"))[0], "hy");
-  const mexican = codes(suggestedLanguages(device("es-MX"), "MX", null));
-  assert.deepEqual(
-    mexican.filter((code) => code.startsWith("es")),
-    ["es-mx"],
-  );
+test("the whole list, the most common languages first and the least used last", () => {
+  const all = codes(SPOKEN_LANGUAGES);
+  assert.deepEqual([...BY_USE].sort(), [...all].sort(), "every language has its place, once");
+  const list = codes(listedLanguages(device("ar"), "JO"));
+  assert.equal(list.length, all.length);
+  assert.equal(new Set(list).size, all.length);
+  assert.deepEqual(list.slice(0, 3), ["ar", "en", "fr"]);
+  // An iPad kept in English in Amman reads the same.
+  assert.deepEqual(codes(listedLanguages(device("en-US"), "JO")), list);
+  const at = (code: string) => list.indexOf(code);
+  for (const [more, less] of [
+    ["es-419", "ca"],
+    ["tr", "az"],
+    ["ku", "ka"],
+    ["sv", "fo"],
+    ["fr", "fr-ca"],
+  ])
+    assert.ok(at(more) < at(less), `${more} above ${less}`);
+  assert.ok(at("gd") > all.length - 6);
 });
 
-test("every language is under a part of the world and every one is known there", () => {
-  const all = new Set(REGIONS.flatMap(({ id }) => codes(regionLanguages(id))));
-  assert.deepEqual(
-    SPOKEN_LANGUAGES.filter(({ code }) => !all.has(code)),
-    [],
-  );
-  for (const { code } of SPOKEN_LANGUAGES) assert.ok(placesOf(code).length, code);
+test("the device's own languages come before the most common ones", () => {
+  const first = (tags: string[], country: string | null) =>
+    codes(listedLanguages(device(...tags), country)).slice(0, 3);
+  assert.deepEqual(first(["es-MX"], "MX"), ["es-mx", "ar", "en"]);
+  assert.deepEqual(first(["en-US"], "AM"), ["hy", "en", "ar"]);
+  assert.deepEqual(first(["de-DE", "tr"], "DE"), ["de", "tr", "ar"]);
+  assert.deepEqual(first([], null), ["ar", "en", "fr"]);
+});
+
+test("every flag is a file we have; a language of many countries shows the learner's own", () => {
+  const file = (flag: string) =>
+    existsSync(new URL(`../../../public/flags/round/${flag}.webp`, import.meta.url));
+  for (const { code } of SPOKEN_LANGUAGES) {
+    assert.ok(placesOf(code).length, code);
+    const flag = flagOf(code);
+    if (flag) assert.ok(file(flag), `${code}: ${flag}`);
+  }
+  for (const country of [...placesOf("ar"), ...placesOf("en"), ...placesOf("es-419")])
+    assert.ok(file(country.toLowerCase()), country);
+  for (const country of FLAG_COUNTRIES) assert.ok(file(country), `${country}, a taught language's`);
+  assert.equal(flagOf("ar", "JO"), "jo");
+  assert.equal(flagOf("ar", "DE"), "sa");
+  assert.equal(flagOf("fr", "MA"), "fr");
+  assert.equal(flagOf("yi"), null);
   assert.equal(countryOfClock("Asia/Yerevan"), "AM");
   assert.equal(countryOfClock("Asia/Calcutta"), "IN");
 });
@@ -146,17 +170,15 @@ test("a small slip still finds it, and never hides what is spelt right", () => {
   assert.equal(lettersApart("abc", "abcdefg", 2), 3);
 });
 
-test("arrow keys go round one column and stay inside a grid", () => {
+test("the keys that move in the list stay inside it", () => {
   assert.equal(nextOption(0, "ArrowDown", 3), 1);
-  assert.equal(nextOption(2, "ArrowDown", 3), 0);
-  assert.equal(nextOption(0, "ArrowUp", 3), 2);
+  assert.equal(nextOption(2, "ArrowDown", 3), 2);
+  assert.equal(nextOption(0, "ArrowUp", 3), 0);
+  assert.equal(nextOption(-1, "ArrowDown", 3), 0);
+  assert.equal(nextOption(4, "PageDown", 20), 12);
+  assert.equal(nextOption(4, "PageUp", 20), 0);
   assert.equal(nextOption(0, "Enter", 3), null);
   assert.equal(nextOption(0, "ArrowDown", 0), null);
-  assert.equal(nextOption(1, "ArrowDown", 8, 3), 4);
-  assert.equal(nextOption(6, "ArrowDown", 8, 3), 7);
-  assert.equal(nextOption(4, "ArrowUp", 8, 3), 1);
-  assert.equal(nextOption(0, "ArrowRight", 8, 3), 1);
-  assert.equal(nextOption(0, "ArrowLeft", 8, 3, true), 1);
 });
 
 test("only an account of the last day is asked for its language", () => {

@@ -9,7 +9,7 @@ import {
   writeLearnerLanguage,
   type LearnerLanguage,
 } from "@/lib/learner-language";
-import { EXPLANATION_CHANGED_EVENT, writeExplanationLanguage } from "@/lib/explanation-language";
+import { resetExplanationLanguage } from "@/hooks/useExplanationLanguage";
 
 function storage(): Storage | null {
   try {
@@ -53,9 +53,8 @@ export function currentSpokenLanguage(): string {
 
 /**
  * The learner's own language («لغتك», see lib/learner-language): `code` is the language itself,
- * `value` the written copy to start from ("ar" or "en"). Changing it also sets "Uzywa
- * explains in" to the same language, so lessons, the study wheel and the books follow at once;
- * the wheel can still switch the explanations for a while.
+ * `value` the written copy to start from ("ar" or "en"). Lessons, the books and Uzywa's
+ * explanations follow it at once; the study wheel can still switch the explanations for a while.
  */
 export function useLearnerLanguage() {
   const value = useSyncExternalStore(
@@ -74,11 +73,9 @@ export function useLearnerLanguage() {
     () => false,
   );
   const setValue = useCallback((next: string) => {
-    const store = storage();
-    writeLearnerLanguage(store, next);
-    writeExplanationLanguage(store, next);
+    writeLearnerLanguage(storage(), next);
     window.dispatchEvent(new Event(LEARNER_CHANGED_EVENT));
-    window.dispatchEvent(new Event(EXPLANATION_CHANGED_EVENT));
+    resetExplanationLanguage();
   }, []);
   /** Pick the words for the learner: `t(arabic, english)`. */
   const t = useCallback(<T>(ar: T, en: T): T => (value === "en" ? en : ar), [value]);

@@ -1,0 +1,256 @@
+/* The language window (LanguageWindow): the site's window (.rita-ex-window) with one list, a sheet
+   from the bottom on phones. Its height stays the same while searching, so nothing jumps. */
+.uz-flag {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--pp-accent-soft, #e7eefd);
+  color: var(--pp-accent-text, #2563eb);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  /* A hairline over the picture, so white flags have an edge. */
+  position: relative;
+}
+.uz-flag::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgb(18 17 23 / 0.12);
+}
+.uz-flag img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.edith-premium.rita-ex-overlay.uz-lw-overlay {
+  z-index: 80;
+}
+.edith-premium.rita-ex-window.uz-lw {
+  z-index: 81;
+  height: 88dvh;
+  overflow: hidden;
+}
+@media (min-width: 640px) {
+  .edith-premium.rita-ex-window.uz-lw {
+    width: 440px;
+    height: auto;
+    max-height: min(80dvh, 700px);
+  }
+  /* The long list keeps its height while it is searched. */
+  .edith-premium.rita-ex-window.uz-lw:has(.uz-lw-search) {
+    height: min(80dvh, 700px);
+  }
+}
+@media (max-width: 639.98px) {
+  .edith-premium.rita-ex-window.uz-lw:not(:has(.uz-lw-search)) {
+    height: auto;
+  }
+}
+.uz-lw-head {
+  display: flex;
+  flex: none;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 20px 12px;
+  padding-inline: 24px 12px;
+}
+.uz-lw-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.uz-lw-hint {
+  margin-top: 4px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 14px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.uz-lw-close,
+.uz-lw-clear {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--pp-muted, #6a697c);
+}
+.uz-lw-close {
+  margin-top: -5px;
+}
+.uz-lw-skip {
+  flex: none;
+  min-height: 44px;
+  margin-top: -5px;
+  padding-inline: 12px;
+  border-radius: 8px;
+  color: var(--pp-ink, #121117);
+  font-size: 15px;
+  font-weight: 600;
+}
+.uz-lw-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0 20px 8px;
+  padding-inline: 14px 0;
+  border-radius: 12px;
+  background: var(--pp-grey, #f4f4f8);
+  color: var(--pp-muted, #6a697c);
+}
+.uz-lw-search:focus-within {
+  outline: 2px solid var(--pp-accent, #2b6df0);
+}
+.uz-lw-search svg {
+  flex: none;
+}
+/* 16px: a smaller field makes an iPhone zoom the page. */
+.uz-lw-search input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  background: transparent;
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  text-align: start;
+  outline: none;
+}
+.uz-lw-search input::placeholder {
+  color: var(--pp-muted, #6a697c);
+  opacity: 1;
+}
+.uz-lw-list {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 12px 12px;
+}
+.uz-lw-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 64px;
+  padding: 8px 12px;
+  border-radius: 14px;
+  color: var(--pp-ink, #121117);
+  text-align: start;
+  scroll-margin: 8px;
+  -webkit-tap-highlight-color: transparent;
+}
+.uz-lw-radio {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid #c9c9d6;
+  border-radius: 50%;
+  color: transparent;
+  transition:
+    background-color 140ms ease-out,
+    border-color 140ms ease-out;
+}
+.uz-lw-row[aria-selected="true"] .uz-lw-radio {
+  border-color: var(--pp-accent, #2b6df0);
+  background: var(--pp-accent, #2b6df0);
+  color: #fff;
+}
+.uz-lw-names {
+  display: grid;
+  min-width: 0;
+}
+/* Room for the tall marks of Urdu, Thai and Khmer. */
+.uz-lw-names > bdi {
+  width: fit-content;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.uz-lw-names > small {
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.uz-lw-row[data-active] {
+  background: var(--pp-accent-soft, #e7eefd);
+}
+.uz-lw-none {
+  padding: 20px 12px;
+  color: var(--pp-ink, #121117);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.uz-lw-note {
+  flex: none;
+  padding: 10px 24px 14px;
+  border-top: 1px solid var(--pp-line, #dcdce5);
+  color: var(--pp-muted, #6a697c);
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (hover: hover) and (pointer: fine) {
+  .uz-lw-row:not([data-active]):hover,
+  .uz-lw-close:hover,
+  .uz-lw-skip:hover {
+    background: var(--pp-grey, #f4f4f8);
+    color: var(--pp-ink, #121117);
+  }
+}
+.uz-lw button:focus-visible {
+  outline: 2px solid var(--pp-ink, #121117);
+  outline-offset: -2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .uz-lw-radio {
+    transition: none;
+  }
+}
+
+/* The learner's own language, offered once above the path (OwnLanguageHint). */
+.uz-own {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  max-width: 640px;
+  margin: 12px auto;
+  padding: 12px 16px;
+  border: 1px solid var(--border, #dcdce5);
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.uz-own > div {
+  display: flex;
+  gap: 4px;
+}
+.uz-own button {
+  min-height: 44px;
+  padding-inline: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.uz-own .uz-own-yes {
+  background: #16161d;
+  color: #fff;
+}
+.uz-own .uz-own-yes:disabled {
+  opacity: 0.6;
+}

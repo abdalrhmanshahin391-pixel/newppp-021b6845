@@ -10,8 +10,10 @@ import { learnableLanguages } from "@/lib/learner-language";
 import { spokenLanguage } from "@/lib/translate/languages";
 
 /** Fetched when it is first opened: the top bar is on every page. */
-const LanguageSheet = lazy(() =>
-  import("@/components/language/LanguageSheet").then((m) => ({ default: m.LanguageSheet })),
+const SpokenLanguageWindow = lazy(() =>
+  import("@/components/language/LanguageWindow").then((m) => ({
+    default: m.SpokenLanguageWindow,
+  })),
 );
 
 /**
@@ -201,7 +203,8 @@ export function LanguageMenu({
       </MenuPanel>
       {list !== "never" && (
         <Suspense fallback={null}>
-          <LanguageSheet
+          <SpokenLanguageWindow
+            title={text("Your language", "لغتك")}
             open={list === "open"}
             onOpenChange={(next) => setList(next ? "open" : "closed")}
             value={mine.chosen ? mine.code : null}

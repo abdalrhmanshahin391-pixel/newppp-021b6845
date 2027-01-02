@@ -1,0 +1,275 @@
+/* Settings as white groups of rows (SettingsGroup, SettingsRow): an icon or a round flag, a bold
+   name, what it is set to under it, and a chevron, a badge or a button at the end. */
+.set-page {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+.set-groups {
+  display: grid;
+  gap: 28px;
+}
+.set-group {
+  min-width: 0;
+  /* Clear of the header and the tabs when a link lands on it. */
+  scroll-margin-top: 168px;
+}
+.set-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+  margin-bottom: 8px;
+  padding-inline: 20px;
+}
+.set-group-head h2 {
+  color: var(--pp-ink, #121117);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+.set-group-action {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-block: -6px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 14px;
+  font-weight: 500;
+}
+.set-group-action:disabled {
+  opacity: 0.5;
+}
+.set-group-rows {
+  padding: 8px;
+  border: 1px solid #e6e6ee;
+  border-radius: 20px;
+  background: #fff;
+}
+.set-group-note {
+  margin-top: 10px;
+  padding-inline: 20px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.set-row {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 16px;
+  width: 100%;
+  min-height: 76px;
+  padding: 12px;
+  border-radius: 14px;
+  color: var(--pp-ink, #121117);
+  text-align: start;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 150ms ease-out;
+}
+:is(a, button).set-row {
+  cursor: pointer;
+}
+:is(a, button).set-row:active {
+  background: var(--pp-grey, #f4f4f8);
+}
+.set-row:disabled {
+  cursor: default;
+}
+.set-row-media {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  color: #3b3a46;
+}
+.set-row-text {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+.set-row-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 10px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.set-row-value {
+  color: var(--pp-muted, #6a697c);
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.set-row-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--pp-muted, #6a697c);
+}
+.set-row-chevron {
+  flex: none;
+  color: #9a99ab;
+}
+[dir="rtl"] .set-row-chevron {
+  transform: scaleX(-1);
+}
+.set-row-go {
+  color: var(--pp-accent-text, #2563eb);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.set-row-note {
+  font-size: 14px;
+}
+.set-row[data-danger] :is(.set-row-media, .set-row-label) {
+  color: #a32a36;
+}
+.set-add {
+  color: var(--pp-accent-text, #2563eb);
+}
+.set-figure {
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.set-amount {
+  font-variant-numeric: tabular-nums;
+}
+/* What belongs to a row but is not its value: a meter, a message. Under the text, not the icon. */
+.set-item-more {
+  padding-inline: 68px 12px;
+}
+.set-item-more > .settings-meter {
+  margin: 2px 0 14px;
+}
+.set-item-more > .settings-inline-error {
+  margin: 0 0 14px;
+}
+.set-empty {
+  padding: 18px 12px;
+  color: var(--pp-muted, #6a697c);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.set-badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--pp-grey, #f4f4f8);
+  color: #4b4a5c;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.set-badge:is([data-state="active"], [data-state="paid"]) {
+  background: #e7f6ec;
+  color: #14652f;
+}
+.set-badge:is([data-state="stopping"], [data-state="attention"], [data-state="past_due"]) {
+  background: #fff4e0;
+  color: #8a4b00;
+}
+.set-badge[data-state="ended"] {
+  background: #fdecec;
+  color: #a32020;
+}
+/* Shared with the windows. */
+.settings-inline-error {
+  margin-top: 8px;
+  color: #a32a36;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.settings-danger-text {
+  color: #a32a36;
+}
+.settings-spinner {
+  animation: settings-spin 900ms linear infinite;
+  flex-shrink: 0;
+}
+@keyframes settings-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.settings-meter {
+  height: 6px;
+  background: var(--pp-grey, #f4f4f8);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.settings-meter span {
+  display: block;
+  height: 100%;
+  background: var(--pp-accent, #2b6df0);
+  border-radius: inherit;
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(a, button).set-row:not(:disabled):hover {
+    background: #f8f8fb;
+  }
+  .set-group-action:not(:disabled):hover {
+    color: var(--pp-ink, #121117);
+  }
+}
+:is(.set-row, .set-group-action):focus-visible {
+  outline: 2px solid var(--pp-accent, #2b6df0);
+  outline-offset: -2px;
+}
+@media (max-width: 559.98px) {
+  .set-groups {
+    gap: 24px;
+  }
+  .set-group-head,
+  .set-group-note {
+    padding-inline: 16px;
+  }
+  .set-group-rows {
+    padding: 6px;
+    border-radius: 18px;
+  }
+  .set-row {
+    column-gap: 12px;
+    min-height: 72px;
+    padding: 12px 10px;
+  }
+  .set-row-label {
+    font-size: 16px;
+  }
+  .set-item-more {
+    padding-inline: 62px 10px;
+  }
+  /* A button with words goes under a long text instead of squeezing it. */
+  .set-row-wrap .set-row-end {
+    grid-column: 2;
+    margin-top: 8px;
+  }
+  .set-row-wrap .set-row-media {
+    align-self: start;
+    margin-top: 2px;
+  }
+  /* The chevron already says it opens; the words would squeeze the value. */
+  .set-row-go,
+  .set-row-note {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .set-row {
+    transition: none;
+  }
+  .settings-spinner {
+    animation: none;
+  }
+}

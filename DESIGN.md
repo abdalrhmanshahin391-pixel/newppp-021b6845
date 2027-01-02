@@ -414,11 +414,17 @@ picking a conversation up again.
 
 ## Settings workspace
 
-`/settings?section=account|security|plan|usage|billing` combines profile and plan management.
+`/settings?section=account|languages|plan|billing` is one 760px column: the title, a bar of four tabs
+(icon over label; it stays at the top while scrolling) and white groups of rows. A row is an icon or a
+round flag, a bold name, its value under it in grey, and a chevron when it opens something. Nothing is
+edited in the row: it opens a window holding that one thing (a name, the password, a language), a
+centred window on wider screens and a sheet from the bottom on phones; closing it puts the focus back
+on the row. What cannot be changed has no chevron. Security is a group under Account and «What's left»
+a group under Plan: the old `security` and `usage` links still land on them.
 The plan section has an «Emith top-up» row (Dec 2026): what is left this month and from top-ups, a
 red line at a fifth left or none, and the blue «Top up Emith» button to the checkout (the amount is
 picked there; the hint lists the packs on sale with their prices); on a free
-plan it says top-ups are for subscribers, with a link to the plans. Usage adds «… from top-ups» to
+plan it says top-ups are for subscribers, with a link to the plans. «What's left» adds «… from top-ups» to
 the Emith requests line. The credits card's Emith number shows «+ 250 from top-ups», «You're running
 low.» (red, like its bar) at a fifth left, and a full-width ink «Top up Emith» pill when low or
 used up (the header's menus stay ink, white and grey).
@@ -434,15 +440,12 @@ the white button; the button alone under 640px) in their own top row instead, be
 bar's buttons. The same item then reads «ارجع أدمن». It lasts on the device until turned off. Display only: the server still
 treats them as an admin (no limits, the ∞ counter may stay).
 
-Use the existing white, ink and blue app palette and type. A 232px rail stays physically left
-in Arabic and English, separated from the content by a hairline. Labels, descriptions, fields
-and quiet controls form rows, not a grid of decorative cards. Account/security are grouped
-above plan/usage/billing. Local settings search matches Arabic and English terms. Below 900px
-the rail becomes a labelled section picker; forms stack below 560px. Controls are at least
-44px high, inputs 16px, with visible keyboard focus and reduced-motion support.
+Use the existing white, ink and blue app palette and type on the app's pale grey page. Groups are white
+with a hairline edge and a 20px radius, their titles sit outside them, and a note goes under the group,
+never in it. No side rail, no search box, no grid of cards. In Arabic the whole page is mirrored.
+Controls are at least 44px high, inputs 16px, with visible keyboard focus and reduced-motion support.
 
-Profile drafts survive section changes, with a warning before leaving Settings. Security fields
-unmount on section changes. Existing auth, avatar storage, plan allowances and payment services
+Password fields are cleared when their window closes. Existing auth, avatar storage, plan allowances and payment services
 are reused. Data loads on demand by section, with explicit loading, empty, error and retry states.
 Unknown allowances are never shown as unlimited; extra packs are included in totals. Saved
 cards are distinguished from the payment method attached to a subscription. Invoices open
@@ -612,7 +615,7 @@ Page `#fff`; dark device screen `linear-gradient(162deg, #26252e, #121117)`.
 - Buttons: 2px ink border, blue fill, white text, `.rita-btn` / `.rita-btn-primary` /
   `.rita-btn-secondary`, small `.rita-btn-sm` (40px). Selects: `.rita-select` (48px). On the
   home page and the app pages the calm scale applies (see "App pages": 42px / 1.5px / 15px).
-- Small choice of two to four options (the live page's "Uzywa explains in"): `.rita-choice`, radio
+- Small choice of two to four options (a book's kind, a report's reason): `.rita-choice`, radio
   buttons in one row, 44px high, 8px radius, hairline border; the chosen one has a 2px
   `--pp-accent` border, `--pp-accent-soft` fill and `--pp-accent-text`. Arrow keys move the
   choice. Use it instead of a select when every option should stay visible.
@@ -1053,13 +1056,13 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   admin picks the country (English: the UK by default). Pictures are self-hosted SVGs in `public/flags`
   (MIT, `flag-icons`); a language without a country, or a picture that fails to load, shows its code in a
   small grey tile. Only flags in `FLAG_COUNTRIES` are ever requested.
-- **Settings and the first-time card** (`LanguagePicker`, `LanguageChooserCard`): the full list in Settings
-  (`/profile`, first card, `#learning-language`) and a card on `/learn` that does not block the page.
-- **List rows** are pressable, so 2px ink border, 16px radius, 56px minimum: the flag (32px), the
-  language's own name (18px bold: "Deutsch"), its name in the site's language and a check. Selected =
-  blue border, `--pp-accent-soft` fill and the check; no gradients, no icons in circles. The own-language
-  name is wrapped in `<bdi lang>` so it follows the row's direction in Arabic and still renders in its own
-  script. Rows are at most 36rem wide.
+- **Settings and the first-time card** (`LearningRow`, `LanguageChooserCard`): a row in Settings, Languages,
+  that opens the language window, and a card on `/learn` that does not block the page.
+- **The language window** (`LanguageWindow`) is the one way to pick a language, wherever it is asked: a
+  title, then one list. A row is a radio circle, a round 40px flag, the language's own name in bold and
+  its name in the site's language under it (`<bdi lang>`, so it keeps its own direction). It opens at the
+  chosen language; a tap fills the circle blue, saves and closes. Arrows, Enter and Escape work, and a
+  screen reader hears the name, its English name and whether it is chosen.
 - **After a change** a polite status line says "Now learning Deutsch. Your other languages stay
   saved." Errors say what failed in plain words and keep the previous language.
 - **`/learn`** shows "Learning Deutsch · Change" under the greeting (Change links to the Settings card).
@@ -1074,21 +1077,24 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   and an add form with a live flag preview. A language that has content is
   disabled, not deleted.
 
-- **Your language** (`LearnerLanguagePicker`, `LanguageSheet`, `LanguageHello`): what lessons are
-  explained in, any of the list in `lib/translate/languages.ts`. A card shows what choosing does: the
-  learner's first word and the same word in the language, large ("Hallo → नमस्ते", `language-facts.ts`),
-  its own name, and one button. It opens on the likely language: the one chosen, the device's, or for
-  a device kept in English the main one of the country its clock is set to (worked out on the device,
-  never sent). Whatever is looked at, the card says hello in it; once chosen it turns blue for a
-  moment and the sheet closes. Under the card: eight suggestions, then the parts of the world, two
-  cards to a row on phones and three above 640px (92dvh, 600px wide). The one search field on top
-  takes a language's name in its own writing, English or Arabic, or a country, and forgives a small
-  slip. A card is the language's own name with its English name under it, in its own direction, never
-  a flag. In Settings the same card stands above six chips and "Another language". The top bar's menu
-  has a "Your language" row that opens the sheet, and a learner who never chose is offered their
+- **Your language** (`YourLanguageRow`, `SpokenLanguageWindow`): what lessons are explained in, any of the
+  list in `lib/translate/languages.ts`, in the same window with a search field on top that takes a
+  language's name in its own writing, English or Arabic, or a country, and forgives a small slip.
+- **The language Uzywa answers in** is not a setting. What is written (lessons, books, the board) comes in
+  «Your language»; her own answers start in it and follow the language the learner speaks or writes
+  (`lib/explanation-language.ts`). The study wheel can switch the explanations while the learner stays on
+  the page, and asking her aloud works in any call. Two calls are held in the learner's own language until
+  they ask: one of a learner who does not speak Arabic (in English, as calls are), and a lesson of exercises.
+- **Order:** the device's own languages, then `BY_USE` in `language-facts.ts`, one list with no
+  headings: Arabic and English, then by speakers (Unicode CLDR 49), with the languages around our
+  learners raised and those official in no country lowered. Searching never reorders by anything else.
+- **Round flags** (`RoundFlag`, `public/flags/round`, from `flag-icons`) are decoration beside the name. A
+  language of many countries shows the device's own (Arabic in Jordan: Jordan's); one with no flag of
+  its own shows its first letter.
+- The top bar's menu has a "Your language" row that opens the window, and a learner who never chose is offered their
   device's language once, in one line above the path (`OwnLanguageHint`). A new account is asked once
-  on its first page (`FirstLanguage`, the same sheet with "Skip" in place of the ×). A small outlined
-  "Trial" stands on the card of every language whose translations have not passed
+  on its first page (`FirstLanguage`, the same window with "Skip" in place of the ×). One quiet line
+  under the list says how many languages are on trial: those whose translations have not passed
   `docs/translation-quality.md` (`isTrial`). A text on its way shows as a quiet bar, never in Arabic.
 
 ### Language map (what follows the learning language)
@@ -1108,7 +1114,7 @@ Kept per language, so switching shows the other language's own copy (nothing is 
 
 Shared by every language, on purpose: the to-do list, exams, study spaces, Lecture Lab (they belong
 to the learner's studies, not to a language), the streak and study days (one learner, one habit), and
-the explanation language (Arabic or English, the site's own language).
+the learner's own language («Your language»).
 
 The flashcards page says whose cards are on screen in one quiet line under the board's top
 (`LanguageScopeNote`: flag, "Your German cards · each language keeps its own"). Cards made before

@@ -189,25 +189,29 @@ try {
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     await page.goto(`${origin}/?page=settings&lang=en`);
-    const mine = page.getByRole("radiogroup", { name: "Your language" });
-    await mine.waitFor({ timeout: 15000 });
+    const list = page.getByRole("dialog");
+    const row = (name) => page.locator(".set-row").filter({ hasText: name });
+    await row("Your language").waitFor({ timeout: 15000 });
     await page.waitForTimeout(300);
     // Arabic is the default before any pick, and re-picking the ticked language saves nothing, so
     // English is picked first and then Arabic.
     for (const pick of ["en", "ar"]) {
-      await mine.locator(`[data-value=${pick}]`).click();
+      await row("Your language").click();
+      await list.locator(`[data-value=${pick}]`).click();
+      await list.waitFor({ state: "detached" });
       await page.waitForFunction(
         (want) => JSON.parse(localStorage.getItem("rita_learner_language") || "null") === want,
         pick,
       );
-      await page.waitForTimeout(300);
       // Every language but the learner's own is there to learn, French included.
-      const learn = page.getByRole("radiogroup", { name: "Learning language" });
+      await row("Learning").click();
       assert.deepEqual(
-        await learn.locator("bdi").allInnerTexts(),
+        await list.locator('[role="option"] bdi').allInnerTexts(),
         pick === "en" ? ["Deutsch", "Français"] : ["English", "Deutsch", "Français"],
         `${device}: the languages to learn for someone who speaks ${pick}`,
       );
+      await page.keyboard.press("Escape");
+      await list.waitFor({ state: "detached" });
       await shot(page, `${device}-settings-languages-${pick}`);
       assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
       assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");

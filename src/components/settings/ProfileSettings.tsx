@@ -1,248 +1,255 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Loader2 } from "lucide-react";
+import { useRef, useState, type FormEvent } from "react";
+import {
+  AtSign,
+  BadgeCheck,
+  Loader2,
+  Mail,
+  Phone,
+  Quote,
+  UserRound,
+  type LucideIcon,
+} from "lucide-react";
 import { useAuth, refreshAuthProfile } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { settingsText as t, type SettingsLang } from "@/lib/settings";
-import { SettingsNotice, SettingsRow } from "./SettingsControls";
+import { SettingsGroup, SettingsNotice, SettingsRow, SettingsWindow } from "./SettingsControls";
 
-type Draft = { name: string; username: string; phone: string; bio: string };
-export function ProfileSettings({
-  lang,
-  onDirtyChange,
-}: {
-  lang: SettingsLang;
-  onDirtyChange: (dirty: boolean) => void;
-}) {
+type Profile = { name: string; username: string; phone: string; bio: string };
+type Field = keyof Profile;
+
+/**
+ * Settings → Account: each detail is a row with what it is now, and a window with one field to
+ * change it. Saving keeps the whole profile row, as before; only the field in the window changes.
+ */
+export function ProfileSettings({ lang }: { lang: SettingsLang }) {
   const { user, profile, isRealAdmin, isGolden, isCommittee } = useAuth();
   const meta = user?.user_metadata ?? {};
-  const [draft, setDraft] = useState<Draft>(() => ({
+  // What was just saved shows at once; the account's own copy arrives a moment later.
+  const [saved, setSaved] = useState<Profile | null>(null);
+  const now: Profile = saved ?? {
     name: profile?.full_name || meta.full_name || meta.name || "",
     username: profile?.username || meta.username || user?.email?.split("@")[0] || "",
     phone: profile?.phone || meta.phone || "",
     bio: (profile as { bio?: string } | null)?.bio || "",
-  }));
-  const [baseline, setBaseline] = useState(draft);
-  const [profileReady, setProfileReady] = useState(!!profile);
-  const [saving, setSaving] = useState(false);
-  const [message, setMessage] = useState<{ kind: "error" | "success"; text: string } | null>(null);
-  const [fieldError, setFieldError] = useState<"username" | "phone" | null>(null);
+  };
+  const [field, setField] = useState<Field | null>(null);
+  const [draft, setDraft] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [done, setDone] = useState(false);
   const guard = useRef(false);
-  const dirty = JSON.stringify(draft) !== JSON.stringify(baseline);
-  useEffect(() => {
-    onDirtyChange(dirty);
-  }, [dirty, onDirtyChange]);
-  function update(key: keyof Draft, value: string) {
-    setDraft((current) => ({ ...current, [key]: value }));
-    setMessage(null);
-    setFieldError(null);
+  const from = useRef<HTMLElement | null>(null);
+
+  const FIELDS: Record<Field, { icon: LucideIcon; label: string; add: string; hint?: string }> = {
+    name: {
+      icon: UserRound,
+      label: t(lang, "Full name", "الاسم الكامل"),
+      add: t(lang, "Add your name", "حط اسمك"),
+    },
+    username: {
+      icon: AtSign,
+      label: t(lang, "Username", "اسم المستخدم"),
+      add: t(lang, "Choose a username", "اختار اسم مستخدم"),
+    },
+    phone: {
+      icon: Phone,
+      label: t(lang, "Phone number", "رقم الهاتف"),
+      add: t(lang, "Add a phone number", "حط رقم هاتف"),
+    },
+    bio: {
+      icon: Quote,
+      label: t(lang, "About you", "نبذة عنك"),
+      add: t(lang, "Add a few words about yourself", "احكي شوي عن حالك"),
+      hint: t(
+        lang,
+        "Shown beside your name on decks you share.",
+        "بتظهر جنب اسمك على البطاقات اللي بتشاركها.",
+      ),
+    },
+  };
+
+  function open(next: Field, row: HTMLElement) {
+    from.current = row;
+    setDraft(now[next]);
+    setError(null);
+    setDone(false);
+    setField(next);
   }
+
   async function save(event: FormEvent) {
     event.preventDefault();
-    if (!user || guard.current) return;
+    if (!user || !field || guard.current) return;
     guard.current = true;
-    setSaving(true);
-    setMessage(null);
-    setFieldError(null);
-    const next = {
-      ...draft,
-      name: draft.name.trim(),
-      username: draft.username.trim(),
-      phone: draft.phone.trim(),
-      bio: draft.bio.trim(),
-    };
+    setBusy(true);
+    setError(null);
+    const next: Profile = { ...now, [field]: draft.trim() };
     try {
-      for (const key of ["username", "phone"] as const) {
-        if (!next[key] || next[key] === (key === "username" ? profile?.username : profile?.phone))
-          continue;
-        const { data, error } = await supabase
+      if ((field === "username" || field === "phone") && next[field]) {
+        const { data, error: failed } = await supabase
           .from("profiles")
           .select("id")
-          .eq(key, next[key])
+          .eq(field, next[field])
           .neq("id", user.id)
           .maybeSingle();
-        if (error) throw new Error("save");
-        if (data) {
-          setFieldError(key);
-          throw new Error(key);
-        }
+        if (failed) throw new Error("save");
+        if (data) throw new Error(field);
       }
-      const { error } = await supabase.from("profiles").upsert(
+      const { error: failed } = await supabase.from("profiles").upsert(
         {
           id: user.id,
           email: user.email ?? "",
           full_name: next.name,
           username: next.username,
-          phone: next.phone || null,
-          bio: next.bio || null,
+          // Not sent while the account's own copy is unknown, so neither is emptied by mistake.
+          ...(profile || field === "phone" ? { phone: next.phone || null } : {}),
+          ...(profile || field === "bio" ? { bio: next.bio || null } : {}),
           updated_at: new Date().toISOString(),
         },
         { onConflict: "id" },
       );
-      if (error) {
-        if (error.code === "23505") {
-          const key = /phone/i.test(error.message) ? "phone" : "username";
-          setFieldError(key);
-          throw new Error(key);
-        }
+      if (failed) {
+        if (failed.code === "23505")
+          throw new Error(/phone/i.test(failed.message) ? "phone" : "username");
         throw new Error("save");
       }
-      setDraft(next);
-      setBaseline(next);
-      setProfileReady(true);
-      setMessage({
-        kind: "success",
-        text: t(lang, "Your profile has been saved.", "تم حفظ معلوماتك الشخصية."),
-      });
+      setSaved(next);
+      setDone(true);
+      setField(null);
       await refreshAuthProfile();
-    } catch (error) {
-      const code = error instanceof Error ? error.message : "save";
-      setMessage({
-        kind: "error",
-        text:
-          code === "username"
-            ? t(
+    } catch (problem) {
+      const code = problem instanceof Error ? problem.message : "save";
+      setError(
+        code === "username"
+          ? t(
+              lang,
+              "That username is already taken. Choose another.",
+              "اسم المستخدم مستخدم بالفعل. اختر اسمًا آخر.",
+            )
+          : code === "phone"
+            ? t(lang, "That phone number is already in use.", "رقم الهاتف مستخدم بالفعل.")
+            : t(
                 lang,
-                "That username is already taken. Choose another.",
-                "اسم المستخدم مستخدم بالفعل. اختر اسمًا آخر.",
-              )
-            : code === "phone"
-              ? t(lang, "That phone number is already in use.", "رقم الهاتف مستخدم بالفعل.")
-              : t(
-                  lang,
-                  "Your changes weren’t saved. Please try again.",
-                  "تعذّر حفظ التغييرات. جرّب مرة ثانية.",
-                ),
-      });
-      if (code === "username" || code === "phone")
-        document.getElementById(`settings-${code}`)?.focus();
+                "Your change wasn’t saved. Please try again.",
+                "ما انحفظ التغيير. جرّب مرة ثانية.",
+              ),
+      );
+      document.getElementById("settings-field")?.focus();
     } finally {
       guard.current = false;
-      setSaving(false);
+      setBusy(false);
     }
   }
+
+  const row = (key: Field) => (
+    <SettingsRow
+      icon={FIELDS[key].icon}
+      label={FIELDS[key].label}
+      value={
+        now[key] ? (
+          <bdi dir={key === "phone" ? "ltr" : "auto"}>{now[key]}</bdi>
+        ) : (
+          <span className="set-add">{FIELDS[key].add}</span>
+        )
+      }
+      popup
+      onClick={(from) => open(key, from)}
+    />
+  );
+  const shared = {
+    id: "settings-field",
+    className: "settings-input",
+    value: draft,
+    readOnly: busy,
+    "aria-label": field ? FIELDS[field].label : undefined,
+    "aria-invalid": !!error,
+    "aria-describedby": error ? "settings-field-error" : undefined,
+  };
   return (
     <>
-      <form onSubmit={save}>
-        <SettingsRow id="settings-name" label={t(lang, "Full name", "الاسم الكامل")}>
-          <input
-            id="settings-name"
-            className="settings-input"
-            autoComplete="name"
-            dir="auto"
-            readOnly={saving}
-            value={draft.name}
-            maxLength={150}
-            onChange={(event) => update("name", event.target.value)}
-          />
-        </SettingsRow>
-        <SettingsRow id="settings-username" label={t(lang, "Username", "اسم المستخدم")}>
-          <input
-            id="settings-username"
-            className="settings-input"
-            autoComplete="username"
-            readOnly={saving}
-            value={draft.username}
-            required
-            maxLength={80}
-            dir="auto"
-            aria-invalid={fieldError === "username"}
-            aria-describedby={fieldError === "username" ? "settings-username-error" : undefined}
-            onChange={(event) => update("username", event.target.value)}
-          />
-          {fieldError === "username" && message && (
-            <p id="settings-username-error" className="settings-inline-error" role="alert">
-              {message.text}
-            </p>
-          )}
-        </SettingsRow>
+      <SettingsGroup title={t(lang, "Profile", "الملف الشخصي")}>
+        {row("name")}
+        {row("username")}
+        {row("phone")}
+        {row("bio")}
         <SettingsRow
-          id="settings-email"
+          icon={Mail}
           label={t(lang, "Email address", "البريد الإلكتروني")}
-          hint={t(
-            lang,
-            "Used to sign in. This address is read-only here.",
-            "يُستخدم لتسجيل الدخول، ويظهر هنا للقراءة.",
-          )}
-        >
-          <input
-            id="settings-email"
-            className="settings-input settings-readonly"
-            type="email"
-            autoComplete="email"
-            readOnly
-            value={user?.email ?? profile?.email ?? ""}
-            dir="ltr"
-            aria-describedby="settings-email-hint"
-          />
-        </SettingsRow>
-        <SettingsRow id="settings-phone" label={t(lang, "Phone number", "رقم الهاتف")}>
-          <input
-            id="settings-phone"
-            type="tel"
-            autoComplete="tel"
-            readOnly={saving}
-            className="settings-input"
-            value={draft.phone}
-            maxLength={30}
-            dir="ltr"
-            aria-invalid={fieldError === "phone"}
-            aria-describedby={fieldError === "phone" ? "settings-phone-error" : undefined}
-            onChange={(event) => update("phone", event.target.value)}
-          />
-          {fieldError === "phone" && message && (
-            <p id="settings-phone-error" className="settings-inline-error" role="alert">
-              {message.text}
-            </p>
-          )}
-        </SettingsRow>
+          value={<bdi dir="ltr">{user?.email ?? profile?.email ?? ""}</bdi>}
+          end={<span className="set-row-note">{t(lang, "For signing in", "لتسجيل الدخول")}</span>}
+        />
         <SettingsRow
-          id="settings-bio"
-          label={t(lang, "About you", "نبذة عنك")}
-          hint={t(
-            lang,
-            "Shown beside your name on decks you share. Up to 240 characters.",
-            "تظهر بجانب اسمك على البطاقات التي تشاركها. حتى 240 حرفًا.",
-          )}
-        >
-          <textarea
-            id="settings-bio"
-            className="settings-input settings-textarea"
-            maxLength={240}
-            dir="auto"
-            readOnly={saving}
-            value={draft.bio}
-            aria-describedby="settings-bio-hint"
-            onChange={(event) => update("bio", event.target.value)}
-          />
-        </SettingsRow>
-        <SettingsRow label={t(lang, "Account role", "صفة الحساب")}>
-          <span className="settings-tag">
-            {isRealAdmin
+          icon={BadgeCheck}
+          label={t(lang, "Account role", "صفة الحساب")}
+          value={
+            isRealAdmin
               ? t(lang, "Administrator", "مسؤول")
               : isGolden
                 ? t(lang, "Golden member", "عضو ذهبي")
                 : isCommittee
                   ? t(lang, "Committee member", "عضو لجنة")
-                  : t(lang, "Student", "طالب")}
-          </span>
-        </SettingsRow>
-        {message && !fieldError && (
-          <SettingsNotice kind={message.kind}>{message.text}</SettingsNotice>
-        )}
-        <div className="settings-actions">
-          <span className="settings-hint">
-            {dirty ? t(lang, "You have unsaved changes.", "عندك تغييرات غير محفوظة.") : ""}
-          </span>
+                  : t(lang, "Student", "طالب")
+          }
+        />
+      </SettingsGroup>
+      {done && (
+        <SettingsNotice kind="success">
+          {t(lang, "Your profile has been saved.", "تم حفظ معلوماتك الشخصية.")}
+        </SettingsNotice>
+      )}
+      <SettingsWindow
+        open={field !== null}
+        from={from}
+        onClose={() => setField(null)}
+        title={field ? FIELDS[field].label : ""}
+        hint={field ? FIELDS[field].hint : undefined}
+        busy={busy}
+        keep={field !== null && draft !== now[field]}
+        lang={lang}
+      >
+        <form onSubmit={save}>
+          {field === "bio" ? (
+            <>
+              <textarea
+                {...shared}
+                className="settings-input settings-textarea"
+                maxLength={240}
+                dir="auto"
+                onChange={(event) => setDraft(event.target.value)}
+              />
+              <p className="settings-hint settings-count" dir="ltr" aria-hidden="true">
+                {draft.length} / 240
+              </p>
+            </>
+          ) : (
+            <input
+              {...shared}
+              type={field === "phone" ? "tel" : "text"}
+              autoComplete={field === "phone" ? "tel" : field === "username" ? "username" : "name"}
+              autoCapitalize={field === "username" ? "none" : undefined}
+              dir={field === "phone" ? "ltr" : "auto"}
+              maxLength={field === "phone" ? 30 : field === "username" ? 80 : 150}
+              required={field === "username"}
+              onChange={(event) => {
+                setDraft(event.target.value);
+                setError(null);
+              }}
+            />
+          )}
+          {error && (
+            <p id="settings-field-error" className="settings-inline-error" role="alert">
+              {error}
+            </p>
+          )}
           <button
             type="submit"
-            className="settings-button settings-button-primary"
-            disabled={saving || (!dirty && profileReady)}
+            className="settings-button settings-button-primary settings-window-save"
+            disabled={busy || (field !== null && draft.trim() === now[field] && !!profile)}
           >
-            {saving && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
-            {saving ? t(lang, "Saving…", "جاري الحفظ…") : t(lang, "Save changes", "حفظ التغييرات")}
+            {busy && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
+            {busy ? t(lang, "Saving…", "جاري الحفظ…") : t(lang, "Save", "احفظ")}
           </button>
-        </div>
-      </form>
+        </form>
+      </SettingsWindow>
     </>
   );
 }

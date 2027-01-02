@@ -3,7 +3,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { languageAttributes } from "@/lib/translate/answer-language";
 import { useDeviceLanguages, useLearnerChoice } from "./useLearnerChoice";
 import { languageAsked, rememberLanguageAsked } from "./language-hint-seen";
-import "./language-sheet.css";
+import "./language-window.css";
 
 /**
  * One line above the path, for a learner who never chose their language and whose device is not in
