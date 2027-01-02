@@ -251,8 +251,13 @@ function findings(page) {
   });
 }
 
-const shot = (page, name, options = {}) =>
-  page.screenshot({ path: resolve(out, `${engine}-${name}.png`), ...options });
+/** A screenshot; with PRINT_PREVIEW=1 it is also printed into the log (no artifact download). */
+async function shot(page, name, options = {}) {
+  await page.screenshot({ path: resolve(out, `${engine}-${name}.png`), ...options });
+  if (!process.env.PRINT_PREVIEW) return;
+  const jpg = await page.screenshot({ type: "jpeg", quality: 82, ...options });
+  console.log(`PREVIEW ${engine}-${name} ${jpg.toString("base64")}`);
+}
 
 const problems = [];
 const expect = (name, list) => list.forEach((text) => problems.push(`${name}: ${text}`));

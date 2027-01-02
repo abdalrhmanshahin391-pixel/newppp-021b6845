@@ -499,10 +499,9 @@
     padding-block: 18px 40px;
   }
   .edith-premium .lh-h1.lh-h1 {
-    display: flex;
-    align-items: center;
     min-height: 44px;
     max-width: calc(100% - 470px);
+    padding-top: 5px;
     font-size: 30px !important;
   }
   .lh-uzywa {
