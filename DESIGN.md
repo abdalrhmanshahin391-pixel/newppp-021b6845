@@ -984,27 +984,29 @@ through the existing header dismissal behavior.
 
 ## Learning home (`/learn`)
 
-Redrawn Jan 2027 (owner: in the spirit of the AquaQBank dashboard, not a copy; easier to use; Emith
-small). **Every place on one screen**, no sections to switch between. Files: `LearnHome.tsx` (data),
-`LearnHomeView.tsx` (look), `learn-home.css` (scope `.lh`, comes with the page), `src/lib/learn-home.ts`
-(next lesson, part of day, nearest exam; tested).
+Redrawn Jan 2027 (owner: in the spirit of the AquaQBank dashboard, not a copy, easier to use; then,
+on seeing a drawing of Emith in each place: «I want it to be serious here»). **Every place on one
+screen**, no sections to switch between, no cards and no drawings or icons on the places. Files:
+`LearnHome.tsx` (data), `LearnHomeView.tsx` (look), `learn-home.css` (scope `.lh`, comes with the page),
+`src/lib/learn-home.ts` (next lesson, levels, part of day, nearest exam; tested).
 
 - **From 1024px, a white side bar** the full height of the screen: the logo, Start learning (black pill),
-  Games, Library, Blog, Pricing; then a line with Emith sitting on it (garden in the morning, reading in
-  the afternoon and evening, asleep at night), the tour, Settings and Log out (guests: Sign in). The
-  site's own top bar floats beside the greeting with its tools only (streak, credits, inbox, language,
-  account). Below 1024px the normal top bar stays and there is no side bar.
+  Games, Library, Blog, Pricing; then a line, the tour, Settings and Log out (guests: Sign in). The
+  page's **only small Emith** sits on that line (garden in the morning, reading in the afternoon and
+  evening, asleep at night). The site's own top bar floats beside the greeting with its tools only
+  (streak, credits, inbox, language, account). Below 1024px the normal top bar stays, without a side bar.
 - **The greeting is one line** («Good afternoon, Sara.»; guests: «Talk, learn and practise.»).
-- **Two cards to start with:** the dark "Free talk with Uzywa" (the live cube in Emith's speech bubble,
-  the blue button) and the white Lessons card (the next lesson by name, a bar, the level, one button).
-- **Seven small picture cards under them:** My study space (Flashcards, Shadowing, Lecture Lab, To-do,
-  Exams) and Together (Shared cards, Classrooms). Under a name stands what waits there, in blue («23
-  due», «3 for today», «Anatomy, in 4 days»), otherwise what the place is for. Only real numbers, never
-  invented. Five and two in one row from 1024px, five over two from 740px, thin rows on a phone.
-- **Emith's drawings** (`public/media/learn`, about 2 KB each): one per place, always small, pixel art
-  drawn for this page, `image-rendering: pixelated`. They stand still; decorative, so no alt text.
-- **Sizes follow the height of the screen** (`--lh-card`, `--lh-pic`), so an iPad on its side shows the
-  whole page without scrolling. Nothing that can be pressed is under 44px.
+- **One photograph, for free talk:** a library at night with hanging lamps, half the page wide and as
+  tall as the list beside it. Its words and the page's only blue button stand on the dark floor of the
+  picture, under a gradient, never on the lamps (`public/media/learn/library-*.webp`, 27 and 51 KB).
+- **Beside it, a page of contents:** Lessons (the next lesson by name, a black button, the path's levels
+  on one line with the learner's own under a blue stretch, and how many lessons are done), then seven
+  rows between hairlines under "My study space" and "Together". A row is a name and, at its end, what
+  waits there in blue («23 due», «3 for today», «Anatomy in 4 days»), otherwise what the place is for in
+  grey. Only real numbers, never invented.
+- **Sizes follow the height of the screen:** the rows share the photograph's height (44 to 68px each), so
+  an iPad on its side shows the whole page without scrolling. Side by side from 740px, one under the
+  other on a phone.
 - Retired tools (`RETIRED_TOOLS` in `site-tools.ts`) stay off the page; their addresses still work. Old
   `#study`, `#plan` or `#german` links simply open the page.
 - **Emith's tip card** moves to the corner away from the side bar here.
