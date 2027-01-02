@@ -1142,7 +1142,8 @@ One main action per panel, hierarchy by weight instead of by frame:
   Ink borders (1.5px on the calm scale) are for things you press: buttons, mode tabs, subject rows, menus. The page board itself has no frame
   (`StudyLayout framed={false}`); other study pages keep the framed board.
 - **`/study` itself (Nov 2026, the home page's look, `flashcards-page.css`):** «[cube] Flashcards», a light
-  headline «Your flashcards.» (Google Sans Flex 450) and a muted lead; one toolbar under it: a «Study | Edit»
+  headline «Your flashcards.» (Google Sans Flex 450) with «Shadowing» in grey beside it, the way to the same
+  cards out loud (Jan 2027; it opens there what is ticked here), and a muted lead; one toolbar under it: a «Study | Edit»
   switch (black pill for the open one) and the actions as hairline pills (Remove in red); then the list and one
   session card (white, 24px corners, soft shadow): «N cards ready», From and Flagged, an «All cards | Flagged»
   switch, and one black «Study · N cards» button (56px), with the ticked sub-subjects as pills under it. On the
@@ -1249,6 +1250,47 @@ A speaking game on `/games` (`src/components/repeat`, matching and sentences in 
   with Arabic meanings), the German voice and `de-DE` listening; the matcher reads "geht's" as
   "geht es", ä as ae (ö, ü, ß too), German numbers and das/dass. Nothing is fetched before the
   account's language is known.
+
+## Shadowing (`/shadowing`)
+
+The owner asked (Jan 2027) for an arrangement of Uzywa's own: simple, calm, the subjects one under
+another in little room, and close to the flashcards page so that nobody gets lost. Code:
+`src/components/shadowing`. (A first version, one large page on a stage with the subjects as cards
+with line drawings, was turned down by the owner: too much at once, too much room for each subject,
+and ugly microphone and headphones icons.)
+
+- **The flashcards page's twin.** White, the same widths, the same search field, the same subjects in
+  the same order, and a card beside them. On top stand both names in one size, «Flashcards» and
+  «Shadowing»: black is where you are, grey leads to the other, and it opens at the subject that is
+  ready here or ticked there (`?subject=…&sub=…` both ways). `/study` shows the same pair.
+- **A subject is one slim row** (50px): its name, how many cards, and a line under it. **The line is
+  its progress:** it is inked as far as its cards are said right, and amber is what comes back. It
+  takes no room of its own, since a row has a line anyway. A tap makes the subject ready, and shows its
+  sub-subjects (46px rows) when it has several. Made for forty subjects: about ten are in sight on an
+  iPad. The search comes with more than seven rows.
+- **The ready card** (`ReadyCard`) has the name, where it stands, its sessions as numbers (outlined in
+  ink when finished, «Review 3» in amber before them), a black «Speak» and an outlined «Listen». Beside
+  the list from 980px; under that it stands at the foot of the screen, always in reach. On arriving it
+  holds what was used last. Nothing is kept until something is started.
+- **Words, not icons.** No microphone, headphones, turtle or bubbles: the owner finds them ugly, and a
+  word is clearer. The only marks are our own (`Glyphs.tsx`): a solid play and pause, and the five
+  strokes of the learner's voice, which move while it is heard.
+- **In a sheet** (`SideSheet`, from the side, from the bottom on a phone): picking several subjects,
+  only the hard, due or new cards, and picks from before; and a session's sentences with their ticks,
+  dates, «I finished it» and «Speak all 30».
+- **A session and the player are in the dark** (`.sh-play`, #0c0c10) and fill the screen with the
+  sentence alone: a ×, the lights and the count above, five places at the bottom, the same in both:
+  Slow, Again, the big round button, Next, Meaning; Options, Back, the big button, Next, Time to say
+  it. What is happening stands right over the big button, which turns blue while it listens. A word is
+  grey, then lit white as it is said; amber went wrong; green is only the moment a card is right. In the
+  player the line being said is large and always at the same height, and the others move past it.
+- **The end** is out of the dark again: how many were right as the biggest thing on the page, and the
+  session's sentences inked one after another (55 ms apart), those that come back first.
+- Emith's tip never comes on this page (`BUSY_PAGE` in `EmithTipsGate`): it covered the buttons.
+- Target-language text is always left to right; a meaning takes its own direction (`dir="auto"`).
+- `scripts/check-shadowing.mjs` walks all of it at phone, iPad (both ways) and laptop sizes; its
+  `look-…` jobs take the pictures with real sentences on a board of forty subjects
+  (`scripts/shadowing-look.mjs`), and `twins-…` goes from one page to the other and back.
 
 ## Wordcraft (`/wordcraft`)
 
@@ -3062,7 +3104,7 @@ feels full when it opens.
   board, a longer password, signing out on shared computers, flashcards a little every day,
   speaking out loud, the library's levels, games, lessons, exam schedule, groups, shared decks,
   Emith requests, the tour, mistakes). «Next tip» shows another at once. It waits on the cookie
-  banner's quiet pages, while «Cookie settings» has the banner open, and while an admin's corner
+  banner's quiet pages and on `/shadowing`, while «Cookie settings» has the banner open, and while an admin's corner
   announcement is on screen. It comes in 1.2s after the page opens.
 - **Look**: the books page's black (#0c0c10) with `SplashField`'s white marks ringing out twice from
   Emith's round blue portal (64px, 52px on phones; her whole head, glasses a little below the middle, placed per pose), then

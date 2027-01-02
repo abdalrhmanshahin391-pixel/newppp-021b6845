@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { BookOpen, Check, ChevronDown, Flag, Loader2, Plus, Search, Trash2 } from "lucide-react";
 
 /**
@@ -58,6 +58,7 @@ export function PickerBoard({
   onSelectAll,
   onClearGroup,
   framed = true,
+  reveal,
 }: {
   accent: string;
   groups: PickerGroup[];
@@ -85,9 +86,18 @@ export function PickerBoard({
   onClearGroup?: (group: PickerGroup) => void;
   /** Draw the outer ink frame. Off when the page already sits on a board. */
   framed?: boolean;
+  /** A subject to open and bring into sight, by its id. */
+  reveal?: string;
 }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState<string | null>(null);
+  const shown = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (reveal === undefined) return;
+    setOpen(reveal);
+    const id = requestAnimationFrame(() => shown.current?.scrollIntoView({ block: "nearest" }));
+    return () => cancelAnimationFrame(id);
+  }, [reveal]);
 
   const q = query.trim().toLowerCase();
   const list = useMemo(() => {
@@ -102,7 +112,9 @@ export function PickerBoard({
   }, [groups, q]);
 
   return (
-    <div className={framed ? "rounded-[24px] border-[1.5px] border-[#121117] bg-card p-3 sm:p-5" : ""}>
+    <div
+      className={framed ? "rounded-[24px] border-[1.5px] border-[#121117] bg-card p-3 sm:p-5" : ""}
+    >
       <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 pb-3">
         <div
           data-pk="search"
@@ -146,6 +158,7 @@ export function PickerBoard({
             return (
               <section
                 key={g.id}
+                ref={reveal === g.id ? shown : undefined}
                 className="overflow-hidden rounded-2xl border-[1.5px] border-[#121117] bg-card"
               >
                 <header

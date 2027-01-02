@@ -12,6 +12,7 @@ on:
       - "src/components/study/flashcards-page.css"
       - "public/voice-engine/**"
       - "scripts/check-shadowing.mjs"
+      - "scripts/shadowing-look.mjs"
       - ".github/workflows/shadowing-check.yml"
   workflow_dispatch:
 permissions:

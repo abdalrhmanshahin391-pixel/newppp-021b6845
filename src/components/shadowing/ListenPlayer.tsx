@@ -1,5 +1,13 @@
-import { useCallback, useEffect, useRef, useState } from "react";
-import { Pause, Play, Repeat, Shuffle, SkipBack, SkipForward, X } from "lucide-react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
+import { X } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { shuffled, type Marks } from "@/lib/shadowing/progress";
 import { isTicked } from "@/lib/shadowing/sets";
@@ -7,15 +15,16 @@ import { playQuiet, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText } from "@/lib/voice/free-voice";
 import { watchDownload } from "@/lib/voice/maker";
 import { CardWords, plainText } from "./CardText";
+import { PauseMark, PlayMark } from "./Glyphs";
 import { bringing, noVoice, useStage } from "./ShadowSession";
-import { TickMark } from "./ShadowSets";
+import { TickMark } from "./Pages";
 
 export type QueueItem = ShadowItem & {
   /** The subject and sub-subject it comes from. */
   from: string;
 };
 
-const PACES = [1, 1.25, 0.75];
+const PACES = [0.75, 1, 1.25];
 const TIMES = [1, 2, 3];
 const BETWEEN_MS = 700;
 /** A card that nothing can say stays this long, and after so many in a row the player stops. */
@@ -23,8 +32,12 @@ const READ_MS = 2600;
 const SILENT_CARDS = 3;
 /** How many cards ahead get their voice ready. */
 const AHEAD = 4;
-/** The height of one line of the list; it is drawn only where it is looked at, so 2,000 are fine. */
-const ROW = 64;
+/** The height of a line that is not being said; only what is in sight is drawn, so 2,000 are fine. */
+const ROW = 76;
+/** Where the line being said stands: this far down the screen, always. */
+const EYE = 0.3;
+/** After the learner moved the lines by hand, they are left alone for this long. */
+const HANDS_OFF_MS = 3500;
 const PLACE = "uzywa-listen-place";
 const HOW = "uzywa-listen-how";
 
@@ -268,128 +281,20 @@ export function ListenPlayer({
     };
   }, [playing]);
 
-  const following = <T,>(list: T[], one: T) => list[(list.indexOf(one) + 1) % list.length];
+  const [options, setOptions] = useState(false);
 
   return (
-    <div className="sh sh-play" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
+    <div
+      className="sh sh-play"
+      role="region"
+      aria-label={scope}
+      dir={lang === "ar" ? "rtl" : "ltr"}
+      lang={lang}
+    >
       <header className="sh-top">
         <button type="button" onClick={onQuit} aria-label={t("Stop listening", "وقّف الاستماع")}>
           <X aria-hidden="true" />
         </button>
-        <span>
-          <bdi>{scope}</bdi>
-        </span>
-        <span className="sh-top-end" aria-hidden="true" />
-      </header>
-
-      <div className="sh-listen">
-        <div className="sh-card">
-          <p className="sh-label" role="status" data-tone={mute ? "warn" : undefined}>
-            {mute ? t("Tap ▶ to hear it", "اضغط ▶ عشان تسمع") : <bdi>{item.from}</bdi>}
-          </p>
-          <div className="sh-body" key={at}>
-            <p
-              className="sh-line"
-              dir="ltr"
-              lang={item.lang}
-              aria-label={plainText(item.text)}
-              data-long={item.text.length > 48 || undefined}
-            >
-              <CardWords text={item.text} look={(n) => (n < lit ? "on" : "")} />
-            </p>
-            {item.meaning && <p className="sh-meaning">{item.meaning}</p>}
-            {silent && <p className="sh-aside">{noVoice(item.lang, t)}</p>}
-            {waiting && !silent && download !== null && download < 1 && (
-              <p className="sh-aside">{bringing(download, t)}</p>
-            )}
-          </div>
-        </div>
-        <Queue
-          queue={queue}
-          at={at}
-          marks={marks}
-          label={t("All the cards", "كل الكروت")}
-          tick={t("I know it", "بعرفه")}
-          onPick={go}
-          onTick={onTick}
-        />
-      </div>
-
-      <footer className="sh-dock">
-        <div
-          className="sh-controls"
-          dir="ltr"
-          role="group"
-          aria-label={t("Player controls", "تحكم المشغّل")}
-        >
-          <button
-            type="button"
-            className="sh-toggle"
-            aria-pressed={mixed}
-            onClick={shuffle}
-            aria-label={t("Shuffle", "خلط")}
-          >
-            <Shuffle aria-hidden="true" />
-          </button>
-          <button
-            type="button"
-            onClick={() => go(at - 1)}
-            aria-label={t("Card before", "الكرت اللي قبله")}
-          >
-            <SkipBack aria-hidden="true" />
-          </button>
-          <button
-            type="button"
-            className="is-main"
-            onClick={() => (playing ? stop() : go(at))}
-            aria-label={playing ? t("Pause", "إيقاف") : t("Play", "تشغيل")}
-          >
-            {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
-          </button>
-          <button
-            type="button"
-            onClick={() => go(at + 1)}
-            aria-label={t("Next card", "الكرت اللي بعده")}
-          >
-            <SkipForward aria-hidden="true" />
-          </button>
-          <button
-            type="button"
-            className="sh-toggle"
-            aria-pressed={how.loop}
-            onClick={() => change({ loop: !how.loop })}
-            aria-label={t("Start over at the end", "عيد من الأول لما تخلص")}
-          >
-            <Repeat aria-hidden="true" />
-          </button>
-        </div>
-        <div className="sh-how">
-          <button
-            type="button"
-            className="sh-pill"
-            onClick={() => change({ pace: following(PACES, how.pace) }, true)}
-            aria-label={t(`Speed ${how.pace}`, `السرعة ${how.pace}`)}
-          >
-            <span dir="ltr">{how.pace}×</span>
-          </button>
-          <button
-            type="button"
-            className="sh-pill"
-            onClick={() => change({ times: following(TIMES, how.times) })}
-          >
-            {how.times === 1
-              ? t("Each once", "كل كرت مرة")
-              : t(`Each ${how.times} times`, how.times === 2 ? "كل كرت مرتين" : "كل كرت 3 مرات")}
-          </button>
-          <button
-            type="button"
-            className="sh-pill"
-            aria-pressed={how.say}
-            onClick={() => change({ say: !how.say })}
-          >
-            {t("Time to say it", "وقت تقولها")}
-          </button>
-        </div>
         <span
           className="sh-track"
           role="progressbar"
@@ -401,81 +306,286 @@ export function ListenPlayer({
           <span style={{ transform: `scaleX(${(at + 1) / queue.length})` }} />
         </span>
         <p className="sh-count" dir="ltr">
-          {at + 1} / {queue.length}
+          {at + 1}/{queue.length}
         </p>
+      </header>
+
+      <Queue
+        queue={queue}
+        at={at}
+        lit={lit}
+        marks={marks}
+        label={t("All the cards", "كل الكروت")}
+        tick={t("I know it", "بعرفه")}
+        onPick={go}
+        onTick={onTick}
+        aside={
+          silent
+            ? noVoice(item.lang, t)
+            : waiting && download !== null && download < 1
+              ? bringing(download, t)
+              : null
+        }
+      />
+
+      <footer className="sh-dock">
+        {options && (
+          <>
+            <button
+              type="button"
+              className="sh-away"
+              tabIndex={-1}
+              aria-hidden="true"
+              onClick={() => setOptions(false)}
+            />
+            <div className="sh-how" role="group" aria-label={t("How to listen", "كيف تسمع")}>
+              <Choose
+                name={t("Speed", "السرعة")}
+                options={PACES.map((pace) => [pace, <bdi dir="ltr">{pace}×</bdi>])}
+                value={how.pace}
+                onChoose={(pace) => change({ pace }, true)}
+              />
+              <Choose
+                name={t("Say each card", "كل كرت")}
+                options={TIMES.map((times) => [
+                  times,
+                  times === 1
+                    ? t("Once", "مرة")
+                    : times === 2
+                      ? t("Twice", "مرتين")
+                      : t("3 times", "3 مرات"),
+                ])}
+                value={how.times}
+                onChoose={(times) => change({ times })}
+              />
+              <Switch name={t("Shuffle", "خلط الكروت")} on={mixed} onTurn={shuffle} />
+              <Switch
+                name={t("Start over at the end", "عيد من الأول لما تخلص")}
+                on={how.loop}
+                onTurn={() => change({ loop: !how.loop })}
+              />
+            </div>
+          </>
+        )}
+        <p className="sh-label" role="status" data-tone={mute ? "warn" : undefined}>
+          {mute ? t("Tap ▶ to hear it", "اضغط ▶ عشان تسمع") : ""}
+        </p>
+        <div
+          className="sh-controls"
+          dir="ltr"
+          role="group"
+          aria-label={t("Player controls", "تحكم المشغّل")}
+        >
+          <button
+            type="button"
+            className="sh-options"
+            aria-expanded={options}
+            onClick={() => setOptions(!options)}
+          >
+            <span>{t("Options", "خيارات")}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => go(at - 1)}
+            aria-label={t("Card before", "الكرت اللي قبله")}
+          >
+            <span>{t("Back", "اللي قبله")}</span>
+          </button>
+          <button
+            type="button"
+            className="is-main"
+            onClick={() => (playing ? stop() : go(at))}
+            aria-label={playing ? t("Pause", "إيقاف") : t("Play", "تشغيل")}
+          >
+            {playing ? <PauseMark /> : <PlayMark />}
+          </button>
+          <button
+            type="button"
+            onClick={() => go(at + 1)}
+            aria-label={t("Next card", "الكرت اللي بعده")}
+          >
+            <span>{t("Next", "اللي بعده")}</span>
+          </button>
+          <button
+            type="button"
+            className="sh-toggle"
+            aria-pressed={how.say}
+            onClick={() => change({ say: !how.say })}
+          >
+            <span>{t("Time to say it", "وقت تقولها")}</span>
+          </button>
+        </div>
       </footer>
     </div>
   );
 }
 
+/** One of a few, side by side. */
+function Choose({
+  name,
+  options,
+  value,
+  onChoose,
+}: {
+  name: string;
+  options: [number, ReactNode][];
+  value: number;
+  onChoose: (value: number) => void;
+}) {
+  return (
+    <div>
+      <span>{name}</span>
+      <span className="sh-kinds" role="group" aria-label={name}>
+        {options.map(([one, label]) => (
+          <button
+            key={one}
+            type="button"
+            aria-pressed={one === value}
+            onClick={() => onChoose(one)}
+          >
+            {label}
+          </button>
+        ))}
+      </span>
+    </div>
+  );
+}
+function Switch({ name, on, onTurn }: { name: string; on: boolean; onTurn: () => void }) {
+  return (
+    <button type="button" role="switch" aria-checked={on} onClick={onTurn}>
+      <span>{name}</span>
+      <i aria-hidden="true" />
+    </button>
+  );
+}
+
+/**
+ * The cards as lines one under the other: the one being said is big and always at the same height,
+ * and the lines move past it. A tap on any line goes to it.
+ */
 function Queue({
   queue,
   at,
+  lit,
   marks,
   label,
   tick,
+  aside,
   onPick,
   onTick,
 }: {
   queue: QueueItem[];
   at: number;
+  /** How many words of the card have been said. */
+  lit: number;
   marks: Marks;
   label: string;
   tick: string;
+  /** Why the card is not heard yet, or cannot be. */
+  aside: string | null;
   onPick: (at: number) => void;
   onTick: (item: ShadowItem, on: boolean) => void;
 }) {
   const box = useRef<HTMLDivElement>(null);
+  const now = useRef<HTMLLIElement>(null);
   const [view, setView] = useState({ top: 0, height: 700 });
+  /** The line being said is as tall as its words need. */
+  const [tall, setTall] = useState(ROW * 2);
+  const touched = useRef(0);
   useEffect(() => {
     const node = box.current;
     if (!node) return;
     const look = () => setView({ top: node.scrollTop, height: node.clientHeight });
+    const byHand = () => void (touched.current = performance.now());
     look();
     const size = new ResizeObserver(look);
     size.observe(node);
     node.addEventListener("scroll", look, { passive: true });
+    node.addEventListener("wheel", byHand, { passive: true });
+    node.addEventListener("touchmove", byHand, { passive: true });
     return () => {
       size.disconnect();
       node.removeEventListener("scroll", look);
+      node.removeEventListener("wheel", byHand);
+      node.removeEventListener("touchmove", byHand);
     };
   }, []);
-  // The card being said stays in sight.
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const line = now.current;
+    if (!line) return;
+    const measure = () => setTall(Math.max(ROW, line.offsetHeight));
+    measure();
+    const size = new ResizeObserver(measure);
+    size.observe(line);
+    return () => size.disconnect();
+  }, [at, queue]);
+  // The line being said comes to its place, unless the learner is looking around. When the one
+  // before it gets small again, the rest stays where it was: nothing jumps and no line lies on another.
+  const before = useRef(-1);
+  const was = useRef(tall);
+  was.current = tall;
+  useLayoutEffect(() => {
     const node = box.current;
-    if (!node) return;
+    const last = before.current;
+    before.current = at;
+    if (!node || performance.now() - touched.current < HANDS_OFF_MS) return;
     const top = at * ROW;
-    if (top < node.scrollTop || top + ROW * 2 > node.scrollTop + node.clientHeight)
-      node.scrollTo({ top: Math.max(0, top - ROW) });
-  }, [at]);
+    const near = last >= 0 && Math.abs(top - node.scrollTop) < ROW * 4;
+    if (near && at === last + 1) node.scrollTop -= was.current - ROW;
+    node.scrollTo({ top, behavior: near ? "smooth" : "auto" });
+  }, [at, view.height]);
 
-  const first = Math.max(0, Math.floor(view.top / ROW) - 4);
-  const last = Math.min(queue.length, Math.ceil((view.top + view.height) / ROW) + 4);
+  const pad = Math.round(view.height * EYE);
+  const first = Math.max(0, Math.floor((view.top - pad) / ROW) - 3);
+  const last = Math.min(queue.length, Math.ceil((view.top + view.height - pad) / ROW) + 3);
   return (
-    <div className="sh-queue" ref={box} role="group" aria-label={label}>
-      <ol style={{ height: queue.length * ROW }}>
+    <div
+      className="sh-queue"
+      ref={box}
+      role="group"
+      aria-label={label}
+      style={{ "--row": `${ROW}px` } as CSSProperties}
+    >
+      <ol style={{ height: pad + (queue.length - 1) * ROW + Math.max(tall, view.height - pad) }}>
         {queue.slice(first, last).map((item, i) => {
           const n = first + i;
+          const on = n === at;
+          const ticked = isTicked(marks[item.key]);
           return (
             <li
               key={n}
+              ref={on ? now : undefined}
               dir="ltr"
-              data-now={n === at || undefined}
-              style={{ transform: `translateY(${n * ROW}px)`, height: ROW }}
+              data-now={on || undefined}
+              data-light={ticked ? "lit" : undefined}
+              style={{ transform: `translateY(${pad + n * ROW + (n > at ? tall - ROW : 0)}px)` }}
             >
-              <button type="button" aria-current={n === at || undefined} onClick={() => onPick(n)}>
-                <small>{n + 1}</small>
-                <span>
+              <button type="button" aria-current={on || undefined} onClick={() => onPick(n)}>
+                {on ? (
+                  <span
+                    className="sh-line"
+                    lang={item.lang}
+                    aria-label={plainText(item.text)}
+                    data-long={item.text.length > 48 || undefined}
+                  >
+                    <CardWords text={item.text} look={(word) => (word < lit ? "on" : "")} />
+                  </span>
+                ) : (
                   <b lang={item.lang}>{plainText(item.text)}</b>
-                  {item.meaning && <bdi>{item.meaning}</bdi>}
-                </span>
+                )}
+                {on && item.meaning && <bdi>{item.meaning}</bdi>}
+                {on && aside && (
+                  <span className="sh-aside" dir="auto">
+                    {aside}
+                  </span>
+                )}
               </button>
               <button
                 type="button"
                 role="checkbox"
-                aria-checked={isTicked(marks[item.key])}
+                aria-checked={ticked}
                 aria-label={`${tick}: ${plainText(item.text)}`}
-                onClick={() => onTick(item, !isTicked(marks[item.key]))}
+                onClick={() => onTick(item, !ticked)}
               >
                 <TickMark />
               </button>
