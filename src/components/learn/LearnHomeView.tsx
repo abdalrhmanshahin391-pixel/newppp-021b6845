@@ -23,16 +23,25 @@ import "./learn-home.css";
 type Lang = "en" | "ar";
 export type Bi = { en: string; ar: string };
 
-/** Emith's small pixel scenes, one for each place (drawn for this page; 128 × 156 pixels, kept at 4×). */
-function Scene({ name, className = "lh-scene" }: { name: string; className?: string }) {
+/** The height of a scene's drawing, in its own pixels; each is 128 wide and kept at four times its size. */
+const TALL: Record<string, number> = {
+  talk: 138,
+  steps: 154,
+  garden: 132,
+  reading: 118,
+  night: 144,
+};
+
+/** One of Emith's small pixel scenes, drawn for this page: one for each place. */
+function Scene({ name }: { name: string }) {
   return (
     <img
       src={`/media/learn/${name}.webp`}
       alt=""
       aria-hidden="true"
-      className={className}
+      className="lh-scene"
       width={128}
-      height={156}
+      height={TALL[name] ?? 130}
       decoding="async"
       draggable={false}
     />
@@ -134,20 +143,16 @@ const HELLO: Record<DayPart, Bi> = {
 type Exam = { title: string; days: number };
 type Lesson = { done: number; total: number; title: string | null; level: string | null };
 
-/** One small line under a place: what waits there, or what it is for when nothing does. */
-type Line = { text: string; live: boolean };
-
-function examLine(exam: Exam, lang: Lang): string {
-  const { title, days } = exam;
+/** When an exam is, in words. */
+function examDay(days: number, lang: Lang): string {
   if (lang === "ar") {
-    if (days === 0) return `${title} اليوم`;
-    if (days === 1) return `${title} بكرا`;
-    return days === 2
-      ? `${title} بعد يومين`
-      : `${title} بعد ${days} ${days <= 10 ? "أيام" : "يوم"}`;
+    if (days === 0) return "اليوم";
+    if (days === 1) return "بكرا";
+    if (days === 2) return "بعد يومين";
+    return `بعد ${days} ${days <= 10 ? "أيام" : "يوم"}`;
   }
-  if (days === 0) return `${title} today`;
-  return days === 1 ? `${title} tomorrow` : `${title} in ${days} days`;
+  if (days === 0) return "today";
+  return days === 1 ? "tomorrow" : `in ${days} days`;
 }
 
 /** The seven places around the two Uzywa cards: their names and lines are short, to be read at a glance. */
@@ -164,20 +169,20 @@ const PLACES: { key: string; group: "study" | "together"; scene: string; name: B
     group: "study",
     scene: "shadow",
     name: { en: "Shadowing", ar: "شادوينق" },
-    line: { en: "Say them out loud", ar: "احكيها بصوتك" },
+    line: { en: "Say it out loud", ar: "احكيها بصوتك" },
   },
   {
     key: "lecture-lab",
     group: "study",
     scene: "lab",
-    name: { en: "Lecture Lab", ar: "مختبر المحاضرات" },
-    line: { en: "A lecture into questions", ar: "محاضرتك بتصير أسئلة" },
+    name: { en: "Lecture Lab", ar: "المحاضرات" },
+    line: { en: "Lectures into questions", ar: "محاضرتك بتصير أسئلة" },
   },
   {
     key: "todo",
     group: "study",
     scene: "todo",
-    name: { en: "To-do list", ar: "قائمة المهام" },
+    name: { en: "To-do list", ar: "المهام" },
     line: { en: "Plan your day", ar: "رتّب يومك" },
   },
   {
@@ -191,8 +196,8 @@ const PLACES: { key: string; group: "study" | "together"; scene: string; name: B
     key: "shared-decks",
     group: "together",
     scene: "share",
-    name: { en: "Shared cards", ar: "بطاقات مشتركة" },
-    line: { en: "Give some, take some", ar: "انشر وخذ من غيرك" },
+    name: { en: "Shared cards", ar: "كروت مشتركة" },
+    line: { en: "Swap with others", ar: "انشر وخذ من غيرك" },
   },
   {
     key: "spaces",
@@ -219,18 +224,21 @@ export type LearnPageProps = {
 export function LearnPage(props: LearnPageProps) {
   const { lang, member, name, part, due, tasks, exam, lesson, notice } = props;
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
-  const live: Record<string, string | null> = {
+  // What waits in a place, when something does; otherwise its line says what the place is for.
+  const live: Record<string, ReactNode> = {
     flashcards: due > 0 ? t(`${due} due`, `${due} مستحقة`) : null,
     todo: tasks > 0 ? t(`${tasks} for today`, `${tasks} لليوم`) : null,
-    exams: exam ? examLine(exam, lang) : null,
+    exams: exam ? (
+      <>
+        <bdi className="lh-exam">{exam.title}</bdi> <span>{examDay(exam.days, lang)}</span>
+      </>
+    ) : null,
   };
   const row = (group: "study" | "together") => (
     <ul className="lh-row" data-group={group}>
       {PLACES.filter((place) => place.group === group).map((place) => {
         const tool = TOOLS.find((one) => one.key === place.key)!;
-        const line: Line = live[place.key]
-          ? { text: live[place.key]!, live: true }
-          : { text: place.line[lang], live: false };
+        const waiting = live[place.key];
         return (
           <li key={place.key}>
             <Link
@@ -245,8 +253,8 @@ export function LearnPage(props: LearnPageProps) {
               </span>
               <span className="lh-words">
                 <span className="lh-name">{place.name[lang]}</span>
-                <span className="lh-line" data-live={line.live || undefined} dir="auto">
-                  {line.text}
+                <span className="lh-line" data-live={waiting ? "" : undefined}>
+                  {waiting || place.line[lang]}
                 </span>
               </span>
             </Link>
@@ -360,11 +368,13 @@ function LessonCard({ lang, lesson }: { lang: Lang; lesson: Lesson | null }) {
               <i style={{ inlineSize: `${(100 * lesson.done) / lesson.total}%` }} />
             </span>
             <span>
-              {lesson.level ? <b>{lesson.level}</b> : null}
-              {t(
-                `${lesson.done} of ${lesson.total} done`,
-                `${lesson.done} من ${lesson.total} منجزة`,
-              )}
+              {lesson.level ? <b dir="ltr">{lesson.level}</b> : null}
+              <bdi>
+                {t(
+                  `${lesson.done} of ${lesson.total} done`,
+                  `${lesson.done} من ${lesson.total} منجزة`,
+                )}
+              </bdi>
             </span>
           </span>
         ) : null}

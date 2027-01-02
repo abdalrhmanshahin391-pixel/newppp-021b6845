@@ -215,6 +215,17 @@ function findings(page) {
       if (seen(el) && el.getBoundingClientRect().height < 44)
         bad.push("too small to touch: " + el.textContent);
     }
+    // A name may take two lines, but is never broken inside a word.
+    for (const el of document.querySelectorAll(".lh-name, .lh-title")) {
+      const text = el.firstChild;
+      for (const word of text.data.matchAll(/\S+/g)) {
+        const range = document.createRange();
+        range.setStart(text, word.index);
+        range.setEnd(text, word.index + word[0].length);
+        const tops = new Set([...range.getClientRects()].map((r) => Math.round(r.top)));
+        if (seen(el) && tops.size > 1) bad.push("broken inside a word: " + el.textContent);
+      }
+    }
     for (const el of document.querySelectorAll(".lh-name, .lh-title, .lh-btn, .lh-nav > *")) {
       if (
         seen(el) &&
@@ -309,7 +320,7 @@ try {
     ]) {
       const { page, errors, done } = await open(`lang=${lang}&who=admin&stress=1`, width, 800);
       expect(`${lang} stress ${width}`, [...(await findings(page)), ...errors]);
-      if ([320, 744, 1024, 1194].includes(width))
+      if ([320, 744, 1024].includes(width))
         await shot(page, `${lang}-stress-${width}`, { fullPage: true });
       await done();
     }
@@ -322,7 +333,7 @@ try {
     for (const [row, text] of [
       ["flashcards", "23 due"],
       ["todo", "3 for today"],
-      ["exams", "Anatomy in 4 days"],
+      ["exams", "Anatomy\nin 4 days"],
     ])
       assert.equal(await page.locator(`[data-learn-row="${row}"] .lh-line`).innerText(), text);
     await page.getByRole("button", { name: "Account menu" }).click();
