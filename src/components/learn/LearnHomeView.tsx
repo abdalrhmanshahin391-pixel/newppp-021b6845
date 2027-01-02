@@ -22,11 +22,21 @@ type Lesson = {
 /** Flashcards due now, tasks waiting for today, the nearest exam. */
 type Waiting = { due: number; tasks: number; exam: Exam | null };
 
-const toolOf = (key: string) => TOOLS.find((one) => one.key === key)!;
+/** The places that are pages of their own, not study tools (those are in site-tools.ts). */
+const PAGES: Record<string, string> = {
+  "rita-conversations": "/rita-conversations",
+  "rita-lessons": "/rita-lessons",
+  games: "/games",
+};
+/** Where a place is, and the line that says what it is for. */
+function placeOf(key: string) {
+  const tool = TOOLS.find((one) => one.key === key);
+  return { to: PAGES[key] ?? tool!.to, params: tool?.params as never, line: tool?.line };
+}
 
 /* ---- The menu: every place to learn ---------------------------------------------------------------- */
 
-const PLACES: { key: string; to?: string; name: Bi }[][] = [
+const PLACES: { key: string; name: Bi }[][] = [
   [
     { key: "rita-conversations", name: { en: "Free talk", ar: "محادثة حرة" } },
     { key: "rita-lessons", name: { en: "Lessons", ar: "الدروس" } },
@@ -37,7 +47,7 @@ const PLACES: { key: string; to?: string; name: Bi }[][] = [
     { key: "lecture-lab", name: { en: "Lecture Lab", ar: "المحاضرات" } },
     { key: "todo", name: { en: "To-do list", ar: "المهام" } },
     { key: "exams", name: { en: "Exams", ar: "الامتحانات" } },
-    { key: "games", to: "/games", name: { en: "Games", ar: "الألعاب" } },
+    { key: "games", name: { en: "Games", ar: "الألعاب" } },
   ],
   [
     { key: "shared-decks", name: { en: "Shared cards", ar: "كروت مشتركة" } },
@@ -71,16 +81,11 @@ export function LearnMenu({ lang, due, tasks, exam }: { lang: Lang } & Waiting) 
       {PLACES.map((group) => (
         <ul key={group[0].key}>
           {group.map((place) => {
-            const tool = place.to ? null : toolOf(place.key);
+            const { to, params, line } = placeOf(place.key);
             const waiting = live[place.key];
             return (
               <li key={place.key}>
-                <Link
-                  to={place.to ?? tool!.to}
-                  params={tool?.params as never}
-                  data-learn-row={place.key}
-                  title={tool?.line[lang]}
-                >
+                <Link to={to} params={params} data-learn-row={place.key} title={line?.[lang]}>
                   <span className="lh-name">{place.name[lang]}</span>
                   {waiting ? (
                     <span className="lh-count" aria-label={waiting[1]}>
@@ -214,14 +219,14 @@ function Words({
   tool: string;
   size?: "long" | "longer";
 }) {
-  const { to, params } = toolOf(tool);
+  const { to, params } = placeOf(tool);
   return (
     <div className="lh-words">
       <h2 className="lh-title" data-size={size} dir="auto">
         {title}
       </h2>
       <p className="lh-foot">
-        <Link to={to} params={params as never} className="lh-go">
+        <Link to={to} params={params} className="lh-go">
           {go}
           <ArrowRight size={19} strokeWidth={2.2} aria-hidden="true" className="lh-turn" />
         </Link>

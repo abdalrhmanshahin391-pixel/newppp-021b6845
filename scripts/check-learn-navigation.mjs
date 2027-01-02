@@ -193,7 +193,10 @@ async function open(query, width, height, hour = "14:20") {
   page.on("pageerror", (error) => errors.push(error.message));
   await page.clock.setFixedTime(new Date(`2027-01-02T${hour}:00+03:00`));
   await page.goto(`${origin}/learn?${query}`);
-  await page.locator('[data-learn-row="spaces"]').waitFor();
+  await page
+    .locator('[data-learn-row="spaces"]')
+    .waitFor({ timeout: 15000 })
+    .catch(() => assert.fail("the page did not come up: " + errors.join("; ")));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((img) => img.decode().catch(() => {})));
