@@ -1,0 +1,33 @@
+name: Learn look (temporary)
+on:
+  push:
+    branches: ["claude/start-learning-redesign-7f9t7g"]
+permissions:
+  contents: read
+concurrency:
+  group: learn-look
+  cancel-in-progress: true
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bunx tsc --noEmit
+        continue-on-error: true
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-learn-navigation.mjs
+        continue-on-error: true
+      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-learn-navigation.mjs
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: look
+          path: output/learn-preview/*.png

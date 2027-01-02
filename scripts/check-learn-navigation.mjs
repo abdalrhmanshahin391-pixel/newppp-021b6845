@@ -1,169 +1,159 @@
-// Isolated checks of the actual learning UI. No live site, login or backend.
-// PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs node scripts/check-learn-navigation.mjs
-// --baseline compares the immutable pre-change implementation.
+// The real learning home (/learn: LearnHome with the site's real top bar) on a plain page. The
+// account, plan, lessons, cards and exams are fixtures: no account or database is contacted.
+// Checks: every place is there once and opens its own page; on an iPad on its side all of them are on
+// the first screen; the side bar and the top bar share the site's links without losing one; nothing
+// overlaps or runs off the page from 320 to 1440 wide, in Arabic and English, with very long words.
+//
+// PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs node scripts/check-learn-navigation.mjs [--serve]
+import assert from "node:assert/strict";
 import { build } from "esbuild";
-import { readFile, mkdir, writeFile } from "node:fs/promises";
+import { compile } from "@tailwindcss/node";
+import { readFile, readdir, mkdir } from "node:fs/promises";
 import { resolve, relative, extname } from "node:path";
 import { createServer } from "node:http";
-import { execFileSync } from "node:child_process";
-import assert from "node:assert/strict";
 
-const root = process.cwd(),
-  out = resolve(root, "output/learn-preview");
+const root = process.cwd();
+const out = resolve(root, "output/learn-preview");
 await mkdir(out, { recursive: true });
-const baseline = process.argv.includes("--baseline");
-const revision = "f786d6207915a698392b92565b5e1c52fdde99b0";
-const original = (path) =>
-  execFileSync(
-    "git",
-    ["-c", "safe.directory=" + root.replaceAll("\\", "/"), "show", revision + ":" + path],
-    { cwd: root, encoding: "utf8" },
-  );
-let panel = 'import { LearnSections } from "./src/components/learn/LearnHomeView";';
-if (baseline) {
-  const old = original("src/components/learn/LearnHome.tsx");
-  panel = old
-    .slice(0, old.indexOf("/** /learn:"))
-    .split("\n")
-    .filter(
-      (l) =>
-        !/import.*(useTranslation|SiteHeader|useLessonPath|useAuth|useLearningLanguage|LanguageChooserCard|showsGermanLab|useStudyOverview|lessonsDone)/.test(
-          l,
-        ),
-    )
-    .join("\n");
-  panel += `
-export function LearnSections({lang,showGerman,chips}){
- const sections=buildSections(chips);
- const rail=useMemo(()=>showGerman?RAIL:RAIL.filter(x=>x.id!=="german"),[showGerman]);
- const ids=useMemo(()=>rail.map(x=>x.id),[rail]);const [active,choose]=useSection(ids);
- return <div className="uz-learn-grid"><SideList lang={lang} rail={rail} active={active} onChoose={choose}/><div className="min-w-0">{sections.filter(x=>x.id===active).map(section=><Section key={section.id} section={section} lang={lang}/>)}</div></div>;
-}`;
-}
-const entry =
-  `
-import React,{useState as usePreviewState} from "react";
-import {createRoot} from "react-dom/client";
-import {createBrowserHistory,createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from "@tanstack/react-router";
-import {UzyraWordmark} from "./src/components/brand/UzyraWordmark";
-` +
-  panel +
-  `
-const q=new URLSearchParams(location.search),lang=q.get("lang")==="ar"?"ar":"en";
-function Shell(){
- const chips=q.has("stress")?{flashcards:{en:"1000 due "+"W".repeat(70),ar:"١٠٠٠ مستحقة "+"كلمةطويلة".repeat(12)},lessons:{en:"1000 of 1000 done",ar:"١٠٠٠ من ١٠٠٠ منجزة"}}:{flashcards:null,lessons:null};
- return <div className="edith-premium uz-learn"><header className="qa-header"><UzyraWordmark size={24}/><span>{lang==="ar"?"ابدأ التعلّم":"Start learning"}</span></header><main className="uz-learn-main"><LearnSections lang={lang} showGerman={true} chips={chips}/></main></div>;
-}
-const rootRoute=createRootRoute({component:()=> <Outlet/>});
-const pageRoute=createRoute({getParentRoute:()=>rootRoute,path:"/learn",component:Shell});
-const fallback=createRoute({getParentRoute:()=>rootRoute,path:"$",component:()=>null});
-const router=createRouter({routeTree:rootRoute.addChildren([pageRoute,fallback]),history:createBrowserHistory(),scrollRestoration:true});
-createRoot(document.getElementById("app")).render(<RouterProvider router={router}/>);
+
+const STUBS = {
+  "@/hooks/useAuth": `const member={user:{id:'u1',email:'sara@example.com'},profile:{username:'sara',full_name:window.__name},loading:false};const guest={user:null,profile:null,loading:window.__who==='loading'};const extra={isAdmin:window.__who==='admin',isRealAdmin:window.__who==='admin',viewAsLearner:false,isGolden:false};export const useAuth=()=>({...(['guest','loading'].includes(window.__who)?guest:member),...extra});export const setViewAsLearner=()=>{};`,
+  "@/integrations/supabase/lazy": `export const getSupabase=async()=>({auth:{signOut:async()=>{window.__loggedOut=true}}});export const getLegacySupabase=async()=>({});`,
+  "@/lib/auth-dialog": `export const openWelcome=(to)=>{window.__welcome=to||true};`,
+  "@/hooks/useEmithAdminTest": `export const useEmithAdminTest=()=>({show:window.__who==='admin',on:true,pending:false,toggle:()=>{}});`,
+  "@/hooks/usePlan": `export const usePlan=()=>({data:{plan:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},usage:{},grants:{},offer_name:null,offer_expires_at:null},planName:'Uzywa',isAdmin:window.__who==='admin'});`,
+  "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({seconds:1260,isError:false,isLoading:false,data:{resetsAt:'2027-01-03T00:00:00+03:00',limitSeconds:1800,boughtSeconds:0,boughtUsable:false,unlimited:false,period:'2027-01-02'}});`,
+  "@/hooks/useDailyStreak": `export const useDailyStreak=()=>({data:{today:'2027-01-02',days:['2027-01-01','2027-01-02'],current:window.__stress?1284:7,best:7,activeToday:true,celebrate:null,tracked:true},isPending:false,isError:false,refetch:()=>{}});`,
+  "@/hooks/useGroqRequests": `export const useGroqRequests=()=>({isError:false,isLoading:false,data:window.__who==='admin'?{unlimited:false,plan:'admin',used:0.1,usedMilli:100,limit:500,left:499.9,bought:0,period:'test-1',resetsAt:null,test:{answers:1,costUsd:0.01,last:null}}:{unlimited:false,plan:'uzywa',used:238,limit:750,left:512,bought:0,period:'2027-01',resetsAt:'2027-02-01T00:00:00+03:00'}});`,
+  "@/hooks/useUsageOffers": `export const useEmithTopUp=()=>({canBuy:false,pack:null,href:null});export const useCallTimeTopUp=()=>({canBuy:false,pack:null,href:null});export const useStartingPrice=()=>'$17';`,
+  "@/hooks/useLearningLanguage": `export const VOICE_SESSION_ERROR='voice-session';const languages=[{code:'de',name_native:'Deutsch',name_ar:'الألمانية'},{code:'en',name_native:'English',name_ar:'الإنجليزية'}];export const useLearningLanguage=()=>({code:'de',language:languages[0],languages,ready:true,pending:null,error:null,setLanguage:async()=>true});`,
+  "@/hooks/useLearnerLanguage": `export const useLearnerLanguage=()=>({code:window.__lang});`,
+  "@/components/language/useUiLanguage": `export const useUiLanguage=()=>window.__lang==='ar'?'ar':'en';`,
+  "@/components/language/LanguageRows": `export const LanguageChooserCard=()=>null;`,
+  "@/components/language/FirstLanguage": `export const FirstLanguage=()=>null;`,
+  "@/components/language/AutoLearningLanguage": `export const useAutoLanguageFailed=()=>false;`,
+  "@/lib/language-scope": `export const useActiveLanguage=()=>'de';export const langKey=(k)=>k;`,
+  "@/components/learn/useLessonPath": `const LONG='Die Steigerung der Adjektive und der Vergleich mit Donaudampfschifffahrtsgesellschaften';const lesson=(id,state,title,in_progress=false)=>({id:String(id),state,title,title_ar:title,in_progress,level:id<40?'A1':'A2'});const path=[...Array(12)].map((_,i)=>lesson(i,'done','x')).concat([lesson(12,'current',window.__stress?LONG:window.__lang==='ar'?'المفعول به مع الأكل والشرب':'Ordering food and drinks',true)],[...Array(383)].map((_,i)=>lesson(13+i,'locked','y')));const fresh=path.map((l,i)=>({...l,state:i?'locked':'current',in_progress:false,title:i?l.title:window.__lang==='ar'?'التحية والتعارف':'Hello and goodbye'}));export const useLessonPath=(on)=>on&&window.__who!=='empty'?{status:'ready',lessons:window.__who==='new'?fresh:path}:{status:'idle',lessons:null};`,
+  "@/lib/use-review": `export const useStudyOverview=()=>({data:['guest','loading','new','empty'].includes(window.__who)?undefined:{due:window.__stress?100000:23}});`,
+  "@tanstack/react-query": `const exams=[{id:'1',title:window.__stress?'Donaudampfschifffahrtselektrizitätenhauptbetriebswerk Pathologie':window.__lang==='ar'?'التشريح':'Anatomy',starts_at:'2027-01-06T09:00:00+03:00'}];export const useQuery=({queryKey})=>({data:queryKey[0]==='study-exams'&&!['guest','loading','new','empty'].includes(window.__who)?exams:undefined});export const useQueryClient=()=>({});export const useMutation=()=>({});`,
+  "react-i18next": `export const useTranslation=()=>({t:(k)=>({'nav.settings':'Settings','cms.header.logout':'Log out','cms.header.roleAdmin':'Admin','cms.header.roleUser':'Member'}[k]||k),i18n:{language:window.__lang||'en'}});`,
+  "@tanstack/react-router": `import {createElement} from 'react';export const Link=({to,search,params,activeOptions,onClick,children,...r})=>createElement('a',{href:typeof to==='string'?to:'/',onClick:(e)=>{e.preventDefault();window.__went=to;onClick&&onClick(e)},...r},children);export const useNavigate=()=>({to})=>{window.__went=to};export const useRouter=()=>({history:{push:()=>{}}});export const useRouterState=({select})=>select({location:{pathname:'/learn'}});`,
+  "@/components/StartLearningLink": `import {createElement} from 'react';export const StartLearningLink=({children,onOpen,...r})=>createElement('a',{href:'/learn','aria-current':'page',onClick:(e)=>{e.preventDefault();onOpen&&onOpen()},...r},children);`,
+  "@/hooks/useSiteNews": `export const useSiteNews=()=>({items:[],unread:0,loading:false,error:null,retry:()=>{},markRead:()=>{}});export const invalidateSiteNews=()=>{};`,
+};
+
+const entry = `
+import React from 'react';import {createRoot} from 'react-dom/client';
+import {LearnHome} from './src/components/learn/LearnHome';
+createRoot(document.getElementById('app')).render(<LearnHome/>);
 `;
 const result = await build({
   stdin: { contents: entry, loader: "tsx", resolveDir: root },
   bundle: true,
+  write: false,
   format: "iife",
   platform: "browser",
-  write: false,
-  alias: { "@": resolve(root, "src") },
-  loader: { ".webp": "file", ".jpg": "file" },
   outdir: resolve(out, "bundle"),
+  alias: { "@": resolve(root, "src") },
+  loader: {
+    ".webp": "file",
+    ".jpg": "file",
+    ".png": "file",
+    ".svg": "file",
+    ".mp4": "file",
+    ".woff2": "file",
+  },
   assetNames: "assets/[name]-[hash]",
   publicPath: "/",
   define: { "process.env.NODE_ENV": '"production"' },
-  plugins: baseline
-    ? [
-        {
-          name: "original-image",
-          setup(b) {
-            b.onLoad({ filter: /[\\/]learn[\\/]ImageSlot\.tsx$/ }, () => ({
-              contents: original("src/components/learn/ImageSlot.tsx"),
-              loader: "tsx",
-              resolveDir: resolve(root, "src/components/learn"),
-            }));
-          },
-        },
-      ]
-    : [],
+  plugins: [
+    {
+      name: "fixtures",
+      setup(b) {
+        const names = Object.keys(STUBS).map((n) => n.replace(/[/@.-]/g, "\\$&"));
+        b.onResolve({ filter: new RegExp(`^(${names.join("|")})$`) }, (args) => ({
+          path: args.path,
+          namespace: "fixture",
+        }));
+        b.onLoad({ filter: /.*/, namespace: "fixture" }, (args) => ({
+          contents: STUBS[args.path],
+          loader: "tsx",
+          resolveDir: root,
+        }));
+      },
+    },
+  ],
 });
-const oldCss = baseline ? original("src/styles.css") : "";
-const source = (
-  baseline ? oldCss : await readFile(resolve(root, "src/styles.css"), "utf8")
-).replaceAll("\r\n", "\n");
-const from = source.indexOf(
-  "/* ===========================================================================\n   The learning home",
-);
-const to = source.indexOf(
-  baseline
-    ? "/* ===========================================================================\n   Welcome, sign in"
-    : "/* Closing signature.",
-  from,
-);
-assert.ok(from >= 0 && to > from);
-let css = source.slice(from, to);
-if (baseline)
-  css += oldCss.slice(
-    oldCss.indexOf("@keyframes rh-pop"),
-    oldCss.indexOf("@media (hover: hover)", oldCss.indexOf("@keyframes rh-pop")),
-  );
-let fonts = "";
-for (const [family, file, weight] of [
-  ["Figtree", "figtree-latin-400-normal.woff2", 400],
-  ["Figtree", "figtree-latin-600-normal.woff2", 600],
-  ["Figtree", "figtree-latin-700-normal.woff2", 700],
-  ["Inter Tight", "inter-tight-latin-700-normal.woff2", 700],
-  ["Uzyra Footer Arabic", "noto-sans-arabic-arabic-400-normal.woff2", 400],
-  ["Uzyra Footer Arabic", "noto-sans-arabic-arabic-700-normal.woff2", 700],
+const bundledCss = result.outputFiles.find((f) => f.path.endsWith(".css"))?.text ?? "";
+const source = await readFile(resolve(root, "src/styles.css"), "utf8");
+const compiler = await compile(source, { base: root, onDependency: () => {} });
+const tokens = new Set(entry.match(/[\w!:/.[\]#%(),+-]+/g));
+for (const directory of [
+  "src/components/header",
+  "src/components/home/procreate",
+  "src/components/language",
+  "src/components/learn",
+  "src/components/brand",
+  "src/components",
 ]) {
-  const bytes = await readFile(resolve(root, "public/fonts/guides", file));
-  fonts +=
-    '@font-face{font-family:"' +
-    family +
-    '";src:url(data:font/woff2;base64,' +
-    bytes.toString("base64") +
-    ");font-weight:" +
-    weight +
-    ";font-display:swap}";
-}
-const reset = `
-*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}button{font:inherit}h2,p{margin:0}
-.edith-premium{--pp-ink:#121117;--pp-muted:#6a697c;--pp-grey:#f4f4f8;--pp-accent:#2b6df0;--pp-accent-soft:#e7eefd;--pp-ease:cubic-bezier(.22,1,.36,1);--font-grotesk:"Figtree","Uzyra Footer Arabic",sans-serif;--pp-display:"Inter Tight","Uzyra Footer Arabic",sans-serif}
-.edith-premium h2{font-family:var(--pp-display);font-weight:700;letter-spacing:-.035em;text-wrap:balance}
-.rita-btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding-inline:24px;border:2px solid;border-radius:8px;font-family:Figtree,sans-serif;font-size:18px;font-weight:600;line-height:24px}
-.min-w-0{min-width:0}.qa-header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#121117;color:#f2f2f5;font:600 15px Figtree,"Uzyra Footer Arabic",sans-serif;position:sticky;top:0;z-index:2}
-.qa-header [role=img]{display:inline-flex;align-items:center;gap:.4em}.qa-header svg{width:1.3em;height:1.3em}.qa-footer{height:300px;padding:30px;background:#f4f4f8}
-body[data-capture] .qa-footer{display:none}
-[dir=rtl] .rtl\\:rotate-180{transform:rotate(180deg)}
-`;
-const server = createServer((req, res) => {
-  const url = new URL(req.url, "http://localhost");
-  if (url.pathname === "/client.js") {
-    res.setHeader("Content-Type", "text/javascript");
-    res.end(result.outputFiles.find((f) => f.path.endsWith(".js")).text);
-    return;
+  for (const name of await readdir(resolve(root, directory))) {
+    if (!name.endsWith(".tsx")) continue;
+    const text = await readFile(resolve(root, directory, name), "utf8");
+    for (const token of text.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
   }
+}
+const css =
+  compiler.build([...tokens]).replaceAll("./assets/fonts/", "/fonts-src/") +
+  bundledCss +
+  `body{margin:0;background:#fff}`;
+
+const TYPES = {
+  ".webp": "image/webp",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".woff2": "font/woff2",
+};
+const server = createServer(async (req, res) => {
+  const url = new URL(req.url, "http://localhost");
+  const send = (type, body) => {
+    res.setHeader("Content-Type", type);
+    res.end(body);
+  };
+  if (url.pathname === "/client.css") return send("text/css", css);
+  if (url.pathname === "/client.js")
+    return send("text/javascript", result.outputFiles.find((f) => f.path.endsWith(".js")).text);
   const asset = result.outputFiles.find(
     (f) => "/" + relative(resolve(out, "bundle"), f.path).replaceAll("\\", "/") === url.pathname,
   );
-  if (asset) {
-    res.setHeader("Content-Type", extname(asset.path) === ".webp" ? "image/webp" : "image/jpeg");
-    res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
-    res.end(asset.contents);
-    return;
+  if (asset) return send(TYPES[extname(asset.path)] ?? "application/octet-stream", asset.contents);
+  // The site's public pictures and its fonts are files, not part of the bundle.
+  const file = url.pathname.startsWith("/fonts-src/")
+    ? "src/assets/fonts/" + url.pathname.slice(11)
+    : /^\/(media|flags)\//.test(url.pathname)
+      ? "public" + url.pathname
+      : null;
+  if (file && !file.includes("..")) {
+    try {
+      return send(TYPES[extname(file)] ?? "image/jpeg", await readFile(resolve(root, file)));
+    } catch {
+      res.statusCode = 404;
+      return res.end();
+    }
   }
   const ar = url.searchParams.get("lang") === "ar";
-  res.setHeader("Content-Type", "text/html; charset=utf-8");
-  res.end(
-    '<!doctype html><html lang="' +
-      (ar ? "ar" : "en") +
-      '" dir="' +
-      (ar ? "rtl" : "ltr") +
-      '"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>' +
-      reset +
-      css +
-      fonts +
-      '</style><body><div id="app"></div><script src="/client.js"></script></body></html>',
+  const who = url.searchParams.get("who") ?? "member";
+  const stress = url.searchParams.has("stress");
+  const name = stress ? "Maximiliane-Theodora Ahmad" : ar ? "سارة أحمد" : "Sara Ahmad";
+  const tasks = ["guest", "loading", "new", "empty"].includes(who)
+    ? []
+    : ["2027-01-02", "2027-01-01", "2027-01-02", "2027-01-09"].map((due, i) => ({
+        id: "t" + i,
+        title: "Task " + i,
+        due,
+      }));
+  send(
+    "text/html; charset=utf-8",
+    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__who=${JSON.stringify(who)};window.__stress=${stress};window.__name=${JSON.stringify(name)};localStorage.setItem("rita_todo_tasks",${JSON.stringify(JSON.stringify(tasks))});</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -172,240 +162,215 @@ if (process.argv.includes("--serve")) {
   console.log("Learning preview: " + origin + "/learn");
   await new Promise(() => {});
 }
-const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright"),
-  engine = process.env.BROWSER || "chromium";
-const browser = await pw[engine].launch({ headless: true }),
-  findings = [];
-const prefix = (baseline ? "before" : "after") + "-" + engine,
-  paneSelector = baseline ? ".uz-pane" : ".uz-panel:not([hidden])";
-async function ready(p) {
-  await p.locator(".uz-rail a").first().waitFor();
-  await p.evaluate(() => document.fonts.ready);
-}
-async function capture(p, name) {
-  // Capture the page from the top; element screenshots would scroll the main area
-  // beneath the sticky header in WebKit. Exclude only the test fixture's controls.
-  await p.evaluate(() => {
-    document.body.dataset.capture = "true";
-    scrollTo(0, 0);
+
+const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright");
+const engine = process.env.BROWSER || "chromium";
+const browser = await pw[engine].launch({ headless: true });
+
+const PLACES = {
+  "rita-conversations": "/rita-conversations",
+  "rita-lessons": "/rita-lessons",
+  flashcards: "/study",
+  shadowing: "/shadowing",
+  "lecture-lab": "/study/lectures",
+  todo: "/study/todo",
+  exams: "/study/exams",
+  "shared-decks": "/share",
+  spaces: "/spaces",
+};
+
+/** A page at a known hour (or another one), on a screen as sharp as an iPad's. */
+async function open(query, width, height, hour = "14:20") {
+  const context = await browser.newContext({
+    viewport: { width, height },
+    deviceScaleFactor: 2,
+    timezoneId: "Asia/Amman",
   });
-  await p.screenshot({ path: resolve(out, name), fullPage: true });
-  await p.evaluate(() => {
-    delete document.body.dataset.capture;
+  const page = await context.newPage();
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.clock.setFixedTime(new Date(`2027-01-02T${hour}:00+03:00`));
+  await page.goto(`${origin}/learn?${query}`);
+  await page.locator('[data-learn-row="spaces"]').waitFor();
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.images].map((img) => img.decode().catch(() => {})));
   });
+  return { page, errors, done: () => context.close() };
 }
-async function select(p, id) {
-  await p.locator('.uz-rail a[href="#' + id + '"]').click();
-  await p.waitForFunction(
-    (id) =>
-      document.querySelector('.uz-rail a[aria-current="page"]')?.getAttribute("href") === "#" + id,
-    id,
-  );
-}
-async function checks(p) {
-  return p.evaluate((selector) => {
-    const pane = document.querySelector(selector),
-      animations = pane.getAnimations({ subtree: true });
-    const finite = animations.filter((a) => a.effect.getTiming().iterations !== Infinity);
-    return {
-      overflow: document.documentElement.scrollWidth > innerWidth,
-      infinite: animations.filter((a) => a.effect.getTiming().iterations === Infinity).length,
-      maxEntrance: Math.max(
-        0,
-        ...finite.map(
-          (a) => Number(a.effect.getTiming().duration) + Number(a.effect.getTiming().delay),
-        ),
-      ),
-      gradients: [...pane.querySelectorAll(".uz-tile,.uz-stage,.uz-lessons")].some(
-        (x) => getComputedStyle(x).backgroundImage !== "none",
-      ),
+
+/** What is wrong with the page as it stands: each finding in words. */
+function findings(page) {
+  return page.evaluate(() => {
+    const bad = [];
+    const seen = (el) => {
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== "hidden";
     };
-  }, paneSelector);
-}
-try {
-  for (const width of [390, 768, 1180, 1280])
-    for (const lang of ["en", "ar"]) {
-      const p = await browser.newPage({ viewport: { width, height: 900 } }),
-        errors = [];
-      p.on("pageerror", (e) => errors.push(e.message));
-      await p.goto(origin + "/learn?lang=" + lang);
-      await ready(p);
-      await capture(p, prefix + "-" + lang + "-" + width + "-rita.png");
-      await select(p, "study");
-      await p.locator('[data-learn-row="lecture-lab"] svg').first().waitFor();
-      const state = await checks(p);
-      await capture(p, prefix + "-" + lang + "-" + width + "-study.png");
-      assert.equal(state.overflow, false, "overflow " + lang + " " + width);
-      if (!baseline) {
-        assert.equal(
-          await p
-            .locator(".uz-rail a")
-            .evaluateAll((links) => links.every((a) => a.getBoundingClientRect().height >= 44)),
-          true,
-        );
-        assert.equal(
-          await p
-            .locator(".uz-rail a[aria-controls]")
-            .evaluateAll((links) =>
-              links.every((a) => document.getElementById(a.getAttribute("aria-controls"))),
-            ),
-          true,
-        );
-        assert.equal(state.infinite, 0);
-        assert.ok(state.maxEntrance <= 150);
-        assert.equal(state.gradients, false);
-        await p.evaluate(() => {
-          window.qaImage = document.querySelector('[data-learn-row="lecture-lab"] svg');
-        });
-        // Three sections only: the retired tools and the German section are gone.
-        assert.deepEqual(
-          await p
-            .locator(".uz-rail a")
-            .evaluateAll((links) => links.map((a) => a.getAttribute("href"))),
-          ["#rita", "#study", "#together"],
-        );
-        assert.deepEqual(
-          await p
-            .locator("#learn-panel-study [data-learn-row]")
-            .evaluateAll((rows) => rows.map((row) => row.getAttribute("data-learn-row"))),
-          ["flashcards", "shadowing", "lecture-lab", "todo", "exams"],
-        );
-        await select(p, "together");
-        assert.equal(await p.locator("#learn-panel-study").getAttribute("inert"), "");
-        assert.equal(await p.locator("#learn-panel-study").isVisible(), false);
-        await select(p, "study");
-        assert.equal(
-          await p.evaluate(
-            () => window.qaImage === document.querySelector('[data-learn-row="lecture-lab"] svg'),
-          ),
-          true,
-        );
-        await p.goBack();
-        await p.waitForFunction(
-          () =>
-            location.hash === "#together" &&
-            document.querySelector("[aria-current=page]")?.getAttribute("href") === "#together",
-        );
-        await p.goForward();
-        await p.waitForFunction(
-          () =>
-            location.hash === "#study" &&
-            document.querySelector("[aria-current=page]")?.getAttribute("href") === "#study",
-        );
-        await p.reload();
-        await ready(p);
-        await p.waitForFunction(
-          () => document.querySelector("[aria-current=page]")?.getAttribute("href") === "#study",
-        );
-        for (const id of ["together", "rita", "study", "rita", "together", "study"])
-          await select(p, id);
-        await p.locator('.uz-rail a[href="#rita"]').focus();
-        await p.keyboard.press("Enter");
-        await p.waitForFunction(() => location.hash === "#rita");
-        assert.equal(
-          await p
-            .locator('.uz-rail a[href="#rita"]')
-            .evaluate((el) => getComputedStyle(el).outlineStyle),
-          "solid",
-        );
-        if (width >= 1024) {
-          await select(p, "study");
-          await p.evaluate(() => scrollTo(0, 350));
-          await select(p, "together");
-          assert.ok(
-            await p
-              .locator(".uz-learn-grid")
-              .evaluate((el) => el.getBoundingClientRect().top >= 60),
-            "short-panel scroll correction",
-          );
+    const hit = (a, b) =>
+      a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
+    if (document.documentElement.scrollWidth > innerWidth)
+      bad.push("the page is wider than the screen");
+    for (const el of document.querySelectorAll(".lh-place, .lh-talk, .lh-lesson, .lh-nav > *")) {
+      if (seen(el) && el.getBoundingClientRect().height < 44)
+        bad.push("too small to touch: " + el.textContent);
+    }
+    for (const el of document.querySelectorAll(".lh-name, .lh-title, .lh-btn, .lh-nav > *")) {
+      if (
+        seen(el) &&
+        el.scrollWidth > el.clientWidth + 1 &&
+        getComputedStyle(el).display !== "inline"
+      )
+        bad.push("cut: " + el.textContent);
+    }
+    const title = document.querySelector(".lh-h1").getBoundingClientRect();
+    for (const el of document.querySelectorAll(".rh-actions > *")) {
+      if (seen(el) && hit(title, el.getBoundingClientRect()))
+        bad.push("the greeting runs into the bar");
+    }
+    for (const card of document.querySelectorAll(".lh-talk, .lh-lesson")) {
+      const box = card.getBoundingClientRect();
+      const btn = card.querySelector(".lh-btn").getBoundingClientRect();
+      if (btn.bottom > box.bottom || btn.left < box.left || btn.right > box.right)
+        bad.push("a button leaves its card: " + card.className);
+      for (const img of card.querySelectorAll("img, .lh-cube")) {
+        if (!seen(img)) continue;
+        if (hit(btn, img.getBoundingClientRect()))
+          bad.push("a drawing covers the button: " + card.className);
+        for (const words of card.querySelectorAll(".lh-title, .lh-say, .lh-path")) {
+          const range = document.createRange();
+          range.selectNodeContents(words);
+          if ([...range.getClientRects()].some((r) => hit(r, img.getBoundingClientRect())))
+            bad.push("a drawing covers words: " + words.textContent);
         }
-        // An old link to a removed section opens the first one.
-        await p.goto(origin + "/learn?lang=" + lang + "#german");
-        await ready(p);
-        await p.waitForFunction(
-          () => document.querySelector("[aria-current=page]")?.getAttribute("href") === "#rita",
-        );
-        await p.goto(origin + "/learn?lang=" + lang + "&stress=1#study");
-        await ready(p);
-        await p.waitForFunction(
-          () => document.querySelector("[aria-current=page]")?.getAttribute("href") === "#study",
-        );
-        assert.equal((await checks(p)).overflow, false, "stress overflow");
-        await p.emulateMedia({ reducedMotion: "reduce" });
-        await select(p, "together");
-        assert.equal((await checks(p)).maxEntrance, 0);
-        await p.setViewportSize({ width: 320, height: 800 });
-        await select(p, "study");
-        assert.equal((await checks(p)).overflow, false);
-        // Equivalent CSS viewport at 200% zoom on a 1280px desktop.
-        await p.setViewportSize({ width: 640, height: 450 });
-        assert.equal((await checks(p)).overflow, false);
       }
-      assert.deepEqual(errors, []);
-      findings.push({ lang, width, ...state, errors });
-      await p.close();
     }
-  const p = await browser.newPage({ viewport: { width: 1180, height: 900 } });
-  await p.goto(origin + "/learn");
-  await ready(p);
-  await p.evaluate(() => {
-    window.qaSamples = [];
-    document.querySelector(".uz-rail").addEventListener(
-      "click",
-      (e) => {
-        const link = e.target.closest("a");
-        if (!link) return;
-        const start = performance.now(),
-          target = link.getAttribute("href"),
-          observer = new MutationObserver(() => {
-            if (document.querySelector("[aria-current=page]")?.getAttribute("href") !== target)
-              return;
-            observer.disconnect();
-            requestAnimationFrame(() =>
-              requestAnimationFrame(() => window.qaSamples.push(performance.now() - start)),
-            );
-          });
-        observer.observe(document.querySelector(".uz-learn-grid"), {
-          attributes: true,
-          subtree: true,
-          childList: true,
-        });
-      },
-      true,
-    );
+    for (const img of document.querySelectorAll(".lh img"))
+      if (!img.naturalWidth) bad.push("a picture is missing: " + img.src);
+    return bad;
   });
-  for (const id of ["study", "together", "rita", "study", "rita", "together", "study"])
-    await select(p, id);
-  await p.waitForTimeout(180);
-  const samples = await p.evaluate(() => window.qaSamples);
-  findings.push({
-    labClickToTwoFramesMs: samples,
-    medianMs: [...samples].sort((a, b) => a - b)[Math.floor(samples.length / 2)],
-  });
-  await p.close();
-  if (!baseline && process.env.RECORD_VIDEO === "1")
-    for (const viewport of [
-      { width: 1180, height: 820 },
-      { width: 390, height: 844 },
+}
+
+const shot = (page, name, options = {}) =>
+  page.screenshot({ path: resolve(out, `${engine}-${name}.png`), ...options });
+
+const problems = [];
+const expect = (name, list) => list.forEach((text) => problems.push(`${name}: ${text}`));
+
+try {
+  // The pictures: an iPad on its side (with Safari's bars, and with its tabs open), upright, a phone, a computer.
+  for (const lang of ["en", "ar"])
+    for (const [name, width, height, who] of [
+      ["ipad", 1194, 777, "member"],
+      ["ipad-tabs", 1194, 704, "admin"],
+      ["ipad-upright", 834, 1100, "member"],
+      ["phone", 390, 760, "member"],
+      ["computer", 1440, 820, "member"],
+      ["ipad-new", 1194, 777, "new"],
+      ["ipad-guest", 1194, 777, "guest"],
+      ["phone-guest", 390, 760, "guest"],
     ]) {
-      const context = await browser.newContext({
-          viewport,
-          recordVideo: { dir: out, size: viewport },
-        }),
-        p = await context.newPage();
-      await p.goto(origin + "/learn?lang=ar");
-      await ready(p);
-      for (const id of ["study", "together", "rita", "study"]) {
-        await select(p, id);
-        await p.waitForTimeout(650);
+      const { page, errors, done } = await open(`lang=${lang}&who=${who}`, width, height);
+      expect(`${lang} ${name}`, [...(await findings(page)), ...errors]);
+      await shot(page, `${lang}-${name}`, { fullPage: width < 1024 });
+      const places = await page
+        .locator("[data-learn-row]")
+        .evaluateAll((links) =>
+          Object.fromEntries(links.map((a) => [a.dataset.learnRow, a.getAttribute("href")])),
+        );
+      assert.deepEqual(places, PLACES, "every place, once, with its own page");
+      if (width === 1194) {
+        const last = await page
+          .locator("[data-learn-row]")
+          .evaluateAll((links) => Math.max(...links.map((a) => a.getBoundingClientRect().bottom)));
+        if (last > height)
+          expect(`${lang} ${name}`, [`the last place ends at ${last}, below the screen`]);
       }
-      const video = p.video();
-      await context.close();
-      await video.saveAs(resolve(out, "navigation-" + engine + "-" + viewport.width + ".webm"));
+      // The site's links live in one bar or the other, never in both and never in neither.
+      for (const to of ["/games", "/books", "/pricing"]) {
+        const count = await page
+          .locator(`.lh-side a[href="${to}"]:visible, .rh-bar a[href="${to}"]:visible`)
+          .count();
+        assert.equal(count, width >= 1024 ? 1 : 0, `${to} at ${width}`);
+      }
+      assert.equal(await page.locator(".rh-burger").isVisible(), width < 1024);
+      await done();
     }
+
+  // Long words, a long name and big numbers, from the narrowest phone to a wide computer.
+  for (const lang of ["en", "ar"])
+    for (const width of [
+      320, 360, 390, 640, 700, 744, 768, 834, 1024, 1080, 1180, 1280, 1440, 1920,
+    ]) {
+      const { page, errors, done } = await open(`lang=${lang}&who=admin&stress=1`, width, 800);
+      expect(`${lang} stress ${width}`, [...(await findings(page)), ...errors]);
+      if ([320, 744, 1024, 1194].includes(width))
+        await shot(page, `${lang}-stress-${width}`, { fullPage: true });
+      await done();
+    }
+
+  // The side bar's own work, and the menus that hang from the bar beside the greeting.
+  {
+    const { page, done } = await open("lang=en&who=admin", 1194, 777, "20:10");
+    assert.equal(await page.locator(".lh-h1").innerText(), "Good evening, Sara.");
+    assert.equal(await page.locator("h1").count(), 1);
+    for (const [row, text] of [
+      ["flashcards", "23 due"],
+      ["todo", "3 for today"],
+      ["exams", "Anatomy in 4 days"],
+    ])
+      assert.equal(await page.locator(`[data-learn-row="${row}"] .lh-line`).innerText(), text);
+    await page.getByRole("button", { name: "Account menu" }).click();
+    await page.waitForTimeout(500);
+    const panel = await page.locator(".uz-mp-box:visible").first().boundingBox();
+    assert.ok(
+      panel && panel.x >= 0 && panel.x + panel.width <= 1194,
+      "the account menu stays on the screen",
+    );
+    await shot(page, "account-menu");
+    await page.keyboard.press("Escape");
+    await page.locator(".lh-side").getByRole("button", { name: "Log out" }).click();
+    await page.waitForFunction(() => window.__loggedOut && window.__went === "/");
+    await done();
+  }
+  for (const [hour, scene] of [
+    ["08:00", "garden"],
+    ["14:00", "reading"],
+    ["23:30", "night"],
+  ]) {
+    const { page, done } = await open("lang=en", 1194, 777, hour);
+    assert.match(await page.locator(".lh-perch img").getAttribute("src"), new RegExp(scene));
+    await done();
+  }
+  {
+    const { page, done } = await open("lang=en&who=guest", 1194, 777);
+    assert.equal(await page.locator(".lh-h1").innerText(), "Talk, learn and practise.");
+    await page.locator(".lh-side").getByRole("button", { name: "Sign in" }).click();
+    assert.equal(await page.evaluate(() => window.__welcome), "/learn");
+    await done();
+  }
+  {
+    // Until the sign-in is known nothing is said, so the heading never changes before your eyes.
+    const { page, done } = await open("lang=en&who=loading", 1194, 777);
+    assert.equal(await page.locator(".lh-h1").evaluate((el) => getComputedStyle(el).opacity), "0");
+    await done();
+  }
+  {
+    // Every place can be reached and seen with the keyboard.
+    const { page, done } = await open("lang=en", 1194, 777);
+    await page.locator('[data-learn-row="flashcards"]').focus();
+    await page.keyboard.press("Tab");
+    const at = await page.evaluate(() => [
+      document.activeElement.dataset.learnRow,
+      getComputedStyle(document.activeElement).outlineStyle,
+    ]);
+    if (engine === "chromium") assert.deepEqual(at, ["shadowing", "solid"]);
+    await done();
+  }
 } finally {
   await browser.close();
-  await new Promise((done) => server.close(done));
+  server.close();
 }
-await writeFile(resolve(out, prefix + "-checks.json"), JSON.stringify(findings, null, 2));
-console.log(JSON.stringify({ engine, baseline, findings }, null, 2));
+if (problems.length) console.log("PROBLEMS\n" + problems.join("\n"));
+assert.equal(problems.length, 0, `${problems.length} problems on the learning home`);
+console.log(`Learning home: all checks pass (${engine})`);
