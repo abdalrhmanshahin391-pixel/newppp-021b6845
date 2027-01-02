@@ -121,12 +121,12 @@ export function LevelLines({
   rtl: boolean;
 }) {
   const here = level ? levels.indexOf(level) : -1;
-  const gap = 452 / Math.max(1, levels.length);
+  const gap = 440 / Math.max(1, levels.length);
   const x = rtl ? 0 : 900;
   const inwards = rtl ? 1 : -1;
-  // From the edge (a little above it, so the name has its own room) round to the foot.
+  // From near the edge, where the level's name has its own room, round to the foot.
   const arc = (r: number) => {
-    const from = 30 / r;
+    const from = Math.min(1.1, 74 / r);
     return `M${x + inwards * r * Math.sin(from)} ${560 - r * Math.cos(from)}A${r} ${r} 0 0 ${rtl ? 1 : 0} ${x + inwards * r} 560`;
   };
   return (
@@ -137,7 +137,7 @@ export function LevelLines({
       aria-hidden="true"
     >
       {levels.map((name, i) => {
-        const middle = 88 + gap * i;
+        const middle = 98 + gap * i;
         return (
           <g
             key={name}
