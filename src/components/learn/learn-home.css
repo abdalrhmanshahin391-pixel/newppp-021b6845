@@ -1,543 +1,442 @@
 /*
- * The learning home (/learn, .lh). Serious and quiet: one photograph for talking to Uzywa, and beside
- * it everything else as a page of contents: the lesson to go on with, then seven thin rows, each with
- * what waits there at its end. A white side bar on a computer and an iPad on its side, where the one
- * small Emith sits. Ink, white, hairlines, one blue.
+ * The learning home (/learn, .lh), under the site's own top bar. At the side, a plain menu of every
+ * place to learn. In front of you, sheets that lie one behind another, each showing its edge: talking
+ * to Uzywa, the next lesson, and what waits today. Each sheet has one colour, one line of large type,
+ * one button and one drawing in the same fine lines (LearnLines.tsx).
  */
 .lh {
   --lh-ink: #121117;
   --lh-muted: #55555e;
-  --lh-line: #e4e4e9;
+  --lh-line: #e6e6eb;
   --lh-blue: #2b6df0;
+  --lh-edge: 58px;
   --lh-side: 16px;
   --lh-font: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
   --lh-out: cubic-bezier(0.22, 1, 0.36, 1);
-  min-height: 100vh;
   background: #fff;
   color: var(--lh-ink);
   font-family: "Uzyra Arabic", "Figtree", Helvetica, Arial, sans-serif;
 }
-.lh :is(a, button):focus-visible {
+.lh-menu a:focus-visible {
   outline: 3px solid var(--lh-blue);
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
 [dir="rtl"] .lh-turn {
   transform: scaleX(-1);
 }
-/* ---- The side bar --------------------------------------------------------------------------------- */
-.lh-side {
-  display: none;
-}
-.lh-logo {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding-inline: 12px;
-  color: var(--lh-ink);
-  border-radius: 10px;
-}
-.lh-nav {
-  display: grid;
-  gap: 2px;
-}
-.lh-nav :is(a, button) {
+.lh-room {
   display: flex;
+  flex-direction: column;
+  gap: 22px;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 10px var(--lh-side) 40px;
+}
+.lh-main {
+  display: flex;
+  flex-direction: column;
+  order: -1;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* ---- The menu. On a phone it lies under the sheets, two names to a line ----------------------------- */
+.lh-menu ul {
+  display: contents;
+}
+.lh-menu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 20px;
+}
+.lh-menu li {
+  display: flex;
+  min-width: 0;
+  border-bottom: 1px solid var(--lh-line);
+}
+.lh-menu a {
+  display: flex;
+  flex: 1;
   align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  padding: 0 12px;
-  border: 0;
-  border-radius: 12px;
-  background: none;
-  color: var(--lh-muted);
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  min-height: 54px;
+  color: var(--lh-ink);
   font-family: var(--lh-font);
-  font-size: 15.5px;
+  font-size: 16.5px;
   font-weight: 500;
-  text-align: start;
+  line-height: 1.2;
   text-decoration: none;
-  cursor: pointer;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   transition:
     background-color 120ms ease,
     color 120ms ease;
 }
-.lh-nav [aria-current="page"] {
-  background: var(--lh-ink);
-  color: #fff;
-}
-.lh-nav svg {
+.lh-count {
   flex: none;
-}
-
-/* ---- The page ------------------------------------------------------------------------------------- */
-.lh-room {
-  position: relative;
-  min-width: 0;
-}
-.lh-main {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 20px var(--lh-side) 72px;
-}
-.edith-premium .lh-h1.lh-h1 {
-  margin: 0;
-  font-family: var(--lh-font);
-  font-size: 32px !important;
-  font-weight: 450 !important;
-  line-height: 1.12 !important;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
-  overflow-wrap: anywhere;
-  opacity: 0;
-}
-.edith-premium .lh-h1[data-shown] {
-  opacity: 1;
-  transition: opacity 180ms ease;
-}
-[dir="rtl"] .lh-h1.lh-h1 {
-  line-height: 1.35 !important;
-  letter-spacing: 0;
-}
-.lh-notice {
-  margin-top: 20px;
-}
-.lh-spread {
-  display: grid;
-  gap: 26px;
-  margin-top: 18px;
-}
-.lh-desk {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-.lh-title {
-  font-family: var(--lh-font);
-  font-size: 27px;
-  font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-}
-[dir="rtl"] .lh-title {
-  line-height: 1.3;
-  letter-spacing: 0;
-}
-.lh-say {
-  font-size: 16px;
-  line-height: 1.45;
-  text-wrap: pretty;
-  overflow-wrap: anywhere;
-}
-.lh-btn {
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  gap: 8px;
-  min-height: 46px;
-  padding: 0 20px;
-  border-radius: 12px;
-  background: var(--lh-blue);
-  color: #fff;
-  font-size: 16px;
+  color: #1d5fd6;
+  font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
-  transition:
-    background-color 120ms ease,
-    transform 120ms var(--lh-out);
-}
-.lh-btn-quiet {
-  background: var(--lh-ink);
-}
-:is(.lh-talk, .lh-lesson):active .lh-btn {
-  transform: translateY(1px);
 }
 
-/* Talking to Uzywa: a library at night. The words stand on its dark floor, never on the lamps. */
-.lh-talk {
+/* ---- The sheets ------------------------------------------------------------------------------------- */
+.lh-stack {
   position: relative;
+  height: min(600px, max(440px, 100svh - 190px));
+  overflow: hidden;
+  border-radius: 24px;
   isolation: isolate;
+}
+.lh-sheet {
+  --sheet: #0d0f1a;
+  --on: #fff;
+  position: absolute;
+  inset: 0 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  min-width: 0;
-  min-height: 336px;
+  height: calc(100% - (var(--n) - 1) * var(--lh-edge));
   overflow: hidden;
-  padding: 24px;
-  border-radius: 20px;
-  background: #141726;
-  color: #fff;
-  text-decoration: none;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
+  border-radius: 24px;
+  background: var(--sheet);
+  color: var(--on);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.16),
+    0 -14px 34px -14px rgb(9 14 36 / 0.45);
+  transform: translateY(calc((var(--n) - 1 - var(--d)) * var(--lh-edge)))
+    scale(calc(1 - var(--d) * 0.036));
+  transform-origin: 50% 0;
+  transition: transform 560ms var(--lh-out);
 }
-.lh-talk > img {
-  position: absolute;
-  z-index: -2;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: 70% 28%;
-  user-select: none;
-  -webkit-user-drag: none;
+.lh-sheet[data-sheet="talk"] {
+  background:
+    radial-gradient(90% 70% at 62% 34%, rgb(43 109 240 / 0.42), transparent 70%), var(--sheet);
 }
-.lh-talk::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background: linear-gradient(
-    to top,
-    rgb(13 15 27 / 0.96),
-    rgb(13 15 27 / 0.84) min(200px, 55%),
-    rgb(13 15 27 / 0.12) min(360px, 92%)
-  );
-  content: "";
+.lh-sheet[data-sheet="lesson"] {
+  --sheet: #2b6df0;
+  background: linear-gradient(160deg, #3b7bf6, #1f5bd8 78%);
 }
-.lh-talk .lh-say {
-  max-width: 32ch;
-  margin-top: 8px;
-  color: #dcdfe9;
-}
-.lh-talk .lh-btn {
-  margin-top: 20px;
+.lh-sheet[data-sheet="today"] {
+  --sheet: #dde7fc;
+  --on: #10214a;
+  background: linear-gradient(160deg, #e8effd, #cfddfa);
 }
 
-/* The lesson to go on with. */
-.lh-lesson {
-  display: block;
-  min-width: 0;
-  border-radius: 8px;
-  color: inherit;
-  text-decoration: none;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-}
-.lh-lesson-top {
+/* The edge a sheet shows while it lies behind another: its name, and one short fact. */
+.lh-edge {
+  position: absolute;
+  z-index: 2;
+  inset: 0 0 auto;
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-}
-.lh-lesson-words {
-  display: grid;
-  gap: 4px;
-  min-width: 0;
-}
-.lh-lesson .lh-say {
-  display: -webkit-box;
-  overflow: hidden;
-  color: var(--lh-muted);
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-}
-/* A lesson named in the learned language still starts where the page does. */
-[dir="rtl"] .lh-lesson .lh-say {
-  text-align: right;
-}
-/* The path's levels on one line, the learner's own in ink under a blue stretch. */
-.lh-levels {
-  display: flex;
-  margin-top: 16px;
-  border-top: 2px solid var(--lh-line);
-  font-family: var(--lh-font);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 20px;
-  color: #75757f;
-}
-.lh-levels > span {
-  flex: 1;
-  margin-top: -2px;
-  padding-top: 8px;
-  border-top: 2px solid transparent;
-}
-[dir="rtl"] .lh-levels > span {
-  text-align: right;
-}
-.lh-levels > [data-now] {
-  border-color: var(--lh-blue);
-  color: var(--lh-ink);
-  font-weight: 650;
-}
-.lh-done {
-  display: block;
-  margin-top: 6px;
-  color: var(--lh-muted);
-  font-size: 14px;
-}
-
-/* The seven other places: a page of contents. */
-.edith-premium .lh-h2.lh-h2 {
-  margin: 28px 0 8px;
-  font-family: var(--lh-font);
-  font-size: 19px !important;
-  font-weight: 500;
-  line-height: 1.25 !important;
-  letter-spacing: -0.01em;
-}
-[dir="rtl"] .lh-h2.lh-h2 {
-  letter-spacing: 0;
-}
-.lh-desk > section {
-  min-width: 0;
-  scroll-margin-top: 80px;
-}
-.lh-row {
-  display: flex;
-  flex-direction: column;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.lh-row > li {
-  display: flex;
-  min-width: 0;
-  border-top: 1px solid var(--lh-line);
-}
-.lh-place {
-  display: flex;
-  flex: 1;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-width: 0;
-  min-height: 54px;
+  height: var(--lh-edge);
+  padding: 0 24px;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  background: none;
   color: inherit;
-  text-decoration: none;
+  font-family: var(--lh-font);
+  font-size: 18px;
+  font-weight: 500;
+  text-align: start;
+  cursor: pointer;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
-  transition: color 120ms ease;
+  transition: opacity 260ms ease 120ms;
 }
-.lh-name {
-  flex: none;
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-.lh-line {
-  min-width: 0;
-  /* On the name's own baseline. */
-  padding-top: 2px;
-  color: var(--lh-muted);
-  font-size: 15px;
-  line-height: 1.3;
-  text-align: end;
-}
-.lh-line[data-live] {
-  color: #1d5fd6;
-  font-weight: 600;
-}
-/* An exam's day is never cut, however long its name is. */
-.lh-exam {
-  display: flex;
-  gap: 4px;
-  min-width: 0;
-}
-.lh-exam > bdi {
+.lh-edge > span:first-child {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.lh-exam > span {
+.lh-fact {
   flex: none;
+  opacity: 0.82;
+  font-size: 15px;
 }
-.lh-place:active .lh-name {
-  color: #1d5fd6;
+.lh-edge:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -8px;
+}
+.lh-sheet[data-front] .lh-edge {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
 }
 
-/* ---- From a tablet up: the photograph on one side, the page of contents on the other -------------- */
+/* What stands there instead once the sheet is in front. */
+.edith-premium :is(.lh-h1, .lh-head) {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  margin: 0;
+  padding: 22px 24px 0;
+  color: inherit;
+  font-family: var(--lh-font);
+  font-size: 18px !important;
+  font-weight: 450 !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+  opacity: 0;
+  transition: opacity 260ms ease;
+}
+.edith-premium .lh-sheet[data-front] :is(.lh-h1[data-shown], .lh-head) {
+  opacity: 0.9;
+}
+.lh-body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.lh-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+canvas.lh-lines {
+  inset: 2% 0 auto;
+  height: 66%;
+}
+svg.lh-lines {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.lh-sheet[data-sheet="lesson"] .lh-lines g {
+  opacity: 0.3;
+}
+.lh-sheet[data-sheet="lesson"] .lh-lines g[data-past] {
+  opacity: 0.62;
+}
+.lh-sheet[data-sheet="lesson"] .lh-lines g[data-here] {
+  opacity: 1;
+}
+.lh-lines text {
+  fill: currentColor;
+  stroke: none;
+  font-family: var(--lh-font);
+  font-size: 19px;
+  font-weight: 600;
+  dominant-baseline: central;
+}
+.lh-sheet[data-sheet="today"] .lh-lines {
+  color: #2b6df0;
+}
+
+.lh-words {
+  padding: 0 24px 24px;
+}
+.edith-premium .lh-title.lh-title {
+  margin: 0;
+  color: inherit;
+  font-family: var(--lh-font);
+  font-size: clamp(46px, 13.4vw, 64px) !important;
+  font-weight: 450 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.045em;
+  text-align: start;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.edith-premium .lh-title[data-size="long"] {
+  max-width: 11em;
+  font-size: clamp(36px, 10vw, 50px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.038em;
+}
+.edith-premium .lh-title[data-size="longer"] {
+  max-width: 20em;
+  font-size: clamp(25px, 6.8vw, 34px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.025em;
+}
+[dir="rtl"] .lh-title.lh-title.lh-title {
+  line-height: 1.22 !important;
+  letter-spacing: 0;
+  text-align: right;
+}
+.lh-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin: 22px 0 0;
+}
+.lh-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 14px;
+  background: #fff;
+  color: #0d0f1a;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms var(--lh-out);
+}
+/* The button's reach is the whole sheet. */
+.lh-go::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+.edith-premium .lh-title.lh-title {
+  position: relative;
+}
+.lh-go,
+.lh-note {
+  z-index: 1;
+}
+.lh-sheet[data-sheet="today"] .lh-go {
+  background: #10214a;
+  color: #fff;
+}
+.lh-go:focus-visible {
+  outline: 3px solid var(--on);
+  outline-offset: 4px;
+}
+.lh-go:active {
+  transform: scale(0.98);
+}
+.lh-note {
+  font-size: 16px;
+}
+
+/* ---- From a tablet up: the menu at the side, everything on one screen -------------------------------- */
 @media (min-width: 740px) {
   .lh {
-    --lh-side: 28px;
-  }
-  .lh-main {
-    padding-block: 24px 56px;
-  }
-  .edith-premium .lh-h1.lh-h1 {
-    font-size: 38px !important;
-  }
-  .lh-spread {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-    gap: 30px;
-    min-height: min(720px, 100vh - 230px);
-    margin-top: 22px;
-  }
-  .lh-talk {
-    padding: 26px;
-  }
-  .lh-talk .lh-title {
-    font-size: 30px;
-  }
-  /* The rows share the height that the photograph takes. */
-  .lh-desk > section {
-    display: flex;
-    flex: 2 1 auto;
-    flex-direction: column;
-  }
-  .lh-desk > section#study {
-    flex-grow: 5;
-  }
-  .lh-row {
-    flex: 1;
-  }
-  .lh-row > li {
-    flex: 1;
-    max-height: 68px;
-  }
-  .lh-place {
-    min-height: 44px;
-  }
-}
-
-/* ---- An iPad on its side, and computers: the side bar, and everything on one screen --------------- */
-@media (min-width: 1024px) {
-  .lh {
+    --lh-edge: 66px;
     --lh-side: 24px;
-    display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
-  }
-  .lh-side {
-    position: sticky;
-    top: 0;
     display: flex;
     flex-direction: column;
-    align-self: start;
     height: 100vh;
     height: 100dvh;
-    padding: 20px 12px 16px;
+    min-height: 620px;
+  }
+  .lh-room {
+    display: grid;
+    flex: 1;
+    grid-template-columns: 178px minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+    min-height: 0;
+    padding-block: 8px 24px;
+  }
+  .lh-main {
+    order: 0;
+    min-height: 0;
+  }
+  .lh-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
     overflow-y: auto;
-    overscroll-behavior: contain;
-    border-inline-end: 1px solid var(--lh-line);
     scrollbar-width: none;
   }
-  .lh-logo {
-    align-self: flex-start;
-    margin-bottom: 18px;
+  .lh-menu ul {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
-  /* She sits on the line itself. */
-  .lh-perch {
-    display: flex;
-    flex: 1 1 0;
-    align-items: flex-end;
-    justify-content: center;
-    min-height: 0;
-    overflow: hidden;
-  }
-  .lh-perch > img {
-    width: 96px;
-    height: auto;
-    user-select: none;
-  }
-  .lh-nav-end {
+  .lh-menu ul + ul {
     padding-top: 10px;
     border-top: 1px solid var(--lh-line);
   }
-
-  /* The site's top bar keeps its tools (streak, requests, inbox, language, account); its name and its
-     links are in the side bar. It floats beside the greeting, which takes whatever room is left. */
-  .lh .rh-bar.rh-bar {
-    position: relative;
-    top: 0;
-    float: right;
-    height: 64px;
-    padding-block-start: 14px;
-    margin-right: max(var(--lh-side) - 8px, (100% - 1200px) / 2 + var(--lh-side) - 8px);
-    margin-left: 12px;
+  .lh-menu li {
+    border: 0;
   }
-  .lh[dir="rtl"] .rh-bar.rh-bar {
-    float: left;
-    margin-right: 12px;
-    margin-left: max(var(--lh-side) - 8px, (100% - 1200px) / 2 + var(--lh-side) - 8px);
+  .lh-menu a {
+    min-height: 46px;
+    padding: 0 12px;
+    border-radius: 12px;
   }
-  .lh .rh-bar .uz-header-shell {
-    width: max-content;
-    max-width: none;
-    height: 44px;
-    padding: 0 8px;
-    background: none;
+  .lh-menu a:focus-visible {
+    outline-offset: -3px;
   }
-  .lh .rh-bar :is(.rh-logo, .uz-header-nav) {
-    display: none;
+  .lh-stack {
+    flex: 1;
+    height: auto;
+    min-height: 0;
+    max-height: 900px;
+    border-radius: 28px;
   }
-  .lh-main {
-    max-width: 1200px;
-    padding-block: 18px 24px;
+  .lh-sheet {
+    border-radius: 28px;
   }
-  .edith-premium .lh-h1.lh-h1 {
-    display: flow-root;
-    min-height: 44px;
-    padding-top: 5px;
-    font-size: 30px !important;
+  .lh-edge {
+    padding: 0 30px;
+    border-radius: 28px 28px 0 0;
+    font-size: 20px;
   }
-  [dir="rtl"] .lh-h1.lh-h1 {
-    padding-top: 2px;
+  .lh-fact {
+    font-size: 16px;
   }
-  .lh-spread {
-    gap: 36px;
-    min-height: min(700px, 100vh - 108px - var(--lh-strip, 0px));
-    margin-top: 18px;
+  .edith-premium :is(.lh-h1, .lh-head) {
+    padding: 28px 34px 0;
+    font-size: 21px !important;
   }
-}
-/* A visitor's tour strip stands above the page and takes its height from the first screen. */
-@media (min-width: 1024px) {
-  .lh:has(.uz-tour-strip[data-shown="true"]) {
-    --lh-strip: 46px;
+  .lh-words {
+    padding: 0 34px 34px;
+  }
+  .edith-premium .lh-title.lh-title {
+    font-size: clamp(64px, 7vw, 92px) !important;
+  }
+  .edith-premium .lh-title.lh-title[data-size="long"] {
+    font-size: clamp(50px, 5.2vw, 70px) !important;
+  }
+  .edith-premium .lh-title.lh-title[data-size="longer"] {
+    font-size: clamp(32px, 3.2vw, 44px) !important;
+  }
+  .lh-foot {
+    margin-top: 28px;
   }
 }
-@media (min-width: 1160px) {
-  .lh {
-    --lh-side: 32px;
-    grid-template-columns: 228px minmax(0, 1fr);
+@media (min-width: 1100px) {
+  .lh-room {
+    grid-template-columns: 214px minmax(0, 1fr);
+    gap: 24px;
   }
-  .lh-side {
-    padding-inline: 14px;
-  }
-  .lh-spread {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 40px;
-  }
-  .lh-talk {
-    padding: 28px;
-  }
-  .lh-talk .lh-title {
-    font-size: 34px;
-  }
-}
-@media (min-width: 1280px) {
-  .lh {
-    --lh-side: 40px;
-    grid-template-columns: 244px minmax(0, 1fr);
-  }
-  .lh-spread {
-    gap: 52px;
+  .lh-menu a {
+    padding: 0 15px;
+    font-size: 17px;
   }
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .lh-nav :is(a, button):not([aria-current="page"]):hover {
-    background: #f3f3f6;
-    color: var(--lh-ink);
+  .lh-menu a:hover {
+    background: #f2f3f7;
   }
-  .lh-talk:hover .lh-btn {
-    background: #3f7cf4;
-  }
-  .lh-place:hover .lh-name {
-    color: #1d5fd6;
+  .lh-sheet:not([data-front]):hover {
+    transform: translateY(calc((var(--n) - 1 - var(--d)) * var(--lh-edge) - 6px))
+      scale(calc(1 - var(--d) * 0.036));
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .lh *,
-  .lh-h1[data-shown] {
-    transition: none;
+  .lh-sheet {
+    transition: none !important;
   }
 }
 
-/* Emith's tip card sits in the corner away from the side bar here, so it never covers Settings and
-   Log out. Everywhere else it keeps its own corner (emith-tips.css). */
-@media (min-width: 1024px) {
+/* Emith's tip card sits in the corner away from the menu here. Everywhere else it keeps its own
+   corner (emith-tips.css). */
+@media (min-width: 740px) {
   html:has(.lh) .uz-tip {
     inset: auto 24px 24px auto;
   }

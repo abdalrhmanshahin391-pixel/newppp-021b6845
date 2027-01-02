@@ -81,3 +81,9 @@ export function nextExam(
   }
   return best;
 }
+
+/** The order after choosing a sheet: it comes to the front, and the ones before it go to the back. */
+export function bringForward(order: string[], id: string): string[] {
+  const at = order.indexOf(id);
+  return at < 1 ? order : [...order.slice(at), ...order.slice(0, at)];
+}

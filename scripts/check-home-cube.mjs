@@ -19,7 +19,7 @@ import {UzyraWordmark} from './src/components/brand/UzyraWordmark';
 const lang=new URLSearchParams(location.search).get('lang')==='ar'?'ar':'en';
 function Header(){return <header className="qa-header"><UzyraWordmark size={22}/><nav><Link to="/">Home</Link><Link to="/learn">Learn</Link><Link to="/reader">Reader</Link><Link to="/dark">Dark</Link></nav></header>}
 function Home(){return <main className="uz-home rita-cream edith-light edith-premium relative min-h-screen overflow-hidden bg-black text-white" style={{fontFamily:'var(--font-grotesk)'}}><Header/><UltraHero/><div className="qa-tail">Uzywa · Learn at your pace</div></main>}
-function Learn(){return <div className="edith-premium edith-light"><Header/><div className="lh" style={{display:'block'}}><LearnPage lang={lang} member name="Sara" part="morning" due={0} tasks={0} exam={null} lesson={null}/></div></div>}
+function Learn(){return <div className="edith-premium edith-light"><Header/><div className="lh"><LearnPage lang={lang} member name="Sara" part="morning" due={0} tasks={0} exam={null} lesson={null}/></div></div>}
 function Reader(){return <main className="edith-premium qa-reader"><Header/><div className="qa-reader-grid"><section><h1>{lang==='ar'?'اسأل يوزيوا':'Ask Uzywa'}</h1><p>{lang==='ar'?'حدّد النص واقرأ بهدوء.':'Select the text and read at your pace.'}</p><button>Open menu</button><details><summary>Reader menu</summary><button>Bookmark</button></details><textarea aria-label="Ask Uzywa" placeholder="Ask Uzywa"/></section><article className="qa-paper"><h2>THIRD PERSON -S AND -ES</h2><p>With he, she and it, the present simple verb changes its ending.</p><p>She studies at night and watches a film on Fridays.</p></article></div></main>}
 const r=createRootRoute({component:()=> <Outlet/>});
 const pages=[['/',Home],['/learn',Learn],['/reader',Reader],['/dark',()=> <main className="qa-dark edith-premium"><Header/><h1>Uzywa at night</h1><p>The page’s own dark background.</p></main>]].map(([path,component])=>createRoute({getParentRoute:()=>r,path,component}));
@@ -238,7 +238,7 @@ try {
     assert.ok(stillEmith.length > 1000 && (await emith()) === stillEmith, "offscreen Emith pauses");
     await page.evaluate(() => scrollTo(0, 0));
     await page.getByRole("link", { name: "Learn", exact: true }).click();
-    await page.locator(".lh-desk").waitFor();
+    await page.locator(".lh-stack").waitFor();
     await page.screenshot({
       path: resolve(out, engine + "-learn-" + width + "-" + lang + ".png"),
       fullPage: false,

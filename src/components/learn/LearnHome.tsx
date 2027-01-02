@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -10,8 +9,7 @@ import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { LanguageChooserCard } from "@/components/language/LanguageRows";
 import { FirstLanguage } from "@/components/language/FirstLanguage";
 import { useAutoLanguageFailed } from "@/components/language/AutoLearningLanguage";
-import { getLegacySupabase, getSupabase } from "@/integrations/supabase/lazy";
-import { openWelcome } from "@/lib/auth-dialog";
+import { getLegacySupabase } from "@/integrations/supabase/lazy";
 import { useActiveLanguage } from "@/lib/language-scope";
 import { useStudyOverview } from "@/lib/use-review";
 import { pathTitleIn } from "@/lib/path-titles-en";
@@ -26,7 +24,7 @@ import {
   type DayPart,
   type ExamLite,
 } from "@/lib/learn-home";
-import { LearnPage, LearnSide } from "./LearnHomeView";
+import { LearnMenu, LearnPage } from "./LearnHomeView";
 
 const TASKS_KEY = "rita_todo_tasks";
 
@@ -72,11 +70,10 @@ function useExams(signedIn: boolean) {
   }).data;
 }
 
-/** /learn: the room you come back to. Every place in Uzywa is one tap away on one screen. */
+/** /learn: every place to learn in a menu at the side, and what to do now in front of you. */
 export function LearnHome() {
   const { i18n } = useTranslation();
   const lang = (i18n.language ?? "").startsWith("ar") ? "ar" : "en";
-  const navigate = useNavigate();
   const { user, profile, loading } = useAuth();
   const signedIn = Boolean(user);
   const overview = useStudyOverview();
@@ -92,30 +89,23 @@ export function LearnHome() {
   const next = nextLesson(lessons);
   const levels = pathLevels(lessons);
 
-  async function logOut() {
-    await (await getSupabase()).auth.signOut();
-    navigate({ to: "/" });
-  }
+  const waiting = {
+    due: overview.data?.due ?? 0,
+    tasks: today?.tasks ?? 0,
+    exam: today ? nextExam(exams, today.date) : null,
+  };
 
   return (
     <div className="edith-premium edith-light rh-learn-home lh" dir={lang === "ar" ? "rtl" : "ltr"}>
-      <LearnSide
-        lang={lang}
-        member={loading ? null : signedIn}
-        part={today?.part ?? null}
-        onLogOut={() => void logOut()}
-        onSignIn={() => openWelcome("/learn")}
-      />
+      <SiteHeader />
       <div className="lh-room">
-        <SiteHeader />
+        <LearnMenu lang={lang} {...waiting} />
         <LearnPage
           lang={lang}
           member={loading ? null : signedIn}
           name={firstName(profile?.full_name, profile?.username)}
           part={today?.part ?? null}
-          due={overview.data?.due ?? 0}
-          tasks={today?.tasks ?? 0}
-          exam={today ? nextExam(exams, today.date) : null}
+          {...waiting}
           lesson={
             path.total > 0
               ? {
@@ -132,8 +122,8 @@ export function LearnHome() {
             ) : null
           }
         />
-        <FirstLanguage />
       </div>
+      <FirstLanguage />
     </div>
   );
 }

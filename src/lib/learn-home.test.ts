@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  bringForward,
   dayPart,
   firstName,
   lessonsDone,
@@ -106,4 +107,15 @@ test("pathLevels names each level once, in the path's order", () => {
   });
   assert.deepEqual(pathLevels([at("A1"), at("A1"), at(), at("A2"), at("B1")]), ["A1", "A2", "B1"]);
   assert.deepEqual(pathLevels(null), []);
+});
+
+test("bringForward puts the chosen sheet in front and sends the ones before it to the back", () => {
+  assert.deepEqual(bringForward(["talk", "lesson", "today"], "lesson"), [
+    "lesson",
+    "today",
+    "talk",
+  ]);
+  assert.deepEqual(bringForward(["talk", "lesson", "today"], "today"), ["today", "talk", "lesson"]);
+  assert.deepEqual(bringForward(["talk", "lesson"], "talk"), ["talk", "lesson"]);
+  assert.deepEqual(bringForward(["talk"], "gone"), ["talk"]);
 });

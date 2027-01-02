@@ -1,8 +1,9 @@
 // The real learning home (/learn: LearnHome with the site's real top bar) on a plain page. The
 // account, plan, lessons, cards and exams are fixtures: no account or database is contacted.
-// Checks: every place is there once and opens its own page; on an iPad on its side all of them are on
-// the first screen; the side bar and the top bar share the site's links without losing one; nothing
-// overlaps or runs off the page from 320 to 1440 wide, in Arabic and English, with very long words.
+// Checks: every place to learn is in the menu once and opens its own page; the sheets come forward,
+// one at a time, by finger and keyboard, and each opens the right page; from a tablet up everything is
+// on the first screen; nothing overlaps or runs off the page from 320 to 1920 wide, in Arabic and
+// English, with very long words.
 //
 // PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs node scripts/check-learn-navigation.mjs [--serve]
 import assert from "node:assert/strict";
@@ -177,6 +178,7 @@ const PLACES = {
   exams: "/study/exams",
   "shared-decks": "/share",
   spaces: "/spaces",
+  games: "/games",
 };
 
 /** A page at a known hour (or another one), on a screen as sharp as an iPad's. */
@@ -211,65 +213,58 @@ function findings(page) {
       a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
     if (document.documentElement.scrollWidth > innerWidth)
       bad.push("the page is wider than the screen");
-    for (const el of document.querySelectorAll(".lh-place, .lh-talk, .lh-lesson, .lh-nav > *")) {
+    for (const el of document.querySelectorAll(".lh-menu a, .lh-edge, .lh-go"))
       if (seen(el) && el.getBoundingClientRect().height < 44)
         bad.push("too small to touch: " + el.textContent);
-    }
-    // A name may take two lines, but is never broken inside a word.
-    for (const el of document.querySelectorAll(".lh-name, .lh-title")) {
-      const text = el.firstChild;
-      for (const word of text.data.matchAll(/\S+/g)) {
-        const range = document.createRange();
-        range.setStart(text, word.index);
-        range.setEnd(text, word.index + word[0].length);
-        const tops = new Set([...range.getClientRects()].map((r) => Math.round(r.top)));
-        if (seen(el) && tops.size > 1) bad.push("broken inside a word: " + el.textContent);
-      }
-    }
-    for (const el of document.querySelectorAll(".lh-name, .lh-title, .lh-btn, .lh-nav > *")) {
+    for (const el of document.querySelectorAll(".lh-name, .lh-count, .lh-go"))
       if (
         seen(el) &&
         el.scrollWidth > el.clientWidth + 1 &&
         getComputedStyle(el).display !== "inline"
       )
         bad.push("cut: " + el.textContent);
-    }
-    const title = document.querySelector(".lh-h1").getBoundingClientRect();
-    for (const el of document.querySelectorAll(".rh-actions > *")) {
-      if (seen(el) && hit(title, el.getBoundingClientRect()))
-        bad.push("the greeting runs into the bar");
-    }
-    // Inside a card or a row, no two things touch, and nothing leaves it.
     const words = (el) => {
       const range = document.createRange();
       range.selectNodeContents(el);
       return [...range.getClientRects()].filter((r) => r.width > 0);
     };
-    for (const box of document.querySelectorAll(".lh-talk, .lh-lesson, .lh-place")) {
-      const edge = box.getBoundingClientRect();
-      const parts = [
-        ...box.querySelectorAll(
-          ".lh-title, .lh-say, .lh-btn, .lh-levels, .lh-done, .lh-name, .lh-line",
-        ),
-      ].map((el) => ({
-        el,
-        // A shortened name is cut with dots inside its own box, so its box is what counts.
-        rects: el.matches(".lh-btn, .lh-line, .lh-lesson .lh-say")
-          ? [el.getBoundingClientRect()]
-          : words(el),
-      }));
-      for (const { el, rects } of parts)
-        if (rects.some((r) => r.left < edge.left - 1 || r.right > edge.right + 1))
-          bad.push("runs out of its row: " + el.textContent);
-      parts.forEach((one, i) =>
-        parts.slice(i + 1).forEach((two) => {
-          if (one.rects.some((a) => two.rects.some((b) => hit(a, b))))
-            bad.push(`"${one.el.textContent}" touches "${two.el.textContent}"`);
-        }),
-      );
+    // In the menu, no two words touch and none leaves its row.
+    for (const row of document.querySelectorAll(".lh-menu a")) {
+      const edge = row.getBoundingClientRect();
+      const rects = [...row.children].map(words);
+      if (rects.flat().some((r) => r.left < edge.left || r.right > edge.right))
+        bad.push("runs out of the menu: " + row.textContent);
+      if (rects.length > 1 && rects[0].some((a) => rects[1].some((b) => hit(a, b))))
+        bad.push("touches its number: " + row.textContent);
     }
-    for (const img of document.querySelectorAll(".lh img"))
-      if (!img.naturalWidth) bad.push("a picture is missing: " + img.src);
+    // On the sheet in front: its top line, its title and its button keep clear of each other.
+    const front = document.querySelector(".lh-sheet[data-front]");
+    const edge = front.getBoundingClientRect();
+    const parts = [".lh-h1, .lh-head", ".lh-title", ".lh-go", ".lh-note"]
+      .map((q) => front.querySelector(q))
+      .filter(Boolean)
+      .map((el) => ({
+        el,
+        rects: el.matches(".lh-go") ? [el.getBoundingClientRect()] : words(el),
+      }));
+    for (const { el, rects } of parts)
+      if (
+        rects.some(
+          (r) =>
+            r.left < edge.left + 8 ||
+            r.right > edge.right - 8 ||
+            r.top < edge.top + 4 ||
+            r.bottom > edge.bottom - 8,
+        )
+      )
+        bad.push("runs off its sheet: " + el.textContent);
+    parts.forEach((one, i) =>
+      parts.slice(i + 1).forEach((two) => {
+        if (one.rects.some((a) => two.rects.some((b) => hit(a, b))))
+          bad.push(`"${one.el.textContent}" touches "${two.el.textContent}"`);
+      }),
+    );
+    if (!document.querySelector("canvas.lh-lines").width) bad.push("the voice is not drawn");
     return bad;
   });
 }
@@ -280,6 +275,13 @@ async function shot(page, name, options = {}) {
   if (!process.env.PRINT_PREVIEW) return;
   const jpg = await page.screenshot({ type: "jpeg", quality: 82, ...options });
   console.log(`PREVIEW ${engine}-${name} ${jpg.toString("base64")}`);
+}
+
+/** Bring a sheet to the front the way a learner does, and wait until it stands still. */
+async function bring(page, id) {
+  await page.locator(`[data-sheet="${id}"] .lh-edge`).click({ position: { x: 60, y: 24 } });
+  await page.locator(`[data-sheet="${id}"][data-front]`).waitFor();
+  await page.waitForTimeout(800);
 }
 
 const problems = [];
@@ -300,99 +302,111 @@ try {
     ]) {
       const { page, errors, done } = await open(`lang=${lang}&who=${who}`, width, height);
       expect(`${lang} ${name}`, [...(await findings(page)), ...errors]);
-      await shot(page, `${lang}-${name}`, { fullPage: width < 1024 });
+      await shot(page, `${lang}-${name}`, { fullPage: width < 740 });
       const places = await page
         .locator("[data-learn-row]")
         .evaluateAll((links) =>
           Object.fromEntries(links.map((a) => [a.dataset.learnRow, a.getAttribute("href")])),
         );
       assert.deepEqual(places, PLACES, "every place, once, with its own page");
-      if (width === 1194) {
-        const last = await page
-          .locator("[data-learn-row]")
-          .evaluateAll((links) => Math.max(...links.map((a) => a.getBoundingClientRect().bottom)));
-        if (last > height)
-          expect(`${lang} ${name}`, [`the last place ends at ${last}, below the screen`]);
+      const bottom = await page
+        .locator(width < 740 ? ".lh-stack" : ".lh-menu a, .lh-stack")
+        .evaluateAll((els) => Math.max(...els.map((el) => el.getBoundingClientRect().bottom)));
+      if (bottom > height)
+        expect(`${lang} ${name}`, [`the first screen ends at ${bottom}, below ${height}`]);
+      const sheets = { member: 3, admin: 3, new: 2, guest: 2 }[who];
+      assert.equal(await page.locator(".lh-sheet").count(), sheets);
+      if (who === "member") {
+        for (const id of ["lesson", "today"]) {
+          await bring(page, id);
+          expect(`${lang} ${name} ${id}`, await findings(page));
+          if (name === "ipad" || (name === "phone" && lang === "en"))
+            await shot(page, `${lang}-${name}-${id}`);
+        }
       }
-      // The site's links live in one bar or the other, never in both and never in neither.
-      for (const to of ["/games", "/books", "/pricing"]) {
-        const count = await page
-          .locator(`.lh-side a[href="${to}"]:visible, .rh-bar a[href="${to}"]:visible`)
-          .count();
-        assert.equal(count, width >= 1024 ? 1 : 0, `${to} at ${width}`);
-      }
-      assert.equal(await page.locator(".rh-burger").isVisible(), width < 1024);
       await done();
     }
 
   // Long words, a long name and big numbers, from the narrowest phone to a wide computer.
   for (const lang of ["en", "ar"])
-    for (const width of [
-      320, 360, 390, 640, 700, 744, 768, 834, 1024, 1080, 1180, 1280, 1440, 1920,
-    ]) {
+    for (const width of [320, 360, 390, 640, 744, 768, 834, 1024, 1080, 1180, 1280, 1440, 1920]) {
       const { page, errors, done } = await open(`lang=${lang}&who=admin&stress=1`, width, 800);
-      expect(`${lang} stress ${width}`, [...(await findings(page)), ...errors]);
-      if ([320, 744, 1024].includes(width))
-        await shot(page, `${lang}-stress-${width}`, { fullPage: true });
+      for (const id of ["talk", "lesson", "today"]) {
+        if (id !== "talk") await bring(page, id);
+        expect(`${lang} stress ${width} ${id}`, await findings(page));
+        if ([320, 744].includes(width) && id === "lesson")
+          await shot(page, `${lang}-stress-${width}`, { fullPage: true });
+      }
+      expect(`${lang} stress ${width}`, errors);
       await done();
     }
 
-  // The side bar's own work, and the menus that hang from the bar beside the greeting.
+  // What each sheet says and opens, and that only the one in front can be reached.
   {
-    const { page, done } = await open("lang=en&who=admin", 1194, 777, "20:10");
+    const { page, done } = await open("lang=en&who=member", 1194, 777, "20:10");
     assert.equal(await page.locator(".lh-h1").innerText(), "Good evening, Sara.");
     assert.equal(await page.locator("h1").count(), 1);
-    for (const [row, text] of [
-      ["flashcards", "23 due"],
-      ["todo", "3 for today"],
-      ["exams", "Anatomy\nin 4 days"],
-    ])
-      assert.equal(await page.locator(`[data-learn-row="${row}"] .lh-line`).innerText(), text);
+    const counts = await page
+      .locator(".lh-count")
+      .evaluateAll((els) => els.map((el) => [el.textContent, el.getAttribute("aria-label")]));
+    assert.deepEqual(counts, [
+      ["23", "23 due"],
+      ["3", "3 for today"],
+      ["4 days", "Anatomy, 4 days"],
+    ]);
+    for (const [id, title, to] of [
+      ["talk", "Talk with\nUzywa.", "/rita-conversations"],
+      ["lesson", "Ordering food and drinks", "/rita-lessons"],
+      ["today", "23 cards\nto review.", "/study"],
+    ]) {
+      if (id !== "talk") await bring(page, id);
+      const sheet = page.locator(`[data-sheet="${id}"]`);
+      assert.equal(await sheet.locator(".lh-title").innerText(), title);
+      assert.equal(await page.locator(".lh-body:not([inert])").count(), 1);
+      // Anywhere on the sheet, not only on its button.
+      const box = await sheet.boundingBox();
+      await page.mouse.click(box.x + box.width * 0.8, box.y + box.height * 0.6);
+      assert.equal(await page.evaluate(() => window.__went), to);
+    }
+    await bring(page, "talk");
+    await page.locator('[data-sheet="today"] .lh-edge').focus();
+    await page.keyboard.press("Enter");
+    await page.locator('[data-sheet="today"][data-front]').waitFor();
+    await done();
+  }
+  // The voice moves while its sheet is in front, and rests when it is not.
+  {
+    const { page, done } = await open("lang=en", 1194, 777);
+    const look = () =>
+      page.locator("canvas.lh-lines").evaluate((el) => el.toDataURL().slice(-4000));
+    await page.clock.resume();
+    const first = await look();
+    await page.waitForTimeout(400);
+    assert.notEqual(await look(), first, "the voice moves");
+    await bring(page, "lesson");
+    const rest = await look();
+    await page.waitForTimeout(300);
+    assert.equal(await look(), rest, "the voice rests behind another sheet");
+    await done();
+  }
+  {
+    const { page, done } = await open("lang=en&who=admin", 1194, 777);
     await page.getByRole("button", { name: "Account menu" }).click();
     await page.waitForTimeout(500);
     const panel = await page.locator(".uz-mp-box:visible").first().boundingBox();
-    assert.ok(
-      panel && panel.x >= 0 && panel.x + panel.width <= 1194,
-      "the account menu stays on the screen",
-    );
+    assert.ok(panel && panel.x >= 0 && panel.x + panel.width <= 1194, "the account menu fits");
     await shot(page, "account-menu");
-    await page.keyboard.press("Escape");
-    await page.locator(".lh-side").getByRole("button", { name: "Log out" }).click();
-    await page.waitForFunction(() => window.__loggedOut && window.__went === "/");
-    await done();
-  }
-  for (const [hour, scene] of [
-    ["08:00", "garden"],
-    ["14:00", "reading"],
-    ["23:30", "night"],
-  ]) {
-    const { page, done } = await open("lang=en", 1194, 777, hour);
-    assert.match(await page.locator(".lh-perch img").getAttribute("src"), new RegExp(scene));
     await done();
   }
   {
     const { page, done } = await open("lang=en&who=guest", 1194, 777);
     assert.equal(await page.locator(".lh-h1").innerText(), "Talk, learn and practise.");
-    await page.locator(".lh-side").getByRole("button", { name: "Sign in" }).click();
-    assert.equal(await page.evaluate(() => window.__welcome), "/learn");
     await done();
   }
   {
     // Until the sign-in is known nothing is said, so the heading never changes before your eyes.
     const { page, done } = await open("lang=en&who=loading", 1194, 777);
     assert.equal(await page.locator(".lh-h1").evaluate((el) => getComputedStyle(el).opacity), "0");
-    await done();
-  }
-  {
-    // Every place can be reached and seen with the keyboard.
-    const { page, done } = await open("lang=en", 1194, 777);
-    await page.locator('[data-learn-row="flashcards"]').focus();
-    await page.keyboard.press("Tab");
-    const at = await page.evaluate(() => [
-      document.activeElement.dataset.learnRow,
-      getComputedStyle(document.activeElement).outlineStyle,
-    ]);
-    if (engine === "chromium") assert.deepEqual(at, ["shadowing", "solid"]);
     await done();
   }
 } finally {
